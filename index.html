@@ -861,7 +861,7 @@ const DATA = {"games":[{"name":"Cataclysm: Dark Days Ahead","host":"github","rep
     if (key === "clash") return 180;
     if (key === "arcade") {
       if (arcadeMode === "racer") return Math.max(1, (TH.arcade && TH.arcade.racer && Array.isArray(TH.arcade.racer.samples) ? TH.arcade.racer.samples.length : 0) - 1);
-      return TH.arcade && Array.isArray(TH.arcade.actions_2048) ? Math.max(1, TH.arcade.actions_2048.length) : 1;
+      return TH.arcade && TH.arcade.actions_2048 && TH.arcade.actions_2048.length ? Math.max(1, TH.arcade.actions_2048.length) : 1;
     }
     return 100;
   }
