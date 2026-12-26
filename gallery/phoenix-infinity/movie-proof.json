@@ -1,0 +1,71 @@
+{
+  "id": "phoenix-infinity",
+  "game_id": "ext_js_phoenix_infinity",
+  "run_file": "submissions/runs/ext_js_phoenix_infinity_tas_campaign_seed99.json",
+  "run_sha256": "sha256:05ed2b26af09b763caa5bb8bb65a80ddaa5a0c683727955771dc3ec28758cb15",
+  "source": "6281cb7151554383d9937f828d4324df8c566297",
+  "determinism_hash": "sha256:3d49cbe05312df69ab0a5e6e1bbfbc4cb9a63fbda8551cf05cd70dde0d73fd3d",
+  "observed_hash": "sha256:3d49cbe05312df69ab0a5e6e1bbfbc4cb9a63fbda8551cf05cd70dde0d73fd3d",
+  "coverage": "game",
+  "movie_path": "gallery/phoenix-infinity/phoenix-infinity.mp4",
+  "sha256": "sha256:c6eea441ea1c846a1dd65185df020cff9fdaea54d316f2ff0f0e3ce53756d017",
+  "video_sha256": "sha256:c6eea441ea1c846a1dd65185df020cff9fdaea54d316f2ff0f0e3ce53756d017",
+  "frames": 5906,
+  "fps": 30.0,
+  "width": 600,
+  "height": 400,
+  "duration_s": 196.866667,
+  "size_bytes": 8407836,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "网页压缩版静音 H.264 录像（600×400，30 fps，CRF 29，8.41 MB；由 103.96 MB 960×640 60 fps 母带按 stride=2 相位偏移 1 抽帧转码）。共 5,906 帧（对应母带 60 Hz 共 11,812 步，片长 196.867 秒），相位对齐保留最后通关结算帧。九关全通零受击，终分 530,140 分、44 次擦弹，保留原版液晶残影与慢动作。",
+  "master_mp4_path": "gallery/phoenix-infinity/phoenix-infinity.mp4",
+  "master_mp4_sha256": "sha256:b0eb75d0941c6aa4558a57930d32219c6b9d404506ae175e96034026fc651b5f",
+  "master_mp4_bytes": 103963201,
+  "master_frames": 11812,
+  "master_fps": 60.0,
+  "master_width": 960,
+  "master_height": 640,
+  "master_evidence": {
+    "path": "gallery/phoenix-infinity/receipt.json",
+    "sha256": "sha256:d03c27807848ad13ff27282fdddc2611a3d20dd8d1779bf4cbd735ecd6952fbc"
+  },
+  "master_movie_proof": {
+    "path": "gallery/phoenix-infinity/movie-proof.json",
+    "sha256": "sha256:30c097e3b802eac5c108a8e9a63a5250b51e73f8753446aac21e48ea9da9d5d8"
+  },
+  "transcode_params": {
+    "codec": "libx264",
+    "profile": "high",
+    "level": "4.1",
+    "pix_fmt": "yuv420p",
+    "preset": "slow",
+    "crf": 29,
+    "width": 600,
+    "height": 400,
+    "stride": 2,
+    "phase_offset": 1,
+    "first_master_frame_index": 1,
+    "last_master_frame_index": 11811,
+    "master_frames": 11812,
+    "output_frames": 5906,
+    "master_fps": 60.0,
+    "output_fps": 30,
+    "gop": 120,
+    "audio_streams": 0,
+    "movflags": "+faststart",
+    "scale_flags": "lanczos",
+    "ffmpeg_vf": "select='eq(mod(n,2),1)',scale=600:400:flags=lanczos,settb=1/30,setpts=N,format=yuv420p",
+    "attempts": [
+      {
+        "width": 600,
+        "height": 400,
+        "crf": 29,
+        "size_bytes": 8407836,
+        "nb_frames": 5906
+      }
+    ]
+  }
+}

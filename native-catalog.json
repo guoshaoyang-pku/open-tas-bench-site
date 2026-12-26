@@ -8,7 +8,7 @@
     "genre": "雨夜拉力赛",
     "description": "车手在湿滑路面连续通过发卡弯。固定种子 42，721 段输入，8,439 个物理步。正式 Three.js 画面保留原版镜头和仪表。",
     "result": "68.683 秒完赛　·　撞树 0 次",
-    "limitations": "两次原版客户端回放使用兼容浮点运算，均复现榜单摘要。原图 1080p，录像 720p30，含起跑准备共 70.33 秒。第 197 步开始计时，每帧覆盖最多 4 步，末帧 3 步。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "两次原版客户端回放使用兼容浮点运算，均复现榜单摘要。原图 1080p，录像 720p30，含起跑准备共 70.33 秒。第 197 步开始计时，每帧覆盖最多 4 步，末帧 3 步。",
     "run_sha256": "sha256:249c7d9143794bc3c118e3c8df2d0d5fe9ec5f9e1532b15ffb614b6234e735b8",
     "determinism_hash": "sha256:4df22ac7964ff90270534ef748807d8027c415b4c52ee0a35a9fb277e6ff5c52",
     "observed_hash": "sha256:4df22ac7964ff90270534ef748807d8027c415b4c52ee0a35a9fb277e6ff5c52",
@@ -38,7 +38,18 @@
     "evidence": {
       "path": "gallery/night-rally-exact/receipt.json",
       "sha256": "sha256:9e34ed7f09608e9f4ac9fbd68da3448b39587b1b48943711d7d1dd7f337a169b"
-    }
+    },
+    "movie": {
+      "path": "gallery/night-rally-exact/night-rally.mp4",
+      "sha256": "sha256:46413ea8d8a77645dea7663bb26b36350b595df482d593a5ab11c5d851465456",
+      "frames": 2110,
+      "text": "网页压缩版静音 H.264 录像（1280×720，30 fps，CRF 31，7.96 MB；由 190.18 MB 原版母带转码）。保留全部 2,110 帧（步进 1，与母带帧时刻严格一致，共 70.33 秒），覆盖 120 Hz 共 8,439 个物理步（68.683 秒完赛，撞树 0 次，第 197 步起计时）。因 scripts/native_replays.py 的 rally_timeline 强校验母带原始 video_sha256，网页部署目录中已将本条 timeline 置空，交互时间轴仅随本地母带启用。",
+      "proof": {
+        "path": "gallery/night-rally-exact/movie-proof.json",
+        "sha256": "sha256:816655acafc1bbbd95fa316c399718aa3c1f431a93326d87c289d444e72e9d04"
+      }
+    },
+    "timeline": null
   },
   {
     "id": "q1k3",
@@ -188,7 +199,7 @@
     "genre": "纵向弹幕",
     "description": "穿过多层扇形弹道。选取密集段与终场，逐张查看弹数与擦弹变化。",
     "result": "183,770 分 · 267 擦弹 · 0 死亡通关",
-    "limitations": "沿用原版场景渲染与入榜按钮序列，跳过启动菜单、音频和振动。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "沿用原版场景渲染与入榜按钮序列，跳过启动菜单、音频和振动。",
     "run_sha256": "sha256:9e2eac3469c515ab996f5d227a06fff89613379a773b1db05cb1e9c1d590a08d",
     "determinism_hash": "sha256:b3449b361b5c586ac42ff86f083c84b961ce165c480e71c64867f1f70f3e7196",
     "observed_hash": "sha256:b3449b361b5c586ac42ff86f083c84b961ce165c480e71c64867f1f70f3e7196",
@@ -218,6 +229,16 @@
     "evidence": {
       "path": "gallery/danmaku/origin.json",
       "sha256": "sha256:36ceac11fb7e7d5835e6d3d4136d3df1b5c584d0f394f9956b7db092c7513a15"
+    },
+    "movie": {
+      "path": "gallery/danmaku/danmaku.mp4",
+      "sha256": "sha256:cfc3f45b41543cfc42419b942597deb7b4abfc77015ce181f5869d8af0889934",
+      "frames": 3673,
+      "text": "网页压缩版静音 H.264 录像（480×640，30 fps，CRF 32，7.66 MB；由 221.67 MB 60 fps 母带按 stride=2 相位偏移 0 抽帧转码）。共 3,673 帧（对应原 60 Hz 第一关 7,345 步，约 122.43 秒），对齐保留首帧与第 7345 步通关判定末帧。第 6,969 步击破 Sentinel，零死亡未用炸弹，终分 183,770 分、267 次擦弹；录像止于通关判定。",
+      "proof": {
+        "path": "gallery/danmaku/movie-proof.json",
+        "sha256": "sha256:b90028e3307f6064ce7cc3c44fac2bf7a9423180eb7d6706fa256874fb3670eb"
+      }
     }
   },
   {
@@ -940,7 +961,7 @@
     "genre": "城市赛道",
     "description": "跃过坡顶，与车流一起穿过海岸弯道。第 971 步车身定位点高出路面约 1.27 米，整圈通过 24 个检查点。",
     "result": "基线 70.592 秒 · 单圈第一 · 0 碰撞",
-    "limitations": "这组图对应可复现的基线。更快的 v3 TAS 虽然在适配器里完赛，但其氮气状态与原版不同，原版未冲线，未用基线画面代替。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "这组图对应可复现的基线。更快的 v3 TAS 虽然在适配器里完赛，但其氮气状态与原版不同，原版未冲线，未用基线画面代替。",
     "run_sha256": "sha256:aea564462707b5c4891f922408536d6a128fbc29264289c96438e999b24736a3",
     "determinism_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
     "observed_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
@@ -970,6 +991,16 @@
     "evidence": {
       "path": "gallery/velocity/origin.json",
       "sha256": "sha256:201f1e60a81f1a1e56c2ff7ba789c22b8699bd0289d5e07b337e1becccfb5231"
+    },
+    "movie": {
+      "path": "gallery/velocity/velocity.mp4",
+      "sha256": "sha256:9b04fc50ab81575a920651761b53beb5ee8bec5130e0f2e4b39581a64e55b4b2",
+      "frames": 2118,
+      "text": "网页压缩版静音 H.264 录像（960×540，30 fps，CRF 29，8.53 MB；由 204.74 MB 1440×810 60 fps 母带按 stride=2 相位偏移 1 抽帧转码）。基线完整单圈共 2,118 帧（对应母带 4,236 帧、120 Hz 共 8,471 步，用时 70.592 秒，片长 70.600 秒），相位对齐保留冲线末帧。第 950–1002 步腾空，单圈第一、0 碰撞、全圈无漂移。",
+      "proof": {
+        "path": "gallery/velocity/movie-proof.json",
+        "sha256": "sha256:f54d93bbe436489394b7a1c66abcc5a05fb909f153f57075ffdad271792a93cc"
+      }
     }
   },
   {
@@ -1318,7 +1349,16 @@
     "determinism_hash": "sha256:75d375d35ee143590480bb0b4dd1b7c4a462e129a90da49b7b40b903d6928452",
     "observed_hash": "sha256:75d375d35ee143590480bb0b4dd1b7c4a462e129a90da49b7b40b903d6928452",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/quintus2-artillery/quintus2-artillery.mp4",
+      "sha256": "sha256:b7db3b992ed0b2461f06f373985201d8a41a4e430f1fdb1c72101aac5d5f20cb",
+      "frames": 318,
+      "text": "原版 800×500 Quintus2 Canvas2DRenderer 与原场景 onDraw（适配器默认黑色背景），60 Hz 每 2 步采样 1 帧共 318 帧（30 fps，10.60 秒，第 1–635 步）。5 发全清 6 个目标箱（首发射击溅射双杀，后 4 发全直击），余弹 5 发奖励 250 分，总分 1,250，末帧呈现 Field Cleared 结算画面。",
+      "proof": {
+        "path": "gallery/quintus2-artillery/movie-proof.json",
+        "sha256": "sha256:24050696bc0ae6362cd7972d81db63e1ff1188091291e8398392c5598b5c69f3"
+      }
+    },
     "frames": [
       {
         "n": 98,
@@ -2165,6 +2205,16 @@
     "evidence": {
       "path": "gallery/gomoku-fork-white/receipt.json",
       "sha256": "sha256:a6390047073b8b02bd6e4d15d065615ed179c234ab022ee63d0086f7f664d93b"
+    },
+    "movie": {
+      "path": "gallery/gomoku-fork-white/gomoku-fork-white.mp4",
+      "sha256": "sha256:07b6b6e6cee9436d54fcc68c702fe90661e842882fbfccf13fe506a466aec308",
+      "frames": 66,
+      "text": "2 fps，完整逐手覆盖全盘 62 手（第 0 手 15×15 空盘至第 62 手白方 D10 落子完成 D6–D10 纵向连五，共 63 帧原生棋盘画面），终局连五画面额外重复 3 帧定格共 2.00 秒，总计 66 帧（33.00 秒），无音轨。63 帧均取自本地画廊已按 SHA-256 核验的未修改原版 #board-canvas 逐手 PNG 归档（上游 /private/tmp 检出已随重启清空），两轮编码前帧逐字节一致。",
+      "proof": {
+        "path": "gallery/gomoku-fork-white/movie-proof.json",
+        "sha256": "sha256:9cc361d516372459437ea7fd990ddab1891c0aaa193cf34b97ac8aba3ec79ac9"
+      }
     }
   },
   {
@@ -3306,6 +3356,16 @@
     "evidence": {
       "path": "gallery/rogue-544-deep/receipt.json",
       "sha256": "sha256:a4d5ff9b2bf1a1015463f5c93e1246016fddcd548cdde9547ded224f38be0690"
+    },
+    "movie": {
+      "path": "gallery/rogue-544-deep/rogue-544-deep.mp4",
+      "sha256": "sha256:286c30a3008b340e4f2daa2b184cc243b2346020475b244a85167ecfc08c8263",
+      "frames": 173,
+      "text": "4 fps，覆盖 Rogue 5.4.4 原版 VT100 终端 3,024 步（第 1 层至第 6 层 374 金、最终饿死墓碑）：精选 166 个关键与等距步帧（完整包含全部 12 张画廊节点及换层、升级、拾金与饥饿状态节点），终局墓碑画面额外定格 7 帧共 2.00 秒，总计 173 帧（43.25 秒），无音轨。两轮独立 PTY 实跑与 xterm.js 渲染编码前帧逐字节一致。",
+      "proof": {
+        "path": "gallery/rogue-544-deep/movie-proof.json",
+        "sha256": "sha256:8503b33d437ee32cee6a435bb3834c211c5f792fa5da0d06414db14e8287aa91"
+      }
     }
   },
   {
@@ -4371,7 +4431,7 @@
     "coverage": "prefix",
     "description": "第 800 步跃起，第 855 步落地，随即连续漂移 120 步。原版追车镜头和仪表全程保留。",
     "result": "v3 起跑片段 · 腾空 55 步 · 漂移 120 步",
-    "limitations": "录像止于第 1440 步。原版与榜单适配器的轨迹在前 6503 步相同。第 6504 步适配器额外增加 26 点氮气，原版用完 6804 步输入仍未冲线。此片仅展示分叉前的操作。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "录像止于第 1440 步。原版与榜单适配器的轨迹在前 6503 步相同。第 6504 步适配器额外增加 26 点氮气，原版用完 6804 步输入仍未冲线。此片仅展示分叉前的操作。",
     "run_sha256": "sha256:27b10659a122593e968dd9a5a73962272fd3594572806ef9fad85d05a847850a",
     "determinism_hash": "sha256:9cf4d564c80f3e4adac170c03cedca4cb825e06da686eb1015ecf01b14e8cc91",
     "observed_hash": null,
@@ -4399,6 +4459,16 @@
     "evidence": {
       "path": "gallery/velocity-v3/origin.json",
       "sha256": "sha256:43275acc182907c7a190846a9edd3f1044aef1ac30d44aa1169e0546270ce30c"
+    },
+    "movie": {
+      "path": "gallery/velocity-v3/velocity-v3-prefix.mp4",
+      "sha256": "sha256:6f2b873660526b40bc96a62f283cabbd48733c7397d31335c10c816d9d9944b5",
+      "frames": 720,
+      "text": "网页压缩版静音 H.264 录像（960×540，60 fps，CRF 26，2.64 MB；由 30.44 MB 1440×810 60 fps 母带转码）。完整保留全部 720 帧（步进 1，精确前缀范围 12.000 秒，对应原版 v3 前 1,440 步）。第 800–854 步腾空，第 855–974 步连续漂移；此片仅展示第 6,504 步分叉前的起跑片段，未完赛。",
+      "proof": {
+        "path": "gallery/velocity-v3/movie-proof.json",
+        "sha256": "sha256:87993c0aa71312f1537690ace1ef5d4a341e61d4699361ccf2edba5781df70bf"
+      }
     }
   },
   {
@@ -6439,7 +6509,7 @@
     "genre": "计算器弹幕射击",
     "description": "在单色液晶屏上换装双发，一路打到霓虹星空。第七关绕到首领侧上方避开双束激光，最后用蜂群导弹迎战 Infinity。",
     "result": "九关全通　·　零受击　·　530,140 分",
-    "limitations": "保留原版屏幕区域和液晶残影，未录计算器外壳。步号按输入计，慢动作期间游戏内帧号会落后。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "保留原版屏幕区域和液晶残影，未录计算器外壳。步号按输入计，慢动作期间游戏内帧号会落后。",
     "pixel": false,
     "game_id": "ext_js_phoenix_infinity",
     "run_file": "submissions/runs/ext_js_phoenix_infinity_tas_campaign_seed99.json",
@@ -6473,6 +6543,16 @@
     "evidence": {
       "path": "gallery/phoenix-infinity/receipt.json",
       "sha256": "sha256:d03c27807848ad13ff27282fdddc2611a3d20dd8d1779bf4cbd735ecd6952fbc"
+    },
+    "movie": {
+      "path": "gallery/phoenix-infinity/phoenix-infinity.mp4",
+      "sha256": "sha256:c6eea441ea1c846a1dd65185df020cff9fdaea54d316f2ff0f0e3ce53756d017",
+      "frames": 5906,
+      "text": "网页压缩版静音 H.264 录像（600×400，30 fps，CRF 29，8.41 MB；由 103.96 MB 960×640 60 fps 母带按 stride=2 相位偏移 1 抽帧转码）。共 5,906 帧（对应母带 60 Hz 共 11,812 步，片长 196.867 秒），相位对齐保留最后通关结算帧。九关全通零受击，终分 530,140 分、44 次擦弹，保留原版液晶残影与慢动作。",
+      "proof": {
+        "path": "gallery/phoenix-infinity/movie-proof.json",
+        "sha256": "sha256:fe85b549a2f6c735b9fd81a8c696ec336fcd7e37e727b76e57a3c702fd5e1301"
+      }
     }
   },
   {
@@ -6481,7 +6561,7 @@
     "genre": "纵版街机射击",
     "description": "驾驶 Falcon 穿过小行星带、敌方航母和虫洞。中段换用追踪弹，末战靠近传送圈，在首领的环形火力间移动。",
     "result": "四章 20 波全通　·　击毁 258 架　·　79,773 分",
-    "limitations": "普通难度故事模式。只取原版画布，保留爆炸震屏和结算画面。分数记录仅在本轮内存中保存。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "普通难度故事模式。只取原版画布，保留爆炸震屏和结算画面。分数记录仅在本轮内存中保存。",
     "pixel": false,
     "game_id": "ext_js_polished_arcade_shooter",
     "run_file": "submissions/runs/ext_js_polished_arcade_shooter_rolling_mpc_tas_s99.json",
@@ -6515,6 +6595,16 @@
     "evidence": {
       "path": "gallery/sky-blaster/receipt.json",
       "sha256": "sha256:09db90cb7576c72ce0a7aec3c0b727b806f8ecd6c639929ccd8b02d9af80c23b"
+    },
+    "movie": {
+      "path": "gallery/sky-blaster/sky-blaster.mp4",
+      "sha256": "sha256:664b87653f66910ab4d935789366987caa206a473368d25d351beb998f498324",
+      "frames": 7912,
+      "text": "网页压缩版静音 H.264 录像（400×700，20 fps，CRF 34，8.74 MB；由 88.39 MB 60 fps 母带按 stride=3 相位偏移 2 抽帧转码）。共 7,912 帧（对应母带 60 Hz 共 23,736 步，片长 395.6 秒），相位对齐严格保留原版仅占单帧的最终胜利结算画面。普通难度故事模式四章 20 波零受击通关，击毁 258 架，终分 79,773 分。",
+      "proof": {
+        "path": "gallery/sky-blaster/movie-proof.json",
+        "sha256": "sha256:d9776dc992c9a81932fcd103e85a984c10b6c7f23b03936b5a0c2e636d989922"
+      }
     }
   },
   {
@@ -6523,7 +6613,7 @@
     "genre": "高密度擦弹",
     "description": "从虚空打入深海。第二关先贴左边界躲过密集弹流，再横穿到右侧追击首领。两关结束时三格护盾全在。",
     "result": "前两关零受击　·　擦弹 1,712 次　·　126,435 分",
-    "limitations": "榜单目标为前两关，末帧已切到第三关。沿用训练模式，不显示粒子和飘字。画布外的网页计分栏未录入。 完整高清录像超过 20 MB，待外置存储托管；当前线上版展示原版关键帧。",
+    "limitations": "榜单目标为前两关，末帧已切到第三关。沿用训练模式，不显示粒子和飘字。画布外的网页计分栏未录入。",
     "pixel": false,
     "game_id": "ext_js_jsidleshmup",
     "run_file": "submissions/runs/ext_js_jsidleshmup_multistage_tas_seed42.json",
@@ -6557,6 +6647,16 @@
     "evidence": {
       "path": "gallery/js-idle-shmup/receipt.json",
       "sha256": "sha256:d2f2f64d3571ed25bd8bf33d5c585ee7e40c7ef4aea415bda363a022abed1ca6"
+    },
+    "movie": {
+      "path": "gallery/js-idle-shmup/js-idle-shmup.mp4",
+      "sha256": "sha256:1c3379e82dec188a7be3e25ae006e5884e418b863bb1f647dccad9cbf4e8185c",
+      "frames": 4573,
+      "text": "网页压缩版静音 H.264 录像（512×384，30 fps，CRF 33，9.04 MB；由 121.51 MB 800×600 60 fps 母带按 stride=2 相位偏移 0 抽帧转码）。共 4,573 帧（对应母带 60 Hz 共 9,145 步，片长 152.43 秒），相位对齐保留首帧及第 9145 步完成前两关时的终帧（已切入第三关）。前两关零受击，累计擦弹 1,712 次、126,435 分。",
+      "proof": {
+        "path": "gallery/js-idle-shmup/movie-proof.json",
+        "sha256": "sha256:c82e4f579edbd2833e06ef4073eb00067d1425d8089ad7a6f7b9d31fe1d5ee5f"
+      }
     }
   },
   {

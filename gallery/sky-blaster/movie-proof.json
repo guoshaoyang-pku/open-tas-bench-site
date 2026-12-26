@@ -1,0 +1,78 @@
+{
+  "id": "sky-blaster",
+  "game_id": "ext_js_polished_arcade_shooter",
+  "run_file": "submissions/runs/ext_js_polished_arcade_shooter_rolling_mpc_tas_s99.json",
+  "run_sha256": "sha256:233bad6c5f048d35656fe27f4afbb11b68c6ff7fcd93888eed77753b8ec08bb4",
+  "source": "b324b70292bc50c01892927b9c473ca4d2a301b5",
+  "determinism_hash": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+  "observed_hash": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+  "coverage": "game",
+  "movie_path": "gallery/sky-blaster/sky-blaster.mp4",
+  "sha256": "sha256:664b87653f66910ab4d935789366987caa206a473368d25d351beb998f498324",
+  "video_sha256": "sha256:664b87653f66910ab4d935789366987caa206a473368d25d351beb998f498324",
+  "frames": 7912,
+  "fps": 20.0,
+  "width": 400,
+  "height": 700,
+  "duration_s": 395.6,
+  "size_bytes": 8742408,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "网页压缩版静音 H.264 录像（400×700，20 fps，CRF 34，8.74 MB；由 88.39 MB 60 fps 母带按 stride=3 相位偏移 2 抽帧转码）。共 7,912 帧（对应母带 60 Hz 共 23,736 步，片长 395.6 秒），相位对齐严格保留原版仅占单帧的最终胜利结算画面。普通难度故事模式四章 20 波零受击通关，击毁 258 架，终分 79,773 分。",
+  "master_mp4_path": "gallery/sky-blaster/sky-blaster.mp4",
+  "master_mp4_sha256": "sha256:34f125965037627cef9ae3f9041f7dbd75c9cb551a05d3277a825e74381e0077",
+  "master_mp4_bytes": 88393294,
+  "master_frames": 23736,
+  "master_fps": 60.0,
+  "master_width": 400,
+  "master_height": 700,
+  "master_evidence": {
+    "path": "gallery/sky-blaster/receipt.json",
+    "sha256": "sha256:09db90cb7576c72ce0a7aec3c0b727b806f8ecd6c639929ccd8b02d9af80c23b"
+  },
+  "master_movie_proof": {
+    "path": "gallery/sky-blaster/movie-proof.json",
+    "sha256": "sha256:85eb68888f614b58a3c9dfeb8962db28f98b7b75d2dbf8e6197c284439316a1a"
+  },
+  "transcode_params": {
+    "codec": "libx264",
+    "profile": "high",
+    "level": "4.1",
+    "pix_fmt": "yuv420p",
+    "preset": "slow",
+    "crf": 34,
+    "width": 400,
+    "height": 700,
+    "stride": 3,
+    "phase_offset": 2,
+    "first_master_frame_index": 2,
+    "last_master_frame_index": 23735,
+    "master_frames": 23736,
+    "output_frames": 7912,
+    "master_fps": 60.0,
+    "output_fps": 20,
+    "gop": 80,
+    "audio_streams": 0,
+    "movflags": "+faststart",
+    "scale_flags": "none",
+    "ffmpeg_vf": "select='eq(mod(n,3),2)',settb=1/20,setpts=N,format=yuv420p",
+    "attempts": [
+      {
+        "width": 400,
+        "height": 700,
+        "crf": 33,
+        "size_bytes": 9732548,
+        "nb_frames": 7912
+      },
+      {
+        "width": 400,
+        "height": 700,
+        "crf": 34,
+        "size_bytes": 8742408,
+        "nb_frames": 7912
+      }
+    ]
+  }
+}

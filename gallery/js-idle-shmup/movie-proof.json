@@ -1,0 +1,71 @@
+{
+  "id": "js-idle-shmup",
+  "game_id": "ext_js_jsidleshmup",
+  "run_file": "submissions/runs/ext_js_jsidleshmup_multistage_tas_seed42.json",
+  "run_sha256": "sha256:9a5bf9a66684885be65de600c43d54fecbd786374872ece849b6b2390da58a6c",
+  "source": "8b13939444",
+  "determinism_hash": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+  "observed_hash": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+  "coverage": "game",
+  "movie_path": "gallery/js-idle-shmup/js-idle-shmup.mp4",
+  "sha256": "sha256:1c3379e82dec188a7be3e25ae006e5884e418b863bb1f647dccad9cbf4e8185c",
+  "video_sha256": "sha256:1c3379e82dec188a7be3e25ae006e5884e418b863bb1f647dccad9cbf4e8185c",
+  "frames": 4573,
+  "fps": 30.0,
+  "width": 512,
+  "height": 384,
+  "duration_s": 152.433333,
+  "size_bytes": 9041873,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "网页压缩版静音 H.264 录像（512×384，30 fps，CRF 33，9.04 MB；由 121.51 MB 800×600 60 fps 母带按 stride=2 相位偏移 0 抽帧转码）。共 4,573 帧（对应母带 60 Hz 共 9,145 步，片长 152.43 秒），相位对齐保留首帧及第 9145 步完成前两关时的终帧（已切入第三关）。前两关零受击，累计擦弹 1,712 次、126,435 分。",
+  "master_mp4_path": "gallery/js-idle-shmup/js-idle-shmup.mp4",
+  "master_mp4_sha256": "sha256:3942bb29e210b35a514a57eafa94c515fdcee9a460b06247dd30db26f71f54b2",
+  "master_mp4_bytes": 121508029,
+  "master_frames": 9145,
+  "master_fps": 60.0,
+  "master_width": 800,
+  "master_height": 600,
+  "master_evidence": {
+    "path": "gallery/js-idle-shmup/receipt.json",
+    "sha256": "sha256:d2f2f64d3571ed25bd8bf33d5c585ee7e40c7ef4aea415bda363a022abed1ca6"
+  },
+  "master_movie_proof": {
+    "path": "gallery/js-idle-shmup/movie-proof.json",
+    "sha256": "sha256:e5f008ca06874fe082a8392d8519be8df67556c44198f8592fd85499e95cd053"
+  },
+  "transcode_params": {
+    "codec": "libx264",
+    "profile": "high",
+    "level": "4.1",
+    "pix_fmt": "yuv420p",
+    "preset": "slow",
+    "crf": 33,
+    "width": 512,
+    "height": 384,
+    "stride": 2,
+    "phase_offset": 0,
+    "first_master_frame_index": 0,
+    "last_master_frame_index": 9144,
+    "master_frames": 9145,
+    "output_frames": 4573,
+    "master_fps": 60.0,
+    "output_fps": 30,
+    "gop": 120,
+    "audio_streams": 0,
+    "movflags": "+faststart",
+    "scale_flags": "lanczos",
+    "ffmpeg_vf": "select='eq(mod(n,2),0)',scale=512:384:flags=lanczos,settb=1/30,setpts=N,format=yuv420p",
+    "attempts": [
+      {
+        "width": 512,
+        "height": 384,
+        "crf": 33,
+        "size_bytes": 9041873,
+        "nb_frames": 4573
+      }
+    ]
+  }
+}
