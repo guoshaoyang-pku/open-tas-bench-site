@@ -1,0 +1,1024 @@
+{
+  "id": "tania-sokoban-1",
+  "run_file": "submissions/runs/ext_tania_sokoban_level1_bfs_optimal.json",
+  "game_id": "ext_tania_sokoban",
+  "source": "23ee71c46566506d85445130c78dfae2b6347792",
+  "run_sha256": "sha256:be9a5b248cc400b32d90e40a8bccac95c09842450952005e8c2fffc815308366",
+  "determinism_hash": "sha256:f15d07822ce91fe2b26f01eebab3de7753c580f914e275a488a5fd19e764a346",
+  "coverage": "game",
+  "pixel": true,
+  "unit": "步",
+  "adapter": "harness/adapters/ext_tania_sokoban/adapter.js",
+  "adapter_sha256": "sha256:8202813c6075900608ad54357c1149135876c48a5ad35aa536b2849e597ee463",
+  "upstream": "sokoban",
+  "upstream_blobs_sha256": {
+    "constants.js": "sha256:7d67a7332ae494ebd292e35f822e2b791e59e448d764551b9914ae85487b218b",
+    "utils.js": "sha256:b5271ecae6377b71c40eaaf14045c5be92c8beffa5b1d00ad4561b9f3896c951",
+    "Sokoban.js": "sha256:166c56369bbcad0ea56050c329dca30f302e3fcd32b13af8fba33d394d4b5516",
+    "script.js": "sha256:3b798d2a802d75080e97b5ecd7a9a0e0c8f908b670d796631094a4359ce88634"
+  },
+  "actions": [
+    "R",
+    "U",
+    "R",
+    "R",
+    "D",
+    "D",
+    "D",
+    "D",
+    "L",
+    "D",
+    "R",
+    "U",
+    "U",
+    "U",
+    "U",
+    "L",
+    "L",
+    "L",
+    "R",
+    "D",
+    "R",
+    "D",
+    "R",
+    "D",
+    "D",
+    "L",
+    "L",
+    "D",
+    "L",
+    "L",
+    "U",
+    "U",
+    "D",
+    "R"
+  ],
+  "seed": 0,
+  "level": "level-1",
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "renderer": "taniarascia/sokoban script.js keydown -> Sokoban.render -> canvas.toDataURL(image/png). ES module import/export wrappers stripped as in adapter. fillText observed via pass-through.",
+  "observed_hash": "sha256:f15d07822ce91fe2b26f01eebab3de7753c580f914e275a488a5fd19e764a346",
+  "matched_all_states": true,
+  "images": [
+    {
+      "n": 0,
+      "width": 600,
+      "height": 675,
+      "text": "已有一个绿箱，六个目标空着",
+      "path": "gallery/tania-sokoban-1/000.png",
+      "sha256": "sha256:ccc7e4936a19cbf81c70618bf6d0aa9ba02fdc8d3cb5d34d529173ffef13b166"
+    },
+    {
+      "n": 1,
+      "width": 600,
+      "height": 675,
+      "text": "先把上方的箱子推到右侧",
+      "path": "gallery/tania-sokoban-1/001.png",
+      "sha256": "sha256:b6f86f01661f5fce356faef011f2556a3521becd15f8c5cfd7e75fb401dec0a8"
+    },
+    {
+      "n": 9,
+      "width": 600,
+      "height": 675,
+      "text": "从右边绕到底部箱群上方",
+      "path": "gallery/tania-sokoban-1/009.png",
+      "sha256": "sha256:a91ebf6abf955272f2ddfcd8ad95f388c7f2608d6df340f879522268f867d038"
+    },
+    {
+      "n": 11,
+      "width": 600,
+      "height": 675,
+      "text": "连续两推，底边和右端各就位一箱",
+      "path": "gallery/tania-sokoban-1/011.png",
+      "sha256": "sha256:371e47dbd33545783b18c098d6eae018c3cda9736bf87834c1b7cd81a4979fdf"
+    },
+    {
+      "n": 18,
+      "width": 600,
+      "height": 675,
+      "text": "回到上方，把箱子送到最左端",
+      "path": "gallery/tania-sokoban-1/018.png",
+      "sha256": "sha256:d4bdef26fcc8fe3e6befc3081b0659d4de1e54110ea63cd6f49a9e1195476951"
+    },
+    {
+      "n": 22,
+      "width": 600,
+      "height": 675,
+      "text": "第六个目标填上了，左边仍然进不去",
+      "path": "gallery/tania-sokoban-1/022.png",
+      "sha256": "sha256:192fb00e783cc9d2403d74f357983102c7e0cf76eb609fd1f254d00175f486e2"
+    },
+    {
+      "n": 27,
+      "width": 600,
+      "height": 675,
+      "text": "主动推走绿箱，腾出绕行空间",
+      "path": "gallery/tania-sokoban-1/027.png",
+      "sha256": "sha256:f941ba6ce2f988b16e002b481f25d28058a859aaaf91e2dc1219ced8c6dbc4fd"
+    },
+    {
+      "n": 30,
+      "width": 600,
+      "height": 675,
+      "text": "从底边进入左侧窄道",
+      "path": "gallery/tania-sokoban-1/030.png",
+      "sha256": "sha256:b8f8fde17f6a525a821954f2f711d05d53add86db41b163f103a66857bd7aab0"
+    },
+    {
+      "n": 32,
+      "width": 600,
+      "height": 675,
+      "text": "向上连推两格，填好左边的目标",
+      "path": "gallery/tania-sokoban-1/032.png",
+      "sha256": "sha256:16b0d8ba934a6260a9f7008815001067ea8c8e271ad48c9f48994ba65048bbe9"
+    },
+    {
+      "n": 33,
+      "width": 600,
+      "height": 675,
+      "text": "回到最后一只箱子左侧",
+      "path": "gallery/tania-sokoban-1/033.png",
+      "sha256": "sha256:0180897f0e434e61b57dc29cf34b7b668c69ce2ebcc6dfdb6e58ad3d1d2e7c72"
+    },
+    {
+      "n": 34,
+      "width": 600,
+      "height": 675,
+      "text": "向右推回原位，原版胜利画面出现",
+      "path": "gallery/tania-sokoban-1/034.png",
+      "sha256": "sha256:abc360771f80c03f4a6b6f1e8a39cfc3a3facc4965954f76e6e1f79b6350472a"
+    }
+  ],
+  "payload": {
+    "game_id": "ext_tania_sokoban",
+    "commit_sha": "23ee71c46566506d85445130c78dfae2b6347792",
+    "level_id": "level-1",
+    "win": true,
+    "moves": 34,
+    "pushes": 12,
+    "success_blocks": 7,
+    "void_cells": 0,
+    "player": {
+      "x": 2,
+      "y": 6
+    },
+    "board": [
+      "..#####.",
+      "###...#.",
+      "#*....#.",
+      "###..*#.",
+      "#*##..#.",
+      "#.#.*.##",
+      "#.@*..*#",
+      "#...*..#",
+      "########"
+    ],
+    "actions": [
+      "R",
+      "U",
+      "R",
+      "R",
+      "D",
+      "D",
+      "D",
+      "D",
+      "L",
+      "D",
+      "R",
+      "U",
+      "U",
+      "U",
+      "U",
+      "L",
+      "L",
+      "L",
+      "R",
+      "D",
+      "R",
+      "D",
+      "R",
+      "D",
+      "D",
+      "L",
+      "L",
+      "D",
+      "L",
+      "L",
+      "U",
+      "U",
+      "D",
+      "R"
+    ]
+  },
+  "steps": [
+    {
+      "win": false,
+      "moves": 0,
+      "pushes": 0,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 2,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o@$..#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 1,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 3,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o.@$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 2,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 3,
+        "y": 1
+      },
+      "board": [
+        "..#####.",
+        "###@..#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 3,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 4,
+        "y": 1
+      },
+      "board": [
+        "..#####.",
+        "###.@.#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 4,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 5,
+        "y": 1
+      },
+      "board": [
+        "..#####.",
+        "###..@#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 5,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 5,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$@#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 6,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 5,
+      "player": {
+        "x": 5,
+        "y": 3
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$@#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 7,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 5,
+        "y": 4
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$@#.",
+        "#.#.o.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 8,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 6,
+      "player": {
+        "x": 5,
+        "y": 5
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o@##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 9,
+      "pushes": 1,
+      "success_blocks": 1,
+      "loose_blocks": 6,
+      "void_cells": 5,
+      "player": {
+        "x": 4,
+        "y": 5
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.@.##",
+        "#$.*$$o#",
+        "#...o..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 10,
+      "pushes": 2,
+      "success_blocks": 2,
+      "loose_blocks": 5,
+      "void_cells": 5,
+      "player": {
+        "x": 4,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*@$o#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 11,
+      "pushes": 3,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 4,
+      "player": {
+        "x": 5,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*.@*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 12,
+      "pushes": 3,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 4,
+      "player": {
+        "x": 5,
+        "y": 5
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o@##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 13,
+      "pushes": 3,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 4,
+      "player": {
+        "x": 5,
+        "y": 4
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$o#.",
+        "#o##$@#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 14,
+      "pushes": 3,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 3,
+      "player": {
+        "x": 5,
+        "y": 3
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$.#.",
+        "###.$@#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 15,
+      "pushes": 3,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 4,
+      "player": {
+        "x": 5,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o..$@#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 16,
+      "pushes": 4,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 4,
+      "player": {
+        "x": 4,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o.$@.#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 17,
+      "pushes": 5,
+      "success_blocks": 3,
+      "loose_blocks": 4,
+      "void_cells": 4,
+      "player": {
+        "x": 3,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#o$@..#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 18,
+      "pushes": 6,
+      "success_blocks": 4,
+      "loose_blocks": 3,
+      "void_cells": 3,
+      "player": {
+        "x": 2,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*@...#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 19,
+      "pushes": 6,
+      "success_blocks": 4,
+      "loose_blocks": 3,
+      "void_cells": 3,
+      "player": {
+        "x": 3,
+        "y": 2
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*.@..#.",
+        "###.$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 20,
+      "pushes": 6,
+      "success_blocks": 4,
+      "loose_blocks": 3,
+      "void_cells": 3,
+      "player": {
+        "x": 3,
+        "y": 3
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###@$o#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 21,
+      "pushes": 7,
+      "success_blocks": 5,
+      "loose_blocks": 2,
+      "void_cells": 2,
+      "player": {
+        "x": 4,
+        "y": 3
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###.@*#.",
+        "#o##$.#.",
+        "#.#.o.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 22,
+      "pushes": 8,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 4,
+        "y": 4
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##@.#.",
+        "#.#.*.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 23,
+      "pushes": 8,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 5,
+        "y": 4
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##.@#.",
+        "#.#.*.##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 24,
+      "pushes": 8,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 5,
+        "y": 5
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*@##",
+        "#$.*..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 25,
+      "pushes": 8,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 5,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*.##",
+        "#$.*.@*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 26,
+      "pushes": 8,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 4,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*.##",
+        "#$.*@.*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 27,
+      "pushes": 9,
+      "success_blocks": 5,
+      "loose_blocks": 2,
+      "void_cells": 1,
+      "player": {
+        "x": 3,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*.##",
+        "#$$@..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 28,
+      "pushes": 9,
+      "success_blocks": 5,
+      "loose_blocks": 2,
+      "void_cells": 2,
+      "player": {
+        "x": 3,
+        "y": 7
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*.##",
+        "#$$o..*#",
+        "#..@*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 29,
+      "pushes": 9,
+      "success_blocks": 5,
+      "loose_blocks": 2,
+      "void_cells": 2,
+      "player": {
+        "x": 2,
+        "y": 7
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*.##",
+        "#$$o..*#",
+        "#.@.*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 30,
+      "pushes": 9,
+      "success_blocks": 5,
+      "loose_blocks": 2,
+      "void_cells": 2,
+      "player": {
+        "x": 1,
+        "y": 7
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#.#.*.##",
+        "#$$o..*#",
+        "#@..*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 31,
+      "pushes": 10,
+      "success_blocks": 5,
+      "loose_blocks": 2,
+      "void_cells": 2,
+      "player": {
+        "x": 1,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#o##..#.",
+        "#$#.*.##",
+        "#@$o..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 32,
+      "pushes": 11,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 1,
+        "y": 5
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#*##..#.",
+        "#@#.*.##",
+        "#.$o..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": false,
+      "moves": 33,
+      "pushes": 11,
+      "success_blocks": 6,
+      "loose_blocks": 1,
+      "void_cells": 1,
+      "player": {
+        "x": 1,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#*##..#.",
+        "#.#.*.##",
+        "#@$o..*#",
+        "#...*..#",
+        "########"
+      ]
+    },
+    {
+      "win": true,
+      "moves": 34,
+      "pushes": 12,
+      "success_blocks": 7,
+      "loose_blocks": 0,
+      "void_cells": 0,
+      "player": {
+        "x": 2,
+        "y": 6
+      },
+      "board": [
+        "..#####.",
+        "###...#.",
+        "#*....#.",
+        "###..*#.",
+        "#*##..#.",
+        "#.#.*.##",
+        "#.@*..*#",
+        "#...*..#",
+        "########"
+      ]
+    }
+  ]
+}

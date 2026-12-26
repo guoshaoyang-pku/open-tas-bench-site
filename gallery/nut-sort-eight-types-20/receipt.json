@@ -1,0 +1,2496 @@
+{
+  "id": "nut-sort-eight-types-20",
+  "run_file": "submissions/runs/ext_js_nut_sort_level_20_tas_astar_optimal_par.json",
+  "game_id": "ext_js_nut_sort",
+  "source": "38ca065a",
+  "run_sha256": "sha256:e32eaaa49f7c551a220e216456a5f1b7f87874b722e8300b6dc76e1d43b26c56",
+  "determinism_hash": "sha256:73189a4ac8e6cfca10e930d20d998ccfc4e90dc09038b61609c612ca47f30ce7",
+  "coverage": "game",
+  "pixel": false,
+  "unit": "步",
+  "observed_hash": "sha256:73189a4ac8e6cfca10e930d20d998ccfc4e90dc09038b61609c612ca47f30ce7",
+  "upstream": "ZoliQua/Nut-Sort-Game",
+  "source_full": "38ca065acb76871b845e863bbace7a51dbdec50f",
+  "version_blobs_sha256": {
+    "src/arcade/arcade.css": "sha256:57a2110356a209817864c6d9617a3dbeaca4d9ba40ef46b4efe8fcd46562c75b",
+    "src/arcade/dental.ts": "sha256:27370eaa10215da9a535b964211714907fbba1b5394092dd8b68f09d779b6ecd",
+    "src/arcade/format.ts": "sha256:8c261b0db1290de9d2ba729367a1e557864ed0b58e3adf9014694d4f76d62ab5",
+    "src/arcade/hooks.ts": "sha256:ed61eac886120dab5c434e5e503dbd61b237c6a4502a48fe1a37c24f08cccc5a",
+    "src/arcade/i18n.ts": "sha256:c1e9d6ccccf6188f184e70a04207e1bdcca7ada81fb4607be90425123b9ba7d5",
+    "src/arcade/prefs.ts": "sha256:1b00a38af62e43ad12f04fa4336a49f2f6154a497e5d0961d13b73dd538580b2",
+    "src/arcade/registry.ts": "sha256:cd24edcb4339af5e8f15b144713ea7265e2122d2825d9810effeddd27324c3e0",
+    "src/arcade/scoring.ts": "sha256:e54ddf1c511df1d6e9bfb5fcbd463a93887fa23ba2322c1abad580b7b091042e",
+    "src/arcade/session.ts": "sha256:70303afe5f2987957bf5f1e67d2a8d9d26567b23660a4b74c6d5ef868e750821",
+    "src/arcade/stats.ts": "sha256:835c844678d9f48e44e2ac288076b7a529ff134c2478963339d1598eb6d3ac42",
+    "src/arcade/storage.ts": "sha256:6990bb0389dae94d3bf9884e84caf214ddbe5209e64a7a25371ebbdc11349a10",
+    "src/arcade/theme.ts": "sha256:aa4129b4f76c96e908182683fd6ab75d57e9910b102d165fa73ae2747abe5cf3",
+    "src/arcade/types.ts": "sha256:4d2ceed2114434535c4225ee95d07f07e9ed7a62b98013b8793ed1b4e88eb72a",
+    "src/components/DentalToggle.tsx": "sha256:f2768263a41e1e23fead774e760d1cdb85b5fc1e919fafe20d8c541337d9daa3",
+    "src/components/LookToggle.tsx": "sha256:1d91985008159370871b73e4f39295a5642a655bfaf6153e861f3f8a7362e42b",
+    "src/components/Nut.tsx": "sha256:3c4f13c12a82aaad2e5723748817b089e4ce265e9ea62c2f4c670c85407b8624",
+    "src/components/NutBoard.module.css": "sha256:093b8a3ee9521afa25e4c91865782336bdcff03812f34d190f4b9c0e1b512697",
+    "src/components/NutBoard.tsx": "sha256:113b99ac2cedcd40da56a9c3eb3fdddcc473046d6482b348cdc52c74fdca7ffe",
+    "src/components/boardGeometry.ts": "sha256:2e7a349bc040c0083073f15642412ae74bdbb847ef2c2611a3b484f8b05d6b2b",
+    "src/components/geometry.ts": "sha256:daf795c2581985a4abb0047500e88dcc0f7838f31c22b2c2c07d49a212c9ff4b",
+    "src/i18n.ts": "sha256:bc3386555fb03ddca1c6ea5111ffc9d9e1477dd48f64ecadf1cb4617a73f5715",
+    "src/logic/constants.ts": "sha256:e1269e5c5acd909392725e3a93bf90e778f4424653ed276c60fa42fef5dab321",
+    "src/logic/game.ts": "sha256:9fa326c9f2e852e04e2a4325fa3894e0b2502ad0d0e54764658d0656d57f7c82",
+    "src/logic/keys.ts": "sha256:d59bffde410f76da03407fab3030566b7f0362f0fdc28f02fb72f5bc204c2b79",
+    "src/logic/levels.json": "sha256:7a284ce3b9ef388ccd805a4d16bbef2624b087fb6017bdfd35704658cc0b1a27",
+    "src/logic/levels.ts": "sha256:7306b0eb48585021b0232f1a5e71c23133edc01830df798a9b40dfd623b5b0b0",
+    "src/logic/persist.ts": "sha256:e80522e85c44bd933a5ff1e945a70811b7d06c7feceb9012709ad5a1aad02148",
+    "src/logic/rules.ts": "sha256:35fd10d57d321436e835bc182dd629d010eb0092a78867f11d914c493a8b5eca",
+    "src/logic/scoring.ts": "sha256:be55cbdd4111e8c5e6e6f5160a8b91069cbe4bf677dc3ad41eb9c49be8ecef09",
+    "src/logic/solver.ts": "sha256:496f9977a2c001fb45a0101d9b1828e3b23e78c8372cc0412c0c3bc224382802",
+    "src/logic/types.ts": "sha256:6016a1c973929c825b7be899ec29009a3af93249352de8828f4659dc6256a360"
+  },
+  "adapter": "harness/adapters/ext_js_nut_sort/adapter.mjs",
+  "adapter_sha256": "sha256:92084b4bbe48a233395559c00810da31ca3f0215f9f3d319db853d401b887eff",
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "rect": {
+    "x": 8,
+    "y": 8,
+    "width": 1080,
+    "height": 768.703125,
+    "top": 8,
+    "right": 1088,
+    "bottom": 776.703125,
+    "left": 8
+  },
+  "capture": {
+    "area": {
+      "x": 8,
+      "y": 8,
+      "width": 1080,
+      "height": 769
+    },
+    "deviceScaleFactor": 1,
+    "viewport": [
+      1096,
+      1350
+    ],
+    "selector": "svg"
+  },
+  "external_requests": 0,
+  "level_id": "level_20",
+  "seed": 0,
+  "actions": [
+    "6->8",
+    "1->8",
+    "2->9",
+    "5->9",
+    "5->9",
+    "5->8",
+    "1->6",
+    "1->8",
+    "1->5",
+    "2->1",
+    "2->5",
+    "6->1",
+    "6->1",
+    "0->2",
+    "0->1",
+    "0->2",
+    "7->0",
+    "6->7",
+    "6->5",
+    "4->6",
+    "4->2",
+    "4->0",
+    "3->4",
+    "3->6",
+    "3->6",
+    "3->9",
+    "7->4",
+    "7->4",
+    "7->6",
+    "7->0"
+  ],
+  "actions_sha256": "sha256:a9744ab5d410a5b10cc276289f12f6c0f446f8d4029996ba81354dfe9c109395",
+  "steps": [
+    {
+      "n": 0,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2,
+            7
+          ],
+          [
+            4,
+            5,
+            2,
+            3
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            5,
+            1,
+            2,
+            7
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [],
+          []
+        ],
+        "moves": 0,
+        "phase": "playing",
+        "won": false,
+        "key": "||bgea|daab|efcd|fbch|fhch|fhdd|gabg|gece",
+        "score": 0
+      },
+      "hash": "sha256:4d7d7716ba045de549f28e0e8e1216e858d5396ed8a05759adf1ff5c88492d33",
+      "won": false
+    },
+    {
+      "n": 1,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2,
+            7
+          ],
+          [
+            4,
+            5,
+            2,
+            3
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7
+          ],
+          []
+        ],
+        "moves": 1,
+        "phase": "playing",
+        "won": false,
+        "key": "|bgea|daab|efcd|fbc|fhch|fhdd|gabg|gece|h",
+        "score": 0
+      },
+      "hash": "sha256:7eb5b1e0ec7d38184ee86cd651fbec8e77b1c2e2222090a608fb362d8622c1cc",
+      "won": false
+    },
+    {
+      "n": 2,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2
+          ],
+          [
+            4,
+            5,
+            2,
+            3
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          []
+        ],
+        "moves": 2,
+        "phase": "playing",
+        "won": false,
+        "key": "|bgea|daab|efcd|fbc|fhc|fhdd|gabg|gece|hh",
+        "score": 0
+      },
+      "hash": "sha256:2d377cbb2e94ab3780bfa7f246c8ed476235ae91d993ceca38a2eec034dfe29b",
+      "won": false
+    },
+    {
+      "n": 3,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "moves": 3,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|d|daab|efc|fbc|fhc|fhdd|gabg|gece|hh",
+        "score": 0
+      },
+      "hash": "sha256:9063b2f4525d9284b724ab56f84169a5f25a2be48bddd4ab804304e7d2523d47",
+      "won": false
+    },
+    {
+      "n": 4,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            7,
+            3
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "moves": 4,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|daab|dd|efc|fbc|fhc|fhd|gabg|gece|hh",
+        "score": 0
+      },
+      "hash": "sha256:89d654b20adbb0d0a8a4d541c536b994a2fe6461d6265b42c074ab2e9fbaf84a",
+      "won": false
+    },
+    {
+      "n": 5,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 5,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|daab|ddd|efc|fbc|fh|fhc|gabg|gece|hh",
+        "score": 0
+      },
+      "hash": "sha256:7ebb33f923b098ebf4bd00c35554aafce50e6be3cde058a858195e50e6dc78dd",
+      "won": false
+    },
+    {
+      "n": 6,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7,
+            2
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 6,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|daab|ddd|efc|f|fbc|fhc|gabg|gece|hhh",
+        "score": 0
+      },
+      "hash": "sha256:80b027a96ed286dc7d0014e8430227500a1fc4f94fc99784fb9e601956014ed8",
+      "won": false
+    },
+    {
+      "n": 7,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 7,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|daab|ddd|efc|f|fbcc|fh|gabg|gece|hhh",
+        "score": 0
+      },
+      "hash": "sha256:960403cfc82297917295ff85745145a29ba2c462595692876e6c98b273512fc7",
+      "won": false
+    },
+    {
+      "n": 8,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            5
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 8,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|daab|ddd|efc|f|f|fbcc|gabg|gece|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:1e8da722cf5095f00a3e19e30ecde4bc9069f982a5fb6de2611c4af4d70ce403",
+      "won": false
+    },
+    {
+      "n": 9,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 9,
+        "phase": "playing",
+        "won": false,
+        "key": "|bgea|daab|ddd|efc|fbcc|ff|gabg|gece|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:ec3aae7a68c968421ce5628410ab8d2d11832bcf2987f6de0891aa64b21aad13",
+      "won": false
+    },
+    {
+      "n": 10,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 10,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|c|daab|ddd|ef|fbcc|ff|gabg|gece|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:57587efc169ddc02e14ae1b6333c3d1522eaeeef2b9d756cbe453a4141f4cb2c",
+      "won": false
+    },
+    {
+      "n": 11,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 11,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|c|daab|ddd|e|fbcc|fff|gabg|gece|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:7e55c0792fad09ae280dbcbfa3398e35f8ac62e435ced21d607a48dba6e9dbe9",
+      "won": false
+    },
+    {
+      "n": 12,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 12,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|cc|daab|ddd|e|fbc|fff|gabg|gece|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:c845b33c9b03da7d9d34785be12531972d4d259a7666bb3e98e728a70cd44aac",
+      "won": false
+    },
+    {
+      "n": 13,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 13,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|ccc|daab|ddd|e|fb|fff|gabg|gece|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:bf428663b84e1c7fa795e4241f516bde9ecc417a7ac3116a2a5fc16772cb8a73",
+      "won": false
+    },
+    {
+      "n": 14,
+      "state": {
+        "layout": [
+          [
+            6,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 14,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|ccc|daab|ddd|ee|fb|fff|gabg|gec|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:cc2b40b5358a6c95c7cc8dbdc70dbd2b42f9a25fa56835fa803aacb084cbd1af",
+      "won": false
+    },
+    {
+      "n": 15,
+      "state": {
+        "layout": [
+          [
+            6,
+            4
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 15,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|cccc|daab|ddd|ee|fb|fff|gabg|ge|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:f1b9448e8c3d70e4429f52a2c440a2ad4c65d696d5b27a28480c33b1fc68c183",
+      "won": false
+    },
+    {
+      "n": 16,
+      "state": {
+        "layout": [
+          [
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0,
+            1,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 16,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|cccc|daab|ddd|eee|fb|fff|g|gabg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:9223de261f4872be41d2733fb216b0e6ae24b00fb0ff195d1e151d1d55909ab2",
+      "won": false
+    },
+    {
+      "n": 17,
+      "state": {
+        "layout": [
+          [
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 17,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|cccc|daab|ddd|eee|fb|fff|gab|gg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:c8583663bfb9c8bff855547681115d164a0b89c2f9a1548769029e551f757ed7",
+      "won": false
+    },
+    {
+      "n": 18,
+      "state": {
+        "layout": [
+          [
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 18,
+        "phase": "playing",
+        "won": false,
+        "key": "bgea|cccc|daab|ddd|eee|f|fff|gabb|gg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:ec7db3e14188e6351915429f33d89c3b24fa7b74bbad490c181db55f417d2a19",
+      "won": false
+    },
+    {
+      "n": 19,
+      "state": {
+        "layout": [
+          [
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4,
+            0
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 19,
+        "phase": "playing",
+        "won": false,
+        "key": "|bgea|cccc|daab|ddd|eee|ffff|gabb|gg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:d05f25ad0d9aed4d1d13b4cd920ae9a70c15d08503889508e2942b649758cbe4",
+      "won": false
+    },
+    {
+      "n": 20,
+      "state": {
+        "layout": [
+          [
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6,
+            4
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 20,
+        "phase": "playing",
+        "won": false,
+        "key": "a|bge|cccc|daab|ddd|eee|ffff|gabb|gg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:241801dc51bd60c466e465a73b5863d453ab220119d811fe149e232ff70360f2",
+      "won": false
+    },
+    {
+      "n": 21,
+      "state": {
+        "layout": [
+          [
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 21,
+        "phase": "playing",
+        "won": false,
+        "key": "a|bg|cccc|daab|ddd|eeee|ffff|gabb|gg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:9a1b7389d0e9e499729c2e31bc3a935984ed06bea1e4d88452f161507e615993",
+      "won": false
+    },
+    {
+      "n": 22,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 22,
+        "phase": "playing",
+        "won": false,
+        "key": "a|b|cccc|daab|ddd|eeee|ffff|gabb|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:ab057ab9e78317b8bbcd6965971f117590af3ae175303dbc374565e1bb44c6d9",
+      "won": false
+    },
+    {
+      "n": 23,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 23,
+        "phase": "playing",
+        "won": false,
+        "key": "a|bb|cccc|daa|ddd|eeee|ffff|gabb|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:a2a9600798a70cc8cc251ce3b81e7cdccc2e20807737c6bd21c95833f61d58cd",
+      "won": false
+    },
+    {
+      "n": 24,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 24,
+        "phase": "playing",
+        "won": false,
+        "key": "aa|bb|cccc|da|ddd|eeee|ffff|gabb|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:6cebc1f4901dbedd6447d74211b7a82373c7d2d51ed7fe8a814e2329f4ef0ceb",
+      "won": false
+    },
+    {
+      "n": 25,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 25,
+        "phase": "playing",
+        "won": false,
+        "key": "aaa|bb|cccc|d|ddd|eeee|ffff|gabb|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:834d1b168954efdc6a10b7453da58223f63dfd8f8c9d702f47851477b56056ae",
+      "won": false
+    },
+    {
+      "n": 26,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 26,
+        "phase": "playing",
+        "won": false,
+        "key": "|aaa|bb|cccc|dddd|eeee|ffff|gabb|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:e055c9f2be1354b9624b870ccb44052e6663a9525cc30da06e23eddbdfe49b6f",
+      "won": false
+    },
+    {
+      "n": 27,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            1
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 27,
+        "phase": "playing",
+        "won": false,
+        "key": "|aaa|bbb|cccc|dddd|eeee|ffff|gab|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:c10ab5e8bafd153b34d82740b8600022ebf2fe0f1d12e7775bf8d985d5e3bb34",
+      "won": false
+    },
+    {
+      "n": 28,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 28,
+        "phase": "playing",
+        "won": false,
+        "key": "|aaa|bbbb|cccc|dddd|eeee|ffff|ga|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:624beb48eb227b870a76555ba31880e53c467fa3b331e3813e2818b6ed213487",
+      "won": false
+    },
+    {
+      "n": 29,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 29,
+        "phase": "playing",
+        "won": false,
+        "key": "|aaaa|bbbb|cccc|dddd|eeee|ffff|g|ggg|hhhh",
+        "score": 0
+      },
+      "hash": "sha256:d6c999dcde65e9f0a64389b58c7049e25c776e3a9c85a577a21054fafc10ae64",
+      "won": false
+    },
+    {
+      "n": 30,
+      "state": {
+        "layout": [
+          [
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [],
+          [
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "moves": 30,
+        "phase": "finished",
+        "won": true,
+        "key": "||aaaa|bbbb|cccc|dddd|eeee|ffff|gggg|hhhh",
+        "score": 800
+      },
+      "hash": "sha256:a315f9c1a38fe35d5a88578b40c59445b988eca7cc3976b1b0c205efed7adb59",
+      "won": true
+    }
+  ],
+  "payload": [
+    {
+      "step": 0,
+      "key": "||bgea|daab|efcd|fbch|fhch|fhdd|gabg|gece",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 1,
+      "key": "|bgea|daab|efcd|fbc|fhch|fhdd|gabg|gece|h",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 2,
+      "key": "|bgea|daab|efcd|fbc|fhc|fhdd|gabg|gece|hh",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 3,
+      "key": "bgea|d|daab|efc|fbc|fhc|fhdd|gabg|gece|hh",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 4,
+      "key": "bgea|daab|dd|efc|fbc|fhc|fhd|gabg|gece|hh",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 5,
+      "key": "bgea|daab|ddd|efc|fbc|fh|fhc|gabg|gece|hh",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 6,
+      "key": "bgea|daab|ddd|efc|f|fbc|fhc|gabg|gece|hhh",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 7,
+      "key": "bgea|daab|ddd|efc|f|fbcc|fh|gabg|gece|hhh",
+      "completed": 0,
+      "solved": false
+    },
+    {
+      "step": 8,
+      "key": "bgea|daab|ddd|efc|f|f|fbcc|gabg|gece|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 9,
+      "key": "|bgea|daab|ddd|efc|fbcc|ff|gabg|gece|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 10,
+      "key": "bgea|c|daab|ddd|ef|fbcc|ff|gabg|gece|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 11,
+      "key": "bgea|c|daab|ddd|e|fbcc|fff|gabg|gece|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 12,
+      "key": "bgea|cc|daab|ddd|e|fbc|fff|gabg|gece|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 13,
+      "key": "bgea|ccc|daab|ddd|e|fb|fff|gabg|gece|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 14,
+      "key": "bgea|ccc|daab|ddd|ee|fb|fff|gabg|gec|hhhh",
+      "completed": 1,
+      "solved": false
+    },
+    {
+      "step": 15,
+      "key": "bgea|cccc|daab|ddd|ee|fb|fff|gabg|ge|hhhh",
+      "completed": 2,
+      "solved": false
+    },
+    {
+      "step": 16,
+      "key": "bgea|cccc|daab|ddd|eee|fb|fff|g|gabg|hhhh",
+      "completed": 2,
+      "solved": false
+    },
+    {
+      "step": 17,
+      "key": "bgea|cccc|daab|ddd|eee|fb|fff|gab|gg|hhhh",
+      "completed": 2,
+      "solved": false
+    },
+    {
+      "step": 18,
+      "key": "bgea|cccc|daab|ddd|eee|f|fff|gabb|gg|hhhh",
+      "completed": 2,
+      "solved": false
+    },
+    {
+      "step": 19,
+      "key": "|bgea|cccc|daab|ddd|eee|ffff|gabb|gg|hhhh",
+      "completed": 3,
+      "solved": false
+    },
+    {
+      "step": 20,
+      "key": "a|bge|cccc|daab|ddd|eee|ffff|gabb|gg|hhhh",
+      "completed": 3,
+      "solved": false
+    },
+    {
+      "step": 21,
+      "key": "a|bg|cccc|daab|ddd|eeee|ffff|gabb|gg|hhhh",
+      "completed": 4,
+      "solved": false
+    },
+    {
+      "step": 22,
+      "key": "a|b|cccc|daab|ddd|eeee|ffff|gabb|ggg|hhhh",
+      "completed": 4,
+      "solved": false
+    },
+    {
+      "step": 23,
+      "key": "a|bb|cccc|daa|ddd|eeee|ffff|gabb|ggg|hhhh",
+      "completed": 4,
+      "solved": false
+    },
+    {
+      "step": 24,
+      "key": "aa|bb|cccc|da|ddd|eeee|ffff|gabb|ggg|hhhh",
+      "completed": 4,
+      "solved": false
+    },
+    {
+      "step": 25,
+      "key": "aaa|bb|cccc|d|ddd|eeee|ffff|gabb|ggg|hhhh",
+      "completed": 4,
+      "solved": false
+    },
+    {
+      "step": 26,
+      "key": "|aaa|bb|cccc|dddd|eeee|ffff|gabb|ggg|hhhh",
+      "completed": 5,
+      "solved": false
+    },
+    {
+      "step": 27,
+      "key": "|aaa|bbb|cccc|dddd|eeee|ffff|gab|ggg|hhhh",
+      "completed": 5,
+      "solved": false
+    },
+    {
+      "step": 28,
+      "key": "|aaa|bbbb|cccc|dddd|eeee|ffff|ga|ggg|hhhh",
+      "completed": 6,
+      "solved": false
+    },
+    {
+      "step": 29,
+      "key": "|aaaa|bbbb|cccc|dddd|eeee|ffff|g|ggg|hhhh",
+      "completed": 7,
+      "solved": false
+    },
+    {
+      "step": 30,
+      "key": "||aaaa|bbbb|cccc|dddd|eeee|ffff|gggg|hhhh",
+      "completed": 8,
+      "solved": true
+    }
+  ],
+  "images": [
+    {
+      "n": 0,
+      "text": "八根螺杆已满，另有两根空杆。",
+      "path": "gallery/nut-sort-eight-types-20/000.png",
+      "sha256": "sha256:4626dd30e107434e5c0cb5bb81490c78d08590cee0bf05689030a9454ace9149",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:4d7d7716ba045de549f28e0e8e1216e858d5396ed8a05759adf1ff5c88492d33"
+    },
+    {
+      "n": 5,
+      "text": "两根空杆分别接下天蓝和紫红螺母。",
+      "path": "gallery/nut-sort-eight-types-20/005.png",
+      "sha256": "sha256:804d0b58414827cb85146cb63ea7ca3e5493098bacd6e32bc9f609d4414fb34e",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:7ebb33f923b098ebf4bd00c35554aafce50e6be3cde058a858195e50e6dc78dd"
+    },
+    {
+      "n": 8,
+      "text": "第一组四枚天蓝螺母归齐。",
+      "path": "gallery/nut-sort-eight-types-20/008.png",
+      "sha256": "sha256:03e173c27714e3ed57e408f62ded1690489d0ceb2351349ff5eeaf294406f93e",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:1e8da722cf5095f00a3e19e30ecde4bc9069f982a5fb6de2611c4af4d70ce403"
+    },
+    {
+      "n": 9,
+      "text": "第二根螺杆已经腾空。",
+      "path": "gallery/nut-sort-eight-types-20/009.png",
+      "sha256": "sha256:9069ae69cdbabc0c6ef13e1817e9257545c196a2cabbeaa1506735a525473df5",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:ec3aae7a68c968421ce5628410ab8d2d11832bcf2987f6de0891aa64b21aad13"
+    },
+    {
+      "n": 13,
+      "text": "用刚腾空的螺杆集中三个青绿色螺母。",
+      "path": "gallery/nut-sort-eight-types-20/013.png",
+      "sha256": "sha256:b0bdd51901da93d26384baa461b79671618e25acb8cdfb0a7d9803ffa4cfaa78",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:bf428663b84e1c7fa795e4241f516bde9ecc417a7ac3116a2a5fc16772cb8a73"
+    },
+    {
+      "n": 15,
+      "text": "第四个青绿色螺母入列。",
+      "path": "gallery/nut-sort-eight-types-20/015.png",
+      "sha256": "sha256:d7a6e2a804cbc1936803117178bf36be37bd6c2745e09e670197f6717d1b5b2d",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:f1b9448e8c3d70e4429f52a2c440a2ad4c65d696d5b27a28480c33b1fc68c183"
+    },
+    {
+      "n": 19,
+      "text": "黄色凑满一组，也空出了第七根螺杆。",
+      "path": "gallery/nut-sort-eight-types-20/019.png",
+      "sha256": "sha256:68446d6ae0ebbed1a27582fc9f8db02a9f07a7a8a1028f8b69fdd7cb97e1950c",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:d05f25ad0d9aed4d1d13b4cd920ae9a70c15d08503889508e2942b649758cbe4"
+    },
+    {
+      "n": 21,
+      "text": "四个白色螺母叠在一起。",
+      "path": "gallery/nut-sort-eight-types-20/021.png",
+      "sha256": "sha256:83398be623fc9a0ad12d50747a43f1d3f293eaa61a33059ba263b9de87e93161",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:9a1b7389d0e9e499729c2e31bc3a935984ed06bea1e4d88452f161507e615993"
+    },
+    {
+      "n": 26,
+      "text": "紫红色凑齐，第四根螺杆空了出来。",
+      "path": "gallery/nut-sort-eight-types-20/026.png",
+      "sha256": "sha256:baad5426e5223874f9fb11d41c9ce5e0424d744aab67a20a98a2a74fbe38a63a",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:e055c9f2be1354b9624b870ccb44052e6663a9525cc30da06e23eddbdfe49b6f"
+    },
+    {
+      "n": 28,
+      "text": "连续移走两个蓝色螺母，剩下两枚待归位。",
+      "path": "gallery/nut-sort-eight-types-20/028.png",
+      "sha256": "sha256:efee551da981ca543b45e514a83ecf9e8da8e3447dcf5e0448ada4336ff8eb20",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:624beb48eb227b870a76555ba31880e53c467fa3b331e3813e2818b6ed213487"
+    },
+    {
+      "n": 29,
+      "text": "橙色一组完成，只差最后一枚。",
+      "path": "gallery/nut-sort-eight-types-20/029.png",
+      "sha256": "sha256:1b7b059e9a167b827bfcd42f6595fe1a6152574e8a9ba59196f1a03400842a9e",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:d6c999dcde65e9f0a64389b58c7049e25c776e3a9c85a577a21054fafc10ae64"
+    },
+    {
+      "n": 30,
+      "text": "最后一枚朱红色归位，八组全部完成。",
+      "path": "gallery/nut-sort-eight-types-20/030.png",
+      "sha256": "sha256:cfcddc6c126868abf066f7bf2d5cb99e2f8111f291a3ee22ae18023c17f90743",
+      "width": 1080,
+      "height": 769,
+      "state_hash": "sha256:a315f9c1a38fe35d5a88578b40c59445b988eca7cc3976b1b0c205efed7adb59"
+    }
+  ],
+  "matched_all_states": true,
+  "won": true,
+  "renderer": "src/components/NutBoard.tsx in React, glass theme, original select clicks and advanceGame, reduced motion, SVG board only",
+  "compilation": {
+    "esbuild": "sha256:e2dc9a52440a2a34f09434a2f4843cb1e30f84e40dcf238976ec61ef8cd7f36a",
+    "bundle": "sha256:2c09efa1a1085e4fdc67f1aaa5b42cab9500beac9cf2d7f2866f8b0e2f9d52e0",
+    "css": "sha256:5a7eaefcdd5e42eb80be61386ffa71b6ab4b93daeb5b753b849fb14801b3a57c",
+    "dependencies": {
+      "scheduler/cjs/scheduler.production.js": "sha256:679adff761d31e9426604f80c0e99be44a3e6f4c6834b0218ecf0312a67c171f",
+      "scheduler/index.js": "sha256:145965504d60007bc25486ab930b0367867dcd5d579ccd343c148d69349a7cfb",
+      "react/cjs/react.production.js": "sha256:6b28feb9dbe9781ab1e1b64dea7b29a7c70f03d2dc10eaa966363053d8a9b4e5",
+      "react/index.js": "sha256:60caffdecbdc5db3bc4ec4e83df9488345ccb271d07533b9210bf5750918d97e",
+      "react-dom/cjs/react-dom.production.js": "sha256:fd016e2c887f97b82f466ca435ae259d08cf7d4e7fef37e087963336d4770c01",
+      "react-dom/index.js": "sha256:ba1a3e33489f868371561777607e3ee5091df0f7ea3f1a10f789d6b86e4c1505",
+      "react-dom/cjs/react-dom-client.production.js": "sha256:8a8147c1cebdb19d82fd11bdb76391be9b20d00edf67cc8e8b30f44e850ce693",
+      "react-dom/client.js": "sha256:00e348ab3d6bc2eef908345d0bc4e008c95bcfecec060dfda5c4967953761396",
+      "react/cjs/react-jsx-runtime.production.js": "sha256:1e46f15002696985e80c61d47aaa30dabb03c954270a690f5f7dfbbacfa9002b",
+      "react/jsx-runtime.js": "sha256:b392951a77d0a2e6a6bd017e49d768481ae5b63c4109c6c31f622cf7b2433edc"
+    },
+    "bridge": {
+      "path": "src/arcade/index.ts",
+      "body": "export {useDental,useMessages} from './hooks';"
+    },
+    "sources": [
+      "src/arcade/dental.ts",
+      "src/arcade/hooks.ts",
+      "src/arcade/i18n.ts",
+      "src/arcade/registry.ts",
+      "src/arcade/session.ts",
+      "src/arcade/stats.ts",
+      "src/arcade/storage.ts",
+      "src/arcade/theme.ts",
+      "src/components/Nut.tsx",
+      "src/components/NutBoard.module.css",
+      "src/components/NutBoard.tsx",
+      "src/components/boardGeometry.ts",
+      "src/components/geometry.ts",
+      "src/i18n.ts",
+      "src/logic/constants.ts",
+      "src/logic/game.ts",
+      "src/logic/levels.json",
+      "src/logic/levels.ts",
+      "src/logic/rules.ts",
+      "src/logic/scoring.ts",
+      "src/logic/solver.ts"
+    ]
+  },
+  "final_state_hash": "sha256:a315f9c1a38fe35d5a88578b40c59445b988eca7cc3976b1b0c205efed7adb59"
+}

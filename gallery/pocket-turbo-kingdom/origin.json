@@ -1,0 +1,61 @@
+{
+  "game_id": "ext_js_pocket_turbo_kingdom",
+  "run_file": "submissions/runs/ext_js_pocket_turbo_kingdom_valley_time_lumi_3lap_tas_v4_seed42.json",
+  "run_sha256": "sha256:b03d3fc4bce8aaede4ead61b4a2e4a363d8fe90e3bc771a4ac8f705e6b8c9a3a",
+  "source": "f1dadd1434cf",
+  "actions_sha256": "sha256:c24bb4e0d915cf4bd7956b8beaafb8e30720df6e6c8ce29e7b4c3eab4dbd59f4",
+  "rng_seed": 42,
+  "level_id": "valley_time_lumi_3lap",
+  "agent_id": "tas_v4",
+  "final_score": 50.066667,
+  "metric_label": "seconds",
+  "frames_or_moves": 3004,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:dc68bca71969329d27ee10f4c7545450e142ece106b06fbb74de3e66f4cc7b28",
+  "receipt_sha256": "sha256:f43938642efcbd9f3dd19c0852ee0fab9de36ba736a6b07671709147cb652d80",
+  "version": "f1dadd1434cff7324f14914147f6b27162a4ca1a",
+  "capture": "Upstream Game, KartPhysics, ChaseCamera and HUD at 60 Hz. Three r174, Rapier 0.17.3, WebGL low. Driver checks 18 fields per step.",
+  "limitations": "原版追车镜头与仪表，低画质。按榜单流程先稳定 80 步，再倒计时 217 步。仪表向下取整至毫秒，末张在终点前。",
+  "frame_indexing": "60 Hz, after 80 settle + 217 countdown ticks then n recorded actions",
+  "frames": [
+    {
+      "n": 2481,
+      "text": "空中特技后的推进",
+      "path": "gallery/pocket-turbo-kingdom/002481.png",
+      "sha256": "sha256:15387471db0460ad86c4eb8f3f02ec581e069c43cdb4a92841b4a4af092505b4"
+    },
+    {
+      "n": 2577,
+      "text": "释放涡轮，向右漂移进入捷径",
+      "path": "gallery/pocket-turbo-kingdom/002577.png",
+      "sha256": "sha256:dca71210e390b3e2361450063b7c89405e47298a9e094256d5a40d7af76cfcad"
+    },
+    {
+      "n": 2711,
+      "text": "驶出捷径后向左修正",
+      "path": "gallery/pocket-turbo-kingdom/002711.png",
+      "sha256": "sha256:522aaa39de14089b95c35f462b2b0e4c9b9a7e8e170be3f38db4438fb06a1fce"
+    },
+    {
+      "n": 2988,
+      "text": "终点前再次释放涡轮",
+      "path": "gallery/pocket-turbo-kingdom/002988.png",
+      "sha256": "sha256:40cf3e2e5e90fa5f3c821ef179cef31f3703f1b8daf33cf3411dc57fdb671d85"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_pocket_turbo_kingdom_valley_time_lumi_3lap_tas_v4_seed42.json",
+    "run_sha256": "sha256:b03d3fc4bce8aaede4ead61b4a2e4a363d8fe90e3bc771a4ac8f705e6b8c9a3a",
+    "sources": [
+      "harness/adapters/ext_js_pocket_turbo_kingdom/dist/adapter.mjs"
+    ],
+    "observed_hash": "sha256:dc68bca71969329d27ee10f4c7545450e142ece106b06fbb74de3e66f4cc7b28",
+    "steps": 3004,
+    "score": 50.066667,
+    "finished": true,
+    "actions_sha256": "sha256:c24bb4e0d915cf4bd7956b8beaafb8e30720df6e6c8ce29e7b4c3eab4dbd59f4",
+    "stable": true,
+    "exact": true
+  },
+  "scope": "A replay hash measures the benchmark simulation, not rendered pixels."
+}

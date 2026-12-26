@@ -1,0 +1,503 @@
+{
+  "seed": 42,
+  "tick_rate_hz": 60,
+  "agent_id": "tas_speed_coins",
+  "level_id": "platformer_flag_coins_fast",
+  "final_score": 7174,
+  "steps": 626,
+  "actions_sha256": "sha256:233c145f212ef5521b6101649ce5ed81b06e924a0cac66e6c809c18902aefb96",
+  "limitations": "按 60 Hz 回放原版平台关卡，画面取自每次输入推进后的画布。终点以旗杆碰撞和原版通关提示为准。",
+  "rounds": 2,
+  "dimensions": [
+    960,
+    540
+  ],
+  "upstream": {
+    "repo": "sbiermanlytle/iioengine",
+    "commit": "f63fac4d64641961207bfde17f6c93c9a3755c8c",
+    "license": "MIT License\n\nCopyright (c) 2013-2026 Sebastian Bierman-Lytle\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "git_tree_receipt": "sha256:b55b31748ad2fa9d997364c8f1f6132c863af22a6933c11b1ebc3f51645f6e5d",
+    "files": {
+      "demos/platformer/demo.ts": {
+        "git_blob": "7ba63b9c3c41fc56fabba48a603ea8ffb36dd350",
+        "sha256": "sha256:13c4aa2722581154b6948ca3f70969a2ec45c8ba75f08e3f2f9fc0fb39948abb"
+      },
+      "demos/platformer/index.html": {
+        "git_blob": "3446f1d47387cc1a3be425f7d957137065102108",
+        "sha256": "sha256:db5c8524faa2754a16faf6ca599f231a178a2da787b817e70900b8141c4ae73b"
+      },
+      "demos/platformer/main.ts": {
+        "git_blob": "f6afc796d3e4be51d6603059dc6b9bcf55132fda",
+        "sha256": "sha256:90e0557fec19c2111a6e3ab4e67ff72d0bc4628d18463c4be7d16bfcb7bfac35"
+      },
+      "LICENSE": {
+        "git_blob": "0e2e54d5fcc77c6b461ce68e1396b461ef7d960d",
+        "sha256": "sha256:c5babb007b61db5f7253292f8444ad04f670b2d8a6fe1b54d8c071a2bb1b6a8d"
+      }
+    },
+    "engine_bundle": {
+      "collider-DEaPQz2L.js": "sha256:da50bd6bbeb21de0089d7526e1fc04feb82cea06ef162cd034732e73dc5f0368",
+      "iio.js": "sha256:a6e916ea209f9654fa9796a31eaa649047e2aef0d5ded6dcbd7bb1225ec40bfa"
+    }
+  },
+  "trajectory_sha256": "sha256:3b76d41e6972f8a03ed93ac9e4ee13d00308ee04ad1c24b9e479d9eed850f799",
+  "scene_trace_sha256": "sha256:c4891266ac1fbf96771cd8973dec025da725be019fddef8345b84617de3770cb",
+  "client": {
+    "info": {
+      "log": [
+        "Coins 0 of 15.",
+        "Coins 1 of 15.",
+        "Coins 2 of 15.",
+        "Coins 3 of 15.",
+        "Coins 4 of 15.",
+        "Coins 5 of 15.",
+        "Coins 6 of 15.",
+        "You made it with 6 of 15 coins! Press R to play again."
+      ],
+      "width": 960,
+      "height": 540,
+      "ticks": 626
+    },
+    "browser": "161.0.8219.4",
+    "nonlocal_requests": [],
+    "errors": [],
+    "audio_calls": 0
+  },
+  "adapter_check": {
+    "solved": true,
+    "end_reason": "goal_reached",
+    "score": 7174,
+    "coins": 6,
+    "total_coins": 15,
+    "deaths": 0,
+    "ticks": 626,
+    "final_x": 73.7167,
+    "final_y": 6.45,
+    "max_x": 73.7167,
+    "rng_used": false,
+    "actions_sha256": "sha256:233c145f212ef5521b6101649ce5ed81b06e924a0cac66e6c809c18902aefb96",
+    "determinism_hash": "sha256:027156cd54c1a89f80809389caf350f8c594a15022cccf4859cb1b649540a580"
+  },
+  "mode": "Original demo.ts start with benchmark iioengine core. Input.press/release, Game.step(1/60) and Game.render(1). Exact tick, time, position, velocity, grounded, coin and finish equality with createPlatformerSim.",
+  "hash_basis": "replayPlatformer result fields and SHA256 of action JSON",
+  "coin_ticks": [
+    311,
+    371,
+    388,
+    405,
+    476,
+    491
+  ],
+  "game_id": "ext_js_iioengine_platformer",
+  "run_file": "submissions/runs/ext_js_iioengine_platformer_tas_speed_coins_seed42.json",
+  "run_sha256": "sha256:3a3ae2855dd309b107ee6eaa7427159815eb8d25197c80c64e5ec26a946b3deb",
+  "source": "f63fac4d64641961207bfde17f6c93c9a3755c8c",
+  "determinism_hash": "sha256:027156cd54c1a89f80809389caf350f8c594a15022cccf4859cb1b649540a580",
+  "observed_hash": "sha256:027156cd54c1a89f80809389caf350f8c594a15022cccf4859cb1b649540a580",
+  "adapter_sha256": {
+    "ext_js_iioengine/adapter.mjs": "sha256:3c2a05ca71b27f5529e1c56b82b67327b1db44ddca10b8f047718eadfbc51905"
+  },
+  "frames": [
+    {
+      "n": 1,
+      "text": "从左侧出发，沿地面向右跑",
+      "path": "gallery/iioengine-platformer/000001.png",
+      "sha256": "sha256:f73b2b359f76f71a469c4ba94f43e84c505bbac86d131841d492fdad5a888405",
+      "rgb24_sha256": "sha256:7fe3db2d5209a375f72814664ac88d2c61d51e883f8769ddb138772c4d4a5e2d",
+      "record": {
+        "a": 2,
+        "x": 1.6166666666666667,
+        "y": 2.491111111111111,
+        "vx": 7,
+        "vy": -0.5333333333333333,
+        "grounded": false,
+        "coins": 0,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 1,
+        "maxX": 1.6166666666666667,
+        "time": 0.016666666666666666,
+        "display": {
+          "x": 1.6166666666666667,
+          "y": 2.491111111111111,
+          "vx": 7,
+          "vy": -0.5333333333333333,
+          "grounded": false,
+          "coins": 0,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 1,
+          "maxX": 1.6166666666666667,
+          "time": 0.016666666666666666,
+          "cam": [
+            12,
+            6.75
+          ],
+          "status": "Coins 0 of 15."
+        }
+      }
+    },
+    {
+      "n": 110,
+      "text": "从第一道坑上方穿过，头顶紧贴平台底部",
+      "path": "gallery/iioengine-platformer/000110.png",
+      "sha256": "sha256:dd063cf8526cace09e667307baaa3a934eeef3effd782ea47eb67dd81329e4a3",
+      "rgb24_sha256": "sha256:bc26a059134cfca9aab246ae6455b62be5cbabd5d50b63d3885e8d8a6158a3ac",
+      "record": {
+        "a": 6,
+        "x": 14.33333333333335,
+        "y": 5.55,
+        "vx": 7,
+        "vy": 0,
+        "grounded": false,
+        "coins": 0,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 110,
+        "maxX": 14.33333333333335,
+        "time": 1.8333333333333317,
+        "display": {
+          "x": 14.33333333333335,
+          "y": 5.55,
+          "vx": 7,
+          "vy": 0,
+          "grounded": false,
+          "coins": 0,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 110,
+          "maxX": 14.33333333333335,
+          "time": 1.8333333333333317,
+          "cam": [
+            12.321428545925295,
+            6.75
+          ],
+          "status": "Coins 0 of 15."
+        }
+      }
+    },
+    {
+      "n": 244,
+      "text": "跳过第二道缺口，略过高处的三枚金币",
+      "path": "gallery/iioengine-platformer/000244.png",
+      "sha256": "sha256:f10be1a0df30e12535e210354e04f079928f2d0bf495da56159aff11900ed151",
+      "rgb24_sha256": "sha256:66ba13aae4d920ca444d0a6c75e834b0a99ee19f0a99c3f0cf28e146cc078515",
+      "record": {
+        "a": 2,
+        "x": 29.966666666666747,
+        "y": 5.6446731310451685,
+        "vx": 7,
+        "vy": -0.1438669489292218,
+        "grounded": false,
+        "coins": 0,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 244,
+        "maxX": 29.966666666666747,
+        "time": 4.0666666666666575,
+        "display": {
+          "x": 29.966666666666747,
+          "y": 5.6446731310451685,
+          "vx": 7,
+          "vy": -0.1438669489292218,
+          "grounded": false,
+          "coins": 0,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 244,
+          "maxX": 29.966666666666747,
+          "time": 4.0666666666666575,
+          "cam": [
+            27.61111112360789,
+            6.75
+          ],
+          "status": "Coins 0 of 15."
+        }
+      }
+    },
+    {
+      "n": 311,
+      "text": "擦着短台边缘，拿到第一枚金币",
+      "path": "gallery/iioengine-platformer/000311.png",
+      "sha256": "sha256:290e6dac7611f7ca457c78e0c552d2cfd41f605397794b8203d151a24a54f1a4",
+      "rgb24_sha256": "sha256:a7f7b316ef6cba63000ddda694b97f200a92e171bb51889fe30b9ce46b5a28a5",
+      "record": {
+        "a": 2,
+        "x": 36.96666666666668,
+        "y": 4.474379760076828,
+        "vx": 7,
+        "vy": -8.677200282262554,
+        "grounded": false,
+        "coins": 1,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 311,
+        "maxX": 36.96666666666668,
+        "time": 5.18333333333332,
+        "display": {
+          "x": 36.96666666666668,
+          "y": 4.474379760076828,
+          "vx": 7,
+          "vy": -8.677200282262554,
+          "grounded": false,
+          "coins": 1,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 311,
+          "maxX": 36.96666666666668,
+          "time": 5.18333333333332,
+          "cam": [
+            34.615577256820764,
+            6.75
+          ],
+          "status": "Coins 1 of 15."
+        }
+      }
+    },
+    {
+      "n": 345,
+      "text": "从坑口跃向排着三枚金币的长台",
+      "path": "gallery/iioengine-platformer/000345.png",
+      "sha256": "sha256:664f64c1d644dfe0a560f41f54f6ce0d1daa16e6ebc2db2b82110307b715ed30",
+      "rgb24_sha256": "sha256:7d067f396b954e78c8682c3509c53973ccb6ed2da0167b079cda13af28752f93",
+      "record": {
+        "a": 2,
+        "x": 40.933333333333366,
+        "y": 7.6446731310451685,
+        "vx": 7,
+        "vy": -0.1438669489292218,
+        "grounded": false,
+        "coins": 1,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 345,
+        "maxX": 40.933333333333366,
+        "time": 5.749999999999985,
+        "display": {
+          "x": 40.933333333333366,
+          "y": 7.6446731310451685,
+          "vx": 7,
+          "vy": -0.1438669489292218,
+          "grounded": false,
+          "coins": 1,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 345,
+          "maxX": 40.933333333333366,
+          "time": 5.749999999999985,
+          "cam": [
+            38.57783563315656,
+            6.75
+          ],
+          "status": "Coins 1 of 15."
+        }
+      }
+    },
+    {
+      "n": 388,
+      "text": "沿台面拿到第 3 枚金币，前方还有一枚",
+      "path": "gallery/iioengine-platformer/000388.png",
+      "sha256": "sha256:b0aeaab7c8a10f838ba44b82f102784fbd2d3acbf81e7fd6ea9beb9282bd0625",
+      "rgb24_sha256": "sha256:ad67b3b361ff40c5d52e8aa2877f04161a8c28a1d09f8110ef2aeeea191be6c9",
+      "record": {
+        "a": 2,
+        "x": 45.95000000000005,
+        "y": 7.45,
+        "vx": 7,
+        "vy": 0,
+        "grounded": true,
+        "coins": 3,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 388,
+        "maxX": 45.95000000000005,
+        "time": 6.466666666666649,
+        "display": {
+          "x": 45.95000000000005,
+          "y": 7.45,
+          "vx": 7,
+          "vy": 0,
+          "grounded": true,
+          "coins": 3,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 388,
+          "maxX": 45.95000000000005,
+          "time": 6.466666666666649,
+          "cam": [
+            43.59444468163573,
+            6.75
+          ],
+          "status": "Coins 3 of 15."
+        }
+      }
+    },
+    {
+      "n": 448,
+      "text": "带着 4 枚金币高跳，准备落到右侧短台",
+      "path": "gallery/iioengine-platformer/000448.png",
+      "sha256": "sha256:fbc43f98ab4732c47606dbb80d923bd538266c67bb7807cb4995c6cd0d294af6",
+      "rgb24_sha256": "sha256:fc2af2c6b7ac3d21c0e3b23ce777db2638e149485f56d2993d3ea79c586c1420",
+      "record": {
+        "a": 2,
+        "x": 52.95000000000008,
+        "y": 10.644673131045169,
+        "vx": 7,
+        "vy": -0.1438669489292218,
+        "grounded": false,
+        "coins": 4,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 448,
+        "maxX": 52.95000000000008,
+        "time": 7.4666666666666455,
+        "display": {
+          "x": 52.95000000000008,
+          "y": 10.644673131045169,
+          "vx": 7,
+          "vy": -0.1438669489292218,
+          "grounded": false,
+          "coins": 4,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 448,
+          "maxX": 52.95000000000008,
+          "time": 7.4666666666666455,
+          "cam": [
+            50.594444444555194,
+            6.75
+          ],
+          "status": "Coins 4 of 15."
+        }
+      }
+    },
+    {
+      "n": 491,
+      "text": "短台上连拿两枚，计数升到 6",
+      "path": "gallery/iioengine-platformer/000491.png",
+      "sha256": "sha256:6cc738478e2dc9ba8770fd96d0d4abe33375fc19930ccb8f4a8461eb7ecdd2db",
+      "rgb24_sha256": "sha256:079343b048980bda95328e45d44c3f09a765e837378dd7edee59b8f20e47d97f",
+      "record": {
+        "a": 2,
+        "x": 57.96666666666677,
+        "y": 6.45,
+        "vx": 7,
+        "vy": 0,
+        "grounded": true,
+        "coins": 6,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 491,
+        "maxX": 57.96666666666677,
+        "time": 8.18333333333332,
+        "display": {
+          "x": 57.96666666666677,
+          "y": 6.45,
+          "vx": 7,
+          "vy": 0,
+          "grounded": true,
+          "coins": 6,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 491,
+          "maxX": 57.96666666666677,
+          "time": 8.18333333333332,
+          "cam": [
+            55.61111111111166,
+            6.75
+          ],
+          "status": "Coins 6 of 15."
+        }
+      }
+    },
+    {
+      "n": 594,
+      "text": "越过最后一级台阶，红旗就在前方",
+      "path": "gallery/iioengine-platformer/000594.png",
+      "sha256": "sha256:3b77778037a76bb6177cfbe37211fb915f2843085de8fcbcd46ed00f72becab1",
+      "rgb24_sha256": "sha256:099bb7ab93eff19e04012ffd0bd7d7730ad17939145ff7d5dce0c72109061e46",
+      "record": {
+        "a": 2,
+        "x": 69.98333333333312,
+        "y": 7.57595980241621,
+        "vx": 7,
+        "vy": -0.4105336155958884,
+        "grounded": false,
+        "coins": 6,
+        "totalCoins": 15,
+        "finished": false,
+        "falls": 0,
+        "ticks": 594,
+        "maxX": 69.98333333333312,
+        "time": 9.900000000000071,
+        "display": {
+          "x": 69.98333333333312,
+          "y": 7.57595980241621,
+          "vx": 7,
+          "vy": -0.4105336155958884,
+          "grounded": false,
+          "coins": 6,
+          "totalCoins": 15,
+          "finished": false,
+          "ticks": 594,
+          "maxX": 69.98333333333312,
+          "time": 9.900000000000071,
+          "cam": [
+            67.6277777777776,
+            6.75
+          ],
+          "status": "Coins 6 of 15."
+        }
+      }
+    },
+    {
+      "n": 626,
+      "text": "碰到旗杆判定区，原版提示确认拿到 6 枚金币并通关",
+      "path": "gallery/iioengine-platformer/000626.png",
+      "sha256": "sha256:1275cdcb397f2e776f001b721cacafac92a6f015c37770804c01edd6048daa31",
+      "rgb24_sha256": "sha256:0cbab402be9c55a533d7de3a61741ed1022553c83db2105929222cd035eb0a11",
+      "record": {
+        "a": 2,
+        "x": 73.71666666666624,
+        "y": 6.45,
+        "vx": 7,
+        "vy": 0,
+        "grounded": true,
+        "coins": 6,
+        "totalCoins": 15,
+        "finished": true,
+        "falls": 0,
+        "ticks": 626,
+        "maxX": 73.71666666666624,
+        "time": 10.433333333333431,
+        "display": {
+          "x": 73.71666666666624,
+          "y": 6.45,
+          "vx": 7,
+          "vy": 0,
+          "grounded": true,
+          "coins": 6,
+          "totalCoins": 15,
+          "finished": true,
+          "ticks": 626,
+          "maxX": 73.71666666666624,
+          "time": 10.433333333333431,
+          "cam": [
+            68,
+            6.75
+          ],
+          "status": "You made it with 6 of 15 coins! Press R to play again."
+        }
+      }
+    }
+  ],
+  "selected_png_bytes_match": true
+}

@@ -1,0 +1,471 @@
+{
+  "game_id": "ext_mini_rts_rush",
+  "run_file": "submissions/runs/ext_mini_rts_rush_econ_wave_seed99.json",
+  "rng_seed": 99,
+  "level_id": "seat0_vs_3bots_full_victory",
+  "agent_id": "econ_wave_push",
+  "final_score": 3700,
+  "metric_label": "combat_progress_score (kills*100 + enemy_hall_damage)",
+  "frames_or_moves": 18631,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:c2d8041ac0c34183e05649aeed424d5d5d5781db1d2e7951c91d953cd9d46aaf",
+  "run_sha256": "sha256:0a2c5ab5e1fdd10c7d38a420c2045747992b938a50b103ee58492d1e33075609",
+  "source": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+  "version": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+  "actions_sha256": "sha256:1f075eb72ab5dd8b99e5de1be99977794c5da59c42a370b0d61501a7878c97b7",
+  "receipt_sha256": "sha256:b81bba5d5cfd850fa5662e821d01baf2b5e39a5ae2ae3d8a6ad24f260b18c772",
+  "capture": "Original Mini RTS index.html, localRoom, paintGround and draw. Default camera and default 1280 x 720 viewport. Adapter clock, seed and commands, no network SDK. Canvas2D output rasterized at selected steps, native effects and RNG executed on every step. No overlays or cropping.",
+  "limitations": "种子 99。原版画布保持开局镜头，只展示蓝方主城附近和小地图，不含网页操作面板。分数中的敌方主城损血也计入电脑间的交战。",
+  "frame_indexing": "After step n at 60 Hz, excluding the two adapter bootstrap RAFs. Commands at tick t are queued before step t+1.",
+  "frames": [
+    {
+      "n": 6600,
+      "text": "蓝方弓手离开基地，向右侧推进",
+      "path": "gallery/mini-rts-rush-seed99/006600.png",
+      "sha256": "sha256:6cba4472b7b024e640f5e2b8db4d7611762e5984381b33a1cce3a27679ea0823"
+    },
+    {
+      "n": 9600,
+      "text": "紫军突入兵营和主城之间，蓝方在树线附近回击",
+      "path": "gallery/mini-rts-rush-seed99/009600.png",
+      "sha256": "sha256:a7fe44c7e526a9bd8a9aead6308abff5dc865b9779117399a775a900545b5935"
+    },
+    {
+      "n": 14400,
+      "text": "紫军围攻主城，蓝方已没有战斗单位",
+      "path": "gallery/mini-rts-rush-seed99/014400.png",
+      "sha256": "sha256:3b69006ba4691d0d3a90efd4f968546bdbb611f88e68adb4774b56387a7f387a"
+    },
+    {
+      "n": 18600,
+      "text": "红军近战部队与弓手合击，主城只剩 6 点生命",
+      "path": "gallery/mini-rts-rush-seed99/018600.png",
+      "sha256": "sha256:3d48ae5b2b8ec81e0748bd06783419941e5d1e87db22f4ec6280dc539c3556bc"
+    },
+    {
+      "n": 18631,
+      "text": "主城倒下，原址只剩烟尘",
+      "path": "gallery/mini-rts-rush-seed99/018631.png",
+      "sha256": "sha256:8599fe56da6eb3a620050d734f1adbfe0c0fef98d2a4abd7e320edc354c3827f"
+    }
+  ],
+  "dimensions": [
+    1280,
+    720
+  ],
+  "observed_hash": "sha256:c2d8041ac0c34183e05649aeed424d5d5d5781db1d2e7951c91d953cd9d46aaf",
+  "adapter_replay": {
+    "observed_hash": "sha256:c2d8041ac0c34183e05649aeed424d5d5d5781db1d2e7951c91d953cd9d46aaf",
+    "score": 3700,
+    "steps": 18631,
+    "verifier_sha256": "sha256:30c685fbf5114b8cd035be2e3d3993d67cc09edaa6d6fdaedf49c1849b3018e9",
+    "exact": true,
+    "result": {
+      "tick": 18631,
+      "time_s": 310.52,
+      "match_phase": "play",
+      "winner": -1,
+      "player_seat": 0,
+      "alive_seats": [
+        1,
+        3
+      ],
+      "enemy_bases_left": 2,
+      "player_hall_hp": 0,
+      "enemy_halls_hp": 3000,
+      "enemy_hall_damage": 1500,
+      "enemy_halls": [
+        {
+          "seat": 1,
+          "hp": 1500,
+          "x": 1260,
+          "y": 1260,
+          "out": false
+        },
+        {
+          "seat": 2,
+          "hp": 0,
+          "x": 1260,
+          "y": 240,
+          "out": true
+        },
+        {
+          "seat": 3,
+          "hp": 1500,
+          "x": 240,
+          "y": 1260,
+          "out": false
+        }
+      ],
+      "gold": 31,
+      "wood": 208,
+      "kills": 22,
+      "units_total": 0,
+      "workers": 0,
+      "army": 0,
+      "spearmen": 0,
+      "archers": 0,
+      "riders": 0,
+      "buildings_total": 0,
+      "barracks": 0,
+      "towers": 0,
+      "enemy_units": 32,
+      "enemy_buildings": 10,
+      "solved": false,
+      "end_reason": "player_base_destroyed",
+      "score": 3700,
+      "changes": [
+        {
+          "tick": 10438,
+          "player_hall_hp": 1487,
+          "alive_seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "end_reason": "running"
+        },
+        {
+          "tick": 16884,
+          "player_hall_hp": 721,
+          "alive_seats": [
+            0,
+            1,
+            3
+          ],
+          "end_reason": "running"
+        },
+        {
+          "tick": 18631,
+          "player_hall_hp": 0,
+          "alive_seats": [
+            1,
+            3
+          ],
+          "end_reason": "player_base_destroyed"
+        }
+      ]
+    }
+  },
+  "scope": "The observed hash covers the benchmark simulation. PNG bytes and input file have separate SHA-256 digests.",
+  "capture_evidence": {
+    "upstream": "multiplayeragent/mini-rts",
+    "renderer": "index.html / draw() and paintGround(), original camera",
+    "adapter_sha256": "sha256:2512087e51820cbea577f35152bf422d4625611df0247e0fcb8f07aa9bc32796",
+    "capture_sha256": "sha256:97438b6120d386e585d815d627e8f17abc3dd27d03de2567bfeb63ca27354b31",
+    "canvas_version": "1.2.1",
+    "node": "v26.3.0",
+    "action_count": 175,
+    "index_sha256": "sha256:755a685f225098410d636b50b7ec6cc6b607d00c0180f02f01f6e032e923cbd8",
+    "samples": [
+      {
+        "n": 6600,
+        "sha256": "sha256:6cba4472b7b024e640f5e2b8db4d7611762e5984381b33a1cce3a27679ea0823",
+        "state_sha256": "sha256:f73755ae0a1286a3dc070545a7460d5f04d84cced743588ac8fd989a8e622e46",
+        "state": {
+          "tick": 6600,
+          "time_s": 110,
+          "match_phase": "play",
+          "winner": -1,
+          "player_seat": 0,
+          "alive_seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "enemy_bases_left": 3,
+          "player_hall_hp": 1500,
+          "enemy_halls_hp": 4500,
+          "enemy_hall_damage": 0,
+          "enemy_halls": [
+            {
+              "seat": 1,
+              "hp": 1500,
+              "x": 1260,
+              "y": 1260,
+              "out": false
+            },
+            {
+              "seat": 2,
+              "hp": 1500,
+              "x": 1260,
+              "y": 240,
+              "out": false
+            },
+            {
+              "seat": 3,
+              "hp": 1500,
+              "x": 240,
+              "y": 1260,
+              "out": false
+            }
+          ],
+          "gold": 73,
+          "wood": 64,
+          "kills": 0,
+          "units_total": 16,
+          "workers": 10,
+          "army": 6,
+          "spearmen": 0,
+          "archers": 4,
+          "riders": 2,
+          "buildings_total": 3,
+          "barracks": 1,
+          "towers": 1,
+          "enemy_units": 50,
+          "enemy_buildings": 10,
+          "solved": false,
+          "end_reason": "running",
+          "score": 0
+        }
+      },
+      {
+        "n": 9600,
+        "sha256": "sha256:a7fe44c7e526a9bd8a9aead6308abff5dc865b9779117399a775a900545b5935",
+        "state_sha256": "sha256:8c6874c4e8ccea6c06cbb6aae1a1349ed53cecbc410a5c10a33b37168c7d612c",
+        "state": {
+          "tick": 9600,
+          "time_s": 160,
+          "match_phase": "play",
+          "winner": -1,
+          "player_seat": 0,
+          "alive_seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "enemy_bases_left": 3,
+          "player_hall_hp": 1500,
+          "enemy_halls_hp": 4500,
+          "enemy_hall_damage": 0,
+          "enemy_halls": [
+            {
+              "seat": 1,
+              "hp": 1500,
+              "x": 1260,
+              "y": 1260,
+              "out": false
+            },
+            {
+              "seat": 2,
+              "hp": 1500,
+              "x": 1260,
+              "y": 240,
+              "out": false
+            },
+            {
+              "seat": 3,
+              "hp": 1500,
+              "x": 240,
+              "y": 1260,
+              "out": false
+            }
+          ],
+          "gold": 17,
+          "wood": 64,
+          "kills": 4,
+          "units_total": 15,
+          "workers": 10,
+          "army": 5,
+          "spearmen": 0,
+          "archers": 4,
+          "riders": 1,
+          "buildings_total": 3,
+          "barracks": 1,
+          "towers": 1,
+          "enemy_units": 52,
+          "enemy_buildings": 14,
+          "solved": false,
+          "end_reason": "running",
+          "score": 400
+        }
+      },
+      {
+        "n": 14400,
+        "sha256": "sha256:3b69006ba4691d0d3a90efd4f968546bdbb611f88e68adb4774b56387a7f387a",
+        "state_sha256": "sha256:d8feec34d362d705209d46b9cefc621d16c5b86d47547f472d9217546c077259",
+        "state": {
+          "tick": 14400,
+          "time_s": 240,
+          "match_phase": "play",
+          "winner": -1,
+          "player_seat": 0,
+          "alive_seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "enemy_bases_left": 3,
+          "player_hall_hp": 1378,
+          "enemy_halls_hp": 4082,
+          "enemy_hall_damage": 418,
+          "enemy_halls": [
+            {
+              "seat": 1,
+              "hp": 1500,
+              "x": 1260,
+              "y": 1260,
+              "out": false
+            },
+            {
+              "seat": 2,
+              "hp": 1082,
+              "x": 1260,
+              "y": 240,
+              "out": false
+            },
+            {
+              "seat": 3,
+              "hp": 1500,
+              "x": 240,
+              "y": 1260,
+              "out": false
+            }
+          ],
+          "gold": 31,
+          "wood": 208,
+          "kills": 14,
+          "units_total": 0,
+          "workers": 0,
+          "army": 0,
+          "spearmen": 0,
+          "archers": 0,
+          "riders": 0,
+          "buildings_total": 2,
+          "barracks": 0,
+          "towers": 1,
+          "enemy_units": 36,
+          "enemy_buildings": 12,
+          "solved": false,
+          "end_reason": "running",
+          "score": 1818
+        }
+      },
+      {
+        "n": 18600,
+        "sha256": "sha256:3d48ae5b2b8ec81e0748bd06783419941e5d1e87db22f4ec6280dc539c3556bc",
+        "state_sha256": "sha256:0a79062cf424b1767dfb0cca45782cbdda4da90ff22c61911ac95a9da6d64a73",
+        "state": {
+          "tick": 18600,
+          "time_s": 310,
+          "match_phase": "play",
+          "winner": -1,
+          "player_seat": 0,
+          "alive_seats": [
+            0,
+            1,
+            3
+          ],
+          "enemy_bases_left": 2,
+          "player_hall_hp": 6,
+          "enemy_halls_hp": 3000,
+          "enemy_hall_damage": 1500,
+          "enemy_halls": [
+            {
+              "seat": 1,
+              "hp": 1500,
+              "x": 1260,
+              "y": 1260,
+              "out": false
+            },
+            {
+              "seat": 2,
+              "hp": 0,
+              "x": 1260,
+              "y": 240,
+              "out": true
+            },
+            {
+              "seat": 3,
+              "hp": 1500,
+              "x": 240,
+              "y": 1260,
+              "out": false
+            }
+          ],
+          "gold": 31,
+          "wood": 208,
+          "kills": 22,
+          "units_total": 0,
+          "workers": 0,
+          "army": 0,
+          "spearmen": 0,
+          "archers": 0,
+          "riders": 0,
+          "buildings_total": 1,
+          "barracks": 0,
+          "towers": 0,
+          "enemy_units": 32,
+          "enemy_buildings": 10,
+          "solved": false,
+          "end_reason": "running",
+          "score": 3700
+        }
+      },
+      {
+        "n": 18631,
+        "sha256": "sha256:8599fe56da6eb3a620050d734f1adbfe0c0fef98d2a4abd7e320edc354c3827f",
+        "state_sha256": "sha256:c2d8041ac0c34183e05649aeed424d5d5d5781db1d2e7951c91d953cd9d46aaf",
+        "state": {
+          "tick": 18631,
+          "time_s": 310.52,
+          "match_phase": "play",
+          "winner": -1,
+          "player_seat": 0,
+          "alive_seats": [
+            1,
+            3
+          ],
+          "enemy_bases_left": 2,
+          "player_hall_hp": 0,
+          "enemy_halls_hp": 3000,
+          "enemy_hall_damage": 1500,
+          "enemy_halls": [
+            {
+              "seat": 1,
+              "hp": 1500,
+              "x": 1260,
+              "y": 1260,
+              "out": false
+            },
+            {
+              "seat": 2,
+              "hp": 0,
+              "x": 1260,
+              "y": 240,
+              "out": true
+            },
+            {
+              "seat": 3,
+              "hp": 1500,
+              "x": 240,
+              "y": 1260,
+              "out": false
+            }
+          ],
+          "gold": 31,
+          "wood": 208,
+          "kills": 22,
+          "units_total": 0,
+          "workers": 0,
+          "army": 0,
+          "spearmen": 0,
+          "archers": 0,
+          "riders": 0,
+          "buildings_total": 0,
+          "barracks": 0,
+          "towers": 0,
+          "enemy_units": 32,
+          "enemy_buildings": 10,
+          "solved": false,
+          "end_reason": "player_base_destroyed",
+          "score": 3700
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1192 @@
+{
+  "run_file": "submissions/runs/ext_js_pixel_forge_gauntlet_entities_tas_beam_lookahead_v3.json",
+  "game_id": "ext_js_pixel_forge",
+  "run_sha256": "sha256:57209d064e61572d3d974aa0ec25206a8562eb1515cb593391065dfee2215e89",
+  "source": "c657f9c5",
+  "commit": "c657f9c5a6dc66fd7ce73434b62329916707e47b",
+  "repo": "BadCodesGG/pixel-forge",
+  "adapter": "harness/adapters/ext_js_pixel_forge/adapter.mjs",
+  "adapter_sha256": "sha256:57e47cbd456386b22d9a56ac2256157872fbc1247084dace7d4c224b22ca5439",
+  "actions_sha256": "sha256:1e09311dd3b873ae863d01f7eb7a32c80cf3a5d0d8605e27a74229aba3f2ccce",
+  "rng_seed": 1,
+  "steps": 586,
+  "tick_rate_hz": 60,
+  "score": 586,
+  "observed_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:d792fb1496967aa2e7934f790e86384252d5201614e81d48979bd9f4ac0ff8ef",
+      "observed_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626"
+    },
+    {
+      "trace_sha256": "sha256:d792fb1496967aa2e7934f790e86384252d5201614e81d48979bd9f4ac0ff8ef",
+      "observed_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626"
+    }
+  ],
+  "summary": {
+    "level_id": "gauntlet_entities",
+    "cleared": true,
+    "deaths": 0,
+    "ticks": 586,
+    "cleared_tick": 586,
+    "score": 1700,
+    "coins": 7,
+    "lives": 3,
+    "rng_calls": 0,
+    "final_state": {
+      "total_ticks": 586,
+      "sim_tick": 586,
+      "x": 6005176,
+      "y": 1380352,
+      "x_px": 1466.1074,
+      "y_px": 337,
+      "vx": 10240,
+      "vy": 0,
+      "grounded": true,
+      "powerTier": 1,
+      "iFrames": 0,
+      "pipeFrames": 0,
+      "hitstop": 0,
+      "deaths": 0,
+      "coins": 7,
+      "score": 1700,
+      "lives": 3,
+      "cleared": true,
+      "active_entities": 1
+    },
+    "determinism_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626",
+    "actions_sha256": "sha256:1e09311dd3b873ae863d01f7eb7a32c80cf3a5d0d8605e27a74229aba3f2ccce"
+  },
+  "events": [
+    [
+      1,
+      56.0557,
+      320.4375,
+      false,
+      0,
+      0,
+      []
+    ],
+    [
+      10,
+      59.0615,
+      340,
+      true,
+      0,
+      0,
+      []
+    ],
+    [
+      56,
+      141.1074,
+      337,
+      true,
+      0,
+      1000,
+      [
+        {
+          "kind": "grow",
+          "x": 622592,
+          "y": 1413120,
+          "points": 1000
+        }
+      ]
+    ],
+    [
+      60,
+      151.1074,
+      332.1563,
+      false,
+      0,
+      1000,
+      [
+        {
+          "kind": "jump",
+          "x": 618936,
+          "y": 1360512,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      76,
+      191.1074,
+      331,
+      false,
+      1,
+      1100,
+      [
+        {
+          "kind": "coin",
+          "x": 819200,
+          "y": 1290240,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      78,
+      196.1074,
+      337,
+      true,
+      1,
+      1100,
+      []
+    ],
+    [
+      79,
+      198.6074,
+      332.5625,
+      false,
+      1,
+      1100,
+      [
+        {
+          "kind": "jump",
+          "x": 813496,
+          "y": 1362176,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      82,
+      206.1074,
+      322.625,
+      false,
+      2,
+      1200,
+      [
+        {
+          "kind": "coin",
+          "x": 884736,
+          "y": 1290240,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      88,
+      221.1074,
+      317.9375,
+      false,
+      3,
+      1300,
+      [
+        {
+          "kind": "coin",
+          "x": 950272,
+          "y": 1290240,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      95,
+      238.6074,
+      337,
+      true,
+      3,
+      1300,
+      []
+    ],
+    [
+      96,
+      241.1074,
+      332.5625,
+      false,
+      3,
+      1300,
+      [
+        {
+          "kind": "jump",
+          "x": 987576,
+          "y": 1362176,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      112,
+      281.1074,
+      337,
+      true,
+      3,
+      1300,
+      []
+    ],
+    [
+      143,
+      358.6074,
+      337.5625,
+      false,
+      3,
+      1300,
+      []
+    ],
+    [
+      148,
+      371.1074,
+      340.5938,
+      false,
+      3,
+      1300,
+      [
+        {
+          "kind": "jump",
+          "x": 1520056,
+          "y": 1395072,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      150,
+      376.1074,
+      331.375,
+      false,
+      4,
+      1400,
+      [
+        {
+          "kind": "coin",
+          "x": 1540096,
+          "y": 1290240,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      152,
+      381.1074,
+      322.7813,
+      false,
+      5,
+      1500,
+      [
+        {
+          "kind": "coin",
+          "x": 1605632,
+          "y": 1290240,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      183,
+      458.6074,
+      273,
+      true,
+      5,
+      1500,
+      []
+    ],
+    [
+      204,
+      511.1074,
+      273,
+      true,
+      6,
+      1600,
+      [
+        {
+          "kind": "coin",
+          "x": 2129920,
+          "y": 1159168,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      210,
+      526.1074,
+      273,
+      true,
+      7,
+      1700,
+      [
+        {
+          "kind": "coin",
+          "x": 2195456,
+          "y": 1159168,
+          "points": 100
+        }
+      ]
+    ],
+    [
+      236,
+      591.1074,
+      268.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 2421176,
+          "y": 1098368,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      270,
+      676.1074,
+      337,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      279,
+      698.6074,
+      332.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 2861496,
+          "y": 1360512,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      297,
+      743.6074,
+      337,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      311,
+      778.6074,
+      332.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 3189176,
+          "y": 1360512,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      329,
+      823.6074,
+      337,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      367,
+      918.6074,
+      332.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 3762616,
+          "y": 1360512,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      394,
+      986.1074,
+      305,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      425,
+      1063.6074,
+      300.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 4356536,
+          "y": 1229440,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      438,
+      1096.1074,
+      273,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      457,
+      1143.6074,
+      268.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 4684216,
+          "y": 1098368,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      479,
+      1198.6074,
+      289,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      484,
+      1211.1074,
+      284.1563,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 4960696,
+          "y": 1163904,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      514,
+      1286.1074,
+      337,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      521,
+      1303.6074,
+      337.5625,
+      false,
+      7,
+      1700,
+      []
+    ],
+    [
+      524,
+      1311.1074,
+      335.5313,
+      false,
+      7,
+      1700,
+      [
+        {
+          "kind": "jump",
+          "x": 5370296,
+          "y": 1374336,
+          "points": 0
+        }
+      ]
+    ],
+    [
+      558,
+      1396.1074,
+      337,
+      true,
+      7,
+      1700,
+      []
+    ],
+    [
+      586,
+      1466.1074,
+      337,
+      true,
+      7,
+      1700,
+      [
+        {
+          "kind": "reachedGoal",
+          "x": 6005176,
+          "y": 1380352,
+          "points": 0
+        }
+      ]
+    ]
+  ],
+  "render_method": "Pixel Forge 原版 compileLevel、Sim 与 Renderer.draw。榜单 gauntlet_entities 关卡文档逐字传递，固定整数 2 倍画布。对每步 21 个摘要字段、镜头与事件做一致性检查，浏览器轨迹再次计算 SHA-256。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "BadCodesGG/pixel-forge",
+    "commit": "c657f9c5a6dc66fd7ce73434b62329916707e47b",
+    "files": {
+      "LICENSE": "sha256:7576bc3e6574a102ec5576625ae56bba48ecff7d78e7867a1931416ac5fdab54",
+      "README.md": "sha256:926d077e3ac2e272769c4879194523e2cae90c5c95dcb713f83999790402f215",
+      "src/engine/collision/platforms.ts": "sha256:62498be5392ef0b4a9789bc7ec69276f63c9ace43f1762a5cc5e9fae8eb18a21",
+      "src/engine/collision/resolve.ts": "sha256:9376b68828dbd82248ef404b4b08a67ee15f235bf8837cc9b97f176b0ea1bbc9",
+      "src/engine/collision/tileShapes.ts": "sha256:fc5c085a8dbb23db9fb38453545cab58fecef14ec22cc0c5acae124e9768181d",
+      "src/engine/collision/tilemap.ts": "sha256:0acfe874a9bf728e0487850e5aef71bf08200f0f90970dcf5bd3161c4d2591a7",
+      "src/engine/core/components.ts": "sha256:5dfa73be2b6741ca2425cd3bc88110c597941e00b4d9690c6b801eb2eb617fc5",
+      "src/engine/core/constants.ts": "sha256:7c56095e9548680458bf1bfa44021bb6a546feecc78f4107478d3427c07b4d64",
+      "src/engine/core/flags.ts": "sha256:e7ff3ff9a46787b4ff433fcad7b537113f4bc7427dd194935eba7af8c76f5b9f",
+      "src/engine/core/ids.ts": "sha256:84ea6eb0484e0ee8f4bc7faa70fae611bc74396eae40e8e77af15b9001548703",
+      "src/engine/core/input.ts": "sha256:aa2242f5f9675943a61b5d252523897dd160cea55d3ca3ff8b1df5c5b44aadca",
+      "src/engine/core/world.ts": "sha256:f86c7cc0946c69f9c9e3e8beb1610b53af8c0e588c54fe13db0d9948a9d95494",
+      "src/engine/entities/defs.ts": "sha256:e6d345d966802d496a29260b404acc0183a09d78135583ec6398ccf887ce1f18",
+      "src/engine/greybox.ts": "sha256:43caacbb9bfaf77720bad9a22076240addd200f1e300b0e3afa9292828464318",
+      "src/engine/level/compile.ts": "sha256:60d68dcf7846559f22c3fdd73d2bce62e18fcfd349ae38e5e6a8402a405159ae",
+      "src/engine/math/fixed.ts": "sha256:6786465a60077a539ada1c2f7ea0fc0a7b645c827d662737e5c1ba0041849c1d",
+      "src/engine/math/rng.ts": "sha256:69b1dfa9eda7b94decee25187bcaefefbef18982e6dabc2375002a26f31020e4",
+      "src/engine/sim.ts": "sha256:a0bd7df9c602ec2e079cefcf380b7d4a7f531b5c7bf75dd846b763edab7dc245",
+      "src/engine/styles/retro.ts": "sha256:75f81be34afa397c0afc75fe796114fdd7127cc5641cfbbb75073da4eb40b97a",
+      "src/engine/systems/entities.ts": "sha256:4bc2a94e1e6b0d9b5bb1909b251cb6160f049473815b6bd8d975d276130e3422",
+      "src/engine/systems/pipes.ts": "sha256:266874eae1804dac6b0f3bce8be7fe5dca3989fdc7d3ce2e61ace0ad07860922",
+      "src/engine/systems/player.ts": "sha256:59b85d363b3e6fe61b85cf067717decdf36ca2874312aeaf71ba5c5c030b9682",
+      "src/host/art/actors.ts": "sha256:15f0483b9489120217ee6a870766904f8d78852e3220e92e1c12ea65316fb6f6",
+      "src/host/art/font.ts": "sha256:28004bbfd1cc5ba4df382dca37b9267498a19449d2b6a304d8df83771f561507",
+      "src/host/art/parallax.ts": "sha256:cdac88281d04b2c864b3a8560fafe9451b4694ec90657064cbcabbc18bf6a7b5",
+      "src/host/art/pixels.ts": "sha256:aa95cfed787cdf0fe48b12ddc9f97105c2afcfd41799ae795b4a1b6cd0512962",
+      "src/host/device.ts": "sha256:fed1f6fe600e2069b4eee19581b2dcf9be30297ef4625d9eb640929f6c23c126",
+      "src/host/editorRenderer.ts": "sha256:4e77ba7ea71c8c6315338c25875dc1549cd0afee8ad5c6c50acdcf65dec2cc14",
+      "src/host/input.ts": "sha256:6a960b09f93499a39416f9386cc1877b966d0fdd3b000f55a67c8153202a84da",
+      "src/host/loop.ts": "sha256:fae93e6ab01976c4d1ab54b32ba30bfc9b7e8225f0a76331ee23da8e92466e67",
+      "src/host/partArt.ts": "sha256:924363faebb0f798dcc43d588751bed8d4c3130e9d491d4cf8875c5bd8e9d314",
+      "src/host/renderer.ts": "sha256:40a7d02925a19925127c3ca3dd909370ff3f364a8cefa3e19c0f6a9f5390c860",
+      "src/host/sprites.ts": "sha256:6fb244b849fcd6e75ac37da00865d8a1cf8332a501450fba57c3bbd42f558475",
+      "src/host/tileDraw.ts": "sha256:73656edc2762cc0288249b3e012fa979ee4b28e9788159e398b46cb76b98fe47",
+      "src/design/tokens.ts": "sha256:6e1e6f9bf58c85f3ea6c87db3cb2a91658819754df53e5dc1d06eedebfc78586",
+      "src/format/level.ts": "sha256:1e6ede8553ea7b12388de90ef7039bdcae3f6c1ee568375f2edbdbc60acc44b6",
+      "src/format/parts.ts": "sha256:b8ea6e6c3c082b5a6a8c04c58c07221901460fdd6dcf42f3d2813cd8f1b4ebd8"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 586,
+        "terminal": "won",
+        "observed_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:d792fb1496967aa2e7934f790e86384252d5201614e81d48979bd9f4ac0ff8ef",
+        "requests": [],
+        "images": [
+          {
+            "n": 27,
+            "sha256": "sha256:ad9228cfcebf14a224966f6af203f9b7dbeeff76e6df2fd9574f67851678f9cc",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:562c1863e529f0cb31ad0243e0357da9f2049fbd558e49d9ba9948b7c68fcfd6"
+          },
+          {
+            "n": 58,
+            "sha256": "sha256:4c760d29d7adc80f455260f0df6188467f04d5ba21877669b5d414c6bf141a9b",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:c1c9e3f675bbad93cedffec8f8f6e457caddc4bf463ee4d694085f67c4cef256"
+          },
+          {
+            "n": 104,
+            "sha256": "sha256:e9f44312515da0c35d39eed878ae28c11f68ba7688bf04002c5de0b9249737af",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:4e29bdc17444a9e8e77f5201691c2c43ac63a7e44fae592479619420be3df9e0"
+          },
+          {
+            "n": 166,
+            "sha256": "sha256:8d06b9929824f7860a97b26bff7a638544cfe694b3ed220660788aefcf762f06",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:65664974834327d8622f184f82388586d81ee70a5acb8193da2b795c698e10c7"
+          },
+          {
+            "n": 214,
+            "sha256": "sha256:53e19bc66e6240dfd3051d91fcaf5c84c7b1579c93f85dca8ce819571fb07f5c",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:c5febb2260ba77d22f6bce2e24d914f4abb70524838b15475b3d55712566fd4b"
+          },
+          {
+            "n": 278,
+            "sha256": "sha256:fd530d1de05d0f63ef261038291eb5a5bc4a40b4457cf140a6f74cb95839da2b",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:34b0a6ccf8c8bc955067f938b06dadd73bfaebb8b1512a17140773fbb4ffbc8f"
+          },
+          {
+            "n": 321,
+            "sha256": "sha256:8da13149916ea4bb82c3151b0a732092315c1a66006eb96ffbfcb5b4dd06e383",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:7750964cd1819a3f57cf008ca4525022c416e9d50fb5324c5570f6183fce94a9"
+          },
+          {
+            "n": 381,
+            "sha256": "sha256:4a99a97cc2df0247628565afbcad72f01d089e0f9ee4b995aa07e2e30551ba8d",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:770d92bfc5133777a40169072cdce014896eb8c946257454befccd433773b829"
+          },
+          {
+            "n": 448,
+            "sha256": "sha256:c8ec0a11a0ec0ea350749cc94b28829e5c3a81f8e6b942c5d1a711d6b716357d",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:98c796a70029cded810dd774c0cfe0e04ae2f971c9f21e8a32033965fc062ebe"
+          },
+          {
+            "n": 504,
+            "sha256": "sha256:236038ca0ddb9b50654846b85c07c49c84c749338f69c2b8eda0da67a0f5e23f",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:41006fd6cde0ea8d819ef189e2fefe21f85607413802f29f8fbb8773b38fda97"
+          },
+          {
+            "n": 546,
+            "sha256": "sha256:c8297e059f154e7295ea005bae92e7bed82a243f70d26fc88e82cef90fbf8b9a",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:859e282b16dbc56ef8701823186b3430218ec1d95c0124105e8a18c368d29a5c"
+          },
+          {
+            "n": 586,
+            "sha256": "sha256:5ae3bb4166ca1e43968eb2a3f49dd9da8ed14d456ad4db4f418f723df98a33e2",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:2a8d6bb6faeca5220a100dbd8592cb057fe7314f93d49b33864ce09d380ccc2d"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 586,
+        "terminal": "won",
+        "observed_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:d792fb1496967aa2e7934f790e86384252d5201614e81d48979bd9f4ac0ff8ef",
+        "requests": [],
+        "images": [
+          {
+            "n": 27,
+            "sha256": "sha256:ad9228cfcebf14a224966f6af203f9b7dbeeff76e6df2fd9574f67851678f9cc",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:562c1863e529f0cb31ad0243e0357da9f2049fbd558e49d9ba9948b7c68fcfd6"
+          },
+          {
+            "n": 58,
+            "sha256": "sha256:4c760d29d7adc80f455260f0df6188467f04d5ba21877669b5d414c6bf141a9b",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:c1c9e3f675bbad93cedffec8f8f6e457caddc4bf463ee4d694085f67c4cef256"
+          },
+          {
+            "n": 104,
+            "sha256": "sha256:e9f44312515da0c35d39eed878ae28c11f68ba7688bf04002c5de0b9249737af",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:4e29bdc17444a9e8e77f5201691c2c43ac63a7e44fae592479619420be3df9e0"
+          },
+          {
+            "n": 166,
+            "sha256": "sha256:8d06b9929824f7860a97b26bff7a638544cfe694b3ed220660788aefcf762f06",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:65664974834327d8622f184f82388586d81ee70a5acb8193da2b795c698e10c7"
+          },
+          {
+            "n": 214,
+            "sha256": "sha256:53e19bc66e6240dfd3051d91fcaf5c84c7b1579c93f85dca8ce819571fb07f5c",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:c5febb2260ba77d22f6bce2e24d914f4abb70524838b15475b3d55712566fd4b"
+          },
+          {
+            "n": 278,
+            "sha256": "sha256:fd530d1de05d0f63ef261038291eb5a5bc4a40b4457cf140a6f74cb95839da2b",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:34b0a6ccf8c8bc955067f938b06dadd73bfaebb8b1512a17140773fbb4ffbc8f"
+          },
+          {
+            "n": 321,
+            "sha256": "sha256:8da13149916ea4bb82c3151b0a732092315c1a66006eb96ffbfcb5b4dd06e383",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:7750964cd1819a3f57cf008ca4525022c416e9d50fb5324c5570f6183fce94a9"
+          },
+          {
+            "n": 381,
+            "sha256": "sha256:4a99a97cc2df0247628565afbcad72f01d089e0f9ee4b995aa07e2e30551ba8d",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:770d92bfc5133777a40169072cdce014896eb8c946257454befccd433773b829"
+          },
+          {
+            "n": 448,
+            "sha256": "sha256:c8ec0a11a0ec0ea350749cc94b28829e5c3a81f8e6b942c5d1a711d6b716357d",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:98c796a70029cded810dd774c0cfe0e04ae2f971c9f21e8a32033965fc062ebe"
+          },
+          {
+            "n": 504,
+            "sha256": "sha256:236038ca0ddb9b50654846b85c07c49c84c749338f69c2b8eda0da67a0f5e23f",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:41006fd6cde0ea8d819ef189e2fefe21f85607413802f29f8fbb8773b38fda97"
+          },
+          {
+            "n": 546,
+            "sha256": "sha256:c8297e059f154e7295ea005bae92e7bed82a243f70d26fc88e82cef90fbf8b9a",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:859e282b16dbc56ef8701823186b3430218ec1d95c0124105e8a18c368d29a5c"
+          },
+          {
+            "n": 586,
+            "sha256": "sha256:5ae3bb4166ca1e43968eb2a3f49dd9da8ed14d456ad4db4f418f723df98a33e2",
+            "size": [
+              768,
+              432
+            ],
+            "rgba_sha256": "sha256:2a8d6bb6faeca5220a100dbd8592cb057fe7314f93d49b33864ce09d380ccc2d"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:a02356b119da8883b875ec66c67393854f0c997ddb4ac743e83137639e0af366",
+    "driver_sha256": "sha256:d4ea9791a951c924932a366146294459a3e826603610ed2c76e5667b22bafbc1"
+  },
+  "samples": {
+    "27": {
+      "line": "27,27,315560,1392640,6156,0,1,0,999,10,0,0,0,0,0,0,0,0,3,0,7",
+      "state": {
+        "total_ticks": 27,
+        "sim_tick": 27,
+        "x": 315560,
+        "y": 1392640,
+        "x_px": 77.041,
+        "y_px": 340,
+        "vx": 6156,
+        "vy": 0,
+        "grounded": true,
+        "powerTier": 0,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 0,
+        "score": 0,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 7
+      },
+      "cam": [
+        0,
+        884736
+      ],
+      "events": []
+    },
+    "58": {
+      "line": "58,58,598456,1380352,10240,0,1,0,999,10,0,1,0,0,0,0,0,1000,3,0,6",
+      "state": {
+        "total_ticks": 58,
+        "sim_tick": 58,
+        "x": 598456,
+        "y": 1380352,
+        "x_px": 146.1074,
+        "y_px": 337,
+        "vx": 10240,
+        "vy": 0,
+        "grounded": true,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 0,
+        "score": 1000,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 6
+      },
+      "cam": [
+        0,
+        884736
+      ],
+      "events": []
+    },
+    "104": {
+      "line": "104,104,1069496,1299712,10240,256,0,999,999,2,0,1,0,0,0,0,3,1300,3,0,3",
+      "state": {
+        "total_ticks": 104,
+        "sim_tick": 104,
+        "x": 1069496,
+        "y": 1299712,
+        "x_px": 261.1074,
+        "y_px": 317.3125,
+        "vx": 10240,
+        "vy": 256,
+        "grounded": false,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 3,
+        "score": 1300,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 3
+      },
+      "cam": [
+        283064,
+        857344
+      ],
+      "events": []
+    },
+    "166": {
+      "line": "166,166,1704376,1147392,10240,-8320,0,999,999,0,1,1,0,0,0,0,5,1500,3,0,3",
+      "state": {
+        "total_ticks": 166,
+        "sim_tick": 166,
+        "x": 1704376,
+        "y": 1147392,
+        "x_px": 416.1074,
+        "y_px": 280.125,
+        "vx": 10240,
+        "vy": -8320,
+        "grounded": false,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 5,
+        "score": 1500,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 3
+      },
+      "cam": [
+        917944,
+        705024
+      ],
+      "events": []
+    },
+    "214": {
+      "line": "214,214,2195896,1118208,10240,0,1,0,999,10,0,1,0,0,0,0,7,1700,3,0,3",
+      "state": {
+        "total_ticks": 214,
+        "sim_tick": 214,
+        "x": 2195896,
+        "y": 1118208,
+        "x_px": 536.1074,
+        "y_px": 273,
+        "vx": 10240,
+        "vy": 0,
+        "grounded": true,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 3
+      },
+      "cam": [
+        1409464,
+        675840
+      ],
+      "events": []
+    },
+    "278": {
+      "line": "278,278,2851256,1380352,10240,0,1,0,999,10,0,1,0,0,0,0,7,1700,3,0,3",
+      "state": {
+        "total_ticks": 278,
+        "sim_tick": 278,
+        "x": 2851256,
+        "y": 1380352,
+        "x_px": 696.1074,
+        "y_px": 337,
+        "vx": 10240,
+        "vy": 0,
+        "grounded": true,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 3
+      },
+      "cam": [
+        2064824,
+        884736
+      ],
+      "events": []
+    },
+    "321": {
+      "line": "321,321,3291576,1288832,10240,3200,0,999,999,0,0,1,0,0,0,0,7,1700,3,0,3",
+      "state": {
+        "total_ticks": 321,
+        "sim_tick": 321,
+        "x": 3291576,
+        "y": 1288832,
+        "x_px": 803.6074,
+        "y_px": 314.6563,
+        "vx": 10240,
+        "vy": 3200,
+        "grounded": false,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 3
+      },
+      "cam": [
+        2505144,
+        846464
+      ],
+      "events": []
+    },
+    "381": {
+      "line": "381,381,3905976,1154944,10240,-7552,0,999,999,0,0,1,0,0,0,0,7,1700,3,0,2",
+      "state": {
+        "total_ticks": 381,
+        "sim_tick": 381,
+        "x": 3905976,
+        "y": 1154944,
+        "x_px": 953.6074,
+        "y_px": 281.9688,
+        "vx": 10240,
+        "vy": -7552,
+        "grounded": false,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 2
+      },
+      "cam": [
+        3119544,
+        712576
+      ],
+      "events": []
+    },
+    "448": {
+      "line": "448,448,4592056,1118208,10240,0,1,0,999,10,0,1,0,0,0,0,7,1700,3,0,0",
+      "state": {
+        "total_ticks": 448,
+        "sim_tick": 448,
+        "x": 4592056,
+        "y": 1118208,
+        "x_px": 1121.1074,
+        "y_px": 273,
+        "vx": 10240,
+        "vy": 0,
+        "grounded": true,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 0
+      },
+      "cam": [
+        3805624,
+        675840
+      ],
+      "events": []
+    },
+    "504": {
+      "line": "504,504,5165496,1224704,10240,16384,0,999,999,0,0,1,0,0,0,0,7,1700,3,0,1",
+      "state": {
+        "total_ticks": 504,
+        "sim_tick": 504,
+        "x": 5165496,
+        "y": 1224704,
+        "x_px": 1261.1074,
+        "y_px": 299,
+        "vx": 10240,
+        "vy": 16384,
+        "grounded": false,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 1
+      },
+      "cam": [
+        4379064,
+        782336
+      ],
+      "events": []
+    },
+    "546": {
+      "line": "546,546,5595576,1191296,10240,10880,0,999,999,0,0,1,0,0,0,0,7,1700,3,0,1",
+      "state": {
+        "total_ticks": 546,
+        "sim_tick": 546,
+        "x": 5595576,
+        "y": 1191296,
+        "x_px": 1366.1074,
+        "y_px": 290.8438,
+        "vx": 10240,
+        "vy": 10880,
+        "grounded": false,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": false,
+        "active_entities": 1
+      },
+      "cam": [
+        4718592,
+        748928
+      ],
+      "events": []
+    },
+    "586": {
+      "line": "586,586,6005176,1380352,10240,0,1,0,999,10,0,1,0,0,0,0,7,1700,3,1,1",
+      "state": {
+        "total_ticks": 586,
+        "sim_tick": 586,
+        "x": 6005176,
+        "y": 1380352,
+        "x_px": 1466.1074,
+        "y_px": 337,
+        "vx": 10240,
+        "vy": 0,
+        "grounded": true,
+        "powerTier": 1,
+        "iFrames": 0,
+        "pipeFrames": 0,
+        "hitstop": 0,
+        "deaths": 0,
+        "coins": 7,
+        "score": 1700,
+        "lives": 3,
+        "cleared": true,
+        "active_entities": 1
+      },
+      "cam": [
+        4718592,
+        884736
+      ],
+      "events": [
+        {
+          "kind": "reachedGoal",
+          "x": 6005176,
+          "y": 1380352,
+          "points": 0
+        }
+      ]
+    }
+  },
+  "verifier_sha256": "sha256:fa15ab1775a7e2ef5b77f89c9280f6c1c43131c3faf0da07da4560ced368076a",
+  "render_entry_sha256": "sha256:009008b7ab0551cea366ad936e9c67e425d84c678f4e067a8d1d87220345624f",
+  "level_source_sha256": "sha256:7bd640fbbae17f3e6fce2b51fc131deaf63c3a3696b106a088d495b478eae9fa",
+  "license_text": "MIT License\n\nCopyright (c) 2026 Layth Abdelqader (BadCodes)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

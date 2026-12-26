@@ -1,0 +1,403 @@
+{
+  "game_id": "ext_js_claude_game_fresh_survival",
+  "run_file": "submissions/runs/ext_js_claude_game_fresh_survival_tas_s42.json",
+  "run_sha256": "sha256:6bc2ca09333db221ed730b4c3786802949a8e37ff142633c94e7c5f615f757aa",
+  "source": "8b02fe3d",
+  "determinism_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
+  "observed_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
+  "limitations": "原版战场裁去外围空白，未加载网页面板。生命归零即结束，原版在销毁核心时清空敌人并重置波号。",
+  "upstream": "https://github.com/mdkess/claude-game",
+  "commit": "8b02fe3de81755536d8cb7376fc47db093a8ae00",
+  "git_tree": "e7df8ebd9c2130cc46f0862877006f194b7f3e01",
+  "renderer": "Game.init / Game.handleTick · PixiJS 8.10.1 · GSAP 3.13.0",
+  "renderer_sources": {
+    "src/game/Game.ts": "sha256:158320705dc8afd3a36ea7b7d20ecf07126e8efeefc15267e29f027779ec244d",
+    "src/simulator/HeadlessGame.ts": "sha256:c407960ac9def667084ab1769f0ddbddd78284450509f1488c93bb7bea3d9026"
+  },
+  "upstream_manifest_sha256": "sha256:4b1f227acd4e6c3cd0979eff41658e7ac3b89ba0bb110ea59c88aa0cba77be88",
+  "upstream_licenses": {
+    "LICENSE": "Copyright 2025 Martin Kess\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+  },
+  "benchmark_driver": "harness/adapters/ext_js_claude_game/core/sim_runner.mjs",
+  "benchmark_driver_sha256": "sha256:1e255cb83f0e76ce212f4221450bfa141d7f6c9f868efa2cac3fe106344d82ec",
+  "bundle_sha256": "sha256:3dcea1dbb8638346ea6d572052798fc8acdb9e91b08fb469c44fb940f98e6b50",
+  "harness_sha256": "sha256:d8141ee23cae0097b307a3097784f3ca98a40403d2dd90fb4767455b1f9a5c76",
+  "chromium": "161.0.8219.4",
+  "headless": true,
+  "offline": true,
+  "silent": true,
+  "artifacts": "selected PNGs only",
+  "actions_sha256": "sha256:359f25712e3c891e78c600e6dcf79d455a498202aaacc1b56673ae931e6339dc",
+  "actions_consumed": 16,
+  "terminal": {
+    "state": {
+      "scenario": "fresh_survival",
+      "seed": 42,
+      "endReason": "tower_destroyed",
+      "solved": false,
+      "frames": 5861,
+      "score": 389,
+      "maxWave": 6,
+      "wavesCleared": 5,
+      "kills": 136,
+      "damageTaken": 195,
+      "damageDealt": 2565,
+      "goldEarned": 389,
+      "goldSpent": 387,
+      "essenceEarned": 58,
+      "finalHp": 0,
+      "maxHp": 160,
+      "perfectWaveStreak": 0,
+      "upgradeLevels": {
+        "damage": 2,
+        "fireRate": 2,
+        "maxHealth": 3,
+        "healthRegen": 1,
+        "range": 1,
+        "goldPerRound": 0,
+        "interest": 0
+      },
+      "speedBoostsUsed": 7,
+      "upgradesPurchased": 9,
+      "waveCheckpoints": [
+        {
+          "frame": 721,
+          "wave": 2,
+          "score": 15,
+          "hp": 100,
+          "dmgTaken": 0,
+          "gold": 35,
+          "kills": 3
+        },
+        {
+          "frame": 1775,
+          "wave": 3,
+          "score": 45,
+          "hp": 100,
+          "dmgTaken": 0,
+          "gold": 47,
+          "kills": 9
+        },
+        {
+          "frame": 2803,
+          "wave": 4,
+          "score": 95,
+          "hp": 110,
+          "dmgTaken": 10,
+          "gold": 27,
+          "kills": 28
+        },
+        {
+          "frame": 4032,
+          "wave": 5,
+          "score": 215,
+          "hp": 55.9,
+          "dmgTaken": 65,
+          "gold": 57,
+          "kills": 76
+        },
+        {
+          "frame": 5128,
+          "wave": 6,
+          "score": 285,
+          "hp": 74.17,
+          "dmgTaken": 65,
+          "gold": 177,
+          "kills": 84
+        }
+      ]
+    },
+    "actions_sha256": "sha256:359f25712e3c891e78c600e6dcf79d455a498202aaacc1b56673ae931e6339dc"
+  },
+  "score": 389,
+  "level_id": "fresh_survival",
+  "seed": 42,
+  "tick_rate_hz": 60,
+  "leaderboard_frames_or_moves": 5861,
+  "updates": 5861,
+  "passes": [
+    {
+      "trace_sha256": "sha256:584fc68c59a6b237e47c4f7db1c834605211d654cbbc191216e6118bdcacf04c",
+      "observed_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
+      "png_sha256": [
+        "sha256:04cbff6ffd366fe6b98bfc68ccce4d55dfee6e31538a3441b8c842141c7e486b",
+        "sha256:f2a9ef64feb84c4fc4443595d232285bfd247844b469b6b5a95d1847b044e49e",
+        "sha256:893f46b43747ab7e9644fe13b4bf414137e0ed5ec4dc49220df2e1ae91b890ed",
+        "sha256:4c38a4a8d63060961e38ad408406a5764bbe4bf99717d5e9e76a87d6e545101c",
+        "sha256:a246911e9a96291c896320458f8ab3285c1f6e806631566297b12a9e4c110f04",
+        "sha256:dd5eec592953610aee3e70650dd7e783fafedb459f15c23b56a29e2ed6a07a40",
+        "sha256:bacc35f53b5d712277fdd1dc1e64e481b0f580373c8ecd9ae4fb220d51f34541",
+        "sha256:1d190d6aebff51e4deb8bdf5b64103ec19b527471282421a7021580da018b602"
+      ],
+      "requests_blocked": []
+    },
+    {
+      "trace_sha256": "sha256:584fc68c59a6b237e47c4f7db1c834605211d654cbbc191216e6118bdcacf04c",
+      "observed_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
+      "png_sha256": [
+        "sha256:04cbff6ffd366fe6b98bfc68ccce4d55dfee6e31538a3441b8c842141c7e486b",
+        "sha256:f2a9ef64feb84c4fc4443595d232285bfd247844b469b6b5a95d1847b044e49e",
+        "sha256:893f46b43747ab7e9644fe13b4bf414137e0ed5ec4dc49220df2e1ae91b890ed",
+        "sha256:4c38a4a8d63060961e38ad408406a5764bbe4bf99717d5e9e76a87d6e545101c",
+        "sha256:a246911e9a96291c896320458f8ab3285c1f6e806631566297b12a9e4c110f04",
+        "sha256:dd5eec592953610aee3e70650dd7e783fafedb459f15c23b56a29e2ed6a07a40",
+        "sha256:bacc35f53b5d712277fdd1dc1e64e481b0f580373c8ecd9ae4fb220d51f34541",
+        "sha256:1d190d6aebff51e4deb8bdf5b64103ec19b527471282421a7021580da018b602"
+      ],
+      "requests_blocked": []
+    }
+  ],
+  "stills": [
+    {
+      "n": 452,
+      "facts": {
+        "n": 452,
+        "updates": 452,
+        "ptr": 1,
+        "wave": 1,
+        "score": 0,
+        "hp": 100,
+        "mobs": 3,
+        "projectiles": 1,
+        "types": [
+          "basic"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 1,
+          "fireRate": 0,
+          "maxHealth": 0,
+          "healthRegen": 0,
+          "range": 0,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:04cbff6ffd366fe6b98bfc68ccce4d55dfee6e31538a3441b8c842141c7e486b",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 1410,
+      "facts": {
+        "n": 1410,
+        "updates": 1410,
+        "ptr": 3,
+        "wave": 2,
+        "score": 20,
+        "hp": 100,
+        "mobs": 4,
+        "projectiles": 2,
+        "types": [
+          "basic"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 1,
+          "fireRate": 1,
+          "maxHealth": 0,
+          "healthRegen": 0,
+          "range": 0,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:f2a9ef64feb84c4fc4443595d232285bfd247844b469b6b5a95d1847b044e49e",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 2173,
+      "facts": {
+        "n": 2173,
+        "updates": 2173,
+        "ptr": 3,
+        "wave": 3,
+        "score": 45,
+        "hp": 100,
+        "mobs": 11,
+        "projectiles": 1,
+        "types": [
+          "swarm",
+          "basic"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 1,
+          "fireRate": 1,
+          "maxHealth": 0,
+          "healthRegen": 0,
+          "range": 0,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:893f46b43747ab7e9644fe13b4bf414137e0ed5ec4dc49220df2e1ae91b890ed",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 3436,
+      "facts": {
+        "n": 3436,
+        "updates": 3436,
+        "ptr": 8,
+        "wave": 4,
+        "score": 115,
+        "hp": 95,
+        "mobs": 19,
+        "projectiles": 2,
+        "types": [
+          "basic",
+          "swarm"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 2,
+          "fireRate": 2,
+          "maxHealth": 1,
+          "healthRegen": 0,
+          "range": 0,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:4c38a4a8d63060961e38ad408406a5764bbe4bf99717d5e9e76a87d6e545101c",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 4774,
+      "facts": {
+        "n": 4774,
+        "updates": 4774,
+        "ptr": 11,
+        "wave": 5,
+        "score": 220,
+        "hp": 68.24999999999925,
+        "mobs": 7,
+        "projectiles": 2,
+        "types": [
+          "tank",
+          "basic"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 2,
+          "fireRate": 2,
+          "maxHealth": 1,
+          "healthRegen": 1,
+          "range": 0,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:a246911e9a96291c896320458f8ab3285c1f6e806631566297b12a9e4c110f04",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 5561,
+      "facts": {
+        "n": 5561,
+        "updates": 5561,
+        "ptr": 14,
+        "wave": 6,
+        "score": 295,
+        "hp": 101.36666666666517,
+        "mobs": 35,
+        "projectiles": 2,
+        "types": [
+          "swarm"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 2,
+          "fireRate": 2,
+          "maxHealth": 2,
+          "healthRegen": 1,
+          "range": 0,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:dd5eec592953610aee3e70650dd7e783fafedb459f15c23b56a29e2ed6a07a40",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 5761,
+      "facts": {
+        "n": 5761,
+        "updates": 5761,
+        "ptr": 16,
+        "wave": 6,
+        "score": 357,
+        "hp": 54.69999999999831,
+        "mobs": 34,
+        "projectiles": 0,
+        "types": [
+          "swarm"
+        ],
+        "over": false,
+        "levels": {
+          "damage": 2,
+          "fireRate": 2,
+          "maxHealth": 3,
+          "healthRegen": 1,
+          "range": 1,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:bacc35f53b5d712277fdd1dc1e64e481b0f580373c8ecd9ae4fb220d51f34541",
+      "size": [
+        828,
+        828
+      ]
+    },
+    {
+      "n": 5861,
+      "facts": {
+        "n": 5861,
+        "updates": 5861,
+        "ptr": 16,
+        "wave": 1,
+        "score": 389,
+        "hp": 0,
+        "mobs": 0,
+        "projectiles": 0,
+        "types": [],
+        "over": true,
+        "levels": {
+          "damage": 2,
+          "fireRate": 2,
+          "maxHealth": 3,
+          "healthRegen": 1,
+          "range": 1,
+          "goldPerRound": 0,
+          "interest": 0
+        }
+      },
+      "sha256": "sha256:1d190d6aebff51e4deb8bdf5b64103ec19b527471282421a7021580da018b602",
+      "size": [
+        828,
+        828
+      ]
+    }
+  ],
+  "client_reference_updates": 5861,
+  "client_comparison": "Compared getState, active enemies and projectiles immediately after every update, before executing tape commands."
+}

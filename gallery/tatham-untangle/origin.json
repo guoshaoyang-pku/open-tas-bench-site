@@ -1,0 +1,270 @@
+{
+  "game_id": "tatham-untangle",
+  "run_file": "submissions/runs/ext_tatham_hard_v4_untangle_solver.json",
+  "run_sha256": "sha256:1a77984725168939dcbc44794ba5ee4a4ec727317779e75c7f613cc7d9ff5474",
+  "source": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "determinism_hash": "sha256:c29d6b07ecdcf65aeaaba5e6ffeea125327b6a55f7a2736923d3d44bf4934050",
+  "observed_hash": "sha256:c29d6b07ecdcf65aeaaba5e6ffeea125327b6a55f7a2736923d3d44bf4934050",
+  "limitations": "按榜单求解串的前缀离屏截取原版棋盘，序号表示已读的解答项数，不代表鼠标操作或搜索顺序。交叉按没有共同端点的边对计数。每项给出一个顶点的目标坐标，图中不含拖动动画。",
+  "frames": [
+    {
+      "n": 0,
+      "text": "80 个点围成一圈，152 条边中有 3,469 对相交",
+      "path": "gallery/tatham-untangle/000000.png",
+      "sha256": "sha256:0efd88d1562f44a2cd7aee8107375b925140466e7f117bca577e3a432dff9e0b"
+    },
+    {
+      "n": 15,
+      "text": "第一批点离开圆周，仍有 3,001 对边相交",
+      "path": "gallery/tatham-untangle/000015.png",
+      "sha256": "sha256:6c35980bcfbfc435a28484b58aa62d804b4cd2cd2c8d19113d1266479c4d7d75"
+    },
+    {
+      "n": 30,
+      "text": "已有 30 个点就位，交叉降至 2,325 对",
+      "path": "gallery/tatham-untangle/000030.png",
+      "sha256": "sha256:a8ec3d3de10caaadbd317aab4ed0f004022e467a18d7af0b5dff6d34f3789b85"
+    },
+    {
+      "n": 40,
+      "text": "半数顶点已移动，剩余 1,729 对交叉",
+      "path": "gallery/tatham-untangle/000040.png",
+      "sha256": "sha256:18eab50e535e134897b50d7281120de7ca5ccf23a295af7c507efe3038ce1b6a"
+    },
+    {
+      "n": 50,
+      "text": "50 个顶点已移动，剩余 1,193 对交叉",
+      "path": "gallery/tatham-untangle/000050.png",
+      "sha256": "sha256:1793cc55f8dbf4b03f1e9280692203a342e246d47da28ffa22fd7daf18956165"
+    },
+    {
+      "n": 60,
+      "text": "只剩 20 个顶点待移动，仍有 781 对交叉",
+      "path": "gallery/tatham-untangle/000060.png",
+      "sha256": "sha256:9591fb4b83d4869d08422606e0706afad93e0b74f95da1ef7b421c26777fdc7f"
+    },
+    {
+      "n": 70,
+      "text": "最后 10 个顶点牵着长边，剩余 279 对交叉",
+      "path": "gallery/tatham-untangle/000070.png",
+      "sha256": "sha256:3b8cc67cd7c88163ee1776d024fa61d628a5d4350f8dbcb308e75c3dd59b567a"
+    },
+    {
+      "n": 75,
+      "text": "5 个顶点还在原位，剩余 111 对交叉",
+      "path": "gallery/tatham-untangle/000075.png",
+      "sha256": "sha256:65ccd5bb88e17384f2590a85c90ffc0f1013f558569a1854866c85fd9beee4e6"
+    },
+    {
+      "n": 79,
+      "text": "最后一个顶点还没移开，16 对边仍然相交",
+      "path": "gallery/tatham-untangle/000079.png",
+      "sha256": "sha256:b209b0bcbd2932ccf038321cdfe251d52c2cd794bbe6b7d9a90da8748fa024b1"
+    },
+    {
+      "n": 80,
+      "text": "最后一个顶点就位，152 条边全部保留，交叉清零",
+      "path": "gallery/tatham-untangle/000080.png",
+      "sha256": "sha256:32bf0372f60714c5199e0c1b79d9c09a768a37e2501c79df8150b237686a232b"
+    }
+  ],
+  "level_id": "80-seed42",
+  "agent_id": "tatham_native_c_solver:untangle",
+  "rng_seed": 42,
+  "frames_or_moves": 80,
+  "final_score": 1.0,
+  "metric_label": "solved (1=verified)",
+  "tick_rate_hz": 0.0,
+  "version": "wave77-logic-1",
+  "scope": "game",
+  "actions_sha256": "sha256:3a5cbced9a2108a2504ac9f823d4ca0a7103c7bd8aea2aecbfe66e2befa8091f",
+  "capture": {
+    "upstream": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game": "untangle.c",
+    "tile_size": 64,
+    "renderer": "thegame.redraw -> drawing.c -> osx.m osx_drawing -> NSBitmapImageRep PNG",
+    "host": "macOS offline bitmap context, native board only, no window/status bar, no animation, no overlays or transforms",
+    "checks": "Render two separate processes, compare native states and original PNG bytes, decode and check unique fully opaque images.",
+    "sources": {
+      "LICENCE": "sha256:324cba4984cf02666dec301689f11806c75cee0bdef56bc81a5bdc75667dd68b",
+      "osx.m": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+      "puzzles.h": "sha256:cbab21a296ac9cf315a1029adaf2d8d659a4f6b49a533d7b9188a542699b8bc4",
+      "tree234.h": "sha256:5e10292e64c441eb445212b162c15d8f03e5ab5839b70891837783103c36a5fb",
+      "tree234.c": "sha256:25059d70746e8eb819494b551c6b76120eea86f7a62ac5770084490f09b77c49",
+      "net.c": "sha256:545823dba8e64b7068a1a841f086be367bccb5b7517964a0212b05da74a5a47e",
+      "tracks.c": "sha256:dbac4b0284ec8bda67513ae26df3a051dbf1d55867761ff3183f64753ae99773",
+      "untangle.c": "sha256:a6184d7ba3a432189b9a9cfd69d8d83e6647fb4e86f44001483729bce7d0f232",
+      "dsf.c": "sha256:59b093fd40d4cf15989a9b5d40b61dcff752064b2c8e7d702538abc329ed50d7",
+      "drawing.c": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+      "malloc.c": "sha256:9c4679518839e14b21e1dbc8c59481231f19f7b289f6a9617ff383930fd93169",
+      "misc.c": "sha256:f072026914a0ddda8ef9d2f5ce67cd8ef823757f2176664b2bbf15f6d22de0f4",
+      "random.c": "sha256:98b88773a03fdf5b02fa27ecfe96cd3383cc7d275bf58640890bfe628025e1ab",
+      "nullfe.c": "sha256:0931d3f1bdfc90ac3dde3beed1d02be894ebf5dbcfc34eca6699b7f4d431c107"
+    },
+    "adapter_files": {
+      "harness/adapters/ext_tatham_hard_v4/run_and_verify.py": "sha256:6c8719f14f4df41c4f162f617bef7c3e6c78604fed88190c3d8dcce1d645267c",
+      "harness/adapters/ext_tatham_b4_api/headless_solve.c": "sha256:413f368d0c619ccc65297e71ccf9b780ba6921b9b6f1c67a02dbbc3c385153b2"
+    },
+    "scripts": {
+      "run.sh": "sha256:de58fd0ab1130c2ef3f2d3f43566129ddf248e8c8432744367943ce9ab4e9cd4",
+      "reproduce.py": "sha256:28dab19e53ffd7ae12c21b71cd2e071aee95854d8b85bf729edb760e59739c6f",
+      "capture.m": "sha256:0ea2d28eb56ec7ef7e864bda88c816a44e6abad0e4e3a40d3e4686566650531b",
+      "inspect.c": "sha256:dc549c45be10624b7eaa504be4202746629a1d7fae6ebd41b62aa40d9fce8dcc",
+      "judge.py": "sha256:61128785175bfdb6289c79b7ff0a250908953fa6c86799bfa9aaace81e8b60e4",
+      "editorial.py": "sha256:e0b0727bbf168d5a7091ddb68a013c796fe4ba9e3dc178b42c373c3ca3f147f5"
+    },
+    "osx_extracted_sections_sha256": "sha256:e7f1b669f086ea11c4a9cdbfd2df4e7f70f3eb12f1d08993b8c1d4c75ea1c8e2",
+    "licence": "This software is copyright (c) 2004-2014 Simon Tatham.\n\nPortions copyright Richard Boulton, James Harvey, Mike Pinna, Jonas\nKölker, Dariusz Olszewski, Michael Schierl, Lambros Lambrou, Bernd\nSchmidt, Steffen Bauer, Lennard Sprong and Rogier Goossens.\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation files\n(the \"Software\"), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge,\npublish, distribute, sublicense, and/or sell copies of the Software,\nand to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS\nBE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\nACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "frame_indexing": "0 = original puzzle. n = first n submitted tokens joined by semicolons, with the adapter-stripped S; restored only for nonempty Tracks and Untangle prefixes.",
+  "hash_scope": "SHA-256 of complete canonical native solver stdout, including generated game ID, solution and status. Image hashes are separate.",
+  "adapter_replay": {
+    "observed_hash": "sha256:c29d6b07ecdcf65aeaaba5e6ffeea125327b6a55f7a2736923d3d44bf4934050",
+    "alt_seed_99_sha256": "sha256:a7aab14c1cea841b8d1d33a8894e2bb5351bdb4caab07c49e288259c3db4139c",
+    "reference_binary_sha256": "sha256:cc4cca1c9faf8ccf28138868744260c88a0606d618ca906142651bc020369416",
+    "solution_sha256": "sha256:173389f4dc0e8f5e21f4bdbc6eacb04264eee92c884490c54006c102c020b745",
+    "prefix_input_sha256": "sha256:a26c9dbea5bd4badec0787af734372879be97ca2ffb26add99aed0b920ec036c",
+    "prefix_state_jsonl_sha256": "sha256:99c344643eed6f5967b1116ffa081f9779d40a6b2339acbbe585f161a177e45c",
+    "full_solution_bytes": 899,
+    "restored_prefix": "S;",
+    "game_id_str": "80:0-1,0-41,0-55,1-20,1-76,2-3,2-18,2-49,3-9,3-36,3-62,4-37,4-47,4-53,4-75,5-19,5-28,5-64,5-65,6-7,6-17,6-46,6-48,7-46,7-72,7-74,8-11,8-24,8-51,9-12,9-36,10-15,10-31,10-42,10-52,11-24,11-34,11-51,12-36,12-60,12-68,13-14,13-21,13-23,13-57,14-17,14-50,14-57,15-20,15-52,15-61,16-26,16-35,16-61,17-79,18-26,18-49,18-59,19-28,19-65,19-77,20-52,20-76,21-23,21-78,21-79,22-56,22-58,22-70,22-71,23-74,23-78,24-44,25-33,25-49,25-58,25-59,26-33,26-59,27-54,27-60,27-68,27-75,28-40,28-63,29-36,29-47,29-60,29-75,30-68,30-72,30-74,31-34,31-44,31-66,32-38,32-48,32-53,32-63,33-56,33-59,34-38,34-77,35-43,35-61,35-67,37-40,37-47,37-53,38-48,38-63,39-47,39-62,39-70,40-53,40-69,41-44,41-55,42-65,42-66,43-45,43-67,43-73,44-55,45-64,45-67,45-73,46-72,48-50,49-62,50-51,50-57,51-57,52-76,54-68,54-72,54-75,55-76,56-71,56-73,58-62,58-70,61-67,63-77,64-65,64-69,66-77,69-70,69-71,71-73,74-78,78-79",
+    "params": "80",
+    "seed": 42,
+    "independently_checked": {
+      "method": "Integer segment intersection tests over nonincident edge pairs for every prefix",
+      "vertices": 80,
+      "edges": 152,
+      "checked_pairs_per_state": 11044,
+      "final_crossing_pairs": 0
+    },
+    "program": "ext_tatham_b4_api/headless_solve.c",
+    "generator_runs": 2,
+    "reference_binary_match": true,
+    "all_actions_match": true,
+    "status_orig": 0,
+    "status_solved": 1,
+    "prefix_count_including_initial": 81,
+    "first_solved": 80,
+    "final": {
+      "n": 80,
+      "status": 1,
+      "edges": 152,
+      "crossing_pairs": 0
+    },
+    "render_runs": 2,
+    "render_png_bytes_identical": true
+  },
+  "frame_checks": [
+    {
+      "n": 0,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 3469,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:5f71fe52ee05f61d60511202a1562d2c9f7dd2fb1586914a969e0f9ab46ed46f",
+      "last_action": null
+    },
+    {
+      "n": 15,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 3001,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:f7ac7f8069e1ec4c412df4e0141da6a4506c71c3b15a322da4fc7afa0eb3f9dc",
+      "last_action": "P14:27,9/2"
+    },
+    {
+      "n": 30,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 2325,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:4f7942a928f1f3c144bb291c70ad824d3b6d1f427b52671d9b4aa375ccbdbc34",
+      "last_action": "P29:11,5/2"
+    },
+    {
+      "n": 40,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 1729,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:041e6115a1eb3ccf7cab3cb522fd4eb1b3828cbb331de719d0f25fdc5001b94d",
+      "last_action": "P39:9,11/2"
+    },
+    {
+      "n": 50,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 1193,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:8c4389ea70d729c6e8399373858ab5db9a9bfd4c5088dc642be05ee97eb86ec7",
+      "last_action": "P49:5,11/2"
+    },
+    {
+      "n": 60,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 781,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:bb4d5b26586e50dd9caba50b74d349a04193c57d0db049069f2ce4a483734217",
+      "last_action": "P59:3,13/2"
+    },
+    {
+      "n": 70,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 279,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:a3067047b71bfa01917ae03df8438eeb4447565b94ea769cd3abf975a7567e79",
+      "last_action": "P69:13,17/2"
+    },
+    {
+      "n": 75,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 111,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:07960668562cd1941ae2d27a38abe985661d7173692a0a1c85f0a42e0b9f63b2",
+      "last_action": "P74:23,1/2"
+    },
+    {
+      "n": 79,
+      "status": 0,
+      "edges": 152,
+      "crossing_pairs": 16,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:fa79232dae89db6c9c63b9aecb9c4e58e3a5590ac920ce5401cb54dbba8ae7aa",
+      "last_action": "P78:25,3/2"
+    },
+    {
+      "n": 80,
+      "status": 1,
+      "edges": 152,
+      "crossing_pairs": 0,
+      "width": 960,
+      "height": 960,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:c330ae1363dc01c79d8fd0c5b26ceb08da426345a817006da1fbd5206a518d55",
+      "last_action": "P79:25,5/2"
+    }
+  ]
+}

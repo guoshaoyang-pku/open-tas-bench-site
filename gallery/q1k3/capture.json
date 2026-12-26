@@ -1,0 +1,2104 @@
+{
+  "stills": {
+    "verified_against_available_evidence": true,
+    "upstream_commit": "8ee934856c3f5de3c584724b9dd554314a911694",
+    "record": "submissions/runs/ext_q1k3_deep_reactive_combat_1200.json",
+    "board": "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/data/leaderboard.json",
+    "board_entry": {
+      "run_file": "submissions/runs/ext_q1k3_deep_reactive_combat_1200.json",
+      "game_id": "ext_q1k3_deep",
+      "level_id": "m1",
+      "agent_id": "ext-q1k3-deep-reactive-combat-1200",
+      "agent_tier": "solver",
+      "rng_seed": 1362185011,
+      "tick_rate_hz": 60,
+      "final_score": 561.2254,
+      "frames_or_moves": 1200,
+      "metric_label": "exit_progress_units",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d5ff014bb8a956e58dcdc83771198f407a99690fa9ae8a0ff9ae49329c171a4f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:48:18.018Z",
+      "notes": "Reactive 1200-frame (20s @ 60 Hz) FPS combat + yaw aiming + stuck-avoidance probe on unmodified phoboslab/q1k3 m1, recorded and replayed twice for bit-for-bit double-run verification.",
+      "extra": {
+        "upstream_repo": "phoboslab/q1k3",
+        "upstream_license": "MIT (audio Sonant-X zlib)",
+        "reference_runner": "harness/adapters/ext_web/q1k3_runner/q1k3_runner.mjs (read-only)",
+        "reference_runner_sha256": "sha256:531f7f9cf3b62da74a9f88fcb99d75f1c5de3d35ac9ef0ea2b676c4e7d3eb907",
+        "runtime": "headless_puppeteer_swiftshader_webgl",
+        "win_condition": "entity_trigger_level_t reached (vec3_dist < 64 -> game_map_index > 0)",
+        "solved": false,
+        "level_exit_reached": false,
+        "exit_frame": -1,
+        "exit_pos": {
+          "x": 1952,
+          "y": 416,
+          "z": 992
+        },
+        "start_dist_to_exit": 1281.2993,
+        "min_dist_to_exit": 720.0739,
+        "final_dist_to_exit": 720.1077,
+        "action_encoding": "[bitmask, mouse_dx] (bitmask: 1=W, 2=A, 4=S, 8=D, 16=Space, 32=Fire; mouse_dx: int movementX)",
+        "sim_trajectory_hash": "sha256:5e8ead7afce0e912a3011504d432013bacc497bb89cb4655b6711177e20d8230",
+        "start_state_hash": "sha256:99f926824e24530ad00eac63a804d4472421a479a7678192c9391d456c801d8c",
+        "pixel_verified_double_run": true,
+        "pixel_final_hash": "sha256:e2f00b594d6a2e2c17e74f867688511d77932cfa0a6e8a5cd8375f028a345dfb",
+        "first_pixel_drift_frame": -1,
+        "first_sim_drift_frame": -1,
+        "rng_final": 431030,
+        "timers_fired": 40,
+        "shots_detected": 20,
+        "enemies_killed": 1,
+        "start_enemy_alive": 40,
+        "final_enemy_alive": 39,
+        "start_player_pos": [
+          1088,
+          720,
+          96
+        ],
+        "final_player_pos": [
+          1331.9991252928708,
+          696.0000000000024,
+          755.8771157286772
+        ],
+        "pos_delta": [
+          243.9991,
+          -24,
+          659.8771
+        ],
+        "dist_moved_xz": 703.5434,
+        "max_xz_dist": 703.6516,
+        "start_player_health": 100,
+        "final_player_health": 96,
+        "min_player_health": 96,
+        "player_died": false,
+        "death_frame": -1,
+        "final_game_time": 19.999333333333336,
+        "run1_wall_ms": 8317.19,
+        "run2_wall_ms": 9969.5,
+        "fps_run1": 144.28
+      },
+      "action_count": 1200
+    },
+    "historical_summary": {
+      "name": "reactive_combat_1200",
+      "solved": false,
+      "sim_verified_double_run": true,
+      "sim_final_match": true,
+      "sim_trajectory_match": true,
+      "first_sim_drift_frame": -1,
+      "pixel_verified_double_run": true,
+      "pixel_final_match": true,
+      "first_pixel_drift_frame": -1,
+      "frames": 1200,
+      "game_time_s": 19.9993,
+      "wall_ms_run1": 8317.19,
+      "wall_ms_run2": 9969.5,
+      "fps_run1": 144.28,
+      "shots_fired": 20,
+      "enemies_killed": 1,
+      "start_enemy_alive": 40,
+      "final_enemy_alive": 39,
+      "start_player_health": 100,
+      "final_player_health": 96,
+      "min_player_health": 96,
+      "player_died": false,
+      "death_frame": -1,
+      "pos_delta": [
+        243.9991,
+        -24,
+        659.8771
+      ],
+      "dist_moved_xz": 703.5434,
+      "max_xz_dist": 703.6516,
+      "exit_pos": {
+        "x": 1952,
+        "y": 416,
+        "z": 992
+      },
+      "start_dist_to_exit": 1281.2993,
+      "min_dist_to_exit": 720.0739,
+      "final_dist_to_exit": 720.1077,
+      "level_exit_reached": false,
+      "exit_frame": -1,
+      "timers_fired": 40,
+      "rng_final": 431030,
+      "page_errors": 0,
+      "console_errors": 0,
+      "http_errors": 0,
+      "sim_final_hash": "sha256:d5ff014bb8a956e58dcdc83771198f407a99690fa9ae8a0ff9ae49329c171a4f",
+      "sim_trajectory_hash": "sha256:5e8ead7afce0e912a3011504d432013bacc497bb89cb4655b6711177e20d8230",
+      "pixel_final_hash": "sha256:e2f00b594d6a2e2c17e74f867688511d77932cfa0a6e8a5cd8375f028a345dfb",
+      "pixel_checkpoint_count": 11
+    },
+    "historical_hash_coverage": "Only frame 1200 has a published pixel hash. The historical summary gives count=11 and double-run success. The other ten are fresh checks against the original sampling cadence. Extra action frames have independent repeat verification only.",
+    "published_fields": {
+      "startStateHash": "sha256:99f926824e24530ad00eac63a804d4472421a479a7678192c9391d456c801d8c",
+      "simFinalHash": "sha256:d5ff014bb8a956e58dcdc83771198f407a99690fa9ae8a0ff9ae49329c171a4f",
+      "simTrajectoryHash": "sha256:5e8ead7afce0e912a3011504d432013bacc497bb89cb4655b6711177e20d8230",
+      "pixelFinalHash": "sha256:e2f00b594d6a2e2c17e74f867688511d77932cfa0a6e8a5cd8375f028a345dfb",
+      "rngFinal": 431030,
+      "timersFired": 40,
+      "shotsDetected": 20,
+      "finalEnemyAlive": 39,
+      "levelExitReached": false,
+      "frames": 1200
+    },
+    "checks": {
+      "control": {
+        "startStateHash": true,
+        "simFinalHash": true,
+        "simTrajectoryHash": true,
+        "pixelFinalHash": true,
+        "rngFinal": true,
+        "timersFired": true,
+        "shotsDetected": true,
+        "finalEnemyAlive": true,
+        "levelExitReached": true,
+        "frames": true,
+        "recomputed_trajectory": true,
+        "state_hashes_equal_control": true,
+        "event_frames_equal_control": true,
+        "offline": true,
+        "errors_absent": true,
+        "final_hp": true,
+        "score": true
+      },
+      "capture": {
+        "startStateHash": true,
+        "simFinalHash": true,
+        "simTrajectoryHash": true,
+        "pixelFinalHash": true,
+        "rngFinal": true,
+        "timersFired": true,
+        "shotsDetected": true,
+        "finalEnemyAlive": true,
+        "levelExitReached": true,
+        "frames": true,
+        "recomputed_trajectory": true,
+        "state_hashes_equal_control": true,
+        "event_frames_equal_control": true,
+        "offline": true,
+        "errors_absent": true,
+        "final_hp": true,
+        "score": true
+      },
+      "repeat": {
+        "startStateHash": true,
+        "simFinalHash": true,
+        "simTrajectoryHash": true,
+        "pixelFinalHash": true,
+        "rngFinal": true,
+        "timersFired": true,
+        "shotsDetected": true,
+        "finalEnemyAlive": true,
+        "levelExitReached": true,
+        "frames": true,
+        "recomputed_trajectory": true,
+        "state_hashes_equal_control": true,
+        "event_frames_equal_control": true,
+        "offline": true,
+        "errors_absent": true,
+        "final_hp": true,
+        "score": true
+      }
+    },
+    "runtime": "HeadlessChrome/153.0.8010.36",
+    "gl": {
+      "online": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "width": 320,
+      "height": 180
+    },
+    "method": "Isolated offline headless shell, DevTools pipes, in-memory resource fulfillment. No audio synthesis or playback. PRNG noise draw counts kept. Exact stored tape. Native WebGL readPixels RGBA bottom-up, PNG RGB top-down. No DOM, resize, adjustment or overlay.",
+    "reproduce": "sh /private/tmp/otb-arena-b4ntYTOs/q1k3/replay.sh",
+    "events": [
+      {
+        "frame": 11,
+        "events": [
+          "shot"
+        ],
+        "hp": 100,
+        "alive": 40
+      },
+      {
+        "frame": 71,
+        "events": [
+          "shot"
+        ],
+        "hp": 100,
+        "alive": 40
+      },
+      {
+        "frame": 77,
+        "events": [
+          "player_hit"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 131,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 186,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 241,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 296,
+        "events": [
+          "shot",
+          "kill"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 371,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 431,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 491,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 551,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 611,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 671,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 731,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 791,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 851,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 911,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 971,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 1031,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 1091,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 1151,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      }
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0001.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:c25a27562626a5a36f7a8752d521580a08614a74b3249810cdbd58834d834d77",
+        "rgb_top_down_hash": "sha256:1ecb8df64a05eeaf4a562044acb506765cd14aa852cec19606103dc61d4b4387",
+        "png_hash": "sha256:f2fd59b2656e475038c1a35ee95fbfbd06472c0b75d7cd7391f9d8c535061017",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 10,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0010.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:bd3a42b03825510f09df81006ebf641378c00fc2678c24d3763fbdfc5c392193",
+        "rgb_top_down_hash": "sha256:c5a0feb047236fb54e61a03fa3eb4771c5d6e06c44c193c24afecd7d2deaa90c",
+        "png_hash": "sha256:81e139b38b1af0e068e1214aa5a82e2066336bd0aeb5ecc362a1a09b3cee20e9",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 11,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0011.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:11fbe055104d55d11ce71a9a296443dd9741459306ccf6919c6089e81314b2e3",
+        "rgb_top_down_hash": "sha256:f294de415023232cccb6b44a805c4702609b3baecb12806cdd48840c3969f8db",
+        "png_hash": "sha256:9f600fdb4c9f5743557ea5837be9796086c9d19050cd75f349626a8bb484e9f3",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 12,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0012.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:21fd578b5e0a81bf1b0ba474a01b0453a4233467c59f6cc8c41cda9193f542be",
+        "rgb_top_down_hash": "sha256:29423719535be5e43a313010dcad661c65427231a9637570f84069970cc030f2",
+        "png_hash": "sha256:cd5fb4de808c5822ac2e0285f64675543d96d417d873740020c8c585e3da9a7d",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 14,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0014.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:0dc8bac81d9ee56373dbc721f5389393a279c1e4f9d82160c6fed53b74d442c2",
+        "rgb_top_down_hash": "sha256:b8d58f89850143f1a6320d31078556b2a22f1a59f679f0ed44372d1301a88f61",
+        "png_hash": "sha256:76651d5c5aec1dd6a095163803d993e27b4dbd23dba097bb24e571cff48e0721",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 17,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0017.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:68dcb21ced4de9103764335bac971fd832c4da80c830484f03a1e87222722fa3",
+        "rgb_top_down_hash": "sha256:6e9e30adac4c83f1a6f1277d4a35db0f99d7952674f9e936edd164952d06fdd5",
+        "png_hash": "sha256:e623d6f61ad126477cbca24b30f8aaa5fae6b6bc01de014c948f92017e2b43ec",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 22,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0022.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:1bede6ce0c421b2f4ade334e429e887508a3a793097aa23d9c71003e0cf1f3c4",
+        "rgb_top_down_hash": "sha256:2923964bdccadc519fe677f849a694df96bf9fa1c67010577ebb81b7b8119813",
+        "png_hash": "sha256:cd71fcb7152dffa88d38a199edcae75269c184945a33a5e5d792eb2cb93a155c",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 65,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0065.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:9d24d5496bcc4e62f43ed3cb18ddca4c8dbd6af0a055c51799744f6a6c469556",
+        "rgb_top_down_hash": "sha256:9f8c62732cec882a670c8fd1ab8e7c3b2eea5330cffea6c716457f01fc18abe2",
+        "png_hash": "sha256:917896657eba9c0eb8fe51dbd96d90d5c9ee8cd99ba9e493d1ed488af5be82d6",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 70,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0070.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:dcbc2a9d091c14be1620d8ebcbe75f46d6ab5f3354fb8aba23315c017e9afa13",
+        "rgb_top_down_hash": "sha256:8c575964baeb9d98398362a619eabd8530e622d2441e868b191eae9cbd3789b5",
+        "png_hash": "sha256:bd69662e9295fc27d5067a0475eb5d4a8e1ca4fdd27b1cc0f91bcc68c75bfb61",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 71,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0071.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:1bb2051df26db945b7f9971841fe06e733b543ed86719ef021874988d5e5501a",
+        "rgb_top_down_hash": "sha256:318d2acee33335ef68972d9e7eaf1f8c3c74f532b5294dedc3c2a3b39cd54dc8",
+        "png_hash": "sha256:37547259d417cda109eae13cba635bdf618f4570127ad4810ec507dbcd19a32b",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 72,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0072.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:f5e92822a0d61d91f63d8802546da2785d8ca57d0da05c92808998ee3144576a",
+        "rgb_top_down_hash": "sha256:467675b8743caab62b09e7b074b22b642d8de18b1e738e68b58888c249c6f67a",
+        "png_hash": "sha256:8604f8049193e382556bd7246413e9b9fb34df24ee4f70d979cac42fb613b2b2",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 74,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0074.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:eacf6b6d5f8975ace9d259903c013fc75552b755cf970638328c61c1bf6d8271",
+        "rgb_top_down_hash": "sha256:9b80d0c1aea9569371cf1a498788f75995a1da7cea5221476651ee271270f487",
+        "png_hash": "sha256:cfd6e232779ed7d78ca132bbd4066882dca2e50a8e90feb6e3311090130fcefc",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 76,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0076.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:91fecdaebbb13a3a36fd97a55b16c0b11edbd9f872da17ea620450fdfbfd0f81",
+        "rgb_top_down_hash": "sha256:255aa76ac12d15cde9892182a479b4270b80db3307bc2cb743a916d587cd6b4b",
+        "png_hash": "sha256:201979fa1f044a0741dd33158e423d6d3a20ca2ca7c6c90162d314470a36bd39",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 77,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0077.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:22b1401a83f9cdb2e2ab12e2c0893d8a9f98b4457c2ca089b5249c950caef9d7",
+        "rgb_top_down_hash": "sha256:e7ec50991b6f170ba2778f26d92926572eeb9df593cea562477a26c827e85423",
+        "png_hash": "sha256:de4a1266b14a273bd8174cefbd17349dca1faa1e9b6b0d1f5aafa3b3382c30e5",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 78,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0078.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:5de4b145a78137279b0a0db5998b3fc01e30274a8957d508c83f35d57fb72b73",
+        "rgb_top_down_hash": "sha256:1bbc1004fd94fe8521d3d3de37f0adae5afca79c665f83e7e85732fb48e4e03f",
+        "png_hash": "sha256:8569bdf13b1663244eec96e16ba4fc762dffe89fc30834d882d4b4d27241876c",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 79,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0079.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:a5d6c1c8c02d0e6cc882ee125218c047453840f860bd24bf65102c4c548ea320",
+        "rgb_top_down_hash": "sha256:d54290c7d72874558c1e06f9ec9d023e3df2c0143b56f86eccca6db3584a24ad",
+        "png_hash": "sha256:62af7b1c98d6f6321510e991b78c1aafb2676e137e7ba98ebb41e20668243b37",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 80,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0080.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:0c390f9cf8e10ca573707ba90272614e2ce25e02a18ef464a1913984ac771186",
+        "rgb_top_down_hash": "sha256:75bb2c6ea59038a6c18e8b5d0fe1b95e808ab145024e41ab815a398a3773f94a",
+        "png_hash": "sha256:8b533ab779c3869d724ff1db96bdd3b9c64e976678d78bfc44479f92d8a9dfee",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 82,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0082.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:c49edefde981abee5a62443b5dfddfdec3f803224c70840ea0c7b9669525f721",
+        "rgb_top_down_hash": "sha256:41397b0b9f64608adb80b69ed09de69b82d47656a533345f9ff4aed8bb00ceb5",
+        "png_hash": "sha256:e35e6f39d5e7eaf7538e5544a166597a34e109495fc42037e674da247d14e3f3",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 84,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0084.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:8cfaf99dab4e6829e984163a427c3f3ce0be6c1b4c6c86744b5231134f0770c8",
+        "rgb_top_down_hash": "sha256:8883cf5cfa85b482ee243bebc1c3bff70a4af42ae88135b56549992d22db2efd",
+        "png_hash": "sha256:5f193cb15315ddaf3308d1fd965c85dba04b678c8abd09f80485822b1475a4cb",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 87,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0087.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:89e8306a9531f4544af93984ab5abd11afd8856b8ef6e20e2b2e883acae8e279",
+        "rgb_top_down_hash": "sha256:fe4479240181f9c86e2d1af38700e8156d6f27126b53de4627cadd19248e9302",
+        "png_hash": "sha256:2892a5938f2c890ba42f4b936933c06b1ef8d4d4f5619fcb830a17a61ad5d22c",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 92,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0092.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:2737a4170f1a756af899c148d41fa3ed8de28c269196082e777917c9fa4de7d2",
+        "rgb_top_down_hash": "sha256:0856594a3e04c36b34694f9d2a4dbb78e07773858bfcf6a88d6a5dab8167e783",
+        "png_hash": "sha256:50b2032a24ee2472510db12490d16a4412b7892dc74298552541598cf6139eb1",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 120,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0120.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:f310a37251f5e44e4a7ef301e1e8f0f928a1994613324944b55aa658351df469",
+        "rgb_top_down_hash": "sha256:69936d0105869353048beb0717615974005923d721677dab74a66f0ffc1f2256",
+        "png_hash": "sha256:c959dba1ce232f649af26579cff5b1505d2fc16b49b44e5ae5c9ab894c47a4a6",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 130,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0130.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:28b204f4b4a5623cda32f753f01f7864e0cf61ccca15471ab3bcb3a553ec9a7d",
+        "rgb_top_down_hash": "sha256:13cdf5effcc28ccc1a505df14e1b24013234f48091cb6d30dc2c8fd23adce000",
+        "png_hash": "sha256:5e9dc738c9499f55f280a77c0b277e2471218bcb2491cfc721a243fdc5baca4b",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 131,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0131.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:98ab3adb901f53e94c4745053bb93f9cc293c34346a56e89a2df9687d418d1f2",
+        "rgb_top_down_hash": "sha256:8c4c8a73c9f310a98bbeb621bdee7f9c383a86dd0f2df0fe7674cf54cad5f882",
+        "png_hash": "sha256:01a33a839ac5ab1a4853067bdd83e09bc9e35a81480417bcee81ad7e68997e4a",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 132,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0132.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:e8a4708fe9fffe6385c61a44409a0d22fa6922227e3e95f3acfb51bfc05bb8f5",
+        "rgb_top_down_hash": "sha256:f838a0edfd45e09c62a38610d0a6f59ab62f1e843558ed82773400b9c146423c",
+        "png_hash": "sha256:296d1e3f74febe985f062b97ad5b567a969fd3c1f4c1d68e346860ef1fc86239",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 134,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0134.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:c13fd2ed9e458c2d6ed15716561e0a35d18b539d7a24d8fc9b6878534a31ca93",
+        "rgb_top_down_hash": "sha256:d61580abe9fae31c76851cbfe22418d97f53d83249cd49c73a7e607202312bd7",
+        "png_hash": "sha256:1532d8d31aca2f50ca6910e799aff7d608750f707625220582852c60d9175b0d",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 137,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0137.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:b8c76406e6ef2d5db90e0261a58555472df9118dd4dc71fd0de36fa48c8ed69e",
+        "rgb_top_down_hash": "sha256:5b96c2bec703cfc3212765e23dd74607cb2c3ba3766e7c2e07c60c3672fc8d1f",
+        "png_hash": "sha256:7145684b577415fa7f25e710724c274e22d8341d6f4c44a03aeb95a0b4cdc4d8",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 142,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0142.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:9ea41e0c00d36618519bee16e9c1adc7f26da89b5ba5f094b41e7ff20e0927e5",
+        "rgb_top_down_hash": "sha256:ece76008aba316fc20284bd48ae7d4b9d7c7a1b26208357039775434011f5db1",
+        "png_hash": "sha256:d37e4d7ef734b80a2adfd8da69477d64f8202bf7b0ad8402e8c6b8d75f3da997",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 185,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0185.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:1ade44cab15f23c2b9b963e5f4185eb02af78206affffa272c8c64adf7fbbada",
+        "rgb_top_down_hash": "sha256:ce2a7f66a0060a41c470fae38e824316a16db4a47a10c5af17cb37f41eba6cf1",
+        "png_hash": "sha256:57ee3d978b76a0a95b2541b0704b2b043041c5ab51c0e996092429db783cb8e6",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 186,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0186.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:d9536731583705baf135789bccc34635917ab67110d81a8e2eb0ef8baa7a4d78",
+        "rgb_top_down_hash": "sha256:6e2c7d5b805351df718962943818ee17850a27038712692c9ab4ed574472b181",
+        "png_hash": "sha256:ecfda6a5426dd5b80fc6886fcf1e0f0780a76f8aa7cc3094da69016dfdcae181",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 187,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0187.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:e8b2122809f8591d544646c08d174e8866b25eb6c789a5823b9bbe4221968b4a",
+        "rgb_top_down_hash": "sha256:e2f803b03febc3d8d32eec09e6504df233de1ad7372399038ad5b868134b4e86",
+        "png_hash": "sha256:19fedd1ec7879540e5dea1893823979b249c3bf948b17340f52d11dd4e35be38",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 189,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0189.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:2cdf15485ebf8ac1d6d286460244db248d48ff9058383f1d1a23075b9622e3e8",
+        "rgb_top_down_hash": "sha256:ea34a0cdd9aa94d00deafe8d401e1d09ad302fa6f2f992ce017b64a78ef8e721",
+        "png_hash": "sha256:4530783b6409636f67bddd8da3106875abe192f86af36023dff3db7eacefd6af",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 192,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0192.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:579576295fc5d23bda94627a758a7807183e0cdbcb2efaa1c17121fd80fda272",
+        "rgb_top_down_hash": "sha256:55e00fa0fd4623a7f8cbfc881fbf6b0a1469d1c6d50efa43cc67817fe80fd03e",
+        "png_hash": "sha256:3af9d0756fe42d661e779460281e372ed9387a3de8e51e532ebe58c0ce1a2aa6",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 197,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0197.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:27b9701b344bc2996599a911da6b3a3682f7ce11fce18b932a1fab935ce635df",
+        "rgb_top_down_hash": "sha256:bd0590f2a0c0f612cd70dfe8238443a2b34128d78eb8ffdbc5fa8d55bcd03b0e",
+        "png_hash": "sha256:b1b1177c26fa4c23872bc4d82bcd8cadec113c17b61bd456d06bd6b05e13e850",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 240,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0240.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:1af51c60da833fee634fa5ef49ec5947e7fafb7a7394195008cbe122acb25550",
+        "rgb_top_down_hash": "sha256:4a1426697b62662264e37deda4a5eec23c21d0018be8a2265368bd9a39b3dfd2",
+        "png_hash": "sha256:e91b2d79b0bbc122510eef4dc97d328ca9b0ba81dbf104d530964fe0c52a4e46",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 241,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0241.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:8078e13619a3a95c71c65da4f5e9e806c1125b0899bca789e244d6fafa82f550",
+        "rgb_top_down_hash": "sha256:dc82ebbd39906561afa581c70091201195f1e3afb4f3bc87a4e26b75e56b80e5",
+        "png_hash": "sha256:d7e0eeb1c0abb3070ca9e9dcef248cbf49afdd5d717ead9b4ea2565e3edd460f",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 242,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0242.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:803ce653fbc2ea1fb0cc0315c16e3871d40217dd37cd89e189158e4356e80bb1",
+        "rgb_top_down_hash": "sha256:56b1ad0e98973c5cce9293dec8e7d6f38906e4e6794e9f33faec9594222d775b",
+        "png_hash": "sha256:72268880a27073f9f5742820b4fd21022dcc05d6e423d33f752ee536b79a6809",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 244,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0244.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:6ff68b7d2deb6b47debc0968ee77150fead0fcbbb00f6ff19496a9480e97346b",
+        "rgb_top_down_hash": "sha256:8c6ea75f876542ba668a8302787f31f1fdd7116b0d7c6ef975085db5468428d9",
+        "png_hash": "sha256:6111f2b0f99317d495bbb96c7577dc943a7e8abb6e798ed92e41b8a67b8cb3f3",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 247,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0247.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:44f0a8e0ead2fb707dd4a423085b6594805eddbf144db640b84319036cc5525c",
+        "rgb_top_down_hash": "sha256:87a6a86a4abb9671b0658bcf03e8782711b74e5d75f60e97d0e5c570ef52fece",
+        "png_hash": "sha256:4e6cf196e2af4050dacb9bf8c03a1642f99a966b55205f79ab6add009423dd86",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 252,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0252.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:a3d7ab5640f18e5947e0b47bba991ed55cf4a4df3888f5f577e0761a6707bf3d",
+        "rgb_top_down_hash": "sha256:d998be33c475bc81ae2aefbfa7af6176cdf9c3466a610ad4cb98f858f7314511",
+        "png_hash": "sha256:427e07522732f1131c92ebe01e02328dc4354542e763d36ffd6ed89ae8c99faa",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 284,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0284.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:b5eb18ba3323608a7006a76e2cac8c7bd8d51e2f61e3394f59192df34c74a96b",
+        "rgb_top_down_hash": "sha256:b0b357936acff324e80a8f4ca2ddf040ee34eb2fbcff09f0c1d6f3c3eb7eeea6",
+        "png_hash": "sha256:02eb236c87c83bc5b1f6c1e64b234841543d41c327157444b40e08e219ddccf5",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 290,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0290.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:11f18473c63517067d31bea1ed79a2ac87aeff03d3f7ac2516e70d0da190876b",
+        "rgb_top_down_hash": "sha256:2f6a213813b6b4e9421cfcbdfc9bde8a175d98ebd83560bcffa46e0e1448620a",
+        "png_hash": "sha256:fe13cce8f60ee61b960be78ee4cc57b7c6409dcab351c8a3443d065c21f95864",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 293,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0293.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:634ef0d54f426148a135b7f0fdbb5e58e18a97a0f36c3a1be588a80215a6a5ec",
+        "rgb_top_down_hash": "sha256:ea8bebf8a2de33bc517eb2ca8846f65133a92d8fe76519e74fbb40c27e5b21cf",
+        "png_hash": "sha256:c0ab8d5f2d08ab533705197d5119a184519ae143b393a2a776267a1dab604c18",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 295,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0295.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:7c95f450478b42f6ce173ac5556857e63762b981331e02a4887e0af3d880a6dc",
+        "rgb_top_down_hash": "sha256:7ceed6ba93f92ff6b2bbbb9445ecd699ab0d17519d63c4c9e349b635d0ef5124",
+        "png_hash": "sha256:3bb524b8a9e971069befb6b624a1e71e7afc259fcc4fb11efbc69ff9c187866d",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 296,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0296.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:d5f11df808cd9c922dad007a1fb27007355eb6ea4ba5f7d5dff37b0f4353f4f3",
+        "rgb_top_down_hash": "sha256:bc02b5afd51377f7e848a45d8a7aafeb1c3d32cb863acb7dca82bdad2d966332",
+        "png_hash": "sha256:056ea6b7ef62982c17343baeb51c2773cff91c10ccfd53b0661a2eb6b1989d61",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 297,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0297.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:84c552b4d65bdf776fa0b8970b2519ab76a070f4db2d5bf2be86e1c86662a321",
+        "rgb_top_down_hash": "sha256:17f6ea78a45667586cfe6af962ad9840f08fd7e9000c6286cbf4dcdc67d31da8",
+        "png_hash": "sha256:2b2f8d5755a34d048220bb8a53a4ceed0643aa692f2123766fbed9f6649ca96a",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 298,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0298.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:b9e2d6d7b4b7197a5d9ed586447d0a35217abd6806b6a87dac42ad104274958d",
+        "rgb_top_down_hash": "sha256:84a85245e13a6ce26dbacc18278b8cc67a67688c7d282e91c387a23eba581709",
+        "png_hash": "sha256:31648fcdf2af169b65679bc35db8477f3e1de3939b42c73150af42b12df2273f",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 299,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0299.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:30c6798086c08328cb1810a4f17c8a68cfc288e4a691d742eed72d1e9bdda94a",
+        "rgb_top_down_hash": "sha256:23c16c3541727eef7c5fb578e7496520780fbb855f31c43c438cbdb07cdd72c6",
+        "png_hash": "sha256:8dfd8d7616a664accb3a0cb2fc4cf05f6fdf82fa900ee62a3249337c221c95f5",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 301,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0301.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:59acb5b9be22b3641de77a86603bc72f0176a1fb7d72f72424f31b5cd5a850d6",
+        "rgb_top_down_hash": "sha256:2c3f7e573b5656e74fc9a998dc678647501fc91188d8ce809b2ccd591fcd290b",
+        "png_hash": "sha256:2177035aaac0abea0b93726c6bd327e594d2b8ea397ac6ce2802d5b0d235d528",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 302,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0302.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:f3c4ededb99172083b51c009a38d46bdc66c15f33914b05b239b43d745a4aac3",
+        "rgb_top_down_hash": "sha256:67e7764d74a39a746c2db5bdadb84a7e5d68987ce76dddc915b814251c3223b5",
+        "png_hash": "sha256:8d8596eee864b93f0856ac1753dc5cfb1ad4b4a73d2818666599f73a618ce177",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 303,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0303.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:a7135374deee0f321253dad4a0386390a54ac97b245ca7344aee9072a9bb7c79",
+        "rgb_top_down_hash": "sha256:400ba1263632f931d91f151416122cd1b6fd279e92c505657160340be7ab9213",
+        "png_hash": "sha256:00d68eff76be9455a82acf6a3bef72b6e40380ba1cfe4bb8ab977415aa0bcec6",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 306,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0306.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:29b7758fcdfcb7b0f0cd773c3eb043ff5302eb8bccc1fce407ca097f86ad619c",
+        "rgb_top_down_hash": "sha256:28014fae7a5a1a563160a0aa0ae50ac49cc9576f2a13b6376ad00aed241dccce",
+        "png_hash": "sha256:89c4e6b5c60068a362fad6f6c9dcc1ba0bd4c5458d4257c8a203cebfebffe8d6",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 307,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0307.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:0c2dbe8ec0f6a0ff8867e6f26392a2a0f315dab8fb1aeb71d50e60ba7658dda4",
+        "rgb_top_down_hash": "sha256:7c93355ca12e5d25d2660c0cd1d7a81d6ce5b8f5c4969dc0942c2d93a0981e8f",
+        "png_hash": "sha256:b0a6e4ddf42723ec56c0b8d73965f7fa0dfecb721aab1c99735a5f921dbce6b2",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 311,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0311.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:3e460290a611a483e6d8479c80280ecf6e4b5fbff78cfd9fca6b16a572f6ffbd",
+        "rgb_top_down_hash": "sha256:7b1324ca18c3ffbe2cbf4f8077d5ae67acce09e529791e4d820dbb2472da6c48",
+        "png_hash": "sha256:306c82d46dc0697d82ad94ae9ca423c3aa34e5e17f4940145b5e12a33ca06cd4",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 360,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0360.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:850364d460ba09c0fd17eed2aa049084fd546883aa119333ce0175b7dd7351c2",
+        "rgb_top_down_hash": "sha256:d3600aa7bb6b1ddc279dcc7c27853b75372f49e8af4a8729744cefc3794437ad",
+        "png_hash": "sha256:8ef5d373d3fd268735f8c86a975a465dec4333c27cb19a0ff7632e2daf124679",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 370,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0370.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:356dd3d3921d90c66e2250a1d71bf687429ab32c930408911888a9fdc084e07e",
+        "rgb_top_down_hash": "sha256:2e43483c1a72fd31ac2bdfaedd610f74b0c3b1a45521de9666b2b399c6591aef",
+        "png_hash": "sha256:23a39ec5423906768b6b65b2ce73f53e5aa872d9b32f3b5ae5ea4a20168df835",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 371,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0371.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:32b548f718273ec9e6bdc1f84ad15411430ec9a59984c9fc699f23572bbc4260",
+        "rgb_top_down_hash": "sha256:827c198204fd1747411b90971e739fe50196e9732cfc2d1d8d589eb70174f739",
+        "png_hash": "sha256:15a3ad3aaf0cd2c08290ecb5b5229c92f3c77204e9f31fb09a226e400e0fd1f2",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 372,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0372.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:bf364ce74192a5fa465aacd869452088feaa5ba6b4308bfa41f9fa4216bd2c3f",
+        "rgb_top_down_hash": "sha256:c51fb4d10d4cd7385a627f14474e1e6dbecb2ddd3173a11265539d496d34cc99",
+        "png_hash": "sha256:80672bfe6decc7b548cc4591425936606337ffca4fa308726fbda7dadfb43293",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 374,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0374.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:43501676ccf5aca695557c39658f67295f8bab3e14d12c8de581d8f727a1969e",
+        "rgb_top_down_hash": "sha256:6e90c790968b4c8def24a77f7ab0bb75bb72c40e8346a5e8a13697371a873954",
+        "png_hash": "sha256:124016c85a7afb04920dc5502f3e6df675bfa134cbd78c95eb51f970f0df6f8d",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 377,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0377.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:e2d30f279891668bc92835f85db26e867d8321b3107ed74b7a7776c343f74885",
+        "rgb_top_down_hash": "sha256:9811b105b9ec0ab52961331c4b87a521f00c43979d8a58463c279328e04b5913",
+        "png_hash": "sha256:92c32acc75f9c007347c42ff60252029eb91e50a5d55213e8e276f972f6ac153",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 382,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0382.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:e40e3193a31b12530094aa41280803efd19ae4ce9f32776ffd5d4f916c2645da",
+        "rgb_top_down_hash": "sha256:05dc16c4aaaa40c8ffef3a835878b9398ec94aa4ed73ec70b248efc7963dd564",
+        "png_hash": "sha256:26575d89e5fb29f795022cb7b9414c330385a8d7cb7d3547a0448e8300d540ea",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 430,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0430.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:67c92636747aa11bd070e02fce2c07ee1e82e8ee111831ceef1bc504fb8614a4",
+        "rgb_top_down_hash": "sha256:39a8f4059006c24d24e2b4b9f6605cc617e4470af58cbbb66c4e0231bf23ad45",
+        "png_hash": "sha256:ab6ce0b368692b1c019864b967624f1c709888babb996cd8489cb89999de5015",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 431,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0431.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:a6ffd9085864a85abb02d98ef77c3656b62eb238088e0d5d137dc4b11ae8dfda",
+        "rgb_top_down_hash": "sha256:475e748919f559724faec68463457f532d2f130cfa07d2c53f20eb65e8e5709d",
+        "png_hash": "sha256:317e4c1b62705731c787377a965bcf7a4f4574b91aeb83949a093299e76dea1d",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 432,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0432.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:492099362b3c43e13d4b566af9d748f107b8b91b7961b97976f60b5821cdb6b5",
+        "rgb_top_down_hash": "sha256:b0ac2985b36a7d41a5181654dde334f3788dab443463210c6f6055b7027a9ada",
+        "png_hash": "sha256:4a3ff894d44682d7bc512cc62cccac6f46f3a27536aa51875eeed2ba238fa291",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 434,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0434.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:ab777596775d93ef4fe8d3c296d463511ce7159c5de5a04e1855ab3d578c2047",
+        "rgb_top_down_hash": "sha256:2d2c7161d039dbb79c33b4a1d5a6c46e07c2b7688d910f1272e49226d6030eb4",
+        "png_hash": "sha256:5afb7078e2f6eadf7a50653297da5aaded89a1dd03df4e1cbd840375a124da0a",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 437,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0437.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:57d5e0e2e9d45419c490828af92a61f56ed9c03f5a611256b252f2833cc52621",
+        "rgb_top_down_hash": "sha256:e2069da4ca1388d972d839776397a1736e23b357a895cd09d16110c8160c1a7b",
+        "png_hash": "sha256:98f0f0d5f3e8fce6047f089cbb84ce66631a0161b9713227f1eb4538e723eaf1",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 442,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0442.png",
+        "width": 320,
+        "height": 180,
+        "kind": "additional",
+        "rgba_bottom_up_hash": "sha256:63fb4ef53d1df50269cf5e78b794d9bfc0a89dd029e769847e57b39868fb994f",
+        "rgb_top_down_hash": "sha256:c2b1bcc0b69f8b890584d308880f37f9113c4016e49133d3543a253ef75024e3",
+        "png_hash": "sha256:1dfeeef9fff8030fe70d95dd8429d62828e839bb8863abed3d080645a1ba519d",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": null,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 480,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0480.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:d7dd5688b242d0b525f1abc449acc05730567cb08d34583c7406fccafa8a0f6f",
+        "rgb_top_down_hash": "sha256:553910cade1b83ba2d5ef543f4fb4758a968d93912df1efcfe40e3b6f671f732",
+        "png_hash": "sha256:5db272a3ef365dfc3695fa7a28f2872708c72d09d0fd6f03a02b4b9b0d232d42",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 600,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0600.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:1af6a04dfe550f21259effeebcac93de85fa79717ebe57c3d544adac3a7a8fc7",
+        "rgb_top_down_hash": "sha256:51552a8d155dd89a230610b94c8042b41ccd557a4a1a2687fbb56047a5c2ee20",
+        "png_hash": "sha256:d796cd1273b02e0b75dd3b5a5864b6769a658d76d5ed15b30f7f335ae6b7cd00",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 720,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0720.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:d9be30fbd2a4fccbed702888fa467fb2b0bd4e66ffb0b1a12d01fae6951948d7",
+        "rgb_top_down_hash": "sha256:e67979a4103c32768a7afaad6d82d8f94fefce227001090d0fd025a15c18de0b",
+        "png_hash": "sha256:b3c73c9595b8211817aaf592c53c9e5eae63b38f26c33260a351d5baaa73e9df",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 840,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0840.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:82d59e3a496bb9bab8c25282c9e48568a637b5687a754e5b34a48b352d6d38d2",
+        "rgb_top_down_hash": "sha256:f75a820cde00a2bc3f7eaf06c78b9051c55a98e45a82dc8410f16718aa4411d7",
+        "png_hash": "sha256:5ff4844c727971e1a8e607f358107b6bd13d13a85e36365968d7a06b12ec3588",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 960,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f0960.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:1d721957b86a2ce074dd519cc6ad8748348eab2848fc0165b6ce686c67e9758c",
+        "rgb_top_down_hash": "sha256:71045c623c41c6d42b7b1625a3e420cf7a7aadd860b1e3f0403bd87c818ee0a7",
+        "png_hash": "sha256:45c5e135c41b79ed65a71ac4ec649cbf23d636cf2175e916ce772245204b686e",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 1080,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f1080.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:26067db68aa07a89d03323198ab10d6b7e9da4856f19d57de0b69788f8e659f4",
+        "rgb_top_down_hash": "sha256:60ca5b7e08b42d1c332b7a57c5d6fda85a5e182c3737bee5596ca638c72df464",
+        "png_hash": "sha256:bb6dbf6db1c8da7f27a029368e69e9fca666642b403f0556751214b8aba11e1c",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": null
+      },
+      {
+        "frame": 1200,
+        "file": "/private/tmp/otb-arena-b4ntYTOs/q1k3/f1200.png",
+        "width": 320,
+        "height": 180,
+        "kind": "checkpoint",
+        "rgba_bottom_up_hash": "sha256:e2f00b594d6a2e2c17e74f867688511d77932cfa0a6e8a5cd8375f028a345dfb",
+        "rgb_top_down_hash": "sha256:d855d4e53b8e0382b35adce99f5aa515139eee239851144745f5c7a3b053681f",
+        "png_hash": "sha256:b9215868e3b8d39bd989abb4c56f7833a5cdef8675d5d0effd12bbbf0268c8c0",
+        "alphaValue": 255,
+        "alphaFile": null,
+        "png_decodes_to_capture": true,
+        "repeat_match": true,
+        "control_match": true,
+        "published_pixel_match": true
+      }
+    ],
+    "evidence_hashes": {
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/submissions/runs/ext_q1k3_deep_reactive_combat_1200.json": "sha256:142534babad5280fda4b9c28604b809ea37ae02b69956b1957cb4edc1493d7a7",
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/harness/adapters/ext_q1k3_deep/run_and_verify.mjs": "sha256:527d3564197486127f8877857ccdfe8826ddcc87abde585dc186ec0b24d8d8e1",
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/harness/adapters/ext_q1k3_deep/summary.json": "sha256:e5fac15cbaa164f9e76daa2bd5e693d0c48f59767a8460ee73d793167608cb01",
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/harness/adapters/ext_web/q1k3_runner/q1k3_runner.mjs": "sha256:531f7f9cf3b62da74a9f88fcb99d75f1c5de3d35ac9ef0ea2b676c4e7d3eb907",
+      "control.json": "sha256:ef70cb7273862284f4a04f685766ecdb4d7e64ffe34bdfe92f92050392ecc36c",
+      "capture.json": "sha256:2796bf28689db484243d21982dac02a68bae478b6716543fadc6e5b499ce4388",
+      "repeat.json": "sha256:4552674b00dcf5a3c6ba204271986f74d8ea297d4a61519bfe40469b2e3d0a77",
+      "screenshots.json": "sha256:fbd514e8a36bf620b3c29c91ad23c5818e3aa8d25b0171388bcc455dfcbb22e7",
+      "resources.json": "sha256:bafb6c9448d24ac4855875820ac3213f0e0fee996b81a0455557b8bc95de7b92",
+      "capture.mjs": "sha256:7434c9373e17ccfc83291f2a5aa7e99a7c4267bcbacd5761f52140ba1cfde780",
+      "verifier-fragment.js": "sha256:9eabf0e56b05519bb59b0be4ed8b5e41544b256af9271a6f70682be1edbeaebc",
+      "verify.py": "sha256:9a061ce16a176af64ad321fa67512e7db3b69b676e4b1ac019c5266166a50610",
+      "isolate.sb": "sha256:0dd9d8bea8be57f5ba17557d5353b88313d5beb82f8b48704397a0d2f27f9faa",
+      "replay.sh": "sha256:93b72fa1a48ea7a2e3df671835072dd487edf00db729570f9e50c91ba28792a9"
+    },
+    "checked_utc": "2026-12-26T04:24:07.977473+00:00",
+    "board_sha256": "sha256:a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1",
+    "all_served_source_blobs_match_commit_except_silent_audio": true,
+    "source_blobs_checked": 40,
+    "overridden_routes": [
+      "/source/audio.js",
+      "/source/music.js"
+    ],
+    "state_frames_equal_all_runs": 1200,
+    "pixel_control_equal_count": 11,
+    "pixel_repeat_equal_count": 74,
+    "png_round_trip_count": 74,
+    "historical_pixel_hash_frames": [
+      1200
+    ],
+    "checkpoint_frames": [
+      1,
+      120,
+      240,
+      360,
+      480,
+      600,
+      720,
+      840,
+      960,
+      1080,
+      1200
+    ]
+  },
+  "video": {
+    "game_id": "ext_q1k3_deep",
+    "run_file": "submissions/runs/ext_q1k3_deep_reactive_combat_1200.json",
+    "level_id": "m1",
+    "fps": 60,
+    "duration_s": 20,
+    "time_base": "1/60",
+    "frame_base": 1,
+    "frames": 1200,
+    "video": "q1k3.mp4",
+    "metric": "exit_progress_units",
+    "matched": true,
+    "source": "phoboslab/q1k3 native WebGL readPixels, offline Chrome Headless Shell with SwiftShader",
+    "upstream_commit": "8ee934856c3f5de3c584724b9dd554314a911694",
+    "upstream": "/private/tmp/open-tas-external-check/q1k3",
+    "build": "/private/tmp/q1k3-ext-smoke-build",
+    "previous_capture": "/private/tmp/otb-arena-b4ntYTOs/q1k3",
+    "board": "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/data/leaderboard.json",
+    "board_entry": {
+      "run_file": "submissions/runs/ext_q1k3_deep_reactive_combat_1200.json",
+      "game_id": "ext_q1k3_deep",
+      "level_id": "m1",
+      "agent_id": "ext-q1k3-deep-reactive-combat-1200",
+      "agent_tier": "solver",
+      "rng_seed": 1362185011,
+      "tick_rate_hz": 60,
+      "final_score": 561.2254,
+      "frames_or_moves": 1200,
+      "metric_label": "exit_progress_units",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d5ff014bb8a956e58dcdc83771198f407a99690fa9ae8a0ff9ae49329c171a4f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:48:18.018Z",
+      "notes": "Reactive 1200-frame (20s @ 60 Hz) FPS combat + yaw aiming + stuck-avoidance probe on unmodified phoboslab/q1k3 m1, recorded and replayed twice for bit-for-bit double-run verification.",
+      "extra": {
+        "upstream_repo": "phoboslab/q1k3",
+        "upstream_license": "MIT (audio Sonant-X zlib)",
+        "reference_runner": "harness/adapters/ext_web/q1k3_runner/q1k3_runner.mjs (read-only)",
+        "reference_runner_sha256": "sha256:531f7f9cf3b62da74a9f88fcb99d75f1c5de3d35ac9ef0ea2b676c4e7d3eb907",
+        "runtime": "headless_puppeteer_swiftshader_webgl",
+        "win_condition": "entity_trigger_level_t reached (vec3_dist < 64 -> game_map_index > 0)",
+        "solved": false,
+        "level_exit_reached": false,
+        "exit_frame": -1,
+        "exit_pos": {
+          "x": 1952,
+          "y": 416,
+          "z": 992
+        },
+        "start_dist_to_exit": 1281.2993,
+        "min_dist_to_exit": 720.0739,
+        "final_dist_to_exit": 720.1077,
+        "action_encoding": "[bitmask, mouse_dx] (bitmask: 1=W, 2=A, 4=S, 8=D, 16=Space, 32=Fire; mouse_dx: int movementX)",
+        "sim_trajectory_hash": "sha256:5e8ead7afce0e912a3011504d432013bacc497bb89cb4655b6711177e20d8230",
+        "start_state_hash": "sha256:99f926824e24530ad00eac63a804d4472421a479a7678192c9391d456c801d8c",
+        "pixel_verified_double_run": true,
+        "pixel_final_hash": "sha256:e2f00b594d6a2e2c17e74f867688511d77932cfa0a6e8a5cd8375f028a345dfb",
+        "first_pixel_drift_frame": -1,
+        "first_sim_drift_frame": -1,
+        "rng_final": 431030,
+        "timers_fired": 40,
+        "shots_detected": 20,
+        "enemies_killed": 1,
+        "start_enemy_alive": 40,
+        "final_enemy_alive": 39,
+        "start_player_pos": [
+          1088,
+          720,
+          96
+        ],
+        "final_player_pos": [
+          1331.9991252928708,
+          696.0000000000024,
+          755.8771157286772
+        ],
+        "pos_delta": [
+          243.9991,
+          -24,
+          659.8771
+        ],
+        "dist_moved_xz": 703.5434,
+        "max_xz_dist": 703.6516,
+        "start_player_health": 100,
+        "final_player_health": 96,
+        "min_player_health": 96,
+        "player_died": false,
+        "death_frame": -1,
+        "final_game_time": 19.999333333333336,
+        "run1_wall_ms": 8317.19,
+        "run2_wall_ms": 9969.5,
+        "fps_run1": 144.28
+      },
+      "action_count": 1200
+    },
+    "source_run": "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/submissions/runs/ext_q1k3_deep_reactive_combat_1200.json",
+    "rng_seed": 1362185011,
+    "score": 561.2254,
+    "solved": false,
+    "timeline": "timeline.jsonl",
+    "timeline_json": "timeline.json",
+    "png_frames": "frames/f%04d.png",
+    "start_state_hash": "sha256:99f926824e24530ad00eac63a804d4472421a479a7678192c9391d456c801d8c",
+    "sim_trajectory_hash": "sha256:5e8ead7afce0e912a3011504d432013bacc497bb89cb4655b6711177e20d8230",
+    "sim_final_hash": "sha256:d5ff014bb8a956e58dcdc83771198f407a99690fa9ae8a0ff9ae49329c171a4f",
+    "pixel_final_hash": "sha256:e2f00b594d6a2e2c17e74f867688511d77932cfa0a6e8a5cd8375f028a345dfb",
+    "verified": {
+      "leaderboard_and_tape": true,
+      "start_state": true,
+      "trajectory": true,
+      "final_state": true,
+      "score": true,
+      "input_actions": 1200,
+      "state_hashes_recomputed": 1200,
+      "state_frames_equal_control_repeat": 1200,
+      "published_pixel_frames": [
+        1200
+      ],
+      "original_cadence_frames": [
+        1,
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "original_cadence_matches": 11,
+      "previous_png_matches": 74,
+      "full_repeat_pixel_matches": 1200,
+      "png_rgba_roundtrips": 1200,
+      "previous_resource_hashes_matched": 42,
+      "errors": 0,
+      "audio_streams": 0,
+      "decoded_frames": 1200,
+      "exact_pts_count": 1200,
+      "keyframes": 20,
+      "faststart": true
+    },
+    "native": {
+      "width": 320,
+      "height": 180,
+      "format": "WebGL RGBA8 bottom up to RGB PNG top down, alpha always 255",
+      "distinct_rgba_frames": 1144,
+      "distinct_state_frames": 1200,
+      "identical_pixel_ranges_inclusive": [
+        [
+          519,
+          526
+        ],
+        [
+          527,
+          534
+        ],
+        [
+          573,
+          576
+        ],
+        [
+          619,
+          630
+        ],
+        [
+          668,
+          670
+        ],
+        [
+          712,
+          714
+        ],
+        [
+          715,
+          720
+        ],
+        [
+          763,
+          765
+        ],
+        [
+          808,
+          810
+        ],
+        [
+          1052,
+          1053
+        ],
+        [
+          1063,
+          1066
+        ],
+        [
+          1105,
+          1108
+        ],
+        [
+          1148,
+          1150
+        ],
+        [
+          1159,
+          1162
+        ]
+      ],
+      "identical_adjacent_frames": 53,
+      "browser": "HeadlessChrome/153.0.8010.36",
+      "gl": {
+        "online": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "width": 320,
+        "height": 180
+      },
+      "single_headless_worker": true,
+      "nice": 15,
+      "passes": [
+        "control",
+        "capture",
+        "repeat"
+      ],
+      "audio_stubs": [
+        "/source/audio.js",
+        "/source/music.js"
+      ]
+    },
+    "mp4": {
+      "file": "q1k3.mp4",
+      "bytes": 6957511,
+      "sha256": "sha256:a79a00df7b90620347f6d10516d400d7da31b7cf0588368b0ff7b6e2ea32cae9",
+      "stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "High",
+        "codec_type": "video",
+        "width": 320,
+        "height": 180,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "time_base": "1/60000",
+        "start_pts": 0,
+        "duration_ts": 1200000,
+        "nb_frames": "1200",
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      "ffmpeg": "ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers",
+      "rgb_mean_absolute_error": 2.846086,
+      "rgb_worst_frame_mae": 6.764242,
+      "rgb_worst_frame": 296
+    },
+    "events": [
+      {
+        "frame": 11,
+        "events": [
+          "shot"
+        ],
+        "hp": 100,
+        "alive": 40
+      },
+      {
+        "frame": 71,
+        "events": [
+          "shot"
+        ],
+        "hp": 100,
+        "alive": 40
+      },
+      {
+        "frame": 77,
+        "events": [
+          "player_hit"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 131,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 186,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 241,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 40
+      },
+      {
+        "frame": 296,
+        "events": [
+          "shot",
+          "kill"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 371,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 431,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 491,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 551,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 611,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 671,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 731,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 791,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 851,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 911,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 971,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 1031,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 1091,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      },
+      {
+        "frame": 1151,
+        "events": [
+          "shot"
+        ],
+        "hp": 96,
+        "alive": 39
+      }
+    ],
+    "checksums": {
+      "README.md": "sha256:c98a9a6a440c52790aab6cdcf105ccfdc2a531fe2fea7afeb8cf5c36a2189b27",
+      "replay.sh": "sha256:992824d693cec349cd701126bb207d48ab2a6a79bb47b94081301249c225dcaa",
+      "isolate.sb": "sha256:5cf355103f500d2903ebbc83cbe8ec58a153d93847712fde07b9dea58774ce85",
+      "capture.mjs": "sha256:f0a216c212c689f0e81a87a76f5af080d41adf94501dc567406fee7a012aae82",
+      "verifier-fragment.js": "sha256:159d2514e8fe880f591b7034a37c39d7cf02cc90e65f5ba232b9db8d21f28ebb",
+      "verify.py": "sha256:c83e874bbf574c2f345f24c2acafbb2274382a7dd41d0c9ce351d328c1f4959a",
+      "resources.json": "sha256:c8574ce0f9d3f37c47d666c77cc0063bcb7540f068d9bce0756991c4fded7a7d",
+      "control.json": "sha256:0d25366d49621cc5b6aabbd6a7439ce86c7f141a6348c7412c050480d0365a5a",
+      "capture.json": "sha256:d82cb58d0228d0004a2a4db88e3cf65d25a0bd70fcb821de87123d4812e19823",
+      "repeat.json": "sha256:5858bd2f71acbc0792aed2ccc50524af0c768094fd13c67bc04df8144be03cbd",
+      "actions.json": "sha256:c0bcf3002b220dcf229d20e314d8dbc2ab5d4e0a26fef10b4231fea7c9a9777d",
+      "states.jsonl.gz": "sha256:e40e610dee684eae39bf2f1389738cb4082d635d436ba1a73a3fa1e1c373f40e",
+      "screenshots.json": "sha256:2ef4e87971dc6594bebbbd5548e653aac1b5c2f4157f6178c267a8cbfa3173fc",
+      "timeline.json": "sha256:d237660df8167aeb33162eebb4872f207270b2b729716a956119b49f633cacc7",
+      "timeline.jsonl": "sha256:f6f28f8cc72c27de635fcbe8758016cf3be80526c1769568b4432d15f4172742",
+      "q1k3.mp4": "sha256:a79a00df7b90620347f6d10516d400d7da31b7cf0588368b0ff7b6e2ea32cae9"
+    },
+    "evidence": {
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/submissions/runs/ext_q1k3_deep_reactive_combat_1200.json": "sha256:142534babad5280fda4b9c28604b809ea37ae02b69956b1957cb4edc1493d7a7",
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/harness/adapters/ext_q1k3_deep/run_and_verify.mjs": "sha256:527d3564197486127f8877857ccdfe8826ddcc87abde585dc186ec0b24d8d8e1",
+      "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/harness/adapters/ext_q1k3_deep/summary.json": "sha256:e5fac15cbaa164f9e76daa2bd5e693d0c48f59767a8460ee73d793167608cb01",
+      "/private/tmp/otb-arena-b4ntYTOs/q1k3/receipt.json": "sha256:e5f736830d9dc8cc057f072f4ddbafefe2eca2811fc4fad54857987b5b2cf09a",
+      "/private/tmp/otb-arena-b4ntYTOs/q1k3/resources.json": "sha256:bafb6c9448d24ac4855875820ac3213f0e0fee996b81a0455557b8bc95de7b92",
+      "/private/tmp/otb-arena-b4ntYTOs/q1k3/control.json": "sha256:ef70cb7273862284f4a04f685766ecdb4d7e64ffe34bdfe92f92050392ecc36c",
+      "/private/tmp/otb-arena-b4ntYTOs/q1k3/capture.json": "sha256:2796bf28689db484243d21982dac02a68bae478b6716543fadc6e5b499ce4388",
+      "/private/tmp/otb-arena-b4ntYTOs/q1k3/repeat.json": "sha256:4552674b00dcf5a3c6ba204271986f74d8ea297d4a61519bfe40469b2e3d0a77",
+      "/private/tmp/otb-arena-b4ntYTOs/q1k3/screenshots.json": "sha256:fbd514e8a36bf620b3c29c91ad23c5818e3aa8d25b0171388bcc455dfcbb22e7"
+    },
+    "limitations": [
+      "榜单仅公开末帧像素哈希。其余像素以原频率对照、旧截图及本次独立复跑为证。同一无头浏览器串行使用三个隔离上下文。",
+      "仅录制 320×180 原生 WebGL 缓冲区，不含 DOM HUD、标题及过场。音频脚本使用静音替代，保留相同 RNG 调用。",
+      "MP4 为有损 H.264 4:2:0，精确像素核对使用原生 RGBA 与无损 PNG。后半程贴墙及开火闪光保留原样。",
+      "本次为出口进度榜单记录，未到达出口。"
+    ],
+    "reproduce": "sh /private/tmp/otb-wave77.cI55kf00/q1k3/replay.sh",
+    "verified_at_utc": "2026-12-26T05:46:56.790663+00:00"
+  }
+}

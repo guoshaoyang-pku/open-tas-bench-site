@@ -1,0 +1,1532 @@
+{
+  "game_id": "ext_q1k3",
+  "run_file": "submissions/runs/ext_q1k3_scripted_advance_shoot.json",
+  "run_sha256": "sha256:f73ea45cd6de6fc779f6f9b58eade2d6daba816bbf64471c8023bfc7f966d9c2",
+  "source": "8ee934856c3f5de3c584724b9dd554314a911694",
+  "adapter": "harness/adapters/ext_web/q1k3_runner/q1k3_runner.mjs",
+  "adapter_sha256": "sha256:531f7f9cf3b62da74a9f88fcb99d75f1c5de3d35ac9ef0ea2b676c4e7d3eb907",
+  "actions_sha256": "sha256:2a44923270bb9debcfe9532b50a5c23e1f74007b0d39bb51f79217455db005f2",
+  "tick_rate_hz": 60,
+  "rng_seed": 1362185011,
+  "steps": 240,
+  "runtime": {
+    "node": "v26.3.0",
+    "puppeteer": "25.11.0",
+    "executable_sha256": "sha256:ad3cf5ce958e43a6e3457d6f4d9df0a0c1483fc24ffb36a30530e88d726a82f8",
+    "priority": 17,
+    "network": "offline, CDP pipe, sandbox denies IP",
+    "audio_disabled": true
+  },
+  "resources": {
+    "/index.html": "sha256:caee6ecab02baaac4c3a9248469245adf0465b273fc790d7be6bb8a089b259db",
+    "/source/document.js": "sha256:a7d6166193f51fe164a129291ac39819f6e0bcdc252f1ecefe1012834273d87a",
+    "/source/ttt.js": "sha256:42ca77b2f228dd7952ffee830483c05b20a577b0aa7afdd2f5354d4fd2a15115",
+    "/source/audio.js": "sha256:b4e3d3942b04e2a771accfbd9b71ce37214ceb6f732d73dbf6e84377d9784b4c",
+    "/source/math_utils.js": "sha256:40ef165dbfe213388a6d1e09a3b2293e87ec5ebf10c4874b15024caf6d08c5db",
+    "/source/model.js": "sha256:13486ca1107cf35261eb156c1c0e3161dd5222a0fa5e57e503ee38337143142a",
+    "/source/map.js": "sha256:ba220c0c2c9e4ae5925cd30268358e766abbcb68cbcbb8f2a6cc831c7fe4ee85",
+    "/source/renderer.js": "sha256:211ebb95c675d98f5a7a5fa58aa8c5e231f4341744da830415a12b5be6f0eb49",
+    "/source/input.js": "sha256:1e12529c398e0d86e225e2670bca97fea2b53e04324225c9a04c9e41a62c8375",
+    "/source/weapons.js": "sha256:4089f62ac4da5cd9a90e6b0275977f258a01779fc0263585f1901042883cd5bd",
+    "/source/entity.js": "sha256:4dd063563115be055f07c36d2fd2ddf38af9327890d927f5c0ec6a8073d4f3c9",
+    "/source/entity_player.js": "sha256:3694eafc61c141c221b517b0055b69699db45b90efb3f5bfe85c9d66f1cb80ba",
+    "/source/entity_light.js": "sha256:126e2af2affd71174162e347f5381d0b4b9ea07650a74590b2c0914b33d1c664",
+    "/source/entity_torch.js": "sha256:8127822ec967e3e928a028fcce1a2d3ece05a832bf355930f5ecc6fe186a09df",
+    "/source/entity_door.js": "sha256:f3b43ca95d5cd404436257cb667ba818a0ef4d6f5046f2b4993cbeb7ee45a4ad",
+    "/source/entity_barrel.js": "sha256:d658c0ee2bfe0b795bed70183889532cd7b915100014ccada5848f9902949fa9",
+    "/source/entity_particle.js": "sha256:0f70247ffa9ee8c3fd7033f9f2f29d44fffd026d24f3b2cf2e9be73c6f79b256",
+    "/source/entity_projectile_grenade.js": "sha256:361ef54e8687e6a97b01625f8e39205ad4119c1b73799822637c46d29b2b4348",
+    "/source/entity_projectile_nail.js": "sha256:d0ffed3aec1577ba10acf6d2cefbe7475d38c70ade87ae85760445feddb8991f",
+    "/source/entity_projectile_shell.js": "sha256:64eaaa6567a4201ffb3065b07e4a3e9664be932f8f2fdfb120d286b6cb1d4236",
+    "/source/entity_projectile_plasma.js": "sha256:f1e63e24966d3aa7d057de53728c9c3a0c6e98c38c7c2f0b19b6fac8357aa1c8",
+    "/source/entity_projectile_gib.js": "sha256:f7dff95193499ed55789dc358078fe33aa19b057cbbcb411907ee6f562162096",
+    "/source/entity_enemy.js": "sha256:8ced5c8fb4eb540d8564dd7aab33f79251119532d7108eb24bce8a9639cf5226",
+    "/source/entity_enemy_grunt.js": "sha256:6fec3b9a92ac2064d6322820968f2ae11a4a6d96e959dcd189846d91f27af244",
+    "/source/entity_enemy_enforcer.js": "sha256:d54d138494bea9f8d529624a9e12046cceaf4b553ad5c6a42875e5684a2d35b6",
+    "/source/entity_enemy_ogre.js": "sha256:c12115a1eddb9f4c2c5c27c178cb6e63d01d98af8417aecec431a738fd7d9f21",
+    "/source/entity_enemy_zombie.js": "sha256:70e4444be75f8cb33d160264854363b9919feaf806f8f8673f3e6cec50b9a87b",
+    "/source/entity_enemy_hound.js": "sha256:4f4bd5ba5c969caa835ab6a6d1e6080f1e7b58b849f812b5944e028e8a1f0622",
+    "/source/entity_pickup.js": "sha256:9fc154c26e451e2d5834f1242de9266e0285276ba30a7a048e2690bd7cbf81e2",
+    "/source/entity_pickup_key.js": "sha256:57873ef0f0ae8612ba03547a41687916151a7c1ed751e1720103b49dda7338e7",
+    "/source/entity_pickup_nailgun.js": "sha256:b3b1ad6da3eb7f6c2479427621c79d7ba2c3b34209c390107acd118f48abb591",
+    "/source/entity_pickup_grenadelauncher.js": "sha256:33d8ba0b165c0fe388aa284c2e87b62a58b338c87601fec87754930cdd87a32a",
+    "/source/entity_pickup_health.js": "sha256:3b4080476b35cee5264633981c69273963eed71be51c5b2371609d77b1dae86d",
+    "/source/entity_pickup_nails.js": "sha256:ab5c2f2d70f82e89b78e8b1171d5ad11d55ea831a7c6ff4739a5dde8fd684031",
+    "/source/entity_pickup_grenades.js": "sha256:0c63b4cb9452831975a69c5651079af805ede031c213ed79e891a54303b8df49",
+    "/source/entity_trigger_level.js": "sha256:87a26623db335e0679200094d674ed359b7cbbe8161ec5bce0f90dc9a0c51d6a",
+    "/source/textures.js": "sha256:a291f5c5cc3e668ceba08679ad36412a23112064aebb50a7187737f04163c4bf",
+    "/source/music.js": "sha256:2dbc5a3a9123cddd068ced961eeeeeb2164a61693ff1efdbf3343e2edcce052d",
+    "/source/game.js": "sha256:dbb5a28b066bdb93d6d9f3a849e2e83b144f40cfd0ed0c92c29b80e6818fd491",
+    "/source/main.js": "sha256:06cd81f0ed0880f44286c4817fe67207b993a4028c24b1df8d89934fd3b7ea66",
+    "/build/l": "sha256:6651973e1f5616776a48f42ba096ac85a2cabbb4ed619be393410f37a60d1cf4",
+    "/build/m": "sha256:7cf7e7cd8279ec527bf51cf5bcfc85fee8e7c0a09e35ac5610f8afa1fa0cc60d"
+  },
+  "silent_rng_draws": 141760,
+  "rng_reference_manifest": "c8574ce0f9d3f37c47d666c77cc0063bcb7540f068d9bce0756991c4fded7a7d",
+  "upstream": "phoboslab/q1k3",
+  "renderer": "Upstream WebGL readPixels RGBA before DOM composition. Rows reversed for lossless PNG.",
+  "silent_mode": "No audio or music file reads. In-memory no-op scripts maintain the previously documented RNG draw count.",
+  "state_hashing": "SHA-256 of LF-joined post-input sha256:<hex> digests, with no trailing LF. State serialization is JSON.stringify of captureSimState or adapter getState.",
+  "action_hashing": "SHA-256 of JSON.stringify(run.actions)",
+  "rounds": [
+    {
+      "trajectory": "sha256:e93e8614ac8e221759fa7888dea691d9ff3317c68fd631685be961ae2ef68cb1",
+      "states_sha256": "sha256:ec2f150f9a75f0937b29a3cb2e2b6240fb084d0873ea6a740bfd0992c59d214f",
+      "state_count": 240,
+      "observed_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+      "start_hash": "sha256:b496b83207d1b3d50111f7904ccc8d214d04b1ecc83d4729a389c9311e0bb2a4",
+      "gl": {
+        "online": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "width": 320,
+        "height": 180
+      },
+      "events": [
+        {
+          "n": 11,
+          "changes": [
+            "shot"
+          ],
+          "health": 100
+        },
+        {
+          "n": 71,
+          "changes": [
+            "shot"
+          ],
+          "health": 100
+        },
+        {
+          "n": 89,
+          "changes": [
+            "player_hit"
+          ],
+          "health": 96
+        },
+        {
+          "n": 131,
+          "changes": [
+            "shot"
+          ],
+          "health": 96
+        },
+        {
+          "n": 191,
+          "changes": [
+            "shot"
+          ],
+          "health": 96
+        }
+      ],
+      "historical_pixel_checks": [
+        1,
+        60,
+        120,
+        180,
+        240
+      ],
+      "final_player": {
+        "dead": 0,
+        "x": 1088,
+        "y": 648.333333333333,
+        "z": 1139.6427674234649,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "ax": 0,
+        "ay": -1200,
+        "az": 3000,
+        "yaw": 0,
+        "pitch": 0,
+        "health": 96,
+        "on_ground": 1,
+        "can_jump": 1,
+        "can_shoot_at": 4.082666666666667,
+        "weapon_index": 0,
+        "bob": 70.3199999999997,
+        "stepped_up_at": 0
+      },
+      "score": 1043.6428,
+      "shots": 4,
+      "enemy_alive": 40,
+      "blocked": [],
+      "errors": [],
+      "rng_final": 394360,
+      "timers_fired": 8,
+      "pixel_sample_count": 240,
+      "pixel_manifest_sha256": "sha256:9689b75a573e0a4cc78c89e93f737e91669bb670f866694ed137fe5081509648"
+    },
+    {
+      "trajectory": "sha256:e93e8614ac8e221759fa7888dea691d9ff3317c68fd631685be961ae2ef68cb1",
+      "states_sha256": "sha256:ec2f150f9a75f0937b29a3cb2e2b6240fb084d0873ea6a740bfd0992c59d214f",
+      "state_count": 240,
+      "observed_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+      "start_hash": "sha256:b496b83207d1b3d50111f7904ccc8d214d04b1ecc83d4729a389c9311e0bb2a4",
+      "gl": {
+        "online": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+        "width": 320,
+        "height": 180
+      },
+      "events": [
+        {
+          "n": 11,
+          "changes": [
+            "shot"
+          ],
+          "health": 100
+        },
+        {
+          "n": 71,
+          "changes": [
+            "shot"
+          ],
+          "health": 100
+        },
+        {
+          "n": 89,
+          "changes": [
+            "player_hit"
+          ],
+          "health": 96
+        },
+        {
+          "n": 131,
+          "changes": [
+            "shot"
+          ],
+          "health": 96
+        },
+        {
+          "n": 191,
+          "changes": [
+            "shot"
+          ],
+          "health": 96
+        }
+      ],
+      "historical_pixel_checks": [
+        1,
+        60,
+        120,
+        180,
+        240
+      ],
+      "final_player": {
+        "dead": 0,
+        "x": 1088,
+        "y": 648.333333333333,
+        "z": 1139.6427674234649,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "ax": 0,
+        "ay": -1200,
+        "az": 3000,
+        "yaw": 0,
+        "pitch": 0,
+        "health": 96,
+        "on_ground": 1,
+        "can_jump": 1,
+        "can_shoot_at": 4.082666666666667,
+        "weapon_index": 0,
+        "bob": 70.3199999999997,
+        "stepped_up_at": 0
+      },
+      "score": 1043.6428,
+      "shots": 4,
+      "enemy_alive": 40,
+      "blocked": [],
+      "errors": [],
+      "rng_final": 394360,
+      "timers_fired": 8,
+      "pixel_sample_count": 240,
+      "pixel_manifest_sha256": "sha256:9689b75a573e0a4cc78c89e93f737e91669bb670f866694ed137fe5081509648"
+    }
+  ],
+  "pixel_samples": [
+    {
+      "n": 1,
+      "rgba_bottom_up_sha256": "sha256:1dcf65c59fa4caf185b80d08cd488c539fc318698c2ce0efc966117efbf40411"
+    },
+    {
+      "n": 2,
+      "rgba_bottom_up_sha256": "sha256:a6a34da80bdf76c6ffc7562ee77cc3bfa6819dec99f326fb4c51f7d3852c3aa0"
+    },
+    {
+      "n": 3,
+      "rgba_bottom_up_sha256": "sha256:1ce65fafa2dc67a1740a1d116623f7d3dfb8735523f2bab6240b20c0f612702c"
+    },
+    {
+      "n": 4,
+      "rgba_bottom_up_sha256": "sha256:6a300679d0e45dab5ad1f5739af0a2bb1f058ccddd5a9af80a00c302b51dcef5"
+    },
+    {
+      "n": 5,
+      "rgba_bottom_up_sha256": "sha256:a1f13d060103c64512170d7f9c959a03c75f50890eec942f3007f4d8c2f8f0d6"
+    },
+    {
+      "n": 6,
+      "rgba_bottom_up_sha256": "sha256:c2fdce625de53285e8533b71d71206cc2329fd1bab444f49ae9420379ea4f3db"
+    },
+    {
+      "n": 7,
+      "rgba_bottom_up_sha256": "sha256:93dbe7242d3b3e3a50b46d432b759416a6f60d8f42edc1448d7ad03ca47c7aea"
+    },
+    {
+      "n": 8,
+      "rgba_bottom_up_sha256": "sha256:c78dca670a625936dcae26f73979202271c05b59a7ff65dce05c4d4d9a5882ac"
+    },
+    {
+      "n": 9,
+      "rgba_bottom_up_sha256": "sha256:3df7e697be58bd22c63389d5c5c118181b9a451d1bedff86c2e990e2b933bcbc"
+    },
+    {
+      "n": 10,
+      "rgba_bottom_up_sha256": "sha256:258c6ad030630617f58c66ac2d464a832318b55ac23e227f3a08cee8991f8186"
+    },
+    {
+      "n": 11,
+      "rgba_bottom_up_sha256": "sha256:24adc2e5dc4a601bc37f5a5d704c3a34d77361bb819e1e22005d06d4350fb9df"
+    },
+    {
+      "n": 12,
+      "rgba_bottom_up_sha256": "sha256:d392ac15bdd60ad76a97aa9f3be68b3ccf0df73986311a2ecf20040da8a79297"
+    },
+    {
+      "n": 13,
+      "rgba_bottom_up_sha256": "sha256:0dcc28d8ec32a1d441a94b14364b27ffaff000c53a22ac4de2d40cf368895664"
+    },
+    {
+      "n": 14,
+      "rgba_bottom_up_sha256": "sha256:0deb2670925f53f2f3a8c30e56c0ce861d7a2ecc916d78ceebe0c131094b17db"
+    },
+    {
+      "n": 15,
+      "rgba_bottom_up_sha256": "sha256:7644d1d5948a946312615d0d21023ce74049fdc38c6fac2041121d82194c4d02"
+    },
+    {
+      "n": 16,
+      "rgba_bottom_up_sha256": "sha256:b0faf3e6c31e71fb5d6a14ca6b86067dc9179a4cc5bc96554b86da39b5811b51"
+    },
+    {
+      "n": 17,
+      "rgba_bottom_up_sha256": "sha256:56f715e488fe069d6f51c0c72b1c7e5e34c866611e683efff194ae593795d2f1"
+    },
+    {
+      "n": 18,
+      "rgba_bottom_up_sha256": "sha256:09e97a77ce5221b5fdf4706878fd8283109a42b20021a3adecea046b988711c4"
+    },
+    {
+      "n": 19,
+      "rgba_bottom_up_sha256": "sha256:e85f111abfcddce597da2f17681ebc38c6a3ee359cd3a80eac70fa37d9e5c9dc"
+    },
+    {
+      "n": 20,
+      "rgba_bottom_up_sha256": "sha256:12f8dc06754d25fe49483766d17eb8f3f86977b1245bdda67ad5b99930fda233"
+    },
+    {
+      "n": 21,
+      "rgba_bottom_up_sha256": "sha256:422c5508952a1ce3a7917125dd15226aee62368bc9eef3d579aff30ca0b5b4f2"
+    },
+    {
+      "n": 22,
+      "rgba_bottom_up_sha256": "sha256:d7580b6e0dbf91ed81ebc91e7a2f0808da297260adfdbaf8058d0ff2311bb7ac"
+    },
+    {
+      "n": 23,
+      "rgba_bottom_up_sha256": "sha256:5b56892e22ba132eed18da152efe52255ec4ee25a593f884c669af581f33e957"
+    },
+    {
+      "n": 24,
+      "rgba_bottom_up_sha256": "sha256:090ce5e89f634e7ace049df3608532ac69d8492520b21125ce9257ff93398eec"
+    },
+    {
+      "n": 25,
+      "rgba_bottom_up_sha256": "sha256:685b43923758feba5ade028dee7b82271c756e7eff96655c5f2ce7188ac191e6"
+    },
+    {
+      "n": 26,
+      "rgba_bottom_up_sha256": "sha256:416eb9f6b421438b81c309b5fa751366bd7bbe3d7a365ebc48a58dd1c272e06d"
+    },
+    {
+      "n": 27,
+      "rgba_bottom_up_sha256": "sha256:284393ed554e956acaf051e9f5161e9dbf0b7581633cbf6eb9d456847447360a"
+    },
+    {
+      "n": 28,
+      "rgba_bottom_up_sha256": "sha256:a2e289929cc6caa3a185722a86912eb866c8645585883db62124c85c32b6e790"
+    },
+    {
+      "n": 29,
+      "rgba_bottom_up_sha256": "sha256:e1454aaedae6d723a3e827b11321d3b6025163883af1a9d2d213528b106bcc98"
+    },
+    {
+      "n": 30,
+      "rgba_bottom_up_sha256": "sha256:21e77eeeea2b1a23f3f53a4aca53d77b009f93cd824875e2ab570def79db7f0c"
+    },
+    {
+      "n": 31,
+      "rgba_bottom_up_sha256": "sha256:debbbe7db17c0316f992e1bc13bbc56c39748b87bc36f99fe11c8b1c50c7aaf9"
+    },
+    {
+      "n": 32,
+      "rgba_bottom_up_sha256": "sha256:6e2b3ce4d8dbbc67f5a36b1ceb7a539b3e897e1762d26a184e7a004ae4e2facb"
+    },
+    {
+      "n": 33,
+      "rgba_bottom_up_sha256": "sha256:e802c7bf0e934b19e9c53f46223d7b9657ff45727916216c260f4a0eec4ac0ce"
+    },
+    {
+      "n": 34,
+      "rgba_bottom_up_sha256": "sha256:20c5da8b752aae9b6c2546145284e4f391b9e8fde6a5bfd8ff0591810a77d18c"
+    },
+    {
+      "n": 35,
+      "rgba_bottom_up_sha256": "sha256:f772d158cdb9826400d98f67c44d17d7cf071623fd13447a210782e5a64b0c86"
+    },
+    {
+      "n": 36,
+      "rgba_bottom_up_sha256": "sha256:7d705080e480d8b7cf40a71d054aa1555a8e78e41424dbb9dceb08ecf7d433a2"
+    },
+    {
+      "n": 37,
+      "rgba_bottom_up_sha256": "sha256:77f797eff20dfb3c8a9f25c51439eb7e0c4b6de1387248812ab65e18a0104ffb"
+    },
+    {
+      "n": 38,
+      "rgba_bottom_up_sha256": "sha256:72ff64b2f91cdcb6647a2465b823e8c44d953e2c092e9ff2cf194b083e23c309"
+    },
+    {
+      "n": 39,
+      "rgba_bottom_up_sha256": "sha256:0e3f282b32adff26d95edd1d66aeae60a81b5a5843d94ac7f2f2ba65a7295513"
+    },
+    {
+      "n": 40,
+      "rgba_bottom_up_sha256": "sha256:5359d3dcb2c16bb368c89eb8ab34dc1da5a708b83dcbd7c3e6625dd827d1d4c0"
+    },
+    {
+      "n": 41,
+      "rgba_bottom_up_sha256": "sha256:81a62b35fe16a2eb85f4115cb347328ca18811264e4cfe699f5e1b72838fdea2"
+    },
+    {
+      "n": 42,
+      "rgba_bottom_up_sha256": "sha256:74808738aee3952d71a51239a2c5badf197d7369c736557de66e410dfcbdacff"
+    },
+    {
+      "n": 43,
+      "rgba_bottom_up_sha256": "sha256:1cfa4cda1fa17021382336c36fe3fc67f30ab0a649674ea64a9ff19073392a3e"
+    },
+    {
+      "n": 44,
+      "rgba_bottom_up_sha256": "sha256:0964b1e2757da3378180e0105c12653ae70341ea328597676592556495cee012"
+    },
+    {
+      "n": 45,
+      "rgba_bottom_up_sha256": "sha256:410542874fcff418d62f745afcce251de27a2bb610402e1c9ddba20cf62ff70a"
+    },
+    {
+      "n": 46,
+      "rgba_bottom_up_sha256": "sha256:3192cc802f69d801d96ee05658b6da4cbf23a69b130a2055ed630c20d199a26b"
+    },
+    {
+      "n": 47,
+      "rgba_bottom_up_sha256": "sha256:7b0e65fcdde982013b1269d00e574c169f22b9973f9b387874839883b385cfb2"
+    },
+    {
+      "n": 48,
+      "rgba_bottom_up_sha256": "sha256:5889ae23159c4b1b54425c783cd32fe4e34ef13044d5d1f3ace1dcec5c564784"
+    },
+    {
+      "n": 49,
+      "rgba_bottom_up_sha256": "sha256:9534fa73ca6e0e6fb956ad8a6c67f99f5e80cc24e12d7ecf8d99ff8a894435c4"
+    },
+    {
+      "n": 50,
+      "rgba_bottom_up_sha256": "sha256:a000e42882acb6079d5ed826814fc3394f4df65954600864dcfeb2f1976d04ec"
+    },
+    {
+      "n": 51,
+      "rgba_bottom_up_sha256": "sha256:11e75b15e5718fb7ca3cfc883c16502bb0540149703ad07993577a0a1f69f69d"
+    },
+    {
+      "n": 52,
+      "rgba_bottom_up_sha256": "sha256:e40a841fe05b93ca366f2dcd4e154a84bd87aacb78a63fd4bbdfe515b97217bd"
+    },
+    {
+      "n": 53,
+      "rgba_bottom_up_sha256": "sha256:189141d6466d54fc7234f34c8e143e2a6459a4e3b74cfddeb6cbca9265eef560"
+    },
+    {
+      "n": 54,
+      "rgba_bottom_up_sha256": "sha256:5ddacbbd87c659d1aadd0f610a35fd1b5b8f340bc8220101915e2c019efb9fa3"
+    },
+    {
+      "n": 55,
+      "rgba_bottom_up_sha256": "sha256:a0b560d0beff178fb3973fc3b8a4bb061a1893285e4753d712c464a4fbc086cd"
+    },
+    {
+      "n": 56,
+      "rgba_bottom_up_sha256": "sha256:cdd68f49b7d001cb5205211e6e5010343096ec275081327ebaa22457ea3e4e4a"
+    },
+    {
+      "n": 57,
+      "rgba_bottom_up_sha256": "sha256:5764e0b27978fe5bb9e50dd39af030b4eaf2344daa458af9f6c4e8ba388a5227"
+    },
+    {
+      "n": 58,
+      "rgba_bottom_up_sha256": "sha256:ade2ed68cd0f33da5f3ece4c8296624df651d22b52db14dfaaf1fde9c5c3dc96"
+    },
+    {
+      "n": 59,
+      "rgba_bottom_up_sha256": "sha256:cea6d82a19c6be14fddc800e5a8357cc5c92d800304f217a9abfc8177601662e"
+    },
+    {
+      "n": 60,
+      "rgba_bottom_up_sha256": "sha256:9112383012d448c5c3661a03a6a3f58c8dbdc8c24a7ba8a98fb8f2e6837652b1"
+    },
+    {
+      "n": 61,
+      "rgba_bottom_up_sha256": "sha256:6401293b154ed62028d1ded4c160355e9d96e340a6b46e3d8844ca023b04bd48"
+    },
+    {
+      "n": 62,
+      "rgba_bottom_up_sha256": "sha256:71966154eb5f0f088ddc7d31c3591fb4e0345594c90887a594a27a50f354bf8e"
+    },
+    {
+      "n": 63,
+      "rgba_bottom_up_sha256": "sha256:5e5ccaa2c17f06e1b448a067b6e2ffbbbf823f76146e73e3f05ea3b3b4d58226"
+    },
+    {
+      "n": 64,
+      "rgba_bottom_up_sha256": "sha256:24b03a3bdad4f153b72980bf3885f0306e9a64869bb412b8188f2eea226f2d76"
+    },
+    {
+      "n": 65,
+      "rgba_bottom_up_sha256": "sha256:71e56ab47090028f0d66809f9b1417589c703e1af60612aa365e59fa481aee4b"
+    },
+    {
+      "n": 66,
+      "rgba_bottom_up_sha256": "sha256:5cf8239e2f9a88b57dfac97cce3c07ded23c20f815ef3cad153e8556a27bf466"
+    },
+    {
+      "n": 67,
+      "rgba_bottom_up_sha256": "sha256:22e3d02d1f8f0fc3c11a785af4a89d1f50d69f823ef2b11d5cc3bf7f2b25c3fd"
+    },
+    {
+      "n": 68,
+      "rgba_bottom_up_sha256": "sha256:8c8d56859df2a7bb4684cfc266700ac2d93aba595df994ffa68c59426b6e6cb1"
+    },
+    {
+      "n": 69,
+      "rgba_bottom_up_sha256": "sha256:3361683baaccaadfefb138b933f0a0380150a01ee5893d4360318490c1c466fc"
+    },
+    {
+      "n": 70,
+      "rgba_bottom_up_sha256": "sha256:85d986650a835e032ca059af1959ed4173882d5e36b64d8c315880a80a204d61"
+    },
+    {
+      "n": 71,
+      "rgba_bottom_up_sha256": "sha256:e751f795f38b0c69e409f997907c09e1ffa34cad4101c0bab7099736656768e7"
+    },
+    {
+      "n": 72,
+      "rgba_bottom_up_sha256": "sha256:0829cd6637439144474e2382ee447d595837d5fd213161e6d10499aff0dcf011"
+    },
+    {
+      "n": 73,
+      "rgba_bottom_up_sha256": "sha256:17caf10f93225ef5013cfc8f94c0bae9af2658ac93c32381f54051927f6a2d31"
+    },
+    {
+      "n": 74,
+      "rgba_bottom_up_sha256": "sha256:8ff620367047b7cb771b1252b19ecbffa067c95565aefd8066febc53f2f2dccd"
+    },
+    {
+      "n": 75,
+      "rgba_bottom_up_sha256": "sha256:ef67e2318d5ffe915e023100cc7c4151bace0a0581c2ae51ed53f67be75b70dd"
+    },
+    {
+      "n": 76,
+      "rgba_bottom_up_sha256": "sha256:17d992fc41c0b32fb977485b82b296093b7f833973f208077e6b96d06d50f280"
+    },
+    {
+      "n": 77,
+      "rgba_bottom_up_sha256": "sha256:32bdaf4911b24ba90b9ed5a71eff880a08a1ecb448e44ec3a8aa7e439e9bad8c"
+    },
+    {
+      "n": 78,
+      "rgba_bottom_up_sha256": "sha256:05e9ab70c9bb142f25168eb26332ae1fc9ec77f6da5b87c1817154337abdd4b7"
+    },
+    {
+      "n": 79,
+      "rgba_bottom_up_sha256": "sha256:282373da70b7129ae7643d6884ba3576acf152e901cfeaa5809844db319bf115"
+    },
+    {
+      "n": 80,
+      "rgba_bottom_up_sha256": "sha256:c71fa51bafee4940d046878b64ea3483e794d67d7f4bc5a4b6688c521da0dcb7"
+    },
+    {
+      "n": 81,
+      "rgba_bottom_up_sha256": "sha256:a67dab5ffaba010282fed3eee8668e4c5620f936de3e1345d93a29f629ba9975"
+    },
+    {
+      "n": 82,
+      "rgba_bottom_up_sha256": "sha256:3660fa3f09deb6836ebcb332d3a060513ada5a846e4308195196a6951158b141"
+    },
+    {
+      "n": 83,
+      "rgba_bottom_up_sha256": "sha256:0cc7ba34f303391fd3d3113ab695cd7799f360333a99eedbb6d1ab5e02adab74"
+    },
+    {
+      "n": 84,
+      "rgba_bottom_up_sha256": "sha256:a564baefcb1ad40af07bb348b7e6a247d10332038f2c564476a9d2323759ea8f"
+    },
+    {
+      "n": 85,
+      "rgba_bottom_up_sha256": "sha256:f43a075fde21d37345f2e7f4cbe5566a4c524ee141352571165f347c6237204d"
+    },
+    {
+      "n": 86,
+      "rgba_bottom_up_sha256": "sha256:d5b19ad1671e72e2c287327ab71845925837c8e93b9329e5772890aeaf5845c5"
+    },
+    {
+      "n": 87,
+      "rgba_bottom_up_sha256": "sha256:b0ef08c17182cb7a2978ae1a89df01e006a73b8080405ea20c9eb6f518adecd6"
+    },
+    {
+      "n": 88,
+      "rgba_bottom_up_sha256": "sha256:d684df315bc70f420fc40fdb2b23941072bdf096185beb3bff193db55186ef94"
+    },
+    {
+      "n": 89,
+      "rgba_bottom_up_sha256": "sha256:2edc2665bccbfd510d7ed31ac5d241e5dd7565f9ed4cb1234f3965e918248468"
+    },
+    {
+      "n": 90,
+      "rgba_bottom_up_sha256": "sha256:2fd9dc3da3535bd7af5ceb949a2368896904a85bb7bdcf202fbe3d5ca2d08546"
+    },
+    {
+      "n": 91,
+      "rgba_bottom_up_sha256": "sha256:8cb73ea329d7f6f92836c6db136d061c28dc163795bf57ff05e71be423ac9e82"
+    },
+    {
+      "n": 92,
+      "rgba_bottom_up_sha256": "sha256:3541b9278e43b4980c341c85a3ea5d01952f0dc8a9225072ad328edb181fd364"
+    },
+    {
+      "n": 93,
+      "rgba_bottom_up_sha256": "sha256:d11ed8e297d205a87982034959d3642cb2b31c01cb2211de591feb1a3e74760f"
+    },
+    {
+      "n": 94,
+      "rgba_bottom_up_sha256": "sha256:76c5be792b085726aa78a17c2a35970efd41dc35ed8a81d82691ddd8e73117fe"
+    },
+    {
+      "n": 95,
+      "rgba_bottom_up_sha256": "sha256:1fa5e9f8cbc74ee378279e28e32c25365f9f2326e3c4acdad7f6ed22075f6b2a"
+    },
+    {
+      "n": 96,
+      "rgba_bottom_up_sha256": "sha256:b4b374096e5079075451cb80a7f42f5d7aacd49272e5cab62161787c128efa47"
+    },
+    {
+      "n": 97,
+      "rgba_bottom_up_sha256": "sha256:60a5033eaceb9bf1fed83beb69ac0ea4db88f8ed7aaa5b62ef93641a1c1b9d6d"
+    },
+    {
+      "n": 98,
+      "rgba_bottom_up_sha256": "sha256:f229c00bff54cb5abd173d509e1b70590fdcca0d521fa5ace1170f6c97f3eafd"
+    },
+    {
+      "n": 99,
+      "rgba_bottom_up_sha256": "sha256:0ce65d88734d8b4673f7d5dc4fd19b5a631f84820355daa783528ec49dfce32a"
+    },
+    {
+      "n": 100,
+      "rgba_bottom_up_sha256": "sha256:88b36b9fce0034454003a5d41acbab70e8c2c518ca265d1bdb57d8274ea29263"
+    },
+    {
+      "n": 101,
+      "rgba_bottom_up_sha256": "sha256:ca68a5daf1cd43ac549f05112057a6937c5745b090e3da4533aa5d114d3ed792"
+    },
+    {
+      "n": 102,
+      "rgba_bottom_up_sha256": "sha256:862c2ce67600ca458ab89c836238d4ad1b013c9c9adbfbdb7c9219f0b6fe0442"
+    },
+    {
+      "n": 103,
+      "rgba_bottom_up_sha256": "sha256:c664b011a90b9b3a7904438a630b074ecd51a67d1b7d9af8db1c551e50c7ec4e"
+    },
+    {
+      "n": 104,
+      "rgba_bottom_up_sha256": "sha256:a33f55ce98f855864db0e2d520cea9903040b55b184c0d8f8c7660a952f37255"
+    },
+    {
+      "n": 105,
+      "rgba_bottom_up_sha256": "sha256:14d94b981e4472bb5007337b032e55f326c21ee56fac12ead0145d3622e47210"
+    },
+    {
+      "n": 106,
+      "rgba_bottom_up_sha256": "sha256:ac55286b395d9031fd8b737dcc721104e80bd96195ce511e0098852c31335a5b"
+    },
+    {
+      "n": 107,
+      "rgba_bottom_up_sha256": "sha256:57e62e3185d25b579b16c8c201106c6cecaeebbf31f9ca8d8cb3b339e4137f63"
+    },
+    {
+      "n": 108,
+      "rgba_bottom_up_sha256": "sha256:44b3b070462e7aa2a90893900933b64f56f9468616583f3fad568ea199de55db"
+    },
+    {
+      "n": 109,
+      "rgba_bottom_up_sha256": "sha256:4569aa6af7121ac5c8ca0a7a5619a212e097f5e41c0b7261582b4de735c1b576"
+    },
+    {
+      "n": 110,
+      "rgba_bottom_up_sha256": "sha256:6440ae8dec49f5b24362198bdb61e0d0fa5d9b74783dcc093dc34f7f7ff955d8"
+    },
+    {
+      "n": 111,
+      "rgba_bottom_up_sha256": "sha256:e3e242ad2ce356c098a8647b9d75ea02599a84214a04d0bee0481e2d11f35c51"
+    },
+    {
+      "n": 112,
+      "rgba_bottom_up_sha256": "sha256:4087be922b9c66b51d6a488d5ad3855e0ac007ae0913c1235162a22fca9cea43"
+    },
+    {
+      "n": 113,
+      "rgba_bottom_up_sha256": "sha256:61caf4c3b87a18e92f7a545e590461d98190500a18b7873c2f8366a7a14b9904"
+    },
+    {
+      "n": 114,
+      "rgba_bottom_up_sha256": "sha256:d40a02f84595d5d9cebdf3e644e69bd38ea0b2347a7b000eea48faf69e07908e"
+    },
+    {
+      "n": 115,
+      "rgba_bottom_up_sha256": "sha256:9925587246e11558d690e82b749679a3430da68ba5debedc0e9a461cd6e5c5de"
+    },
+    {
+      "n": 116,
+      "rgba_bottom_up_sha256": "sha256:fcf5ed2215a1519b0d0a5894232897709183f5dcd6fd529b6a9d2e3b881342b3"
+    },
+    {
+      "n": 117,
+      "rgba_bottom_up_sha256": "sha256:b91268f55e8c9461cb21461187bef2f888375db6f8911ec4c0c068cba2084323"
+    },
+    {
+      "n": 118,
+      "rgba_bottom_up_sha256": "sha256:a00fbe02cb04201ad600d3d6b6084f47faa14e2fe950a4ee554604c2d7ae0c8d"
+    },
+    {
+      "n": 119,
+      "rgba_bottom_up_sha256": "sha256:a4ee8b145a176e4e2033aa54579308f3493de3758f7aac098f1638ffc51cc617"
+    },
+    {
+      "n": 120,
+      "rgba_bottom_up_sha256": "sha256:0a53771ede5ee5b908cb62d297985eb2af7b2343efc56c0069b631a5c0f937f2"
+    },
+    {
+      "n": 121,
+      "rgba_bottom_up_sha256": "sha256:d2f403e1e0e38058073e5b90760612975ced9430fc10c3a40c38d27093c4a30b"
+    },
+    {
+      "n": 122,
+      "rgba_bottom_up_sha256": "sha256:1801c9cca7aa2794705cb08e11ea746556179b9a6e6e7cdf62ae0cebf18b48f5"
+    },
+    {
+      "n": 123,
+      "rgba_bottom_up_sha256": "sha256:0b20b49efb871c4bd2cae74596800e8b08141109725629eb73f77e479523d32f"
+    },
+    {
+      "n": 124,
+      "rgba_bottom_up_sha256": "sha256:1ee833a8138d6bb11507778af250e290ab16b502bd997615d0895a5140f65373"
+    },
+    {
+      "n": 125,
+      "rgba_bottom_up_sha256": "sha256:105978b439565be68d4fa26f25ef8efe3e3edec686b5447f13662b80d6f080eb"
+    },
+    {
+      "n": 126,
+      "rgba_bottom_up_sha256": "sha256:eb53d5611a6b50f04d3569280b13c507c13a59d77798d9fbca6fa76085dc1899"
+    },
+    {
+      "n": 127,
+      "rgba_bottom_up_sha256": "sha256:eac45ce48c7a9d642aa5736ed19f5af49bd6ff4b12b2760ef67622bdd53abf12"
+    },
+    {
+      "n": 128,
+      "rgba_bottom_up_sha256": "sha256:8b7b0803cbb932adc351229ac6332db75b4df06a45e83d80a87f3763e307111f"
+    },
+    {
+      "n": 129,
+      "rgba_bottom_up_sha256": "sha256:f74267374552675d96a3831432d5e4357684af37a78f12bad4ce04f1303db3dc"
+    },
+    {
+      "n": 130,
+      "rgba_bottom_up_sha256": "sha256:74f55f2ca3ff7689f0afdfacbc9bdef2dff673fec3f5c181e88b3df14600359a"
+    },
+    {
+      "n": 131,
+      "rgba_bottom_up_sha256": "sha256:3866783a90d5007c5fc89b2364e9e7f0662a813aa0bb43d6c05e284ecb5ecd88"
+    },
+    {
+      "n": 132,
+      "rgba_bottom_up_sha256": "sha256:7a05499acb844b53e0c71a9271db616408217ac3c9f2ce00996075c5d5927f52"
+    },
+    {
+      "n": 133,
+      "rgba_bottom_up_sha256": "sha256:fb3931412f21d8add406a211bb7b474e643acbf7351307ef9edf2b0902415ad0"
+    },
+    {
+      "n": 134,
+      "rgba_bottom_up_sha256": "sha256:03050659cbd7a28f6e1b5c53bcccb849c1bb255839ef9af9fa7f3a9550e674fb"
+    },
+    {
+      "n": 135,
+      "rgba_bottom_up_sha256": "sha256:a141db0074679acfc4928edd60a0f628e30d44cfef09067e07b23fd177056f05"
+    },
+    {
+      "n": 136,
+      "rgba_bottom_up_sha256": "sha256:d42f44579b9a4d314c5d0e53b8dbf8f8c50ef5cc221150deec0d2dc51ad31eec"
+    },
+    {
+      "n": 137,
+      "rgba_bottom_up_sha256": "sha256:079b91781dbc116b9d156cb805f7f31678766cb39cba041600921bff6166293c"
+    },
+    {
+      "n": 138,
+      "rgba_bottom_up_sha256": "sha256:fddee8ed0fb25d223ca2526c545bbcb2646f3d9b0cc283313b67556cf620d594"
+    },
+    {
+      "n": 139,
+      "rgba_bottom_up_sha256": "sha256:06c150862e60d4f53933698d3f4b19727f4c9328ef013a4a59776ec5b45d134b"
+    },
+    {
+      "n": 140,
+      "rgba_bottom_up_sha256": "sha256:5ae7f364478add3e29734353944befc0bbc4aa2602f1b95b8b9d7b3f28ebc9e5"
+    },
+    {
+      "n": 141,
+      "rgba_bottom_up_sha256": "sha256:a95fc72e1924302c8f629125db904bb961f655d1bcae69534959c071ca88b649"
+    },
+    {
+      "n": 142,
+      "rgba_bottom_up_sha256": "sha256:f1a4675bfafa657223da343d4bedf387bb31d831af2294a0712edb151b239c95"
+    },
+    {
+      "n": 143,
+      "rgba_bottom_up_sha256": "sha256:b06df60677b91ac219f67576b5513522065978716d98635e8a0cdd655568813f"
+    },
+    {
+      "n": 144,
+      "rgba_bottom_up_sha256": "sha256:5e4892baea851488ea7fe944ee319e1b6f28488b5d7f09b4f5e16152380badac"
+    },
+    {
+      "n": 145,
+      "rgba_bottom_up_sha256": "sha256:108e7faa2a29d8417c125284d2db0a70dc561ff432a0d52a3e841983f8ee0bbe"
+    },
+    {
+      "n": 146,
+      "rgba_bottom_up_sha256": "sha256:b4d8bc72f1221b8d3163be7f9eabb0de02a0c957df4ecb367f6a2997f2a42394"
+    },
+    {
+      "n": 147,
+      "rgba_bottom_up_sha256": "sha256:cf3040d0afdae7cb6717ce9ff0bce669b93839002fa8770764ca35b66a7db9d8"
+    },
+    {
+      "n": 148,
+      "rgba_bottom_up_sha256": "sha256:92e1b0a61518b978fdc6d3cfc13839297c4429673cea128f045b57315c91f99f"
+    },
+    {
+      "n": 149,
+      "rgba_bottom_up_sha256": "sha256:90cc6f0ec9c7f83b6095b7df0034c73bce2887be37fe99a6bfc3bdd07725a1ff"
+    },
+    {
+      "n": 150,
+      "rgba_bottom_up_sha256": "sha256:37a9103efddd63291db31949f1f511ca8b75abd3c05811e95fc3caacc1e3b436"
+    },
+    {
+      "n": 151,
+      "rgba_bottom_up_sha256": "sha256:ab50756b87f9d13e53fc699024244f390e6503a00a510781ee44891c33fa4fd7"
+    },
+    {
+      "n": 152,
+      "rgba_bottom_up_sha256": "sha256:31894eb17e09a8f36ddffed4dd9e2c373c69377d22b82d390084c9fe19ca7f34"
+    },
+    {
+      "n": 153,
+      "rgba_bottom_up_sha256": "sha256:d75d102df80c3926235529b6d5ab2690918fa24808e4dd139a6760a2e1faf7f0"
+    },
+    {
+      "n": 154,
+      "rgba_bottom_up_sha256": "sha256:ee54efd0adfaa85e29cd437a8ae587970c866992ba8d9159d75f83928282b94c"
+    },
+    {
+      "n": 155,
+      "rgba_bottom_up_sha256": "sha256:ba69dadba01c1995cf5bf660aaf59c33f945b7df2ef848e2a7ce1772eae47bfb"
+    },
+    {
+      "n": 156,
+      "rgba_bottom_up_sha256": "sha256:433c6138ed70561587670462be02e5e94e1a55963c5d297f8144f57dfb88c80b"
+    },
+    {
+      "n": 157,
+      "rgba_bottom_up_sha256": "sha256:7fc7098e9048765942fa46d254689eb74e43162847b10d126656fbf492c7182d"
+    },
+    {
+      "n": 158,
+      "rgba_bottom_up_sha256": "sha256:5acf6666f05cedc74b16bd1e456c652e0833176f637ee4fc6198ec722b5195b6"
+    },
+    {
+      "n": 159,
+      "rgba_bottom_up_sha256": "sha256:52241d7e23d64d9f48ef886ea44b4c780e33836a00a081e6f857ba6dae9a1eea"
+    },
+    {
+      "n": 160,
+      "rgba_bottom_up_sha256": "sha256:b864c0adecbc8fc1bc31dcfbe4db19eccc1b6e978161a74787c7b9e4b4402c08"
+    },
+    {
+      "n": 161,
+      "rgba_bottom_up_sha256": "sha256:a8493343a2cb4a0d5124c0201e35260034993b66b1d918bd3623f01edd9ad86d"
+    },
+    {
+      "n": 162,
+      "rgba_bottom_up_sha256": "sha256:992cea1129181c3266ce802e6929a3b5c0ecf518a430c2548e1b5067bee577cf"
+    },
+    {
+      "n": 163,
+      "rgba_bottom_up_sha256": "sha256:9f96dfc979c4b400ea3011a2466991f817989186d75c73c869011538ac922e61"
+    },
+    {
+      "n": 164,
+      "rgba_bottom_up_sha256": "sha256:b8a78e45b0838795fe1dc35ba97f0890b0ab4ea5e0af58b3baacb9e793486264"
+    },
+    {
+      "n": 165,
+      "rgba_bottom_up_sha256": "sha256:0e5e570cdfe64630085d6045f3fa5c3cdfc14efacb4b4ef1bd0258f893bb9b30"
+    },
+    {
+      "n": 166,
+      "rgba_bottom_up_sha256": "sha256:f548167293f14481341e6dcacf9ec0d053e1a668d2e02e46237ec753f0ee7a37"
+    },
+    {
+      "n": 167,
+      "rgba_bottom_up_sha256": "sha256:fff34dacef64e8a1b92e282c4f143c8ceabf28569edc2912c7a2499077bd8a26"
+    },
+    {
+      "n": 168,
+      "rgba_bottom_up_sha256": "sha256:a396e89d41cc8ea3c80da191eef58b2c17c0d943193c75cbf8de6454d28e4ce0"
+    },
+    {
+      "n": 169,
+      "rgba_bottom_up_sha256": "sha256:fd92197efce54fcaf25122256aac0f5bbd035e3fe551245d58de649de7d16ba0"
+    },
+    {
+      "n": 170,
+      "rgba_bottom_up_sha256": "sha256:1b92c0a61e60f905722ab7dfaf6e264d97281d5da067103887196454c7316a76"
+    },
+    {
+      "n": 171,
+      "rgba_bottom_up_sha256": "sha256:7f945d85e44e2696520021514d20747f6d96604c78940e608d2ca0bac2ba8f73"
+    },
+    {
+      "n": 172,
+      "rgba_bottom_up_sha256": "sha256:89b822b97e6d2a0b368ccd7741753889215a3a6e31cc6bb4b92473a619f53ef1"
+    },
+    {
+      "n": 173,
+      "rgba_bottom_up_sha256": "sha256:860402490ac04d0e763675e90f3c54b1e6f8bc7e7f6559921820d4e36cca30a8"
+    },
+    {
+      "n": 174,
+      "rgba_bottom_up_sha256": "sha256:59480eca5a9ac7ad2427bca631345a88d8bee7ed36ff4f48a9202ef109e9f808"
+    },
+    {
+      "n": 175,
+      "rgba_bottom_up_sha256": "sha256:6f78560b8f8faa735c1fffc9527ecae6d40ff284535954c9deb4ad1c69cb806c"
+    },
+    {
+      "n": 176,
+      "rgba_bottom_up_sha256": "sha256:8dc12c8160d7f5e8d19dfaf2e73b80d216af0449a732a990e78e88b913bb536b"
+    },
+    {
+      "n": 177,
+      "rgba_bottom_up_sha256": "sha256:229c9ff3bb82dd5246b32f0c9e92c188c480304ad06731f72d77a93b15160bca"
+    },
+    {
+      "n": 178,
+      "rgba_bottom_up_sha256": "sha256:591aafdfe395590daa7fa63dd51b89bff5ea08a06aff93bebc5653e4634a9bfb"
+    },
+    {
+      "n": 179,
+      "rgba_bottom_up_sha256": "sha256:5dafe61c2dfeab2cd924071a5efce7740b6cf9d560bc489ef2e46587f09b3dc5"
+    },
+    {
+      "n": 180,
+      "rgba_bottom_up_sha256": "sha256:642e6923b5795bb9e87a3f41dc84770f42f321542fc48e91bbbcc2fee7582484"
+    },
+    {
+      "n": 181,
+      "rgba_bottom_up_sha256": "sha256:89f272de78df36e2c406c3246f40dfac3f3a0f02b3fc2f1fade6ebac9313e03d"
+    },
+    {
+      "n": 182,
+      "rgba_bottom_up_sha256": "sha256:88f7c810463cefa5223ce68fa89df525a342885aacb30c687fdf0bf417fc3069"
+    },
+    {
+      "n": 183,
+      "rgba_bottom_up_sha256": "sha256:2f4ca1e6ebd0dfe67f2d109c39b736b906f23aff52d9c5975df845145d3e63fe"
+    },
+    {
+      "n": 184,
+      "rgba_bottom_up_sha256": "sha256:19870d47382b2a05bf950222f18a15fca641fec4f42be5ef24c35ccd56ccfc6c"
+    },
+    {
+      "n": 185,
+      "rgba_bottom_up_sha256": "sha256:40de0fb4d27411d5f4b0d15425ad00ae6d3c55960f506a91f630b674abcae624"
+    },
+    {
+      "n": 186,
+      "rgba_bottom_up_sha256": "sha256:6908e4579c444d2d21003451b97b23c05181619766a0ba0db072a9b3a8a17a57"
+    },
+    {
+      "n": 187,
+      "rgba_bottom_up_sha256": "sha256:c2f7d54b5b31b65c6d2bd66a3ff2aa123c2586b5100e49b468f6eb0559a6ad5c"
+    },
+    {
+      "n": 188,
+      "rgba_bottom_up_sha256": "sha256:1858d80ba3b1dcc74497364b6c5e788cb0096c9c18e53c0cdcadda10712158ca"
+    },
+    {
+      "n": 189,
+      "rgba_bottom_up_sha256": "sha256:4c748dc6c66f04c5ee07cd84841d7bc11f492a55eac477d34a90253a5597f366"
+    },
+    {
+      "n": 190,
+      "rgba_bottom_up_sha256": "sha256:a0cd5a5d08d250989fbb6ab0e2abb3bf90ccf4024fa02a454ac8cbf49797a4c1"
+    },
+    {
+      "n": 191,
+      "rgba_bottom_up_sha256": "sha256:7b6811863a545026a27aa414527ef3df4e0ae5aab648bcd4566b5cf769aae8c5"
+    },
+    {
+      "n": 192,
+      "rgba_bottom_up_sha256": "sha256:a8598302c2622bded5b933ef62c5fc1410a734d365d49c3c14f7a5cdc7bcaa5a"
+    },
+    {
+      "n": 193,
+      "rgba_bottom_up_sha256": "sha256:e324737edb81710e3009a5943e03a8e55ad57b128c738e970813eae36719976d"
+    },
+    {
+      "n": 194,
+      "rgba_bottom_up_sha256": "sha256:9cf120e45d4f31d9dad8fcb48f214c62d18fd4f3464fd84407be1c4ab7697c5b"
+    },
+    {
+      "n": 195,
+      "rgba_bottom_up_sha256": "sha256:9ddf9cdab340c866cf211472a5e831a7c3c4e2caedeaf9e94b8babe89ac229c6"
+    },
+    {
+      "n": 196,
+      "rgba_bottom_up_sha256": "sha256:cecc93b261815e3d95b46026b74faabd7fb2156d69cc60b2e0363806ca100ee0"
+    },
+    {
+      "n": 197,
+      "rgba_bottom_up_sha256": "sha256:cdbe152eef9ed629eb65dadb78e0067c7825fe2b45ec62fd4882958c7bae4ecb"
+    },
+    {
+      "n": 198,
+      "rgba_bottom_up_sha256": "sha256:465865c2414110f51ccdf76d6fd56f77dfc3e2495c35a4efb0ba749cab1361bd"
+    },
+    {
+      "n": 199,
+      "rgba_bottom_up_sha256": "sha256:9460cc70ae0ca5d0e2a571e5f8c5387fa1bbca2efd87212ac0c5593c769dceb1"
+    },
+    {
+      "n": 200,
+      "rgba_bottom_up_sha256": "sha256:72bfb207c1892d9a4a9a76c033070eba3f75ac31bebf625683f5b427fdb4a485"
+    },
+    {
+      "n": 201,
+      "rgba_bottom_up_sha256": "sha256:fd99090b5347157d48808f7848ab9ce7f897dee226d5cd0b34b3b6b8d6319d0d"
+    },
+    {
+      "n": 202,
+      "rgba_bottom_up_sha256": "sha256:0e0d09a3bdd0c4480799bf750d0b0a2b57187150287f32e5bd3e81740880a95d"
+    },
+    {
+      "n": 203,
+      "rgba_bottom_up_sha256": "sha256:5156a45d70c3bc1f6b9030fe56f24d3cd38b73370a8b88fcad9ebcd5242be0df"
+    },
+    {
+      "n": 204,
+      "rgba_bottom_up_sha256": "sha256:6e82bb06b3f54e4aa9264962ce0bba4c3abf53e2e9e56476c4cbbddd3cdfd35b"
+    },
+    {
+      "n": 205,
+      "rgba_bottom_up_sha256": "sha256:22424f83f62149689bbc462069a394af58ec58d1bc55ae74419164100a8caf1d"
+    },
+    {
+      "n": 206,
+      "rgba_bottom_up_sha256": "sha256:379044e83ac2d4b0c4258bc3459a932be42205afc370b40d8c9c9370f06fb8b0"
+    },
+    {
+      "n": 207,
+      "rgba_bottom_up_sha256": "sha256:e5ee89161db0eb55a7d94206920452047ca03e84440830a1745c4800a1263a4d"
+    },
+    {
+      "n": 208,
+      "rgba_bottom_up_sha256": "sha256:41892c0066d49f467d67842519cb1dc7dc2a83a8bbe1c275b765eddc4c3580a9"
+    },
+    {
+      "n": 209,
+      "rgba_bottom_up_sha256": "sha256:65951335b9020f1684918815b3853deecbbdfc4a5d269ad063b93de52a6a1e22"
+    },
+    {
+      "n": 210,
+      "rgba_bottom_up_sha256": "sha256:8772214475fc5cc36fb1d7b9e9d91c79f8e2a35b6d1e68999d5fbb0fa4e0feb4"
+    },
+    {
+      "n": 211,
+      "rgba_bottom_up_sha256": "sha256:6cf7f175c0f09c157759f0e2b36e42491aed7f210f8eb60d25f2e9087ba3860d"
+    },
+    {
+      "n": 212,
+      "rgba_bottom_up_sha256": "sha256:58d2f011be23a8e656cf55e12e04d31f4cd0266870cb4502f1a4a9c58901572d"
+    },
+    {
+      "n": 213,
+      "rgba_bottom_up_sha256": "sha256:13c62e95dbdc34b96773275cd58a3d07bc007b32603c12f704ef693d348d2c4e"
+    },
+    {
+      "n": 214,
+      "rgba_bottom_up_sha256": "sha256:ccca869965d0927bc6a14d3c3415d56a0051dad481239521aedf044c4a3ccb7f"
+    },
+    {
+      "n": 215,
+      "rgba_bottom_up_sha256": "sha256:f77a7602df6cdd689759d787ddb9d7d14441c370d91e93a0bbfb9d92d3477e53"
+    },
+    {
+      "n": 216,
+      "rgba_bottom_up_sha256": "sha256:806aed702d076beb6ce8c0287167211370d2a0fef21b4a69a17a00d3487e0baa"
+    },
+    {
+      "n": 217,
+      "rgba_bottom_up_sha256": "sha256:24815c8a4103acc75bce9723e4f09ebc843be9967bd3fed84f9655439ebea447"
+    },
+    {
+      "n": 218,
+      "rgba_bottom_up_sha256": "sha256:c14578477d3877f05879d2976170563f038b8d70b429b3de380f75c5929a71c7"
+    },
+    {
+      "n": 219,
+      "rgba_bottom_up_sha256": "sha256:a80adb05294474ff1f0ec762d867cf4a615621b7a7d2587cdf6438a559867005"
+    },
+    {
+      "n": 220,
+      "rgba_bottom_up_sha256": "sha256:ee7e7e55e4a548d6524b425024907291e2063f03f8645297eafa6bc5cf361d1b"
+    },
+    {
+      "n": 221,
+      "rgba_bottom_up_sha256": "sha256:858baf4b42052237bf4ef648e6b285ec0b17586a926b8541d117ed14c6c2e218"
+    },
+    {
+      "n": 222,
+      "rgba_bottom_up_sha256": "sha256:44b9acc8af6767fba7a8320fd498e35b7fd1b0568868e15ec0eddf4d377b2b41"
+    },
+    {
+      "n": 223,
+      "rgba_bottom_up_sha256": "sha256:86f2e593f5fe7407c4bd16ea7d2f365300caef1fe3ffbd2450d0db653ac903e9"
+    },
+    {
+      "n": 224,
+      "rgba_bottom_up_sha256": "sha256:a65102a5bb345f602ffb6b85a2ad0f5f9171eeb98bfaa629a76e069e9dfa3d05"
+    },
+    {
+      "n": 225,
+      "rgba_bottom_up_sha256": "sha256:8537b8af0ba504ea12533e80781c91348a877074279ae1fc82dfff7881fc683a"
+    },
+    {
+      "n": 226,
+      "rgba_bottom_up_sha256": "sha256:dadeadd61eed5fc93b064a1d1b4b8d11c540ebe722acd193c2ff02d4885ee916"
+    },
+    {
+      "n": 227,
+      "rgba_bottom_up_sha256": "sha256:7c24c5f6d56f5b1a35f72005f8d24e8aec5bbf569970e5d1ae901c72d4aa1a22"
+    },
+    {
+      "n": 228,
+      "rgba_bottom_up_sha256": "sha256:4d4ea7914bcdb47a818f77018ba88782dc98caae4b8472f2da9715603542b499"
+    },
+    {
+      "n": 229,
+      "rgba_bottom_up_sha256": "sha256:6307c287bcd128a86216d4750c854d57e130a2d7fec30ad3a57d71d3c6d789e0"
+    },
+    {
+      "n": 230,
+      "rgba_bottom_up_sha256": "sha256:e291cf3aae55837213fd55a32f734e5eb0542e7366e33b6dfb86e0c02dfb7075"
+    },
+    {
+      "n": 231,
+      "rgba_bottom_up_sha256": "sha256:22fd12a0ed6e6184a6a292a612f02d0f3e128bb43aef6cbd6356899db5e3f287"
+    },
+    {
+      "n": 232,
+      "rgba_bottom_up_sha256": "sha256:06d24c05fb7b8447a0a8376fe881776b9f89727c724083a24eabd12c083024e2"
+    },
+    {
+      "n": 233,
+      "rgba_bottom_up_sha256": "sha256:9f6e819c2c9fb543245cb7d040c017a2aacfc3072f4fae9a63f6bec94d68f04e"
+    },
+    {
+      "n": 234,
+      "rgba_bottom_up_sha256": "sha256:3bfdfbb69bdd1093ddc2f7d1a2b5477ebbb6fba564f044f4420bc94be7d437be"
+    },
+    {
+      "n": 235,
+      "rgba_bottom_up_sha256": "sha256:72090da16bc4f552b24ebfdbf5c69456de2e7341ba28d984d4b47ecdfa1f8e4d"
+    },
+    {
+      "n": 236,
+      "rgba_bottom_up_sha256": "sha256:5c1273df1ddde9ed050224814dd22bb21942a47d1de9cbf97d859342049ae41a"
+    },
+    {
+      "n": 237,
+      "rgba_bottom_up_sha256": "sha256:cee2e3f0c625015f2316357c77acde557a5fc0245bc2b59bd76d2cf894e9e172"
+    },
+    {
+      "n": 238,
+      "rgba_bottom_up_sha256": "sha256:b54ea86fa0fddd03497fde6b1698e737a56955fecb93bcf4f6ea3bde6c3c00c0"
+    },
+    {
+      "n": 239,
+      "rgba_bottom_up_sha256": "sha256:1a585c5594a8699c194918ef1965bcc0c6dc9fa62cd923154d4abde8b911d0bd"
+    },
+    {
+      "n": 240,
+      "rgba_bottom_up_sha256": "sha256:8f1b4055ecaf23e2f8c4407eb41911e9ed567992ac6c8ccd3ab765f1885dec65"
+    }
+  ],
+  "capture_script_sha256": "sha256:75a1084eae738ca524bde66d947e5af9319479e4615e2c8cd43792becaf17a27",
+  "selected": [
+    {
+      "n": 1,
+      "action": 1,
+      "state_sha256": "sha256:9439dc443658abee24addaef085d36f5d7dc8e9e3237930d35a7f87600810251",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 720,
+          "z": 96,
+          "vx": 0,
+          "vy": 0,
+          "vz": 0,
+          "ax": 0,
+          "ay": -1200,
+          "az": 900,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 0,
+          "can_jump": 1,
+          "can_shoot_at": 0,
+          "weapon_index": 0,
+          "bob": 0.09000000000000001,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 0.016,
+        "rng_calls": 385441
+      },
+      "png_sha256": "sha256:102b981dd8365d7fd9aff2b0e7fb308d9d5e32ddcc039da186dbdb490d18fadc"
+    },
+    {
+      "n": 11,
+      "action": 33,
+      "state_sha256": "sha256:3c5c06f57efd06d1b532a68dc4ab07fb93c97588f39e917d746f1ef0e628761f",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 712,
+          "z": 110.1698981511643,
+          "vx": 0,
+          "vy": 0,
+          "vz": 180.0633201564963,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 1.0826666666666667,
+          "weapon_index": 0,
+          "bob": 1.62,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 0.1826666666666667,
+        "rng_calls": 385605
+      },
+      "png_sha256": "sha256:dca51fd98f34fcaf16e7516df50337696eda481533e9c3364e0187ffc9b16187"
+    },
+    {
+      "n": 50,
+      "action": 1,
+      "state_sha256": "sha256:242e667dea3af52c5b7bcb75450a8647c5a681be3b17715b3bb957ffc755309e",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 680,
+          "z": 295.1833350567508,
+          "vx": 0,
+          "vy": -40.00000000000013,
+          "vz": 299.9020772894586,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 1.0826666666666667,
+          "weapon_index": 0,
+          "bob": 13.32000000000001,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 0.8326666666666668,
+        "rng_calls": 387053
+      },
+      "png_sha256": "sha256:96390b05f180963525a87139e2290f997fb0c417cbe6ce3655c6caf8a8bc3075"
+    },
+    {
+      "n": 79,
+      "action": 1,
+      "state_sha256": "sha256:f041a8a20782d3165eefa4d5fb4399db7fb97495e5a0220d50533bbbb88a4310",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 664.3333333333331,
+          "z": 440.1752160829708,
+          "vx": 0,
+          "vy": 0,
+          "vz": 299.9995049748192,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 2.082666666666667,
+          "weapon_index": 0,
+          "bob": 22.020000000000028,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 1.316,
+        "rng_calls": 388216
+      },
+      "png_sha256": "sha256:4f3e2c33619c5276def57623ec029e7ab905ae228b14e7ecbd91385fbd225f2e"
+    },
+    {
+      "n": 89,
+      "action": 1,
+      "state_sha256": "sha256:b94b6ea0cd019463ba658bd7820cd27d9f62d1c2de5c821f7069b3bc24a24d41",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 664.3333333333331,
+          "z": 490.1751814933166,
+          "vx": 0,
+          "vy": 0,
+          "vz": 299.99992005066963,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 2.082666666666667,
+          "weapon_index": 0,
+          "bob": 25.020000000000035,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 1.4826666666666668,
+        "rng_calls": 388599
+      },
+      "png_sha256": "sha256:f4dc896c8bb367e438339f6984c785db4345911bd7ffec07b4f46c4119284d85"
+    },
+    {
+      "n": 131,
+      "action": 33,
+      "state_sha256": "sha256:4479b88f8dddc042b69beea323e787531f6f83b2d0ef28ab77b0bf6b4c240c5c",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 700.1751748340205,
+          "vx": 0,
+          "vy": 0,
+          "vz": 299.99999996222516,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 3.0826666666666673,
+          "weapon_index": 0,
+          "bob": 37.62,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 2.1826666666666674,
+        "rng_calls": 390172
+      },
+      "png_sha256": "sha256:acbcb25f446d062a13a8b210d9aab4813dc85ebe1c462ebbab225b00b6434a33"
+    },
+    {
+      "n": 135,
+      "action": 33,
+      "state_sha256": "sha256:8f327869ef474e323785351f080f201e66ed215736d07b2bb5479a3f4a72b47b",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 720.1751748323906,
+          "vx": 0,
+          "vy": 0,
+          "vz": 299.99999998178293,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 3.0826666666666673,
+          "weapon_index": 0,
+          "bob": 38.819999999999986,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 2.249333333333334,
+        "rng_calls": 390404
+      },
+      "png_sha256": "sha256:c66e817582089acfb0fae2830a0e20f85eff8223ec9f32155fd8ed43d018a644"
+    },
+    {
+      "n": 162,
+      "action": 1,
+      "state_sha256": "sha256:a3386afc9da368fddbf26a8e7411e7bf168535597e1f6273db10e03b9c9e42e3",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 855.1751748308833,
+          "vx": 0,
+          "vy": 0,
+          "vz": 299.9999999998674,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 3.0826666666666673,
+          "weapon_index": 0,
+          "bob": 46.91999999999991,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 2.6993333333333336,
+        "rng_calls": 391429
+      },
+      "png_sha256": "sha256:10d4899bb34a06c9a038d733c63c1b41b2896a6458cfa4f9bcc03ad6b2d7109e"
+    },
+    {
+      "n": 192,
+      "action": 33,
+      "state_sha256": "sha256:be8a7c6405951a2c744b7a90e60bc82afad1d5c997c8a7fd48ed88fe2cc979fc",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 1005.1751748308722,
+          "vx": 0,
+          "vy": 0,
+          "vz": 299.99999999999943,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 4.082666666666667,
+          "weapon_index": 0,
+          "bob": 55.919999999999824,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 3.1993333333333336,
+        "rng_calls": 392623
+      },
+      "png_sha256": "sha256:cdebc097ac6426e5ab7dfd403af16556ed582caa95badd7bdd6d76518926e303"
+    },
+    {
+      "n": 240,
+      "action": 1,
+      "state_sha256": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+      "state": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 1139.6427674234649,
+          "vx": 0,
+          "vy": 0,
+          "vz": 0,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 4.082666666666667,
+          "weapon_index": 0,
+          "bob": 70.3199999999997,
+          "stepped_up_at": 0
+        },
+        "enemy_alive_count": 40,
+        "game_time": 3.9993333333333334,
+        "rng_calls": 394360
+      },
+      "png_sha256": "sha256:9d0074803168028de3193839cd67845a9aeffd00c69c370c5535e36b7bb40a7c"
+    }
+  ]
+}

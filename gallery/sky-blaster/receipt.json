@@ -1,0 +1,1859 @@
+{
+  "run_file": "submissions/runs/ext_js_polished_arcade_shooter_rolling_mpc_tas_s99.json",
+  "game_id": "ext_js_polished_arcade_shooter",
+  "run_sha256": "sha256:233bad6c5f048d35656fe27f4afbb11b68c6ff7fcd93888eed77753b8ec08bb4",
+  "source": "b324b70292bc50c01892927b9c473ca4d2a301b5",
+  "determinism_hash": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+  "provenance": {
+    "full_commit": "b324b70292bc50c01892927b9c473ca4d2a301b5",
+    "upstream": "https://github.com/phaethix/polished-arcade-shooter",
+    "license": "MIT",
+    "git_ls_tree_sha256": "sha256:8d113fd66834da60f00e47ed7628efb2f0c34fb75378cd3b7a9d60b30fe103f6",
+    "files": {
+      "LICENSE": {
+        "git_blob": "82ecdf13e907d91004364f985977de20961d2cf3",
+        "sha256": "sha256:6ecafe83224079cd6d4f710ddd11d32c2ffdaabbede6e6c0d8618b15b27099ee"
+      },
+      "index.html": {
+        "git_blob": "a3299b85766157e1cc09b6d92d8f3a1b632f4f1e",
+        "sha256": "sha256:d4b4a729f449227f162a1ce0fcfa4e95d55dda119a4576dda6abc1a19e7c5f11"
+      },
+      "src/app/input.ts": {
+        "git_blob": "1014d03be2feacd8bc6511e01412fa0dd920bf8d",
+        "sha256": "sha256:3c163503b5fa28220fd20d66df172daa97903854052dba38a63911cf88b0718b"
+      },
+      "src/game/aircraft.ts": {
+        "git_blob": "04699e2cee25135df9ef1f68bec750f431fb9fe0",
+        "sha256": "sha256:f5e438398182e05f7ca6b121ed49bbd3756ff35e16f54cba58fdb26439fb8fbf"
+      },
+      "src/game/chapters.ts": {
+        "git_blob": "92b48efdeb4db742e3871f4bba7f4f7d2fae98b2",
+        "sha256": "sha256:4428ee32788916cbf4a81eaefa128b13f7c4e0ea517ac0f07f79068828df0b44"
+      },
+      "src/game/combat.ts": {
+        "git_blob": "dece26f546370f3dbf8d981f1d377dedea7e2632",
+        "sha256": "sha256:954bf52ea2e7c22f8eec6ad5a95fa6df1e140f7f9e01474da656ba2339bc44c5"
+      },
+      "src/game/coop.ts": {
+        "git_blob": "6d5920e7bc9d2402d91f98723e7cd2b56672a78d",
+        "sha256": "sha256:ac11631212cd63ef59ae894b11e0b599c1ac64e3c2df485cd33e2c7740ce4feb"
+      },
+      "src/game/core/collision.ts": {
+        "git_blob": "6eb6794a7be2681ca5609baf779e7e69cee9eae5",
+        "sha256": "sha256:e00e8d10fe4a735abcf1efcdcd4b5a3bff4c6aef1a84b15d3e1735c617b72c34"
+      },
+      "src/game/core/constants.ts": {
+        "git_blob": "314b2fba7ca4ebd141e0d2c54ca28bf20cb32920",
+        "sha256": "sha256:fc21855239b96dbc3461b0fe5407e10a4b4de86fffffcf6e0415a636feec02e0"
+      },
+      "src/game/core/rng.ts": {
+        "git_blob": "382721f236e3af09eb80b46864e436d3a526182a",
+        "sha256": "sha256:8df0b9223ce5473e70f2e5c9310dcf6ebdb3dc65cdaa4c66546e55b055968947"
+      },
+      "src/game/effects.ts": {
+        "git_blob": "4c1635557045918e5765eb1b0162bcf4830b0d85",
+        "sha256": "sha256:dd9899524629dab34591ad95a794dc1ab7c8efddc6d236e8ce0891055da224a3"
+      },
+      "src/game/enemies/ai.ts": {
+        "git_blob": "5dae48e4bd626ae6c42f924bc07dc6507384df73",
+        "sha256": "sha256:feae2933c3375d12187bbd68fd4e251535e99424e93ac3500e194908e626e359"
+      },
+      "src/game/enemies/boss-ai.ts": {
+        "git_blob": "bff6a002955837343895b3f4d8de1542fe07a910",
+        "sha256": "sha256:2118796b5f7231467bce78fee832f98745d5e66e5d7a95f89744cc60c93b6335"
+      },
+      "src/game/enemies/boss.ts": {
+        "git_blob": "049d6ba10c439020dc3b0a5a80acdfc29a2f59c2",
+        "sha256": "sha256:70906e7777f5f1ae84c486152e6432cb8df9b8994352064a8981fde0f8ec4ef9"
+      },
+      "src/game/enemies/constants.ts": {
+        "git_blob": "4047669cd777b57959aacc85d8420a8b2fb3bc06",
+        "sha256": "sha256:b95983b6db8c419fb25a72bd0db726f1dbfc5aa2852227e527dfd4bbf3975861"
+      },
+      "src/game/enemies/helpers.ts": {
+        "git_blob": "38d00db2e94fc3332621ce032352bcab4429e3f8",
+        "sha256": "sha256:d373ef04e444f349e72e66e093a175f3f7769d687a182049550491bc1f2940db"
+      },
+      "src/game/enemies/index.ts": {
+        "git_blob": "6fe431a3028f462ae5f1af1a2368be8569ba78c1",
+        "sha256": "sha256:3747c10714fb2d0ab9f08841961d110030bef1064189cdd7645f8ea106c01842"
+      },
+      "src/game/enemies/spawn.ts": {
+        "git_blob": "d0e944c5be374da8406d348ec31e69209c8f5134",
+        "sha256": "sha256:67222e50a60e20aa62065b1b2936a1e6a85d57c9eb846c191751072b54a82234"
+      },
+      "src/game/engine.ts": {
+        "git_blob": "6e09fb4459e3709cdfccccd9dc883ecf5b5fc3bb",
+        "sha256": "sha256:cb79d6b36f56f6a19f1e452aaf37b18efd5dcb1f9908de2680b391b518cc7d7d"
+      },
+      "src/game/hazards.ts": {
+        "git_blob": "302ea2f97a4d6973c6e9eaf085416c8f584822b4",
+        "sha256": "sha256:7f1097d599750c945aea1134ef05046b723ef16471938b70765df696a995be0d"
+      },
+      "src/game/modes.ts": {
+        "git_blob": "8a83c2e66ca0259c7112cb11e244e9ad7d56a190",
+        "sha256": "sha256:0ff197d64b8e968a5a6a5b8cdcf614c3f1ea3f65cdb4a3f731cfccee7b811ecb"
+      },
+      "src/game/player-factory.ts": {
+        "git_blob": "ca45b52c2bc870aca8c3fb052eb02db3aaaae5c5",
+        "sha256": "sha256:5e3dc1991d22cdbebfdc32455cf78a1d096d6224c9bc52ea6711b4e3e5e7f50d"
+      },
+      "src/game/progress.ts": {
+        "git_blob": "3560716def6aa51850430c602be7a7c4c24f1201",
+        "sha256": "sha256:1a43d1e6e0957c841d15cb59d841902d557b463a63275819eb9725ebc30fc0af"
+      },
+      "src/game/render/achievement-toast.ts": {
+        "git_blob": "6787c385c1f9ca82bf48f0b119b55ec60afb342f",
+        "sha256": "sha256:85b136970ffe5a90a4b61d676204de8a9689b2802c43debd39ce1ee816092d30"
+      },
+      "src/game/render/enemies.ts": {
+        "git_blob": "5cf9d64d3e5143abb4cfc7749b28bbe815ab55b0",
+        "sha256": "sha256:a81a31da1af5872847de37179d92e9213283b88b6c3084f6f9dac6ac1f34ab82"
+      },
+      "src/game/render/gameover.ts": {
+        "git_blob": "863d5a926f57ee9789bec3a15fc0b8fade2156fa",
+        "sha256": "sha256:1ad0475667f9c6de412dee7f1610c891dfc4400a5a0eac3c5b77b338755e2ce4"
+      },
+      "src/game/render/hud.ts": {
+        "git_blob": "084345360b540f59990af69fc912396fb6218000",
+        "sha256": "sha256:7ea3f06b99445b9165e2f33e4fa061c2c01f2e3644f669c70217addc5b153dcc"
+      },
+      "src/game/render/menu-layout.ts": {
+        "git_blob": "70639bced1165fbbc5803850ae9150495d267cd9",
+        "sha256": "sha256:b4275c60969195d1c05ebd6b97a4163d666fb9ca82252b0c0f3a459059184395"
+      },
+      "src/game/render/menu.ts": {
+        "git_blob": "b595ff1bbacd9a4dc7fb33b0047c51edc0997c95",
+        "sha256": "sha256:903258d08f0d37eda64ca200459f37514904264b5b5f8794a32425168c902176"
+      },
+      "src/game/render/overlays.ts": {
+        "git_blob": "ba2d27ef9f6149cd6471b2cf3d00158812bb9a26",
+        "sha256": "sha256:12d9867368db93f898a695097459e2cbd19bd70b399200d0763d5822c55a7067"
+      },
+      "src/game/render/world.ts": {
+        "git_blob": "9cd42d0162f2d6a45e7111135df295f9d320b193",
+        "sha256": "sha256:cce8bfbd7af049faa7d5c1251dd524c35f935dd2efc82feb826f1872749933f8"
+      },
+      "src/game/run-progress.ts": {
+        "git_blob": "9249c3af9de6e28921d50e73323884f126f313a2",
+        "sha256": "sha256:85fa1e200e5b066377331a9f5ba17635c567e08d820be11c75fc657e16918077"
+      },
+      "src/game/run-stats.ts": {
+        "git_blob": "9ff7e67da6344179f1f7e31e7fc2fec4440bc638",
+        "sha256": "sha256:1c1acc9ffeeb16f550e975f174d5a940380cdd0b1a30598ae5f92dfadbad9427"
+      },
+      "src/game/skills.ts": {
+        "git_blob": "4eebe507d16271fd4760e48b51689080642a6a46",
+        "sha256": "sha256:89d2fe09f71efec104ddf1365b687021acbfffb71ea102c70343aaf9c8c6dd5b"
+      },
+      "src/game/storage/highscores.ts": {
+        "git_blob": "40b8fdeb781681eea6b0cd92023fd5cff48e5296",
+        "sha256": "sha256:fbc92d108ac5785de22e9be9f8ed161c05160a07ed040c7d5d6c0cdc385c307c"
+      },
+      "src/game/systems/ambient-system.ts": {
+        "git_blob": "8f088320810f49fd753172d070f2192953f37a37",
+        "sha256": "sha256:780db18b1b80e4a56d105fee845c190c66782b978dd0bab7c19a749a31d71958"
+      },
+      "src/game/systems/bullet-system.ts": {
+        "git_blob": "99dbdac6356d2a3a8cd8f572196ea2336eb96aa2",
+        "sha256": "sha256:7386bde2b113af1c925b1e2e251e29a9d6adeead2ffb6b646ef85687c19f7d8a"
+      },
+      "src/game/systems/collision-system.ts": {
+        "git_blob": "94026cf728442874b36d3c1129874831953c9b50",
+        "sha256": "sha256:ec732895583efc789446568dd635fafaa64d87e9dbc9e3d3eb0c80b54380ad99"
+      },
+      "src/game/systems/player-controller.ts": {
+        "git_blob": "6bf9ccbbbccabaef5eb26afdcc8c71e40becb183",
+        "sha256": "sha256:d75677befbf238773a3e00c09fbb23b91215bd0c2299bc0b140abfa0deeb723f"
+      },
+      "src/game/systems/power-up-system.ts": {
+        "git_blob": "b698acc89d07215dab39d7409ee8e4a3862f995d",
+        "sha256": "sha256:6f7709a49b04f44631fca4f4f3f9ada669170c76bf7f3a6c386ae01fb397a49b"
+      },
+      "src/game/systems/wave-spawner.ts": {
+        "git_blob": "a32527818fd2ba0f9f5b81e11b5dd6c4746a2628",
+        "sha256": "sha256:2fca390d15c0be58766f5772d1cb62423aea1fbc88d67fb63bca521b5bf60bc7"
+      },
+      "src/game/types.ts": {
+        "git_blob": "6509c2046b30bfc9759d475a81838b89c1a0ee31",
+        "sha256": "sha256:f5cd6a28635f66333f25bd216115f71d3797a813869aa41836769e4f29635571"
+      },
+      "src/game/weapons.ts": {
+        "git_blob": "452feea85f5d51e3a39378aa6c1fbe6b5135769b",
+        "sha256": "sha256:9c17ad893f8157c3172c48571679adf063da3f5838df0e99bea3b65186691840"
+      }
+    },
+    "adapter_sha256": "sha256:e99e98ac2662f416aa0928756736189a47960b6703a1626143616d32d1f21111",
+    "actions_sha256": "sha256:6cdd36c0a8e9ed8ca9cfddf0322dae19062e906b251692a88462eb4bdaa93ff3",
+    "seed": 99,
+    "inputs": 23736,
+    "tick_rate_hz": 60,
+    "loader_sha256": "sha256:46972335b31184ceedca6ada936d24296374a84f478b3e8f7244ad1452e7945e"
+  },
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "dimensions": [
+    400,
+    700
+  ],
+  "observed_hash": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+  "terminal": {
+    "score": 79773,
+    "wave": 20,
+    "max_wave": 20,
+    "stages_cleared": 20,
+    "state": "gameover",
+    "victory": true,
+    "deaths": 0,
+    "hits_taken": 0,
+    "hp_end": 4,
+    "max_hp_end": 5,
+    "ticks": 23736,
+    "enemies_killed": 258,
+    "shots_fired": 35274,
+    "shots_hit": 1421,
+    "damage_dealt": 1548,
+    "max_combo": 25,
+    "graze": 109,
+    "max_bullets_on_screen": 37,
+    "boss_kills": 4,
+    "player_x_end": 208.92,
+    "player_y_end": 532.78
+  },
+  "trace": {
+    "states": 23737,
+    "algorithm": "SHA-256 over LF-joined prefixed stock state hashes per inclusive chunk, then LF-joined prefixed chunk hashes. No trailing LF. State zero precedes input. Browser payload and stock adapter compared at every step after any draw.",
+    "sha256": "sha256:2ead3c8acc72374d7a3eeb3e1eb169ef57a2832e9bb3c885953e53727bf45ec5",
+    "chunks": [
+      {
+        "first": 0,
+        "last": 99,
+        "sha256": "sha256:be41d72fb70530c533dd67bfdcc1db3c278c1fea77a644f8af094d6b2a6e735d"
+      },
+      {
+        "first": 100,
+        "last": 199,
+        "sha256": "sha256:6cb1409b902db15332f97464f5d2bc927cd14cd9f538cbe48a67c3691faa0aef"
+      },
+      {
+        "first": 200,
+        "last": 299,
+        "sha256": "sha256:b4da19bd4d55bec19a684a58393ba8c09aa09305b6dc1dffd854e4995dc539d5"
+      },
+      {
+        "first": 300,
+        "last": 399,
+        "sha256": "sha256:6f050b8f491ad40f56d4c6a339f094e9e20facea272b083f85b988a7f83a8e1b"
+      },
+      {
+        "first": 400,
+        "last": 499,
+        "sha256": "sha256:41b36c0fea3b61b61ed5ad6a163596741551c01d5f7121fe3c2a7865cc708c92"
+      },
+      {
+        "first": 500,
+        "last": 599,
+        "sha256": "sha256:b2fe00ef3b6e9373fde6ddb27c91a49de3c735b6b56e6835c3eb5a3a98d299e5"
+      },
+      {
+        "first": 600,
+        "last": 699,
+        "sha256": "sha256:1bddd65807b5a3c514653088032eca176dfdaa08d7fb77ffe22c84e97e1cbd52"
+      },
+      {
+        "first": 700,
+        "last": 799,
+        "sha256": "sha256:18bac82508cdded56e23d32bbcf122fb8a66f738d8a7ebaa474613a6ed57d145"
+      },
+      {
+        "first": 800,
+        "last": 899,
+        "sha256": "sha256:9016910d0ae690ab96671380d848e2b632495b6ce0c150285691461502466a3f"
+      },
+      {
+        "first": 900,
+        "last": 999,
+        "sha256": "sha256:88734dfccde99ecfef8fe643a3938fb5fe378081569534d76a647336897b2d25"
+      },
+      {
+        "first": 1000,
+        "last": 1099,
+        "sha256": "sha256:4ba1e3bc94fdcc6e8ce515a4e0e7056d8844b263def4dcb2a1d3560d23f351b2"
+      },
+      {
+        "first": 1100,
+        "last": 1199,
+        "sha256": "sha256:63ed9925f2d9bba5f26d193534f74fd05ae87a99ad672694d1b18d888dfb25f5"
+      },
+      {
+        "first": 1200,
+        "last": 1299,
+        "sha256": "sha256:551cc8b206d18c5b50d1d492132ce6d3897b0ade1d2e4c354fde8143e1a15364"
+      },
+      {
+        "first": 1300,
+        "last": 1399,
+        "sha256": "sha256:467a9f7566fb11ae886b99a20a363f3f4bc189a825361c7b39f49bf88353e859"
+      },
+      {
+        "first": 1400,
+        "last": 1499,
+        "sha256": "sha256:04336327248759a2c71f0c9bf9fabb0ede54527db59d56949a9fc10bec10dfbd"
+      },
+      {
+        "first": 1500,
+        "last": 1599,
+        "sha256": "sha256:2034ce0715b9b7132b65e4bf6cf12533b15f1a4071e8982a4191e2075b575580"
+      },
+      {
+        "first": 1600,
+        "last": 1699,
+        "sha256": "sha256:b7d8500e5ec41f46859a92908759e5cbe141989e8512bcc805107371cebe3bb9"
+      },
+      {
+        "first": 1700,
+        "last": 1799,
+        "sha256": "sha256:5184ffaab436489aadc8e5bb03ff9ea6d9664514a47a5cc02bfb4c4ee47931a4"
+      },
+      {
+        "first": 1800,
+        "last": 1899,
+        "sha256": "sha256:335c0cfb48944ab08abf05b2486625e912c935d9ce81b3a392c21643b4e9e355"
+      },
+      {
+        "first": 1900,
+        "last": 1999,
+        "sha256": "sha256:aa383b8b93ad38e9efdadc4d682699b6cd6b38778b8a6c80127f6d9f22c986ea"
+      },
+      {
+        "first": 2000,
+        "last": 2099,
+        "sha256": "sha256:047328f2d78cee5204e9a8ff4cbd17554c144c46fa12b69e8829db6886309ec4"
+      },
+      {
+        "first": 2100,
+        "last": 2199,
+        "sha256": "sha256:6dfc72b47725cf5adb57a74b24032079d865373f2da7a07df827c072c0961e0a"
+      },
+      {
+        "first": 2200,
+        "last": 2299,
+        "sha256": "sha256:06021e4b1a9859d253cc17f2fa6c5cecbb0a0ea2fadd7705ddb053cd0529d5c3"
+      },
+      {
+        "first": 2300,
+        "last": 2399,
+        "sha256": "sha256:b30bc10ef2386d6e6eb9f471d25fbf0fa9afa9d66011066b0049fd2686154dfe"
+      },
+      {
+        "first": 2400,
+        "last": 2499,
+        "sha256": "sha256:f8185a3b38f8d207d185022678c655925a36b783143e4e40f64f7cdacb5d34f8"
+      },
+      {
+        "first": 2500,
+        "last": 2599,
+        "sha256": "sha256:ea30da6b5f85cfaba52e13edf507879cb05085eaf5309e83d08096ae0810ee5b"
+      },
+      {
+        "first": 2600,
+        "last": 2699,
+        "sha256": "sha256:74f930bb09eed6793b720ff1381c7a66b7787c0387e848008baa1ead40622965"
+      },
+      {
+        "first": 2700,
+        "last": 2799,
+        "sha256": "sha256:c325bde91ae476ebf1433f5b69a8747b361f36748d68aaf40368bf8be3149ca7"
+      },
+      {
+        "first": 2800,
+        "last": 2899,
+        "sha256": "sha256:56a130b9880827fd6c688051e00deb45ab5739d82826c191d6dc7f021dddf175"
+      },
+      {
+        "first": 2900,
+        "last": 2999,
+        "sha256": "sha256:80f5b236c4043c0c83835ee43dc4fda1cfaf0bf46dd8f2e5ed38c27ddaa49998"
+      },
+      {
+        "first": 3000,
+        "last": 3099,
+        "sha256": "sha256:735384b7be7631dbeb8e6c958c27e24b2430243be393ca2306bae20868986b08"
+      },
+      {
+        "first": 3100,
+        "last": 3199,
+        "sha256": "sha256:bdeaa08854e6cc8c607548701868d235ebc9560f8a591dcb5a0468b888c8090e"
+      },
+      {
+        "first": 3200,
+        "last": 3299,
+        "sha256": "sha256:b7e1285d762fe857936358d2bdea504305879f5d404dcf8009193117bd9f6b0b"
+      },
+      {
+        "first": 3300,
+        "last": 3399,
+        "sha256": "sha256:c9e55f51a4982f6e94ab86142dd1e5d6977d9443e921030e546da0095164eec1"
+      },
+      {
+        "first": 3400,
+        "last": 3499,
+        "sha256": "sha256:ab017dbaae4d30c418abd3f61b61ee55b8d10260fdea905506faabcde06ce1c8"
+      },
+      {
+        "first": 3500,
+        "last": 3599,
+        "sha256": "sha256:836102b7b2e9db2a086bc30d9dec6014d04616f3763b398129029d751f625147"
+      },
+      {
+        "first": 3600,
+        "last": 3699,
+        "sha256": "sha256:458db8c56039bec06ac0f7611a6490a242428c44fcdaf661221e69847c6276e1"
+      },
+      {
+        "first": 3700,
+        "last": 3799,
+        "sha256": "sha256:38afdcc990acb447d4b7037610e2ae773caf613158d4385cfba1c074517af7d4"
+      },
+      {
+        "first": 3800,
+        "last": 3899,
+        "sha256": "sha256:6e04a6da360d35019a5d8a3ad2b85f99aa414de84207c2def52568209f5a7086"
+      },
+      {
+        "first": 3900,
+        "last": 3999,
+        "sha256": "sha256:184b3353e12ab1ed3aa1902b0120b32f9611798d75f1150e8bee41f2c30ba57a"
+      },
+      {
+        "first": 4000,
+        "last": 4099,
+        "sha256": "sha256:1951cfc3fd3b1f4a8439ca0878df81d7cdd2c07f56ea72159a30a69456d4f7bd"
+      },
+      {
+        "first": 4100,
+        "last": 4199,
+        "sha256": "sha256:e3194a334e0abc7c727bc1243b33352c7330623c9c6c60ebb2e3d4155c9346ab"
+      },
+      {
+        "first": 4200,
+        "last": 4299,
+        "sha256": "sha256:ab4ffcc41b0899cb0956645578595d0bbe918c8e376c93947d90b99bd0afbfaa"
+      },
+      {
+        "first": 4300,
+        "last": 4399,
+        "sha256": "sha256:dc1bac041ea88be7ae6f3e5bfabe8c019e4d5a5a8cc64707df35835b17b88729"
+      },
+      {
+        "first": 4400,
+        "last": 4499,
+        "sha256": "sha256:5c214c765baa2d21b0635c79c89896eb2d914d1c471419b973d2022a52fb66bc"
+      },
+      {
+        "first": 4500,
+        "last": 4599,
+        "sha256": "sha256:6adc81f2f4da11a76b7677a5570e3215de111c27b5ee0240a54a106ca6c4b6e2"
+      },
+      {
+        "first": 4600,
+        "last": 4699,
+        "sha256": "sha256:57923fd354365004abeddae14cc28c58dfe470d73b5bff23db872fe3e2c4db73"
+      },
+      {
+        "first": 4700,
+        "last": 4799,
+        "sha256": "sha256:cce4f9fafc69fa24a8bee15faf1e909c116d783e5deae616800d9931705252b0"
+      },
+      {
+        "first": 4800,
+        "last": 4899,
+        "sha256": "sha256:7989309dfc1fd3b07294c4b6771b56d0230c997cb9bf83c53b48c791245d205a"
+      },
+      {
+        "first": 4900,
+        "last": 4999,
+        "sha256": "sha256:b01abce9f8a7ac00e237a799bf7c8dad03d2267a636c5934299a1338ce3bd5a5"
+      },
+      {
+        "first": 5000,
+        "last": 5099,
+        "sha256": "sha256:dfbde30a80ae092648c3b546aaf37be7af0302f4b2bd7c9854a631e0c5ca7710"
+      },
+      {
+        "first": 5100,
+        "last": 5199,
+        "sha256": "sha256:bef569445e266dec7249d10255dc16fcde772674651060b03cc114b4f2cc0c44"
+      },
+      {
+        "first": 5200,
+        "last": 5299,
+        "sha256": "sha256:d037b6dfab636f41487df3a91e7e362e8bb09948eb823408282b9f0712555774"
+      },
+      {
+        "first": 5300,
+        "last": 5399,
+        "sha256": "sha256:b0cfbb674180fec82949b40552a9488bcd1bdcb154a108fb6c78d0f6bd31aae7"
+      },
+      {
+        "first": 5400,
+        "last": 5499,
+        "sha256": "sha256:3959a090fd3d7866aaf7b7b57cbca8cefa30dc20233e3cc26776fcebd0e10ae0"
+      },
+      {
+        "first": 5500,
+        "last": 5599,
+        "sha256": "sha256:8038d4fddf498688f9b9f4baf1621d663f8cf216231a4b5d547633e9aa48be57"
+      },
+      {
+        "first": 5600,
+        "last": 5699,
+        "sha256": "sha256:2e283b78d0332c7d0ff363a30e687f95eebed9e37eb8a324bdb20054f4fff123"
+      },
+      {
+        "first": 5700,
+        "last": 5799,
+        "sha256": "sha256:0c12cabf0ad46e6ff332b677dcbe24a6ceef9e6a9d484479181c42c2eb634398"
+      },
+      {
+        "first": 5800,
+        "last": 5899,
+        "sha256": "sha256:c966897cb896597c7ec517702fea251631b12065b1d69bebceaf60a0bd4a6d5e"
+      },
+      {
+        "first": 5900,
+        "last": 5999,
+        "sha256": "sha256:474221544d0944d19f48574966a1978313be80f5695f3b5b425ae12c94fe17ef"
+      },
+      {
+        "first": 6000,
+        "last": 6099,
+        "sha256": "sha256:607b793e6602c7709ceb32fce8452cfe54153ca1f224a8782d28178dc3f4165e"
+      },
+      {
+        "first": 6100,
+        "last": 6199,
+        "sha256": "sha256:79ae91c10e7c3780ba7812741c33e798e47ed4ec559efab4e32a1a735d9d74d3"
+      },
+      {
+        "first": 6200,
+        "last": 6299,
+        "sha256": "sha256:a2bb66346425548891b878a600dc88b3aca74e82e50eca9be81a77c3e75b9080"
+      },
+      {
+        "first": 6300,
+        "last": 6399,
+        "sha256": "sha256:3d46c3c5ace40b7811350bb96e13be69d3f01263209e5e51e8d4cbfb56503410"
+      },
+      {
+        "first": 6400,
+        "last": 6499,
+        "sha256": "sha256:576a17193ecc33726922210b21c39154cd0d88d3d95a5608974e290d618b52ff"
+      },
+      {
+        "first": 6500,
+        "last": 6599,
+        "sha256": "sha256:85130b6e3333732f9c0a2e01e3b0581c3df0fcde5b1686746500ef1e3084c5a5"
+      },
+      {
+        "first": 6600,
+        "last": 6699,
+        "sha256": "sha256:45c8f956ef04b020511b49c55f4da3a7522e25b59205ea01b7401fc5c9689503"
+      },
+      {
+        "first": 6700,
+        "last": 6799,
+        "sha256": "sha256:4da204b6bac6047cdcd28b7935e46b0d48c2e60288d00a9effc9bc7d5e5744eb"
+      },
+      {
+        "first": 6800,
+        "last": 6899,
+        "sha256": "sha256:c2901a3bd701857d8b6ea1c4be18010aa45f94045b9e8fadbf1c9d636c084d98"
+      },
+      {
+        "first": 6900,
+        "last": 6999,
+        "sha256": "sha256:d5e0ffa26f9cc081357ecca54bfb473c52efd1e825df13ed688b8ba0470e1e6c"
+      },
+      {
+        "first": 7000,
+        "last": 7099,
+        "sha256": "sha256:8be6cf7994c5f75ad74798a19ee477122f69b5b227fb49ee67b810cc2d52e40c"
+      },
+      {
+        "first": 7100,
+        "last": 7199,
+        "sha256": "sha256:57aa88f6c9edf982e8f6810e329a7cb54b37a5e645f101b7ff64cb9ec4651505"
+      },
+      {
+        "first": 7200,
+        "last": 7299,
+        "sha256": "sha256:55e45aaec3469e0a00bd0b194c7de8e5a99d0b24fc9d95f265a575556792e273"
+      },
+      {
+        "first": 7300,
+        "last": 7399,
+        "sha256": "sha256:df2aa7552b4acc45a9c15fc43091a2384edfb5a846beca04ca0f60a557515c9b"
+      },
+      {
+        "first": 7400,
+        "last": 7499,
+        "sha256": "sha256:5f3bac24264c2e1d34672a7659e7e0e83bdeb0e18559950dee806cb8d14d75c6"
+      },
+      {
+        "first": 7500,
+        "last": 7599,
+        "sha256": "sha256:12b568e85c7a6279ee68769ced2194c81770c4c84d802c108f8c077a8f1ad184"
+      },
+      {
+        "first": 7600,
+        "last": 7699,
+        "sha256": "sha256:ba70079340721e71816457f8d53d5f8d89ae10551af2848bd6a012aae5efb839"
+      },
+      {
+        "first": 7700,
+        "last": 7799,
+        "sha256": "sha256:2f05152feb3d9daa8e830c7603de54f8b786e0ee4be1f1695fdbb10d96e21b97"
+      },
+      {
+        "first": 7800,
+        "last": 7899,
+        "sha256": "sha256:d458c9bf219672061e8b17292130be658dca312e9786da1f222ddd881117e0b2"
+      },
+      {
+        "first": 7900,
+        "last": 7999,
+        "sha256": "sha256:5a10b539ef7e78184ae10a74420ea6fd81d6df462e757dac6da089fdd572445a"
+      },
+      {
+        "first": 8000,
+        "last": 8099,
+        "sha256": "sha256:b7a9a0fc35da652823cc1cd638dd71b594e1fe34fb116014b48a40a3a4f86a55"
+      },
+      {
+        "first": 8100,
+        "last": 8199,
+        "sha256": "sha256:27a4d3d516cfe3df7a32649f182defcf433fb1dc9bd7907130559ae1853c52f7"
+      },
+      {
+        "first": 8200,
+        "last": 8299,
+        "sha256": "sha256:7ae7c7d9074eb4ee1592c1239d4ef02d9542ec209804d5e260c766126e6d5f77"
+      },
+      {
+        "first": 8300,
+        "last": 8399,
+        "sha256": "sha256:09f24e30468f3798a9bfe22be2c4bb7a239ee32f87321c80f1a6155741aff40f"
+      },
+      {
+        "first": 8400,
+        "last": 8499,
+        "sha256": "sha256:17a2a4000c068a52acf3d32ea3af649455cf85691464bdc87fb3cd4d41e46ded"
+      },
+      {
+        "first": 8500,
+        "last": 8599,
+        "sha256": "sha256:664a27f82cb54c12d2efa5369103082788785da85c4ca33ae6dfe42840e31910"
+      },
+      {
+        "first": 8600,
+        "last": 8699,
+        "sha256": "sha256:4d8b8ecb941e64ae7861dfe3602478c9abced86a3d9c1f43d2a70e34afdb2a49"
+      },
+      {
+        "first": 8700,
+        "last": 8799,
+        "sha256": "sha256:006d0e3313c4880fcaa3ca325a3879cbb46709e168c7ddd7ac43924ef148e93a"
+      },
+      {
+        "first": 8800,
+        "last": 8899,
+        "sha256": "sha256:2c7f25610101d0dff9dad4fa807f2bd16652161b05016ce03a914be1582bb518"
+      },
+      {
+        "first": 8900,
+        "last": 8999,
+        "sha256": "sha256:07c1e82ffdb877932f587ca2cb887c2c0f930f5c3a56f9b1447d1977560c70e7"
+      },
+      {
+        "first": 9000,
+        "last": 9099,
+        "sha256": "sha256:da5141f989dfc71a28c2482a7c54177b08c560056114d6d8faf14e933a770f2e"
+      },
+      {
+        "first": 9100,
+        "last": 9199,
+        "sha256": "sha256:d28449db7e23712cdd79f5224bf967cc2914e70344bb0536125f2df22c37edad"
+      },
+      {
+        "first": 9200,
+        "last": 9299,
+        "sha256": "sha256:afaa6fb38394917f81d5fbe61567c46569ff68635227eb9b3a15e78670df1633"
+      },
+      {
+        "first": 9300,
+        "last": 9399,
+        "sha256": "sha256:275da77a4856d82d49ed8a7931a204db5cdd39abf7b96452a626b2d2465999c6"
+      },
+      {
+        "first": 9400,
+        "last": 9499,
+        "sha256": "sha256:4bdbdfe150d46ce17e3f831a83a1013346330c88d74de8d8da390c51d4ede576"
+      },
+      {
+        "first": 9500,
+        "last": 9599,
+        "sha256": "sha256:35126c1cf01c10051d5b395bb5ad89004beb867b7a0f124a7bcd04b0144458cb"
+      },
+      {
+        "first": 9600,
+        "last": 9699,
+        "sha256": "sha256:15127c21b030bf0e559552c2e3792a73eeb41ed956ec73d1823937b14d71bbd0"
+      },
+      {
+        "first": 9700,
+        "last": 9799,
+        "sha256": "sha256:0017d9e260e175a0e226786b86fd83b7ee1954227010c668d106691dac3c464a"
+      },
+      {
+        "first": 9800,
+        "last": 9899,
+        "sha256": "sha256:c3bd7348943e407edc8d1df9e091f1978884cce0d72dc368ef5e2f426f677152"
+      },
+      {
+        "first": 9900,
+        "last": 9999,
+        "sha256": "sha256:086634a236ad9cdf1f465a83f3958c382f98a128d1e9ac86ba178011971da80b"
+      },
+      {
+        "first": 10000,
+        "last": 10099,
+        "sha256": "sha256:044b4da13425d2d7c2ddfa6ff7aaeda9acb7ccf2f4f3a6efc6496e66412b1954"
+      },
+      {
+        "first": 10100,
+        "last": 10199,
+        "sha256": "sha256:b89ddbda1104c695b3d184835e593c38767db6c2bcfd8c7e460dac8939bba28f"
+      },
+      {
+        "first": 10200,
+        "last": 10299,
+        "sha256": "sha256:f03f95882e9aad0722f4766e287179351d8920726d7e09d82808463f8fcce51a"
+      },
+      {
+        "first": 10300,
+        "last": 10399,
+        "sha256": "sha256:14b932cfcd59e6fc2ce516bd2124b8ff016deddb5d054ce2a71e0af89baface8"
+      },
+      {
+        "first": 10400,
+        "last": 10499,
+        "sha256": "sha256:095361af9c9d50ff354a9cd06f3e022206ae793ca3b758776c9ecca580bff1e1"
+      },
+      {
+        "first": 10500,
+        "last": 10599,
+        "sha256": "sha256:92c6a429cf5e1043a0f95a1f24925024a179d647a948d44cda835ecd394571d0"
+      },
+      {
+        "first": 10600,
+        "last": 10699,
+        "sha256": "sha256:832cb0f6ac52a9d633a20a4f4f5cff6075bb029413bbd6c7f40b223f7651fe99"
+      },
+      {
+        "first": 10700,
+        "last": 10799,
+        "sha256": "sha256:35a73d02a17818a69e2966db4f57d277cc6b59e1f6f4aa76f2bea0d256673391"
+      },
+      {
+        "first": 10800,
+        "last": 10899,
+        "sha256": "sha256:c1c4d8caa350d09e02b55fd7447325a5b0d7ca7297b3628cbec1831379506829"
+      },
+      {
+        "first": 10900,
+        "last": 10999,
+        "sha256": "sha256:2ad6f6220a3b878ce51982e32e51f5af29d62f1506d677a1c80dd407d3da93f8"
+      },
+      {
+        "first": 11000,
+        "last": 11099,
+        "sha256": "sha256:d32e9c59ad01ab22b3fdce5693b042bdc5d23e97dd11df68d719dbe1946d3608"
+      },
+      {
+        "first": 11100,
+        "last": 11199,
+        "sha256": "sha256:894360703b207a3ee6fc0c9361f0286c69bf009a09f5cc5eed801e45b2e01179"
+      },
+      {
+        "first": 11200,
+        "last": 11299,
+        "sha256": "sha256:2bf389512ff918dc27f73bd51edc7f9e3161e42e16c9ffda0e2e39d6330e8d2d"
+      },
+      {
+        "first": 11300,
+        "last": 11399,
+        "sha256": "sha256:ac0905446a9c5b634eb93cd620a220b1c2b282b4ef40aa85b6c888e8a693b950"
+      },
+      {
+        "first": 11400,
+        "last": 11499,
+        "sha256": "sha256:d41a2dd432ddf7c69d2b6b3c389a324b47d9f8dc1e2cc4527b36760788c060e5"
+      },
+      {
+        "first": 11500,
+        "last": 11599,
+        "sha256": "sha256:d057a90f39f9b085b3a898a82cf83fa471df6623234cdfcdda10334191980c84"
+      },
+      {
+        "first": 11600,
+        "last": 11699,
+        "sha256": "sha256:a2039cdc19e7932ca32ccab593739834871d323d6d0c27cfeadd17dc0f530ade"
+      },
+      {
+        "first": 11700,
+        "last": 11799,
+        "sha256": "sha256:221d5cc921235cefbdad25ef123dec84168949ad44aed63e1c57164be9d6e339"
+      },
+      {
+        "first": 11800,
+        "last": 11899,
+        "sha256": "sha256:224f777d3aee6c847e45a0227d7eea4e93d20fbe2ac4a51b8e4fb16fa14b33fc"
+      },
+      {
+        "first": 11900,
+        "last": 11999,
+        "sha256": "sha256:74810e623be13556f2f8ec818384ff20bfac4eff486ba13141e5dd8c70ccf6cf"
+      },
+      {
+        "first": 12000,
+        "last": 12099,
+        "sha256": "sha256:ec4bc6166440c7779b1912b3fc57cb219a99cd9d99161743afe90d7dcadf09d2"
+      },
+      {
+        "first": 12100,
+        "last": 12199,
+        "sha256": "sha256:aab13324a223b76e18a90f98caf0423bc973fcc113cbe8fad371c392b67de7ab"
+      },
+      {
+        "first": 12200,
+        "last": 12299,
+        "sha256": "sha256:d5d7da762a2458a5d4cb438c33bf1eaa779a812589a6ac8fe0f0bb309e668455"
+      },
+      {
+        "first": 12300,
+        "last": 12399,
+        "sha256": "sha256:9ecce9b4ab958d3336a4500f1ca7263ea78687aa163528efd0bd57569110fe6e"
+      },
+      {
+        "first": 12400,
+        "last": 12499,
+        "sha256": "sha256:7f756527ea98323840689983ddbd462952902fd6a3d1f6a6f0e4b99b524454bc"
+      },
+      {
+        "first": 12500,
+        "last": 12599,
+        "sha256": "sha256:1bf68d669d8f2acbac96b471cc06abec06b4e6eff8fa5adefabe63e37b0c8f31"
+      },
+      {
+        "first": 12600,
+        "last": 12699,
+        "sha256": "sha256:8145ee43891452928f9dcbda781748210174b3f386d75a71c9ccbfeb2f49c30a"
+      },
+      {
+        "first": 12700,
+        "last": 12799,
+        "sha256": "sha256:b3bf5d827e762cfc4d48d738090f7ca92c63a682e3ce9a311f1637e70b6b5284"
+      },
+      {
+        "first": 12800,
+        "last": 12899,
+        "sha256": "sha256:beace186127bb6aff60ae5c3323c638794ecaa6a31ccdc44b24d8a2d98d8018f"
+      },
+      {
+        "first": 12900,
+        "last": 12999,
+        "sha256": "sha256:f1cdaae842acb666a64abfbc10ffcb2319039fbfb5e701dab38f27dbbd4a9cc1"
+      },
+      {
+        "first": 13000,
+        "last": 13099,
+        "sha256": "sha256:52360228b5e59dbf1706cdae7788e3a5283f64ddcfc426552b65b5965d61d2fb"
+      },
+      {
+        "first": 13100,
+        "last": 13199,
+        "sha256": "sha256:51db6c6a5887796649ba7639e272cb4b4f1f79fc34ea0ae7ca514fbc8f1a1e3d"
+      },
+      {
+        "first": 13200,
+        "last": 13299,
+        "sha256": "sha256:5a569f84a26c30f90765d30e81fc69b1a43e63eac90ec1b716ffc5f9bea2682a"
+      },
+      {
+        "first": 13300,
+        "last": 13399,
+        "sha256": "sha256:fdc6ef1587672dd7046d30cbbd5913e007128778746c9c085227a4cd51d9b5f8"
+      },
+      {
+        "first": 13400,
+        "last": 13499,
+        "sha256": "sha256:2317a0614a088ebdbce4e1fe76f1f1191b694cff51bc06b2c96aecb95809fc2f"
+      },
+      {
+        "first": 13500,
+        "last": 13599,
+        "sha256": "sha256:fa4c9cbd899004a21bdd84fdaee7e3e7e9bd2f1da51b95ae5169437e5256c72b"
+      },
+      {
+        "first": 13600,
+        "last": 13699,
+        "sha256": "sha256:64e33385a7c35566a493df5e8fbc4538d0bd18e36c602edba34cb92544547ca3"
+      },
+      {
+        "first": 13700,
+        "last": 13799,
+        "sha256": "sha256:763a64de61b365dc033cf044e86dc1f40f069106304132b7af81371c4e9135f4"
+      },
+      {
+        "first": 13800,
+        "last": 13899,
+        "sha256": "sha256:dca472a2f42a3b2fdc93e5f79b2ed7217573c539b1103b37fd69ef4f4c22dd84"
+      },
+      {
+        "first": 13900,
+        "last": 13999,
+        "sha256": "sha256:390b12418684dd74d928ea2306fcd892d05dda69d8c368682d2185bb44272630"
+      },
+      {
+        "first": 14000,
+        "last": 14099,
+        "sha256": "sha256:3407169226c2e274c395fdcdea24731260b8a2c8aa45395ff9be5fd385acb494"
+      },
+      {
+        "first": 14100,
+        "last": 14199,
+        "sha256": "sha256:6b68959bb8038775865df340d79d2126d472df341d50f26ab16f9e095abba91f"
+      },
+      {
+        "first": 14200,
+        "last": 14299,
+        "sha256": "sha256:f3c7a050ca592c7d0128282a9656655c80b8eb1543bf06394360bbb7114ea31c"
+      },
+      {
+        "first": 14300,
+        "last": 14399,
+        "sha256": "sha256:b15efc8f21345626db98d53853722dcb1c4d9129bf68d94e41329f51de20173a"
+      },
+      {
+        "first": 14400,
+        "last": 14499,
+        "sha256": "sha256:44287df352a2dd77a802bb5c21f78251a376ae464a7b76b0c7b1e0a4b7ff678a"
+      },
+      {
+        "first": 14500,
+        "last": 14599,
+        "sha256": "sha256:2f5175f5e9fe7cffc9751e40a78f1b3e6a2d77d6cdb44120e6895d23326f98a6"
+      },
+      {
+        "first": 14600,
+        "last": 14699,
+        "sha256": "sha256:189db5d1c969fb8f0254fc05cc8003f9ba15350ccc17ca0af83dbede9432bc50"
+      },
+      {
+        "first": 14700,
+        "last": 14799,
+        "sha256": "sha256:d37aeaea37ce99a5ecf212b69360c2129e767513808a319fe104dadd17e95563"
+      },
+      {
+        "first": 14800,
+        "last": 14899,
+        "sha256": "sha256:c2257f9b23183b49e9fbb0d4844f9ef655be22b4cf66e26a0451985922198ae4"
+      },
+      {
+        "first": 14900,
+        "last": 14999,
+        "sha256": "sha256:7a03bbd8dc75bb1d66ea9393c35a8012e85f0da6705e0062dd5c481f4f3904d7"
+      },
+      {
+        "first": 15000,
+        "last": 15099,
+        "sha256": "sha256:31d2ee1ffcf8c24b5145d605d0061b12c6ee19d6fff700bcc22ecbf912f72853"
+      },
+      {
+        "first": 15100,
+        "last": 15199,
+        "sha256": "sha256:88592c675292276a7eb438e9de2cfcb2499e41988ef1847b2eab37189ba2c8c2"
+      },
+      {
+        "first": 15200,
+        "last": 15299,
+        "sha256": "sha256:c0cab376e8fd3bf7ff04317fc75eaf74f442a8b059aca62f26ac540ea2a79c63"
+      },
+      {
+        "first": 15300,
+        "last": 15399,
+        "sha256": "sha256:ec697c6df1c715ff0c88668ca9279bc4915de786287aabdfdd83edc7fef8f1b8"
+      },
+      {
+        "first": 15400,
+        "last": 15499,
+        "sha256": "sha256:07b1c68eba1c7c5ffe853a953de899cb53fbe7191e33fc08c9751186bb01a953"
+      },
+      {
+        "first": 15500,
+        "last": 15599,
+        "sha256": "sha256:dd046aa90c405e9ce1aeb294807b85b504c7438673920f67743c8834089ad711"
+      },
+      {
+        "first": 15600,
+        "last": 15699,
+        "sha256": "sha256:40659384325ec1b62dc7b033f86729179c5bdb5d2537f86a3c77d253c5cbcea3"
+      },
+      {
+        "first": 15700,
+        "last": 15799,
+        "sha256": "sha256:51e81b80cd8e58def5892bd6ffeccff1e710bab86f98d2946e387aecfdc03c01"
+      },
+      {
+        "first": 15800,
+        "last": 15899,
+        "sha256": "sha256:85f67f8b2b386b5e1db1d6d3383021965dc69baa33c48dc81cc914579c9a8272"
+      },
+      {
+        "first": 15900,
+        "last": 15999,
+        "sha256": "sha256:040b20a7a312db7909b7fa69a70e676ab9e9b39eea3ee3347669ac825d49b2ff"
+      },
+      {
+        "first": 16000,
+        "last": 16099,
+        "sha256": "sha256:8a8b809d10a9f70ac440810c90bfa287bc7b36f2d6e6acfe731500df2c0a1064"
+      },
+      {
+        "first": 16100,
+        "last": 16199,
+        "sha256": "sha256:01f25b91ca82ff33e4c6530342e8923fee81cd6f1882aebe403b8e643687a806"
+      },
+      {
+        "first": 16200,
+        "last": 16299,
+        "sha256": "sha256:298448cebf542a0daf287e77beaecbd50a0dfd482c530a55e9094546fb2ed957"
+      },
+      {
+        "first": 16300,
+        "last": 16399,
+        "sha256": "sha256:b0dda968dfde8d41f274ebb7911b4e2abb1210a71f90531e990a759213ada006"
+      },
+      {
+        "first": 16400,
+        "last": 16499,
+        "sha256": "sha256:ac0bc0fbf29ae6591b2e713498644595e88f6559b5ecf2d19149bde08d19b5c9"
+      },
+      {
+        "first": 16500,
+        "last": 16599,
+        "sha256": "sha256:a0e17bb1a4ca83ea8754263158fad85422a454976ba13e9dea3393202e607689"
+      },
+      {
+        "first": 16600,
+        "last": 16699,
+        "sha256": "sha256:87d12ceb70e79a92fa96d596112535569d066bf3baf338c9cc47cb13bebbad2f"
+      },
+      {
+        "first": 16700,
+        "last": 16799,
+        "sha256": "sha256:2b88a19659e93205e7e4ed4818ff2cb4e7598131ac70b96c97024afeebfa0583"
+      },
+      {
+        "first": 16800,
+        "last": 16899,
+        "sha256": "sha256:e75afd2c03dba3ccea08f0af2b30f411136248d185680f112ca638487d900815"
+      },
+      {
+        "first": 16900,
+        "last": 16999,
+        "sha256": "sha256:de708d46042444ee6f882c72cd5c55a4484a14731330a154ce9b2046c88d8a1c"
+      },
+      {
+        "first": 17000,
+        "last": 17099,
+        "sha256": "sha256:3afa822ebe2f9bb0daed3663b962afa1a21d6b0ba524b99ec7cf328274762b8f"
+      },
+      {
+        "first": 17100,
+        "last": 17199,
+        "sha256": "sha256:3ffb614c198c920b4796dbdd1d2b776ad06d4d2d79efed367cdde116bb0f9c2b"
+      },
+      {
+        "first": 17200,
+        "last": 17299,
+        "sha256": "sha256:499b987a3e7b86a0ac702d7baa8dd75a586c7e4376bf9f011144cbc066032ca0"
+      },
+      {
+        "first": 17300,
+        "last": 17399,
+        "sha256": "sha256:1d24c121dc4a65cdc9189d095bdeef8752a337d75406dc0f1daa25a80b22935f"
+      },
+      {
+        "first": 17400,
+        "last": 17499,
+        "sha256": "sha256:bd964863b7cf35df6517627a39fe0dfa1e254d0971208c7550bbd0e63766ae11"
+      },
+      {
+        "first": 17500,
+        "last": 17599,
+        "sha256": "sha256:8896c6948758de9fecb31189ccbd4f60f4f7948cc6c17d46de0823c1ede187cc"
+      },
+      {
+        "first": 17600,
+        "last": 17699,
+        "sha256": "sha256:3d4cfa7a30d618e365a7ce26ca7b5647b859f7f6348ce75280812e10883d445e"
+      },
+      {
+        "first": 17700,
+        "last": 17799,
+        "sha256": "sha256:f89a2330adfd07ecd3f1d81f4c70f9312f18fc7e339dd2e3723d1065c71088d3"
+      },
+      {
+        "first": 17800,
+        "last": 17899,
+        "sha256": "sha256:1bc2bf3587adf87b471c47cd23f3ff4884365cc43ae9686840e0a9cf6ac4451a"
+      },
+      {
+        "first": 17900,
+        "last": 17999,
+        "sha256": "sha256:52bd27db9ee20986d2f109ee3ddd6a3b01bbd5d5f738647af6b639a3b223a23c"
+      },
+      {
+        "first": 18000,
+        "last": 18099,
+        "sha256": "sha256:2710ce39c7f7af43fca2f2db7d4303a389cd86716912f6f81ea9c1bec7afb2fe"
+      },
+      {
+        "first": 18100,
+        "last": 18199,
+        "sha256": "sha256:7cb79d21dbe2213ca0577b5c9a9796d1f161e43929f27046eefc15dc18ee7c6e"
+      },
+      {
+        "first": 18200,
+        "last": 18299,
+        "sha256": "sha256:cd32d8c3e1a6c44748c97f710fdd80fa0ed6721fd1752a841bd550561707c836"
+      },
+      {
+        "first": 18300,
+        "last": 18399,
+        "sha256": "sha256:9ae2dfefda64ade92e158344dbbf518001e94a28444a1d9c7f949d864fe75346"
+      },
+      {
+        "first": 18400,
+        "last": 18499,
+        "sha256": "sha256:73b918ca0e1d154b57bcd838f06f92d90104538cc19bc868841314681f6771c7"
+      },
+      {
+        "first": 18500,
+        "last": 18599,
+        "sha256": "sha256:1070afd50c89b406f93de5d0f58e1427ba8c3cdb1c5659985bc91bea23684a88"
+      },
+      {
+        "first": 18600,
+        "last": 18699,
+        "sha256": "sha256:1f5d3933a4cd1067578bc5f3b2ffbe06770680a7017bb39eb339358bae4856f2"
+      },
+      {
+        "first": 18700,
+        "last": 18799,
+        "sha256": "sha256:b1dd0db9e5b8152f42ea3368c16c503a79dcec5661414b5426aab9338c68842c"
+      },
+      {
+        "first": 18800,
+        "last": 18899,
+        "sha256": "sha256:b7e928555e7dc4771c8f3b43feb7049ac5775f52b1a8a332f2ee48a6a91f5a38"
+      },
+      {
+        "first": 18900,
+        "last": 18999,
+        "sha256": "sha256:d30a2881e81c2e2b0700b16ee6bdb84fb2047031c75db86266e7a185891e1bac"
+      },
+      {
+        "first": 19000,
+        "last": 19099,
+        "sha256": "sha256:d8f844b2f0b22c218e23d090b78eed27c7037beb29f2b74450dbcf3270489093"
+      },
+      {
+        "first": 19100,
+        "last": 19199,
+        "sha256": "sha256:a1d4518b9bb9427a5c65d2335eedd5320da7d112e228fd0e74d3a9cee4268873"
+      },
+      {
+        "first": 19200,
+        "last": 19299,
+        "sha256": "sha256:580030902eb1df40fc40ccae9b1e4a329477215c20cd9fc2d588dab2fb6feb54"
+      },
+      {
+        "first": 19300,
+        "last": 19399,
+        "sha256": "sha256:ae295d22a9a3352277379bec1696fc78aac418c7988c762ecf6b28c0ae54608f"
+      },
+      {
+        "first": 19400,
+        "last": 19499,
+        "sha256": "sha256:a419bd2613d2ad1eafd778eda76a3b7b9059095e98ac5b617368e1d490716101"
+      },
+      {
+        "first": 19500,
+        "last": 19599,
+        "sha256": "sha256:0138cc8bdcd3b8d743185d73eb93120925adbd945e14b17a6fe7c678563edae0"
+      },
+      {
+        "first": 19600,
+        "last": 19699,
+        "sha256": "sha256:c3b8ae3244f77fbcfd40a26d062e17850498e703a4e6f358ed89b265d217bd8c"
+      },
+      {
+        "first": 19700,
+        "last": 19799,
+        "sha256": "sha256:becb158f42d8d5dd4c0513c29d571533d85c23e2bf4dffbb539fba152313cb8b"
+      },
+      {
+        "first": 19800,
+        "last": 19899,
+        "sha256": "sha256:7395e22a2ace18602c4d66a14b882eaed8bcfb3f977ffdadb1aad41c2a0fa964"
+      },
+      {
+        "first": 19900,
+        "last": 19999,
+        "sha256": "sha256:3638e286a6eee15e7709949f73dcb7655425b313a51a94a6866600d9715aef17"
+      },
+      {
+        "first": 20000,
+        "last": 20099,
+        "sha256": "sha256:38837b17e8ac28060af91b304b01687e0e4211425c1c529243e607c0f75c4ce3"
+      },
+      {
+        "first": 20100,
+        "last": 20199,
+        "sha256": "sha256:20c3aba62e86b23a288ebb3cabd591fea994c4ef7942c1e6a74819d6a3cca919"
+      },
+      {
+        "first": 20200,
+        "last": 20299,
+        "sha256": "sha256:b412587280153a5e5b48e8cc016ef0f1b9ce2e376ea0c250492b47aedb57fb1e"
+      },
+      {
+        "first": 20300,
+        "last": 20399,
+        "sha256": "sha256:c5e1f00a73bb4357e5635ed12d7e186b07cbf277b012219a57a156c44ca3d965"
+      },
+      {
+        "first": 20400,
+        "last": 20499,
+        "sha256": "sha256:47397a81da8913754f3fb7e8c9927a92c995053173f4edb65f98adde0031f2bc"
+      },
+      {
+        "first": 20500,
+        "last": 20599,
+        "sha256": "sha256:0d7940489572eef157fc7b23d7e4b8356b8e5ceb0573ddbdd6aa7b8f3527a17c"
+      },
+      {
+        "first": 20600,
+        "last": 20699,
+        "sha256": "sha256:0022ffa7027cbebde350bc16176060ba50241404324e25586b5091f3c201a325"
+      },
+      {
+        "first": 20700,
+        "last": 20799,
+        "sha256": "sha256:66e6262a18cff84f926afb739e6fc6ac37b87ecb07a2b5bf048e183b36fa1089"
+      },
+      {
+        "first": 20800,
+        "last": 20899,
+        "sha256": "sha256:3f458b8baf6939769acc31034a6351fbf88fe88b07493f17fbc5add6f659ffa3"
+      },
+      {
+        "first": 20900,
+        "last": 20999,
+        "sha256": "sha256:db5ef24fef64876581f6f9a8bef36d74958863b5dd8d890531680012cd3f8c9d"
+      },
+      {
+        "first": 21000,
+        "last": 21099,
+        "sha256": "sha256:b587c796e561afc9db65613e68318b255923a022ae070805fb68f993dbe6921b"
+      },
+      {
+        "first": 21100,
+        "last": 21199,
+        "sha256": "sha256:74477097226ffb107b1f29b65f41abd38137ac9335f564676b7992fdd90de760"
+      },
+      {
+        "first": 21200,
+        "last": 21299,
+        "sha256": "sha256:c03de75004703802e806bfda909d50af9b2881e88c5c8540cd7d933f9a951695"
+      },
+      {
+        "first": 21300,
+        "last": 21399,
+        "sha256": "sha256:fe9064386fc8c7b6e43d5912e28d15d4c77fe2833ee6a8b90a1bd541604a622f"
+      },
+      {
+        "first": 21400,
+        "last": 21499,
+        "sha256": "sha256:dfd7436d1cb98555ed28159eb30156ea43e724c593c2d5e638a8b093b67a8636"
+      },
+      {
+        "first": 21500,
+        "last": 21599,
+        "sha256": "sha256:a68934ad38744df66eb3c3f5ee335431d02752f5b55c5d01b516c0976fbab075"
+      },
+      {
+        "first": 21600,
+        "last": 21699,
+        "sha256": "sha256:e7efe5a75c925f8a57e892cf647d0248a45dabe22265ef2bcdbd64b731cbe384"
+      },
+      {
+        "first": 21700,
+        "last": 21799,
+        "sha256": "sha256:6c78114325667e81b4ff642a5fdcd4191cb1c66ff0d88d97f491e47e7786c44a"
+      },
+      {
+        "first": 21800,
+        "last": 21899,
+        "sha256": "sha256:4ceb81419421a51114e768d583ff5b5590af76ab8b15eb728e41da5387c9a174"
+      },
+      {
+        "first": 21900,
+        "last": 21999,
+        "sha256": "sha256:6c208590081b13f76ef8f743cb50db2208bd30a2b4c160084d8afd955e2e546d"
+      },
+      {
+        "first": 22000,
+        "last": 22099,
+        "sha256": "sha256:6d364de0bd0d862e805e333e248b99253c5493f78fdd7665f24f16375facaeb3"
+      },
+      {
+        "first": 22100,
+        "last": 22199,
+        "sha256": "sha256:c36845143fa2a7c0308f903efc34c2028c6019af4d0f12bca06514595cdff892"
+      },
+      {
+        "first": 22200,
+        "last": 22299,
+        "sha256": "sha256:e0be3167d6a368269560b771c4baa5d4582aa3b9776feb6df3560de492b6886d"
+      },
+      {
+        "first": 22300,
+        "last": 22399,
+        "sha256": "sha256:aa3d9f7ee3a485983e5e4eab707ef5d331ed75f5605a3b98dc1e4158e85fe106"
+      },
+      {
+        "first": 22400,
+        "last": 22499,
+        "sha256": "sha256:8989c6238fd410e0b645f1ad79c794709923602a0fe8a9930a9ef67a99db734a"
+      },
+      {
+        "first": 22500,
+        "last": 22599,
+        "sha256": "sha256:5bb3f6811dc06349874aaad37953e5bbd31845a792b5c5e1ea8b17cf660c2bc5"
+      },
+      {
+        "first": 22600,
+        "last": 22699,
+        "sha256": "sha256:f1fea46496a5d7cb84561709a0e492286ffac1b552e1a8d30bd0b45352ef356a"
+      },
+      {
+        "first": 22700,
+        "last": 22799,
+        "sha256": "sha256:5090e5160f7c38be9760e299b7dc6ad63bd266abeaec36d53ae02a5cb033c704"
+      },
+      {
+        "first": 22800,
+        "last": 22899,
+        "sha256": "sha256:79520578d31df433614a63082cb70d12aad29713693f7959fcb2a9315118d75e"
+      },
+      {
+        "first": 22900,
+        "last": 22999,
+        "sha256": "sha256:8eb778677af859d9a47ba48744851d5234d22bd5075ebe5eda1c65f7d03154b2"
+      },
+      {
+        "first": 23000,
+        "last": 23099,
+        "sha256": "sha256:90447801ef356504d08ba3953ae63b1d42b7434db8bbdc7c56b65e61c0f9a2ba"
+      },
+      {
+        "first": 23100,
+        "last": 23199,
+        "sha256": "sha256:35d57b47fc6e948152f8e6d620c1e19076c322ecb64c6c9b1cf0cf39a3b97f31"
+      },
+      {
+        "first": 23200,
+        "last": 23299,
+        "sha256": "sha256:177752dbd201c0b4fe3bc5d8bda47d0dab6155cf47b2d872cf99766b367d26bb"
+      },
+      {
+        "first": 23300,
+        "last": 23399,
+        "sha256": "sha256:d51f95fa6383b7082beca0532c0546a280b3e3a5ee3d835b7d58a99a7ba37e56"
+      },
+      {
+        "first": 23400,
+        "last": 23499,
+        "sha256": "sha256:5b29e92486d7e7569a6e5b0d51eac64d60e1bb230bff3d7595776ebd1bf9ea8e"
+      },
+      {
+        "first": 23500,
+        "last": 23599,
+        "sha256": "sha256:05fd1f1fc7ecda295b2077ffea52708ff15af521c3ab19153261397909261287"
+      },
+      {
+        "first": 23600,
+        "last": 23699,
+        "sha256": "sha256:203162eb77bf0b4fb6bec8d6f24a300eecee20790b4cc4e62ab33eb28c534ea6"
+      },
+      {
+        "first": 23700,
+        "last": 23736,
+        "sha256": "sha256:737c9e518c51b36893a5a5fd0c244e1ff20a76be2034290870e7e575daa91c83"
+      }
+    ]
+  },
+  "browser_script_sha256": "sha256:5cc4e2fffced7d1ba21d6f6c8c7dce98d12fa8bf6d181a877b8b6a134ad21218",
+  "root_tree": "ce57d1477de31cf2d961cfdcda20a749fa38a6e4",
+  "renderer": "src/game/engine.ts · render(ctx, g, 400, 700)",
+  "capture": "使用原版 TypeScript 引擎、各章节、HUD 和结算渲染。沿用仓库音频空实现，独立内存存储。火焰等使用 60 Hz 帧时钟，摇屏按种子与帧号独立抽样。逐步与仓库 snapshotHash 对照。",
+  "limitations": "普通难度故事模式。只取原版画布，保留爆炸震屏和结算画面。分数记录仅在本轮内存中保存。",
+  "passes": [
+    {
+      "measurement_sha256": "sha256:7514cdc75ede6ad0b4ff7b4bef33a317b1c018d5cdcd2b47088f97990bea4698",
+      "states": 23737,
+      "trace_sha256": "sha256:2ead3c8acc72374d7a3eeb3e1eb169ef57a2832e9bb3c885953e53727bf45ec5",
+      "observed_hash": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+      "canvas_png_sha256": [
+        "sha256:2db1b6d0392bfad961b3787af2cd0dfab2b1cde653d3db326bdf3c713ab7d3c0",
+        "sha256:aaef12d964c9d78ccd479ed86ef99c8c5b6ebe4ca18ba3230bb8bb519227fece",
+        "sha256:f649d89bc0ea6b0099910ed29ce6fdfe0a087eec4a7d3b28b5a0af7c31a1a369",
+        "sha256:628d5122277b6999a5e65a47f3a46e9cdc2206ad731daabf0fe34a99fe79225e",
+        "sha256:218d0fb6cd315ef7cd1b10f35c209d1cbfbe52879abedbffb82a16a09a960949",
+        "sha256:a85915325afb1b0cee37d4f3527a9b76855558a6a4b04d2d713d237b51be67c0",
+        "sha256:1d84d4c2b183fd7059e66e3696f12099939fb33d012d2a7d9167d0d898a57d9f",
+        "sha256:88744228cde47bd058c12a7f063fcd24e4d96d7b8f53301286eb11e06b352329",
+        "sha256:5c99d4d68efb72d116110aeec5c18d145e941673feec6d22c31af419c798bea2",
+        "sha256:014cee22b8ecba808f3efd86f019dd619972b205f7453f1bd2c3bc1356cdbf58",
+        "sha256:27ad3d46846270af5e9ec934f73326c7d2f8de1058b936e505942094d9a3d758",
+        "sha256:272fc29ab73d18dc2b1a077e40ee28950ea1c8875e3956b6e49acbc8ad04fc42"
+      ]
+    },
+    {
+      "measurement_sha256": "sha256:7514cdc75ede6ad0b4ff7b4bef33a317b1c018d5cdcd2b47088f97990bea4698",
+      "states": 23737,
+      "trace_sha256": "sha256:2ead3c8acc72374d7a3eeb3e1eb169ef57a2832e9bb3c885953e53727bf45ec5",
+      "observed_hash": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+      "canvas_png_sha256": [
+        "sha256:2db1b6d0392bfad961b3787af2cd0dfab2b1cde653d3db326bdf3c713ab7d3c0",
+        "sha256:aaef12d964c9d78ccd479ed86ef99c8c5b6ebe4ca18ba3230bb8bb519227fece",
+        "sha256:f649d89bc0ea6b0099910ed29ce6fdfe0a087eec4a7d3b28b5a0af7c31a1a369",
+        "sha256:628d5122277b6999a5e65a47f3a46e9cdc2206ad731daabf0fe34a99fe79225e",
+        "sha256:218d0fb6cd315ef7cd1b10f35c209d1cbfbe52879abedbffb82a16a09a960949",
+        "sha256:a85915325afb1b0cee37d4f3527a9b76855558a6a4b04d2d713d237b51be67c0",
+        "sha256:1d84d4c2b183fd7059e66e3696f12099939fb33d012d2a7d9167d0d898a57d9f",
+        "sha256:88744228cde47bd058c12a7f063fcd24e4d96d7b8f53301286eb11e06b352329",
+        "sha256:5c99d4d68efb72d116110aeec5c18d145e941673feec6d22c31af419c798bea2",
+        "sha256:014cee22b8ecba808f3efd86f019dd619972b205f7453f1bd2c3bc1356cdbf58",
+        "sha256:27ad3d46846270af5e9ec934f73326c7d2f8de1058b936e505942094d9a3d758",
+        "sha256:272fc29ab73d18dc2b1a077e40ee28950ea1c8875e3956b6e49acbc8ad04fc42"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "n": 420,
+      "text": "深空第一波，单列射击迎战红色敌机",
+      "path": "gallery/sky-blaster/000420.png",
+      "sha256": "sha256:f34dec51e7a2d6c489f875d1f5f7e2197841dab2ef6f2fa8d459dd29759bd47b",
+      "canvas_png_sha256": "sha256:2db1b6d0392bfad961b3787af2cd0dfab2b1cde653d3db326bdf3c713ab7d3c0",
+      "rgba_sha256": "sha256:ddf22ede1b1aa9cfe00eaa1e09887a94cf7d4cc43101d0eca2422b52e9ac0afd",
+      "state_sha256": "sha256:bbd3b605ef7235127e4373d73c69570cd23cc710b601c09e8d34a750d0f7370a",
+      "metrics": {
+        "score": 300,
+        "wave": 1,
+        "max_wave": 1,
+        "stages_cleared": 0,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 420,
+        "enemies_killed": 3,
+        "shots_fired": 58,
+        "shots_hit": 3,
+        "damage_dealt": 5,
+        "max_combo": 3,
+        "graze": 0,
+        "max_bullets_on_screen": 5,
+        "boss_kills": 0,
+        "player_x_end": 182.3,
+        "player_y_end": 619.27
+      }
+    },
+    {
+      "n": 2510,
+      "text": "移向右下角，从两列子弹之间穿过",
+      "path": "gallery/sky-blaster/002510.png",
+      "sha256": "sha256:4c04de4b2622ff89420d02dbcc12d0dd698681f0b9b8b962ea5ba4ecc52be0cc",
+      "canvas_png_sha256": "sha256:aaef12d964c9d78ccd479ed86ef99c8c5b6ebe4ca18ba3230bb8bb519227fece",
+      "rgba_sha256": "sha256:afbfb50ec7c59965427043afdfdb33dff6af6a608171b814daf34a14f679bb0b",
+      "state_sha256": "sha256:02c266e7d18fe10590c440a21b5cd20a5319f761664bc25e1270db58484e3af3",
+      "metrics": {
+        "score": 2570,
+        "wave": 4,
+        "max_wave": 4,
+        "stages_cleared": 3,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 2510,
+        "enemies_killed": 17,
+        "shots_fired": 344,
+        "shots_hit": 29,
+        "damage_dealt": 36,
+        "max_combo": 5,
+        "graze": 9,
+        "max_bullets_on_screen": 10,
+        "boss_kills": 0,
+        "player_x_end": 284.6,
+        "player_y_end": 657.27
+      }
+    },
+    {
+      "n": 2920,
+      "text": "第五波首领向下展开扇形火力",
+      "path": "gallery/sky-blaster/002920.png",
+      "sha256": "sha256:89f546fd8e5327e732d622222d77794ffd89d479185262f4da25dc67958059eb",
+      "canvas_png_sha256": "sha256:f649d89bc0ea6b0099910ed29ce6fdfe0a087eec4a7d3b28b5a0af7c31a1a369",
+      "rgba_sha256": "sha256:d290b08a4e26026110e34049962cd6d52497cd2451ba6e07f221ee7e67b02ce5",
+      "state_sha256": "sha256:392a9ab6a08e7e9723142be53d97a2dc9970d846922627d9c26d61b8f949761a",
+      "metrics": {
+        "score": 3030,
+        "wave": 5,
+        "max_wave": 5,
+        "stages_cleared": 4,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 2920,
+        "enemies_killed": 21,
+        "shots_fired": 400,
+        "shots_hit": 39,
+        "damage_dealt": 58,
+        "max_combo": 5,
+        "graze": 10,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 0,
+        "player_x_end": 128.18,
+        "player_y_end": 610.3
+      }
+    },
+    {
+      "n": 3900,
+      "text": "进入小行星带，击破右上方敌机",
+      "path": "gallery/sky-blaster/003900.png",
+      "sha256": "sha256:4093b56e52052015918ec697dfd214d100ba97631e8e7dee713437ebed38f984",
+      "canvas_png_sha256": "sha256:628d5122277b6999a5e65a47f3a46e9cdc2206ad731daabf0fe34a99fe79225e",
+      "rgba_sha256": "sha256:3df7f6f20793a59ae355de601e99b95a1f3a29eeef65bab1f2cced42842d2550",
+      "state_sha256": "sha256:e0dc9f89cd770ab6634a1f6971a9a2c40bc7402faabcdf61c4e3e5bec196a0dc",
+      "metrics": {
+        "score": 5710,
+        "wave": 6,
+        "max_wave": 6,
+        "stages_cleared": 5,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 3900,
+        "enemies_killed": 26,
+        "shots_fired": 533,
+        "shots_hit": 81,
+        "damage_dealt": 107,
+        "max_combo": 5,
+        "graze": 13,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 1,
+        "player_x_end": 288.61,
+        "player_y_end": 669.27
+      }
+    },
+    {
+      "n": 5830,
+      "text": "穿甲弹分列齐射，连击升到 10",
+      "path": "gallery/sky-blaster/005830.png",
+      "sha256": "sha256:9c93f6e61623767efb04222084f75a978f5f9b0df6bb8e3424ceb1e3b4aa8b4d",
+      "canvas_png_sha256": "sha256:218d0fb6cd315ef7cd1b10f35c209d1cbfbe52879abedbffb82a16a09a960949",
+      "rgba_sha256": "sha256:016ad1bdf8f9dee54ef5b0a100eaeea17a904857bffd2a8dcb9672c36b1f5ed9",
+      "state_sha256": "sha256:927d5339912ba39402234de1bc4aab849c4e47c473757b597a0cef9f80e452da",
+      "metrics": {
+        "score": 12720,
+        "wave": 8,
+        "max_wave": 8,
+        "stages_cleared": 7,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 5830,
+        "enemies_killed": 56,
+        "shots_fired": 1346,
+        "shots_hit": 199,
+        "damage_dealt": 232,
+        "max_combo": 15,
+        "graze": 29,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 1,
+        "player_x_end": 175.63,
+        "player_y_end": 639.57
+      }
+    },
+    {
+      "n": 7160,
+      "text": "突破第十波，进入敌方航母区域",
+      "path": "gallery/sky-blaster/007160.png",
+      "sha256": "sha256:da275bfb640eb55fbd098b6ff484cac5523b18970e902e5187138c051ca2b831",
+      "canvas_png_sha256": "sha256:a85915325afb1b0cee37d4f3527a9b76855558a6a4b04d2d713d237b51be67c0",
+      "rgba_sha256": "sha256:53ed9b87af457b6135c43996f5edb6b1d911343d0c792598b7a62fbfd06ed717",
+      "state_sha256": "sha256:ee0ecad40a785028b3880017af494de1a4be6c2e6356acbe49b3b719c7f701a8",
+      "metrics": {
+        "score": 23084,
+        "wave": 11,
+        "max_wave": 11,
+        "stages_cleared": 10,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 7160,
+        "enemies_killed": 88,
+        "shots_fired": 2077,
+        "shots_hit": 365,
+        "damage_dealt": 406,
+        "max_combo": 22,
+        "graze": 32,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 2,
+        "player_x_end": 166.67,
+        "player_y_end": 584.42
+      }
+    },
+    {
+      "n": 9090,
+      "text": "穿过两侧炮台的火力，追踪弹打出 12 连击",
+      "path": "gallery/sky-blaster/009090.png",
+      "sha256": "sha256:55083d62edb6e0cf7cbd56e974af96003749e82b26a1aceff7a148c99d4c9b7d",
+      "canvas_png_sha256": "sha256:1d84d4c2b183fd7059e66e3696f12099939fb33d012d2a7d9167d0d898a57d9f",
+      "rgba_sha256": "sha256:88f8d8703fb413c1f63243a994d16f74ddc8b3975ccb8377ca4f64e6fd0a175b",
+      "state_sha256": "sha256:0679311b11f2eb042617260bc2560786d56647b8509f13d310957e83516c24be",
+      "metrics": {
+        "score": 41916,
+        "wave": 14,
+        "max_wave": 14,
+        "stages_cleared": 13,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 3,
+        "max_hp_end": 5,
+        "ticks": 9090,
+        "enemies_killed": 154,
+        "shots_fired": 3381,
+        "shots_hit": 657,
+        "damage_dealt": 704,
+        "max_combo": 22,
+        "graze": 41,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 2,
+        "player_x_end": 143.22,
+        "player_y_end": 547.26
+      }
+    },
+    {
+      "n": 10860,
+      "text": "驶入虫洞，两个紫色传送圈出现在下方",
+      "path": "gallery/sky-blaster/010860.png",
+      "sha256": "sha256:f17b2374af236ff89eff543d742a3727a0dc72c63ff62820a4119a4e5724eaa5",
+      "canvas_png_sha256": "sha256:88744228cde47bd058c12a7f063fcd24e4d96d7b8f53301286eb11e06b352329",
+      "rgba_sha256": "sha256:90df04920bf2bf37c348c09b5bbda000d186e9e166fa1f2257a260357f3187a2",
+      "state_sha256": "sha256:a7948ad6f3b511f6cd9b8258049ca1bfe29531ae51386a4b85b5dda3add4af45",
+      "metrics": {
+        "score": 58082,
+        "wave": 17,
+        "max_wave": 17,
+        "stages_cleared": 16,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 4,
+        "max_hp_end": 5,
+        "ticks": 10860,
+        "enemies_killed": 197,
+        "shots_fired": 4896,
+        "shots_hit": 977,
+        "damage_dealt": 1035,
+        "max_combo": 23,
+        "graze": 51,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 3,
+        "player_x_end": 173.35,
+        "player_y_end": 646.6
+      }
+    },
+    {
+      "n": 12870,
+      "text": "追踪弹分头转向，连击升到 18",
+      "path": "gallery/sky-blaster/012870.png",
+      "sha256": "sha256:19035cb10d2556c472029292ac76d907f5571a50186c340ee359b30d37ce4da0",
+      "canvas_png_sha256": "sha256:5c99d4d68efb72d116110aeec5c18d145e941673feec6d22c31af419c798bea2",
+      "rgba_sha256": "sha256:879a67a296c49d7da8574a356f1afb3a06123d707cb8e95dcf99aeb085b93676",
+      "state_sha256": "sha256:950a724b9d5ec9ed95e7d4e7987b7e1692f5ebd88d76bc90d9a43440c1fb6404",
+      "metrics": {
+        "score": 72286,
+        "wave": 19,
+        "max_wave": 19,
+        "stages_cleared": 18,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 4,
+        "max_hp_end": 5,
+        "ticks": 12870,
+        "enemies_killed": 249,
+        "shots_fired": 6203,
+        "shots_hit": 1305,
+        "damage_dealt": 1371,
+        "max_combo": 24,
+        "graze": 65,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 3,
+        "player_x_end": 123.59,
+        "player_y_end": 665.33
+      }
+    },
+    {
+      "n": 14470,
+      "text": "末关首领放出环形紫色弹幕",
+      "path": "gallery/sky-blaster/014470.png",
+      "sha256": "sha256:8885abfa7a668752b23265ea60f9e439d675d64bec5acfc1666370df7d2d92dd",
+      "canvas_png_sha256": "sha256:014cee22b8ecba808f3efd86f019dd619972b205f7453f1bd2c3bc1356cdbf58",
+      "rgba_sha256": "sha256:29c635f6782e4f99ee8fec2dacff3271267e41057ac2bd8138d5602161aa5277",
+      "state_sha256": "sha256:94430070dea8957883128f8c40ae29b45a8bcdc7b2990654853f12967b40599d",
+      "metrics": {
+        "score": 77413,
+        "wave": 20,
+        "max_wave": 20,
+        "stages_cleared": 19,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 4,
+        "max_hp_end": 5,
+        "ticks": 14470,
+        "enemies_killed": 257,
+        "shots_fired": 9698,
+        "shots_hit": 1364,
+        "damage_dealt": 1434,
+        "max_combo": 25,
+        "graze": 73,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 3,
+        "player_x_end": 237.59,
+        "player_y_end": 518.72
+      }
+    },
+    {
+      "n": 19900,
+      "text": "在传送圈附近持续开火，累计擦弹 95 次",
+      "path": "gallery/sky-blaster/019900.png",
+      "sha256": "sha256:8b0e1951cea1dd663103d3fee49a5dfcb5ef62a3fff7e72c33ecac29b236fda2",
+      "canvas_png_sha256": "sha256:27ad3d46846270af5e9ec934f73326c7d2f8de1058b936e505942094d9a3d758",
+      "rgba_sha256": "sha256:fdc37bf5845160e6833517b5568a2d1293e47124a83d9165f3985ab90e23f888",
+      "state_sha256": "sha256:25f9583ca2cfdc8be6610b7f29d1f12d7d10b1e00a8f42ef053d5acc7b734852",
+      "metrics": {
+        "score": 77633,
+        "wave": 20,
+        "max_wave": 20,
+        "stages_cleared": 19,
+        "state": "playing",
+        "victory": false,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 4,
+        "max_hp_end": 5,
+        "ticks": 19900,
+        "enemies_killed": 257,
+        "shots_fired": 24685,
+        "shots_hit": 1399,
+        "damage_dealt": 1504,
+        "max_combo": 25,
+        "graze": 95,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 3,
+        "player_x_end": 137.52,
+        "player_y_end": 471.75
+      }
+    },
+    {
+      "n": 23736,
+      "text": "完成四章，结算显示 109 次擦弹",
+      "path": "gallery/sky-blaster/023736.png",
+      "sha256": "sha256:ec9f66356555b7fcc08a4f7ad5979cfd808656f24ff2a7b5ad0e413eb4cafc9d",
+      "canvas_png_sha256": "sha256:272fc29ab73d18dc2b1a077e40ee28950ea1c8875e3956b6e49acbc8ad04fc42",
+      "rgba_sha256": "sha256:39e8b91112f6efa98a5d60b9eaf469bdeb57dc8c081e51bdb13cb31e94c15aed",
+      "state_sha256": "sha256:a66e7a989fd03bdac0060146d5b18c5224d6f6a4e6460eed90a9d11ed77b2fa6",
+      "metrics": {
+        "score": 79773,
+        "wave": 20,
+        "max_wave": 20,
+        "stages_cleared": 20,
+        "state": "gameover",
+        "victory": true,
+        "deaths": 0,
+        "hits_taken": 0,
+        "hp_end": 4,
+        "max_hp_end": 5,
+        "ticks": 23736,
+        "enemies_killed": 258,
+        "shots_fired": 35274,
+        "shots_hit": 1421,
+        "damage_dealt": 1548,
+        "max_combo": 25,
+        "graze": 109,
+        "max_bullets_on_screen": 37,
+        "boss_kills": 4,
+        "player_x_end": 208.92,
+        "player_y_end": 532.78
+      }
+    }
+  ],
+  "scope": "Selected native canvas frames after n inputs. Lossless RGB PNG with identical decoded RGBA. No audio or video.",
+  "network_requests": 0,
+  "stepwise_reference_matches": 23737
+}

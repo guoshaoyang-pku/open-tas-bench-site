@@ -1,0 +1,866 @@
+{
+  "game_id": "ext_mini_rts_rush",
+  "run_file": "submissions/runs/ext_mini_rts_rush_econ_wave_seed42.json",
+  "rng_seed": 42,
+  "level_id": "seat0_vs_3bots_full_victory",
+  "agent_id": "econ_wave_push",
+  "final_score": 3965,
+  "metric_label": "combat_progress_score (kills*100 + enemy_hall_damage)",
+  "frames_or_moves": 35999,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+  "run_sha256": "sha256:ced580a182d4bac48419f4c8bc2e7fab9cb3f6d34da09d06a5d95614694cd35e",
+  "source": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+  "version": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+  "actions_sha256": "sha256:42ff36aa08acd3b21bb57bc8626fda36eec35612e2ff8b49ee01dd0f36d916ac",
+  "receipt_sha256": "sha256:44f622f40c6bba78e86986211848fbbc6409fcf6fe085750153bd265239c7cfc",
+  "capture": "Unmodified upstream inline game script, Canvas2D, CSS and DOM in offline Chromium. SDK script omitted to use localRoom. Adapter RNG, epoch and 60 Hz clock. Every frame executes upstream draw including particles. Set native cam before sampled frame, clampCam, then refresh native hud at same tick. Full viewport PNG, no crop, overlay or image processing.",
+  "limitations": "回放按战况调整镜头，指令来自榜单。主城损血按三座敌城合计，含电脑之间的伤害。原版离线结算不显示基准分。",
+  "frame_indexing": "Adapter tick n after two bootstrap RAFs and n steps. Input [t, command] is queued before step t+1.",
+  "frames": [
+    {
+      "n": 1200,
+      "text": "工人在蓝方主城东南侧搭起第一座兵营",
+      "path": "gallery/mini-rts-rush/001200.png",
+      "sha256": "sha256:13b47494637f9c733ed403006361d350212cd02ef1c7ba4b59b339c9174154d8"
+    },
+    {
+      "n": 6210,
+      "text": "四名弓手和两名骑兵从蓝方基地向东出发",
+      "path": "gallery/mini-rts-rush/006210.png",
+      "sha256": "sha256:9699b597f35414d0f817ba1be643d3db9e2e40d2fe6574039f9363ac12cdc070"
+    },
+    {
+      "n": 9020,
+      "text": "两名蓝方骑兵迎战黄方前排，四名弓手在左翼支援",
+      "path": "gallery/mini-rts-rush/009020.png",
+      "sha256": "sha256:5f98f33f0ceacf36557224506fd2fc11970aebdf7f78559175f1ae99255c2cd6"
+    },
+    {
+      "n": 13790,
+      "text": "蓝方骑兵攻打黄方主城，紫方长矛兵切入弓手阵地",
+      "path": "gallery/mini-rts-rush/013790.png",
+      "sha256": "sha256:85c9dba36832fa9672d58bec8af58994d8f350b48230b2def052c43f8c034f0f"
+    },
+    {
+      "n": 17338,
+      "text": "黄方出局，红方部队留在主城原址",
+      "path": "gallery/mini-rts-rush/017338.png",
+      "sha256": "sha256:71f0b7aaeb61f82ae4123d483996337d433c7f5142d8fa216fb95358741d3783"
+    },
+    {
+      "n": 34210,
+      "text": "蓝方改攻西南，骑兵顶在紫方箭塔前",
+      "path": "gallery/mini-rts-rush/034210.png",
+      "sha256": "sha256:0ce1cd2583af5dbdc4d9ee84fd4b3b0dff765a226b25c7080de54002bf27ba45"
+    },
+    {
+      "n": 35506,
+      "text": "箭塔倒下，四名弓手转攻紫方主城",
+      "path": "gallery/mini-rts-rush/035506.png",
+      "sha256": "sha256:7649e9c9b617541ed6480bc9d2a9d2fc9e20ed9346e427e86b09f95f65f8bbb4"
+    },
+    {
+      "n": 35999,
+      "text": "计时结束，红方 Red Baron 获胜",
+      "path": "gallery/mini-rts-rush/035999.png",
+      "sha256": "sha256:6c25205f0cc4148e27bdc18fbc8dab7a4805beffdaa9955e7ea45d316089744c"
+    }
+  ],
+  "dimensions": [
+    1280,
+    720
+  ],
+  "observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+  "adapter_replay": {
+    "observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+    "score": 3965,
+    "steps": 35999,
+    "verifier_sha256": "sha256:30c685fbf5114b8cd035be2e3d3993d67cc09edaa6d6fdaedf49c1849b3018e9",
+    "exact": true,
+    "result": {
+      "tick": 35999,
+      "time_s": 599.98,
+      "match_phase": "over",
+      "winner": 1,
+      "player_seat": 0,
+      "alive_seats": [
+        0,
+        1,
+        3
+      ],
+      "enemy_bases_left": 2,
+      "player_hall_hp": 1500,
+      "enemy_halls_hp": 2635,
+      "enemy_hall_damage": 1865,
+      "enemy_halls": [
+        {
+          "seat": 1,
+          "hp": 1500,
+          "x": 1260,
+          "y": 1260,
+          "out": false
+        },
+        {
+          "seat": 2,
+          "hp": 0,
+          "x": 1260,
+          "y": 240,
+          "out": true
+        },
+        {
+          "seat": 3,
+          "hp": 1135,
+          "x": 240,
+          "y": 1260,
+          "out": false
+        }
+      ],
+      "gold": 69,
+      "wood": 208,
+      "kills": 21,
+      "units_total": 14,
+      "workers": 10,
+      "army": 4,
+      "spearmen": 0,
+      "archers": 3,
+      "riders": 1,
+      "buildings_total": 3,
+      "barracks": 1,
+      "towers": 1,
+      "enemy_units": 21,
+      "enemy_buildings": 7,
+      "solved": false,
+      "end_reason": "time_limit_loss",
+      "score": 3965,
+      "changes": [
+        {
+          "tick": 17320,
+          "player_hall_hp": 1500,
+          "alive_seats": [
+            0,
+            1,
+            3
+          ],
+          "end_reason": "running"
+        },
+        {
+          "tick": 35999,
+          "player_hall_hp": 1500,
+          "alive_seats": [
+            0,
+            1,
+            3
+          ],
+          "end_reason": "time_limit_loss"
+        }
+      ]
+    }
+  },
+  "scope": "The observed hash covers the benchmark simulation. PNG bytes and input file have separate SHA-256 digests.",
+  "capture_evidence": {
+    "repository": "https://github.com/multiplayeragent/mini-rts",
+    "index_sha256": "sha256:755a685f225098410d636b50b7ec6cc6b607d00c0180f02f01f6e032e923cbd8",
+    "index_blob": "e7a603bf20af74cce8aad79f4a76285ea029ce07",
+    "license": "MIT",
+    "license_sha256": "sha256:ad2f29b37a3f2661bb85214e5beeca6854eab7e483876331e0ceca6f40d2bcb6",
+    "native_replay": {
+      "engine": "Chromium headless shell",
+      "version": "161.0.8219.4",
+      "playwright": "1.62.1",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "args": [
+        "--single-process",
+        "--disable-gpu",
+        "--disable-background-networking",
+        "--disable-extensions",
+        "--mute-audio",
+        "--host-resolver-rules=MAP * ~NOTFOUND",
+        "--disable-crash-reporter",
+        "--disable-breakpad",
+        "--disable-dev-shm-usage",
+        "--num-raster-threads=1",
+        "--js-flags=--single-threaded"
+      ],
+      "requests": [],
+      "errors": [],
+      "serializer_sha256": "sha256:b158607aae8ca578e6d2023d20ed57021b89b69c9b7daac321146ade987a8cfa",
+      "random_source_sha256": "sha256:c9c9e1e0bafcaeb85df1e973770d0f13930c9e4d4e752c515a147176009ba95b",
+      "instrumented_document_sha256": "sha256:d35cb650aa2ddb899622647f37db05d147ee55e7b3def6602d9ea73595806bef",
+      "states": [
+        {
+          "tick": 0,
+          "actions": 0,
+          "raf": 2,
+          "camera": {
+            "x": 438.22222222222223,
+            "y": 240,
+            "z": 1.3846153846153846
+          },
+          "hud": "",
+          "message": "",
+          "result": null,
+          "strength": [
+            1660,
+            1660,
+            1660,
+            1660
+          ],
+          "kills": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "shots": [],
+          "observed_hash": "sha256:6896c5cfc7fc6f09935b2747bac9d9297431ac43f20bb5711a43a384eff8800b"
+        },
+        {
+          "tick": 1200,
+          "actions": 5,
+          "raf": 1202,
+          "camera": {
+            "x": 360,
+            "y": 290,
+            "z": 1.82
+          },
+          "hud": "● 38\n▲ 28\n👥 6/30\n⚔ 0 · 9:39",
+          "message": "",
+          "result": null,
+          "strength": [
+            2179.9285714285825,
+            1820,
+            1820,
+            1820
+          ],
+          "kills": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "shots": [],
+          "observed_hash": "sha256:5d73aea561702be3980a1fa996abb085ad2b90e1fae4d811fb96005c43b10ad1"
+        },
+        {
+          "tick": 6210,
+          "actions": 24,
+          "raf": 6212,
+          "camera": {
+            "x": 452,
+            "y": 320,
+            "z": 1.75
+          },
+          "hud": "● 49\n▲ 48\n👥 17/30\n⚔ 0 · 8:16",
+          "message": "",
+          "result": null,
+          "strength": [
+            3410,
+            3470,
+            3510,
+            3440
+          ],
+          "kills": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "shots": [],
+          "observed_hash": "sha256:7226082127bb00a179091a6e9847f35b8696477ff4b08a774202a914a4a0db47"
+        },
+        {
+          "tick": 9020,
+          "actions": 32,
+          "raf": 9022,
+          "camera": {
+            "x": 836,
+            "y": 310,
+            "z": 1.98
+          },
+          "hud": "● 41\n▲ 56\n👥 18/30\n⚔ 1 · 7:29",
+          "message": "",
+          "result": null,
+          "strength": [
+            3364,
+            4340,
+            4218,
+            4330
+          ],
+          "kills": [
+            1,
+            0,
+            6,
+            0
+          ],
+          "shots": [],
+          "observed_hash": "sha256:93223ba55b805dc5bcde16490c6b21bd8c4249c59cd002f0a15d187ad525c049"
+        },
+        {
+          "tick": 13790,
+          "actions": 53,
+          "raf": 13792,
+          "camera": {
+            "x": 1160,
+            "y": 310,
+            "z": 2.2
+          },
+          "hud": "● 13\n▲ 168\n👥 11/30\n⚔ 15 · 6:10",
+          "message": "",
+          "result": null,
+          "strength": [
+            3044.4,
+            4710,
+            1328.3000000000009,
+            4584
+          ],
+          "kills": [
+            15,
+            22,
+            21,
+            16
+          ],
+          "shots": [
+            [
+              1072,
+              253,
+              1074,
+              302
+            ],
+            [
+              1097,
+              296,
+              1109,
+              312
+            ]
+          ],
+          "observed_hash": "sha256:75223dbb8ac517381c78acc34340e274e6148c74741fc3404bf2c51703f1cbd6"
+        },
+        {
+          "tick": 17319,
+          "actions": 58,
+          "raf": 17321,
+          "camera": {
+            "x": 1160,
+            "y": 310,
+            "z": 2.2
+          },
+          "hud": "● 43\n▲ 248\n👥 6/30\n⚔ 19 · 5:11",
+          "message": "",
+          "result": null,
+          "strength": [
+            2763,
+            4764.6,
+            7.4000000000010004,
+            4140
+          ],
+          "kills": [
+            19,
+            23,
+            23,
+            22
+          ],
+          "shots": [
+            [
+              1260,
+              220,
+              1234,
+              288
+            ]
+          ],
+          "observed_hash": "sha256:2657abdfdd2d493a78080750794a57f9314358cc8d829370910ead8b612e8c5e"
+        },
+        {
+          "tick": 17320,
+          "actions": 58,
+          "raf": 17322,
+          "camera": {
+            "x": 1160,
+            "y": 310,
+            "z": 2.2
+          },
+          "hud": "● 43\n▲ 248\n👥 6/30\n⚔ 19 · 5:11",
+          "message": "",
+          "result": null,
+          "strength": [
+            2763,
+            4764.6,
+            0,
+            4140
+          ],
+          "kills": [
+            19,
+            24,
+            23,
+            22
+          ],
+          "shots": [
+            [
+              1260,
+              220,
+              1234,
+              288
+            ]
+          ],
+          "observed_hash": "sha256:36b79270c2468482fe49c60fd4ba76b75b161cbb9ff369afc3602d17f8b4fc55"
+        },
+        {
+          "tick": 17338,
+          "actions": 58,
+          "raf": 17340,
+          "camera": {
+            "x": 1190,
+            "y": 265,
+            "z": 2.1
+          },
+          "hud": "● 43\n▲ 248\n👥 6/30\n⚔ 19 · 5:11",
+          "message": "Sun Queen is out!",
+          "result": null,
+          "strength": [
+            2763,
+            4764.6,
+            0,
+            4140
+          ],
+          "kills": [
+            19,
+            24,
+            23,
+            22
+          ],
+          "shots": [],
+          "observed_hash": "sha256:2e8884b1ee737eb5f35cdf505d0bdfaca1581fa1dfa1fc759166bafb3d03c6fd"
+        },
+        {
+          "tick": 34210,
+          "actions": 87,
+          "raf": 34212,
+          "camera": {
+            "x": 420.44444444444446,
+            "y": 1152,
+            "z": 1.44
+          },
+          "hud": "● 37\n▲ 224\n👥 16/30\n⚔ 20 · 0:29",
+          "message": "",
+          "result": null,
+          "strength": [
+            3198,
+            4710,
+            0,
+            2214.1
+          ],
+          "kills": [
+            20,
+            44,
+            23,
+            31
+          ],
+          "shots": [
+            [
+              299,
+              986,
+              205,
+              1114
+            ]
+          ],
+          "observed_hash": "sha256:34c30d71fb1209328a77e9fa0036f6b6a65588f8619e912a6e75f1211cd1c887"
+        },
+        {
+          "tick": 34823,
+          "actions": 88,
+          "raf": 34825,
+          "camera": {
+            "x": 420.44444444444446,
+            "y": 1152,
+            "z": 1.44
+          },
+          "hud": "● 5\n▲ 192\n👥 15/30\n⚔ 20 · 0:19",
+          "message": "",
+          "result": null,
+          "strength": [
+            3040,
+            4710,
+            0,
+            1934.4999999999998
+          ],
+          "kills": [
+            20,
+            44,
+            23,
+            33
+          ],
+          "shots": [],
+          "observed_hash": "sha256:51c5b270e34494ae4250634fff4f8ae2ca83be92c7aeea2808e7fbf11161bf5e"
+        },
+        {
+          "tick": 34824,
+          "actions": 88,
+          "raf": 34826,
+          "camera": {
+            "x": 420.44444444444446,
+            "y": 1152,
+            "z": 1.44
+          },
+          "hud": "● 5\n▲ 192\n👥 15/30\n⚔ 20 · 0:19",
+          "message": "",
+          "result": null,
+          "strength": [
+            3040,
+            4710,
+            0,
+            1931.1
+          ],
+          "kills": [
+            21,
+            44,
+            23,
+            33
+          ],
+          "shots": [],
+          "observed_hash": "sha256:1589bb6988914e9c8e0dd01af380a2d1f6eafd058417369408911ac92bf88a97"
+        },
+        {
+          "tick": 35506,
+          "actions": 88,
+          "raf": 35508,
+          "camera": {
+            "x": 335,
+            "y": 1208,
+            "z": 2
+          },
+          "hud": "● 21\n▲ 208\n👥 15/30\n⚔ 21 · 0:08",
+          "message": "",
+          "result": null,
+          "strength": [
+            3110,
+            4710,
+            0,
+            1716.9000000000015
+          ],
+          "kills": [
+            21,
+            44,
+            23,
+            33
+          ],
+          "shots": [
+            [
+              260,
+              1084,
+              240,
+              1260
+            ]
+          ],
+          "observed_hash": "sha256:5b657addc8b72d94829dbc93674e2491060656af0f3e1bb56dbd77bd63e58bf7"
+        },
+        {
+          "tick": 35999,
+          "actions": 88,
+          "raf": 36001,
+          "camera": {
+            "x": 1187.157894736842,
+            "y": 1190,
+            "z": 1.9
+          },
+          "hud": "● 69\n▲ 208\n👥 14/30\n⚔ 21 ·",
+          "message": "",
+          "result": "Red Baron won",
+          "strength": [
+            3075,
+            4800,
+            0,
+            1565.7000000000025
+          ],
+          "kills": [
+            21,
+            44,
+            23,
+            34
+          ],
+          "shots": [
+            [
+              260,
+              1084,
+              240,
+              1260
+            ]
+          ],
+          "observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427"
+        }
+      ],
+      "observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427"
+    },
+    "receipt_sha256": "sha256:32b097eec8e3f46cf9768c0d5756815e0aff77fa599e8d5ae650fe632de972f3",
+    "independent_checkpoints": [
+      {
+        "n": 0,
+        "hash": "sha256:6896c5cfc7fc6f09935b2747bac9d9297431ac43f20bb5711a43a384eff8800b",
+        "kills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alive": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          1500,
+          1500
+        ]
+      },
+      {
+        "n": 1200,
+        "hash": "sha256:5d73aea561702be3980a1fa996abb085ad2b90e1fae4d811fb96005c43b10ad1",
+        "kills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alive": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          1500,
+          1500
+        ]
+      },
+      {
+        "n": 6210,
+        "hash": "sha256:7226082127bb00a179091a6e9847f35b8696477ff4b08a774202a914a4a0db47",
+        "kills": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alive": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          1500,
+          1500
+        ]
+      },
+      {
+        "n": 9020,
+        "hash": "sha256:93223ba55b805dc5bcde16490c6b21bd8c4249c59cd002f0a15d187ad525c049",
+        "kills": [
+          1,
+          0,
+          6,
+          0
+        ],
+        "alive": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          1500,
+          1500
+        ]
+      },
+      {
+        "n": 13790,
+        "hash": "sha256:75223dbb8ac517381c78acc34340e274e6148c74741fc3404bf2c51703f1cbd6",
+        "kills": [
+          15,
+          22,
+          21,
+          16
+        ],
+        "alive": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          1328,
+          1500
+        ]
+      },
+      {
+        "n": 17319,
+        "hash": "sha256:2657abdfdd2d493a78080750794a57f9314358cc8d829370910ead8b612e8c5e",
+        "kills": [
+          19,
+          23,
+          23,
+          22
+        ],
+        "alive": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          7,
+          1500
+        ]
+      },
+      {
+        "n": 17320,
+        "hash": "sha256:36b79270c2468482fe49c60fd4ba76b75b161cbb9ff369afc3602d17f8b4fc55",
+        "kills": [
+          19,
+          24,
+          23,
+          22
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1500
+        ]
+      },
+      {
+        "n": 17338,
+        "hash": "sha256:2e8884b1ee737eb5f35cdf505d0bdfaca1581fa1dfa1fc759166bafb3d03c6fd",
+        "kills": [
+          19,
+          24,
+          23,
+          22
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1500
+        ]
+      },
+      {
+        "n": 34210,
+        "hash": "sha256:34c30d71fb1209328a77e9fa0036f6b6a65588f8619e912a6e75f1211cd1c887",
+        "kills": [
+          20,
+          44,
+          23,
+          31
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1500
+        ]
+      },
+      {
+        "n": 34823,
+        "hash": "sha256:51c5b270e34494ae4250634fff4f8ae2ca83be92c7aeea2808e7fbf11161bf5e",
+        "kills": [
+          20,
+          44,
+          23,
+          33
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1500
+        ]
+      },
+      {
+        "n": 34824,
+        "hash": "sha256:1589bb6988914e9c8e0dd01af380a2d1f6eafd058417369408911ac92bf88a97",
+        "kills": [
+          21,
+          44,
+          23,
+          33
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1500
+        ]
+      },
+      {
+        "n": 35506,
+        "hash": "sha256:5b657addc8b72d94829dbc93674e2491060656af0f3e1bb56dbd77bd63e58bf7",
+        "kills": [
+          21,
+          44,
+          23,
+          33
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1286
+        ]
+      },
+      {
+        "n": 35999,
+        "hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+        "kills": [
+          21,
+          44,
+          23,
+          34
+        ],
+        "alive": [
+          0,
+          1,
+          3
+        ],
+        "enemy_halls": [
+          1500,
+          0,
+          1135
+        ]
+      }
+    ]
+  }
+}

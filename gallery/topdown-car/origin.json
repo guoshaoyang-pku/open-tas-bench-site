@@ -1,0 +1,67 @@
+{
+  "game_id": "ext_js_topdown_car",
+  "run_file": "submissions/runs/ext_js_topdown_car_demo_gp_circuit_tas_mpc_trajopt_seed42.json",
+  "run_sha256": "sha256:5d06beaa0686f8fdc788820d7ef15b194c3908acce24fc564b1ec99894eb1292",
+  "source": "6e0abd3895b7",
+  "actions_sha256": "sha256:adc08c6d304416178fa843e87d1135e94570b26b2c695a669797514ccf34aa0b",
+  "rng_seed": 42,
+  "level_id": "demo_gp_circuit",
+  "agent_id": "tas_mpc_trajopt",
+  "final_score": 14.4833,
+  "metric_label": "lap_time_s",
+  "frames_or_moves": 869,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:93fdbd9b94889116794ed196e3cf35f4c2d2e2c3c8ac043e02d9db3f915f6657",
+  "receipt_sha256": "sha256:0812c9b4210ec040fd7dbe0b992efe29b9cced626cd20faa2d86d5bb5fd95691",
+  "version": "6e0abd3895b7fdbf6dc295a6ed8e7fe1ef6cecb2",
+  "capture": "Upstream CarCanvas render pass, camera and particles on Skia Canvas 2D, DPR 2. Read-only config store.",
+  "limitations": "仅保留原版 Canvas 画面，未含 React 菜单和仪表。路面判定按车心取样，车轮可越过路肩。烟雾使用独立固定种子。",
+  "frame_indexing": "60 Hz, after n actions",
+  "frames": [
+    {
+      "n": 205,
+      "text": "通过北弯第一检查区",
+      "path": "gallery/topdown-car/000205.png",
+      "sha256": "sha256:c17d64ef1269a351376ce25ab73d053177edcf30c0f1d6ee23568eb76fb4c268"
+    },
+    {
+      "n": 607,
+      "text": "贴近南弯内侧路肩",
+      "path": "gallery/topdown-car/000607.png",
+      "sha256": "sha256:cf00136037cab7337bdeeabb60a183e675150145f518f95d198706d30fbd66ec"
+    },
+    {
+      "n": 635,
+      "text": "侧滑角达到 18.1°",
+      "path": "gallery/topdown-car/000635.png",
+      "sha256": "sha256:048f6331fd103d90ae416cc56b0ed9d2786c7c89e18267e4a8344d77b21a3df2"
+    },
+    {
+      "n": 651,
+      "text": "漂移结束，路肩上留下胎痕",
+      "path": "gallery/topdown-car/000651.png",
+      "sha256": "sha256:473fd62319a5db989cffa4b19ffd4c011124127238a5ec58f9b1b95ea11bd7dd"
+    },
+    {
+      "n": 869,
+      "text": "车心越过终点线",
+      "path": "gallery/topdown-car/000869.png",
+      "sha256": "sha256:d0c6e9ad6668a1c054b504a893996725fd22861ca6adedb3755ee44386aba394"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_topdown_car_demo_gp_circuit_tas_mpc_trajopt_seed42.json",
+    "run_sha256": "sha256:5d06beaa0686f8fdc788820d7ef15b194c3908acce24fc564b1ec99894eb1292",
+    "sources": [
+      "harness/adapters/ext_js_topdown_car/adapter.js"
+    ],
+    "observed_hash": "sha256:93fdbd9b94889116794ed196e3cf35f4c2d2e2c3c8ac043e02d9db3f915f6657",
+    "steps": 869,
+    "score": 14.4833,
+    "finished": true,
+    "actions_sha256": "sha256:adc08c6d304416178fa843e87d1135e94570b26b2c695a669797514ccf34aa0b",
+    "stable": true,
+    "exact": true
+  },
+  "scope": "A replay hash measures the benchmark simulation, not rendered pixels."
+}

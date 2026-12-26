@@ -1,0 +1,2622 @@
+{
+  "id": "jsminesweeper-expert-30x16",
+  "title": "JSMinesweeper · 专家 30×16",
+  "genre": "逻辑解谜 · 扫雷推理",
+  "description": "aymanbagabas/jsminesweeper 原版 HTML5 Canvas 专家局（30×16，99 雷，381 安全格）。纯无猜逻辑求解器逐手左键开格、右键标雷，在不踩雷的前提下推进到所有可确定位置。",
+  "result": "308 手开 370/381 安全格 · 标 95 雷 · 0 触雷（剩余需猜，未通关）",
+  "unit": "手",
+  "pixel": false,
+  "game_id": "ext_jsminesweeper",
+  "run_file": "submissions/runs/ext_jsminesweeper_deductive_solver_expert_seed48.json",
+  "run_sha256": "sha256:ba3ba268d2c0dff6adcad54da325f12f37eb66d4c53918f2f653ea94ebdd33f2",
+  "source": "27eb1d09cf6ca06f8a0a160b596a916056f13d44",
+  "determinism_hash": "sha256:3449bd0c63e37d8ea6d025f4e3caf9668c3aee7277c2cebadb8c24313dc5a70d",
+  "observed_hash": "sha256:3449bd0c63e37d8ea6d025f4e3caf9668c3aee7277c2cebadb8c24313dc5a70d",
+  "limitations": "榜单记录为纯无猜推理（deductive-pure-no-guess），第 308 手后右下角剩余 11 个安全格与 4 颗未标雷无法无猜推出，算法主动停在 playing 状态（solved=false）。复放时暂停界面计时器，右上角计时 0 不代表人类耗时。",
+  "coverage": "game",
+  "poster": 9,
+  "agent_id": "deductive-pure-no-guess",
+  "level_id": "expert-30x16-99m",
+  "rng_seed": 48,
+  "final_score": 370,
+  "frames_or_moves": 308,
+  "action_count": 308,
+  "basis": "native_canvas_mousedown_replay",
+  "hash_scope": "canonical final board state including all 480 cells, move count, revealed/flagged counts, and status",
+  "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "upstream_repo": "aymanbagabas/jsminesweeper",
+  "upstream_commit": "27eb1d09cf6ca06f8a0a160b596a916056f13d44",
+  "upstream_license": "MIT",
+  "upstream_git_verified": true,
+  "pinned_files": {
+    "index.html": "sha256:4e9a7ebd9c79894a3093564f561a0c536c490210d13ff7e069a90ab0cda18326",
+    "jsminesweeper.js": "sha256:19b812dce7d55173dbf0148615bba6ccaf6b186c9a850306ecdee9686f738dbf",
+    "LICENSE": "sha256:55367003dbb4bddb79a56e0648e7321e0ff08f4df048f3692c7faa46f7dfb281"
+  },
+  "esbuild_bundle": null,
+  "chromium": "161.0.8219.4",
+  "viewport": {
+    "width": 960,
+    "height": 600
+  },
+  "device_scale_factor": 1,
+  "clip": {
+    "x": 0,
+    "y": 0,
+    "width": 920,
+    "height": 560
+  },
+  "remote_requests": [],
+  "page_errors": [],
+  "dual_run_identical": true,
+  "rounds": 2,
+  "steps": 308,
+  "states": 309,
+  "timeline_sha256": "sha256:48f3f83cca1dbea879ca35f467a048d2fe547deffb41ca598d2beeae5b3b5001",
+  "timeline": [
+    {
+      "n": 0,
+      "action": null,
+      "safeRevealedCount": 0,
+      "flaggedCount": 0,
+      "numberofmines": 99,
+      "status": "playing"
+    },
+    {
+      "n": 1,
+      "action": "R:8:15",
+      "safeRevealedCount": 24,
+      "flaggedCount": 0,
+      "numberofmines": 99,
+      "status": "playing"
+    },
+    {
+      "n": 2,
+      "action": "F:5:15",
+      "safeRevealedCount": 24,
+      "flaggedCount": 1,
+      "numberofmines": 98,
+      "status": "playing"
+    },
+    {
+      "n": 3,
+      "action": "R:4:13",
+      "safeRevealedCount": 25,
+      "flaggedCount": 1,
+      "numberofmines": 98,
+      "status": "playing"
+    },
+    {
+      "n": 4,
+      "action": "R:4:14",
+      "safeRevealedCount": 26,
+      "flaggedCount": 1,
+      "numberofmines": 98,
+      "status": "playing"
+    },
+    {
+      "n": 5,
+      "action": "F:4:12",
+      "safeRevealedCount": 26,
+      "flaggedCount": 2,
+      "numberofmines": 97,
+      "status": "playing"
+    },
+    {
+      "n": 6,
+      "action": "R:4:15",
+      "safeRevealedCount": 27,
+      "flaggedCount": 2,
+      "numberofmines": 97,
+      "status": "playing"
+    },
+    {
+      "n": 7,
+      "action": "R:3:14",
+      "safeRevealedCount": 28,
+      "flaggedCount": 2,
+      "numberofmines": 97,
+      "status": "playing"
+    },
+    {
+      "n": 8,
+      "action": "R:3:15",
+      "safeRevealedCount": 29,
+      "flaggedCount": 2,
+      "numberofmines": 97,
+      "status": "playing"
+    },
+    {
+      "n": 9,
+      "action": "F:3:13",
+      "safeRevealedCount": 29,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 10,
+      "action": "R:3:12",
+      "safeRevealedCount": 30,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 11,
+      "action": "R:2:11",
+      "safeRevealedCount": 31,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 12,
+      "action": "R:2:12",
+      "safeRevealedCount": 32,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 13,
+      "action": "R:2:13",
+      "safeRevealedCount": 33,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 14,
+      "action": "R:3:11",
+      "safeRevealedCount": 34,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 15,
+      "action": "R:2:10",
+      "safeRevealedCount": 35,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 16,
+      "action": "R:3:10",
+      "safeRevealedCount": 36,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 17,
+      "action": "R:4:10",
+      "safeRevealedCount": 37,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 18,
+      "action": "R:4:11",
+      "safeRevealedCount": 38,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 19,
+      "action": "R:3:16",
+      "safeRevealedCount": 39,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 20,
+      "action": "R:4:16",
+      "safeRevealedCount": 40,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 21,
+      "action": "R:5:16",
+      "safeRevealedCount": 41,
+      "flaggedCount": 3,
+      "numberofmines": 96,
+      "status": "playing"
+    },
+    {
+      "n": 22,
+      "action": "F:5:11",
+      "safeRevealedCount": 41,
+      "flaggedCount": 4,
+      "numberofmines": 95,
+      "status": "playing"
+    },
+    {
+      "n": 23,
+      "action": "R:5:10",
+      "safeRevealedCount": 42,
+      "flaggedCount": 4,
+      "numberofmines": 95,
+      "status": "playing"
+    },
+    {
+      "n": 24,
+      "action": "F:6:11",
+      "safeRevealedCount": 42,
+      "flaggedCount": 5,
+      "numberofmines": 94,
+      "status": "playing"
+    },
+    {
+      "n": 25,
+      "action": "R:7:11",
+      "safeRevealedCount": 43,
+      "flaggedCount": 5,
+      "numberofmines": 94,
+      "status": "playing"
+    },
+    {
+      "n": 26,
+      "action": "F:8:12",
+      "safeRevealedCount": 43,
+      "flaggedCount": 6,
+      "numberofmines": 93,
+      "status": "playing"
+    },
+    {
+      "n": 27,
+      "action": "R:6:10",
+      "safeRevealedCount": 44,
+      "flaggedCount": 6,
+      "numberofmines": 93,
+      "status": "playing"
+    },
+    {
+      "n": 28,
+      "action": "R:5:9",
+      "safeRevealedCount": 45,
+      "flaggedCount": 6,
+      "numberofmines": 93,
+      "status": "playing"
+    },
+    {
+      "n": 29,
+      "action": "R:6:9",
+      "safeRevealedCount": 46,
+      "flaggedCount": 6,
+      "numberofmines": 93,
+      "status": "playing"
+    },
+    {
+      "n": 30,
+      "action": "F:4:9",
+      "safeRevealedCount": 46,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 31,
+      "action": "R:2:9",
+      "safeRevealedCount": 47,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 32,
+      "action": "R:3:9",
+      "safeRevealedCount": 48,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 33,
+      "action": "R:7:9",
+      "safeRevealedCount": 49,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 34,
+      "action": "R:7:10",
+      "safeRevealedCount": 50,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 35,
+      "action": "R:8:9",
+      "safeRevealedCount": 51,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 36,
+      "action": "R:8:10",
+      "safeRevealedCount": 52,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 37,
+      "action": "R:8:11",
+      "safeRevealedCount": 53,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 38,
+      "action": "R:9:12",
+      "safeRevealedCount": 54,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 39,
+      "action": "R:10:12",
+      "safeRevealedCount": 55,
+      "flaggedCount": 7,
+      "numberofmines": 92,
+      "status": "playing"
+    },
+    {
+      "n": 40,
+      "action": "F:9:11",
+      "safeRevealedCount": 55,
+      "flaggedCount": 8,
+      "numberofmines": 91,
+      "status": "playing"
+    },
+    {
+      "n": 41,
+      "action": "R:9:10",
+      "safeRevealedCount": 56,
+      "flaggedCount": 8,
+      "numberofmines": 91,
+      "status": "playing"
+    },
+    {
+      "n": 42,
+      "action": "F:9:9",
+      "safeRevealedCount": 56,
+      "flaggedCount": 9,
+      "numberofmines": 90,
+      "status": "playing"
+    },
+    {
+      "n": 43,
+      "action": "R:7:8",
+      "safeRevealedCount": 57,
+      "flaggedCount": 9,
+      "numberofmines": 90,
+      "status": "playing"
+    },
+    {
+      "n": 44,
+      "action": "R:8:8",
+      "safeRevealedCount": 58,
+      "flaggedCount": 9,
+      "numberofmines": 90,
+      "status": "playing"
+    },
+    {
+      "n": 45,
+      "action": "F:6:8",
+      "safeRevealedCount": 58,
+      "flaggedCount": 10,
+      "numberofmines": 89,
+      "status": "playing"
+    },
+    {
+      "n": 46,
+      "action": "R:4:8",
+      "safeRevealedCount": 59,
+      "flaggedCount": 10,
+      "numberofmines": 89,
+      "status": "playing"
+    },
+    {
+      "n": 47,
+      "action": "F:2:8",
+      "safeRevealedCount": 59,
+      "flaggedCount": 11,
+      "numberofmines": 88,
+      "status": "playing"
+    },
+    {
+      "n": 48,
+      "action": "F:3:8",
+      "safeRevealedCount": 59,
+      "flaggedCount": 12,
+      "numberofmines": 87,
+      "status": "playing"
+    },
+    {
+      "n": 49,
+      "action": "R:5:8",
+      "safeRevealedCount": 60,
+      "flaggedCount": 12,
+      "numberofmines": 87,
+      "status": "playing"
+    },
+    {
+      "n": 50,
+      "action": "R:6:7",
+      "safeRevealedCount": 61,
+      "flaggedCount": 12,
+      "numberofmines": 87,
+      "status": "playing"
+    },
+    {
+      "n": 51,
+      "action": "R:5:6",
+      "safeRevealedCount": 62,
+      "flaggedCount": 12,
+      "numberofmines": 87,
+      "status": "playing"
+    },
+    {
+      "n": 52,
+      "action": "R:5:7",
+      "safeRevealedCount": 63,
+      "flaggedCount": 12,
+      "numberofmines": 87,
+      "status": "playing"
+    },
+    {
+      "n": 53,
+      "action": "F:4:7",
+      "safeRevealedCount": 63,
+      "flaggedCount": 13,
+      "numberofmines": 86,
+      "status": "playing"
+    },
+    {
+      "n": 54,
+      "action": "R:3:7",
+      "safeRevealedCount": 64,
+      "flaggedCount": 13,
+      "numberofmines": 86,
+      "status": "playing"
+    },
+    {
+      "n": 55,
+      "action": "R:4:5",
+      "safeRevealedCount": 65,
+      "flaggedCount": 13,
+      "numberofmines": 86,
+      "status": "playing"
+    },
+    {
+      "n": 56,
+      "action": "R:4:6",
+      "safeRevealedCount": 66,
+      "flaggedCount": 13,
+      "numberofmines": 86,
+      "status": "playing"
+    },
+    {
+      "n": 57,
+      "action": "R:5:5",
+      "safeRevealedCount": 67,
+      "flaggedCount": 13,
+      "numberofmines": 86,
+      "status": "playing"
+    },
+    {
+      "n": 58,
+      "action": "F:3:5",
+      "safeRevealedCount": 67,
+      "flaggedCount": 14,
+      "numberofmines": 85,
+      "status": "playing"
+    },
+    {
+      "n": 59,
+      "action": "F:3:6",
+      "safeRevealedCount": 67,
+      "flaggedCount": 15,
+      "numberofmines": 84,
+      "status": "playing"
+    },
+    {
+      "n": 60,
+      "action": "R:2:6",
+      "safeRevealedCount": 68,
+      "flaggedCount": 15,
+      "numberofmines": 84,
+      "status": "playing"
+    },
+    {
+      "n": 61,
+      "action": "R:2:7",
+      "safeRevealedCount": 69,
+      "flaggedCount": 15,
+      "numberofmines": 84,
+      "status": "playing"
+    },
+    {
+      "n": 62,
+      "action": "F:1:6",
+      "safeRevealedCount": 69,
+      "flaggedCount": 16,
+      "numberofmines": 83,
+      "status": "playing"
+    },
+    {
+      "n": 63,
+      "action": "F:1:7",
+      "safeRevealedCount": 69,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 64,
+      "action": "R:1:5",
+      "safeRevealedCount": 70,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 65,
+      "action": "R:0:4",
+      "safeRevealedCount": 71,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 66,
+      "action": "R:0:5",
+      "safeRevealedCount": 72,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 67,
+      "action": "R:0:6",
+      "safeRevealedCount": 73,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 68,
+      "action": "R:1:4",
+      "safeRevealedCount": 74,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 69,
+      "action": "R:0:7",
+      "safeRevealedCount": 75,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 70,
+      "action": "R:2:4",
+      "safeRevealedCount": 76,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 71,
+      "action": "R:2:5",
+      "safeRevealedCount": 77,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 72,
+      "action": "R:3:4",
+      "safeRevealedCount": 78,
+      "flaggedCount": 17,
+      "numberofmines": 82,
+      "status": "playing"
+    },
+    {
+      "n": 73,
+      "action": "F:1:8",
+      "safeRevealedCount": 78,
+      "flaggedCount": 18,
+      "numberofmines": 81,
+      "status": "playing"
+    },
+    {
+      "n": 74,
+      "action": "R:0:8",
+      "safeRevealedCount": 79,
+      "flaggedCount": 18,
+      "numberofmines": 81,
+      "status": "playing"
+    },
+    {
+      "n": 75,
+      "action": "R:0:9",
+      "safeRevealedCount": 80,
+      "flaggedCount": 18,
+      "numberofmines": 81,
+      "status": "playing"
+    },
+    {
+      "n": 76,
+      "action": "R:1:9",
+      "safeRevealedCount": 81,
+      "flaggedCount": 18,
+      "numberofmines": 81,
+      "status": "playing"
+    },
+    {
+      "n": 77,
+      "action": "F:1:10",
+      "safeRevealedCount": 81,
+      "flaggedCount": 19,
+      "numberofmines": 80,
+      "status": "playing"
+    },
+    {
+      "n": 78,
+      "action": "R:0:10",
+      "safeRevealedCount": 82,
+      "flaggedCount": 19,
+      "numberofmines": 80,
+      "status": "playing"
+    },
+    {
+      "n": 79,
+      "action": "R:0:11",
+      "safeRevealedCount": 83,
+      "flaggedCount": 19,
+      "numberofmines": 80,
+      "status": "playing"
+    },
+    {
+      "n": 80,
+      "action": "R:1:11",
+      "safeRevealedCount": 84,
+      "flaggedCount": 19,
+      "numberofmines": 80,
+      "status": "playing"
+    },
+    {
+      "n": 81,
+      "action": "F:1:12",
+      "safeRevealedCount": 84,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 82,
+      "action": "R:0:12",
+      "safeRevealedCount": 85,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 83,
+      "action": "R:0:13",
+      "safeRevealedCount": 86,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 84,
+      "action": "R:1:13",
+      "safeRevealedCount": 87,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 85,
+      "action": "R:0:14",
+      "safeRevealedCount": 88,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 86,
+      "action": "R:1:14",
+      "safeRevealedCount": 89,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 87,
+      "action": "R:2:14",
+      "safeRevealedCount": 90,
+      "flaggedCount": 20,
+      "numberofmines": 79,
+      "status": "playing"
+    },
+    {
+      "n": 88,
+      "action": "F:2:15",
+      "safeRevealedCount": 90,
+      "flaggedCount": 21,
+      "numberofmines": 78,
+      "status": "playing"
+    },
+    {
+      "n": 89,
+      "action": "R:1:15",
+      "safeRevealedCount": 91,
+      "flaggedCount": 21,
+      "numberofmines": 78,
+      "status": "playing"
+    },
+    {
+      "n": 90,
+      "action": "F:0:15",
+      "safeRevealedCount": 91,
+      "flaggedCount": 22,
+      "numberofmines": 77,
+      "status": "playing"
+    },
+    {
+      "n": 91,
+      "action": "R:2:16",
+      "safeRevealedCount": 92,
+      "flaggedCount": 22,
+      "numberofmines": 77,
+      "status": "playing"
+    },
+    {
+      "n": 92,
+      "action": "F:0:16",
+      "safeRevealedCount": 92,
+      "flaggedCount": 23,
+      "numberofmines": 76,
+      "status": "playing"
+    },
+    {
+      "n": 93,
+      "action": "F:1:16",
+      "safeRevealedCount": 92,
+      "flaggedCount": 24,
+      "numberofmines": 75,
+      "status": "playing"
+    },
+    {
+      "n": 94,
+      "action": "R:6:5",
+      "safeRevealedCount": 93,
+      "flaggedCount": 24,
+      "numberofmines": 75,
+      "status": "playing"
+    },
+    {
+      "n": 95,
+      "action": "R:6:6",
+      "safeRevealedCount": 100,
+      "flaggedCount": 24,
+      "numberofmines": 75,
+      "status": "playing"
+    },
+    {
+      "n": 96,
+      "action": "R:9:8",
+      "safeRevealedCount": 101,
+      "flaggedCount": 24,
+      "numberofmines": 75,
+      "status": "playing"
+    },
+    {
+      "n": 97,
+      "action": "F:9:7",
+      "safeRevealedCount": 101,
+      "flaggedCount": 25,
+      "numberofmines": 74,
+      "status": "playing"
+    },
+    {
+      "n": 98,
+      "action": "R:9:6",
+      "safeRevealedCount": 102,
+      "flaggedCount": 25,
+      "numberofmines": 74,
+      "status": "playing"
+    },
+    {
+      "n": 99,
+      "action": "F:9:5",
+      "safeRevealedCount": 102,
+      "flaggedCount": 26,
+      "numberofmines": 73,
+      "status": "playing"
+    },
+    {
+      "n": 100,
+      "action": "R:10:7",
+      "safeRevealedCount": 103,
+      "flaggedCount": 26,
+      "numberofmines": 73,
+      "status": "playing"
+    },
+    {
+      "n": 101,
+      "action": "R:10:8",
+      "safeRevealedCount": 104,
+      "flaggedCount": 26,
+      "numberofmines": 73,
+      "status": "playing"
+    },
+    {
+      "n": 102,
+      "action": "R:10:9",
+      "safeRevealedCount": 105,
+      "flaggedCount": 26,
+      "numberofmines": 73,
+      "status": "playing"
+    },
+    {
+      "n": 103,
+      "action": "F:10:11",
+      "safeRevealedCount": 105,
+      "flaggedCount": 27,
+      "numberofmines": 72,
+      "status": "playing"
+    },
+    {
+      "n": 104,
+      "action": "R:10:10",
+      "safeRevealedCount": 106,
+      "flaggedCount": 27,
+      "numberofmines": 72,
+      "status": "playing"
+    },
+    {
+      "n": 105,
+      "action": "F:10:16",
+      "safeRevealedCount": 106,
+      "flaggedCount": 28,
+      "numberofmines": 71,
+      "status": "playing"
+    },
+    {
+      "n": 106,
+      "action": "R:11:9",
+      "safeRevealedCount": 107,
+      "flaggedCount": 28,
+      "numberofmines": 71,
+      "status": "playing"
+    },
+    {
+      "n": 107,
+      "action": "R:11:10",
+      "safeRevealedCount": 108,
+      "flaggedCount": 28,
+      "numberofmines": 71,
+      "status": "playing"
+    },
+    {
+      "n": 108,
+      "action": "F:11:8",
+      "safeRevealedCount": 108,
+      "flaggedCount": 29,
+      "numberofmines": 70,
+      "status": "playing"
+    },
+    {
+      "n": 109,
+      "action": "R:10:6",
+      "safeRevealedCount": 109,
+      "flaggedCount": 29,
+      "numberofmines": 70,
+      "status": "playing"
+    },
+    {
+      "n": 110,
+      "action": "F:10:5",
+      "safeRevealedCount": 109,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 111,
+      "action": "R:11:5",
+      "safeRevealedCount": 110,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 112,
+      "action": "R:11:6",
+      "safeRevealedCount": 111,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 113,
+      "action": "R:11:7",
+      "safeRevealedCount": 112,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 114,
+      "action": "R:11:11",
+      "safeRevealedCount": 113,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 115,
+      "action": "R:11:14",
+      "safeRevealedCount": 114,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 116,
+      "action": "R:11:15",
+      "safeRevealedCount": 115,
+      "flaggedCount": 30,
+      "numberofmines": 69,
+      "status": "playing"
+    },
+    {
+      "n": 117,
+      "action": "F:11:13",
+      "safeRevealedCount": 115,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 118,
+      "action": "R:11:12",
+      "safeRevealedCount": 116,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 119,
+      "action": "R:11:16",
+      "safeRevealedCount": 117,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 120,
+      "action": "R:12:8",
+      "safeRevealedCount": 118,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 121,
+      "action": "R:12:9",
+      "safeRevealedCount": 119,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 122,
+      "action": "R:12:10",
+      "safeRevealedCount": 120,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 123,
+      "action": "R:12:11",
+      "safeRevealedCount": 121,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 124,
+      "action": "R:12:12",
+      "safeRevealedCount": 122,
+      "flaggedCount": 31,
+      "numberofmines": 68,
+      "status": "playing"
+    },
+    {
+      "n": 125,
+      "action": "F:12:13",
+      "safeRevealedCount": 122,
+      "flaggedCount": 32,
+      "numberofmines": 67,
+      "status": "playing"
+    },
+    {
+      "n": 126,
+      "action": "R:12:14",
+      "safeRevealedCount": 123,
+      "flaggedCount": 32,
+      "numberofmines": 67,
+      "status": "playing"
+    },
+    {
+      "n": 127,
+      "action": "R:12:15",
+      "safeRevealedCount": 142,
+      "flaggedCount": 32,
+      "numberofmines": 67,
+      "status": "playing"
+    },
+    {
+      "n": 128,
+      "action": "R:12:7",
+      "safeRevealedCount": 143,
+      "flaggedCount": 32,
+      "numberofmines": 67,
+      "status": "playing"
+    },
+    {
+      "n": 129,
+      "action": "F:12:6",
+      "safeRevealedCount": 143,
+      "flaggedCount": 33,
+      "numberofmines": 66,
+      "status": "playing"
+    },
+    {
+      "n": 130,
+      "action": "R:10:4",
+      "safeRevealedCount": 144,
+      "flaggedCount": 33,
+      "numberofmines": 66,
+      "status": "playing"
+    },
+    {
+      "n": 131,
+      "action": "R:9:3",
+      "safeRevealedCount": 174,
+      "flaggedCount": 33,
+      "numberofmines": 66,
+      "status": "playing"
+    },
+    {
+      "n": 132,
+      "action": "F:4:2",
+      "safeRevealedCount": 174,
+      "flaggedCount": 34,
+      "numberofmines": 65,
+      "status": "playing"
+    },
+    {
+      "n": 133,
+      "action": "R:3:2",
+      "safeRevealedCount": 175,
+      "flaggedCount": 34,
+      "numberofmines": 65,
+      "status": "playing"
+    },
+    {
+      "n": 134,
+      "action": "F:5:3",
+      "safeRevealedCount": 175,
+      "flaggedCount": 35,
+      "numberofmines": 64,
+      "status": "playing"
+    },
+    {
+      "n": 135,
+      "action": "R:4:3",
+      "safeRevealedCount": 176,
+      "flaggedCount": 35,
+      "numberofmines": 64,
+      "status": "playing"
+    },
+    {
+      "n": 136,
+      "action": "F:6:4",
+      "safeRevealedCount": 176,
+      "flaggedCount": 36,
+      "numberofmines": 63,
+      "status": "playing"
+    },
+    {
+      "n": 137,
+      "action": "F:7:4",
+      "safeRevealedCount": 176,
+      "flaggedCount": 37,
+      "numberofmines": 62,
+      "status": "playing"
+    },
+    {
+      "n": 138,
+      "action": "R:5:4",
+      "safeRevealedCount": 177,
+      "flaggedCount": 37,
+      "numberofmines": 62,
+      "status": "playing"
+    },
+    {
+      "n": 139,
+      "action": "F:3:3",
+      "safeRevealedCount": 177,
+      "flaggedCount": 38,
+      "numberofmines": 61,
+      "status": "playing"
+    },
+    {
+      "n": 140,
+      "action": "R:1:3",
+      "safeRevealedCount": 178,
+      "flaggedCount": 38,
+      "numberofmines": 61,
+      "status": "playing"
+    },
+    {
+      "n": 141,
+      "action": "F:0:3",
+      "safeRevealedCount": 178,
+      "flaggedCount": 39,
+      "numberofmines": 60,
+      "status": "playing"
+    },
+    {
+      "n": 142,
+      "action": "R:0:2",
+      "safeRevealedCount": 179,
+      "flaggedCount": 39,
+      "numberofmines": 60,
+      "status": "playing"
+    },
+    {
+      "n": 143,
+      "action": "R:1:2",
+      "safeRevealedCount": 180,
+      "flaggedCount": 39,
+      "numberofmines": 60,
+      "status": "playing"
+    },
+    {
+      "n": 144,
+      "action": "R:2:2",
+      "safeRevealedCount": 181,
+      "flaggedCount": 39,
+      "numberofmines": 60,
+      "status": "playing"
+    },
+    {
+      "n": 145,
+      "action": "R:2:3",
+      "safeRevealedCount": 182,
+      "flaggedCount": 39,
+      "numberofmines": 60,
+      "status": "playing"
+    },
+    {
+      "n": 146,
+      "action": "F:1:1",
+      "safeRevealedCount": 182,
+      "flaggedCount": 40,
+      "numberofmines": 59,
+      "status": "playing"
+    },
+    {
+      "n": 147,
+      "action": "R:0:1",
+      "safeRevealedCount": 183,
+      "flaggedCount": 40,
+      "numberofmines": 59,
+      "status": "playing"
+    },
+    {
+      "n": 148,
+      "action": "R:0:0",
+      "safeRevealedCount": 184,
+      "flaggedCount": 40,
+      "numberofmines": 59,
+      "status": "playing"
+    },
+    {
+      "n": 149,
+      "action": "R:1:0",
+      "safeRevealedCount": 185,
+      "flaggedCount": 40,
+      "numberofmines": 59,
+      "status": "playing"
+    },
+    {
+      "n": 150,
+      "action": "F:2:1",
+      "safeRevealedCount": 185,
+      "flaggedCount": 41,
+      "numberofmines": 58,
+      "status": "playing"
+    },
+    {
+      "n": 151,
+      "action": "R:2:0",
+      "safeRevealedCount": 186,
+      "flaggedCount": 41,
+      "numberofmines": 58,
+      "status": "playing"
+    },
+    {
+      "n": 152,
+      "action": "F:4:4",
+      "safeRevealedCount": 186,
+      "flaggedCount": 42,
+      "numberofmines": 57,
+      "status": "playing"
+    },
+    {
+      "n": 153,
+      "action": "F:10:0",
+      "safeRevealedCount": 186,
+      "flaggedCount": 43,
+      "numberofmines": 56,
+      "status": "playing"
+    },
+    {
+      "n": 154,
+      "action": "F:10:1",
+      "safeRevealedCount": 186,
+      "flaggedCount": 44,
+      "numberofmines": 55,
+      "status": "playing"
+    },
+    {
+      "n": 155,
+      "action": "R:11:1",
+      "safeRevealedCount": 187,
+      "flaggedCount": 44,
+      "numberofmines": 55,
+      "status": "playing"
+    },
+    {
+      "n": 156,
+      "action": "R:12:3",
+      "safeRevealedCount": 188,
+      "flaggedCount": 44,
+      "numberofmines": 55,
+      "status": "playing"
+    },
+    {
+      "n": 157,
+      "action": "F:12:1",
+      "safeRevealedCount": 188,
+      "flaggedCount": 45,
+      "numberofmines": 54,
+      "status": "playing"
+    },
+    {
+      "n": 158,
+      "action": "F:12:2",
+      "safeRevealedCount": 188,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 159,
+      "action": "R:11:0",
+      "safeRevealedCount": 189,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 160,
+      "action": "R:12:0",
+      "safeRevealedCount": 190,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 161,
+      "action": "R:12:4",
+      "safeRevealedCount": 191,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 162,
+      "action": "R:12:5",
+      "safeRevealedCount": 192,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 163,
+      "action": "R:13:2",
+      "safeRevealedCount": 193,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 164,
+      "action": "R:13:3",
+      "safeRevealedCount": 194,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 165,
+      "action": "R:13:4",
+      "safeRevealedCount": 195,
+      "flaggedCount": 46,
+      "numberofmines": 53,
+      "status": "playing"
+    },
+    {
+      "n": 166,
+      "action": "F:13:5",
+      "safeRevealedCount": 195,
+      "flaggedCount": 47,
+      "numberofmines": 52,
+      "status": "playing"
+    },
+    {
+      "n": 167,
+      "action": "R:13:6",
+      "safeRevealedCount": 196,
+      "flaggedCount": 47,
+      "numberofmines": 52,
+      "status": "playing"
+    },
+    {
+      "n": 168,
+      "action": "R:13:7",
+      "safeRevealedCount": 197,
+      "flaggedCount": 47,
+      "numberofmines": 52,
+      "status": "playing"
+    },
+    {
+      "n": 169,
+      "action": "R:13:8",
+      "safeRevealedCount": 198,
+      "flaggedCount": 47,
+      "numberofmines": 52,
+      "status": "playing"
+    },
+    {
+      "n": 170,
+      "action": "R:13:9",
+      "safeRevealedCount": 206,
+      "flaggedCount": 47,
+      "numberofmines": 52,
+      "status": "playing"
+    },
+    {
+      "n": 171,
+      "action": "F:13:11",
+      "safeRevealedCount": 206,
+      "flaggedCount": 48,
+      "numberofmines": 51,
+      "status": "playing"
+    },
+    {
+      "n": 172,
+      "action": "R:14:2",
+      "safeRevealedCount": 207,
+      "flaggedCount": 48,
+      "numberofmines": 51,
+      "status": "playing"
+    },
+    {
+      "n": 173,
+      "action": "R:14:3",
+      "safeRevealedCount": 208,
+      "flaggedCount": 48,
+      "numberofmines": 51,
+      "status": "playing"
+    },
+    {
+      "n": 174,
+      "action": "F:13:1",
+      "safeRevealedCount": 208,
+      "flaggedCount": 49,
+      "numberofmines": 50,
+      "status": "playing"
+    },
+    {
+      "n": 175,
+      "action": "R:13:0",
+      "safeRevealedCount": 209,
+      "flaggedCount": 49,
+      "numberofmines": 50,
+      "status": "playing"
+    },
+    {
+      "n": 176,
+      "action": "F:14:1",
+      "safeRevealedCount": 209,
+      "flaggedCount": 50,
+      "numberofmines": 49,
+      "status": "playing"
+    },
+    {
+      "n": 177,
+      "action": "R:14:0",
+      "safeRevealedCount": 210,
+      "flaggedCount": 50,
+      "numberofmines": 49,
+      "status": "playing"
+    },
+    {
+      "n": 178,
+      "action": "R:14:4",
+      "safeRevealedCount": 211,
+      "flaggedCount": 50,
+      "numberofmines": 49,
+      "status": "playing"
+    },
+    {
+      "n": 179,
+      "action": "R:14:5",
+      "safeRevealedCount": 212,
+      "flaggedCount": 50,
+      "numberofmines": 49,
+      "status": "playing"
+    },
+    {
+      "n": 180,
+      "action": "F:14:6",
+      "safeRevealedCount": 212,
+      "flaggedCount": 51,
+      "numberofmines": 48,
+      "status": "playing"
+    },
+    {
+      "n": 181,
+      "action": "F:14:7",
+      "safeRevealedCount": 212,
+      "flaggedCount": 52,
+      "numberofmines": 47,
+      "status": "playing"
+    },
+    {
+      "n": 182,
+      "action": "F:14:11",
+      "safeRevealedCount": 212,
+      "flaggedCount": 53,
+      "numberofmines": 46,
+      "status": "playing"
+    },
+    {
+      "n": 183,
+      "action": "R:15:0",
+      "safeRevealedCount": 213,
+      "flaggedCount": 53,
+      "numberofmines": 46,
+      "status": "playing"
+    },
+    {
+      "n": 184,
+      "action": "R:15:1",
+      "safeRevealedCount": 214,
+      "flaggedCount": 53,
+      "numberofmines": 46,
+      "status": "playing"
+    },
+    {
+      "n": 185,
+      "action": "R:15:2",
+      "safeRevealedCount": 215,
+      "flaggedCount": 53,
+      "numberofmines": 46,
+      "status": "playing"
+    },
+    {
+      "n": 186,
+      "action": "R:15:3",
+      "safeRevealedCount": 216,
+      "flaggedCount": 53,
+      "numberofmines": 46,
+      "status": "playing"
+    },
+    {
+      "n": 187,
+      "action": "F:15:4",
+      "safeRevealedCount": 216,
+      "flaggedCount": 54,
+      "numberofmines": 45,
+      "status": "playing"
+    },
+    {
+      "n": 188,
+      "action": "R:15:5",
+      "safeRevealedCount": 217,
+      "flaggedCount": 54,
+      "numberofmines": 45,
+      "status": "playing"
+    },
+    {
+      "n": 189,
+      "action": "R:15:6",
+      "safeRevealedCount": 218,
+      "flaggedCount": 54,
+      "numberofmines": 45,
+      "status": "playing"
+    },
+    {
+      "n": 190,
+      "action": "R:15:7",
+      "safeRevealedCount": 219,
+      "flaggedCount": 54,
+      "numberofmines": 45,
+      "status": "playing"
+    },
+    {
+      "n": 191,
+      "action": "R:15:11",
+      "safeRevealedCount": 220,
+      "flaggedCount": 54,
+      "numberofmines": 45,
+      "status": "playing"
+    },
+    {
+      "n": 192,
+      "action": "F:13:17",
+      "safeRevealedCount": 220,
+      "flaggedCount": 55,
+      "numberofmines": 44,
+      "status": "playing"
+    },
+    {
+      "n": 193,
+      "action": "R:11:17",
+      "safeRevealedCount": 221,
+      "flaggedCount": 55,
+      "numberofmines": 44,
+      "status": "playing"
+    },
+    {
+      "n": 194,
+      "action": "R:12:17",
+      "safeRevealedCount": 222,
+      "flaggedCount": 55,
+      "numberofmines": 44,
+      "status": "playing"
+    },
+    {
+      "n": 195,
+      "action": "F:10:17",
+      "safeRevealedCount": 222,
+      "flaggedCount": 56,
+      "numberofmines": 43,
+      "status": "playing"
+    },
+    {
+      "n": 196,
+      "action": "R:7:17",
+      "safeRevealedCount": 223,
+      "flaggedCount": 56,
+      "numberofmines": 43,
+      "status": "playing"
+    },
+    {
+      "n": 197,
+      "action": "R:4:17",
+      "safeRevealedCount": 224,
+      "flaggedCount": 56,
+      "numberofmines": 43,
+      "status": "playing"
+    },
+    {
+      "n": 198,
+      "action": "F:3:17",
+      "safeRevealedCount": 224,
+      "flaggedCount": 57,
+      "numberofmines": 42,
+      "status": "playing"
+    },
+    {
+      "n": 199,
+      "action": "R:1:17",
+      "safeRevealedCount": 225,
+      "flaggedCount": 57,
+      "numberofmines": 42,
+      "status": "playing"
+    },
+    {
+      "n": 200,
+      "action": "R:0:17",
+      "safeRevealedCount": 226,
+      "flaggedCount": 57,
+      "numberofmines": 42,
+      "status": "playing"
+    },
+    {
+      "n": 201,
+      "action": "R:0:18",
+      "safeRevealedCount": 275,
+      "flaggedCount": 57,
+      "numberofmines": 42,
+      "status": "playing"
+    },
+    {
+      "n": 202,
+      "action": "F:3:18",
+      "safeRevealedCount": 275,
+      "flaggedCount": 58,
+      "numberofmines": 41,
+      "status": "playing"
+    },
+    {
+      "n": 203,
+      "action": "F:1:23",
+      "safeRevealedCount": 275,
+      "flaggedCount": 59,
+      "numberofmines": 40,
+      "status": "playing"
+    },
+    {
+      "n": 204,
+      "action": "R:0:23",
+      "safeRevealedCount": 276,
+      "flaggedCount": 59,
+      "numberofmines": 40,
+      "status": "playing"
+    },
+    {
+      "n": 205,
+      "action": "R:0:24",
+      "safeRevealedCount": 277,
+      "flaggedCount": 59,
+      "numberofmines": 40,
+      "status": "playing"
+    },
+    {
+      "n": 206,
+      "action": "R:1:24",
+      "safeRevealedCount": 278,
+      "flaggedCount": 59,
+      "numberofmines": 40,
+      "status": "playing"
+    },
+    {
+      "n": 207,
+      "action": "R:0:25",
+      "safeRevealedCount": 284,
+      "flaggedCount": 59,
+      "numberofmines": 40,
+      "status": "playing"
+    },
+    {
+      "n": 208,
+      "action": "F:0:28",
+      "safeRevealedCount": 284,
+      "flaggedCount": 60,
+      "numberofmines": 39,
+      "status": "playing"
+    },
+    {
+      "n": 209,
+      "action": "F:1:28",
+      "safeRevealedCount": 284,
+      "flaggedCount": 61,
+      "numberofmines": 38,
+      "status": "playing"
+    },
+    {
+      "n": 210,
+      "action": "F:2:26",
+      "safeRevealedCount": 284,
+      "flaggedCount": 62,
+      "numberofmines": 37,
+      "status": "playing"
+    },
+    {
+      "n": 211,
+      "action": "F:2:27",
+      "safeRevealedCount": 284,
+      "flaggedCount": 63,
+      "numberofmines": 36,
+      "status": "playing"
+    },
+    {
+      "n": 212,
+      "action": "R:2:28",
+      "safeRevealedCount": 285,
+      "flaggedCount": 63,
+      "numberofmines": 36,
+      "status": "playing"
+    },
+    {
+      "n": 213,
+      "action": "F:3:26",
+      "safeRevealedCount": 285,
+      "flaggedCount": 64,
+      "numberofmines": 35,
+      "status": "playing"
+    },
+    {
+      "n": 214,
+      "action": "F:4:18",
+      "safeRevealedCount": 285,
+      "flaggedCount": 65,
+      "numberofmines": 34,
+      "status": "playing"
+    },
+    {
+      "n": 215,
+      "action": "R:4:26",
+      "safeRevealedCount": 286,
+      "flaggedCount": 65,
+      "numberofmines": 34,
+      "status": "playing"
+    },
+    {
+      "n": 216,
+      "action": "F:5:17",
+      "safeRevealedCount": 286,
+      "flaggedCount": 66,
+      "numberofmines": 33,
+      "status": "playing"
+    },
+    {
+      "n": 217,
+      "action": "R:5:18",
+      "safeRevealedCount": 287,
+      "flaggedCount": 66,
+      "numberofmines": 33,
+      "status": "playing"
+    },
+    {
+      "n": 218,
+      "action": "F:5:21",
+      "safeRevealedCount": 287,
+      "flaggedCount": 67,
+      "numberofmines": 32,
+      "status": "playing"
+    },
+    {
+      "n": 219,
+      "action": "R:5:20",
+      "safeRevealedCount": 288,
+      "flaggedCount": 67,
+      "numberofmines": 32,
+      "status": "playing"
+    },
+    {
+      "n": 220,
+      "action": "F:5:19",
+      "safeRevealedCount": 288,
+      "flaggedCount": 68,
+      "numberofmines": 31,
+      "status": "playing"
+    },
+    {
+      "n": 221,
+      "action": "R:5:26",
+      "safeRevealedCount": 289,
+      "flaggedCount": 68,
+      "numberofmines": 31,
+      "status": "playing"
+    },
+    {
+      "n": 222,
+      "action": "R:6:17",
+      "safeRevealedCount": 290,
+      "flaggedCount": 68,
+      "numberofmines": 31,
+      "status": "playing"
+    },
+    {
+      "n": 223,
+      "action": "R:6:21",
+      "safeRevealedCount": 291,
+      "flaggedCount": 68,
+      "numberofmines": 31,
+      "status": "playing"
+    },
+    {
+      "n": 224,
+      "action": "F:6:25",
+      "safeRevealedCount": 291,
+      "flaggedCount": 69,
+      "numberofmines": 30,
+      "status": "playing"
+    },
+    {
+      "n": 225,
+      "action": "R:6:26",
+      "safeRevealedCount": 292,
+      "flaggedCount": 69,
+      "numberofmines": 30,
+      "status": "playing"
+    },
+    {
+      "n": 226,
+      "action": "R:6:18",
+      "safeRevealedCount": 293,
+      "flaggedCount": 69,
+      "numberofmines": 30,
+      "status": "playing"
+    },
+    {
+      "n": 227,
+      "action": "F:6:19",
+      "safeRevealedCount": 293,
+      "flaggedCount": 70,
+      "numberofmines": 29,
+      "status": "playing"
+    },
+    {
+      "n": 228,
+      "action": "R:6:20",
+      "safeRevealedCount": 294,
+      "flaggedCount": 70,
+      "numberofmines": 29,
+      "status": "playing"
+    },
+    {
+      "n": 229,
+      "action": "R:7:18",
+      "safeRevealedCount": 295,
+      "flaggedCount": 70,
+      "numberofmines": 29,
+      "status": "playing"
+    },
+    {
+      "n": 230,
+      "action": "F:7:19",
+      "safeRevealedCount": 295,
+      "flaggedCount": 71,
+      "numberofmines": 28,
+      "status": "playing"
+    },
+    {
+      "n": 231,
+      "action": "R:7:21",
+      "safeRevealedCount": 296,
+      "flaggedCount": 71,
+      "numberofmines": 28,
+      "status": "playing"
+    },
+    {
+      "n": 232,
+      "action": "F:7:20",
+      "safeRevealedCount": 296,
+      "flaggedCount": 72,
+      "numberofmines": 27,
+      "status": "playing"
+    },
+    {
+      "n": 233,
+      "action": "R:7:25",
+      "safeRevealedCount": 297,
+      "flaggedCount": 72,
+      "numberofmines": 27,
+      "status": "playing"
+    },
+    {
+      "n": 234,
+      "action": "F:8:17",
+      "safeRevealedCount": 297,
+      "flaggedCount": 73,
+      "numberofmines": 26,
+      "status": "playing"
+    },
+    {
+      "n": 235,
+      "action": "R:8:18",
+      "safeRevealedCount": 298,
+      "flaggedCount": 73,
+      "numberofmines": 26,
+      "status": "playing"
+    },
+    {
+      "n": 236,
+      "action": "R:8:19",
+      "safeRevealedCount": 299,
+      "flaggedCount": 73,
+      "numberofmines": 26,
+      "status": "playing"
+    },
+    {
+      "n": 237,
+      "action": "F:8:20",
+      "safeRevealedCount": 299,
+      "flaggedCount": 74,
+      "numberofmines": 25,
+      "status": "playing"
+    },
+    {
+      "n": 238,
+      "action": "F:8:21",
+      "safeRevealedCount": 299,
+      "flaggedCount": 75,
+      "numberofmines": 24,
+      "status": "playing"
+    },
+    {
+      "n": 239,
+      "action": "F:8:25",
+      "safeRevealedCount": 299,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 240,
+      "action": "R:7:26",
+      "safeRevealedCount": 300,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 241,
+      "action": "R:8:26",
+      "safeRevealedCount": 301,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 242,
+      "action": "R:9:17",
+      "safeRevealedCount": 302,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 243,
+      "action": "R:9:21",
+      "safeRevealedCount": 303,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 244,
+      "action": "R:9:25",
+      "safeRevealedCount": 304,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 245,
+      "action": "R:7:27",
+      "safeRevealedCount": 305,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 246,
+      "action": "R:8:27",
+      "safeRevealedCount": 311,
+      "flaggedCount": 76,
+      "numberofmines": 23,
+      "status": "playing"
+    },
+    {
+      "n": 247,
+      "action": "F:6:27",
+      "safeRevealedCount": 311,
+      "flaggedCount": 77,
+      "numberofmines": 22,
+      "status": "playing"
+    },
+    {
+      "n": 248,
+      "action": "R:4:27",
+      "safeRevealedCount": 312,
+      "flaggedCount": 77,
+      "numberofmines": 22,
+      "status": "playing"
+    },
+    {
+      "n": 249,
+      "action": "R:5:27",
+      "safeRevealedCount": 313,
+      "flaggedCount": 77,
+      "numberofmines": 22,
+      "status": "playing"
+    },
+    {
+      "n": 250,
+      "action": "F:3:27",
+      "safeRevealedCount": 313,
+      "flaggedCount": 78,
+      "numberofmines": 21,
+      "status": "playing"
+    },
+    {
+      "n": 251,
+      "action": "R:3:28",
+      "safeRevealedCount": 314,
+      "flaggedCount": 78,
+      "numberofmines": 21,
+      "status": "playing"
+    },
+    {
+      "n": 252,
+      "action": "R:4:28",
+      "safeRevealedCount": 315,
+      "flaggedCount": 78,
+      "numberofmines": 21,
+      "status": "playing"
+    },
+    {
+      "n": 253,
+      "action": "R:5:28",
+      "safeRevealedCount": 316,
+      "flaggedCount": 78,
+      "numberofmines": 21,
+      "status": "playing"
+    },
+    {
+      "n": 254,
+      "action": "R:3:29",
+      "safeRevealedCount": 317,
+      "flaggedCount": 78,
+      "numberofmines": 21,
+      "status": "playing"
+    },
+    {
+      "n": 255,
+      "action": "F:1:29",
+      "safeRevealedCount": 317,
+      "flaggedCount": 79,
+      "numberofmines": 20,
+      "status": "playing"
+    },
+    {
+      "n": 256,
+      "action": "F:2:29",
+      "safeRevealedCount": 317,
+      "flaggedCount": 80,
+      "numberofmines": 19,
+      "status": "playing"
+    },
+    {
+      "n": 257,
+      "action": "R:4:29",
+      "safeRevealedCount": 322,
+      "flaggedCount": 80,
+      "numberofmines": 19,
+      "status": "playing"
+    },
+    {
+      "n": 258,
+      "action": "F:8:29",
+      "safeRevealedCount": 322,
+      "flaggedCount": 81,
+      "numberofmines": 18,
+      "status": "playing"
+    },
+    {
+      "n": 259,
+      "action": "R:9:29",
+      "safeRevealedCount": 323,
+      "flaggedCount": 81,
+      "numberofmines": 18,
+      "status": "playing"
+    },
+    {
+      "n": 260,
+      "action": "R:10:24",
+      "safeRevealedCount": 324,
+      "flaggedCount": 81,
+      "numberofmines": 18,
+      "status": "playing"
+    },
+    {
+      "n": 261,
+      "action": "R:10:25",
+      "safeRevealedCount": 337,
+      "flaggedCount": 81,
+      "numberofmines": 18,
+      "status": "playing"
+    },
+    {
+      "n": 262,
+      "action": "F:10:23",
+      "safeRevealedCount": 337,
+      "flaggedCount": 82,
+      "numberofmines": 17,
+      "status": "playing"
+    },
+    {
+      "n": 263,
+      "action": "R:10:22",
+      "safeRevealedCount": 338,
+      "flaggedCount": 82,
+      "numberofmines": 17,
+      "status": "playing"
+    },
+    {
+      "n": 264,
+      "action": "F:10:21",
+      "safeRevealedCount": 338,
+      "flaggedCount": 83,
+      "numberofmines": 16,
+      "status": "playing"
+    },
+    {
+      "n": 265,
+      "action": "R:9:20",
+      "safeRevealedCount": 339,
+      "flaggedCount": 83,
+      "numberofmines": 16,
+      "status": "playing"
+    },
+    {
+      "n": 266,
+      "action": "R:9:19",
+      "safeRevealedCount": 340,
+      "flaggedCount": 83,
+      "numberofmines": 16,
+      "status": "playing"
+    },
+    {
+      "n": 267,
+      "action": "F:9:18",
+      "safeRevealedCount": 340,
+      "flaggedCount": 84,
+      "numberofmines": 15,
+      "status": "playing"
+    },
+    {
+      "n": 268,
+      "action": "R:10:18",
+      "safeRevealedCount": 341,
+      "flaggedCount": 84,
+      "numberofmines": 15,
+      "status": "playing"
+    },
+    {
+      "n": 269,
+      "action": "R:10:19",
+      "safeRevealedCount": 342,
+      "flaggedCount": 84,
+      "numberofmines": 15,
+      "status": "playing"
+    },
+    {
+      "n": 270,
+      "action": "R:10:20",
+      "safeRevealedCount": 343,
+      "flaggedCount": 84,
+      "numberofmines": 15,
+      "status": "playing"
+    },
+    {
+      "n": 271,
+      "action": "F:10:27",
+      "safeRevealedCount": 343,
+      "flaggedCount": 85,
+      "numberofmines": 14,
+      "status": "playing"
+    },
+    {
+      "n": 272,
+      "action": "R:10:28",
+      "safeRevealedCount": 344,
+      "flaggedCount": 85,
+      "numberofmines": 14,
+      "status": "playing"
+    },
+    {
+      "n": 273,
+      "action": "F:10:29",
+      "safeRevealedCount": 344,
+      "flaggedCount": 86,
+      "numberofmines": 13,
+      "status": "playing"
+    },
+    {
+      "n": 274,
+      "action": "R:11:23",
+      "safeRevealedCount": 345,
+      "flaggedCount": 86,
+      "numberofmines": 13,
+      "status": "playing"
+    },
+    {
+      "n": 275,
+      "action": "F:12:23",
+      "safeRevealedCount": 345,
+      "flaggedCount": 87,
+      "numberofmines": 12,
+      "status": "playing"
+    },
+    {
+      "n": 276,
+      "action": "R:11:22",
+      "safeRevealedCount": 346,
+      "flaggedCount": 87,
+      "numberofmines": 12,
+      "status": "playing"
+    },
+    {
+      "n": 277,
+      "action": "F:11:21",
+      "safeRevealedCount": 346,
+      "flaggedCount": 88,
+      "numberofmines": 11,
+      "status": "playing"
+    },
+    {
+      "n": 278,
+      "action": "R:11:19",
+      "safeRevealedCount": 347,
+      "flaggedCount": 88,
+      "numberofmines": 11,
+      "status": "playing"
+    },
+    {
+      "n": 279,
+      "action": "F:11:18",
+      "safeRevealedCount": 347,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 280,
+      "action": "R:11:20",
+      "safeRevealedCount": 348,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 281,
+      "action": "R:12:18",
+      "safeRevealedCount": 349,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 282,
+      "action": "R:12:21",
+      "safeRevealedCount": 350,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 283,
+      "action": "R:12:22",
+      "safeRevealedCount": 351,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 284,
+      "action": "R:13:18",
+      "safeRevealedCount": 352,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 285,
+      "action": "R:12:20",
+      "safeRevealedCount": 353,
+      "flaggedCount": 89,
+      "numberofmines": 10,
+      "status": "playing"
+    },
+    {
+      "n": 286,
+      "action": "F:12:19",
+      "safeRevealedCount": 353,
+      "flaggedCount": 90,
+      "numberofmines": 9,
+      "status": "playing"
+    },
+    {
+      "n": 287,
+      "action": "R:13:19",
+      "safeRevealedCount": 354,
+      "flaggedCount": 90,
+      "numberofmines": 9,
+      "status": "playing"
+    },
+    {
+      "n": 288,
+      "action": "R:13:20",
+      "safeRevealedCount": 355,
+      "flaggedCount": 90,
+      "numberofmines": 9,
+      "status": "playing"
+    },
+    {
+      "n": 289,
+      "action": "R:13:21",
+      "safeRevealedCount": 356,
+      "flaggedCount": 90,
+      "numberofmines": 9,
+      "status": "playing"
+    },
+    {
+      "n": 290,
+      "action": "R:13:22",
+      "safeRevealedCount": 357,
+      "flaggedCount": 90,
+      "numberofmines": 9,
+      "status": "playing"
+    },
+    {
+      "n": 291,
+      "action": "R:13:23",
+      "safeRevealedCount": 358,
+      "flaggedCount": 90,
+      "numberofmines": 9,
+      "status": "playing"
+    },
+    {
+      "n": 292,
+      "action": "F:13:24",
+      "safeRevealedCount": 358,
+      "flaggedCount": 91,
+      "numberofmines": 8,
+      "status": "playing"
+    },
+    {
+      "n": 293,
+      "action": "R:13:28",
+      "safeRevealedCount": 359,
+      "flaggedCount": 91,
+      "numberofmines": 8,
+      "status": "playing"
+    },
+    {
+      "n": 294,
+      "action": "R:14:20",
+      "safeRevealedCount": 360,
+      "flaggedCount": 91,
+      "numberofmines": 8,
+      "status": "playing"
+    },
+    {
+      "n": 295,
+      "action": "R:15:19",
+      "safeRevealedCount": 361,
+      "flaggedCount": 91,
+      "numberofmines": 8,
+      "status": "playing"
+    },
+    {
+      "n": 296,
+      "action": "R:15:18",
+      "safeRevealedCount": 362,
+      "flaggedCount": 91,
+      "numberofmines": 8,
+      "status": "playing"
+    },
+    {
+      "n": 297,
+      "action": "F:14:18",
+      "safeRevealedCount": 362,
+      "flaggedCount": 92,
+      "numberofmines": 7,
+      "status": "playing"
+    },
+    {
+      "n": 298,
+      "action": "R:14:19",
+      "safeRevealedCount": 363,
+      "flaggedCount": 92,
+      "numberofmines": 7,
+      "status": "playing"
+    },
+    {
+      "n": 299,
+      "action": "F:14:21",
+      "safeRevealedCount": 363,
+      "flaggedCount": 93,
+      "numberofmines": 6,
+      "status": "playing"
+    },
+    {
+      "n": 300,
+      "action": "R:14:22",
+      "safeRevealedCount": 364,
+      "flaggedCount": 93,
+      "numberofmines": 6,
+      "status": "playing"
+    },
+    {
+      "n": 301,
+      "action": "R:14:23",
+      "safeRevealedCount": 365,
+      "flaggedCount": 93,
+      "numberofmines": 6,
+      "status": "playing"
+    },
+    {
+      "n": 302,
+      "action": "F:14:24",
+      "safeRevealedCount": 365,
+      "flaggedCount": 94,
+      "numberofmines": 5,
+      "status": "playing"
+    },
+    {
+      "n": 303,
+      "action": "R:15:20",
+      "safeRevealedCount": 366,
+      "flaggedCount": 94,
+      "numberofmines": 5,
+      "status": "playing"
+    },
+    {
+      "n": 304,
+      "action": "R:15:21",
+      "safeRevealedCount": 367,
+      "flaggedCount": 94,
+      "numberofmines": 5,
+      "status": "playing"
+    },
+    {
+      "n": 305,
+      "action": "R:15:22",
+      "safeRevealedCount": 368,
+      "flaggedCount": 94,
+      "numberofmines": 5,
+      "status": "playing"
+    },
+    {
+      "n": 306,
+      "action": "R:15:23",
+      "safeRevealedCount": 369,
+      "flaggedCount": 94,
+      "numberofmines": 5,
+      "status": "playing"
+    },
+    {
+      "n": 307,
+      "action": "R:15:24",
+      "safeRevealedCount": 370,
+      "flaggedCount": 94,
+      "numberofmines": 5,
+      "status": "playing"
+    },
+    {
+      "n": 308,
+      "action": "F:14:27",
+      "safeRevealedCount": 370,
+      "flaggedCount": 95,
+      "numberofmines": 4,
+      "status": "playing"
+    }
+  ],
+  "selected_frames": [
+    {
+      "n": 0,
+      "text": "专家盘 30×16 初盘，99 雷未标，381 个安全格待开",
+      "path": "gallery/jsminesweeper-expert-30x16/000.png",
+      "sha256": "sha256:85bf8067a8bfb05d2f2fe15b34d54398726256634b04e3e1f43cb58747fb7469",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:c6f9b8857a314e1ee7473db814c49fcb4bdb6390743492f5560fc0c97d0cadc1"
+    },
+    {
+      "n": 1,
+      "text": "首手 R:8:15 展开 24 个安全格，中央露出一片 0 格区域",
+      "path": "gallery/jsminesweeper-expert-30x16/001.png",
+      "sha256": "sha256:a29f1c070062dfd984d17c225cc768c9ad65a2753211aa5a9809b6374ff9fd83",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:1abb66d62383b75d827f78a0471222d0a39d31e78f6d1f9c6f38e8dc089be612"
+    },
+    {
+      "n": 20,
+      "text": "第 20 手已开 40 格、标 3 雷，沿中央数字边界向外推进",
+      "path": "gallery/jsminesweeper-expert-30x16/020.png",
+      "sha256": "sha256:442ff222cb9e4b55d6dbe517e8da8b9f38bda3a03fe43d201d07cdb044c3b1a8",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:405a8cc6870792416d027a79c1c1a85e9168a24627fd412d6cca3a6910f7b971"
+    },
+    {
+      "n": 60,
+      "text": "第 60 手开至 68 格、标 15 雷，中左区形成连续推理前沿",
+      "path": "gallery/jsminesweeper-expert-30x16/060.png",
+      "sha256": "sha256:44c67707ed033b330022dbc5d7a21816ec0af790b4ae7b16ac6e3a8fe0e0612a",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:961c4eb3707ff76112a2e9fde97ddd51a954e44c29d3bf6b470879d39b8dec4b"
+    },
+    {
+      "n": 100,
+      "text": "第 100 手开至 103 格、标 26 雷，左半盘大块连通",
+      "path": "gallery/jsminesweeper-expert-30x16/100.png",
+      "sha256": "sha256:f9ef578d227c9e0ba6c1c89f51bc816d679fa92cc883d66b4496c5508cd4389e",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:7ace666caed2d5716700c148f53b7b6e89536c0657a54c34afc9378aec856753"
+    },
+    {
+      "n": 150,
+      "text": "第 150 手开至 185 格、标 41 雷，左侧与中上区域基本清通",
+      "path": "gallery/jsminesweeper-expert-30x16/150.png",
+      "sha256": "sha256:6d563996ae9180d76ea7e88018d48325083e69f91ac140b59e16cc9c423d21e6",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:47356c1ed372a50fe4829c6bfe2c67883f6fe106b9a4e832f79793edca28cd4c"
+    },
+    {
+      "n": 200,
+      "text": "第 200 手开至 226 格、标 57 雷，推理向右上与中下延伸",
+      "path": "gallery/jsminesweeper-expert-30x16/200.png",
+      "sha256": "sha256:c6c0a2b72b2b274ed3cf0e38de032f2c340fe86c8fcb6ae183d24ba9116fec02",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:c8208f4c681f6dad67d8613e44b1ce6a92e7876c596ebc1b212681e39b638e7c"
+    },
+    {
+      "n": 240,
+      "text": "第 240 手开至 300 格、标 76 雷，右半盘打开大面积安全区",
+      "path": "gallery/jsminesweeper-expert-30x16/240.png",
+      "sha256": "sha256:0d492fbc03b213c8a1e215b9a8e3233d58e6471d81d577323ed015a4d84cc9d8",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:64b5200c52cfb602458162cb3a40e79f072328dc3a9b6f0c99a1f05f8c03c368"
+    },
+    {
+      "n": 280,
+      "text": "第 280 手开至 348 格、标 89 雷，仅剩右下角局部雷区未解",
+      "path": "gallery/jsminesweeper-expert-30x16/280.png",
+      "sha256": "sha256:843b8ed87e0e6fa1fdfe8079563a72b7f3596149748baefdb30b56ea7d34da56",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:5f619437c3c8712791e5a70eb7ae3a71c6799de42f9196759b6556579b419832"
+    },
+    {
+      "n": 308,
+      "text": "第 308 手标出第 95 雷，累计开 370/381 安全格，剩余局面无确定推理遂停止",
+      "path": "gallery/jsminesweeper-expert-30x16/308.png",
+      "sha256": "sha256:a57f7ec1f6fc784155a086460dac59bb979db3620b985ce6082c3a004a1afccf",
+      "width": 920,
+      "height": 560,
+      "rgb_sha256": "sha256:7f40582f87877c84c76cc9fc4232000797f3839e98a99499af975be9a81d8aa0"
+    }
+  ]
+}

@@ -1,0 +1,1478 @@
+{
+  "category": "tiles",
+  "category_map_sha256": "sha256:aa1dea456e25d924761e51fa4d3ef5e457d1605a701db4007ddae19475b6883d",
+  "leaderboard_sha256": "sha256:a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1",
+  "repository_revision": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "files": {
+    "harness/adapters/ext_js_tetris_sprint_1200t/summary.json": "sha256:293d628d60bd23b4ce422286ff9f9b9e05396b0db73de65454dafe84ce4f8673",
+    "harness/adapters/ext_js_tetris_sprint_1200t/run_and_verify.js": "sha256:3397dd027e9d224029a84147b3ceb12f91902dd70ce3e9d574eb8e9270b1cc75",
+    "harness/adapters/ext_js_tetris/adapter.js": "sha256:802b3b438801615057b85d3ef7b0f5516e2e19575881e4dd992e4725ef2a1957",
+    "scripts/import_native.py": "sha256:cb0d58456b3a2b58926b9e6d9b4ee23f9fd6c7f07c6d8402147db8252b8a0ca6",
+    "scripts/native_replays.py": "sha256:228162b3586d31283af46b944785f051e89c0b2c3ee1e3a9521e0cb0a7cd50cd"
+  },
+  "upstream_repo": "https://github.com/jakesgordon/javascript-tetris",
+  "upstream_commit": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+  "upstream_tree": "3d0fd76c794e14252cd3e97e1afe85b7576026bb",
+  "upstream_cache": "/private/tmp/open-tas-ext-batch3/javascript-tetris",
+  "upstream_files": {
+    "LICENSE": "sha256:31744bd674567634d06949f7bbc581ef148583106751dfbafa362b1a3cea116b",
+    "README.md": "sha256:f1ed7e3419a320d1500c737f3464f62db11d2df4ec33ed72c830c1b3c71f05af",
+    "index.html": "sha256:b18ad94ae7c0c3199d1b42507a20a7c30de35b2e5393c8a05b22bf2ee8e9b468",
+    "stats.js": "sha256:a58c25488ff7ac0a9868dffd0b521d4e4dbd0473ef1bccab641e10e74b44f701",
+    "texture.jpg": "sha256:d3b48e9dc8b9cc92433c4425b96a71bdcbcd7811c6fed67d96865b591b648522"
+  },
+  "upstream_license_text": "Copyright (c) 2011, 2012, 2013, 2014, 2015, 2016 Jake Gordon and contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+  "license": "MIT",
+  "game_id": "ext_js_tetris_sprint_1200t",
+  "level_id": "sprint-40l-1200t",
+  "agent_id": "beam2_sprint_1200t",
+  "rng_seed": 99,
+  "tick_rate_hz": 60,
+  "run_file": "submissions/runs/ext_js_tetris_sprint_1200t_beam2_sprint_1200t_seed99.json",
+  "run_sha256": "sha256:2c672bac20509ff9cc5c55837778ae86c2a7bc8a8d64fc7d014521fb33674ce9",
+  "action_count": 1196,
+  "actions_sha256": "sha256:e5601cab0328593382ae8be8ade9ff3e4e457f74124bede73b46544b41605018",
+  "actions_encoding": "JSON.stringify(actions), UTF-8",
+  "final_score": 40,
+  "metric_label": "rows_cleared",
+  "determinism_hash": "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b",
+  "node_hashes": [
+    "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b",
+    "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b"
+  ],
+  "node_version": "v26.3.0",
+  "trajectory_sha256": "sha256:a78ccee5da2ef9a8a8c39f1f4d2c0d08f9651fa49b9ce3a8e5a3c5040d1b2459",
+  "state_count_with_initial": 1197,
+  "candidate_number": 59,
+  "old_gallery": {
+    "candidate": 59,
+    "game_id": "ext_js_tetris_sprint_1200t",
+    "same_source_old_card": "tetris-sprint-895",
+    "old_file": "submissions/runs/ext_js_tetris_sprint_1100t_v2_beam2_plateau_v2_seed42.json",
+    "old_file_sha256": "sha256:caff4e9f89fc95ff34d5afceb50de302052e1a9c12702f890678554fc153ac36",
+    "old_seed": 42,
+    "seed": 99,
+    "old_actions": 895,
+    "new_actions": 1196,
+    "old_actions_sha256": "sha256:914e446de7dc84599ba7139df3680bb3ded0c0030500fe7035f8bb1d459391c8",
+    "new_actions_sha256": "sha256:e5601cab0328593382ae8be8ade9ff3e4e457f74124bede73b46544b41605018",
+    "same_complete_input": false,
+    "common_input_prefix": 0,
+    "common_states_including_initial": 0,
+    "old_trajectory_sha256": "sha256:aeb79a86aa50c8a9b103ba03dd05a6fa8dcc2c5cc8468e48188b10e145e9f211",
+    "old_observed_hash": "sha256:b7337166030ee157e6d224c42335de3cb7bd4b394af888be6ece431a32742add",
+    "old_receipt_sha256": "sha256:03f4cad18a40c143800c79afc4095508f3eef486ead249f82ff42719c4780a65",
+    "old_frame_numbers": [
+      832,
+      840,
+      843,
+      844,
+      851,
+      852,
+      872,
+      873,
+      879,
+      888,
+      894,
+      895
+    ],
+    "new_frame_numbers": [
+      768,
+      776,
+      777,
+      782,
+      783,
+      792,
+      793,
+      798,
+      1177,
+      1185,
+      1195,
+      1196
+    ],
+    "relation": "different seed",
+    "first_different_input": 1,
+    "old_input": "D",
+    "new_input": "R"
+  },
+  "judgment": {
+    "candidate": 59,
+    "checked_steps": 1196,
+    "solved": true,
+    "first_40_rows": 1196,
+    "cap": 1200,
+    "spare_ticks": 4,
+    "locked": 123,
+    "rows": 40,
+    "internal_score": 5230,
+    "visible_score": "01082",
+    "locks_by_rows_cleared": {
+      "0": 85,
+      "1": 36,
+      "2": 2,
+      "3": 0,
+      "4": 0
+    },
+    "checks": "per-tick live flag, lock, preview, filled cell count, rows, score and visual score"
+  },
+  "renderer_determinism_hash": "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b",
+  "browser_replays": [
+    {
+      "observed_hash": "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b",
+      "trajectory_sha256": "sha256:a78ccee5da2ef9a8a8c39f1f4d2c0d08f9651fa49b9ce3a8e5a3c5040d1b2459",
+      "compared_states": 1197,
+      "requested_local_assets": [
+        "index.html",
+        "stats.js",
+        "texture.jpg"
+      ],
+      "request_or_page_errors": [],
+      "browser_version": "161.0.8219.4"
+    },
+    {
+      "observed_hash": "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b",
+      "trajectory_sha256": "sha256:a78ccee5da2ef9a8a8c39f1f4d2c0d08f9651fa49b9ce3a8e5a3c5040d1b2459",
+      "compared_states": 1197,
+      "requested_local_assets": [
+        "index.html",
+        "stats.js",
+        "texture.jpg"
+      ],
+      "request_or_page_errors": [],
+      "browser_version": "161.0.8219.4"
+    }
+  ],
+  "method": "Original document keydown (Space then tape), gated RAF, one update(1/60) and draw() per tick. Original Stats counter not advanced after initialization. HUD vscore is an animated counter.",
+  "scope": "Complete action tape, selected original stills. 1-based post-action n. Grid coordinates are 0-based from top left.",
+  "rng": "Mulberry32, exact function from leaderboard adapter",
+  "pixel_check": "Both passes compare all 200 canvas centers (including transparency for empty cells), occupied PNG cell colors, four preview colors and HUD values against native state.",
+  "browser": "Chromium headless shell, direct file URL, offline, viewport 1080x1024 CSS pixels, device scale 1, native panel clip, PNG bytes unmodified",
+  "offline": "IP network denied by sandbox-exec. No web server, Playwright pipe only. One browser and one page at a time.",
+  "pixel_match": "All PNG bytes and decoded RGB bytes match between independent browser launches.",
+  "limitations": "种子 99。选取中段连消与最后两块，帧号按 60 Hz 计。蓝色行数用于判定，红色分数逐帧追赶，终帧显示 01082，内部得分 5230。FPS 面板停在初值。",
+  "events": [
+    {
+      "tick": 254,
+      "rows": 2,
+      "cleared": 2,
+      "piece_index": 15
+    },
+    {
+      "tick": 371,
+      "rows": 3,
+      "cleared": 1,
+      "piece_index": 23
+    },
+    {
+      "tick": 447,
+      "rows": 4,
+      "cleared": 1,
+      "piece_index": 30
+    },
+    {
+      "tick": 511,
+      "rows": 5,
+      "cleared": 1,
+      "piece_index": 35
+    },
+    {
+      "tick": 574,
+      "rows": 6,
+      "cleared": 1,
+      "piece_index": 40
+    },
+    {
+      "tick": 588,
+      "rows": 7,
+      "cleared": 1,
+      "piece_index": 42
+    },
+    {
+      "tick": 632,
+      "rows": 8,
+      "cleared": 1,
+      "piece_index": 47
+    },
+    {
+      "tick": 643,
+      "rows": 9,
+      "cleared": 1,
+      "piece_index": 48
+    },
+    {
+      "tick": 682,
+      "rows": 10,
+      "cleared": 1,
+      "piece_index": 52
+    },
+    {
+      "tick": 719,
+      "rows": 11,
+      "cleared": 1,
+      "piece_index": 57
+    },
+    {
+      "tick": 734,
+      "rows": 12,
+      "cleared": 1,
+      "piece_index": 59
+    },
+    {
+      "tick": 745,
+      "rows": 13,
+      "cleared": 1,
+      "piece_index": 61
+    },
+    {
+      "tick": 777,
+      "rows": 14,
+      "cleared": 1,
+      "piece_index": 66
+    },
+    {
+      "tick": 783,
+      "rows": 15,
+      "cleared": 1,
+      "piece_index": 67
+    },
+    {
+      "tick": 793,
+      "rows": 17,
+      "cleared": 2,
+      "piece_index": 68
+    },
+    {
+      "tick": 798,
+      "rows": 18,
+      "cleared": 1,
+      "piece_index": 69
+    },
+    {
+      "tick": 845,
+      "rows": 19,
+      "cleared": 1,
+      "piece_index": 75
+    },
+    {
+      "tick": 861,
+      "rows": 20,
+      "cleared": 1,
+      "piece_index": 77
+    },
+    {
+      "tick": 871,
+      "rows": 21,
+      "cleared": 1,
+      "piece_index": 78
+    },
+    {
+      "tick": 902,
+      "rows": 22,
+      "cleared": 1,
+      "piece_index": 82
+    },
+    {
+      "tick": 934,
+      "rows": 23,
+      "cleared": 1,
+      "piece_index": 86
+    },
+    {
+      "tick": 971,
+      "rows": 24,
+      "cleared": 1,
+      "piece_index": 92
+    },
+    {
+      "tick": 975,
+      "rows": 25,
+      "cleared": 1,
+      "piece_index": 93
+    },
+    {
+      "tick": 987,
+      "rows": 26,
+      "cleared": 1,
+      "piece_index": 96
+    },
+    {
+      "tick": 997,
+      "rows": 27,
+      "cleared": 1,
+      "piece_index": 98
+    },
+    {
+      "tick": 1003,
+      "rows": 28,
+      "cleared": 1,
+      "piece_index": 99
+    },
+    {
+      "tick": 1027,
+      "rows": 29,
+      "cleared": 1,
+      "piece_index": 102
+    },
+    {
+      "tick": 1045,
+      "rows": 30,
+      "cleared": 1,
+      "piece_index": 105
+    },
+    {
+      "tick": 1063,
+      "rows": 31,
+      "cleared": 1,
+      "piece_index": 108
+    },
+    {
+      "tick": 1076,
+      "rows": 32,
+      "cleared": 1,
+      "piece_index": 109
+    },
+    {
+      "tick": 1086,
+      "rows": 33,
+      "cleared": 1,
+      "piece_index": 110
+    },
+    {
+      "tick": 1102,
+      "rows": 34,
+      "cleared": 1,
+      "piece_index": 112
+    },
+    {
+      "tick": 1115,
+      "rows": 35,
+      "cleared": 1,
+      "piece_index": 114
+    },
+    {
+      "tick": 1122,
+      "rows": 36,
+      "cleared": 1,
+      "piece_index": 115
+    },
+    {
+      "tick": 1155,
+      "rows": 37,
+      "cleared": 1,
+      "piece_index": 118
+    },
+    {
+      "tick": 1169,
+      "rows": 38,
+      "cleared": 1,
+      "piece_index": 120
+    },
+    {
+      "tick": 1177,
+      "rows": 39,
+      "cleared": 1,
+      "piece_index": 121
+    },
+    {
+      "tick": 1196,
+      "rows": 40,
+      "cleared": 1,
+      "piece_index": 123
+    }
+  ],
+  "frames": [
+    {
+      "n": 768,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 1950,
+        "rows": 13,
+        "tick": 768,
+        "pieces_locked": 65,
+        "current": {
+          "type": "red",
+          "dir": 0,
+          "x": 5,
+          "y": 0
+        },
+        "next": {
+          "type": "red",
+          "dir": 0,
+          "x": 7,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..gg......",
+          ".gggpppggc",
+          "oooggpgg.c",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 654
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:b7471206ee8c61e6291d6f32fb590baf6edb2e13a5cc885b6ca5ba069a6a1740",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:ee787e27cc20395ef763abad92a59c0dc25f4ea3efc5fdf8e8b343f54cb971be",
+      "display_score": "00654",
+      "rows": 13,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "preview_color": "red",
+      "path": "gallery/tetris-sprint-1196/00768.png",
+      "caption": "13 行，场上和预览里都是红色 Z，先看左墙",
+      "score_delta": 10,
+      "repeated_rgb_sha256": "sha256:ee787e27cc20395ef763abad92a59c0dc25f4ea3efc5fdf8e8b343f54cb971be",
+      "repeated_png_sha256": "sha256:b7471206ee8c61e6291d6f32fb590baf6edb2e13a5cc885b6ca5ba069a6a1740",
+      "preceding_state": {
+        "playing": true,
+        "score": 1940,
+        "rows": 13,
+        "tick": 767,
+        "pieces_locked": 64,
+        "current": {
+          "type": "purple",
+          "dir": 0,
+          "x": 4,
+          "y": 3
+        },
+        "next": {
+          "type": "red",
+          "dir": 0,
+          "x": 5,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..gg......",
+          ".ggg...ggc",
+          "ooogg.gg.c",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 653
+      },
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 776,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 1950,
+        "rows": 13,
+        "tick": 776,
+        "pieces_locked": 65,
+        "current": {
+          "type": "red",
+          "dir": 1,
+          "x": 0,
+          "y": 2
+        },
+        "next": {
+          "type": "red",
+          "dir": 0,
+          "x": 7,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..gg......",
+          ".gggpppggc",
+          "oooggpgg.c",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 662
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:66ee23e90656b18ab2221528445ffa56b7e00fd6e6954e7dc0b0fae35704280a",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:b7c377c120d0e1d57b8f061615beb8d250780827abefe717782c5fe5b2653946",
+      "display_score": "00662",
+      "rows": 13,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "preview_color": "red",
+      "path": "gallery/tetris-sprint-1196/00776.png",
+      "caption": "第一块转竖、左移五格，补上最左一格",
+      "score_delta": 0,
+      "repeated_rgb_sha256": "sha256:b7c377c120d0e1d57b8f061615beb8d250780827abefe717782c5fe5b2653946",
+      "repeated_png_sha256": "sha256:66ee23e90656b18ab2221528445ffa56b7e00fd6e6954e7dc0b0fae35704280a",
+      "inputs_since_previous_frame": "ULLLLLDD",
+      "filled_rows_before_lock_zero_based": [
+        4
+      ]
+    },
+    {
+      "n": 777,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 2060,
+        "rows": 14,
+        "tick": 777,
+        "pieces_locked": 66,
+        "current": {
+          "type": "red",
+          "dir": 0,
+          "x": 7,
+          "y": 0
+        },
+        "next": {
+          "type": "orange",
+          "dir": 0,
+          "x": 2,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          ".r........",
+          "rrgg......",
+          "oooggpgg.c",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 663
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:aa53b5af798e22a0c58460e69f3d667537f1677f3f51d1d2b34833d3a1fee64d",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:99a4b7383728427f04445917e514ebcc4662679220b901d583a81a061160abd7",
+      "display_score": "00663",
+      "rows": 14,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "preview_color": "orange",
+      "path": "gallery/tetris-sprint-1196/00777.png",
+      "caption": "13 → 14 行，第二块 Z 已在右侧",
+      "score_delta": 110,
+      "repeated_rgb_sha256": "sha256:99a4b7383728427f04445917e514ebcc4662679220b901d583a81a061160abd7",
+      "repeated_png_sha256": "sha256:aa53b5af798e22a0c58460e69f3d667537f1677f3f51d1d2b34833d3a1fee64d",
+      "inputs_since_previous_frame": "D",
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 782,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 2060,
+        "rows": 14,
+        "tick": 782,
+        "pieces_locked": 66,
+        "current": {
+          "type": "red",
+          "dir": 1,
+          "x": 8,
+          "y": 3
+        },
+        "next": {
+          "type": "orange",
+          "dir": 0,
+          "x": 2,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          ".r........",
+          "rrgg......",
+          "oooggpgg.c",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 668
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:166f63e52084cbbcd280edea8b3adbcdd407fa694b64864776e4f5669b130a8e",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:ea7b403d30b01d5ebaa3e8166df2c551e22ddc8ff1f1fb80487a937ec0ab8719",
+      "display_score": "00668",
+      "rows": 14,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "preview_color": "orange",
+      "path": "gallery/tetris-sprint-1196/00782.png",
+      "caption": "这次转竖再右移一格，补上第九列",
+      "score_delta": 0,
+      "repeated_rgb_sha256": "sha256:ea7b403d30b01d5ebaa3e8166df2c551e22ddc8ff1f1fb80487a937ec0ab8719",
+      "repeated_png_sha256": "sha256:166f63e52084cbbcd280edea8b3adbcdd407fa694b64864776e4f5669b130a8e",
+      "inputs_since_previous_frame": "URDDD",
+      "filled_rows_before_lock_zero_based": [
+        5
+      ]
+    },
+    {
+      "n": 783,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 2170,
+        "rows": 15,
+        "tick": 783,
+        "pieces_locked": 67,
+        "current": {
+          "type": "orange",
+          "dir": 0,
+          "x": 2,
+          "y": 0
+        },
+        "next": {
+          "type": "blue",
+          "dir": 0,
+          "x": 6,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          ".r.......r",
+          "rrgg....rr",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 669
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:19b1a8fcaf53bb30f052b065cb3f2912ec9e3296e7b8e89455b026887b979581",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:b783f7b52df2589eae33ef02bb1244ad8a4d4c32cbe07403e6bb87f692466fe3",
+      "display_score": "00669",
+      "rows": 15,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "preview_color": "blue",
+      "path": "gallery/tetris-sprint-1196/00783.png",
+      "caption": "14 → 15 行，中间两行各缺第六列的一格",
+      "score_delta": 110,
+      "repeated_rgb_sha256": "sha256:b783f7b52df2589eae33ef02bb1244ad8a4d4c32cbe07403e6bb87f692466fe3",
+      "repeated_png_sha256": "sha256:19b1a8fcaf53bb30f052b065cb3f2912ec9e3296e7b8e89455b026887b979581",
+      "inputs_since_previous_frame": "D",
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 792,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 2170,
+        "rows": 15,
+        "tick": 792,
+        "pieces_locked": 67,
+        "current": {
+          "type": "orange",
+          "dir": 2,
+          "x": 4,
+          "y": 5
+        },
+        "next": {
+          "type": "blue",
+          "dir": 0,
+          "x": 6,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          ".r.......r",
+          "rrgg....rr",
+          "opppg.yygc",
+          "bbbrr.rroo",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 678
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:bcb5409c7fb1d59f2c990831e1b21e03e771087992ea3800d6f57932288b6519",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:db6130a5e69a3360b10b41bedb085b4230a011299cbf3723d6775d27f7594e8b",
+      "display_score": "00678",
+      "rows": 15,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "preview_color": "blue",
+      "path": "gallery/tetris-sprint-1196/00792.png",
+      "caption": "橙色 L 转两次、右移两格，竖边补齐两行",
+      "score_delta": 0,
+      "repeated_rgb_sha256": "sha256:db6130a5e69a3360b10b41bedb085b4230a011299cbf3723d6775d27f7594e8b",
+      "repeated_png_sha256": "sha256:bcb5409c7fb1d59f2c990831e1b21e03e771087992ea3800d6f57932288b6519",
+      "inputs_since_previous_frame": "UURRDDDDD",
+      "filled_rows_before_lock_zero_based": [
+        6,
+        7
+      ]
+    },
+    {
+      "n": 793,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 2380,
+        "rows": 17,
+        "tick": 793,
+        "pieces_locked": 68,
+        "current": {
+          "type": "blue",
+          "dir": 0,
+          "x": 6,
+          "y": 0
+        },
+        "next": {
+          "type": "yellow",
+          "dir": 0,
+          "x": 1,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          ".r.......r",
+          "rrggoo..rr",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 679
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:05ac582a56754989ad90e996c64cf6aa79a8296f91bb0bd0f86497daacc6f352",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:1775d8461f8c6aa49ccb2dce2dfd4804f3f2ae05f5544f8bb0564215cdc6c4e4",
+      "display_score": "00679",
+      "rows": 17,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "preview_color": "yellow",
+      "path": "gallery/tetris-sprint-1196/00793.png",
+      "caption": "15 → 17 行，双消后第七、八列还留着相邻两格空位",
+      "score_delta": 210,
+      "repeated_rgb_sha256": "sha256:1775d8461f8c6aa49ccb2dce2dfd4804f3f2ae05f5544f8bb0564215cdc6c4e4",
+      "repeated_png_sha256": "sha256:05ac582a56754989ad90e996c64cf6aa79a8296f91bb0bd0f86497daacc6f352",
+      "inputs_since_previous_frame": "D",
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 798,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 2490,
+        "rows": 18,
+        "tick": 798,
+        "pieces_locked": 69,
+        "current": {
+          "type": "yellow",
+          "dir": 0,
+          "x": 1,
+          "y": 0
+        },
+        "next": {
+          "type": "yellow",
+          "dir": 0,
+          "x": 7,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          ".......b..",
+          ".r.....b.r",
+          "cyy.ggp.op",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 684
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:c4182da5d1fff34fd850475a7477c652959401cd74354122ab0f27c71b52a9e5",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:bfd09c136a9e89a932cdd8cb8a4a8e7a3695e8037aa155b6cfb86f3bf0696e85",
+      "display_score": "00684",
+      "rows": 18,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "preview_color": "yellow",
+      "path": "gallery/tetris-sprint-1196/00798.png",
+      "caption": "17 → 18 行，蓝色 J 直落，四块连续消了五行",
+      "score_delta": 110,
+      "repeated_rgb_sha256": "sha256:bfd09c136a9e89a932cdd8cb8a4a8e7a3695e8037aa155b6cfb86f3bf0696e85",
+      "repeated_png_sha256": "sha256:c4182da5d1fff34fd850475a7477c652959401cd74354122ab0f27c71b52a9e5",
+      "inputs_since_previous_frame": "DDDDD",
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 1177,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 5110,
+        "rows": 39,
+        "tick": 1177,
+        "pieces_locked": 121,
+        "current": {
+          "type": "yellow",
+          "dir": 0,
+          "x": 1,
+          "y": 0
+        },
+        "next": {
+          "type": "blue",
+          "dir": 0,
+          "x": 1,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "....c.p...",
+          "....cppo..",
+          "....ccpo..",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 1063
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:589735c4cb731f1ba59083d39b5b061db4158a2dda86343a20d4a2aead2aa7e5",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:3c927eb0edb8a86d455cf5131f6d291c43398cfc71525e69dd7bd527257dfaf5",
+      "display_score": "01063",
+      "rows": 39,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "preview_color": "blue",
+      "path": "gallery/tetris-sprint-1196/01177.png",
+      "caption": "39 行，黄色方块出场，下一块是蓝色 J",
+      "score_delta": 110,
+      "repeated_rgb_sha256": "sha256:3c927eb0edb8a86d455cf5131f6d291c43398cfc71525e69dd7bd527257dfaf5",
+      "repeated_png_sha256": "sha256:589735c4cb731f1ba59083d39b5b061db4158a2dda86343a20d4a2aead2aa7e5",
+      "inputs_since_previous_frame": "RDDDDDDDLLDDDDDDDUURRRDDDDDDLDDDDDLLDDDDRRDDDDDURDDDDDDURRRDDDDULLLLDDDDDURRRRRDDDDDDUDDDDDDDDUULDDDDDDDURRRRRRRDDDDDDRRRDDDDDDDDULDDDDDRRRDDDDULLLDDDDDDDULDDDRDDDUULLLLDDDDRRDDDDDDRDDDDDDDLDDDUUDDDDURRDDDULLLLDDDDDRDDDDUUULDDDDDLDDDULLLDDDURRDDDDURRRDDDDURRDDDDDDDUULLLLLLLDDDDUUURRRDDDDRDDDDDUUURRDDDDDLDDDDDURRDDDDULDDDDDLLLDDDDDDDURRRRRDDDDDLLLLLDDDDDDDURDDDDRRDDDDDDULDDDDDD",
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 1185,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 5120,
+        "rows": 39,
+        "tick": 1185,
+        "pieces_locked": 122,
+        "current": {
+          "type": "blue",
+          "dir": 0,
+          "x": 1,
+          "y": 0
+        },
+        "next": {
+          "type": "purple",
+          "dir": 0,
+          "x": 0,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "....c.p...",
+          "yy..cppo..",
+          "yy..ccpo..",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 1071
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:31ca8c69709ac88b56644b73127be6fe2730e9d9e52d530f95997ed8a3eba8cf",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:38fd3ec21d1df72ddb27e6674669d76e8050e8190193e1f881b13f41c083d8ee",
+      "display_score": "01071",
+      "rows": 39,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "preview_color": "purple",
+      "path": "gallery/tetris-sprint-1196/01185.png",
+      "caption": "方块落在左侧，蓝色 J 要穿过它右边的窄口",
+      "score_delta": 10,
+      "repeated_rgb_sha256": "sha256:38fd3ec21d1df72ddb27e6674669d76e8050e8190193e1f881b13f41c083d8ee",
+      "repeated_png_sha256": "sha256:31ca8c69709ac88b56644b73127be6fe2730e9d9e52d530f95997ed8a3eba8cf",
+      "inputs_since_previous_frame": "LDDDDDDD",
+      "filled_rows_before_lock_zero_based": []
+    },
+    {
+      "n": 1195,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 5120,
+        "rows": 39,
+        "tick": 1195,
+        "pieces_locked": 122,
+        "current": {
+          "type": "blue",
+          "dir": 2,
+          "x": 1,
+          "y": 8
+        },
+        "next": {
+          "type": "purple",
+          "dir": 0,
+          "x": 0,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "....c.p...",
+          "yy..cppo..",
+          "yy..ccpo..",
+          "cr.ggyybpp",
+          "rr..ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 1081
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:f0581046049726395e6654d2e658412e0191e5dee1f2f1917e9e956a78ff2104",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:9032086ac391900a378dd839fbf8998d5cd4ddfd00b2ee6e97f85498e9a4cce8",
+      "display_score": "01081",
+      "rows": 39,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "preview_color": "purple",
+      "path": "gallery/tetris-sprint-1196/01195.png",
+      "caption": "J 原地转两次再直落，竖边填进第三列",
+      "score_delta": 0,
+      "repeated_rgb_sha256": "sha256:9032086ac391900a378dd839fbf8998d5cd4ddfd00b2ee6e97f85498e9a4cce8",
+      "repeated_png_sha256": "sha256:f0581046049726395e6654d2e658412e0191e5dee1f2f1917e9e956a78ff2104",
+      "inputs_since_previous_frame": "UUDDDDDDDD",
+      "filled_rows_before_lock_zero_based": [
+        9
+      ]
+    },
+    {
+      "n": 1196,
+      "input": "D",
+      "state": {
+        "playing": true,
+        "score": 5230,
+        "rows": 40,
+        "tick": 1196,
+        "pieces_locked": 123,
+        "current": {
+          "type": "purple",
+          "dir": 0,
+          "x": 0,
+          "y": 0
+        },
+        "next": {
+          "type": "red",
+          "dir": 0,
+          "x": 1,
+          "y": 0
+        },
+        "board": [
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "..........",
+          "....c.p...",
+          "yy..cppo..",
+          "yybbccpo..",
+          "rrb.ryybgp",
+          "r..rrrbbgg",
+          "yy.rrr.p.g",
+          "yy..rcppoo",
+          "yy...cgpoo",
+          "yy...cggoo",
+          ".g...c.goo",
+          "pgg..pbbyy",
+          "pp..rrbbcc",
+          "oogorgg.yy"
+        ],
+        "vscore": 1082
+      },
+      "clip": {
+        "x": 67,
+        "y": 28,
+        "width": 946,
+        "height": 900
+      },
+      "png_sha256": "sha256:6a668b0c1b8cfe634b24348f8cd6a27f8960b1e2fe02e309d2d12b0b84a34bb8",
+      "width": 946,
+      "height": 900,
+      "rgb_sha256": "sha256:683d1a0f3f192d7feaf2cfcc6a2eded40a1c452e88cb98538d13037be7428f04",
+      "display_score": "01082",
+      "rows": 40,
+      "grid_centers": 200,
+      "preview_centers": 4,
+      "active_xy": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "preview_color": "red",
+      "path": "gallery/tetris-sprint-1196/01196.png",
+      "caption": "39 → 40 行，距 1200 帧上限只剩 4 帧",
+      "score_delta": 110,
+      "repeated_rgb_sha256": "sha256:683d1a0f3f192d7feaf2cfcc6a2eded40a1c452e88cb98538d13037be7428f04",
+      "repeated_png_sha256": "sha256:6a668b0c1b8cfe634b24348f8cd6a27f8960b1e2fe02e309d2d12b0b84a34bb8",
+      "inputs_since_previous_frame": "D",
+      "filled_rows_before_lock_zero_based": []
+    }
+  ],
+  "scripts": {
+    "reference.cjs": "sha256:99253db4854ddeedf1e037397d94db1228799612755495094a02be1645f3bd29",
+    "drive.js": "sha256:986aa68bbfd55016afe6df936f5dccf2321854e8e4722ba278eb6061e17a37f4",
+    "replay.py": "sha256:6e38b8a9b91b5fda51848a591943e0a0e932c1d6bbfbf3cc9cfae65af44d4c7e",
+    "reproduce.sh": "sha256:d81ee50a196b1db6434671ad08bd000ef5d2011a93ab73f09ca0fd27f975fcdb",
+    "offline.sh": "sha256:abdad61d96b485aae16913a7a69caaf8386ca81c1a6ceade86bcb794e2e5ca1f",
+    "judges.py": "sha256:46a8076bf86294152fea47bbfc408705b080c4d5248e5f7d58694fa809d5905f",
+    "editorial.py": "sha256:e14dded4b6c5dfe6a2329555904668ab591951edba8c07d36df06a6aa893f727"
+  },
+  "playwright": "1.62.0",
+  "pillow": "12.2.0"
+}

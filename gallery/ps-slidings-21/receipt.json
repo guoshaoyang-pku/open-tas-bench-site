@@ -1,0 +1,1284 @@
+{
+  "id": "ps-slidings-21",
+  "run_file": "submissions/runs/ext_puzzlescript_hard_v8_slidings_l21_bfs_35k.json",
+  "game_id": "ext-ps-hard-v8-slidings",
+  "source": "8abf7da0ba8a5d183751933387fb23f2be890999",
+  "run_sha256": "sha256:f9abbe1e679975c5e788d80d299b42d78f9ea258108811725b8ba0f0a03fdf9e",
+  "determinism_hash": "sha256:af178e342fdb397a46717f5497e23d83266b65815e181daf1258941d5d6b4170",
+  "coverage": "game",
+  "pixel": true,
+  "unit": "步",
+  "upstream": "increpare/PuzzleScript",
+  "demo": "src/demo/slidings.txt",
+  "game": {
+    "title": "Slidings",
+    "author": "Alain Brobecker",
+    "homepage": "abrobecker.free.fr"
+  },
+  "version_blobs_sha256": {
+    "src/play.html": "sha256:dab07e9b6b500c4c9115e987fb76a72f6040e1a6f243e93b9b3f7c573dd0c683",
+    "src/js/storagewrapper.js": "sha256:3b6b3dfee738beefa33ed0d38a3c26b16557c45a59378cf382f62b270bf41014",
+    "src/js/bitvec.js": "sha256:51e1fdd82fc4f82e509d09da47659867152cf1d406629b1384269f7d4dfbab3f",
+    "src/js/level.js": "sha256:7db48c669bdb1e9a0d40eb737388e95ca3e2c2e022e23d71eb4e5a13dd882271",
+    "src/js/languageConstants.js": "sha256:f27bdd46e37efb3d2f37150f3438c4e635a0d2186b256229f5a940e05d8e72c6",
+    "src/js/globalVariables.js": "sha256:465639a043101949663de0d15ee41b360969a65d5c575b6da2de064c55113643",
+    "src/js/debug_off.js": "sha256:c266567e963d3039c3633cb03651a01e27a5fa46ccebfcb62cd17a1f6d6b603f",
+    "src/js/font.js": "sha256:da17f798ddf0b4a1d6a778396c96d0d2f3eaf7511d0e3bf8fdfa83fda9f436eb",
+    "src/js/rng.js": "sha256:9570e7354eb86fe13f22c1e74c258c5e0e39fd8b69e117096463be8d8612b723",
+    "src/js/riffwave.js": "sha256:960e4337169f9db67af4131c8d696c1c7282b41ed9796798301553a4ea3b6924",
+    "src/js/sfxr.js": "sha256:b4707692c61d42ceebf8063fffda92933b1e032d9fe75251e51b27a6f4401b87",
+    "src/js/codemirror/stringstream.js": "sha256:78947b75195ee9b03d09c0bc9e6008e9821a76ed3414c9355f6ab2b056f89b2b",
+    "src/js/colors.js": "sha256:b842cef3c8252d430aaa500269a0c6f19d57ea5697de88f679b553b2e084a798",
+    "src/js/graphics.js": "sha256:9db8f8191ffa5af16b3e082d1c4bacf10a91ab2d76652863a165221510541ec7",
+    "src/js/engine.js": "sha256:ec86cc467b953e259c923a1cd1a9aa443d4fe2506d3bf2f2bf7c05a4c17b2fd9",
+    "src/js/parser.js": "sha256:921cb6336e64fda731f7564456821364f13c2ad4564e45b4b297d7a578aec135",
+    "src/js/compiler.js": "sha256:b256942cf44f87c0bfece7316c6cc7f16935eb0bda33b18e45226f5225fb3da4",
+    "src/js/debug.js": "sha256:7242fc2e5ce4c63a2d62981edafbe82ef80c20719e1ffbcc0a05608b28f091de",
+    "src/js/colorhelpers.js": "sha256:cfefd6f524866fe1c07cf2e2b448e66b858bd5ceadcef948fe03e2a69ed9e53e",
+    "src/js/soundbar.js": "sha256:8dc24f1d4f2d14b44fcbb0a2bddd5c572252e478e6d26af8350364ab59457b86",
+    "src/demo/slidings.txt": "sha256:56407135acd06167f44af21bbe3b239b27efcf032e89a8d3a9d22cc9d8afdab1"
+  },
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "renderer": "src/js/graphics.js canvasResize / redraw -> gameCanvas.toDataURL(image/png), no overlays, crop or postprocessing",
+  "script_order": [
+    "js/storagewrapper.js",
+    "js/bitvec.js",
+    "js/level.js",
+    "js/languageConstants.js",
+    "js/globalVariables.js",
+    "js/debug_off.js",
+    "js/font.js",
+    "js/rng.js",
+    "js/riffwave.js",
+    "js/sfxr.js",
+    "js/codemirror/stringstream.js",
+    "js/colors.js",
+    "js/graphics.js",
+    "js/engine.js",
+    "js/parser.js",
+    "js/compiler.js"
+  ],
+  "adapter": "harness/adapters/ext_puzzlescript/adapter.mjs",
+  "adapter_sha256": "sha256:2b1078d5c1b30e3f85c8efd0235cc71a00b35ca4478f6c390d9becf9e8341a17",
+  "level_index": 21,
+  "seed": 42,
+  "actions": [
+    1,
+    4,
+    0,
+    4,
+    3,
+    2,
+    1,
+    4,
+    0,
+    3,
+    2,
+    1,
+    4,
+    0,
+    3,
+    2,
+    1
+  ],
+  "board": [
+    8,
+    5
+  ],
+  "viewport": [
+    8,
+    5
+  ],
+  "state_encoding": "base64 of level.objects bytes; digest UTF8 init:<base64> LF, then <zero-based index>:<action>:<base64> LF. objects in images use 1-based x,y.",
+  "object_names": [
+    "background",
+    "target",
+    "player",
+    "wall",
+    "balla",
+    "ballb",
+    "ballc",
+    "count",
+    "countend",
+    "deadplayer",
+    "playerhasmoved",
+    "overwall"
+  ],
+  "adapter_hash": "sha256:af178e342fdb397a46717f5497e23d83266b65815e181daf1258941d5d6b4170",
+  "observed_hash": "sha256:af178e342fdb397a46717f5497e23d83266b65815e181daf1258941d5d6b4170",
+  "final_state_hash": "sha256:daa718627b111a8b616f2ad63a241697140cd3eb48dead265b47faa3ddd0693e",
+  "won": true,
+  "matched_all_states": true,
+  "steps": [
+    {
+      "n": 0,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAAAQAAAAEAAAARAAAACQAAAIEAAAAFAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQEAAAkAAACBAAAAgQAAAIEAAACBAAAAQQgAAA==",
+      "hash": "sha256:b91606579efd398ff22148b9b9e26430d403bd4c572a6de42c0f13645104090a"
+    },
+    {
+      "n": 1,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAABQAAAAEAAAARAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAACQAAAAkAAACBAAAAgQAAAIEAAAABAQAAQQgAAA==",
+      "hash": "sha256:716f9a03eccb81b53c0157a858dc5eb9a0934f419024155c929c8eda3beba84d"
+    },
+    {
+      "n": 2,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAAQQAAAAEAAAAFAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAACQAAAAkAAACBAAAAgQAAAIEAAAABAQAAIQgAAA==",
+      "hash": "sha256:116caaa6fb7e52d773d47c85aa00290e5ba53711688dfaab3764b67ef280ca58"
+    },
+    {
+      "n": 3,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAAQQAAAAUAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAACQAAAAkAAACBAAAAgQAAAAEBAAAJAAAAIQgAAA==",
+      "hash": "sha256:336b725964d8cb203b7480ac4199087b8bea298872be8eaac9f523fcf643229f"
+    },
+    {
+      "n": 4,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAABQAAABEAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAACQAAAAkAAACBAAAAgQAAAAEBAAAJAAAAQQgAAA==",
+      "hash": "sha256:0c7d832a4d2c9b663951f2669f97e8bc8edffe6c376393ef0d09041bfddd0ab6"
+    },
+    {
+      "n": 5,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAAAQAAABEAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAUAAAABAAAACQAAAAkAAACBAAAAAQEAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:7f58f33937aa37a21e864e7bb7c25c3d47268600e5bf95d2af2dcb1fd0ebbac3"
+    },
+    {
+      "n": 6,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAAAQAAABEAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAgQAAAAEAAAAFAAAACQAAAAkAAAABAQAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:ae171dc69aab171a1991c588014c14490f0264ef3b86bb69f16a6403df540502"
+    },
+    {
+      "n": 7,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAAAQAAABEAAAABAAAACQAAAIEAAAABAAAABQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAAQEAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:21ed0573e7608070e66fe4500a58966cecd88bfde44d7887200c20468ae90125"
+    },
+    {
+      "n": 8,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAAAQAAAAUAAAABAAAACQAAAIEAAAABAAAAQQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAIEAAAABAAAAAQAAAAEAAAAJAAAAAQEAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAIQgAAA==",
+      "hash": "sha256:d6e36f3b9648457303d379cb033f66dd256219d8ed76e787cd40c5ac6b838ca1"
+    },
+    {
+      "n": 9,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAABQAAAAEAAAABAAAACQAAAIEAAAABAAAAQQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAACBAAAAAQAAAAMAAAABAAAACQAAAAEBAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAIQgAAA==",
+      "hash": "sha256:f67c3988d5b792f0dc4724391bf18f5ea98ddca81ec3f62e52f76861c813bf90"
+    },
+    {
+      "n": 10,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAAAQAAAAEAAAABAAAACQAAAIEAAAABAAAAQQAAAAEAAAAJAAAAgQAAAAEAAAABAAAAAQAAAAkAAAABAQAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAUAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAIQgAAA==",
+      "hash": "sha256:42033e8a332f4aeeb882ca6369e2e03fd1194c1bbb96cafa70ddfac2ebb5ce80"
+    },
+    {
+      "n": 11,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAAAQAAAAEAAAABAAAACQAAAIEAAAABAAAAQQAAAAEAAAAJAAAAAQEAAAEAAAABAAAAAQAAAAkAAAAJAAAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAAFAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAIQgAAA==",
+      "hash": "sha256:3cc7581eb28b350c730f599e657d907d2cdbda0bf2dd1067ea190df1acb6062c"
+    },
+    {
+      "n": 12,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAABEIAACBAAAAAQAAAAEAAAABAAAACQAAAAEBAAABAAAAQQAAAAEAAAAJAAAACQAAAAEAAAAFAAAAAQAAAAkAAAAJAAAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAIQgAAA==",
+      "hash": "sha256:87c784557e2509a1bb60da2f4b1ebcb89ed0e69b770951b8e5f76949b0dde221"
+    },
+    {
+      "n": 13,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAACBAAAAAQAAAAEAAAABAAAACQAAAAEBAAABAAAABQAAAAEAAAAJAAAACQAAAAEAAAARAAAAAQAAAAkAAAAJAAAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:4c7c682fc81274c34f57612780ad0de52641523b0e223aa39c68ae9accfec668"
+    },
+    {
+      "n": 14,
+      "again": 0,
+      "won": false,
+      "key": "gQAAAIEAAACBAAAACQAAACEIAAABAQAAAQAAAAEAAAABAAAACQAAAAkAAAAFAAAAAQAAAAEAAAAJAAAACQAAAAEAAAARAAAAAQAAAAkAAAAJAAAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:eefa44bad409cdc88a46eeed4238a2967f1aa2d1b99b9295247c9b18a711429c"
+    },
+    {
+      "n": 15,
+      "again": 0,
+      "won": false,
+      "key": "AQEAAIEAAACBAAAACQAAACEIAAAJAAAAAQAAAAEAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAARAAAAAQAAAAkAAAAJAAAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAUAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:217e91e5190e6896af3c4fea7d1975aec1a077a66e1e2d691ccd1f0e3818bc90"
+    },
+    {
+      "n": 16,
+      "again": 0,
+      "won": false,
+      "key": "CQAAAAEBAACBAAAACQAAACEIAAAJAAAAAQAAAAEAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAARAAAAAQAAAAkAAAAJAAAAAQAAAAMAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAAFAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:60733a00ae02d42e9e308e69ad81c3d261c50add6d0bab425679bb8a18789419"
+    },
+    {
+      "n": 17,
+      "again": 0,
+      "won": true,
+      "key": "CQAAAAkAAAABAQAACQAAACEIAAAJAAAAAQAAAAEAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAARAAAAAQAAAAkAAAAJAAAAAQAAAAcAAAABAAAACQAAAAkAAAABAAAAAQAAAAEAAAAJAAAACQAAAAEAAAABAAAACQAAAAkAAAAJAAAACQAAAAkAAAAJAAAAQQgAAA==",
+      "hash": "sha256:daa718627b111a8b616f2ad63a241697140cd3eb48dead265b47faa3ddd0693e"
+    }
+  ],
+  "images": [
+    {
+      "n": 0,
+      "text": "起点和目标错开一行",
+      "path": "gallery/ps-slidings-21/000.png",
+      "sha256": "sha256:4627249a8ff4f81ac46f0a07485af977b3ce481f8db647f3986b8b31ff12fb81",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:b91606579efd398ff22148b9b9e26430d403bd4c572a6de42c0f13645104090a",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1",
+          "3,1",
+          "4,1",
+          "5,1",
+          "6,1",
+          "7,1",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,5",
+          "5,5",
+          "6,5",
+          "7,5"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "balla": [
+          "2,4"
+        ],
+        "player": [
+          "3,2"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "countend": [
+          "7,4"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "text": "第一次换位，控制左下方的球",
+      "path": "gallery/ps-slidings-21/002.png",
+      "sha256": "sha256:869df3bf004f4513c5f0d27796f2e6c40f9093e12b7c9395cc8523f8a3e7980f",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:116caaa6fb7e52d773d47c85aa00290e5ba53711688dfaab3764b67ef280ca58",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1",
+          "3,1",
+          "4,1",
+          "5,1",
+          "6,1",
+          "7,1",
+          "8,1",
+          "8,2",
+          "8,3"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,5",
+          "5,5",
+          "6,5",
+          "7,4",
+          "7,5"
+        ],
+        "balla": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "ballc": [
+          "2,2"
+        ],
+        "player": [
+          "2,4"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "countend": [
+          "8,4"
+        ],
+        "ballb": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "text": "再换回上方，把另一颗球留作挡板",
+      "path": "gallery/ps-slidings-21/004.png",
+      "sha256": "sha256:21e7aa2342955b5c95b10eeccf76ae3087817e8534f4144235fc1c28d075ce3f",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:0c7d832a4d2c9b663951f2669f97e8bc8edffe6c376393ef0d09041bfddd0ab6",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1",
+          "3,1",
+          "4,1",
+          "5,1",
+          "6,1",
+          "7,1",
+          "8,1",
+          "8,2"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,5",
+          "5,5",
+          "6,5",
+          "7,4",
+          "7,5",
+          "8,4"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "player": [
+          "2,2"
+        ],
+        "balla": [
+          "2,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "countend": [
+          "8,3"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "text": "左滑停在挡板旁边",
+      "path": "gallery/ps-slidings-21/007.png",
+      "sha256": "sha256:d34ee59640f7577cb854435400c833e1a919e14afc4cf7994899a346873f2421",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:21ed0573e7608070e66fe4500a58966cecd88bfde44d7887200c20468ae90125",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1",
+          "3,1",
+          "4,1",
+          "5,1",
+          "6,1"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,5",
+          "5,5",
+          "6,5",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "balla": [
+          "2,3"
+        ],
+        "player": [
+          "3,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "countend": [
+          "7,1"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "text": "换位后挡板向右移了一格",
+      "path": "gallery/ps-slidings-21/008.png",
+      "sha256": "sha256:ed8fd8aaf92c81ddee8fb4ec1d6c4c204e3ec9a3da47e3d003399748154d1f11",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:d6e36f3b9648457303d379cb033f66dd256219d8ed76e787cd40c5ac6b838ca1",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1",
+          "3,1",
+          "4,1",
+          "5,1",
+          "6,1"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,5",
+          "5,5",
+          "6,5",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "balla": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "player": [
+          "2,3"
+        ],
+        "ballc": [
+          "3,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "countend": [
+          "7,1"
+        ],
+        "ballb": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "text": "第二次左滑，更接近目标",
+      "path": "gallery/ps-slidings-21/012.png",
+      "sha256": "sha256:8b714d34d6eb92f5e69ed59a469033fc5f345ad370f5fe5feaff5edb87fde4fb",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:87c784557e2509a1bb60da2f4b1ebcb89ed0e69b770951b8e5f76949b0dde221",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,5",
+          "6,1",
+          "6,5",
+          "7,1",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "balla": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "countend": [
+          "3,1"
+        ],
+        "ballc": [
+          "3,3"
+        ],
+        "player": [
+          "4,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "ballb": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "text": "把另一颗球留在目标左侧",
+      "path": "gallery/ps-slidings-21/013.png",
+      "sha256": "sha256:ac04080833de8d65eef8cb171c959bd3dcbc806cee16449171999e8aa5d3de62",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:4c7c682fc81274c34f57612780ad0de52641523b0e223aa39c68ae9accfec668",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "count": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "2,1"
+        ],
+        "wall": [
+          "1,4",
+          "2,5",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,5",
+          "6,1",
+          "6,5",
+          "7,1",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "countend": [
+          "3,1"
+        ],
+        "player": [
+          "3,3"
+        ],
+        "balla": [
+          "4,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 15,
+      "text": "绕上方滑到最右端",
+      "path": "gallery/ps-slidings-21/015.png",
+      "sha256": "sha256:78ee7ffe7dc86b451ab87aa1c2bbfbd4fc57fbbfda7ef4a1f3f8f576452c114e",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:217e91e5190e6896af3c4fea7d1975aec1a077a66e1e2d691ccd1f0e3818bc90",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "countend": [
+          "1,1"
+        ],
+        "count": [
+          "1,2",
+          "1,3"
+        ],
+        "wall": [
+          "1,4",
+          "2,1",
+          "2,5",
+          "3,1",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,5",
+          "6,1",
+          "6,5",
+          "7,1",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "balla": [
+          "4,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "player": [
+          "7,2"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "text": "下移到目标所在行",
+      "path": "gallery/ps-slidings-21/016.png",
+      "sha256": "sha256:ce3484c169801ee50e476ce55a216fc3caa7df465316a3b825c63dee538af7db",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 12,
+      "state_hash": "sha256:60733a00ae02d42e9e308e69ad81c3d261c50add6d0bab425679bb8a18789419",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "wall": [
+          "1,1",
+          "1,4",
+          "2,1",
+          "2,5",
+          "3,1",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,5",
+          "6,1",
+          "6,5",
+          "7,1",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "countend": [
+          "1,2"
+        ],
+        "count": [
+          "1,3"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "balla": [
+          "4,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "player": [
+          "7,3"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    },
+    {
+      "n": 17,
+      "text": "最后一次左滑，准确停在目标上",
+      "path": "gallery/ps-slidings-21/017.png",
+      "sha256": "sha256:9599e0b0afdb2ac0109286c0b9076cd785c62e07fe17e8e20155f45362a2c3f3",
+      "width": 1200,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 10,
+      "state_hash": "sha256:daa718627b111a8b616f2ad63a241697140cd3eb48dead265b47faa3ddd0693e",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5",
+          "7,1",
+          "7,2",
+          "7,3",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4",
+          "8,5"
+        ],
+        "wall": [
+          "1,1",
+          "1,2",
+          "1,4",
+          "2,1",
+          "2,5",
+          "3,1",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,5",
+          "6,1",
+          "6,5",
+          "7,1",
+          "7,4",
+          "7,5",
+          "8,1",
+          "8,2",
+          "8,3",
+          "8,4"
+        ],
+        "countend": [
+          "1,3"
+        ],
+        "ballb": [
+          "1,5"
+        ],
+        "overwall": [
+          "1,5",
+          "8,5"
+        ],
+        "balla": [
+          "4,3"
+        ],
+        "target": [
+          "5,3"
+        ],
+        "player": [
+          "5,3"
+        ],
+        "ballc": [
+          "8,5"
+        ]
+      }
+    }
+  ]
+}

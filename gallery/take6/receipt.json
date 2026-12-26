@@ -1,0 +1,6170 @@
+{
+  "game_id": "ext_ts_take6",
+  "run_file": "submissions/runs/ext_ts_take6_take6_4p_std_s1337_tas_expected_penalty_v1_seed1337.json",
+  "source": "1c51a9cc1602b263bae71308dad9e380d6ee07a5",
+  "run_sha256": "sha256:4bbc543334f269fdf5e29da7424eabe69ef7a2bc780de5f50a89ff507bd6ed51",
+  "determinism_hash": "sha256:adbe97b2692a3c9382ec303e2b9c8f29a39bd673369241495bc7bf65ecca6db8",
+  "observed_hash": "sha256:adbe97b2692a3c9382ec303e2b9c8f29a39bd673369241495bc7bf65ecca6db8",
+  "provenance": {
+    "repo": "https://github.com/boardgamers/take6",
+    "commit": "1c51a9cc1602b263bae71308dad9e380d6ee07a5",
+    "tree": "d31f59f7142ca13e21e5a5b4ab34dba6cbfd5a53",
+    "licenses": {
+      "LICENSE": "MIT License\n\nCopyright (c) 2018 donkeytech\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "three/LICENSE": "The MIT License\n\nCopyright © 2010-2024 three.js authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+      "events/LICENSE": "MIT\n\nCopyright Joyent, Inc. and other Node contributors.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to permit\npersons to whom the Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright notice and this permission notice shall be included\nin all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN\nNO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,\nDAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR\nOTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE\nUSE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+    },
+    "files": {
+      "LICENSE": {
+        "git_blob": "c73320fed0e19941553eb762bcfee9c7a658c7e7",
+        "sha256": "sha256:9686aec707e1724db0272f5cb04872ea1bc866bc46f7464a62609d3fc6df4e2e"
+      },
+      "README.md": {
+        "git_blob": "ac654ddf53b766db9afd6e65c4eaff62a395761d",
+        "sha256": "sha256:de48579c75c8090eabc40ef2f32568c2328410b1823292ea4b54d11bbf207e71"
+      },
+      "engine/index.ts": {
+        "git_blob": "27440361ea9c0a54a73e9f04e1cf462ca2d98936",
+        "sha256": "sha256:0a8f9f29ab3ba96e37f4b08de1371b545fd62a239c2c54b3a954a36f6172c8cf"
+      },
+      "engine/src/analysis.spec.ts": {
+        "git_blob": "1cb3781c833eaffa771814bfbabb70c488322ed0",
+        "sha256": "sha256:d141f5ae4954f9d08c7e2b1b187a12def45819e3752f05669a17f8fd4b018c50"
+      },
+      "engine/src/available-moves.ts": {
+        "git_blob": "1a351fda504657db1a347eb847c9b5f9a100173c",
+        "sha256": "sha256:304a3b25c29086981fb2ab608b704e71891d05d4ffd9221de9150c2dc51bd2ca"
+      },
+      "engine/src/card.ts": {
+        "git_blob": "075b93ce0c0ab00d4d0ae33c39cffff369c5faac",
+        "sha256": "sha256:67d2d3601e7db9489262724b7fd8c44b7cdc0841efb9307e886ac3dec9a59483"
+      },
+      "engine/src/engine.spec.ts": {
+        "git_blob": "3afc8d5eea8d1f654f25c57830de55443a0a3d47",
+        "sha256": "sha256:7d986f171228439818827e64a7c5d75768f05ae57e8b988689135ec77199b728"
+      },
+      "engine/src/engine.ts": {
+        "git_blob": "3a88e4ccdeedb2ed7bdfd444d75e32ea47b570e2",
+        "sha256": "sha256:d7264d0b308251540889d9173bb869059d937b380c2a19c9676cea7cf5aaf4a1"
+      },
+      "engine/src/gamestate.ts": {
+        "git_blob": "f7e2bdda337326165e37ed71e453e31b0764e7c7",
+        "sha256": "sha256:66f4ad3734d176ba0c4c73c9720b89c05587705bb4a5e960aec622da873f9ee0"
+      },
+      "engine/src/log.ts": {
+        "git_blob": "61c28d8efbb3e0601dabf0140ce1ddd0bc23a11d",
+        "sha256": "sha256:b20e88e3032e660041cba34cb45088eb4ee4018e770331478de011836adebf31"
+      },
+      "engine/src/move.ts": {
+        "git_blob": "10a67d195d7a8cfc97988be17f7738c5a13a85a1",
+        "sha256": "sha256:2c14b4fb37f205cc99109f64a70854d7d20eb0e0bc77fd2f9c0acd5692552fa8"
+      },
+      "engine/src/utils.spec.ts": {
+        "git_blob": "40c32d24fd8bd43a8fc3da6c06d8ab4c5702af74",
+        "sha256": "sha256:4040a5e1528f0d658e97b715e19386f64ca1389d6bb846268538b6c718861724"
+      },
+      "engine/src/utils.ts": {
+        "git_blob": "008d4b6cb189ccd1c8afb42d7e878f755dfc7d8d",
+        "sha256": "sha256:daa8f2a76fb407ed5b6349f9c364194520fee13f0f2ef39a1347e7065f40bc5f"
+      },
+      "pnpm-lock.yaml": {
+        "git_blob": "65a4041fac1b607c9829a08d05acfa0eb078777c",
+        "sha256": "sha256:b4065a6053d709b49d14a3f108f0be7ee66fd7f5eda0e081e581902818dd864e"
+      },
+      "viewer-3d/README.md": {
+        "git_blob": "4a1226223df756a37f9096c739466ade66474979",
+        "sha256": "sha256:6a7f4ff2083f4f1a6e66fc966a886df4d42686f8d0a1df356569a2d45bb8c53d"
+      },
+      "viewer-3d/index.html": {
+        "git_blob": "728e14b192fe51a146068e5d2d6948673a495d4f",
+        "sha256": "sha256:ec38c689510ff2c080cd7cad3207d768c5bf531f7006e8f711d20e7ac951ed8f"
+      },
+      "viewer-3d/package.json": {
+        "git_blob": "82efaae702d35364a718a8dd0e956957eaceeb0a",
+        "sha256": "sha256:b8e3fc2945999c73e0982f50f0f2f1332b41236a79a9a604bdaebd091d8a7e14"
+      },
+      "viewer-3d/src/anim-controls-panel.ts": {
+        "git_blob": "c211c32e82bc91db66cd7c4f1edecff9987744b1",
+        "sha256": "sha256:3674910d0014824c3ee48617d68de07123b0266f9cdb3d44810156f36331160d"
+      },
+      "viewer-3d/src/anim-controls.ts": {
+        "git_blob": "5e183e25a53926155a3dc863df98dd9c073f56fb",
+        "sha256": "sha256:a90df23332235f48bb6abc4548265d79d114f1e75a528f3f71242e55bbc99432"
+      },
+      "viewer-3d/src/anim-log.ts": {
+        "git_blob": "410bc6a021e6f092d16d96bdf55547adafa8c090",
+        "sha256": "sha256:fcf722269ac0f362f51517d9cb96926efe6d368051a60d16d88be06e077b5065"
+      },
+      "viewer-3d/src/anim.ts": {
+        "git_blob": "c43f10f3f54caa229ed8c5959cb5b13e88ad1c67",
+        "sha256": "sha256:71217e9c66a569ede7e413baf5b5abe16a29c2264584963d2a47406ece20a529"
+      },
+      "viewer-3d/src/cards.ts": {
+        "git_blob": "3f8721c9926223fbfc35277ec633afa8cfbadae2",
+        "sha256": "sha256:324be411ca91a2425f537218b8c027378db7232662351e852116ea3fdb6d6251"
+      },
+      "viewer-3d/src/game.ts": {
+        "git_blob": "90c5d78e6164bf2fee509085f7ea5fc2d81504c4",
+        "sha256": "sha256:6e492eccab7b10a970eebc7f8d3440397198dc672ea3cd5c128ac5a14065250a"
+      },
+      "viewer-3d/src/index.ts": {
+        "git_blob": "35c98df6d80f5de2356c406da56ef24040e18256",
+        "sha256": "sha256:c60d0924960c7081ce590b93558369371e4c71d3ee92f752d7b22f79b0896ebb"
+      },
+      "viewer-3d/src/launch.ts": {
+        "git_blob": "0beb06bc2f237a94d502843245f001fb55aa048a",
+        "sha256": "sha256:fd683aa06629fe634d5c4cb921be575c2451ce773aabfc2719d6b19aa393a552"
+      },
+      "viewer-3d/src/log-text.ts": {
+        "git_blob": "9bd2cb18de889593dc07f6d96adc0ef3372adad2",
+        "sha256": "sha256:7529d0c18e5c7c7e290a22db1abb359cfe2ddf59e3eaef7322082b28ea11738a"
+      },
+      "viewer-3d/src/main.ts": {
+        "git_blob": "96583183627f6fd0ad822f083fc01d0f6161ca3d",
+        "sha256": "sha256:014dbda0053358fe154cfd2cc21841e517e8dcd0ffa54151b15dfa88add74705"
+      },
+      "viewer-3d/src/scene.ts": {
+        "git_blob": "d1302b956644e6330482b8eb01325a3c50b0b6fa",
+        "sha256": "sha256:62b0d631921c964619c431f32518e3deef4b0e68cc923aa305fc3b535c425e35"
+      },
+      "viewer-3d/src/self-contained.ts": {
+        "git_blob": "e2850ce9f9776584b26b8093b277ff11929fd630",
+        "sha256": "sha256:0813fd8cbd1b8691d535b5c913b8b10cb1d9217b05ba6d3349938682240419df"
+      },
+      "viewer-3d/src/shims/assert.ts": {
+        "git_blob": "03a8889a8a6fcc926d9c62976a9d9421591fe6bc",
+        "sha256": "sha256:45ba0407e38e8639ac98eab3a0cd252d082862ebde00f0e9428edf81c1a3e2ea"
+      },
+      "viewer-3d/src/textures.ts": {
+        "git_blob": "7b3edfd5d0a337fc9daae5ec15b63e0f7ebee33c",
+        "sha256": "sha256:a931450a674ef41341625e98d4e2408075fdd8915648da54a4f55049bc3206fb"
+      },
+      "viewer-3d/src/theme.ts": {
+        "git_blob": "e042986f949c4766656dfd4e2440573e141dec49",
+        "sha256": "sha256:cf86a086fe63f62c9e3227b37a8d186471e0ac83ae96e558dacb99cd05ee8fdd"
+      },
+      "viewer-3d/src/ui.ts": {
+        "git_blob": "8808b83f772e3656476a6495a168c1e188224f3c",
+        "sha256": "sha256:66fa3749e82f9682e95e7d6202d5524519b7bc8cbc9d3e74fd652baaab836747"
+      }
+    },
+    "generated_by_upstream": {},
+    "matching_vendored_subset": {
+      "engine/index.ts": "sha256:0a8f9f29ab3ba96e37f4b08de1371b545fd62a239c2c54b3a954a36f6172c8cf",
+      "engine/src/available-moves.ts": "sha256:304a3b25c29086981fb2ab608b704e71891d05d4ffd9221de9150c2dc51bd2ca",
+      "engine/src/card.ts": "sha256:67d2d3601e7db9489262724b7fd8c44b7cdc0841efb9307e886ac3dec9a59483",
+      "engine/src/engine.ts": "sha256:d7264d0b308251540889d9173bb869059d937b380c2a19c9676cea7cf5aaf4a1",
+      "engine/src/gamestate.ts": "sha256:66f4ad3734d176ba0c4c73c9720b89c05587705bb4a5e960aec622da873f9ee0",
+      "engine/src/log.ts": "sha256:b20e88e3032e660041cba34cb45088eb4ee4018e770331478de011836adebf31",
+      "engine/src/move.ts": "sha256:2c14b4fb37f205cc99109f64a70854d7d20eb0e0bc77fd2f9c0acd5692552fa8",
+      "engine/src/utils.ts": "sha256:daa8f2a76fb407ed5b6349f9c364194520fee13f0f2ef39a1347e7065f40bc5f"
+    },
+    "dependencies": {
+      "three/three.module.js": "sha256:7d8a8113afd346464aa1854c1f47aaa0aca4c9a07f0a709f8b417f16d0b6b5fd",
+      "three/LICENSE": "sha256:4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "events/events.js": "sha256:b6d7d26a2395a94dd1b9dc0d06e699bb50b4ec664589fd477ce7cc344e20e172",
+      "events/LICENSE": "sha256:631987b7616a325a5b97566c232418481ddf7dbb5ecadefb991e791876cc2599"
+    },
+    "adapter_files": {
+      "UPSTREAM.md": "sha256:68ac4f8a219e317be051dc6a4d583ef03500f9d1c8d1bf7768eafe840fa50745",
+      "adapter.mjs": "sha256:a0eceffba75c30f2c8f4654d888989fa4d2117cb6f6c888c6d42bca6c060b38f",
+      "run_and_verify.mjs": "sha256:f34438078392ea3a405e940a011c2d8335b7a02f272e02ad4f240be3a473284c",
+      "scenarios.mjs": "sha256:536b1c20f0861788d7217f4cc912bdbf90934b0739fc85359aa17bf0bfcfeceb",
+      "shims/lodash_cloneDeep.mjs": "sha256:d6964a104eae19c1f1f5f013f5947e3df50b20c6c9e0beda84471d14bc669618",
+      "shims/lodash_isEqual.mjs": "sha256:21e292465947d76ab8a7debaa8b82dee3326822df4152105496c3c6dd396a7bc",
+      "shims/lodash_sumBy.mjs": "sha256:b5bc0f7b5ac49062bd98260bb84a1e939509ee76586339c37216fe33a6f34622",
+      "shims/seedrandom.mjs": "sha256:f2cce5499e8a67f47a4525355e6d4d03e399e1c32adf5d763231da345c743a8e",
+      "ts_shim.mjs": "sha256:daa13fee631f58e7f25c561909c313174f2cdb07c99933734b188aaed6698a87"
+    }
+  },
+  "level_id": "take6_4p_std_s1337",
+  "agent_id": "tas_expected_penalty_v1",
+  "rng_seed": 1337,
+  "inputs": [
+    "choose:c23",
+    "choose:c101",
+    "choose:c33",
+    "choose:c48",
+    "choose:c57",
+    "choose:c65",
+    "choose:c50",
+    "choose:c51",
+    "choose:c69",
+    "choose:c53",
+    "choose:c59",
+    "choose:c29",
+    "choose:c91",
+    "choose:c13",
+    "choose:c76",
+    "choose:c82",
+    "choose:c65",
+    "choose:c73",
+    "choose:c77",
+    "choose:c37",
+    "choose:c23",
+    "choose:c8",
+    "choose:c27",
+    "choose:c10",
+    "place:r2",
+    "choose:c28",
+    "choose:c45",
+    "choose:c47",
+    "choose:c33",
+    "choose:c84",
+    "choose:c2",
+    "place:r2"
+  ],
+  "frames_or_moves": 32,
+  "input_count": 32,
+  "final_score": 3,
+  "method": "使用原版 3D 观察器的玩家视角。图号计首位玩家 30 次选牌和 2 次选行。对手由基准固定策略驱动，洗牌使用榜单的随机数兼容模块。",
+  "independent_recomputation": {
+    "actions": "sha256:9014c97b3e8ee1f557f3a7667137459e42b1249440733769052bc485748d8c9b",
+    "state": "sha256:0798182934e75dfc4bbedc455878cc02adb0977c4b1e9181144d8586344b33e8",
+    "determinism": "sha256:adbe97b2692a3c9382ec303e2b9c8f29a39bd673369241495bc7bf65ecca6db8"
+  },
+  "pass_log_hashes": [
+    "sha256:19635e936d0ab66920d226cc2ec762775ba19e5e2f0ffd1a05c3b2ebbd657ff5",
+    "sha256:19635e936d0ab66920d226cc2ec762775ba19e5e2f0ffd1a05c3b2ebbd657ff5"
+  ],
+  "identical_png_bytes_both_passes": true,
+  "frames": [
+    {
+      "n": 0,
+      "text": "起手十张。先出 23，它比首行的 3 大，又低于其他三行的尾牌。",
+      "path": "gallery/take6/step-000.png",
+      "sha256": "sha256:6c87f0c3a687d927826bae651662af627b7f21f1d49093115722d4a2523fb61b"
+    },
+    {
+      "n": 4,
+      "text": "前两行各有五张。再接一张就要收走整行，分别值 11 和 6 个牛头。",
+      "path": "gallery/take6/step-004.png",
+      "sha256": "sha256:62c55cd92ec72ff31b44305395f3eb6e230d60f00951721c008b2e5a3e047bec"
+    },
+    {
+      "n": 5,
+      "text": "对手的 42 先换掉第二行，57 接在它后面。另一名对手用 92 收走第一行，罚 11 分。",
+      "path": "gallery/take6/step-005.png",
+      "sha256": "sha256:d37193d7d7508bc28bcca9ef85bb59c4a22c5d5c9e633e3537f1350e9716e988"
+    },
+    {
+      "n": 10,
+      "text": "第一轮结束，自己仍是零罚分。第二轮重新发牌。",
+      "path": "gallery/take6/step-010.png",
+      "sha256": "sha256:7c712bbf80e3bd9467c4dfaa2ce7b262a1ba59e931a67800db66da362968c36f"
+    },
+    {
+      "n": 19,
+      "text": "第二轮只剩最后一张。第二行四张牌已积了 10 个牛头。",
+      "path": "gallery/take6/step-019.png",
+      "sha256": "sha256:1b1d49c632876ad5688cfb97ac34873a114fbf2252cd45def2341e40a1908db2"
+    },
+    {
+      "n": 20,
+      "text": "两轮过后，自己零罚分，最接近的对手已有 8 分。",
+      "path": "gallery/take6/step-020.png",
+      "sha256": "sha256:6add5f4d4f6460597af0d04d73353efa90caf3fe66e24eb35effa9cd076c4e22"
+    },
+    {
+      "n": 24,
+      "text": "10 小于所有行尾，可以自己选行。四行分别值 4、5、1、3 分。",
+      "path": "gallery/take6/step-024.png",
+      "sha256": "sha256:61ff9558b3b2132e40351131782252942b5092bb66aa21e99be0540ee342d365"
+    },
+    {
+      "n": 25,
+      "text": "拿走第三行孤零零的 91，只罚 1 分，10 留在桌上。",
+      "path": "gallery/take6/step-025.png",
+      "sha256": "sha256:480dd5d1299ac4bcfcb17d2f837a261f7a40c646d5979962020ee08c3bc886cf"
+    },
+    {
+      "n": 26,
+      "text": "28 接在 10 后面。这一手结束后，第三行已塞满五张，价值 9 分。",
+      "path": "gallery/take6/step-026.png",
+      "sha256": "sha256:86f1b65ca2b8d0470bedaa35db45043c100d36fea094c4cbccb0766f31555c38"
+    },
+    {
+      "n": 27,
+      "text": "对手被迫收走第三行，罚分从 47 涨到 56。自己的 45 留在第一行。",
+      "path": "gallery/take6/step-027.png",
+      "sha256": "sha256:7c9e8ee9f70cc05062bbfcfcd21bedca9cb693aeec32e7107f566287369201a8"
+    },
+    {
+      "n": 31,
+      "text": "最后四张翻开。2 最小，仍可选行。第三行的 1 和 18 合计只值 2 分。",
+      "path": "gallery/take6/step-031.png",
+      "sha256": "sha256:03bc702b08255c4dcd1a51cc0499291e8be7c8cd6dadd94b0f7bbe85ded97a69"
+    },
+    {
+      "n": 32,
+      "text": "再收第三行。自己总计 3 分，比第二名少 6 分，拿下四人局。",
+      "path": "gallery/take6/step-032.png",
+      "sha256": "sha256:44eb6c9920f9a15e54f350a2442837e65799674c47c6fd6e98b8e689fa0e8554"
+    }
+  ],
+  "decoded": [
+    {
+      "n": 0,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:0abad0fa840f1c77fe734d5d459ab7b8c7b2cf073cd6b1cd2e1721788de454c6"
+    },
+    {
+      "n": 4,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:4a63e442ec17f5a14def8ed832e29e7c07926c078191dd43bb5de847c80ad2a4"
+    },
+    {
+      "n": 5,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:d9dbfafa60790b1b67feff7bd2be662cc4529f90bbe25a1d8b6d52eb8705e5a6"
+    },
+    {
+      "n": 10,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:8566c430909e96f5750d9031d1a31ddf47ca2d280df915e69134c9550f5e975a"
+    },
+    {
+      "n": 19,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:2f9743147112ef23c88358033ceaf17bd82205b60f8d381b3a68943e06dc4d3d"
+    },
+    {
+      "n": 20,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:0761b18f9b0957136858fe93388b149055c53ef36dd1e64b6cef69514993fb46"
+    },
+    {
+      "n": 24,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:6313ff3f228fc3d1655c86232230d0735391ebe87923b671c7976200b7d465ff"
+    },
+    {
+      "n": 25,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:0236125fd9e0022e78476027e9404690f9eed86c8f988d9fc9ee713746c183d7"
+    },
+    {
+      "n": 26,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:7060e91a8d45a98d3391535c60b831004b5cdcc0c366e566ad3f225c74d40286"
+    },
+    {
+      "n": 27,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:d8ad31491d12984867671f689bc7866e31bfb74a6ffc8143f98e1f7f98811501"
+    },
+    {
+      "n": 31,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:b3e23c35eb6e6200c077f850e54dfd50dc3de81f2d82647f20761608733f1cd1"
+    },
+    {
+      "n": 32,
+      "width": 1090,
+      "height": 960,
+      "rgb_sha256": "sha256:27b63e13420825aa3e88e89ab718015094b3565b5ffe25d8f51437e98c05535b"
+    }
+  ],
+  "replay": {
+    "trace": [
+      {
+        "n": 0,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            3
+          ],
+          [
+            75
+          ],
+          [
+            77
+          ],
+          [
+            80
+          ]
+        ],
+        "cost": [
+          1,
+          2,
+          5,
+          3
+        ],
+        "scores": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "hand": [
+          48,
+          51,
+          33,
+          50,
+          69,
+          101,
+          53,
+          57,
+          65,
+          23
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 2,
+        "stateHash": "sha256:a2896beeb7151484aacffc5e980a9fadb03aa2114b991763adbda404db04bf8c",
+        "viewHash": "sha256:d2b26e2404c6411cb687317d8354c9dab46128780d83029c5b342550edfa4b02",
+        "hud": "ROUND 1\nYOU\n6\n0\nAI 2\n6\n0\nAI 1\n6\n0\nAI 3\n6\n0\nChoose a card to play",
+        "displayHash": "sha256:2a1decdaae4142176c2d8d794c53f54801672114042a35679025d03049b606a9"
+      },
+      {
+        "n": 1,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            3,
+            23
+          ],
+          [
+            75
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            80,
+            81,
+            100
+          ]
+        ],
+        "cost": [
+          2,
+          2,
+          6,
+          7
+        ],
+        "scores": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "hand": [
+          48,
+          51,
+          33,
+          50,
+          69,
+          101,
+          53,
+          57,
+          65
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 11,
+        "stateHash": "sha256:06a5628ec70fd8d9471b8b32311fd48642576533b4b2881e44d9bdd5918f1509",
+        "viewHash": "sha256:d7bbdad142afe68bb940b91dc5690d780e2328892f6c0aeaf7d730eba725457b"
+      },
+      {
+        "n": 2,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            10
+          ],
+          [
+            75
+          ],
+          [
+            77,
+            78,
+            83,
+            94
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          3,
+          2,
+          8,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "hand": [
+          48,
+          51,
+          33,
+          50,
+          69,
+          53,
+          57,
+          65
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 20,
+        "stateHash": "sha256:f36e18d9fdb2625a0ad63de1ab26f8bb4e982e08310b2d49ea8de600e53d2c2c",
+        "viewHash": "sha256:6626240119770752495a3c14affa8c4fd9f36d265c3cf2c421d2281235c568c8"
+      },
+      {
+        "n": 3,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            10,
+            17,
+            33
+          ],
+          [
+            75,
+            82,
+            87
+          ],
+          [
+            77,
+            78,
+            83,
+            94
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          9,
+          4,
+          8,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "hand": [
+          48,
+          51,
+          50,
+          69,
+          53,
+          57,
+          65
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 29,
+        "stateHash": "sha256:18937c8b58fb7164322220a09cc7ad6cf456ce776c1b6e411f75d297cdb50775",
+        "viewHash": "sha256:5524a2ca21aac58befa7882b528236c187c2b076f9495d5e86fbcaffa017cb71"
+      },
+      {
+        "n": 4,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            10,
+            17,
+            33,
+            48,
+            63
+          ],
+          [
+            75,
+            82,
+            87,
+            89,
+            91
+          ],
+          [
+            77,
+            78,
+            83,
+            94
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          11,
+          6,
+          8,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "hand": [
+          51,
+          50,
+          69,
+          53,
+          57,
+          65
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 38,
+        "stateHash": "sha256:1b90e5f98a82f0b7642d7be8c9f44fab9623c75595c85c51bb973575906d6d82",
+        "viewHash": "sha256:1b733ae767e4e371eba7eb6d46e5f0fb754e6ca7a1463f3e030ef49e9f2ff3a9",
+        "hud": "ROUND 1\nYOU\n6\n0\nAI 2\n6\n0\nAI 1\n6\n2\nAI 3\n6\n0\nChoose a card to play",
+        "displayHash": "sha256:4b0a134648f2de902e3045d0a3b44f2390f849b1e78b86360c48b7ed1fc23380"
+      },
+      {
+        "n": 5,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            92
+          ],
+          [
+            42,
+            57
+          ],
+          [
+            77,
+            78,
+            83,
+            94,
+            97
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          1,
+          2,
+          9,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          11,
+          6
+        ],
+        "hand": [
+          51,
+          50,
+          69,
+          53,
+          65
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 47,
+        "stateHash": "sha256:5a1ce8c9d9d82ce37812d47d9f4c54cf06e588a4d9339f3c32519359dad46815",
+        "viewHash": "sha256:991fcda0b3884f4201b404f68546cf1b0f5ef6bab62d1e069326502d1803a10d",
+        "hud": "ROUND 1\nYOU\n6\n0\nAI 2\n6\n11\nAI 1\n6\n2\nAI 3\n6\n6\nChoose a card to play",
+        "displayHash": "sha256:d1568ea827de9f5a4edf0bacacb7dafa6d7baac148f16398f515cc3132287047"
+      },
+      {
+        "n": 6,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            30
+          ],
+          [
+            42,
+            57,
+            59,
+            65,
+            66
+          ],
+          [
+            77,
+            78,
+            83,
+            94,
+            97
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          3,
+          10,
+          9,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          11,
+          7
+        ],
+        "hand": [
+          51,
+          50,
+          69,
+          53
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 56,
+        "stateHash": "sha256:35b57dde1ac1e6ebec7ff5a648e80251a15d89c6ef3abc20f90dd812b6ab9e2d",
+        "viewHash": "sha256:607e471351d9e8fd4f91e1263abbdd15148fc3563b7586c5fba9dde21875e48c"
+      },
+      {
+        "n": 7,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            25,
+            31,
+            46,
+            50
+          ],
+          [
+            42,
+            57,
+            59,
+            65,
+            66
+          ],
+          [
+            77,
+            78,
+            83,
+            94,
+            97
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          7,
+          10,
+          9,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          11,
+          10
+        ],
+        "hand": [
+          51,
+          69,
+          53
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 65,
+        "stateHash": "sha256:985013795a1211c9e0e30ef3cac26b3942f0f0ec088ab44d2eacb4ba8e068f64",
+        "viewHash": "sha256:87db60114845c0e7c42c43d947f9ba63ec6e68518edb90bb0886f75dff44fd21"
+      },
+      {
+        "n": 8,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            15,
+            51,
+            62
+          ],
+          [
+            72
+          ],
+          [
+            77,
+            78,
+            83,
+            94,
+            97
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          4,
+          1,
+          9,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          21,
+          17
+        ],
+        "hand": [
+          69,
+          53
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 74,
+        "stateHash": "sha256:5d9678567746b9c95b9d37d2e2add4d1fe3151ecc3e70804b7fc8ae8fa966ed2",
+        "viewHash": "sha256:0aaf175d07ab6368e036e2f83a5ec20b5d34ced7b728053894832c2d4fcf8259"
+      },
+      {
+        "n": 9,
+        "round": 1,
+        "phase": "choose",
+        "rows": [
+          [
+            15,
+            51,
+            62,
+            69
+          ],
+          [
+            6,
+            8,
+            26
+          ],
+          [
+            77,
+            78,
+            83,
+            94,
+            97
+          ],
+          [
+            80,
+            81,
+            100,
+            101
+          ]
+        ],
+        "cost": [
+          5,
+          3,
+          9,
+          8
+        ],
+        "scores": [
+          0,
+          2,
+          22,
+          17
+        ],
+        "hand": [
+          53
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 83,
+        "stateHash": "sha256:4a33a9d70d1bcb5831939aa623dcc6cb526efa6da4b543fe4d4a0143384074db",
+        "viewHash": "sha256:f8a107dfc53580eea163986758e5e297966f896cf284762a29b63aea4e560e17"
+      },
+      {
+        "n": 10,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            21
+          ],
+          [
+            25
+          ],
+          [
+            58
+          ],
+          [
+            19
+          ]
+        ],
+        "cost": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "scores": [
+          0,
+          2,
+          22,
+          20
+        ],
+        "hand": [
+          65,
+          13,
+          73,
+          82,
+          91,
+          29,
+          77,
+          59,
+          76,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 93,
+        "stateHash": "sha256:fb7f51af4e3d4ddef172821847fbcb1655949fc5ef474767a8441064b7f43471",
+        "viewHash": "sha256:af95f25bf1227bc4dcee03cfc2a24f1d8e08673eec81d79765b70ffc0261d231",
+        "hud": "ROUND 2\nYOU\n6\n0\nAI 2\n6\n22\nAI 1\n6\n2\nAI 3\n6\n20\nChoose a card to play",
+        "displayHash": "sha256:125d11a586cd51c24c6e5cb07656ff603052157446b50cd5447a9fa8749df42e"
+      },
+      {
+        "n": 11,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            8
+          ],
+          [
+            25
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19
+          ]
+        ],
+        "cost": [
+          1,
+          2,
+          5,
+          1
+        ],
+        "scores": [
+          0,
+          3,
+          22,
+          20
+        ],
+        "hand": [
+          65,
+          13,
+          73,
+          82,
+          91,
+          29,
+          77,
+          76,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 102,
+        "stateHash": "sha256:d76479c8b65bfa7ef89bf8e72eff802b6ce7ed0ef99b339e8e8b34d3de661e42",
+        "viewHash": "sha256:0b4fd5b3a20ec0fe60f5db77be6ca72deef0ad7ff216696e873c14da5ca414cb"
+      },
+      {
+        "n": 12,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            8
+          ],
+          [
+            25,
+            29,
+            30,
+            90
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20
+          ]
+        ],
+        "cost": [
+          1,
+          9,
+          5,
+          4
+        ],
+        "scores": [
+          0,
+          3,
+          22,
+          20
+        ],
+        "hand": [
+          65,
+          13,
+          73,
+          82,
+          91,
+          77,
+          76,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 111,
+        "stateHash": "sha256:196de950178b90114c2e16ee3ae784e7214b62331aa0243867331171ca95e4ba",
+        "viewHash": "sha256:5a2be12922e8c3e0fbe55a8107b226b22be656e9dc7903cd5e2f5405d73c6c27"
+      },
+      {
+        "n": 13,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            8,
+            10
+          ],
+          [
+            92
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83
+          ]
+        ],
+        "cost": [
+          4,
+          1,
+          5,
+          5
+        ],
+        "scores": [
+          0,
+          3,
+          32,
+          20
+        ],
+        "hand": [
+          65,
+          13,
+          73,
+          82,
+          77,
+          76,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 120,
+        "stateHash": "sha256:c31e6125b13def1f01fcd69ba471754b6ff7747954dc97712b6d6aa4925c402a",
+        "viewHash": "sha256:29fdbc1747d1099cbf72dbf0ad0b4897b7f70eda9f626a94893c85d71904b85e"
+      },
+      {
+        "n": 14,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            8,
+            10,
+            13,
+            75
+          ],
+          [
+            92,
+            93
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83,
+            89
+          ]
+        ],
+        "cost": [
+          7,
+          2,
+          5,
+          6
+        ],
+        "scores": [
+          0,
+          3,
+          32,
+          20
+        ],
+        "hand": [
+          65,
+          73,
+          82,
+          77,
+          76,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 129,
+        "stateHash": "sha256:9478802c1fd511ea0ea16dc5332965e834d794406e9e67f16d170e18c1f54d0d",
+        "viewHash": "sha256:5e3a8435577528e7725d18d112028bfb622dda9604f53978771e1ce42c6734de"
+      },
+      {
+        "n": 15,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            80
+          ],
+          [
+            12,
+            61
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83,
+            89
+          ]
+        ],
+        "cost": [
+          3,
+          2,
+          5,
+          6
+        ],
+        "scores": [
+          0,
+          5,
+          40,
+          20
+        ],
+        "hand": [
+          65,
+          73,
+          82,
+          77,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 138,
+        "stateHash": "sha256:a2ea46a5236fac972c38c119a3e2f29a9e1e0dd782472d8cc34d1d5cd573858a",
+        "viewHash": "sha256:ba5bd595232045f2195b7bef0451118caa71c6f78fb1265c20fec6f1a15a0d34"
+      },
+      {
+        "n": 16,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            80,
+            82
+          ],
+          [
+            14,
+            45,
+            63
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83,
+            89
+          ]
+        ],
+        "cost": [
+          4,
+          4,
+          5,
+          6
+        ],
+        "scores": [
+          0,
+          7,
+          40,
+          20
+        ],
+        "hand": [
+          65,
+          73,
+          77,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 147,
+        "stateHash": "sha256:9c281ced73e7254d82c25d34e62ff11d8fcaef2f21a382b68817e7e1cc38ecec",
+        "viewHash": "sha256:a87eb36f20cd39ae1a7e40b8157894b47e7c3c71fed2af155cdfdba7e162982e"
+      },
+      {
+        "n": 17,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            39
+          ],
+          [
+            70
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83,
+            89
+          ]
+        ],
+        "cost": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "scores": [
+          0,
+          7,
+          47,
+          24
+        ],
+        "hand": [
+          73,
+          77,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 156,
+        "stateHash": "sha256:620e74dc6837c0f18bfcee833b1e6fd07d6b5c38a21a21d0440ce583e541bc8b",
+        "viewHash": "sha256:19d5c76ca0ade23674b0c67bbc9233cb33019963d823232f2dbd7df4e3f95f29"
+      },
+      {
+        "n": 18,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            17,
+            38
+          ],
+          [
+            70,
+            71,
+            73
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83,
+            89
+          ]
+        ],
+        "cost": [
+          2,
+          5,
+          5,
+          6
+        ],
+        "scores": [
+          0,
+          8,
+          47,
+          24
+        ],
+        "hand": [
+          77,
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 165,
+        "stateHash": "sha256:53f9c712051c8751b5c0b590550d56f883081b3b23922e32ed3c17e592943a45",
+        "viewHash": "sha256:f8f9e6fd40e6b0066a58cd2437bfe65d612fc13de0cef579c9eb1a55e4ada9b2"
+      },
+      {
+        "n": 19,
+        "round": 2,
+        "phase": "choose",
+        "rows": [
+          [
+            5,
+            18,
+            33
+          ],
+          [
+            70,
+            71,
+            73,
+            77
+          ],
+          [
+            58,
+            59,
+            62,
+            95
+          ],
+          [
+            19,
+            20,
+            83,
+            89
+          ]
+        ],
+        "cost": [
+          8,
+          10,
+          5,
+          6
+        ],
+        "scores": [
+          0,
+          8,
+          47,
+          26
+        ],
+        "hand": [
+          37
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 174,
+        "stateHash": "sha256:d5d82fe9d8c1a74944d705e1af36b502c8a55b7ab3cf0e805484a0e4650046d9",
+        "viewHash": "sha256:5b70ca322575a26406c5f5f20ce8e05230565c332c129285aa41e9ad514e4100",
+        "hud": "ROUND 2\nYOU\n6\n0\nAI 2\n6\n47\nAI 1\n6\n8\nAI 3\n6\n26\nChoose a card to play",
+        "displayHash": "sha256:c92beb23a117bd6914c5f8fe196c4683485a637e0a59cc2b57e6154f676844a1"
+      },
+      {
+        "n": 20,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            43
+          ],
+          [
+            40
+          ],
+          [
+            21
+          ],
+          [
+            95
+          ]
+        ],
+        "cost": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "scores": [
+          0,
+          8,
+          47,
+          31
+        ],
+        "hand": [
+          47,
+          84,
+          28,
+          2,
+          45,
+          10,
+          8,
+          33,
+          23,
+          27
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 184,
+        "stateHash": "sha256:bfcff5ce9eeb898882105ea7bde3b87cbc515eb2819713cc9b49e488ddb460c6",
+        "viewHash": "sha256:10711c420d37cef583f0c539beffb29c9b2c9693e22b67c554df8f0d048a766f",
+        "hud": "ROUND 3\nYOU\n6\n0\nAI 2\n6\n47\nAI 1\n6\n8\nAI 3\n6\n31\nChoose a card to play",
+        "displayHash": "sha256:dcb126f2cdfc7fe2e2486b337d9d7d791ff93516db4274d6b45126682d2fbba3"
+      },
+      {
+        "n": 21,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            7
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "scores": [
+          0,
+          9,
+          47,
+          31
+        ],
+        "hand": [
+          47,
+          84,
+          28,
+          2,
+          45,
+          10,
+          8,
+          33,
+          27
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 193,
+        "stateHash": "sha256:6c37db9c54a14b93760e767077d10ddab2c002234e21b876cf0f552f7ae6ee70",
+        "viewHash": "sha256:3b24d2401f0bb2d045d62b23e66ce488584513286dd0ad96a62566f82ef6539b"
+      },
+      {
+        "n": 22,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            7,
+            8,
+            12
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            21,
+            23,
+            26
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          3,
+          5,
+          3,
+          3
+        ],
+        "scores": [
+          0,
+          9,
+          47,
+          31
+        ],
+        "hand": [
+          47,
+          84,
+          28,
+          2,
+          45,
+          10,
+          33,
+          27
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 202,
+        "stateHash": "sha256:0d07eb74c69cdf8f6d45426ace9802073db24a97ed0c4be3a22d386c56f61f61",
+        "viewHash": "sha256:30aad7b9ecbb2b8ec89938003ce2d0f42a335d6f8e4f7fe0e81b58d958ed8ef4"
+      },
+      {
+        "n": 23,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            7,
+            8,
+            12,
+            13
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            91
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          4,
+          5,
+          1,
+          3
+        ],
+        "scores": [
+          0,
+          9,
+          47,
+          36
+        ],
+        "hand": [
+          47,
+          84,
+          28,
+          2,
+          45,
+          10,
+          33
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 211,
+        "stateHash": "sha256:dcf23f0945c0600efc7486e333f7bfae956eba26d92101b3152ff11e0520e25e",
+        "viewHash": "sha256:c1cc570e561e3673fcfffbcd9184753491fee699ee4a924d0f6f21919b410135"
+      },
+      {
+        "n": 24,
+        "round": 3,
+        "phase": "place",
+        "rows": [
+          [
+            7,
+            8,
+            12,
+            13
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            91
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          4,
+          5,
+          1,
+          3
+        ],
+        "scores": [
+          0,
+          9,
+          47,
+          36
+        ],
+        "hand": [
+          47,
+          84,
+          28,
+          2,
+          45,
+          33
+        ],
+        "picks": [
+          10,
+          92,
+          48,
+          76
+        ],
+        "log": 216,
+        "stateHash": "sha256:5f1a7afdbf1f648dd17eeac3530573ac65bdeabaa21f047dff70688127b63df3",
+        "viewHash": "sha256:a4e1ec2fc80ca1048f5e4210682871505e354ec45c4057a341f08109f0a066a3",
+        "hud": "ROUND 3\nYOU\n6\n0\nAI 2\n6\n47\nAI 1\n6\n9\nAI 3\n6\n36\nToo low! Pick a row to take 😬",
+        "displayHash": "sha256:708faec6efee31086fb7f904a05d6a885a3bbeed752109f980ce612a54fe9e27"
+      },
+      {
+        "n": 25,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            76,
+            92
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            10
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          2,
+          5,
+          3,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          47,
+          41
+        ],
+        "hand": [
+          47,
+          84,
+          28,
+          2,
+          45,
+          33
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 220,
+        "stateHash": "sha256:e0575563dc0a617246d0c14b210ab436c35d7c3ecba9d55415a09195abfb8294",
+        "viewHash": "sha256:90ad8a2815d3b579c32f9974fa86eb3570acd217b1a71e8a0c39722509fc66f0",
+        "hud": "ROUND 3\nYOU\n6\n1\nAI 2\n6\n47\nAI 1\n6\n9\nAI 3\n6\n41\nChoose a card to play",
+        "displayHash": "sha256:b8f336941af18b0fe288885b71f8559254461a87db8b0979a144a32148537605"
+      },
+      {
+        "n": 26,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            76,
+            92
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            10,
+            28,
+            50,
+            53,
+            57
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          2,
+          5,
+          9,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          47,
+          41
+        ],
+        "hand": [
+          47,
+          84,
+          2,
+          45,
+          33
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 229,
+        "stateHash": "sha256:d5a5bb156ad7f6c5aee77ddf6717ffa29bf66dda9ad76cef50917d0c63615396",
+        "viewHash": "sha256:72976af3371a19e41e1a86b2788a2b1f444294602c0abae730b9ce9c7d6a7e6d",
+        "hud": "ROUND 3\nYOU\n6\n1\nAI 2\n6\n47\nAI 1\n6\n9\nAI 3\n6\n41\nChoose a card to play",
+        "displayHash": "sha256:a59188777c7570210c2ac1dd5d0a3fcf074271791249f5d3c420116eb496e272"
+      },
+      {
+        "n": 27,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            42,
+            45
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            60,
+            62
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          3,
+          5,
+          4,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          56,
+          43
+        ],
+        "hand": [
+          47,
+          84,
+          2,
+          33
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 238,
+        "stateHash": "sha256:ca5927ecd6c3997313c5b631affbaf4ad0e3f1b3e3105210be45dcc7e600fd97",
+        "viewHash": "sha256:dfa9d539e579f51aa887e803b727333a743c1598da0fe627cde48d7711b74512",
+        "hud": "ROUND 3\nYOU\n6\n1\nAI 2\n6\n56\nAI 1\n6\n9\nAI 3\n6\n43\nChoose a card to play",
+        "displayHash": "sha256:1af51cb731df316ddf8856895ab891091558fac85bfede3c0966dcd04f0355e3"
+      },
+      {
+        "n": 28,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            36,
+            47
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            60,
+            62,
+            64,
+            66
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          2,
+          5,
+          10,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          56,
+          46
+        ],
+        "hand": [
+          84,
+          2,
+          33
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 247,
+        "stateHash": "sha256:a960180be43ee7f45d33bfbf0afd1843a242f6a531ea5ce6dc51e04de9091bc8",
+        "viewHash": "sha256:63db320eb45eaaad1f95113a908310305c8fbf704185d33c47aa345ede73a7fe"
+      },
+      {
+        "n": 29,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            24,
+            33
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            79
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          6,
+          5,
+          1,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          67,
+          48
+        ],
+        "hand": [
+          84,
+          2
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 256,
+        "stateHash": "sha256:813702bd277fd02c82aa494b06c89a6897050f009316a1d1a91794113c58f947",
+        "viewHash": "sha256:bf46e54ea77e1652ec3d1bf535062ecb58a6774a7d7c76e232b679c8f0d3895f"
+      },
+      {
+        "n": 30,
+        "round": 3,
+        "phase": "choose",
+        "rows": [
+          [
+            24,
+            33,
+            84,
+            86
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          8,
+          5,
+          2,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          68,
+          48
+        ],
+        "hand": [
+          2
+        ],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 265,
+        "stateHash": "sha256:bbec4c4fd16cf933029d538c0790f7386707e218e81a6336686750e6ec688b2c",
+        "viewHash": "sha256:4e4a81eee6791332f12d0daac25ed181ae82cc1706d14931222ada6fa11a4ade"
+      },
+      {
+        "n": 31,
+        "round": 3,
+        "phase": "place",
+        "rows": [
+          [
+            24,
+            33,
+            84,
+            86
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          8,
+          5,
+          2,
+          3
+        ],
+        "scores": [
+          1,
+          9,
+          68,
+          48
+        ],
+        "hand": [],
+        "picks": [
+          2,
+          78,
+          6,
+          4
+        ],
+        "log": 270,
+        "stateHash": "sha256:1f8621b480bf2bc705becda21f6a2bfed384277e1b676e594376637d628d0820",
+        "viewHash": "sha256:fa883da571ac7b4479b66b4f042132a39c85c30b9aee0921256890d50b961d2d",
+        "hud": "ROUND 3\nYOU\n6\n1\nAI 2\n6\n68\nAI 1\n6\n9\nAI 3\n6\n48\nToo low! Pick a row to take 😬",
+        "displayHash": "sha256:59c1c90c10b5b1f296db161673cd88483309c4c8f9dff1d96da66f0f66b541b4"
+      },
+      {
+        "n": 32,
+        "round": 3,
+        "phase": "place",
+        "rows": [
+          [
+            24,
+            33,
+            84,
+            86
+          ],
+          [
+            40,
+            41,
+            93
+          ],
+          [
+            2,
+            4,
+            6,
+            78
+          ],
+          [
+            95,
+            98
+          ]
+        ],
+        "cost": [
+          8,
+          5,
+          4,
+          3
+        ],
+        "scores": [
+          3,
+          9,
+          68,
+          48
+        ],
+        "hand": [],
+        "picks": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "log": 274,
+        "stateHash": "sha256:48ed44edd368edfcd162cf3c26247943c225c957ae82c969e2b433d4672f61df",
+        "viewHash": "sha256:18ff713b247c7eb26bc3bd798d1f6f72ce4800e4a1b02d2874766cab9a060dae",
+        "hud": "ROUND 3\nYOU\n6\n3\nAI 2\n6\n68\nAI 1\n6\n9\nAI 3\n6\n48\nResolving cards…\n🎉 You win!\nFewest points wins — final scores\n1\nYou (you)\n3 pts\n2\nAI 1\n9 pts\n3\nAI 3\n48 pts\n4\nAI 2\n68 pts",
+        "displayHash": "sha256:31376536e626e7b3f4e627b5e7e41b323cbe30f6b2b96da52a7b680c832cd998"
+      }
+    ],
+    "final": "r3|p3,9,68,48|rows:24.33.84.86/40.41.93/2.4.6.78/95.98|scores:3,9,68,48|rounds:3|ended:true",
+    "actionsSha": "sha256:9014c97b3e8ee1f557f3a7667137459e42b1249440733769052bc485748d8c9b",
+    "stateSha": "sha256:0798182934e75dfc4bbedc455878cc02adb0977c4b1e9181144d8586344b33e8",
+    "observed_hash": "sha256:adbe97b2692a3c9382ec303e2b9c8f29a39bd673369241495bc7bf65ecca6db8",
+    "scores": [
+      3,
+      9,
+      68,
+      48
+    ],
+    "log": [
+      {
+        "type": "event",
+        "event": {
+          "name": "start"
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "round",
+          "cards": {
+            "players": [
+              [
+                {
+                  "number": 48,
+                  "points": 1
+                },
+                {
+                  "number": 51,
+                  "points": 1
+                },
+                {
+                  "number": 33,
+                  "points": 5
+                },
+                {
+                  "number": 50,
+                  "points": 3
+                },
+                {
+                  "number": 69,
+                  "points": 1
+                },
+                {
+                  "number": 101,
+                  "points": 1
+                },
+                {
+                  "number": 53,
+                  "points": 1
+                },
+                {
+                  "number": 57,
+                  "points": 1
+                },
+                {
+                  "number": 65,
+                  "points": 2
+                },
+                {
+                  "number": 23,
+                  "points": 1
+                }
+              ],
+              [
+                {
+                  "number": 87,
+                  "points": 1
+                },
+                {
+                  "number": 62,
+                  "points": 1
+                },
+                {
+                  "number": 59,
+                  "points": 1
+                },
+                {
+                  "number": 81,
+                  "points": 1
+                },
+                {
+                  "number": 26,
+                  "points": 1
+                },
+                {
+                  "number": 67,
+                  "points": 1
+                },
+                {
+                  "number": 89,
+                  "points": 1
+                },
+                {
+                  "number": 31,
+                  "points": 1
+                },
+                {
+                  "number": 97,
+                  "points": 1
+                },
+                {
+                  "number": 10,
+                  "points": 3
+                }
+              ],
+              [
+                {
+                  "number": 78,
+                  "points": 1
+                },
+                {
+                  "number": 91,
+                  "points": 1
+                },
+                {
+                  "number": 17,
+                  "points": 1
+                },
+                {
+                  "number": 83,
+                  "points": 1
+                },
+                {
+                  "number": 6,
+                  "points": 1
+                },
+                {
+                  "number": 49,
+                  "points": 1
+                },
+                {
+                  "number": 92,
+                  "points": 1
+                },
+                {
+                  "number": 72,
+                  "points": 1
+                },
+                {
+                  "number": 66,
+                  "points": 5
+                },
+                {
+                  "number": 46,
+                  "points": 1
+                }
+              ],
+              [
+                {
+                  "number": 42,
+                  "points": 1
+                },
+                {
+                  "number": 25,
+                  "points": 2
+                },
+                {
+                  "number": 94,
+                  "points": 1
+                },
+                {
+                  "number": 63,
+                  "points": 1
+                },
+                {
+                  "number": 30,
+                  "points": 3
+                },
+                {
+                  "number": 15,
+                  "points": 2
+                },
+                {
+                  "number": 82,
+                  "points": 1
+                },
+                {
+                  "number": 100,
+                  "points": 3
+                },
+                {
+                  "number": 2,
+                  "points": 1
+                },
+                {
+                  "number": 8,
+                  "points": 1
+                }
+              ]
+            ],
+            "board": [
+              {
+                "number": 3,
+                "points": 1
+              },
+              {
+                "number": 75,
+                "points": 2
+              },
+              {
+                "number": 77,
+                "points": 5
+              },
+              {
+                "number": 80,
+                "points": 3
+              }
+            ]
+          },
+          "round": 1
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 23,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 81,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 78,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 100,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 23,
+              "points": 1
+            },
+            {
+              "number": 81,
+              "points": 1
+            },
+            {
+              "number": 78,
+              "points": 1
+            },
+            {
+              "number": 100,
+              "points": 3
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 101,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 10,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 83,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 94,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 101,
+              "points": 1
+            },
+            {
+              "number": 10,
+              "points": 3
+            },
+            {
+              "number": 83,
+              "points": 1
+            },
+            {
+              "number": 94,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 33,
+            "points": 5
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 87,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 17,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 82,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 33,
+              "points": 5
+            },
+            {
+              "number": 87,
+              "points": 1
+            },
+            {
+              "number": 17,
+              "points": 1
+            },
+            {
+              "number": 82,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 48,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 89,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 91,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 63,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 48,
+              "points": 1
+            },
+            {
+              "number": 89,
+              "points": 1
+            },
+            {
+              "number": 91,
+              "points": 1
+            },
+            {
+              "number": 63,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 57,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 97,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 92,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 42,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 57,
+              "points": 1
+            },
+            {
+              "number": 97,
+              "points": 1
+            },
+            {
+              "number": 92,
+              "points": 1
+            },
+            {
+              "number": 42,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 65,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 59,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 66,
+            "points": 5
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 30,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 65,
+              "points": 2
+            },
+            {
+              "number": 59,
+              "points": 1
+            },
+            {
+              "number": 66,
+              "points": 5
+            },
+            {
+              "number": 30,
+              "points": 3
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 50,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 31,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 46,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 25,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 50,
+              "points": 3
+            },
+            {
+              "number": 31,
+              "points": 1
+            },
+            {
+              "number": 46,
+              "points": 1
+            },
+            {
+              "number": 25,
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 51,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 62,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 72,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 15,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 51,
+              "points": 1
+            },
+            {
+              "number": 62,
+              "points": 1
+            },
+            {
+              "number": 72,
+              "points": 1
+            },
+            {
+              "number": 15,
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 69,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 26,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 6,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 8,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 69,
+              "points": 1
+            },
+            {
+              "number": 26,
+              "points": 1
+            },
+            {
+              "number": 6,
+              "points": 1
+            },
+            {
+              "number": 8,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 53,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 67,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 49,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 2,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 53,
+              "points": 1
+            },
+            {
+              "number": 67,
+              "points": 1
+            },
+            {
+              "number": 49,
+              "points": 1
+            },
+            {
+              "number": 2,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "round",
+          "cards": {
+            "players": [
+              [
+                {
+                  "number": 65,
+                  "points": 2
+                },
+                {
+                  "number": 13,
+                  "points": 1
+                },
+                {
+                  "number": 73,
+                  "points": 1
+                },
+                {
+                  "number": 82,
+                  "points": 1
+                },
+                {
+                  "number": 91,
+                  "points": 1
+                },
+                {
+                  "number": 29,
+                  "points": 1
+                },
+                {
+                  "number": 77,
+                  "points": 5
+                },
+                {
+                  "number": 59,
+                  "points": 1
+                },
+                {
+                  "number": 76,
+                  "points": 1
+                },
+                {
+                  "number": 37,
+                  "points": 1
+                }
+              ],
+              [
+                {
+                  "number": 12,
+                  "points": 1
+                },
+                {
+                  "number": 14,
+                  "points": 1
+                },
+                {
+                  "number": 8,
+                  "points": 1
+                },
+                {
+                  "number": 18,
+                  "points": 1
+                },
+                {
+                  "number": 20,
+                  "points": 3
+                },
+                {
+                  "number": 69,
+                  "points": 1
+                },
+                {
+                  "number": 17,
+                  "points": 1
+                },
+                {
+                  "number": 93,
+                  "points": 1
+                },
+                {
+                  "number": 31,
+                  "points": 1
+                },
+                {
+                  "number": 10,
+                  "points": 3
+                }
+              ],
+              [
+                {
+                  "number": 35,
+                  "points": 2
+                },
+                {
+                  "number": 63,
+                  "points": 1
+                },
+                {
+                  "number": 33,
+                  "points": 5
+                },
+                {
+                  "number": 80,
+                  "points": 3
+                },
+                {
+                  "number": 62,
+                  "points": 1
+                },
+                {
+                  "number": 30,
+                  "points": 3
+                },
+                {
+                  "number": 70,
+                  "points": 3
+                },
+                {
+                  "number": 89,
+                  "points": 1
+                },
+                {
+                  "number": 92,
+                  "points": 1
+                },
+                {
+                  "number": 71,
+                  "points": 1
+                }
+              ],
+              [
+                {
+                  "number": 3,
+                  "points": 1
+                },
+                {
+                  "number": 38,
+                  "points": 1
+                },
+                {
+                  "number": 5,
+                  "points": 2
+                },
+                {
+                  "number": 45,
+                  "points": 2
+                },
+                {
+                  "number": 83,
+                  "points": 1
+                },
+                {
+                  "number": 75,
+                  "points": 2
+                },
+                {
+                  "number": 61,
+                  "points": 1
+                },
+                {
+                  "number": 95,
+                  "points": 2
+                },
+                {
+                  "number": 90,
+                  "points": 3
+                },
+                {
+                  "number": 39,
+                  "points": 1
+                }
+              ]
+            ],
+            "board": [
+              {
+                "number": 21,
+                "points": 1
+              },
+              {
+                "number": 25,
+                "points": 2
+              },
+              {
+                "number": 58,
+                "points": 1
+              },
+              {
+                "number": 19,
+                "points": 1
+              }
+            ]
+          },
+          "round": 2
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 59,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 8,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 62,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 95,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 59,
+              "points": 1
+            },
+            {
+              "number": 8,
+              "points": 1
+            },
+            {
+              "number": 62,
+              "points": 1
+            },
+            {
+              "number": 95,
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 29,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 20,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 30,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 90,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 29,
+              "points": 1
+            },
+            {
+              "number": 20,
+              "points": 3
+            },
+            {
+              "number": 30,
+              "points": 3
+            },
+            {
+              "number": 90,
+              "points": 3
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 91,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 10,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 92,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 83,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 91,
+              "points": 1
+            },
+            {
+              "number": 10,
+              "points": 3
+            },
+            {
+              "number": 92,
+              "points": 1
+            },
+            {
+              "number": 83,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 13,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 93,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 89,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 75,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 13,
+              "points": 1
+            },
+            {
+              "number": 93,
+              "points": 1
+            },
+            {
+              "number": 89,
+              "points": 1
+            },
+            {
+              "number": 75,
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 76,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 12,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 80,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 61,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 76,
+              "points": 1
+            },
+            {
+              "number": 12,
+              "points": 1
+            },
+            {
+              "number": 80,
+              "points": 3
+            },
+            {
+              "number": 61,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 82,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 14,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 63,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 45,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 82,
+              "points": 1
+            },
+            {
+              "number": 14,
+              "points": 1
+            },
+            {
+              "number": 63,
+              "points": 1
+            },
+            {
+              "number": 45,
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 65,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 69,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 70,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 39,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 65,
+              "points": 2
+            },
+            {
+              "number": 69,
+              "points": 1
+            },
+            {
+              "number": 70,
+              "points": 3
+            },
+            {
+              "number": 39,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 73,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 17,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 71,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 38,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 73,
+              "points": 1
+            },
+            {
+              "number": 17,
+              "points": 1
+            },
+            {
+              "number": 71,
+              "points": 1
+            },
+            {
+              "number": 38,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 77,
+            "points": 5
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 18,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 33,
+            "points": 5
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 5,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 77,
+              "points": 5
+            },
+            {
+              "number": 18,
+              "points": 1
+            },
+            {
+              "number": 33,
+              "points": 5
+            },
+            {
+              "number": 5,
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 37,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 31,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 35,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 3,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 37,
+              "points": 1
+            },
+            {
+              "number": 31,
+              "points": 1
+            },
+            {
+              "number": 35,
+              "points": 2
+            },
+            {
+              "number": 3,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "round",
+          "cards": {
+            "players": [
+              [
+                {
+                  "number": 47,
+                  "points": 1
+                },
+                {
+                  "number": 84,
+                  "points": 1
+                },
+                {
+                  "number": 28,
+                  "points": 1
+                },
+                {
+                  "number": 2,
+                  "points": 1
+                },
+                {
+                  "number": 45,
+                  "points": 2
+                },
+                {
+                  "number": 10,
+                  "points": 3
+                },
+                {
+                  "number": 8,
+                  "points": 1
+                },
+                {
+                  "number": 33,
+                  "points": 5
+                },
+                {
+                  "number": 23,
+                  "points": 1
+                },
+                {
+                  "number": 27,
+                  "points": 1
+                }
+              ],
+              [
+                {
+                  "number": 7,
+                  "points": 1
+                },
+                {
+                  "number": 86,
+                  "points": 1
+                },
+                {
+                  "number": 78,
+                  "points": 1
+                },
+                {
+                  "number": 92,
+                  "points": 1
+                },
+                {
+                  "number": 69,
+                  "points": 1
+                },
+                {
+                  "number": 26,
+                  "points": 1
+                },
+                {
+                  "number": 62,
+                  "points": 1
+                },
+                {
+                  "number": 53,
+                  "points": 1
+                },
+                {
+                  "number": 34,
+                  "points": 1
+                },
+                {
+                  "number": 64,
+                  "points": 1
+                }
+              ],
+              [
+                {
+                  "number": 12,
+                  "points": 1
+                },
+                {
+                  "number": 1,
+                  "points": 1
+                },
+                {
+                  "number": 79,
+                  "points": 1
+                },
+                {
+                  "number": 48,
+                  "points": 1
+                },
+                {
+                  "number": 66,
+                  "points": 5
+                },
+                {
+                  "number": 50,
+                  "points": 3
+                },
+                {
+                  "number": 41,
+                  "points": 1
+                },
+                {
+                  "number": 13,
+                  "points": 1
+                },
+                {
+                  "number": 6,
+                  "points": 1
+                },
+                {
+                  "number": 60,
+                  "points": 3
+                }
+              ],
+              [
+                {
+                  "number": 4,
+                  "points": 1
+                },
+                {
+                  "number": 57,
+                  "points": 1
+                },
+                {
+                  "number": 98,
+                  "points": 1
+                },
+                {
+                  "number": 91,
+                  "points": 1
+                },
+                {
+                  "number": 36,
+                  "points": 1
+                },
+                {
+                  "number": 18,
+                  "points": 1
+                },
+                {
+                  "number": 76,
+                  "points": 1
+                },
+                {
+                  "number": 93,
+                  "points": 1
+                },
+                {
+                  "number": 24,
+                  "points": 1
+                },
+                {
+                  "number": 42,
+                  "points": 1
+                }
+              ]
+            ],
+            "board": [
+              {
+                "number": 43,
+                "points": 1
+              },
+              {
+                "number": 40,
+                "points": 3
+              },
+              {
+                "number": 21,
+                "points": 1
+              },
+              {
+                "number": 95,
+                "points": 2
+              }
+            ]
+          },
+          "round": 3
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 23,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 7,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 41,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 98,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 23,
+              "points": 1
+            },
+            {
+              "number": 7,
+              "points": 1
+            },
+            {
+              "number": 41,
+              "points": 1
+            },
+            {
+              "number": 98,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 3,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 8,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 26,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 12,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 93,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 8,
+              "points": 1
+            },
+            {
+              "number": 26,
+              "points": 1
+            },
+            {
+              "number": 12,
+              "points": 1
+            },
+            {
+              "number": 93,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 1,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 27,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 34,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 13,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 91,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 27,
+              "points": 1
+            },
+            {
+              "number": 34,
+              "points": 1
+            },
+            {
+              "number": 13,
+              "points": 1
+            },
+            {
+              "number": 91,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 10,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 92,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 48,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 76,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 10,
+              "points": 3
+            },
+            {
+              "number": 92,
+              "points": 1
+            },
+            {
+              "number": 48,
+              "points": 1
+            },
+            {
+              "number": 76,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 28,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 53,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 50,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 57,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 28,
+              "points": 1
+            },
+            {
+              "number": 53,
+              "points": 1
+            },
+            {
+              "number": 50,
+              "points": 3
+            },
+            {
+              "number": 57,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 45,
+            "points": 2
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 62,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 60,
+            "points": 3
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 42,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 45,
+              "points": 2
+            },
+            {
+              "number": 62,
+              "points": 1
+            },
+            {
+              "number": 60,
+              "points": 3
+            },
+            {
+              "number": 42,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 47,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 64,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 66,
+            "points": 5
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 36,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 47,
+              "points": 1
+            },
+            {
+              "number": 64,
+              "points": 1
+            },
+            {
+              "number": 66,
+              "points": 5
+            },
+            {
+              "number": 36,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 33,
+            "points": 5
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 69,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 79,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 24,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 33,
+              "points": 5
+            },
+            {
+              "number": 69,
+              "points": 1
+            },
+            {
+              "number": 79,
+              "points": 1
+            },
+            {
+              "number": 24,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 84,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 86,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 1,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 18,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 84,
+              "points": 1
+            },
+            {
+              "number": 86,
+              "points": 1
+            },
+            {
+              "number": 1,
+              "points": 1
+            },
+            {
+              "number": 18,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 0,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 2,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 78,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 6,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "chooseCard",
+          "data": {
+            "number": 4,
+            "points": 1
+          }
+        }
+      },
+      {
+        "type": "event",
+        "event": {
+          "name": "reveal",
+          "cards": [
+            {
+              "number": 2,
+              "points": 1
+            },
+            {
+              "number": 78,
+              "points": 1
+            },
+            {
+              "number": 6,
+              "points": 1
+            },
+            {
+              "number": 4,
+              "points": 1
+            }
+          ]
+        }
+      },
+      {
+        "type": "move",
+        "player": 0,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": true
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 3,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 2,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      },
+      {
+        "type": "move",
+        "player": 1,
+        "move": {
+          "name": "placeCard",
+          "data": {
+            "row": 2,
+            "replace": false
+          }
+        }
+      }
+    ],
+    "run_file": "submissions/runs/ext_ts_take6_take6_4p_std_s1337_tas_expected_penalty_v1_seed1337.json",
+    "capture": {
+      "requests": {
+        "/": "sha256:ec38c689510ff2c080cd7cad3207d768c5bf531f7006e8f711d20e7ac951ed8f",
+        "/src/main.ts": "sha256:f8782aad7bb169847d34006a8186e437e8e5aaf7f93f1fa371d2d81f9b9196ad"
+      },
+      "denied": [],
+      "errors": [],
+      "browser": "161.0.8219.4"
+    }
+  }
+}

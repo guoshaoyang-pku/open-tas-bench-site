@@ -1,0 +1,347 @@
+{
+  "game_id": "ext_js_gakaga_perfect",
+  "agent_id": "intercept_dodge_fire",
+  "level_id": "save_earth_perfect_5000_nohit_noescape",
+  "rng_seed": 99,
+  "tick_rate_hz": 60,
+  "final_score": 5000,
+  "metric_label": "score",
+  "frames_or_moves": 1368,
+  "determinism_hash": "sha256:e08d9e423562fdfbcbe6c4db35fdccf7672e80c99ef26f938b3ba18bf8b00668",
+  "run_file": "submissions/runs/ext_js_gakaga_perfect_intercept_dodge_fire_seed99.json",
+  "run_sha256": "sha256:1d38aced4018e1462b7f124f4b43461780821ff7fde86a5bad906de8073d8aac",
+  "source": "3758225c7d6f31203f3baee3e5ed0c0cf3ca892d",
+  "version": "3758225c7d6f31203f3baee3e5ed0c0cf3ca892d",
+  "actions_sha256": "sha256:8fa4d275fd8ff3ee77c858d98a7d482f9d677b25bb06c61f64048173cc41c2ec",
+  "actions_encoding": "JSON.stringify(actions)",
+  "receipt_sha256": "sha256:ca6294b5e2b661c6407125cad6f7e18e8119af732e0777da553d050fd5ea4662",
+  "capture": "Unmodified Game.initScreen, updateFrame and renderFrame using the original images and Georgia. Read back the 424 x 240 Surface canvas, including its HUD.",
+  "frame_indexing": "60 Hz. Step n ends after renderFrame for actions[n-1]. Projectile movement and collisions occur during drawing.",
+  "frames": [
+    {
+      "n": 233,
+      "path": "gallery/gakaga-perfect/000233.png",
+      "text": "第一波，两架敌机并排下降，飞船向右扫射",
+      "sha256": "sha256:18221fcdeb2ff5dd37a85b17b687e84ddc30594cea7c132cb96012c8953786b9"
+    },
+    {
+      "n": 279,
+      "path": "gallery/gakaga-perfect/000279.png",
+      "text": "左侧敌机爆炸，右边一架仍在下降",
+      "sha256": "sha256:8bab128b66372c03e69eb9f1e196bdfab4a582cec8d037861f030e37a0f82280"
+    },
+    {
+      "n": 286,
+      "path": "gallery/gakaga-perfect/000286.png",
+      "text": "向右挪动后，第二架敌机在机头上方爆炸",
+      "sha256": "sha256:7695eedfdbeaf50d3846c4ab11696144a56660c020025c4dc325749292fbaacd"
+    },
+    {
+      "n": 779,
+      "path": "gallery/gakaga-perfect/000779.png",
+      "text": "第五波，飞船向左追击本波最后一架",
+      "sha256": "sha256:32672516277fd03c3e40b7795fe55a30ad615f70d7b4079ccac6a5ccd22e15fb"
+    },
+    {
+      "n": 821,
+      "path": "gallery/gakaga-perfect/000821.png",
+      "text": "在左边缘截住目标，拿到 2,500 分",
+      "sha256": "sha256:b72ee80331e62f3bfe1d4fe87abc1b72a92d460f1de1a62b15069785984fceb6"
+    },
+    {
+      "n": 986,
+      "path": "gallery/gakaga-perfect/000986.png",
+      "text": "第七波，右移连射 28 帧，弹道斜贯画面",
+      "sha256": "sha256:b1d8e59e9d8598f9e97df63b803c3558f94fca36c87354ebe16100e33448be11"
+    },
+    {
+      "n": 995,
+      "path": "gallery/gakaga-perfect/000995.png",
+      "text": "第 984 步射出的子弹击中左侧敌机，得分升至 3,400",
+      "sha256": "sha256:e44d2dadf997c2ca39113e62326d06b3cd8d235d9016b004a054630f1d76680a"
+    },
+    {
+      "n": 1009,
+      "path": "gallery/gakaga-perfect/001009.png",
+      "text": "两发子弹同时命中下方目标，计一次击落",
+      "sha256": "sha256:504aca7bba38f7c06c1151e486a68e453b4b3830cecc04a5386b2ca8925f2c60"
+    },
+    {
+      "n": 1338,
+      "path": "gallery/gakaga-perfect/001338.png",
+      "text": "第十波，第 99 架在生命值旁爆炸",
+      "sha256": "sha256:42a041a0fd960bdfec4be81db1b9f2c976f857707e3f87a39ccf2b3dde828d0c"
+    },
+    {
+      "n": 1368,
+      "path": "gallery/gakaga-perfect/001368.png",
+      "text": "最后一架在画面上方被击落。得分达到 5,000，生命值仍为 90",
+      "sha256": "sha256:979d8f10898c232dca90a4fbf470a188ed56e0e032ade679f86a3b9b160fa56c"
+    }
+  ],
+  "limitations": "原版 424×240 画布由 Skia 离线渲染，字体、色彩管理和图像解码可能与浏览器有差异。原版保留飞出上沿的子弹，能击中画外敌机。截图止于达标帧，未推进到胜利字幕。",
+  "adapter_replay": {
+    "observed_hash": "sha256:e08d9e423562fdfbcbe6c4db35fdccf7672e80c99ef26f938b3ba18bf8b00668",
+    "exact": true,
+    "stable": true,
+    "passes": 2,
+    "adapter": "harness/adapters/ext_js_gakaga/adapter.js",
+    "adapter_sha256": "sha256:03c96cf9efb6763b33879bb2cc0407331dde398595bbbb96a6e8140450b95103",
+    "steps": 1368,
+    "score": 5000,
+    "trace_sha256": "sha256:dae89057927473752871a8fa3c7ade426eca4b3ab2862a2287573ca81c96ba27",
+    "projection": "adapter.stateDigest, x, y, score, kills, waveCount, health, bulletsCount, enemies",
+    "upstream_tree": "669e8d768b57ce99f6bc49122c76fde7a0ee82a7",
+    "checked_blobs": 11
+  },
+  "capture_alignment": {
+    "steps": 1368,
+    "comparison": "Keyboard edges, repeated Space, native stateDigest and six fields at every step. Each PNG decodes to the corresponding Surface RGBA.",
+    "log_sha256": "sha256:17a64ed80f66bfccb7a427e93b36e0c545afcfaf63558d71f3b97a0044485ff9",
+    "strict_target": "ext_js_gakaga_perfect/run_and_verify.js isStrictSolved. The shared base adapter reads an absent max_escaped and reports solved=false.",
+    "perfect": true,
+    "renderer": {
+      "node": "v26.3.0",
+      "platform": "darwin",
+      "arch": "arm64",
+      "package": "@napi-rs/canvas",
+      "version": "0.1.100",
+      "backend_sha256": "sha256:530bd32d6e505e2191ea18c6cc704d05afd8490964307d38a7394b03ab232501",
+      "font": "Georgia.ttf",
+      "font_sha256": "sha256:4f54eb299fccea7f103edeb0d92437359bfd4441811d53222b82b335369f6218",
+      "width": 424,
+      "height": 240
+    },
+    "scripts": {
+      "capture.cjs": "sha256:2848a8a69b12f3818ca20a8e385a1ea4374353b7e11b04d4bb83861d3ca6d406",
+      "replay.sh": "sha256:84b40d02ec8a529bc5238187cb03ee71dcaf7339b5917838f8083122f55e4d2b",
+      "package.py": "sha256:883355c74f9ebb1398ad2c60ee8226a2648189352dc0afebd3784943a0076400"
+    }
+  },
+  "checks": [
+    {
+      "n": 233,
+      "input": "RF",
+      "projection": [
+        "sha256:9f04f35840df7d142e84a249b1c65ce056d33f4dfb54c5aa2cc1548c1952c9d4",
+        195,
+        210,
+        300,
+        6,
+        1,
+        90,
+        220,
+        4
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:3b9a28148cac2b4f6f0624a2497c84eaf290ab685387433e04713cf925abddb9",
+      "bytes": 68677
+    },
+    {
+      "n": 279,
+      "input": "F",
+      "projection": [
+        "sha256:916e0ea089c03c6b750c7e85c7504174e6084614b5504d5f562403e5bd4dae3b",
+        305,
+        210,
+        400,
+        8,
+        1,
+        90,
+        263,
+        2
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:c69a785d6ce4eaac8f11b614147d22e42214bacffd9e9c87ee983127b8772368",
+      "bytes": 69634
+    },
+    {
+      "n": 286,
+      "input": "F",
+      "projection": [
+        "sha256:d613ee2cb1c0dce7e2dfb38507746eaac3583bb67de39655c65fce186b54b388",
+        320,
+        210,
+        450,
+        9,
+        1,
+        90,
+        268,
+        1
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:21c79053a21c9c0fa455221e9b3b6a11771f85a5803929706f719d149cd8359d",
+      "bytes": 69639
+    },
+    {
+      "n": 779,
+      "input": "LF",
+      "projection": [
+        "sha256:5e7dff18e3e47c5d504d374a00a298002a4aaa6e4a742be6dc1eced14158d46b",
+        170,
+        210,
+        2450,
+        49,
+        5,
+        90,
+        166,
+        1
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:ed98d78d135f2d2669581ba209c2b70f0311faf83563f60cc49350a271234498",
+      "bytes": 68708
+    },
+    {
+      "n": 821,
+      "input": "F",
+      "projection": [
+        "sha256:08ae489099aec314eb5206caedd5f2ae02e5125e45987cc2e1e7f2073f737044",
+        5,
+        210,
+        2500,
+        50,
+        5,
+        90,
+        207,
+        0
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:4459914f97b98293a2b9d4ca054322144b704faa6f430a5e16e7ab5cb071e5e3",
+      "bytes": 69315
+    },
+    {
+      "n": 986,
+      "input": "RF",
+      "projection": [
+        "sha256:1f2917d5d5f14917ea7a539c1c8bb5cdeffe5bf789262dd0b7f09246c5c1030d",
+        265,
+        210,
+        3350,
+        67,
+        7,
+        90,
+        218,
+        3
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:a152632705bfd0ffe324dcd472b569fe831dbee3908544622d3b2c28137c1df1",
+      "bytes": 69584
+    },
+    {
+      "n": 995,
+      "input": "F",
+      "projection": [
+        "sha256:64d18552b1e0dda72efbb1842afb1f7ba5283c7296e7e19964ae33f1acecb185",
+        265,
+        210,
+        3400,
+        68,
+        7,
+        90,
+        226,
+        2
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:d6e2130dc81a9961bf5b5e40bf8861fa0ef90155e5a94874b8a4c073e41d688e",
+      "bytes": 70425
+    },
+    {
+      "n": 1009,
+      "input": "F",
+      "projection": [
+        "sha256:ffc137214a90cb2628d3b0e6e868a94bbb3a00a3ce0c4c17e3cf2618c8371a96",
+        300,
+        210,
+        3450,
+        69,
+        7,
+        90,
+        237,
+        1
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:358485db920b95b7d69903897d4126bc6a258644375108d4e7541cc36ef2f8a4",
+      "bytes": 69985
+    },
+    {
+      "n": 1338,
+      "input": "F",
+      "projection": [
+        "sha256:2b28c5f5832d032d5f0422af95a70a88fada2e095c88c47c711ff981ed038b5b",
+        40,
+        210,
+        4950,
+        99,
+        10,
+        90,
+        187,
+        1
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:0f9543a04e63cd235962ebfae9a181905a5e4421c8b123b1282022af85a5d74d",
+      "bytes": 69305
+    },
+    {
+      "n": 1368,
+      "input": "F",
+      "projection": [
+        "sha256:e08d9e423562fdfbcbe6c4db35fdccf7672e80c99ef26f938b3ba18bf8b00668",
+        20,
+        210,
+        5000,
+        100,
+        10,
+        90,
+        215,
+        0
+      ],
+      "size": [
+        424,
+        240
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:0a46994c92f4ab52255596f88cc38d670e42130bb4b43d734e85ec9d73fd31f1",
+      "bytes": 68617
+    }
+  ],
+  "scope": "The leaderboard hash binds its simulation. Separate file and RGBA hashes identify the stills.",
+  "exported_frames_source": "Verbatim bytes of the reviewed leaf export.",
+  "license": "MIT License\n\nCopyright (c) 2016 Greg Frazier\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "upstream_repo": "https://github.com/gregfrazier/gakaga"
+}

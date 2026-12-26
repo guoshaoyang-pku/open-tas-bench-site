@@ -1,0 +1,518 @@
+{
+  "id": "ricochet-robot-yellow",
+  "run_file": "submissions/runs/ext_ricochet_robot_default_bfs_optimal.json",
+  "game_id": "ext_ricochet_robot",
+  "source": "345679d179020e06381f28c9a86580777d7656de",
+  "run_sha256": "sha256:59bb9e550a0f7d1a2c691347d55906816e72278e4aa1915130350502ef274ac7",
+  "determinism_hash": "sha256:8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580",
+  "coverage": "game",
+  "pixel": true,
+  "unit": "步",
+  "adapter": "harness/adapters/ext_ricochet_robot/adapter.js",
+  "adapter_sha256": "sha256:43c5d28890101fb1f9d19bfc6a520163c85035c0353e20933955c51ac40bc65c",
+  "upstream": "ricochet-robot",
+  "upstream_blobs_sha256": {
+    "jsonConfiguration/wall.json": "sha256:8a4828076f5ad63e3b4bf54b211ca08bf335aeae3a599dcf6bdccb0ca1020d2b",
+    "jsonConfiguration/robots.json": "sha256:a20fd612f252a83deaab11448c7ba75ba1ff4d1a05a9bc698760482f7d0ca6eb",
+    "jsonConfiguration/destination.json": "sha256:aa6f97a848f14aa1ac3922c3bfbac6acf44c9b32a5287b659c78f4ec81c71277",
+    "css/img/rblue.png": "sha256:a0a42bc3b58d837b2469773b73677c3728c83bf22960158e6084bc08166f374c",
+    "css/img/rred.png": "sha256:e1a98971c27434fc6f371cc35d8d8d029bc2fdf168bbe66e45a4e2c4dba0b2e0",
+    "css/img/ryellow.png": "sha256:a967f153cdbddf849f647c04a3294fc9c3b0e812b985c0ac4d34d2bc4fa5bfd1",
+    "css/img/rgreen.png": "sha256:f802bf900ea8a4a016d70aefe001d7b236ef9e795218906487672d3aca31ee23",
+    "css/img/freccia.png": "sha256:d16e5e8c2329883040d229b036d5c8180850284084e6010d36b1fe01dd4d17bd",
+    "js/main.js": "sha256:461225f714280ecd8213dd0f1cbd6ced4e87affb7c460f92afedc13650e7eff5",
+    "index.html": "sha256:f75e032be74b9398e683e83e9c678e9e6871f1065cc424106c5e4619913a0440",
+    "css/base.css": "sha256:1a66993f278252f5661b7fb0e08a38ccb58320cb2de7b18300957752f3e6786a",
+    "js/jquery.js": "sha256:87083882cc6015984eb0411a99d3981817f5dc5c90ba24f0940420c5548d82de",
+    "js/jsonManager.js": "sha256:e7c2c0973a6ff0dfe663a60438c5785f4e9e7c8b66f3d8aee19181434dd4b261",
+    "js/tableManager.js": "sha256:4c84ba6157eddcf74b48160d0458c408060c008077909ade1c53e5d3955bee86",
+    "js/robotManager.js": "sha256:b8a1262e364c4fbc2de3ef116e9cb9620cabb3260655f075123e55b12c62433f"
+  },
+  "actions": [
+    "yellow:D",
+    "green:R",
+    "yellow:U",
+    "yellow:R",
+    "yellow:U",
+    "yellow:R",
+    "yellow:D",
+    "yellow:L",
+    "yellow:D",
+    "yellow:L",
+    "yellow:D"
+  ],
+  "seed": 0,
+  "level": "default-16x16-yellow-11-9",
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "renderer": "fabiottini/ricochet-robot index.html board + base.css, bundled jQuery, original tableManager & robotManager DOM; local asset URLs inlined, $.getJSON backed by pinned JSON, .animate duration zero, no server I/O. Page.captureScreenshot full viewport.",
+  "observed_hash": "sha256:8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580",
+  "matched_all_states": true,
+  "images": [
+    {
+      "n": 0,
+      "width": 916,
+      "height": 916,
+      "text": "黄机器人从顶行出发，目标在下半区",
+      "path": "gallery/ricochet-robot-yellow/000.png",
+      "sha256": "sha256:df57a7bcb9697e00583d3aad34525699a43f7df2441549c0703a27d3fd0c897a"
+    },
+    {
+      "n": 1,
+      "width": 916,
+      "height": 916,
+      "text": "先向下滑，给绿机器人让出位置",
+      "path": "gallery/ricochet-robot-yellow/001.png",
+      "sha256": "sha256:d3faaf11f4bdb19ade0cc553e12838bd543686e04c2230771909b0ba94482bc8"
+    },
+    {
+      "n": 2,
+      "width": 916,
+      "height": 916,
+      "text": "绿色向右一格，充当挡板",
+      "path": "gallery/ricochet-robot-yellow/002.png",
+      "sha256": "sha256:a064e4ff5acb4920dbf4aef698eef5a8318cd8a65a093e31e9243a5f0eec4108"
+    },
+    {
+      "n": 3,
+      "width": 916,
+      "height": 916,
+      "text": "黄色折返，停在绿色下方",
+      "path": "gallery/ricochet-robot-yellow/003.png",
+      "sha256": "sha256:efeefc0739f355714ff85bc8117c488bf5cf785a72fc2b9656a91ce0876d8fe9"
+    },
+    {
+      "n": 4,
+      "width": 916,
+      "height": 916,
+      "text": "沿第二行向右长滑",
+      "path": "gallery/ricochet-robot-yellow/004.png",
+      "sha256": "sha256:39158c8f52bc2998347e9d1902a0c0d979295a39334340d08c2719f86e3caccf"
+    },
+    {
+      "n": 6,
+      "width": 916,
+      "height": 916,
+      "text": "贴着上边缘滑到右上角",
+      "path": "gallery/ricochet-robot-yellow/006.png",
+      "sha256": "sha256:238a97a9eb743ba045a9669081bc3bdce9266770b0bbb3ca643bbd8c7a290bf0"
+    },
+    {
+      "n": 8,
+      "width": 916,
+      "height": 916,
+      "text": "绕到短墙的另一边",
+      "path": "gallery/ricochet-robot-yellow/008.png",
+      "sha256": "sha256:8aa69f041555ce36f3800df5c08f9dab83d74681c915eb1b66dd5a4d6426156e"
+    },
+    {
+      "n": 9,
+      "width": 916,
+      "height": 916,
+      "text": "向下滑到第四行",
+      "path": "gallery/ricochet-robot-yellow/009.png",
+      "sha256": "sha256:dece0e319196054cdf9fb6580811cfb2fc9f7c4f2ce43ecf56a205c236d2f735"
+    },
+    {
+      "n": 10,
+      "width": 916,
+      "height": 916,
+      "text": "左滑到目标正上方",
+      "path": "gallery/ricochet-robot-yellow/010.png",
+      "sha256": "sha256:6c0fdd070ea038ce7b44518ba75324dd4c91e8b2ea886e8fc7808fd5dfc9ca29"
+    },
+    {
+      "n": 11,
+      "width": 916,
+      "height": 916,
+      "text": "向下直达黄色目标",
+      "path": "gallery/ricochet-robot-yellow/011.png",
+      "sha256": "sha256:3d7f4a50ece42ccb06bb960ca1ca6a8e01842cd5f2bac0cf9603e402f2351052"
+    }
+  ],
+  "payload": {
+    "game_id": "ext_ricochet_robot",
+    "commit_sha": "345679d179020e06381f28c9a86580777d7656de",
+    "level_id": "default-16x16-yellow-11-9",
+    "win": true,
+    "moves": 11,
+    "destination": {
+      "row": 11,
+      "col": 9,
+      "color": "yellow"
+    },
+    "robots": {
+      "blue": {
+        "row": 0,
+        "col": 0
+      },
+      "red": {
+        "row": 0,
+        "col": 1
+      },
+      "yellow": {
+        "row": 11,
+        "col": 9
+      },
+      "green": {
+        "row": 0,
+        "col": 3
+      }
+    },
+    "actions": [
+      "yellow:D",
+      "green:R",
+      "yellow:U",
+      "yellow:R",
+      "yellow:U",
+      "yellow:R",
+      "yellow:D",
+      "yellow:L",
+      "yellow:D",
+      "yellow:L",
+      "yellow:D"
+    ]
+  },
+  "steps": [
+    {
+      "win": false,
+      "moves": 0,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 0,
+          "col": 3
+        },
+        "green": {
+          "row": 0,
+          "col": 2
+        }
+      },
+      "step_log_length": 0
+    },
+    {
+      "win": false,
+      "moves": 1,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 9,
+          "col": 3
+        },
+        "green": {
+          "row": 0,
+          "col": 2
+        }
+      },
+      "step_log_length": 1
+    },
+    {
+      "win": false,
+      "moves": 2,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 9,
+          "col": 3
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 2
+    },
+    {
+      "win": false,
+      "moves": 3,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 1,
+          "col": 3
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 3
+    },
+    {
+      "win": false,
+      "moves": 4,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 1,
+          "col": 13
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 4
+    },
+    {
+      "win": false,
+      "moves": 5,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 0,
+          "col": 13
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 5
+    },
+    {
+      "win": false,
+      "moves": 6,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 0,
+          "col": 15
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 6
+    },
+    {
+      "win": false,
+      "moves": 7,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 1,
+          "col": 15
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 7
+    },
+    {
+      "win": false,
+      "moves": 8,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 1,
+          "col": 14
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 8
+    },
+    {
+      "win": false,
+      "moves": 9,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 3,
+          "col": 14
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 9
+    },
+    {
+      "win": false,
+      "moves": 10,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 3,
+          "col": 9
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 10
+    },
+    {
+      "win": true,
+      "moves": 11,
+      "destination": {
+        "row": 11,
+        "col": 9,
+        "color": "yellow"
+      },
+      "robots": {
+        "blue": {
+          "row": 0,
+          "col": 0
+        },
+        "red": {
+          "row": 0,
+          "col": 1
+        },
+        "yellow": {
+          "row": 11,
+          "col": 9
+        },
+        "green": {
+          "row": 0,
+          "col": 3
+        }
+      },
+      "step_log_length": 11
+    }
+  ],
+  "walls_sha256": "sha256:9fe3aff25767a677470828668c00b071e37044d25b9481adc7b72bcc8a35c9ef"
+}

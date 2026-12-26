@@ -1,0 +1,393 @@
+{
+  "id": "moonlit-shrine",
+  "game_id": "ext_js_ludra_moonlit_shrine",
+  "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_tas_s7.json",
+  "run_sha256": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+  "source": "2787bb9a",
+  "determinism_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+  "observed_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+  "movie_path": "gallery/moonlit-shrine/moonlit-shrine.mp4",
+  "video_sha256": "sha256:ab7d64a91e0f874a252119b62d52d06a2ac16e923f53bf7ebda862018534e97b",
+  "frames": 956,
+  "fps": 60.0,
+  "duration_s": 15.933333333333334,
+  "text": "同一局连续 956 步，60 fps，15.933 秒。为避免碎片光源累积，逐帧更换原版离屏渲染器，保留相机状态。5 张旧图的光照与录像不同。末帧触及月门。",
+  "receipt_sha256": "sha256:48f83f81fc6dcb09cc349d574fa20de7e8b49fa0f93edbc18ad7baa1da4e693a",
+  "capture_receipt": {
+    "id": "moonlit-shrine",
+    "game_id": "ext_js_ludra_moonlit_shrine",
+    "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_tas_s7.json",
+    "run_sha256": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+    "actions_sha256": "sha256:d8e5c911d420b1f5fe7c188f32c2d48ca58cc2179cc7233844441755f1b49665",
+    "rng_seed": 7,
+    "version": "2787bb9ab458e0b82291f348563fce2b6a643604",
+    "observed_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+    "determinism_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+    "sha256": "sha256:ab7d64a91e0f874a252119b62d52d06a2ac16e923f53bf7ebda862018534e97b",
+    "path": "movie.mp4",
+    "bytes": 8550243,
+    "frames": 956,
+    "fps": 60,
+    "duration": 15.933333333333334,
+    "timing": {
+      "unit": "seconds",
+      "tick_rate_hz": 60,
+      "first_frame": 1,
+      "last_frame": 956,
+      "duration_rational": "956/60",
+      "mapping": "Fn is after actions[n-1], world time n/60. Video frame index n-1, PTS (n-1)/60, valid until n/60. No F0 or post-win hold.",
+      "time_base": "1/60000",
+      "first_pts": 0,
+      "last_pts": 955000,
+      "duration_ts": 956000,
+      "per_frame_duration_ts": 1000,
+      "first_win": 956,
+      "win_time": 15.933333333333334,
+      "last_frame_start_seconds": 15.916666666666666
+    },
+    "semantics": {
+      "run_sha256": "SHA-256 of repository submission file bytes, including whitespace.",
+      "observed_hash": "SHA-256 of UTF-8 JSON.stringify(adapter.canonicalSnapshot(world)) in the browser on F956. Rechecked after final drawing and against independent engine. Not a pixel hash.",
+      "sha256": "SHA-256 of movie.mp4 file bytes.",
+      "frames": "Count of post-step pictures, one per action.",
+      "fps": "constant pictures per second",
+      "duration": "seconds, includes duration of F956"
+    },
+    "world_snapshot_sha256": "sha256:c811bc905a83cb216c00ccc39e44ad437cbfb11abb767bd7214585503ddee240",
+    "events_sha256": "sha256:e86e20a51c52283306feca9df65b1d0faf9ec77c6310f62fe519f9d2e867db45",
+    "result": {
+      "first_win": 956,
+      "last_collect": 927,
+      "shards": 6,
+      "deaths": 0,
+      "lives": 3,
+      "win_event": {
+        "type": "win",
+        "entity": "player",
+        "goal": "gate",
+        "x": 0,
+        "y": 9.8,
+        "z": -67.5,
+        "frame": 956,
+        "time": 15.933333333333334
+      }
+    },
+    "video": {
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 960,
+      "height": 540,
+      "audio_streams": 0,
+      "faststart": true,
+      "readback": {
+        "n": 956,
+        "saved_samples": [
+          1,
+          2,
+          40,
+          185,
+          337,
+          414,
+          535,
+          660,
+          708,
+          773,
+          792,
+          843,
+          909,
+          927,
+          955,
+          956
+        ],
+        "source_rgb_count": 956,
+        "decoded_rgb_count": 956,
+        "nearest_neighbor_exceptions": [],
+        "rgb_mae_mean": 1.210398,
+        "rgb_mae_max": 1.455912,
+        "min_psnr_db": 39.06666,
+        "global_psnr_db": 40.95854,
+        "max_source_delta_frame": 956,
+        "min_source_delta_frame": 2
+      }
+    },
+    "source": "2787bb9a",
+    "capture": {
+      "method": "One upstream captureFrames call with all frames F1–956. One World identity, persistent native camera rig. The offline loadRenderer3D adapter creates a fresh original ThreeRenderer for each presentation frame to release accumulated shader lights. One upstream settle and draw pair per step.",
+      "single_world_continuous_render": true,
+      "worlds": 1,
+      "captureFrames_calls": 1,
+      "steps": 956,
+      "renderer_replacements": 955,
+      "render_calls": 1912,
+      "same_world_before_after_render": true,
+      "native_camera_rig_carried": true,
+      "http_requests": 0,
+      "gl_errors": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "chromium": "161.0.8219.4",
+      "warnings": [
+        "[ludra] could not load font \"Cinzel\": Error: offline",
+        "[ludra] could not load font \"Nunito\": Error: offline",
+        "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+      ],
+      "unmodified_scripts": [
+        "scripts/fireflies.ts",
+        "scripts/gate.ts",
+        "scripts/hud.ts",
+        "scripts/lake.ts",
+        "scripts/lantern.ts",
+        "scripts/pillar.ts",
+        "scripts/shard.ts",
+        "scripts/shrine.ts",
+        "scripts/sky.ts",
+        "scripts/spring.ts",
+        "scripts/stone.ts",
+        "scripts/wanderer.ts",
+        "scripts/wisp.ts"
+      ],
+      "gallery_equal": [
+        337,
+        927,
+        956
+      ],
+      "gallery_different": [
+        535,
+        660,
+        773,
+        792,
+        843
+      ]
+    },
+    "independent_prefix_reference": {
+      "receipt_sha256": "sha256:fa4645d063fafcbca1d00d06872e07b8f1cb4875163369fd4efa6285a52b51ca",
+      "same_png_bytes": 956,
+      "same_post_step_state_rows": 956,
+      "same_movie_bytes": true,
+      "independent_unobserved_repeat_equal_pngs": 956,
+      "trace_sha256": "sha256:6e1c522639374c0b077d6870604b8addf9d8a6ba39644d1f4e26b63e15d27908",
+      "abandoned_shared_renderer": {
+        "shader_error": "FRAGMENT shader uniforms count exceeds MAX_FRAGMENT_UNIFORM_VECTORS(1024)",
+        "message_count": 1095,
+        "note": "Interrupted on repeated shader errors. Message count is not a count of affected frames. No video frames taken from this pass."
+      }
+    },
+    "limitations": [
+      "原版碎片绘制钩子反复添加光源，单一渲染器会超出 WebGL 限制。离屏加载器在帧间更换渲染器，保留同一个游戏世界和原生相机状态。原版场景、输入和绘制函数未改动。",
+      "图库采用稀疏绘制，5 张旧图存在光照差异。未用旧图替换任何视频帧。原网页的后续胜利淡入不计入成绩。",
+      "只验证了本机离屏回放，未核验历史交互浏览器画面。仓库 canonicalSnapshot 中玩家 x、y 为 null 且 z 缺失，另核验原生 World.snapshot()。",
+      "状态一致的范围是动作、World.snapshot()、适配器 canonicalSnapshot 和事件，不涵盖所有渲染器缓存或物理内部字节。",
+      "离线时 Cinzel、Nunito 不可用，使用回退字体，Three.js 0.186.1 将 PCFSoftShadowMap 回退到 PCFShadowMap。F956 首胜当帧胜利文字透明。",
+      "H.264 yuv420p 为有损编码，读帧指标比较解码 RGB 与对应连续 PNG，不要求像素相同。"
+    ],
+    "evidence_sha256": {
+      "session.json": "sha256:8366ef9ca36d3c687762f0c50030c1d11637d1cc227dd1b9ffcc4904a5075f7f",
+      "session.states.jsonl": "sha256:6e1c522639374c0b077d6870604b8addf9d8a6ba39644d1f4e26b63e15d27908",
+      "session.events.json": "sha256:e86e20a51c52283306feca9df65b1d0faf9ec77c6310f62fe519f9d2e867db45",
+      "session.world.json": "sha256:c811bc905a83cb216c00ccc39e44ad437cbfb11abb767bd7214585503ddee240",
+      "session.canonical.json": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+      "native-checks.json": "sha256:0cf70e7e1dd866ae87df3de30cf769c5ace2fec8f75a801fcb02e5ac91e2d2aa",
+      "engine.json": "sha256:66fef197796f20839daef6164940b337576f2eaacc4f13deee415e38d2d08f2c",
+      "steps.json": "sha256:c67ea0a705647cfde7846b5350f7cbd9a2f3e4fdd8007e9defa5c92dd91ee67e",
+      "run.json": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+      "trace.jsonl": "sha256:2c58a6a99f673ef17cb3130ac1ad06589207cae9ede0fcd521cfbc0818889c0f",
+      "source.json": "sha256:5ba88a76d3687ff3eaa962ad6b53fd5e69145e820b0f594d5986e5e849be6957",
+      "client.ts": "sha256:d51f662c7c88451d116615c48ee5794ba5ae8326345d27c4bff83be85ffd33d2",
+      "capture.mjs": "sha256:c16fc6d8e1ff53e6d8df8176ae82640f3ecc1cf750b765bfdac5e4cbf11d4d23",
+      "lifecycle.ts.inc": "sha256:8c5f4a28725d67f8e217efdac2c3d4f4821dea6c5d58bd23d628419363ba9070",
+      "prepare.py": "sha256:e907854c5da22b18e934f049eda6b32258dadacc9f6287d3d6f534083620ba86",
+      "setup.py": "sha256:47a96d49d5a4da7aea2b5dae9555c9fec6f5feb02f5e9166bb73ca05be29f866",
+      "run.sh": "sha256:792ece5731bac7a9ef909224a2fb445132883270baa2156cf1d57206dcaf692e",
+      "encode.sh": "sha256:9abc6473cc9b40dfc324c88a94e501b21449ab1176f605e0042abd9130fba9aa",
+      "engine.mjs": "sha256:0eabe9cfe0a9df2a55df49bc426303f6b7cc15d62adf098459e774db905ab7ad",
+      "pixel-comparison.json": "sha256:3baf61a2968c892a01a3cd4dfa32f4e5633744c384d8c2f352a2ec4764293eac",
+      "build.log": "sha256:a138de991c06adfc547cf92d37271047ad6c5466628914ba322424da20009e3b",
+      "session.log": "sha256:f801bff472847da7b8c7813de7c2bd4a1312d6a75b44b04859658435f4c56f80",
+      "encode.log": "sha256:e7db33da6d9b33ebc24cfec3229ed00a4d89728ac245c2cf5afa7385507e364a"
+    }
+  },
+  "independent_checks": {
+    "id": "moonlit-shrine",
+    "sha256": "sha256:ab7d64a91e0f874a252119b62d52d06a2ac16e923f53bf7ebda862018534e97b",
+    "size": 8550243,
+    "boxes": [
+      {
+        "offset": 0,
+        "size": 32,
+        "type": "ftyp"
+      },
+      {
+        "offset": 32,
+        "size": 12386,
+        "type": "moov"
+      },
+      {
+        "offset": 12418,
+        "size": 8,
+        "type": "free"
+      },
+      {
+        "offset": 12426,
+        "size": 8537817,
+        "type": "mdat"
+      }
+    ],
+    "frames": 956,
+    "width": 960,
+    "height": 540,
+    "fps": 60.0,
+    "duration_s": 15.933333333333334,
+    "simulation_s": 15.933333333333334,
+    "sim_hz": 60,
+    "ticks": 956,
+    "packet_pts_verified": 956,
+    "decoded_frames": 956,
+    "decoded_yuv420p_unique": 956,
+    "adjacent_identical_frame0": [],
+    "keyframes": 4,
+    "samples": 10,
+    "png_comparisons": 8,
+    "max_gallery_rgb_mae": 12.689760802469136,
+    "marks": [
+      {
+        "tick": 337,
+        "simulation_s": 5.616666666666666,
+        "label": "离开踏石后，趁起跳宽限时间跃向露台",
+        "events": [
+          {
+            "type": "jump",
+            "entity": "player",
+            "x": 0,
+            "y": 0.8228615939595664,
+            "z": -25.970135238021612,
+            "frame": 337,
+            "time": 5.616666666666666
+          }
+        ],
+        "frame0": 336,
+        "shown_tick": 337,
+        "pts_s": 5.6
+      },
+      {
+        "tick": 535,
+        "simulation_s": 8.916666666666666,
+        "label": "在第一根升降柱上拿到第 4 枚碎片",
+        "events": [
+          {
+            "type": "collect",
+            "entity": "player",
+            "item": "shard-4",
+            "score": 1,
+            "x": 0,
+            "y": 3.690016196352039,
+            "z": -37.5,
+            "frame": 535,
+            "time": 8.916666666666666
+          }
+        ],
+        "frame0": 534,
+        "shown_tick": 535,
+        "pts_s": 8.9
+      },
+      {
+        "tick": 660,
+        "simulation_s": 11.0,
+        "label": "踏上石桥，前方有巡逻的幽火",
+        "events": [],
+        "frame0": 659,
+        "shown_tick": 660,
+        "pts_s": 10.983333333333333
+      },
+      {
+        "tick": 773,
+        "simulation_s": 12.883333333333333,
+        "label": "跃过幽火，在空中拿到第 5 枚碎片",
+        "events": [
+          {
+            "type": "collect",
+            "entity": "player",
+            "item": "shard-5",
+            "score": 1,
+            "x": 0,
+            "y": 3.770689666965,
+            "z": -55,
+            "frame": 773,
+            "time": 12.883333333333333
+          }
+        ],
+        "frame0": 772,
+        "shown_tick": 773,
+        "pts_s": 12.866666666666667
+      },
+      {
+        "tick": 792,
+        "simulation_s": 13.2,
+        "label": "弹簧触发，旅人从下落转为上升",
+        "events": [
+          {
+            "type": "custom",
+            "name": "spring",
+            "entity": "spring",
+            "x": 0,
+            "y": 2.65,
+            "z": -56.5,
+            "frame": 792,
+            "time": 13.2
+          }
+        ],
+        "frame0": 791,
+        "shown_tick": 792,
+        "pts_s": 13.183333333333334
+      },
+      {
+        "tick": 843,
+        "simulation_s": 14.05,
+        "label": "弹向月门高台，最后一枚碎片在右侧",
+        "events": [],
+        "frame0": 842,
+        "shown_tick": 843,
+        "pts_s": 14.033333333333333
+      },
+      {
+        "tick": 927,
+        "simulation_s": 15.45,
+        "label": "集齐 6 枚碎片，月门开始开启",
+        "events": [
+          {
+            "type": "collect",
+            "entity": "player",
+            "item": "shard-6",
+            "score": 1,
+            "x": 3,
+            "y": 9.299056831483988,
+            "z": -65,
+            "frame": 927,
+            "time": 15.45
+          }
+        ],
+        "frame0": 926,
+        "shown_tick": 927,
+        "pts_s": 15.433333333333334
+      },
+      {
+        "tick": 956,
+        "simulation_s": 15.933333333333334,
+        "label": "触及月门，首次判定通关",
+        "events": [
+          {
+            "type": "win",
+            "entity": "player",
+            "goal": "gate",
+            "x": 0,
+            "y": 9.8,
+            "z": -67.5,
+            "frame": 956,
+            "time": 15.933333333333334
+          }
+        ],
+        "frame0": 955,
+        "shown_tick": 956,
+        "pts_s": 15.916666666666666
+      }
+    ]
+  }
+}

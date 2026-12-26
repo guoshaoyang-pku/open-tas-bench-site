@@ -1,0 +1,216 @@
+{
+  "game_id": "ext_tower_defense",
+  "run_file": "submissions/runs/ext_tower_defense_scripted_greedy.json",
+  "rng_seed": 0,
+  "level_id": "wave_120_clear_lives_gt_0",
+  "agent_id": "scripted_tower_greedy",
+  "final_score": 115,
+  "metric_label": "waves_cleared",
+  "frames_or_moves": 528984,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64",
+  "run_sha256": "sha256:72f0ae6e50a11d2a0242394c56a73767e34d6cf2c1097d0a9f508597e50c3f88",
+  "source": "8caa9483da02a1c729ae1bf54f38e7fa158c5783",
+  "version": "8caa9483da02a1c729ae1bf54f38e7fa158c5783",
+  "actions_sha256": "sha256:74b2c05c8681c4e34027041c0549a777402c1036d6184eebb5e71d488b0f8fcd",
+  "receipt_sha256": "sha256:bafcdd233f7c70fe7f775f0af9517b8d6055685e80420f99138b0c0cd1e0607b",
+  "capture": "Original gamelabz/html5-game-tower-defense game.js draw() called by the game's requestAnimationFrame loop. The adapter's Canvas2D spy also forwards calls to @napi-rs/canvas on the selected frames. No changes to the game, drawing code or input sequence. Only the game canvas is captured.",
+  "limitations": "榜单脚本基线。原版 520 × 520 画布离屏输出，网页上的生命、金钱和波次文字在画布外。帧注中的数值来自同一步的游戏状态。",
+  "frame_indexing": "Number of completed requestAnimationFrame callbacks since newGame(). START and BUILD are immediate. Only WAIT increments the frame count.",
+  "frames": [
+    {
+      "n": 300,
+      "text": "第 1 波，三座蓝塔拦截入口处的五名敌人",
+      "path": "gallery/gamelabz-tower-defense/000300.png",
+      "sha256": "sha256:993c0083332906f6e6084cd3587afd2ec2e4ec1a5efa4e8c946127d6cc21415b"
+    },
+    {
+      "n": 5406,
+      "text": "第 8 波，29 座塔沿前两个转弯向下延伸",
+      "path": "gallery/gamelabz-tower-defense/005406.png",
+      "sha256": "sha256:1bde011769485ce0b971eb0cd20923eb0e1a6e85b27006fe96aa5d59fe456449"
+    },
+    {
+      "n": 15080,
+      "text": "第 16 波，89 座塔封住整条路径两侧",
+      "path": "gallery/gamelabz-tower-defense/015080.png",
+      "sha256": "sha256:b67625a810a242d1d004af8193c3de670e3c22a844024932afc075f349c71cc3"
+    },
+    {
+      "n": 161234,
+      "text": "第 62 波，前排敌人已绕过第一个回弯",
+      "path": "gallery/gamelabz-tower-defense/161234.png",
+      "sha256": "sha256:a99c07eaf8284f34a1dab89eb616971d950a717ef3d39c1dd1e627bc81cae669"
+    },
+    {
+      "n": 399260,
+      "text": "第 100 波，敌人闯到底部直道，基地仍有 20 点生命",
+      "path": "gallery/gamelabz-tower-defense/399260.png",
+      "sha256": "sha256:e0e5b2d2349711413e1ac7359bddf2fca95bde35dd3f704ca48b97cc028d2b74"
+    },
+    {
+      "n": 513510,
+      "text": "第 114 波，基地生命降到 17 点",
+      "path": "gallery/gamelabz-tower-defense/513510.png",
+      "sha256": "sha256:569efe071d2701537f58fdbbe986b913d4c25445053fbac12fe384c9f3e622b3"
+    },
+    {
+      "n": 522500,
+      "text": "第 115 波，36 枚子弹在飞，基地只剩 7 点生命",
+      "path": "gallery/gamelabz-tower-defense/522500.png",
+      "sha256": "sha256:975c06a4b2663e8820cc4b51d9c26df22414d2f275ec054763bf17b7f512b72b"
+    },
+    {
+      "n": 528984,
+      "text": "第 116 波，基地生命归零，场上还剩 9 名敌人",
+      "path": "gallery/gamelabz-tower-defense/528984.png",
+      "sha256": "sha256:66cde2626d9f9f14e59b679d3188b1ae0911385b9436ae47e7830bcdbb96c6ed"
+    }
+  ],
+  "dimensions": [
+    520,
+    520
+  ],
+  "observed_hash": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64",
+  "adapter_replay": {
+    "observed_hash": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64",
+    "score": 115,
+    "steps": 528984,
+    "verifier_sha256": "sha256:30c685fbf5114b8cd035be2e3d3993d67cc09edaa6d6fdaedf49c1849b3018e9",
+    "exact": true,
+    "result": {
+      "game_id": "ext_tower_defense",
+      "commit_sha": "8caa9483da02a1c729ae1bf54f38e7fa158c5783",
+      "target_wave": 120,
+      "solved": false,
+      "wave_reached": 116,
+      "waves_cleared": 115,
+      "lives": 0,
+      "money": 109862,
+      "towers_built": 89,
+      "active_enemies": 9,
+      "active_bullets": 34,
+      "rendered_towers": 89,
+      "frames": 528984,
+      "over": true,
+      "message": "Base destroyed!"
+    }
+  },
+  "scope": "The observed hash covers the benchmark simulation. PNG bytes and input file have separate SHA-256 digests.",
+  "capture_evidence": {
+    "upstream": "gamelabz/html5-game-tower-defense",
+    "renderer": "game.js / draw() / native Canvas2D (520 x 520)",
+    "adapter_sha256": "sha256:4084ca2d61684a5b38e76d3031cc1b37b09f941efb84866b843d1d3232032dd4",
+    "capture_sha256": "sha256:50d719837b3d53e5eea6d7a23333f093e9c62f64e22a53cf199bb4b5bcda7394",
+    "canvas_version": "1.2.1",
+    "node": "v26.3.0",
+    "action_count": 321,
+    "game_js_sha256": "sha256:aafc501e877d5e06a3dbf78013bdc81da28b76529c842d9be961c5ddde199433",
+    "samples": [
+      {
+        "n": 300,
+        "sha256": "sha256:993c0083332906f6e6084cd3587afd2ec2e4ec1a5efa4e8c946127d6cc21415b",
+        "state_sha256": "sha256:3b30e55f7992b2a2d0b40b52718ade44c4f0356f502ebb464729c89fc5eea5a2",
+        "wave": 1,
+        "cleared": 0,
+        "lives": 20,
+        "money": 34,
+        "towers": 3,
+        "enemies": 5,
+        "bullets": 0,
+        "message": "Wave 1 incoming!"
+      },
+      {
+        "n": 5406,
+        "sha256": "sha256:1bde011769485ce0b971eb0cd20923eb0e1a6e85b27006fe96aa5d59fe456449",
+        "state_sha256": "sha256:502547e6e9e0e70a7a415bd9c861d2e27cb44b519a5eb731f1899f591911c106",
+        "wave": 8,
+        "cleared": 7,
+        "lives": 20,
+        "money": 94,
+        "towers": 29,
+        "enemies": 4,
+        "bullets": 1,
+        "message": "Wave 8 incoming!"
+      },
+      {
+        "n": 15080,
+        "sha256": "sha256:b67625a810a242d1d004af8193c3de670e3c22a844024932afc075f349c71cc3",
+        "state_sha256": "sha256:4549acb5091f12466ce066cc483babc6e4194a955b1e8d98503833d6e9ee0801",
+        "wave": 16,
+        "cleared": 15,
+        "lives": 20,
+        "money": 254,
+        "towers": 89,
+        "enemies": 2,
+        "bullets": 2,
+        "message": "Wave 16 incoming!"
+      },
+      {
+        "n": 161234,
+        "sha256": "sha256:a99c07eaf8284f34a1dab89eb616971d950a717ef3d39c1dd1e627bc81cae669",
+        "state_sha256": "sha256:3f5d53b53edd0faeacfa3ad84100b80d5128007c48cb1f85fb4ab0aa6700fd37",
+        "wave": 62,
+        "cleared": 61,
+        "lives": 20,
+        "money": 31174,
+        "towers": 89,
+        "enemies": 6,
+        "bullets": 22,
+        "message": "Wave 62 incoming!"
+      },
+      {
+        "n": 399260,
+        "sha256": "sha256:e0e5b2d2349711413e1ac7359bddf2fca95bde35dd3f704ca48b97cc028d2b74",
+        "state_sha256": "sha256:675e90e457f93d5189da81c8367f45fdd377efce658ca101b75c7b4505f67b25",
+        "wave": 100,
+        "cleared": 99,
+        "lives": 20,
+        "money": 82174,
+        "towers": 89,
+        "enemies": 8,
+        "bullets": 25,
+        "message": "Wave 100 incoming!"
+      },
+      {
+        "n": 513510,
+        "sha256": "sha256:569efe071d2701537f58fdbbe986b913d4c25445053fbac12fe384c9f3e622b3",
+        "state_sha256": "sha256:abb89644c1fbd595f7155053a40142666f267b6dc7f5fa75a3061e90ca20eff4",
+        "wave": 114,
+        "cleared": 113,
+        "lives": 17,
+        "money": 106694,
+        "towers": 89,
+        "enemies": 8,
+        "bullets": 29,
+        "message": "Wave 114 incoming!"
+      },
+      {
+        "n": 522500,
+        "sha256": "sha256:975c06a4b2663e8820cc4b51d9c26df22414d2f275ec054763bf17b7f512b72b",
+        "state_sha256": "sha256:d37188c3b4347436bb0fba943e5b390f9dfdcbabb9789d60a3ed0d50dc3e5a2a",
+        "wave": 115,
+        "cleared": 114,
+        "lives": 7,
+        "money": 108550,
+        "towers": 89,
+        "enemies": 8,
+        "bullets": 36,
+        "message": "Wave 115 incoming!"
+      },
+      {
+        "n": 528984,
+        "sha256": "sha256:66cde2626d9f9f14e59b679d3188b1ae0911385b9436ae47e7830bcdbb96c6ed",
+        "state_sha256": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64",
+        "wave": 116,
+        "cleared": 115,
+        "lives": 0,
+        "money": 109862,
+        "towers": 89,
+        "enemies": 9,
+        "bullets": 34,
+        "message": "Base destroyed!"
+      }
+    ]
+  }
+}

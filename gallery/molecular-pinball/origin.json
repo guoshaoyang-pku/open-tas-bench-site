@@ -1,0 +1,599 @@
+{
+  "run_file": "submissions/runs/ext_js_molecular_pinball_level_12_tas.json",
+  "run_sha256": "sha256:3c502eb3218cba9a8b331889d1547bd38ff93ae15bad6df23aa65d949553f362",
+  "game_id": "ext_js_molecular_pinball",
+  "source": "96d64c5cc2f9533a49f1c7919265c6d4dec1b472",
+  "level_id": "level_12_tas",
+  "rng_seed": 11141,
+  "agent_id": "tas_physics_chem_search",
+  "steps": 67,
+  "score": 180,
+  "actions_sha256": "sha256:dddfbd4761dfd76642125680341546dda3e7cdfab032952f7f4140a05b0b9f91",
+  "state_sha256": "sha256:4cd3cb7531f8df8ceedfe9bda0a9e033e824b8c7998e952790d3dc5aabbec622",
+  "observed_hash": "sha256:36e616cd3ee2dbbec0f77d868961260f7576326fed36b55664b628fe24aa1e5d",
+  "adapter_hash": "sha256:36e616cd3ee2dbbec0f77d868961260f7576326fed36b55664b628fe24aa1e5d",
+  "adapter_sha256": "sha256:ebc5505d55843dc4f10b9947445d22fab60bcc528ce306e8c0592a02f4b9f4eb",
+  "terminal": {
+    "solved": true,
+    "exitReached": true,
+    "matched": true,
+    "shattered": false,
+    "frames": 67,
+    "finalMolecule": "ethanenitrile",
+    "finalPos": {
+      "x": 521.593308,
+      "y": 18.568387
+    },
+    "finalVel": {
+      "x": 7.481628,
+      "y": -7.562404
+    },
+    "finalTemp": 300,
+    "finalKE": 56.582353,
+    "finalScore": 180,
+    "transforms": 1,
+    "transformIds": [
+      "ethanenitrile"
+    ],
+    "traceHash": "sha256:2b94c271e495a450c75ee32ad60571c590243d884bdcdce56223bf69d085f159"
+  },
+  "trace_sha256": "sha256:c1f60b3a664cff7d29d454d0191356ed527f3ea89daa00fc453654362d8cf1be",
+  "stars": 3,
+  "score_breakdown": {
+    "targetReached": 100,
+    "transformBonus": 15,
+    "efficiencyBonus": 25,
+    "speedBonus": 20,
+    "invalidPenalty": 0,
+    "shatterPenalty": 0,
+    "placementEconomy": 20,
+    "totalReward": 180
+  },
+  "samplePoints": [
+    {
+      "f": 1,
+      "x": 92.349458,
+      "y": 491.501342,
+      "ke": 111.994109,
+      "t": 300,
+      "mol": "chloroethane"
+    },
+    {
+      "f": 11,
+      "x": 189.908475,
+      "y": 473.606669,
+      "ke": 128.111772,
+      "t": 300,
+      "mol": "chloroethane"
+    },
+    {
+      "f": 21,
+      "x": 214.069315,
+      "y": 537.111684,
+      "ke": 121.817972,
+      "t": 300,
+      "mol": "chloroethane"
+    },
+    {
+      "f": 31,
+      "x": 247.414004,
+      "y": 392.686686,
+      "ke": 119.013023,
+      "t": 300,
+      "mol": "chloroethane"
+    },
+    {
+      "f": 41,
+      "x": 324.56813,
+      "y": 267.862989,
+      "ke": 98.066122,
+      "t": 300,
+      "mol": "chloroethane"
+    },
+    {
+      "f": 51,
+      "x": 400.954178,
+      "y": 159.203407,
+      "ke": 79.934682,
+      "t": 300,
+      "mol": "ethanenitrile"
+    },
+    {
+      "f": 61,
+      "x": 476.579794,
+      "y": 66.547023,
+      "ke": 64.53903,
+      "t": 300,
+      "mol": "ethanenitrile"
+    },
+    {
+      "f": 67,
+      "x": 521.593308,
+      "y": 18.568387,
+      "ke": 56.582353,
+      "t": 300,
+      "mol": "ethanenitrile"
+    }
+  ],
+  "actions": [
+    {
+      "tick": 0,
+      "action": "launch",
+      "angle": -0.608901,
+      "power": 15.066528,
+      "placed": []
+    }
+  ],
+  "upstream": {
+    "repository": "niket-sharma/MolecularPinball",
+    "commit": "96d64c5cc2f9533a49f1c7919265c6d4dec1b472",
+    "tree": "6dd0f603f4e6c643ed2bc1409d478357e3289128",
+    "license": "MIT",
+    "notice": "MIT License\n\nCopyright (c) 2026 Niket Sharma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "files_sha256": {
+      "LICENSE": "sha256:8f316f913712f6884819065dfdd97580002ccdb46a2e670bef4c156b6f1a46ae",
+      "MolecularPinball/src/data/catalystTypes.ts": "sha256:b2b13c5b238a7a443f86e87ed0ae1a59559c7cbea2e113cbb448b9e3dc2e7ded",
+      "MolecularPinball/src/data/levels.ts": "sha256:d6b52224558c6d7a499d0363650ab7a5b104ea39b4078a968b52801cbb3b7aaa",
+      "MolecularPinball/src/data/moleculeLibrary.ts": "sha256:2b7401518b2645ae7e4ee90462959916ee8354d71949851c8be39bacd31ea3a9",
+      "MolecularPinball/src/engine/chemistry/catalystCheck.ts": "sha256:1df3964f7a4a3736adcb7a0126b2299014b2ee0da126605ac34c8709c4f57902",
+      "MolecularPinball/src/engine/chemistry/molecules.ts": "sha256:8e877e8a52fe2c67153919930bfee4aab3eeb01d722a36e94d6d3a465f3f80ee",
+      "MolecularPinball/src/engine/physics/collisions.ts": "sha256:0e097aa949447742f74646f8544e3c7633a5063825cdce48627d0de4d6152048",
+      "MolecularPinball/src/engine/physics/forces.ts": "sha256:abfa631a3830ab725300ecaf55d023bfde60e862a8fc775cbee761b25049b616",
+      "MolecularPinball/src/engine/physics/particle.ts": "sha256:de5305cc8271adc17feca53161ca1087a5d632ae4585890808ca5f3c3dc426ba",
+      "MolecularPinball/src/engine/physics/world.ts": "sha256:948084fad8e348748a0994bbba1b55d581aa1658a43cb97025aad5bbbc66e1c3",
+      "MolecularPinball/src/engine/scoring.ts": "sha256:eb6b8485134e2c0a9b1bfed68793672b5858e65d858a2c85b6fdbefe6016a137",
+      "MolecularPinball/src/renderer/CanvasRenderer.ts": "sha256:747c63d2b1097fabc7d71da5bfd26b0f92312f4448730017a909f72aaca1d829",
+      "MolecularPinball/src/renderer/drawCatalyst.ts": "sha256:a7afe1d75753b8ceb3c4a6adb04b70eac41f4409862f960adcc199efc512b67f",
+      "MolecularPinball/src/renderer/drawEffects.ts": "sha256:a2beace894c1be10d7660affe79e23146d7b56ba765514a6530455d7b36bed74",
+      "MolecularPinball/src/renderer/drawMolecule.ts": "sha256:27f203c361af5470f1eec92776fccd2c0dfd8e1c7d1d9dbb5d94a814d9144df4",
+      "MolecularPinball/src/renderer/drawObjects.ts": "sha256:9b855af72b83f9d36b7bca2164262d33f70935430b8810c67d1c9faa92f040a8",
+      "MolecularPinball/src/renderer/particles.ts": "sha256:59ed07233376291f2f6815006fe5337e45b002495ce0efa8ad806faeebb091cf",
+      "MolecularPinball/src/utils/colors.ts": "sha256:5a51bb32050a1cf3e672b175e6749b60749683b7fb68bd1b011def0c5443cffa",
+      "MolecularPinball/src/utils/levelBuilder.ts": "sha256:e369424b940eaf212920a133d416fe7197c5d12076df57800c46504b18b2d992",
+      "MolecularPinball/src/utils/vector.ts": "sha256:05c2437b99ce6f96994ea9a9a609d037641dde24e4f61bbf8953bb84beecee4d"
+    }
+  },
+  "renderer": "MolecularPinball/src/renderer/CanvasRenderer.ts renderScene + drawEffects.ts emitShockwave. Unmodified stepWorld at timeScale 1. No React slow motion, menus or results panel. Upstream 900x600 canvas PNG.",
+  "tick_rate_hz": 60,
+  "trace_format": "JSON.stringify(row) + LF. Physics frame, x/y, kinetic energy, temperature, molecule ID, vx/vy, alive, exit, shatter, transformations, full trail. Physics values rounded to six decimals.",
+  "captures": {
+    "engine": "161.0.8219.4",
+    "pass_steps": 67,
+    "trace_sha256": "sha256:c1f60b3a664cff7d29d454d0191356ed527f3ea89daa00fc453654362d8cf1be",
+    "frames": [
+      {
+        "n": 4,
+        "file": "000004.png",
+        "sha256": "sha256:cb8e3f18f7dd5b5a578c6da7b89df211463acc8884f63a86f9f67711fc1b612f",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 4,
+          "x": 129.323785,
+          "y": 466.955052,
+          "ke": 107.636195,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 12.309367,
+          "vy": -7.984477,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 8,
+        "file": "000008.png",
+        "sha256": "sha256:e3006728ac0527f17ab3ddb0088bf26c4b52c4e1559832567bacd207e586e7b6",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 8,
+          "x": 178.450571,
+          "y": 436.43669,
+          "ke": 102.196479,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 12.260203,
+          "vy": -7.353936,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 13,
+        "file": "000013.png",
+        "sha256": "sha256:04230efc3af655eeae6d9b75ce76f2c5b7358f8225fa38364b282c9d051fbac2",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 13,
+          "x": 194.760001,
+          "y": 505.585042,
+          "ke": 132.376067,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 2.423943,
+          "vy": 16.089644,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 18,
+        "file": "000018.png",
+        "sha256": "sha256:5a1bd553a2d5d30dab1a9dd6bc441bb05196a06ee097625d0720c6c2b29f0b62",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 18,
+          "x": 206.846428,
+          "y": 584,
+          "ke": 129.622653,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 2.411847,
+          "vy": -15.919431,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 23,
+        "file": "000023.png",
+        "sha256": "sha256:4107a7bd3901215cdeafbab119052329ab238afe87beb98afcf9735ae4038eae",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 23,
+          "x": 218.872543,
+          "y": 506.67984,
+          "ke": 116.764586,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 2.399812,
+          "vy": -15.092053,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 30,
+        "file": "000030.png",
+        "sha256": "sha256:fe2e53a18386d4d300cefe7c0456064bac1d9373b70e6097d5cb3554ebea9d4d",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 30,
+          "x": 239.65605,
+          "y": 406.064325,
+          "ke": 121.265686,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 7.763777,
+          "vy": -13.50019,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 36,
+        "file": "000036.png",
+        "sha256": "sha256:b2fb49b3e1cecf17837654f8c832904a11302fa82d3406d6e0067e5f05440dc8",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 36,
+          "x": 286.087558,
+          "y": 328.244203,
+          "ke": 108.182588,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 7.717311,
+          "vy": -12.522312,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 45,
+        "file": "000045.png",
+        "sha256": "sha256:c3521d25fc03742c340643851a3e6f28a497a54f6eecb911f2fcce5863ec2669",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 45,
+          "x": 355.214289,
+          "y": 222.46851,
+          "ke": 90.480194,
+          "t": 300,
+          "mol": "chloroethane",
+          "vx": 7.648132,
+          "vy": -11.066457,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 51,
+        "file": "000051.png",
+        "sha256": "sha256:6f522da1988236876b6e2d9e46afd05694b62ea7a231481d8a33a3ed82c656b3",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 51,
+          "x": 400.954178,
+          "y": 159.203407,
+          "ke": 79.934682,
+          "t": 300,
+          "mol": "ethanenitrile",
+          "vx": 7.602358,
+          "vy": -10.103144,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": [
+            [
+              "cat1",
+              "chloroethane",
+              "ethanenitrile"
+            ]
+          ]
+        }
+      },
+      {
+        "n": 56,
+        "file": "000056.png",
+        "sha256": "sha256:70ad47ac550e5d6d1538a13b52a4ff02a13711f148e676ee25066780f5a95b94",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 56,
+          "x": 438.861565,
+          "y": 110.88481,
+          "ke": 71.899791,
+          "t": 300,
+          "mol": "ethanenitrile",
+          "vx": 7.564422,
+          "vy": -9.304789,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 62,
+        "file": "000062.png",
+        "sha256": "sha256:f49793b7d9f9012a5ad43a66f7e22d964f33dd7052003ad7aad01b129e9e619e",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 62,
+          "x": 484.100824,
+          "y": 58.155413,
+          "ke": 63.14692,
+          "t": 300,
+          "mol": "ethanenitrile",
+          "vx": 7.519149,
+          "vy": -8.35202,
+          "alive": true,
+          "exit": false,
+          "shattered": false,
+          "changes": []
+        }
+      },
+      {
+        "n": 67,
+        "file": "000067.png",
+        "sha256": "sha256:430d03a85346dc36a0c3be57a930bc35bafc6e929a6e2ddee1c535fb8628ccdb",
+        "size": [
+          900,
+          600
+        ],
+        "state": {
+          "f": 67,
+          "x": 521.593308,
+          "y": 18.568387,
+          "ke": 56.582353,
+          "t": 300,
+          "mol": "ethanenitrile",
+          "vx": 7.481628,
+          "vy": -7.562404,
+          "alive": true,
+          "exit": true,
+          "shattered": false,
+          "changes": []
+        }
+      }
+    ],
+    "resources": [],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "visual_rng_seed": 11141,
+    "init_sha256": "sha256:8bef3b0f43e3f4fd7b9fdb53c0219f4521ca6032a2a884b2f6bda7049b9dc4e6"
+  },
+  "repeated_trace_sha256": {
+    "node_a": "sha256:c1f60b3a664cff7d29d454d0191356ed527f3ea89daa00fc453654362d8cf1be",
+    "node_b": "sha256:c1f60b3a664cff7d29d454d0191356ed527f3ea89daa00fc453654362d8cf1be",
+    "browser_a": "sha256:c1f60b3a664cff7d29d454d0191356ed527f3ea89daa00fc453654362d8cf1be",
+    "browser_b": "sha256:c1f60b3a664cff7d29d454d0191356ed527f3ea89daa00fc453654362d8cf1be"
+  },
+  "node_receipts_sha256": [
+    "sha256:2209c0aa2862732a942ba4c0a1a844376fbd89c754befd9b12342aea7c79b1a3",
+    "sha256:2209c0aa2862732a942ba4c0a1a844376fbd89c754befd9b12342aea7c79b1a3"
+  ],
+  "image_receipts_sha256": [
+    "sha256:950a890297919eafd903f675aef763bd8bd72dccd9995906b1c91b53c92406ca",
+    "sha256:950a890297919eafd903f675aef763bd8bd72dccd9995906b1c91b53c92406ca"
+  ],
+  "frames_manifest_sha256": "sha256:18e8b9b7dc5fdb45cd45e80303c94251e4e7d95fb15e715524105a11456ec708",
+  "replay_code_sha256": {
+    "check.mjs": "sha256:1964953df37c9730ae95be41201db96a988ac1bde6f0206197f023484739cf51",
+    "capture.py": "sha256:aa22849ea8d9a99b6d02a0bd78818dd6e52e9e0f63e2aa4a33d25b18a7b05012",
+    "board.mjs": "sha256:105dead2887ba2a730b8de4d2b23f292417f424b2fed87081d1271c74234742e",
+    "field.mjs": "sha256:3207def2cd0c1001975fd2d679d87e6fde723eb759359af1f6e12da419584e6b",
+    "capture.mjs": "sha256:62a26c9cbfe3efe1811a6ca886651a9df239d337912e4da4d7ec6f60df1cd04a"
+  },
+  "rng_helper_sha256": "sha256:bfc8d343d86268fc0a90662be7fa9bc72c1453457e431328dc5b8ada934dea19",
+  "events": [
+    {
+      "f": 8,
+      "x": 178.450571,
+      "y": 436.43669,
+      "ke": 102.196479,
+      "t": 300,
+      "mol": "chloroethane",
+      "vx": 12.260203,
+      "vy": -7.353936,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": []
+    },
+    {
+      "f": 9,
+      "x": 185.047232,
+      "y": 442.164694,
+      "ke": 123.910999,
+      "t": 300,
+      "mol": "chloroethane",
+      "vx": 2.433663,
+      "vy": 15.553112,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": []
+    },
+    {
+      "f": 17,
+      "x": 204.433977,
+      "y": 571.146694,
+      "ke": 141.093564,
+      "t": 300,
+      "mol": "chloroethane",
+      "vx": 2.414262,
+      "vy": 16.624033,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": []
+    },
+    {
+      "f": 18,
+      "x": 206.846428,
+      "y": 584,
+      "ke": 129.622653,
+      "t": 300,
+      "mol": "chloroethane",
+      "vx": 2.411847,
+      "vy": -15.919431,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": []
+    },
+    {
+      "f": 29,
+      "x": 233.224694,
+      "y": 419.339532,
+      "ke": 102.315724,
+      "t": 300,
+      "mol": "chloroethane",
+      "vx": 2.385449,
+      "vy": -14.104647,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": []
+    },
+    {
+      "f": 30,
+      "x": 239.65605,
+      "y": 406.064325,
+      "ke": 121.265686,
+      "t": 300,
+      "mol": "chloroethane",
+      "vx": 7.763777,
+      "vy": -13.50019,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": []
+    },
+    {
+      "f": 51,
+      "x": 400.954178,
+      "y": 159.203407,
+      "ke": 79.934682,
+      "t": 300,
+      "mol": "ethanenitrile",
+      "vx": 7.602358,
+      "vy": -10.103144,
+      "alive": true,
+      "exit": false,
+      "shattered": false,
+      "changes": [
+        [
+          "cat1",
+          "chloroethane",
+          "ethanenitrile"
+        ]
+      ]
+    },
+    {
+      "f": 67,
+      "x": 521.593308,
+      "y": 18.568387,
+      "ke": 56.582353,
+      "t": 300,
+      "mol": "ethanenitrile",
+      "vx": 7.481628,
+      "vy": -7.562404,
+      "alive": true,
+      "exit": true,
+      "shattered": false,
+      "changes": []
+    }
+  ],
+  "bundle_sha256": "sha256:898f92911f1257dbe1755f47fcac4b52271d58c7efb8802a67c1cc1316b93b4a",
+  "clock": "Date.now = floor(step * 1000 / 60) for the renderer only",
+  "game_canvas_reference_sha256": "sha256:1e06f87512705d45bf299ae12ca93019386499dd5f79702d1c8e742f40298705"
+}

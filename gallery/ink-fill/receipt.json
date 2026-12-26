@@ -1,0 +1,1214 @@
+{
+  "game_id": "ext_ink_fill",
+  "run_file": "submissions/runs/ext_ink_fill_boss_final_greedy_1ply_heuristic.json",
+  "source": "9ac8f362e4cf9a2b215fae2e80adfe26bbecb7e7",
+  "run_sha256": "sha256:3beb79d6e6d020dd3a29a521344a15ed4e4d334e2ca9901a2147d8f06480f31c",
+  "determinism_hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20",
+  "observed_hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20",
+  "source_equals_git_head": true,
+  "level_id": "boss-final",
+  "rng_seed": 0,
+  "input_count": 5,
+  "actions_sha256": "sha256:cd847737323f78fd035083838cc563f0a355fd9eb2a6024fed92f180822d2d86",
+  "tick_rate_hz": 120,
+  "adapters": {
+    "harness/adapters/ext_ink_fill/run_and_verify.js": "sha256:47faf3107444098634fe185bfd3f8f5955a2b7d0f9a30d732de77bbe73a18cb5"
+  },
+  "client_files": {
+    "index.html": "sha256:b76864bab37d43630aef6002e61f51c422bc748d2366c5a2627e83db39c1dada",
+    "tools/campaign.cjs": "sha256:bdde763be709128c2158be988e6abd5687f06e1622ce7ae9cd4632e3bc52a4d0",
+    "tests/campaign-certificate.json": "sha256:3370999d80963621e0f0e564c2cc9000cda5ca545234aa658bcfedd3c4fe393d"
+  },
+  "node": "v26.3.0",
+  "browser": "161.0.8219.4",
+  "renderer": {
+    "resultPanelRefreshes": 133,
+    "stars": 3
+  },
+  "method": "Original index.html with default PLAIN_VISUALS, stage index 51. beginShot and frame at fixed 120 Hz with original hit pauses. Independent quiet cloneWorld replay. SHA-256 of all 38,400 grid bytes per tick, entity positions, velocities, RNG, elapsed time, event sequence, HP and ink counters. Screenshot includes HUD and settled CSS transitions. Leaderboard digest uses serializeWorldState, including final grid, rounded actor data, event count and physical step count.",
+  "size": [
+    1100,
+    740
+  ],
+  "reference": {
+    "fingerprint": "42343bf59eda82bbb9f60c77833657c69316e86cd7a61ae7395b95498d7e3bbe",
+    "win": true,
+    "stars": 3,
+    "shots": 5,
+    "executedShots": 5,
+    "lives": 3,
+    "coveragePct": 100,
+    "bossHpRemaining": 0,
+    "enemiesRemaining": 0,
+    "totalFrames": 1881,
+    "endReason": "win",
+    "hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20"
+  },
+  "events": {
+    "blade_hits": [
+      57,
+      662,
+      966,
+      1261
+    ],
+    "events": [
+      {
+        "n": 12,
+        "shot": 1,
+        "hp": 4,
+        "events": [
+          {
+            "type": "contact",
+            "t": 0.09722222222222227,
+            "shot": 1,
+            "id": 0,
+            "otherId": 4,
+            "x": 480,
+            "y": 504
+          },
+          {
+            "type": "blade",
+            "t": 0.09722222222222227,
+            "shot": 1,
+            "id": 4,
+            "x": 480,
+            "y": 504,
+            "charges": 1
+          }
+        ]
+      },
+      {
+        "n": 36,
+        "shot": 1,
+        "hp": 4,
+        "events": [
+          {
+            "type": "contact",
+            "t": 0.2972222222222217,
+            "shot": 1,
+            "id": 0,
+            "otherId": 7,
+            "x": 476,
+            "y": 312
+          },
+          {
+            "type": "blade",
+            "t": 0.2972222222222217,
+            "shot": 1,
+            "id": 7,
+            "x": 476,
+            "y": 312,
+            "charges": 2
+          }
+        ]
+      },
+      {
+        "n": 57,
+        "shot": 1,
+        "hp": 3,
+        "events": [
+          {
+            "type": "hurt",
+            "t": 0.47499999999999887,
+            "shot": 1,
+            "id": 1,
+            "kind": "blade",
+            "orbId": null,
+            "x": 476.5812100805227,
+            "y": 127.59335043104976,
+            "hp": 3
+          },
+          {
+            "type": "blade-hit",
+            "t": 0.47499999999999887,
+            "shot": 1,
+            "id": 1,
+            "x": 476.5812100805227,
+            "y": 127.59335043104976,
+            "charges": 1
+          }
+        ]
+      },
+      {
+        "n": 159,
+        "shot": 1,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 1.324999999999996,
+            "shot": 1,
+            "trail": 840,
+            "filled": 359,
+            "cut": true,
+            "x": 531.46184787633,
+            "y": 631.99999
+          }
+        ]
+      },
+      {
+        "n": 390,
+        "shot": 1,
+        "hp": 3,
+        "events": [
+          {
+            "type": "end",
+            "t": 3.2499999999999893,
+            "shot": 1,
+            "reason": "rest"
+          }
+        ]
+      },
+      {
+        "n": 427,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.30277777777777726,
+            "shot": 2,
+            "trail": 544,
+            "filled": 0,
+            "cut": true,
+            "x": 762.1259363014918,
+            "y": 136.00001
+          },
+          {
+            "type": "commit",
+            "t": 0.305555555555555,
+            "shot": 2,
+            "trail": 3,
+            "filled": 0,
+            "cut": false,
+            "x": 763.7283355524327,
+            "y": 137.84005358068444
+          }
+        ]
+      },
+      {
+        "n": 443,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "fuse",
+            "t": 0.44166666666666565,
+            "shot": 2,
+            "id": 3,
+            "x": 816,
+            "y": 316,
+            "r": 96
+          }
+        ]
+      },
+      {
+        "n": 473,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.6916666666666648,
+            "shot": 2,
+            "trail": 286,
+            "filled": 1354,
+            "cut": true,
+            "x": 951.99999,
+            "y": 354.56732109562233
+          }
+        ]
+      },
+      {
+        "n": 474,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.6958333333333314,
+            "shot": 2,
+            "trail": 1,
+            "filled": 0,
+            "cut": false,
+            "x": 950.2947032435935,
+            "y": 356.52551094594185
+          }
+        ]
+      },
+      {
+        "n": 518,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 1.0666666666666635,
+            "shot": 2,
+            "trail": 196,
+            "filled": 649,
+            "cut": true,
+            "x": 821.7066046113302,
+            "y": 503.99999
+          }
+        ]
+      },
+      {
+        "n": 519,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 1.0708333333333302,
+            "shot": 2,
+            "trail": 1,
+            "filled": 0,
+            "cut": false,
+            "x": 820.4971975417089,
+            "y": 502.6112214308782
+          }
+        ]
+      },
+      {
+        "n": 528,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "mine",
+            "t": 1.14583333333333,
+            "shot": 2,
+            "id": 3,
+            "x": 816,
+            "y": 316,
+            "r": 96
+          },
+          {
+            "type": "remove",
+            "t": 1.14583333333333,
+            "shot": 2,
+            "id": 3,
+            "kind": "mine",
+            "orbId": null,
+            "x": 816,
+            "y": 316
+          }
+        ]
+      },
+      {
+        "n": 631,
+        "shot": 2,
+        "hp": 3,
+        "events": [
+          {
+            "type": "commit",
+            "t": 2.008333333333327,
+            "shot": 2,
+            "trail": 267,
+            "filled": 6762,
+            "cut": true,
+            "x": 643.0530271055505,
+            "y": 298.8511369517943
+          }
+        ]
+      },
+      {
+        "n": 662,
+        "shot": 2,
+        "hp": 2,
+        "events": [
+          {
+            "type": "hurt",
+            "t": 2.2666666666666595,
+            "shot": 2,
+            "id": 1,
+            "kind": "blade",
+            "orbId": null,
+            "x": 585.2277999479941,
+            "y": 221.15275150105725,
+            "hp": 2
+          },
+          {
+            "type": "blade-hit",
+            "t": 2.2666666666666595,
+            "shot": 2,
+            "id": 1,
+            "x": 585.2277999479941,
+            "y": 221.15275150105725,
+            "charges": 0
+          }
+        ]
+      },
+      {
+        "n": 665,
+        "shot": 2,
+        "hp": 2,
+        "events": [
+          {
+            "type": "commit",
+            "t": 2.2916666666666594,
+            "shot": 2,
+            "trail": 18,
+            "filled": 0,
+            "cut": false,
+            "x": 619.8051721921092,
+            "y": 273.29463019611495
+          }
+        ]
+      },
+      {
+        "n": 780,
+        "shot": 2,
+        "hp": 2,
+        "events": [
+          {
+            "type": "end",
+            "t": 3.2499999999999893,
+            "shot": 2,
+            "reason": "rest"
+          }
+        ]
+      },
+      {
+        "n": 798,
+        "shot": 3,
+        "hp": 2,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.14444444444444446,
+            "shot": 3,
+            "trail": 41,
+            "filled": 143,
+            "cut": true,
+            "x": 523.35812402674,
+            "y": 420.0663193099057
+          }
+        ]
+      },
+      {
+        "n": 847,
+        "shot": 3,
+        "hp": 2,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.5541666666666653,
+            "shot": 3,
+            "trail": 289,
+            "filled": 1164,
+            "cut": true,
+            "x": 248.66457854612366,
+            "y": 631.99999
+          },
+          {
+            "type": "commit",
+            "t": 0.5583333333333319,
+            "shot": 3,
+            "trail": 1,
+            "filled": 0,
+            "cut": false,
+            "x": 246.34562811843293,
+            "y": 630.2000934745283
+          }
+        ]
+      },
+      {
+        "n": 854,
+        "shot": 3,
+        "hp": 2,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.616666666666665,
+            "shot": 3,
+            "trail": 42,
+            "filled": 35,
+            "cut": true,
+            "x": 216.00001,
+            "y": 605.6886007735492
+          }
+        ]
+      },
+      {
+        "n": 855,
+        "shot": 3,
+        "hp": 2,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.6208333333333317,
+            "shot": 3,
+            "trail": 1,
+            "filled": 0,
+            "cut": false,
+            "x": 218.1936203002776,
+            "y": 603.9859893202978
+          }
+        ]
+      },
+      {
+        "n": 882,
+        "shot": 3,
+        "hp": 2,
+        "events": [
+          {
+            "type": "contact",
+            "t": 0.8458333333333309,
+            "shot": 3,
+            "id": 0,
+            "otherId": 5,
+            "x": 336,
+            "y": 504
+          },
+          {
+            "type": "blade",
+            "t": 0.8458333333333309,
+            "shot": 3,
+            "id": 5,
+            "x": 336,
+            "y": 504,
+            "charges": 1
+          }
+        ]
+      },
+      {
+        "n": 928,
+        "shot": 3,
+        "hp": 2,
+        "events": [
+          {
+            "type": "commit",
+            "t": 1.2333333333333296,
+            "shot": 3,
+            "trail": 310,
+            "filled": 477,
+            "cut": true,
+            "x": 464.9375480593552,
+            "y": 412.47109838014813
+          }
+        ]
+      },
+      {
+        "n": 966,
+        "shot": 3,
+        "hp": 1,
+        "events": [
+          {
+            "type": "hurt",
+            "t": 1.5499999999999952,
+            "shot": 3,
+            "id": 1,
+            "kind": "blade",
+            "orbId": null,
+            "x": 545.015455617082,
+            "y": 289.39506415838497,
+            "hp": 1
+          },
+          {
+            "type": "blade-hit",
+            "t": 1.5499999999999952,
+            "shot": 3,
+            "id": 1,
+            "x": 545.015455617082,
+            "y": 289.39506415838497,
+            "charges": 0
+          }
+        ]
+      },
+      {
+        "n": 968,
+        "shot": 3,
+        "hp": 1,
+        "events": [
+          {
+            "type": "commit",
+            "t": 1.5666666666666618,
+            "shot": 3,
+            "trail": 58,
+            "filled": 82,
+            "cut": true,
+            "x": 550.1498560959552,
+            "y": 351.8728245421454
+          }
+        ]
+      },
+      {
+        "n": 1062,
+        "shot": 3,
+        "hp": 1,
+        "events": [
+          {
+            "type": "contact",
+            "t": 2.3499999999999925,
+            "shot": 3,
+            "id": 0,
+            "otherId": 6,
+            "x": 668,
+            "y": 456
+          },
+          {
+            "type": "blade",
+            "t": 2.3499999999999925,
+            "shot": 3,
+            "id": 6,
+            "x": 668,
+            "y": 456,
+            "charges": 1
+          }
+        ]
+      },
+      {
+        "n": 1170,
+        "shot": 3,
+        "hp": 1,
+        "events": [
+          {
+            "type": "end",
+            "t": 3.2499999999999893,
+            "shot": 3,
+            "reason": "rest"
+          }
+        ]
+      },
+      {
+        "n": 1183,
+        "shot": 4,
+        "hp": 1,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.10277777777777783,
+            "shot": 4,
+            "trail": 2,
+            "filled": 0,
+            "cut": false,
+            "x": 813.9500179325813,
+            "y": 503.99999
+          }
+        ]
+      },
+      {
+        "n": 1261,
+        "shot": 4,
+        "hp": 0,
+        "events": [
+          {
+            "type": "remove",
+            "t": 0.7541666666666645,
+            "shot": 4,
+            "id": 1,
+            "kind": "blade",
+            "orbId": null,
+            "x": 550.3842342079535,
+            "y": 294.0805233037985,
+            "boss": true
+          },
+          {
+            "type": "blade-hit",
+            "t": 0.7541666666666645,
+            "shot": 4,
+            "id": 1,
+            "x": 550.3842342079535,
+            "y": 294.0805233037985,
+            "charges": 0
+          }
+        ]
+      },
+      {
+        "n": 1284,
+        "shot": 4,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.9499999999999972,
+            "shot": 4,
+            "trail": 101,
+            "filled": 236,
+            "cut": true,
+            "x": 507.50635442935356,
+            "y": 280.02466988184693
+          }
+        ]
+      },
+      {
+        "n": 1491,
+        "shot": 4,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 2.6749999999999914,
+            "shot": 4,
+            "trail": 371,
+            "filled": 7735,
+            "cut": true,
+            "x": 131.76499493026347,
+            "y": 136.00001
+          }
+        ]
+      },
+      {
+        "n": 1492,
+        "shot": 4,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 2.6833333333333247,
+            "shot": 4,
+            "trail": 1,
+            "filled": 0,
+            "cut": false,
+            "x": 131.242022201384,
+            "y": 136.2005070685068
+          }
+        ]
+      },
+      {
+        "n": 1560,
+        "shot": 4,
+        "hp": 0,
+        "events": [
+          {
+            "type": "end",
+            "t": 3.2499999999999893,
+            "shot": 4,
+            "reason": "rest"
+          }
+        ]
+      },
+      {
+        "n": 1561,
+        "shot": 5,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.008333333333333333,
+            "shot": 5,
+            "trail": 29,
+            "filled": 3,
+            "cut": true,
+            "x": 108.69759453220554,
+            "y": 136.00001
+          }
+        ]
+      },
+      {
+        "n": 1562,
+        "shot": 5,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.010416666666666666,
+            "shot": 5,
+            "trail": 1,
+            "filled": 0,
+            "cut": false,
+            "x": 108.20663834160003,
+            "y": 138.3065039371526
+          }
+        ]
+      },
+      {
+        "n": 1571,
+        "shot": 5,
+        "hp": 0,
+        "events": [
+          {
+            "type": "fuse",
+            "t": 0.0916666666666667,
+            "shot": 5,
+            "id": 2,
+            "x": 128,
+            "y": 312,
+            "r": 96
+          }
+        ]
+      },
+      {
+        "n": 1608,
+        "shot": 5,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 0.39999999999999913,
+            "shot": 5,
+            "trail": 366,
+            "filled": 1476,
+            "cut": true,
+            "x": 30.24746243669857,
+            "y": 503.99999
+          }
+        ]
+      },
+      {
+        "n": 1656,
+        "shot": 5,
+        "hp": 0,
+        "events": [
+          {
+            "type": "mine",
+            "t": 0.7958333333333311,
+            "shot": 5,
+            "id": 2,
+            "x": 128,
+            "y": 312,
+            "r": 96
+          },
+          {
+            "type": "remove",
+            "t": 0.7958333333333311,
+            "shot": 5,
+            "id": 2,
+            "kind": "mine",
+            "orbId": null,
+            "x": 128,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "n": 1881,
+        "shot": 5,
+        "hp": 0,
+        "events": [
+          {
+            "type": "commit",
+            "t": 2.6749999999999914,
+            "shot": 5,
+            "trail": 258,
+            "filled": 7242,
+            "cut": true,
+            "x": 142.58615264829314,
+            "y": 503.99999
+          },
+          {
+            "type": "end",
+            "t": 2.6749999999999914,
+            "shot": 5,
+            "reason": "result-or-tear"
+          }
+        ]
+      }
+    ]
+  },
+  "selected": [
+    {
+      "frame": {
+        "n": 0,
+        "text": "红球在底边，首领有 4 点生命，两侧各有一枚地雷",
+        "path": "gallery/ink-fill/000000.png",
+        "sha256": "sha256:d88749099d92e980406b6520738687cb930d1d6da56972308be3b012c9f16d9d"
+      },
+      "state": {
+        "n": 0,
+        "shot": 0,
+        "xy": [
+          480,
+          632
+        ],
+        "hp": 4,
+        "enemies": 3,
+        "blade": 0,
+        "ink": 0,
+        "wet": 0,
+        "playable": 31744,
+        "moving": false,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 54,
+        "text": "第一发沿中线穿过两枚刀刃，直逼首领",
+        "path": "gallery/ink-fill/000054.png",
+        "sha256": "sha256:1fe4c10935ec73a2876331cca18cd7eb6b2d17edf51ba5da140ef14e1cdcdc41"
+      },
+      "state": {
+        "n": 54,
+        "shot": 1,
+        "xy": [
+          480,
+          206.18727022161
+        ],
+        "hp": 4,
+        "enemies": 3,
+        "blade": 2,
+        "ink": 0,
+        "wet": 438,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 65,
+        "text": "第一次命中，首领闪红，球上还留着一枚刀刃",
+        "path": "gallery/ink-fill/000065.png",
+        "sha256": "sha256:45c251f30d8d33adecef57929627204b062d6128becd813f00709acf39ef3cfb"
+      },
+      "state": {
+        "n": 65,
+        "shot": 1,
+        "xy": [
+          485.6128898847575,
+          235.72480814113825
+        ],
+        "hp": 3,
+        "enemies": 3,
+        "blade": 1,
+        "ink": 0,
+        "wet": 468,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 445,
+        "text": "第二发从右上折返，右侧地雷亮起红圈",
+        "path": "gallery/ink-fill/000445.png",
+        "sha256": "sha256:3260b35730349d54eab9481b4b89fd8ce1e04768a584ca098e534bfa0dd47905"
+      },
+      "state": {
+        "n": 445,
+        "shot": 2,
+        "xy": [
+          846.1395326173762,
+          232.47326939555333
+        ],
+        "hp": 3,
+        "enemies": 3,
+        "blade": 1,
+        "ink": 1746,
+        "wet": 123,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 673,
+        "text": "右侧地雷已炸开，第二次命中后首领剩 2 点生命",
+        "path": "gallery/ink-fill/000673.png",
+        "sha256": "sha256:adbbee0084d455aa5300a7a93f360a298c72ea11983021a98f0716415429cccf"
+      },
+      "state": {
+        "n": 673,
+        "shot": 2,
+        "xy": [
+          623.2244558625638,
+          280.0814712128324
+        ],
+        "hp": 2,
+        "enemies": 2,
+        "blade": 0,
+        "ink": 11280,
+        "wet": 1,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 975,
+        "text": "第三发从左下折回，首领只剩最后一点生命",
+        "path": "gallery/ink-fill/000975.png",
+        "sha256": "sha256:731014b12c5f20307ede8c010d0d607c13ac5fdfbdcfbd00330e2e388d86938c"
+      },
+      "state": {
+        "n": 975,
+        "shot": 3,
+        "xy": [
+          562.7567613879031,
+          360.7506494512681
+        ],
+        "hp": 1,
+        "enemies": 2,
+        "blade": 0,
+        "ink": 13923,
+        "wet": 2,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 1259,
+        "text": "第四发沿斜边逼近，红球带着最后一枚刀刃",
+        "path": "gallery/ink-fill/001259.png",
+        "sha256": "sha256:7a741890ca3514d9be6e47e5c9a59961a3e638cbf0fbb527c9f9323fffb69416"
+      },
+      "state": {
+        "n": 1259,
+        "shot": 4,
+        "xy": [
+          613.290739464509,
+          320.58024366632503
+        ],
+        "hp": 1,
+        "enemies": 2,
+        "blade": 1,
+        "ink": 13925,
+        "wet": 0,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 1272,
+        "text": "刀刃击败首领，覆盖率还只有 43%",
+        "path": "gallery/ink-fill/001272.png",
+        "sha256": "sha256:94b548a9a0c82acf5e3589971c5d837786a40ceea930c52740763464479c18cf"
+      },
+      "state": {
+        "n": 1272,
+        "shot": 4,
+        "xy": [
+          555.7791408692756,
+          298.53147078252806
+        ],
+        "hp": 0,
+        "enemies": 1,
+        "blade": 0,
+        "ink": 13925,
+        "wet": 50,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 1515,
+        "text": "球撞上左上角的内壁，封住顶端大片空白，覆盖率升至 70%",
+        "path": "gallery/ink-fill/001515.png",
+        "sha256": "sha256:6b270f5e40fbe97d1acba2996d11d40b8fe16b548d39499392a45808dabf12f6"
+      },
+      "state": {
+        "n": 1515,
+        "shot": 4,
+        "xy": [
+          121.15356287081119,
+          140.06821643427733
+        ],
+        "hp": 0,
+        "enemies": 1,
+        "blade": 0,
+        "ink": 22369,
+        "wet": 12,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 1668,
+        "text": "第五发引爆左侧地雷，两枚地雷都已清除",
+        "path": "gallery/ink-fill/001668.png",
+        "sha256": "sha256:3e18e716d05ba02c631140506d36ade8af24f7c8680edb1c0c5083e9edf3a0b9"
+      },
+      "state": {
+        "n": 1668,
+        "shot": 5,
+        "xy": [
+          53.548924099644026,
+          184.7429288643143
+        ],
+        "hp": 0,
+        "enemies": 0,
+        "blade": 0,
+        "ink": 24244,
+        "wet": 0,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 1880,
+        "text": "红线即将接上左下方的边界，覆盖率仍是 76%",
+        "path": "gallery/ink-fill/001880.png",
+        "sha256": "sha256:5b1bf2ed4e30c31425643828a484b8d37e8bb2c10f461d55ac23c53e4a42dd94"
+      },
+      "state": {
+        "n": 1880,
+        "shot": 5,
+        "xy": [
+          142.46788962370042,
+          503.52932380688173
+        ],
+        "hp": 0,
+        "enemies": 0,
+        "blade": 0,
+        "ink": 24244,
+        "wet": 258,
+        "playable": 31744,
+        "moving": true,
+        "events": []
+      }
+    },
+    {
+      "frame": {
+        "n": 1881,
+        "text": "最后一块区域闭合，覆盖率达到 100%，比标准少用一发",
+        "path": "gallery/ink-fill/001881.png",
+        "sha256": "sha256:0f7a4143902ab884f83e89c6f0374a998b204ecf81121881891495619236d2be"
+      },
+      "state": {
+        "n": 1881,
+        "shot": 5,
+        "xy": [
+          142.58615264829314,
+          503.99999
+        ],
+        "hp": 0,
+        "enemies": 0,
+        "blade": 0,
+        "ink": 31744,
+        "wet": 0,
+        "playable": 31744,
+        "moving": false,
+        "events": [
+          {
+            "type": "commit",
+            "t": 2.6749999999999914,
+            "shot": 5,
+            "trail": 258,
+            "filled": 7242,
+            "cut": true,
+            "x": 142.58615264829314,
+            "y": 503.99999
+          },
+          {
+            "type": "end",
+            "t": 2.6749999999999914,
+            "shot": 5,
+            "reason": "result-or-tear"
+          }
+        ]
+      }
+    }
+  ],
+  "trace_definition": "SHA-256 of one lowercase hex state SHA-256 per line including initial state and LF after each. State projection defined in state.js or the Rainbowball adapter getState. Observation vs no-draw is exact within runtime.",
+  "cross_runtime": {
+    "states_differ": 1493,
+    "maxima": {
+      ".enemies[].intent.angle": [
+        8.826273045769994e-15,
+        1260,
+        0.40124605351266524,
+        0.4012460535126564
+      ],
+      ".ball.vx": [
+        3.353761712787673e-12,
+        1608,
+        -168.00630740294056,
+        -168.0063074029372
+      ],
+      ".ball.vy": [
+        1.3642420526593924e-12,
+        1171,
+        405.1976336298397,
+        405.19763362984105
+      ],
+      ".ball.y": [
+        1.1368683772161603e-12,
+        1478,
+        138.84574428376726,
+        138.84574428376612
+      ],
+      ".enemies[].vy": [
+        5.364597654988756e-13,
+        1260,
+        25.983556950875794,
+        25.983556950875258
+      ],
+      ".enemies[].vx": [
+        2.4158453015843406e-13,
+        1260,
+        61.24401646022729,
+        61.244016460227535
+      ],
+      ".shotEvents[].y": [
+        5.684341886080801e-13,
+        1284,
+        280.02466988184693,
+        280.02466988184636
+      ],
+      ".ball.x": [
+        2.4442670110147446e-12,
+        1857,
+        139.26428150424374,
+        139.2642815042413
+      ],
+      ".shotEvents[].x": [
+        2.4442670110147446e-12,
+        1881,
+        142.58615264829314,
+        142.5861526482907
+      ]
+    }
+  },
+  "passes": [
+    {
+      "states": 1882,
+      "reference_trace_sha256": "sha256:dd17008692f6a37324567cb336fc98df0bb7522292ecc7e155d2fba8933a6c70",
+      "trajectory": "sha256:99569f9791a3dd26dd4807fbe18968a55c4da0742d77f781b10f89ae8f4eb3bf",
+      "terminal": "sha256:6f8d156cb3475e8735823eea19ae4b5da2ff50a0a5c1adf36975be80c93590c9",
+      "observed_hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20",
+      "events_file_sha256": "sha256:45238315c9e12cefdaa5c20ce02e6e5513673ab0e04d827e491cd199b7a6638d",
+      "png": {
+        "0": "sha256:d88749099d92e980406b6520738687cb930d1d6da56972308be3b012c9f16d9d",
+        "54": "sha256:1fe4c10935ec73a2876331cca18cd7eb6b2d17edf51ba5da140ef14e1cdcdc41",
+        "65": "sha256:45c251f30d8d33adecef57929627204b062d6128becd813f00709acf39ef3cfb",
+        "445": "sha256:3260b35730349d54eab9481b4b89fd8ce1e04768a584ca098e534bfa0dd47905",
+        "673": "sha256:adbbee0084d455aa5300a7a93f360a298c72ea11983021a98f0716415429cccf",
+        "975": "sha256:731014b12c5f20307ede8c010d0d607c13ac5fdfbdcfbd00330e2e388d86938c",
+        "1259": "sha256:7a741890ca3514d9be6e47e5c9a59961a3e638cbf0fbb527c9f9323fffb69416",
+        "1272": "sha256:94b548a9a0c82acf5e3589971c5d837786a40ceea930c52740763464479c18cf",
+        "1515": "sha256:6b270f5e40fbe97d1acba2996d11d40b8fe16b548d39499392a45808dabf12f6",
+        "1668": "sha256:3e18e716d05ba02c631140506d36ade8af24f7c8680edb1c0c5083e9edf3a0b9",
+        "1880": "sha256:5b1bf2ed4e30c31425643828a484b8d37e8bb2c10f461d55ac23c53e4a42dd94",
+        "1881": "sha256:0f7a4143902ab884f83e89c6f0374a998b204ecf81121881891495619236d2be"
+      }
+    },
+    {
+      "states": 1882,
+      "reference_trace_sha256": "sha256:dd17008692f6a37324567cb336fc98df0bb7522292ecc7e155d2fba8933a6c70",
+      "trajectory": "sha256:99569f9791a3dd26dd4807fbe18968a55c4da0742d77f781b10f89ae8f4eb3bf",
+      "terminal": "sha256:6f8d156cb3475e8735823eea19ae4b5da2ff50a0a5c1adf36975be80c93590c9",
+      "observed_hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20",
+      "events_file_sha256": "sha256:45238315c9e12cefdaa5c20ce02e6e5513673ab0e04d827e491cd199b7a6638d",
+      "png": {
+        "0": "sha256:d88749099d92e980406b6520738687cb930d1d6da56972308be3b012c9f16d9d",
+        "54": "sha256:1fe4c10935ec73a2876331cca18cd7eb6b2d17edf51ba5da140ef14e1cdcdc41",
+        "65": "sha256:45c251f30d8d33adecef57929627204b062d6128becd813f00709acf39ef3cfb",
+        "445": "sha256:3260b35730349d54eab9481b4b89fd8ce1e04768a584ca098e534bfa0dd47905",
+        "673": "sha256:adbbee0084d455aa5300a7a93f360a298c72ea11983021a98f0716415429cccf",
+        "975": "sha256:731014b12c5f20307ede8c010d0d607c13ac5fdfbdcfbd00330e2e388d86938c",
+        "1259": "sha256:7a741890ca3514d9be6e47e5c9a59961a3e638cbf0fbb527c9f9323fffb69416",
+        "1272": "sha256:94b548a9a0c82acf5e3589971c5d837786a40ceea930c52740763464479c18cf",
+        "1515": "sha256:6b270f5e40fbe97d1acba2996d11d40b8fe16b548d39499392a45808dabf12f6",
+        "1668": "sha256:3e18e716d05ba02c631140506d36ade8af24f7c8680edb1c0c5083e9edf3a0b9",
+        "1880": "sha256:5b1bf2ed4e30c31425643828a484b8d37e8bb2c10f461d55ac23c53e4a42dd94",
+        "1881": "sha256:0f7a4143902ab884f83e89c6f0374a998b204ecf81121881891495619236d2be"
+      }
+    }
+  ]
+}

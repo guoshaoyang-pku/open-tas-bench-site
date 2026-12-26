@@ -1,0 +1,900 @@
+{
+  "run_file": "submissions/runs/ext_js_fallstar_pinball_seed42_tas.json",
+  "run_sha256": "sha256:206b8894425d9489b067181e21b2bf822bb6c04e4d16ec6b99bae119b70326be",
+  "game_id": "ext_js_fallstar_pinball",
+  "source": "65a6eff43340ddcd6b44272f2ae864ae558d1892",
+  "actions_json_sha256": "sha256:0a796d97a9683be77606ebded4dc6bca938abff7c3bcc8ade0e060a721781bff",
+  "adapter_sha256": "sha256:effb5b64a74e3d6c8a58e10d6bca7b4a342bca3a568b2b5a7ac59132d5a21207",
+  "runtime": "v22.24.0 x64",
+  "runs": [
+    {
+      "score": 24700100,
+      "night": 38,
+      "ticks": 112500,
+      "actions_sha256": "sha256:0a796d97a9683be77606ebded4dc6bca938abff7c3bcc8ade0e060a721781bff",
+      "state_sha256": "sha256:b9846f655e67fc6db5085117069005ea69ac165de563cfe9c39dd03d177f5f60",
+      "determinism_hash": "sha256:6775d2063808f995755c528bed9166232616198f9b3c7aa47d257073644b72d6"
+    },
+    {
+      "score": 24700100,
+      "night": 38,
+      "ticks": 112500,
+      "actions_sha256": "sha256:0a796d97a9683be77606ebded4dc6bca938abff7c3bcc8ade0e060a721781bff",
+      "state_sha256": "sha256:b9846f655e67fc6db5085117069005ea69ac165de563cfe9c39dd03d177f5f60",
+      "determinism_hash": "sha256:6775d2063808f995755c528bed9166232616198f9b3c7aa47d257073644b72d6"
+    }
+  ],
+  "upstream": {
+    "upstream": "Charbo23/fallstar",
+    "commit": "65a6eff43340ddcd6b44272f2ae864ae558d1892",
+    "files": {
+      "LICENSE": "sha256:3d46258e5513cb5e62ba41dc15d6e517f0fdac47406ed4773cc114801b59b5da",
+      "index.html": "sha256:a7f4f20f116bdc6a29d6e709ccb57ff75ba73e724edb2cc49a3c05325fdd54fd",
+      "package-lock.json": "sha256:507272e925a731ed823686d7fb6184afeaaab413622669be0332a383e30a5a0d",
+      "package.json": "sha256:389e6f976adf259513f42697bcb67d82a33bc9a7fda2368592f803a0f7fb3e2f",
+      "public/fonts/num.woff2": "sha256:f57ab61aefc1dfbecf089279ce1ac7f5012b288b527ab2020b0ee9b05a4887f4",
+      "public/fonts/text.woff2": "sha256:7b35862bd03fc83eba5958c5bd63fd20ca54db338c4e77b845ab31f5bbb1e7af",
+      "public/fonts/title.woff2": "sha256:1070b80bd2799a1b8ad3a6174d3d583db34b1746a6bd1f0415dcb719a0d58f4c",
+      "src/art.ts": "sha256:56b747d48142cbd0f4ce13bef3b3a16f94f3b8af1e9eec85493909167f21762d",
+      "src/backdrop.ts": "sha256:533a70fc70ab4e357a5affb6b0ce9d60f88d743eaf8e701f9b52e40780c1b7af",
+      "src/game.ts": "sha256:db32a1ff0948b51aefc30862c35ae6b15b6bd8ac23c15f97fb70959e6a3b3c7d",
+      "src/help.ts": "sha256:20753af84a134461b14d8f627fa16866c244d65f2e83aaafebdc3e1eb228dc63",
+      "src/input.ts": "sha256:4eb179d2c53f16c216039b83b074881f848a6829a573f5453964be9a41ad622a",
+      "src/main.ts": "sha256:0776af06d670731e25777625b058777889386e6df04c52a5ecfe2dcb1734df3c",
+      "src/models.ts": "sha256:4b5f3c1a272f22a4d9ef66b07f31919bd862ab9b9bfe0c529ac916347671cce0",
+      "src/pacer.ts": "sha256:4e645f24cd712b3de514bd2f95aff4f2d14c2c5f71e9792d52276adb81b7c94f",
+      "src/physics.ts": "sha256:79373372bb4841f1877d43f87e3baccfcefd1e0f85373b43ec349a5de805c15f",
+      "src/post.ts": "sha256:1364debafb33a20093d2ff98971bc031441cf35a55776c011ced64aab3b6306d",
+      "src/shading.ts": "sha256:090c4ea601e58741576b97e8a718db1b8de1c5d024d0aae6576ca1f46b624fb2",
+      "src/shadow.ts": "sha256:f0762463ff610d7e11fc4d19f42fec91a3f17387c07adc99f0cbf4d235613b5b",
+      "src/table.ts": "sha256:c8c38dc7080e179ae2eae160ceb79a4e5b0abfaa9ac363ddf11e9420fedd375a",
+      "src/theme.ts": "sha256:42a963bd1fc049fde15d78a8f98b979f8cd8c870401b23d17ef2a2d109fa5cc9",
+      "src/ui.ts": "sha256:b781f5e3f06e080f45209311dff3a34e63af263358ff23832916eec2ffb6a5f9",
+      "src/view.ts": "sha256:af7886fe6a7b3d4c6c9b1ef67f8f31b9d4700cf0240d6ef9d7d28c0af3eb27ab"
+    }
+  },
+  "renderer": "src/view.ts · View.react/update/render + src/ui.ts UI + index.html HUD",
+  "tick_rate_hz": 125,
+  "rng_seed": 42,
+  "agent_id": "tas_exact_lookahead",
+  "level_id": "seed42_tas",
+  "steps": 112500,
+  "score": 24700100,
+  "trace": {
+    "count": 112500,
+    "trace_sha256": "sha256:aab4b5df2b35222cd64cd54e5a61b15b9107a9d3149ab31c36d20a7594ad126d",
+    "samples": [
+      [
+        100,
+        0,
+        "live",
+        1,
+        [
+          [
+            9.55637765097839,
+            16.246333812894047
+          ]
+        ],
+        0,
+        [
+          "wall"
+        ],
+        false,
+        []
+      ],
+      [
+        222,
+        3000,
+        "live",
+        1,
+        [
+          [
+            4.835897297066048,
+            17.2269494808385
+          ]
+        ],
+        0,
+        [],
+        false,
+        []
+      ],
+      [
+        592,
+        3450,
+        "live",
+        1,
+        [
+          [
+            3.4549751078382798,
+            3.961058162042514
+          ]
+        ],
+        0,
+        [
+          "flipper"
+        ],
+        false,
+        []
+      ],
+      [
+        638,
+        3950,
+        "live",
+        1,
+        [
+          [
+            3.3125927469026273,
+            13.70325351323454
+          ]
+        ],
+        1,
+        [],
+        false,
+        []
+      ],
+      [
+        5258,
+        32070,
+        "home",
+        1,
+        [
+          [
+            4.6,
+            8.6
+          ]
+        ],
+        8,
+        [],
+        false,
+        []
+      ],
+      [
+        5728,
+        32070,
+        "home",
+        1,
+        [
+          [
+            4.6,
+            8.6
+          ]
+        ],
+        8,
+        [],
+        false,
+        []
+      ],
+      [
+        6190,
+        36010,
+        "live",
+        2,
+        [
+          [
+            8.885,
+            5.535258414188995
+          ],
+          [
+            6.312484495004768,
+            3.672975824055197
+          ]
+        ],
+        3,
+        [],
+        false,
+        [
+          "guard"
+        ]
+      ],
+      [
+        12625,
+        205740,
+        "live",
+        4,
+        [
+          [
+            4.129097705936399,
+            9.062665303648803
+          ]
+        ],
+        3,
+        [],
+        true,
+        [
+          "guard",
+          "lamp"
+        ]
+      ],
+      [
+        17110,
+        384980,
+        "live",
+        5,
+        [
+          [
+            3.8197671979254046,
+            11.30622020642951
+          ]
+        ],
+        6,
+        [],
+        false,
+        [
+          "guard",
+          "lamp"
+        ]
+      ],
+      [
+        39200,
+        2372530,
+        "live",
+        12,
+        [
+          [
+            0.33766852773524003,
+            3.925032334868185
+          ]
+        ],
+        0,
+        [],
+        false,
+        [
+          "guard",
+          "lamp",
+          "meteor"
+        ]
+      ],
+      [
+        111390,
+        24272980,
+        "home",
+        37,
+        [
+          [
+            4.6,
+            8.6
+          ]
+        ],
+        8,
+        [],
+        false,
+        [
+          "guard",
+          "lamp",
+          "meteor"
+        ]
+      ],
+      [
+        112500,
+        24700100,
+        "live",
+        38,
+        [
+          [
+            5.510268968009473,
+            18.822641214066792
+          ],
+          [
+            2.528467595461322,
+            11.127697587337243
+          ]
+        ],
+        6,
+        [],
+        true,
+        [
+          "guard",
+          "lamp",
+          "meteor"
+        ]
+      ]
+    ],
+    "observed_hash": "sha256:6775d2063808f995755c528bed9166232616198f9b3c7aa47d257073644b72d6",
+    "columns": "step score phase night balls[x,y] litCount events meteorPresent gifts",
+    "format": "SHA256 over JSON.stringify(row) + LF, one per completed physics step. Separate from the ranked digest.",
+    "repeat_sha256": "sha256:aab4b5df2b35222cd64cd54e5a61b15b9107a9d3149ab31c36d20a7594ad126d"
+  },
+  "selected_frames": {
+    "browser": "161.0.8219.4",
+    "resources": [
+      "src/fallstar/public/fonts/num.woff2",
+      "src/fallstar/public/fonts/text.woff2",
+      "src/fallstar/public/fonts/title.woff2",
+      "work/fallstar/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "size": [
+      720,
+      1080
+    ],
+    "view_data_sha256": "sha256:060f8fa32e121e0f44d9d344332445c87185626abd098cc9a3005c8660e09b28",
+    "client_trace_sha256": null,
+    "frames": [
+      {
+        "n": 100,
+        "sha256": "sha256:f0b65ce47fb542e2edab685bc77a6eb0ae64867eedb5f973cee581a14d04f209",
+        "state": {
+          "step": 100,
+          "score": 0,
+          "night": 1,
+          "phase": "live",
+          "stars": 0,
+          "positions": [
+            [
+              9.55637765097839,
+              16.246333812894047
+            ]
+          ],
+          "terminal": {
+            "ticks": 100,
+            "phase": "live",
+            "score": 0,
+            "night": 1,
+            "balls_left": 3,
+            "lit": "00000000",
+            "gates": "000",
+            "gifts": [],
+            "double_left": 0,
+            "next": -1,
+            "aim": 1,
+            "world_seed": 43,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 9.556378,
+                "y": 16.246334,
+                "vx": -10.575839,
+                "vy": 29.562336,
+                "spin": -5.200258
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 222,
+        "sha256": "sha256:24d4fecd6b6b6cfd513cd0926a952dd0d3cd81c73d5e698356b6cce13c1b43c8",
+        "state": {
+          "step": 222,
+          "score": 3000,
+          "night": 1,
+          "phase": "live",
+          "stars": 0,
+          "positions": [
+            [
+              4.835897297066048,
+              17.2269494808385
+            ]
+          ],
+          "terminal": {
+            "ticks": 222,
+            "phase": "live",
+            "score": 3000,
+            "night": 1,
+            "balls_left": 3,
+            "lit": "00000000",
+            "gates": "010",
+            "gifts": [],
+            "double_left": 0,
+            "next": -1,
+            "aim": -1,
+            "world_seed": 43,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 4.835897,
+                "y": 17.226949,
+                "vx": 5.302935,
+                "vy": -6.583915,
+                "spin": 10.444671
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 592,
+        "sha256": "sha256:ef498723bb0540d47b392e3ccec2fd405a4f0220f4dceb7729a6955cb9bf64ec",
+        "state": {
+          "step": 592,
+          "score": 3450,
+          "night": 1,
+          "phase": "live",
+          "stars": 0,
+          "positions": [
+            [
+              3.4549751078382798,
+              3.961058162042514
+            ]
+          ],
+          "terminal": {
+            "ticks": 592,
+            "phase": "live",
+            "score": 3450,
+            "night": 1,
+            "balls_left": 3,
+            "lit": "00000000",
+            "gates": "011",
+            "gifts": [],
+            "double_left": 0,
+            "next": -1,
+            "aim": -1,
+            "world_seed": 728608805,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 3.454975,
+                "y": 3.961058,
+                "vx": -0.035104,
+                "vy": 29.428062,
+                "spin": -44.906867
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 638,
+        "sha256": "sha256:06dcd31a144197ddc45b2ea7da62438a9d234e2072dff62e36a61cfe0692ed85",
+        "state": {
+          "step": 638,
+          "score": 3950,
+          "night": 1,
+          "phase": "live",
+          "stars": 1,
+          "positions": [
+            [
+              3.3125927469026273,
+              13.70325351323454
+            ]
+          ],
+          "terminal": {
+            "ticks": 638,
+            "phase": "live",
+            "score": 3950,
+            "night": 1,
+            "balls_left": 3,
+            "lit": "00000010",
+            "gates": "011",
+            "gifts": [],
+            "double_left": 0,
+            "next": 5,
+            "aim": -1,
+            "world_seed": 728608805,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 3.312593,
+                "y": 13.703254,
+                "vx": -0.411453,
+                "vy": 23.537168,
+                "spin": -44.906867
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 5258,
+        "sha256": "sha256:1b8633d148f63b56acd00e2d3425f7dcb2cb91b9af0628a107d3b99897181824",
+        "state": {
+          "step": 5258,
+          "score": 32070,
+          "night": 1,
+          "phase": "home",
+          "stars": 8,
+          "positions": [
+            [
+              4.6,
+              8.6
+            ]
+          ],
+          "terminal": {
+            "ticks": 5258,
+            "phase": "home",
+            "score": 32070,
+            "night": 1,
+            "balls_left": 3,
+            "lit": "11111111",
+            "gates": "101",
+            "gifts": [],
+            "double_left": 0,
+            "next": -1,
+            "aim": -1,
+            "world_seed": 595674722,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 4.6,
+                "y": 8.6,
+                "vx": 0,
+                "vy": 0,
+                "spin": 0
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 5728,
+        "sha256": "sha256:aadab08a9846a601ecde6d3f8c0b85c0fbb08bf3a3ff3bf02d917bb3b5501056",
+        "state": {
+          "step": 5728,
+          "score": 32070,
+          "night": 1,
+          "phase": "home",
+          "stars": 8,
+          "positions": [
+            [
+              4.6,
+              8.6
+            ]
+          ],
+          "terminal": {
+            "ticks": 5728,
+            "phase": "home",
+            "score": 32070,
+            "night": 1,
+            "balls_left": 3,
+            "lit": "11111111",
+            "gates": "101",
+            "gifts": [],
+            "double_left": 0,
+            "next": -1,
+            "aim": -1,
+            "world_seed": 595674722,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 4.6,
+                "y": 8.6,
+                "vx": 0,
+                "vy": 0,
+                "spin": 0
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 6190,
+        "sha256": "sha256:2dca1ab03826a960aee6b96e3a85c5625d64fd7cd066d4c600d982faf64f6788",
+        "state": {
+          "step": 6190,
+          "score": 36010,
+          "night": 2,
+          "phase": "live",
+          "stars": 3,
+          "positions": [
+            [
+              8.885,
+              5.535258414188995
+            ],
+            [
+              6.312484495004768,
+              3.672975824055197
+            ]
+          ],
+          "terminal": {
+            "ticks": 6190,
+            "phase": "live",
+            "score": 36010,
+            "night": 2,
+            "balls_left": 3,
+            "lit": "00010011",
+            "gates": "011",
+            "gifts": [
+              "guard"
+            ],
+            "double_left": 0,
+            "next": 5,
+            "aim": -1,
+            "world_seed": 2119234465,
+            "ball_count": 2,
+            "balls": [
+              {
+                "x": 8.885,
+                "y": 5.535258,
+                "vx": -0.0,
+                "vy": -5.78332,
+                "spin": 7.661891
+              },
+              {
+                "x": 6.312484,
+                "y": 3.672976,
+                "vx": -10.787374,
+                "vy": -3.360653,
+                "spin": -0.205847
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 12625,
+        "sha256": "sha256:f3e403828dafab0b1c7c53754fd523bc01d3b989756df3ce6a3375a6a6be34c1",
+        "state": {
+          "step": 12625,
+          "score": 205740,
+          "night": 4,
+          "phase": "live",
+          "stars": 3,
+          "positions": [
+            [
+              4.129097705936399,
+              9.062665303648803
+            ]
+          ],
+          "terminal": {
+            "ticks": 12625,
+            "phase": "live",
+            "score": 205740,
+            "night": 4,
+            "balls_left": 3,
+            "lit": "00000111",
+            "gates": "001",
+            "gifts": [
+              "guard",
+              "lamp"
+            ],
+            "double_left": 13.464,
+            "next": 4,
+            "aim": -1,
+            "world_seed": 1307218187,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 4.129098,
+                "y": 9.062665,
+                "vx": -6.541387,
+                "vy": -12.573946,
+                "spin": 12.474142
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 17110,
+        "sha256": "sha256:4e1faa910ee0ce019e8537c8f67a2c1f8faefb0cd7a5d81564dcc54ea189efcb",
+        "state": {
+          "step": 17110,
+          "score": 384980,
+          "night": 5,
+          "phase": "live",
+          "stars": 6,
+          "positions": [
+            [
+              3.8197671979254046,
+              11.30622020642951
+            ]
+          ],
+          "terminal": {
+            "ticks": 17110,
+            "phase": "live",
+            "score": 384980,
+            "night": 5,
+            "balls_left": 3,
+            "lit": "01110111",
+            "gates": "110",
+            "gifts": [
+              "guard",
+              "lamp"
+            ],
+            "double_left": 0.288,
+            "next": 4,
+            "aim": -1,
+            "world_seed": 582835147,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 3.819767,
+                "y": 11.30622,
+                "vx": 6.595115,
+                "vy": -11.778971,
+                "spin": -1.572778
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 39200,
+        "sha256": "sha256:86d6db04faec5396a2e9098dc242533434984459a976c13e98bf1fdf5c5feb32",
+        "state": {
+          "step": 39200,
+          "score": 2372530,
+          "night": 12,
+          "phase": "live",
+          "stars": 0,
+          "positions": [
+            [
+              0.33766852773524003,
+              3.925032334868185
+            ]
+          ],
+          "terminal": {
+            "ticks": 39200,
+            "phase": "live",
+            "score": 2372530,
+            "night": 12,
+            "balls_left": 2,
+            "lit": "00000000",
+            "gates": "101",
+            "gifts": [
+              "guard",
+              "lamp",
+              "meteor"
+            ],
+            "double_left": 0,
+            "next": -1,
+            "aim": -1,
+            "world_seed": 888917986,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 0.337669,
+                "y": 3.925032,
+                "vx": 0,
+                "vy": 14.1168,
+                "spin": 0
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 111390,
+        "sha256": "sha256:7602cab67d72d94dd5b225c8918747c3b67c19fa48ed4c76005e05fb7325a89b",
+        "state": {
+          "step": 111390,
+          "score": 24272980,
+          "night": 37,
+          "phase": "home",
+          "stars": 8,
+          "positions": [
+            [
+              4.6,
+              8.6
+            ]
+          ],
+          "terminal": {
+            "ticks": 111390,
+            "phase": "home",
+            "score": 24272980,
+            "night": 37,
+            "balls_left": 2,
+            "lit": "11111111",
+            "gates": "100",
+            "gifts": [
+              "guard",
+              "lamp",
+              "meteor"
+            ],
+            "double_left": 15.924,
+            "next": -1,
+            "aim": -1,
+            "world_seed": 1216325762,
+            "ball_count": 1,
+            "balls": [
+              {
+                "x": 4.6,
+                "y": 8.6,
+                "vx": 0,
+                "vy": 0,
+                "spin": 0
+              }
+            ]
+          },
+          "hud": true
+        }
+      },
+      {
+        "n": 112500,
+        "sha256": "sha256:54f41f6ecce78631d732f76c5137e6b53a0ccb9864a3cdb5b933e141cb99e9f3",
+        "state": {
+          "step": 112500,
+          "score": 24700100,
+          "night": 38,
+          "phase": "live",
+          "stars": 6,
+          "positions": [
+            [
+              5.510268968009473,
+              18.822641214066792
+            ],
+            [
+              2.528467595461322,
+              11.127697587337243
+            ]
+          ],
+          "terminal": {
+            "ticks": 112500,
+            "phase": "live",
+            "score": 24700100,
+            "night": 38,
+            "balls_left": 2,
+            "lit": "00111111",
+            "gates": "001",
+            "gifts": [
+              "guard",
+              "lamp",
+              "meteor"
+            ],
+            "double_left": 9.104,
+            "next": 1,
+            "aim": -1,
+            "world_seed": 1398654798,
+            "ball_count": 2,
+            "balls": [
+              {
+                "x": 5.510269,
+                "y": 18.822641,
+                "vx": -16.276393,
+                "vy": 3.785172,
+                "spin": -77.576235
+              },
+              {
+                "x": 2.528468,
+                "y": 11.127698,
+                "vx": 2.796435,
+                "vy": -16.76713,
+                "spin": 16.578078
+              }
+            ]
+          },
+          "hud": true
+        }
+      }
+    ]
+  },
+  "second_capture_sha256": "sha256:2fb3403779de987f03b9116d454a4d194f89548c6cb70be089a6c38265dc3940",
+  "first_capture_sha256": "sha256:2fb3403779de987f03b9116d454a4d194f89548c6cb70be089a6c38265dc3940",
+  "capture_detail": "Node x64 exact replay, saved states and events up to two seconds before each selected step, native browser rendering. Visual effects are sampled. No live menu or sound.",
+  "event_counts": {
+    "launch": 4,
+    "wall": 2088,
+    "aimed": 4,
+    "flip": 502,
+    "shift": 491,
+    "bumper": 762,
+    "gate": 95,
+    "flipper": 1409,
+    "shot": 349,
+    "star": 264,
+    "sling": 232,
+    "double": 47,
+    "star-again": 180,
+    "open": 37,
+    "kickback": 55,
+    "home": 37,
+    "gift": 3,
+    "night": 37,
+    "twin": 18,
+    "gate-again": 13,
+    "meteor": 110,
+    "wish": 43,
+    "drain": 1,
+    "save": 2,
+    "drop": 1
+  },
+  "frames_manifest_sha256": "sha256:8f1240344f2caa18cdab8c4378d4aaf9dc0c92418fec912e8b269cfd8913dd1d",
+  "capture_inputs": {
+    "bundle.js": "sha256:b675e2382d4965799a40ec0fafd691979b761fe3dbfab9ef351a96663318bb78",
+    "inputs.json": "sha256:07fd01e2125ead4a526f7f9589445935af68e56e5e77e2a90192887709a0dc71",
+    "game.html": "sha256:3b266f03af5bffed2c3f642317e14df95ef3d64844af9d9310b785dd7dd29745",
+    "entry.ts": "sha256:94128933df2de0f0040afd85b64bebbc2dc16fc7ba3b200d492b4efe69573c5a",
+    "tips.json": "sha256:2b8d5831d1af322de3a0c46a4039a2d2d5ac027fa367a7d5cf26ca1d26040efc"
+  }
+}

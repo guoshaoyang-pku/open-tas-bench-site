@@ -1,0 +1,677 @@
+{
+  "run_file": "submissions/runs/ext_js_canvas_sidescroller_tas_breakfast_table.json",
+  "game_id": "ext_js_canvas_sidescroller",
+  "run_sha256": "sha256:b3e02030e1c19d5c04ca05ebc084311139478672b5289eed2767f3be13e2d8e3",
+  "source": "2186b9f4a02c",
+  "commit": "2186b9f4a02c4d55e26575d3366a49ad2f0f6110",
+  "repo": "m2-md/canvas-side-scroller-from-scratch",
+  "adapter": "harness/adapters/ext_js_canvas_sidescroller/adapter.mjs",
+  "adapter_sha256": "sha256:bc2c2f708bec941f37acc088b8e25b2505ff9ed95dde196821fcb7a0606a76d9",
+  "actions_sha256": "sha256:1dbbc01b08bd24f638efb11854ffcb606b977cd0a43247192dcc55a6cee3d1cc",
+  "rng_seed": 0,
+  "steps": 457,
+  "tick_rate_hz": 60,
+  "score": 457,
+  "observed_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:63f823550c68916d0007da25a0bc1b0f861e475a1a1ec2ce97695a02dfb3cc6f",
+      "observed_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406"
+    },
+    {
+      "trace_sha256": "sha256:63f823550c68916d0007da25a0bc1b0f861e475a1a1ec2ce97695a02dfb3cc6f",
+      "observed_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406"
+    }
+  ],
+  "summary": {
+    "cleared": true,
+    "deaths": 0,
+    "ticks": 457,
+    "status": "won",
+    "final_state": {
+      "tick": 457,
+      "status": "won",
+      "x": 2346.002717068533,
+      "y": 483.3025559353874,
+      "vx": 288.00151573137975,
+      "vy": 67.81691568010514,
+      "grounded": false,
+      "trayX": 806.999999999999,
+      "trayVx": 84,
+      "camX": 1468,
+      "facing": 1,
+      "oliveAngle": 103.15364832090823,
+      "timeSinceGround": 0.03333333333333333,
+      "timeSincePress": 0.7166666666666672,
+      "prevJumpHeld": false
+    },
+    "determinism_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406"
+  },
+  "events": [
+    [
+      1,
+      false,
+      121,
+      262,
+      84,
+      "playing"
+    ],
+    [
+      35,
+      true,
+      269,
+      468,
+      84,
+      "playing"
+    ],
+    [
+      55,
+      false,
+      365,
+      468,
+      84,
+      "playing"
+    ],
+    [
+      72,
+      true,
+      446,
+      427,
+      84,
+      "playing"
+    ],
+    [
+      73,
+      false,
+      451,
+      425,
+      84,
+      "playing"
+    ],
+    [
+      124,
+      true,
+      697,
+      429,
+      84,
+      "playing"
+    ],
+    [
+      125,
+      false,
+      704,
+      435,
+      84,
+      "playing"
+    ],
+    [
+      189,
+      false,
+      1020,
+      400,
+      -84,
+      "playing"
+    ],
+    [
+      195,
+      true,
+      1049,
+      456,
+      -84,
+      "playing"
+    ],
+    [
+      196,
+      false,
+      1053,
+      445,
+      -84,
+      "playing"
+    ],
+    [
+      238,
+      true,
+      1253,
+      461,
+      -84,
+      "playing"
+    ],
+    [
+      239,
+      false,
+      1260,
+      467,
+      -84,
+      "playing"
+    ],
+    [
+      260,
+      true,
+      1368,
+      394,
+      -84,
+      "playing"
+    ],
+    [
+      261,
+      false,
+      1373,
+      383,
+      -84,
+      "playing"
+    ],
+    [
+      315,
+      true,
+      1635,
+      400,
+      -84,
+      "playing"
+    ],
+    [
+      316,
+      false,
+      1642,
+      408,
+      -84,
+      "playing"
+    ],
+    [
+      341,
+      true,
+      1771,
+      446,
+      -84,
+      "playing"
+    ],
+    [
+      342,
+      false,
+      1776,
+      436,
+      -84,
+      "playing"
+    ],
+    [
+      404,
+      true,
+      2078,
+      451,
+      -84,
+      "playing"
+    ],
+    [
+      405,
+      false,
+      2085,
+      459,
+      -84,
+      "playing"
+    ],
+    [
+      412,
+      false,
+      2128,
+      447,
+      84,
+      "playing"
+    ],
+    [
+      431,
+      true,
+      2221,
+      480,
+      84,
+      "playing"
+    ],
+    [
+      455,
+      false,
+      2336,
+      481,
+      84,
+      "playing"
+    ],
+    [
+      457,
+      false,
+      2346,
+      483,
+      84,
+      "won"
+    ]
+  ],
+  "render_method": "The Lost Olive 原版 src/main.ts 的键盘监听、update(1/60) 和 draw。仅在模块尾绑定回放入口，逐步比较位置、速度、移动平台、缓冲计时、镜头、滚动角度与终态。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "m2-md/canvas-side-scroller-from-scratch",
+    "commit": "2186b9f4a02c4d55e26575d3366a49ad2f0f6110",
+    "files": {
+      "LICENSE": "sha256:90305477a1bf29444c8b046dd2b600b05971dd5b3bdd1c7ef65d6cd6b966f6a2",
+      "README.md": "sha256:22b9b0377081f0a0b05cefbc3c94cd2e2338836de34fd38e55132ff2eb75cab0",
+      "index.html": "sha256:e1685dabfd7e32e24c7e96232c136d5ed9fbbe753b702017612ad654cd6d0ba5",
+      "src/engine/body.ts": "sha256:46b45ce7ca667aaa7301396414e0eab53b875af6c40b9c7ec115dd95f4ca29ea",
+      "src/engine/collide.ts": "sha256:bdeb119d0e6e80fcb2f20035779dc0873cc4b32318444a036c1c2282fb9db4cd",
+      "src/engine/vec.ts": "sha256:6b00f442c4773e7e27a11c420345784a54e02c5fe3522eac10525e3a1c94a9aa",
+      "src/engine/world.ts": "sha256:a4e711047ef876a2a59876b257d9ca1e33b02b389f6c5fb0dadb0a5bf6743e2a",
+      "src/logic.ts": "sha256:c8474c9a55d5ba4785073d18933bb8b1977794147a52fd6698e959a8d0ed029f",
+      "src/main.ts": "sha256:99764886b44c2703591ea8182e8924656817d10ae25657dc3d4c9554620e9428"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 457,
+        "terminal": "won",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:63f823550c68916d0007da25a0bc1b0f861e475a1a1ec2ce97695a02dfb3cc6f",
+        "requests": [],
+        "images": [
+          {
+            "n": 25,
+            "sha256": "sha256:87decc03552318b62e5308d1a3a6574e4b3c3204de4940d21a8433299c2fe0cf",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:add2417a84904bcd19849a269c8c1f8766396b863cb7234fbcaaefd58d36b2bc"
+          },
+          {
+            "n": 65,
+            "sha256": "sha256:1d8c3e3c77b554400d61bd9c775b0c697943153ed1b0f522f95f22328c2f1df3",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:0209d2eb7c06b987d40c84acc682a560004e0d2036d087122d56811eeca6b8f5"
+          },
+          {
+            "n": 105,
+            "sha256": "sha256:56d1e0c78cc57b1f198ebba97d0895512ba0164d6f2735685d215ca9de6dc4bb",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:24893f73ab2161518fc0c7bb75f3597c6c2f323bf5a4a500b4820525c3ea1c5b"
+          },
+          {
+            "n": 164,
+            "sha256": "sha256:4493228dd5c959ed86df4f47079b9fc30df204c68d0cc86a0cc5396ebacbc026",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:28248846b22b32c21d90abe26d2442ea9306910ba7a8b6a4ea33de2daa621ad6"
+          },
+          {
+            "n": 195,
+            "sha256": "sha256:9609f597b7a42768c96b49d1739b315392edc924057bc36fdae74ba38737e855",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:7542a0548b510c483362fcf8c8e0aa84cac47f03a067f0fcb6f1df86e056126c"
+          },
+          {
+            "n": 221,
+            "sha256": "sha256:091d1c28caf99aa6e4a17d0241c9807753de7e030fa629b757624325954b5863",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:6e23918e5a9686d9025388fac05c5a7fc164557a40e52cc11dd4532ced64b1ed"
+          },
+          {
+            "n": 289,
+            "sha256": "sha256:09ecf1bbc428d84db382ad4fd8b4e7d3bdd80a80efa4678810eac3a6cc044575",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:93a276e8458a9434044ac7154adb2b1b2d499afc8e10794a8e66225357bcf456"
+          },
+          {
+            "n": 354,
+            "sha256": "sha256:cefa92fae7cc955c0a8ef722c37ac457de12aafc644c99f7700f299c86c01743",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:9513ed159762edc660015305cd42d38fc157f0ee1198f4abc108c2dffa13f251"
+          },
+          {
+            "n": 412,
+            "sha256": "sha256:26a992450248402d8111c7bbbd9169615fa23b3ee7438b730335e8b40679bb4f",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:172dac483c6fc77f1b7a20015a9a353ce511c6a652b25cb4bd665e6437d2ec2d"
+          },
+          {
+            "n": 448,
+            "sha256": "sha256:5755a18a17f7d58ea9eb3224687f2472f9cfdd4ce2a30cc15ffa6ce13fdc370c",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:eac8fec295e89349f47f09d56d972c35cf3820e39db380582d3d67bb61bf78ad"
+          },
+          {
+            "n": 457,
+            "sha256": "sha256:78bebf59219bf9abd3e9dea99a959bfce5bab9e55705a5e2c1ce9725bbce2a74",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:5eb164d60ae814dbbefe9d9d9e54a2dd26b2846e6cd23ba90e48c2737dc0a9c3"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 457,
+        "terminal": "won",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:63f823550c68916d0007da25a0bc1b0f861e475a1a1ec2ce97695a02dfb3cc6f",
+        "requests": [],
+        "images": [
+          {
+            "n": 25,
+            "sha256": "sha256:87decc03552318b62e5308d1a3a6574e4b3c3204de4940d21a8433299c2fe0cf",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:add2417a84904bcd19849a269c8c1f8766396b863cb7234fbcaaefd58d36b2bc"
+          },
+          {
+            "n": 65,
+            "sha256": "sha256:1d8c3e3c77b554400d61bd9c775b0c697943153ed1b0f522f95f22328c2f1df3",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:0209d2eb7c06b987d40c84acc682a560004e0d2036d087122d56811eeca6b8f5"
+          },
+          {
+            "n": 105,
+            "sha256": "sha256:56d1e0c78cc57b1f198ebba97d0895512ba0164d6f2735685d215ca9de6dc4bb",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:24893f73ab2161518fc0c7bb75f3597c6c2f323bf5a4a500b4820525c3ea1c5b"
+          },
+          {
+            "n": 164,
+            "sha256": "sha256:4493228dd5c959ed86df4f47079b9fc30df204c68d0cc86a0cc5396ebacbc026",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:28248846b22b32c21d90abe26d2442ea9306910ba7a8b6a4ea33de2daa621ad6"
+          },
+          {
+            "n": 195,
+            "sha256": "sha256:9609f597b7a42768c96b49d1739b315392edc924057bc36fdae74ba38737e855",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:7542a0548b510c483362fcf8c8e0aa84cac47f03a067f0fcb6f1df86e056126c"
+          },
+          {
+            "n": 221,
+            "sha256": "sha256:091d1c28caf99aa6e4a17d0241c9807753de7e030fa629b757624325954b5863",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:6e23918e5a9686d9025388fac05c5a7fc164557a40e52cc11dd4532ced64b1ed"
+          },
+          {
+            "n": 289,
+            "sha256": "sha256:09ecf1bbc428d84db382ad4fd8b4e7d3bdd80a80efa4678810eac3a6cc044575",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:93a276e8458a9434044ac7154adb2b1b2d499afc8e10794a8e66225357bcf456"
+          },
+          {
+            "n": 354,
+            "sha256": "sha256:cefa92fae7cc955c0a8ef722c37ac457de12aafc644c99f7700f299c86c01743",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:9513ed159762edc660015305cd42d38fc157f0ee1198f4abc108c2dffa13f251"
+          },
+          {
+            "n": 412,
+            "sha256": "sha256:26a992450248402d8111c7bbbd9169615fa23b3ee7438b730335e8b40679bb4f",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:172dac483c6fc77f1b7a20015a9a353ce511c6a652b25cb4bd665e6437d2ec2d"
+          },
+          {
+            "n": 448,
+            "sha256": "sha256:5755a18a17f7d58ea9eb3224687f2472f9cfdd4ce2a30cc15ffa6ce13fdc370c",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:eac8fec295e89349f47f09d56d972c35cf3820e39db380582d3d67bb61bf78ad"
+          },
+          {
+            "n": 457,
+            "sha256": "sha256:78bebf59219bf9abd3e9dea99a959bfce5bab9e55705a5e2c1ce9725bbce2a74",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:5eb164d60ae814dbbefe9d9d9e54a2dd26b2846e6cd23ba90e48c2737dc0a9c3"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:1b354b1cd102ee9fb88eb558582c9dca4903a88e863065564e8d9d1b24346619",
+    "driver_sha256": "sha256:d4ea9791a951c924932a366146294459a3e826603610ed2c76e5667b22bafbc1"
+  },
+  "samples": {
+    "25": {
+      "tick": 25,
+      "status": "playing",
+      "x": 220.87253554917686,
+      "y": 369.93333333333334,
+      "vx": 286.9119667623468,
+      "vy": 500,
+      "grounded": false,
+      "trayX": 826.9999999999994,
+      "trayVx": 84,
+      "camX": 0,
+      "facing": 1,
+      "oliveAngle": 4.670024793943374,
+      "timeSinceGround": 1.5166666666666653,
+      "timeSincePress": 1.5366666666666653,
+      "prevJumpHeld": false
+    },
+    "65": {
+      "tick": 65,
+      "status": "playing",
+      "x": 412.8000178331474,
+      "y": 438.1267680020794,
+      "vx": 287.99986444224885,
+      "vy": -173.40000000000003,
+      "grounded": false,
+      "trayX": 882.9999999999985,
+      "trayVx": 84,
+      "camX": 0.347998937310064,
+      "facing": 1,
+      "oliveAngle": 13.55555638115805,
+      "timeSinceGround": 1.1999999999999997,
+      "timeSincePress": 1.2199999999999998,
+      "prevJumpHeld": false
+    },
+    "105": {
+      "tick": 105,
+      "status": "playing",
+      "x": 601.7718015508625,
+      "y": 310.9231796256607,
+      "vx": 287.97187584534686,
+      "vy": 190.379,
+      "grounded": false,
+      "trayX": 938.9999999999976,
+      "trayVx": 84,
+      "camX": 153.3254891007397,
+      "facing": 1,
+      "oliveAngle": 22.27334313698199,
+      "timeSinceGround": 1.5499999999999985,
+      "timeSincePress": 0.18333333333333332,
+      "prevJumpHeld": false
+    },
+    "164": {
+      "tick": 164,
+      "status": "playing",
+      "x": 900.3372901303158,
+      "y": 288.3263108983925,
+      "vx": 288.02254433893074,
+      "vy": 8,
+      "grounded": false,
+      "trayX": 1021.5999999999963,
+      "trayVx": 84,
+      "camX": 451.1453971370013,
+      "facing": 1,
+      "oliveAngle": 36.038638762275646,
+      "timeSinceGround": 1.6499999999999981,
+      "timeSincePress": 1.6699999999999982,
+      "prevJumpHeld": true
+    },
+    "195": {
+      "tick": 195,
+      "status": "playing",
+      "x": 1049.1387915977891,
+      "y": 456,
+      "vx": 288.00002232683187,
+      "vy": 0,
+      "grounded": true,
+      "trayX": 1047.5999999999995,
+      "trayVx": -84,
+      "camX": 600.1932530772762,
+      "facing": 1,
+      "oliveAngle": 42.92759716354755,
+      "timeSinceGround": 2.166666666666663,
+      "timeSincePress": 2.186666666666663,
+      "prevJumpHeld": false
+    },
+    "221": {
+      "tick": 221,
+      "status": "playing",
+      "x": 1171.1387930817461,
+      "y": 356.9263333333333,
+      "vx": 288.0000000674787,
+      "vy": 186.73399999999998,
+      "grounded": false,
+      "trayX": 1011.1999999999982,
+      "trayVx": -84,
+      "camX": 722.3490129543688,
+      "facing": 1,
+      "oliveAngle": 48.70537501002704,
+      "timeSinceGround": 1.5166666666666653,
+      "timeSincePress": 0.18333333333333332,
+      "prevJumpHeld": false
+    },
+    "289": {
+      "tick": 289,
+      "status": "playing",
+      "x": 1507.3141432052403,
+      "y": 241.5273333333332,
+      "vx": 288.00165553381237,
+      "vy": 102.91999999999999,
+      "grounded": false,
+      "trayX": 915.9999999999998,
+      "trayVx": -84,
+      "camX": 1058.3226148151425,
+      "facing": 1,
+      "oliveAngle": 64.37586975319711,
+      "timeSinceGround": 1.566666666666665,
+      "timeSincePress": 0.09999999999999999,
+      "prevJumpHeld": false
+    },
+    "354": {
+      "tick": 354,
+      "status": "playing",
+      "x": 1833.6289865923106,
+      "y": 331.13333333333327,
+      "vx": 288.0277441450571,
+      "vy": -412,
+      "grounded": false,
+      "trayX": 825.0000000000013,
+      "trayVx": -84,
+      "camX": 1384.4184262307283,
+      "facing": 1,
+      "oliveAngle": 79.46444275981965,
+      "timeSinceGround": 1.2999999999999994,
+      "timeSincePress": 1.3199999999999994,
+      "prevJumpHeld": true
+    },
+    "412": {
+      "tick": 412,
+      "status": "playing",
+      "x": 2127.677646170269,
+      "y": 446.7599156718549,
+      "vx": 322.7994858254449,
+      "vy": -213.40000000000003,
+      "grounded": false,
+      "trayX": 744,
+      "trayVx": 84,
+      "camX": 1468,
+      "facing": 1,
+      "oliveAngle": 93.04624717864257,
+      "timeSinceGround": 1.1666666666666665,
+      "timeSincePress": 1.1866666666666665,
+      "prevJumpHeld": false
+    },
+    "448": {
+      "tick": 448,
+      "status": "playing",
+      "x": 2302.796859020045,
+      "y": 480,
+      "vx": 288.01129307880814,
+      "vy": 0,
+      "grounded": true,
+      "trayX": 794.3999999999992,
+      "trayVx": 84,
+      "camX": 1468,
+      "facing": 1,
+      "oliveAngle": 101.15361814391,
+      "timeSinceGround": 0,
+      "timeSincePress": 0.5666666666666668,
+      "prevJumpHeld": false
+    },
+    "457": {
+      "tick": 457,
+      "status": "won",
+      "x": 2346.002717068533,
+      "y": 483.3025559353874,
+      "vx": 288.00151573137975,
+      "vy": 67.81691568010514,
+      "grounded": false,
+      "trayX": 806.999999999999,
+      "trayVx": 84,
+      "camX": 1468,
+      "facing": 1,
+      "oliveAngle": 103.15364832090823,
+      "timeSinceGround": 0.03333333333333333,
+      "timeSincePress": 0.7166666666666672,
+      "prevJumpHeld": false
+    }
+  },
+  "verifier_sha256": "sha256:fa15ab1775a7e2ef5b77f89c9280f6c1c43131c3faf0da07da4560ced368076a",
+  "render_entry_sha256": "sha256:9f0d4bee94e569ce35e42431d9c129156c2187441b04dd3f1d61a6dc041d7bc8",
+  "license_text": "MIT License\n\nCopyright (c) 2026 Mustafa Morbel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

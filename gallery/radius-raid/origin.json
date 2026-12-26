@@ -1,0 +1,360 @@
+{
+  "game_id": "ext_radius_raid",
+  "agent_id": "scripted_aim_dodge_agent",
+  "level_id": "arcade_endless",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "final_score": 570,
+  "metric_label": "score",
+  "frames_or_moves": 3600,
+  "determinism_hash": "sha256:924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973",
+  "run_file": "submissions/runs/ext_radius_raid_scripted_aim_dodge_seed42.json",
+  "run_sha256": "sha256:b316b9d47eac1c7147401c9238c5911e58e1b056d60428da4bd3a856282e9cf6",
+  "source": "556f01b1fe8162d435729640e5e6c9e1d9363dc1",
+  "version": "556f01b1fe8162d435729640e5e6c9e1d9363dc1",
+  "actions_sha256": "sha256:cb85fca4d6c330464a2efc0a733f0af6cf301cf9e0b418a2fefebd479549d327",
+  "actions_encoding": "JSON.stringify(actions), recorded separately here. The leaderboard digests actions together with final metrics.",
+  "receipt_sha256": "sha256:3aac7449d36f3ca685b055a0ebcdf08244521e08fbbfb8e792f2355b77d766ff",
+  "capture": "Original 16 upstream scripts. The adapter supplies input, silent sound stubs, a virtual clock and the seeded RNG. The viewport uses the six Canvas layers in index.html order, clipped at 800 x 600.",
+  "frame_indexing": "60 Hz. Step n ends after processing actions[n-1] and flushing its RAF queue.",
+  "frames": [
+    {
+      "n": 705,
+      "path": "gallery/radius-raid/000705.png",
+      "text": "瞄点从右上切到左下，空中的五发子弹还在向右上飞",
+      "sha256": "sha256:e7f3d711ee724a0687b0179d8f355ebd11af3f4508dc3671ace6da8d0c58523e"
+    },
+    {
+      "n": 711,
+      "path": "gallery/radius-raid/000711.png",
+      "text": "六步后，飞船左下出现第一发反向子弹",
+      "sha256": "sha256:dd03862947c17b19280b4d39a265d49b6a04b4a141f824352ac16dee9a862f75"
+    },
+    {
+      "n": 758,
+      "path": "gallery/radius-raid/000758.png",
+      "text": "按住上键的最后一步，左侧的 +5 还没消失，下方又弹出 +5",
+      "sha256": "sha256:04faafc07dfc879dd8e5eea79e10de04699b9185a8a5d519c0119821c2f32788"
+    },
+    {
+      "n": 759,
+      "path": "gallery/radius-raid/000759.png",
+      "text": "松开上键，飞船仍向上滑行，刚射出的子弹出现在机身下方",
+      "sha256": "sha256:d5b17d29771800a494b35e6a59391b1a7a36d082b3aae8773ba8b37f03556988"
+    },
+    {
+      "n": 1462,
+      "path": "gallery/radius-raid/001462.png",
+      "text": "第二关，左下的青色爆炸环还在，火力已转向右上",
+      "sha256": "sha256:6fdcca46d50253fea1f602d8930fc593ebe844e5399e28a0c1a749f74d47b670"
+    },
+    {
+      "n": 2397,
+      "path": "gallery/radius-raid/002397.png",
+      "text": "刚进入第三关，右下、近水平和向下的弹线同时留在画面中",
+      "sha256": "sha256:729544f97b5ca712ffafcf3b576b72c589e380831d57f05bbb1afd7147200715"
+    },
+    {
+      "n": 2528,
+      "path": "gallery/radius-raid/002528.png",
+      "text": "一串子弹斜穿右下角，绿色的 +10 和关卡号 03 叠在一起",
+      "sha256": "sha256:ec34851d359c5a3f716b6ceff747eb17ee00dc854371ef01369b81bbcc27639e"
+    },
+    {
+      "n": 2798,
+      "path": "gallery/radius-raid/002798.png",
+      "text": "左上炸出粉色的 +15，右侧三个目标的血量都只剩一半",
+      "sha256": "sha256:9e8c354da6866838e6a087b273fc7359647d03f04f3f772233db2a9023c2cec5"
+    },
+    {
+      "n": 3143,
+      "path": "gallery/radius-raid/003143.png",
+      "text": "左上的目标被击毁，弹线转向左侧的粉色敌人",
+      "sha256": "sha256:aaff373ca3867d44a37b43eedd668f02cb876e6372dfb14224ed4bc4d1f724c7"
+    },
+    {
+      "n": 3600,
+      "path": "gallery/radius-raid/003600.png",
+      "text": "到达 60 秒回放上限，得分 570，生命条仍是满格",
+      "sha256": "sha256:fcc5e1171e44a8525ed19b22ab5c7e3f6a6ec064b89dea1214d06948a94cb988"
+    }
+  ],
+  "limitations": "无窗口 Skia Canvas 按原版顺序合成六层画布，背景偏移取整。未包含网页外框、淡入和鼠标指针。音频按榜单适配器静音，抗锯齿可能与浏览器不同。",
+  "adapter_replay": {
+    "observed_hash": "sha256:924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973",
+    "exact": true,
+    "stable": true,
+    "passes": 2,
+    "adapter": "harness/adapters/ext_radius_raid/adapter.js",
+    "adapter_sha256": "sha256:2ea822f856a52b986beff3fc5480ba9880ffc3f5cdb1bd1adb43901a7b469804",
+    "steps": 3600,
+    "score": 570,
+    "trace_sha256": "sha256:fa77a156c4b992d909ba5e424517b70f5adaa461a7efd6e2d2d3166ab5d57569",
+    "projection": "adapter.getMetrics",
+    "upstream_tree": "f2a8aa181d3ba98008a557645db1f54796382ad4",
+    "checked_blobs": 27
+  },
+  "capture_alignment": {
+    "steps": 3600,
+    "comparison": "Each input and getMetrics. SHA-256 of all getState lines. All selected PNGs decode to the corresponding composited RGBA.",
+    "log_sha256": "sha256:4a28f7c70fc0779ee48684e2fe591cabd41896801252651123d106eb442a112c",
+    "states_sha256": "sha256:fd6c95d1b7dafa3155e3b9b44ae6eaabf280fd2384fb3893e16f87e42c23286a",
+    "layers": [
+      "cbg1",
+      "cbg2",
+      "cbg3",
+      "cbg4",
+      "cmg",
+      "cfg"
+    ],
+    "canvas": "0.1.100",
+    "backend_sha256": "sha256:530bd32d6e505e2191ea18c6cc704d05afd8490964307d38a7394b03ab232501",
+    "exporter_sha256": "sha256:4abc2226d8ec8e41856a093fdb20a6565c1331993d2b5b38a7034442edbbc3ed"
+  },
+  "checks": [
+    {
+      "n": 705,
+      "input": "S@708,771",
+      "projection": {
+        "score": 35,
+        "kills": 7,
+        "level": 1,
+        "bullets_fired": 118,
+        "powerups_collected": 0,
+        "tick": 705,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 600,
+        "enemies_alive": 24
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:5b2f62c3c309c0c5bc74057266ac5c5ae70cd9573e315ee3a633745af72c4b45",
+      "bytes": 100465
+    },
+    {
+      "n": 711,
+      "input": "S@717,771",
+      "projection": {
+        "score": 35,
+        "kills": 7,
+        "level": 1,
+        "bullets_fired": 119,
+        "powerups_collected": 0,
+        "tick": 711,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 600,
+        "enemies_alive": 24
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:91678038d2ca55e32e66c6e833c6d42193138b6bcd53f9d34aa5ce7c50acfd5d",
+      "bytes": 102603
+    },
+    {
+      "n": 758,
+      "input": "U,S@817,750",
+      "projection": {
+        "score": 45,
+        "kills": 9,
+        "level": 1,
+        "bullets_fired": 127,
+        "powerups_collected": 0,
+        "tick": 758,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 595.927969,
+        "enemies_alive": 23
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:7af70106ee33188086b24a33c966c6b15685665edc4f7820c4f8fd389fae49f4",
+      "bytes": 116470
+    },
+    {
+      "n": 759,
+      "input": "S@789,771",
+      "projection": {
+        "score": 45,
+        "kills": 9,
+        "level": 1,
+        "bullets_fired": 127,
+        "powerups_collected": 0,
+        "tick": 759,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 594.53517,
+        "enemies_alive": 23
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:1c31e3e363df26cd51acb9d1207bb452a66174d4962edfa7a1a7141e60152d6a",
+      "bytes": 118646
+    },
+    {
+      "n": 1462,
+      "input": "S@943,422",
+      "projection": {
+        "score": 135,
+        "kills": 26,
+        "level": 2,
+        "bullets_fired": 244,
+        "powerups_collected": 0,
+        "tick": 1462,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 582.000046,
+        "enemies_alive": 25
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:7fd7a7f074d440687dba7a2917120386d0cda002533188e7040f4793a24305dd",
+      "bytes": 112210
+    },
+    {
+      "n": 2397,
+      "input": "S@824,751",
+      "projection": {
+        "score": 225,
+        "kills": 41,
+        "level": 3,
+        "bullets_fired": 400,
+        "powerups_collected": 0,
+        "tick": 2397,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 582.000046,
+        "enemies_alive": 26
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:f80283aa0127e90bc279f0f2aea03b5dc0eb5f18f40b159653751c32f627f7e9",
+      "bytes": 117600
+    },
+    {
+      "n": 2528,
+      "input": "S@977,779",
+      "projection": {
+        "score": 265,
+        "kills": 46,
+        "level": 3,
+        "bullets_fired": 422,
+        "powerups_collected": 0,
+        "tick": 2528,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 582.000046,
+        "enemies_alive": 21
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:9cd4569708d434f09a27ef62f9784c2ace0dd17b9c523e6458222135b870c370",
+      "bytes": 112821
+    },
+    {
+      "n": 2798,
+      "input": "S@1039,357",
+      "projection": {
+        "score": 330,
+        "kills": 53,
+        "level": 3,
+        "bullets_fired": 467,
+        "powerups_collected": 0,
+        "tick": 2798,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 582.000046,
+        "enemies_alive": 11
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:46134e8251cbd66512ee286dd4618c1d1d8ba225c33e09936669d8c70d8f7007",
+      "bytes": 121104
+    },
+    {
+      "n": 3143,
+      "input": "S@572,620",
+      "projection": {
+        "score": 450,
+        "kills": 61,
+        "level": 3,
+        "bullets_fired": 524,
+        "powerups_collected": 0,
+        "tick": 3143,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 582.000046,
+        "enemies_alive": 8
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:03706f0761dc82dd70fe32f95ee307da641534945774f3fa7d50bfaca17385ba",
+      "bytes": 114084
+    },
+    {
+      "n": 3600,
+      "input": "S@394,176",
+      "projection": {
+        "score": 570,
+        "kills": 69,
+        "level": 3,
+        "bullets_fired": 600,
+        "powerups_collected": 0,
+        "tick": 3600,
+        "game_state": "play",
+        "hero_life": 1,
+        "hero_x": 800,
+        "hero_y": 582.000046,
+        "enemies_alive": 4
+      },
+      "size": [
+        800,
+        600
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:7700c79de070e09d3fe7eb482695a9b1f55e89705f60c5b96367af44df673984",
+      "bytes": 85983
+    }
+  ],
+  "scope": "The leaderboard hash binds its simulation. Separate file and RGBA hashes identify the stills.",
+  "exported_frames_source": "Verbatim bytes of the reviewed leaf export.",
+  "license": "The MIT License (MIT)\n\nCopyright (c) 2014 Jack Rugile\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+  "upstream_repo": "https://github.com/js13kGames/radius-raid"
+}

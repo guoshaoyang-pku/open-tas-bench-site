@@ -1,0 +1,1027 @@
+{
+  "run_file": "submissions/runs/ext_js_neon_pinball_seed1_tas_v2.json",
+  "run_sha256": "sha256:34aa39ba8af4c5973eb00f33f2f45fec988d61eb48a1f3c52ea96cee71200428",
+  "game_id": "ext_js_neon_pinball",
+  "source": "649f9e341b99f4fa80d9ec7b4ac28fcfaca76da2",
+  "actions_json_sha256": "sha256:7b6aa77e1019124b6dc11cf160a6c2a3c4d61328dcf566f0ed8baee00e17aeb0",
+  "adapter_sha256": "sha256:1557678297cc089bcbdd81e201e7fe6d6935f2af865cb8981d46240fc8e341eb",
+  "runtime": "v22.24.0 x64",
+  "runs": [
+    {
+      "score": 53621940,
+      "ticks": 288000,
+      "actions_sha256": "sha256:7b6aa77e1019124b6dc11cf160a6c2a3c4d61328dcf566f0ed8baee00e17aeb0",
+      "state_sha256": "sha256:b60007ededa76201c25ae557618cb5d33fad1b6fe0d27e6fd531e159992b0fab",
+      "determinism_hash": "sha256:d9fe88792cb21b83b400d64c8ff75b9db9ea449a97f7a9a4c741de9c79162423"
+    },
+    {
+      "score": 53621940,
+      "ticks": 288000,
+      "actions_sha256": "sha256:7b6aa77e1019124b6dc11cf160a6c2a3c4d61328dcf566f0ed8baee00e17aeb0",
+      "state_sha256": "sha256:b60007ededa76201c25ae557618cb5d33fad1b6fe0d27e6fd531e159992b0fab",
+      "determinism_hash": "sha256:d9fe88792cb21b83b400d64c8ff75b9db9ea449a97f7a9a4c741de9c79162423"
+    }
+  ],
+  "upstream": {
+    "upstream": "ronpicard/neon-pinball",
+    "commit": "649f9e341b99f4fa80d9ec7b4ac28fcfaca76da2",
+    "files": {
+      "LICENSE": "sha256:58aa06a10fb12e8d8b45ea7d04769bb826cf9e1d9664d75fd5e6a312cdac7eb9",
+      "package-lock.json": "sha256:5833b5dc85e1d8fecc76f926c86b295686591f9a7900ea2cfc8990e70adb39ff",
+      "package.json": "sha256:c5b263c86f13a83ce651ccc4122274d0e6c5d2afc56b510dcac0de6ad12cbc29",
+      "src/game/autoplay.ts": "sha256:df873fb3633f765fa2ce35520ac8d44e3fda40402f8e5d3e3298902a234fc4c1",
+      "src/game/physics.ts": "sha256:90d6167473c0fcacf87846d0d61c0414dbf03be3bd9c35714beb6d207892b28f",
+      "src/game/rules.ts": "sha256:72d1ca1e3cea10c3c8e2c38189dfedc001eab5980ace158666dc76ce86dc1dc9",
+      "src/game/scores.ts": "sha256:e9036a9b8253bf6088c784fbeac8a0b4ee99c3159a976b5e152a760c78a07c81",
+      "src/game/table.ts": "sha256:7408139d45cb64082b9f07ec06e47ade234edc28abe4c331d046b6eae023fd9f",
+      "src/game/types.ts": "sha256:48907fce4e17f54da1c20edaeb2179443f35d5acb642146549644c5da762302f",
+      "src/render/Engine.ts": "sha256:d71564b36057b52b8621191cdf8af02ede157e25a776452d9f1f50e9a0c27f8d",
+      "src/render/arcadeRoom.ts": "sha256:630fb57fb26f79417005f2f0bd219cde520197a2b244892438e9fab94e6081a8",
+      "src/render/cabinet.ts": "sha256:3101ad7083d5513cb047553fbad340022152f148c3fe787257edc5017767b10c",
+      "src/render/engineApi.ts": "sha256:a585494e5e2c7e2de704bc9853173639ef2a432af5516efa44359f042985d4fe",
+      "src/render/input.ts": "sha256:1ac5603b2956af23da03a3d8ed1f6d196fc94a578c77086f2608c9b290e08fb5",
+      "src/render/materialTextures.ts": "sha256:f181f6e1d7ff2d585c5e57b6dac90a50f9c71c5ad21a4793e7ffb021b2cb4c4e",
+      "src/render/tableView.ts": "sha256:c233153a3a3fd701c3b17e60f307590a36b47e8a3d1f4c058485032082b0882c",
+      "src/render/textures.ts": "sha256:6a16acd0d6371179e398528e68eebd0c201f85e746539422fb588c470242726f"
+    }
+  },
+  "renderer": "src/render/Engine.ts · createEngine, tableView.update, native camera, cabinet and EffectComposer",
+  "tick_rate_hz": 480,
+  "rng_seed": 1,
+  "agent_id": "tas_lookahead_beam_v2",
+  "level_id": "seed1_tas_v2",
+  "steps": 288000,
+  "score": 53621940,
+  "trace": {
+    "count": 288000,
+    "trace_sha256": "sha256:27986e551191b36f667a8079e34620a43e584fa9bd1a5dbe4209842215909e0e",
+    "samples": [
+      [
+        480,
+        0,
+        "playing",
+        1,
+        [
+          [
+            21.125,
+            22.948193769053404,
+            0,
+            null,
+            null
+          ]
+        ],
+        0,
+        [],
+        false,
+        0
+      ],
+      [
+        1562,
+        1510,
+        "playing",
+        1,
+        [
+          [
+            11.561951033777415,
+            35.494559151619214,
+            0,
+            null,
+            null
+          ]
+        ],
+        0,
+        [
+          "flipperHit"
+        ],
+        false,
+        0
+      ],
+      [
+        1684,
+        1510,
+        "playing",
+        1,
+        [
+          [
+            9.221675162986704,
+            8.103776644935106,
+            2.6240558387662234,
+            "ramp.main",
+            null
+          ]
+        ],
+        0,
+        [],
+        false,
+        0
+      ],
+      [
+        1950,
+        13360,
+        "playing",
+        1,
+        [
+          [
+            19.5,
+            17,
+            0,
+            null,
+            "saucer.right"
+          ]
+        ],
+        1,
+        [],
+        false,
+        1
+      ],
+      [
+        4482,
+        26620,
+        "playing",
+        1,
+        [
+          [
+            2.95,
+            30,
+            0,
+            null,
+            null
+          ],
+          [
+            21.125,
+            40.47,
+            0,
+            null,
+            null
+          ]
+        ],
+        3,
+        [
+          "rampMade:ramp.main"
+        ],
+        true,
+        0
+      ],
+      [
+        4801,
+        126870,
+        "playing",
+        1,
+        [
+          [
+            2.95,
+            30,
+            0,
+            null,
+            null
+          ],
+          [
+            21.125,
+            34.114929395015714,
+            0,
+            null,
+            null
+          ],
+          [
+            21.125,
+            40.47,
+            0,
+            null,
+            null
+          ]
+        ],
+        4,
+        [
+          "rampMade:ramp.main"
+        ],
+        true,
+        0
+      ],
+      [
+        5716,
+        264130,
+        "playing",
+        1,
+        [
+          [
+            1.7499664431665152,
+            23.57390633912045,
+            0,
+            null,
+            null
+          ],
+          [
+            3.105134040643942,
+            22.598212791414102,
+            1.5876117005366186,
+            "ramp.main",
+            null
+          ],
+          [
+            2.95,
+            30,
+            0,
+            null,
+            null
+          ]
+        ],
+        5,
+        [
+          "rampMade:ramp.main"
+        ],
+        true,
+        0
+      ],
+      [
+        5749,
+        390380,
+        "playing",
+        1,
+        [
+          [
+            1.497960650430423,
+            24.198979459492726,
+            0,
+            null,
+            null
+          ],
+          [
+            2.95,
+            30,
+            0,
+            null,
+            null
+          ],
+          [
+            6.073268294427619,
+            35.69112508380366,
+            0,
+            null,
+            null
+          ]
+        ],
+        5,
+        [
+          "rampMade:ramp.main"
+        ],
+        true,
+        0
+      ],
+      [
+        148000,
+        26841480,
+        "playing",
+        1,
+        [
+          [
+            6.137925164100634,
+            18.72056350171267,
+            0,
+            null,
+            null
+          ],
+          [
+            16.02029251725348,
+            8.115353495096151,
+            0,
+            null,
+            null
+          ]
+        ],
+        5,
+        [],
+        true,
+        0
+      ],
+      [
+        288000,
+        53621940,
+        "playing",
+        1,
+        [
+          [
+            11.374353673884281,
+            31.93158528578587,
+            0,
+            null,
+            null
+          ],
+          [
+            19.5,
+            17,
+            0,
+            null,
+            "saucer.right"
+          ]
+        ],
+        5,
+        [],
+        true,
+        0
+      ]
+    ],
+    "observed_hash": "sha256:d9fe88792cb21b83b400d64c8ff75b9db9ea449a97f7a9a4c741de9c79162423",
+    "columns": "step score phase ball balls[x,y,z,ramp,saucer] combo events multiball rampCount",
+    "format": "SHA256 over JSON.stringify(row) + LF, one per completed physics step. Separate from the ranked digest.",
+    "repeat_sha256": "sha256:27986e551191b36f667a8079e34620a43e584fa9bd1a5dbe4209842215909e0e"
+  },
+  "selected_frames": {
+    "browser": "161.0.8219.4",
+    "resources": [
+      "work/neon/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "size": [
+      880,
+      980
+    ],
+    "view_data_sha256": "sha256:5f07ba7b928d1e01863e9e470d3074ec80db3d00359a9247f09b7aa1b2ec4c08",
+    "client_trace_sha256": null,
+    "frames": [
+      {
+        "n": 480,
+        "sha256": "sha256:cb2d2b453e230f8bbf890a65aa324ce7f5b5ce276cd3cf0e70edd27b97b3a660",
+        "state": {
+          "score": 0,
+          "ball": 1,
+          "positions": [
+            [
+              21.125,
+              22.948193769053404,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 480,
+          "camera": "player",
+          "terminal": {
+            "ticks": 480,
+            "phase": "playing",
+            "score": 0,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 1,
+            "bonus": 0,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": false,
+            "combo_count": 0,
+            "tilted": false,
+            "time": 1,
+            "plunger_pull": 0,
+            "dropped_targets": [],
+            "balls": [
+              {
+                "id": 1,
+                "x": 21.125,
+                "y": 22.948194,
+                "vx": 0,
+                "vy": -98.513665,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 1562,
+        "sha256": "sha256:c94f0a55d3e1d8cb1a8bae590eddea70eb01807b15eb2d04760a0afe8d994e51",
+        "state": {
+          "score": 1510,
+          "ball": 1,
+          "positions": [
+            [
+              11.561951033777415,
+              35.494559151619214,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 1562,
+          "camera": "chase",
+          "terminal": {
+            "ticks": 1562,
+            "phase": "playing",
+            "score": 1510,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 1,
+            "bonus": 500,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": false,
+            "combo_count": 0,
+            "tilted": false,
+            "time": 3.254167,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.2"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 11.561951,
+                "y": 35.494559,
+                "vx": 68.995659,
+                "vy": -131.679132,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 1684,
+        "sha256": "sha256:b2397e52bca0e3267d532652e4bc3dd392a1474e2a0f6d886e4cbe0a5519f48c",
+        "state": {
+          "score": 1510,
+          "ball": 1,
+          "positions": [
+            [
+              9.221675162986704,
+              8.103776644935106,
+              2.6240558387662234,
+              "ramp.main",
+              null
+            ]
+          ],
+          "step": 1684,
+          "camera": "chase",
+          "terminal": {
+            "ticks": 1684,
+            "phase": "playing",
+            "score": 1510,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 1,
+            "bonus": 500,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": false,
+            "combo_count": 0,
+            "tilted": false,
+            "time": 3.508333,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.2"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 9.221675,
+                "y": 8.103777,
+                "vx": -122.557613,
+                "vy": 16.341015,
+                "z": 2.624056,
+                "ramp": "ramp.main",
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 1950,
+        "sha256": "sha256:d834217095f546108611af8fa16555c2cef5cce528e13a24f82ab05661339d7b",
+        "state": {
+          "score": 13360,
+          "ball": 1,
+          "positions": [
+            [
+              19.5,
+              17,
+              0,
+              null,
+              "saucer.right"
+            ]
+          ],
+          "step": 1950,
+          "camera": "chase",
+          "terminal": {
+            "ticks": 1950,
+            "phase": "playing",
+            "score": 13360,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 1,
+            "bonus": 1500,
+            "bonus_multiplier": 1,
+            "ramp_count": 1,
+            "multiball": false,
+            "combo_count": 1,
+            "tilted": false,
+            "time": 4.0625,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.2"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 19.5,
+                "y": 17,
+                "vx": 0,
+                "vy": 0,
+                "z": 0,
+                "ramp": null,
+                "saucer": "saucer.right"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 4482,
+        "sha256": "sha256:5596ccedd61f60198e28d6f06df2265886fefb53a7f741a1f37c4db9ac4811e9",
+        "state": {
+          "score": 26620,
+          "ball": 1,
+          "positions": [
+            [
+              2.95,
+              30,
+              0,
+              null,
+              null
+            ],
+            [
+              21.125,
+              40.47,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 4482,
+          "camera": "top",
+          "terminal": {
+            "ticks": 4482,
+            "phase": "playing",
+            "score": 26620,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 3,
+            "bonus": 3500,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": true,
+            "combo_count": 3,
+            "tilted": false,
+            "time": 9.3375,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.2"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 2.95,
+                "y": 30,
+                "vx": 0,
+                "vy": 144.180513,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 2,
+                "x": 21.125,
+                "y": 40.47,
+                "vx": 0,
+                "vy": 0,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 4801,
+        "sha256": "sha256:cb9745c8a9697505ee657ba12a6c7ced2719230d7220231df3cdb87c758a8543",
+        "state": {
+          "score": 126870,
+          "ball": 1,
+          "positions": [
+            [
+              2.95,
+              30,
+              0,
+              null,
+              null
+            ],
+            [
+              21.125,
+              34.114929395015714,
+              0,
+              null,
+              null
+            ],
+            [
+              21.125,
+              40.47,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 4801,
+          "camera": "top",
+          "terminal": {
+            "ticks": 4801,
+            "phase": "playing",
+            "score": 126870,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 3,
+            "bonus": 3500,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": true,
+            "combo_count": 4,
+            "tilted": false,
+            "time": 10.002083,
+            "plunger_pull": 0.738426,
+            "dropped_targets": [
+              "drop.2"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 2.95,
+                "y": 30,
+                "vx": 0,
+                "vy": 110.273442,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 2,
+                "x": 21.125,
+                "y": 34.114929,
+                "vx": 0,
+                "vy": -96.903086,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 3,
+                "x": 21.125,
+                "y": 40.47,
+                "vx": 0,
+                "vy": -0.015624,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 5716,
+        "sha256": "sha256:21d661258a9240d91820a34b1ba146b9222e953250c0df25a512fb23829e725c",
+        "state": {
+          "score": 264130,
+          "ball": 1,
+          "positions": [
+            [
+              1.7499664431665152,
+              23.57390633912045,
+              0,
+              null,
+              null
+            ],
+            [
+              3.105134040643942,
+              22.598212791414102,
+              1.5876117005366186,
+              "ramp.main",
+              null
+            ],
+            [
+              2.95,
+              30,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 5716,
+          "camera": "player",
+          "terminal": {
+            "ticks": 5716,
+            "phase": "playing",
+            "score": 264130,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 3,
+            "bonus": 4500,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": true,
+            "combo_count": 5,
+            "tilted": false,
+            "time": 11.908333,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.2",
+              "drop.3"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 1.749966,
+                "y": 23.573906,
+                "vx": -3.669435,
+                "vy": 7.507355,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 2,
+                "x": 3.105134,
+                "y": 22.598213,
+                "vx": -8.06499,
+                "vy": 107.533194,
+                "z": 1.587612,
+                "ramp": "ramp.main",
+                "saucer": null
+              },
+              {
+                "id": 3,
+                "x": 2.95,
+                "y": 30,
+                "vx": 0,
+                "vy": 137.351307,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 5749,
+        "sha256": "sha256:d53e1de6cbbc0851858872272732c286970539fb7843d4b108b506b92b7b8184",
+        "state": {
+          "score": 390380,
+          "ball": 1,
+          "positions": [
+            [
+              1.497960650430423,
+              24.198979459492726,
+              0,
+              null,
+              null
+            ],
+            [
+              2.95,
+              30,
+              0,
+              null,
+              null
+            ],
+            [
+              6.073268294427619,
+              35.69112508380366,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 5749,
+          "camera": "player",
+          "terminal": {
+            "ticks": 5749,
+            "phase": "playing",
+            "score": 390380,
+            "ball": 1,
+            "extra_balls": 0,
+            "balls_in_play": 3,
+            "bonus": 4500,
+            "bonus_multiplier": 1,
+            "ramp_count": 0,
+            "multiball": true,
+            "combo_count": 5,
+            "tilted": false,
+            "time": 11.977083,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.2",
+              "drop.3"
+            ],
+            "balls": [
+              {
+                "id": 1,
+                "x": 1.497961,
+                "y": 24.198979,
+                "vx": -3.661874,
+                "vy": 10.582352,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 2,
+                "x": 2.95,
+                "y": 30,
+                "vx": 0,
+                "vy": 116.450432,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 3,
+                "x": 6.073268,
+                "y": 35.691125,
+                "vx": 76.632644,
+                "vy": 45.192611,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 148000,
+        "sha256": "sha256:b25ee61ef8df18b2bee2cd3513303ac51276ba61f6a6415fa108f264d44f7395",
+        "state": {
+          "score": 26841480,
+          "ball": 1,
+          "positions": [
+            [
+              6.137925164100634,
+              18.72056350171267,
+              0,
+              null,
+              null
+            ],
+            [
+              16.02029251725348,
+              8.115353495096151,
+              0,
+              null,
+              null
+            ]
+          ],
+          "step": 148000,
+          "camera": "chase",
+          "terminal": {
+            "ticks": 148000,
+            "phase": "playing",
+            "score": 26841480,
+            "ball": 1,
+            "extra_balls": 1,
+            "balls_in_play": 2,
+            "bonus": 17500,
+            "bonus_multiplier": 5,
+            "ramp_count": 0,
+            "multiball": true,
+            "combo_count": 5,
+            "tilted": false,
+            "time": 308.333333,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.3"
+            ],
+            "balls": [
+              {
+                "id": 9,
+                "x": 6.137925,
+                "y": 18.720564,
+                "vx": 17.143599,
+                "vy": 30.350166,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 10,
+                "x": 16.020293,
+                "y": 8.115353,
+                "vx": -3.213225,
+                "vy": -53.07999,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "n": 288000,
+        "sha256": "sha256:aaf986e23668660f8f222fb201259fdc27299c5024d67d65891d874323277db4",
+        "state": {
+          "score": 53621940,
+          "ball": 1,
+          "positions": [
+            [
+              11.374353673884281,
+              31.93158528578587,
+              0,
+              null,
+              null
+            ],
+            [
+              19.5,
+              17,
+              0,
+              null,
+              "saucer.right"
+            ]
+          ],
+          "step": 288000,
+          "camera": "player",
+          "terminal": {
+            "ticks": 288000,
+            "phase": "playing",
+            "score": 53621940,
+            "ball": 1,
+            "extra_balls": 1,
+            "balls_in_play": 2,
+            "bonus": 17500,
+            "bonus_multiplier": 5,
+            "ramp_count": 0,
+            "multiball": true,
+            "combo_count": 5,
+            "tilted": false,
+            "time": 600,
+            "plunger_pull": 0,
+            "dropped_targets": [
+              "drop.3"
+            ],
+            "balls": [
+              {
+                "id": 9,
+                "x": 11.374354,
+                "y": 31.931585,
+                "vx": 50.711329,
+                "vy": -139.198533,
+                "z": 0,
+                "ramp": null,
+                "saucer": null
+              },
+              {
+                "id": 10,
+                "x": 19.5,
+                "y": 17,
+                "vx": 0,
+                "vy": 0,
+                "z": 0,
+                "ramp": null,
+                "saucer": "saucer.right"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "second_capture_sha256": "sha256:d6bbcf82db7f30049d8cc54961dc6149a2af43ce3a3df7362206833a29b637fb",
+  "first_capture_sha256": "sha256:d6bbcf82db7f30049d8cc54961dc6149a2af43ce3a3df7362206833a29b637fb",
+  "capture_detail": "Node x64 exact replay, saved states and events up to two seconds before each selected step, native browser rendering. Visual effects are sampled. No live menu or sound.",
+  "event_counts": {
+    "launch": 12,
+    "wallHit": 4576,
+    "gate": 12,
+    "spinner": 285,
+    "slingshot": 199,
+    "flipperUp": 1019,
+    "flipperDown": 1036,
+    "flipperHit": 1912,
+    "drop": 10,
+    "rampEnter": 433,
+    "rampMade": 430,
+    "rollover": 467,
+    "bumper": 992,
+    "saucerCapture": 146,
+    "saucerEject": 145,
+    "standup": 26,
+    "ballHit": 53,
+    "drain": 10
+  },
+  "frames_manifest_sha256": "sha256:443f525ad2d411319b2b9cb424b9f7f44ed968ac4c54fa9ffe59160007cd71bb",
+  "capture_inputs": {
+    "bundle.js": "sha256:68df2a19a4fbee9571b0348bafe0f307bbc18508ecab698c71afe4915d0d625e",
+    "inputs.json": "sha256:41c235524ba3ee138c289a71caf9737a2acd7b17cf4b88c18a4bca17edadbac9",
+    "game.html": "sha256:f4b6a0da2314cf2ab7a7dec51a033578fb8f4e2730ca1d19a14beb5cdf8a1639",
+    "entry.ts": "sha256:9ed21aa3dd6db186e4d81c09a67a01ec8e9fec98226c73fbb86e81d4b7b36f57"
+  }
+}

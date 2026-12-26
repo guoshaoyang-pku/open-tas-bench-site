@@ -1,0 +1,645 @@
+{
+  "game_id": "ext_js_skybobble",
+  "run_file": "submissions/runs/ext_js_skybobble_tas_beam_dp_seed42.json",
+  "source": "676f1d81173ccfbed1400baf5d56f851323a9f89",
+  "run_sha256": "sha256:48d9c8f5aa423b661fef724a829ca6772ad18c6877aae55735a06812559e6d71",
+  "determinism_hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+  "observed_hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+  "source_equals_git_head": true,
+  "level_id": "brisk-3600t",
+  "rng_seed": 42,
+  "input_count": 3600,
+  "actions_sha256": "sha256:2c8aa7d972d9b135625416c80c2c5721a1f0a8381d506b6ccb6b2f7af477861b",
+  "tick_rate_hz": 60,
+  "adapters": {
+    "harness/adapters/ext_js_skybobble/adapter.js": "sha256:3b03616e6a642369e3400ca95bb2c06b790dd712de9519001990340661806e8f",
+    "harness/adapters/ext_js_skybobble/solve_and_verify.js": "sha256:df03e11cd6e66f4a736714e58e992835784c238a0599e3ad8c44d0deead18f19"
+  },
+  "client_files": {
+    "src/config/constants.js": "sha256:857068e11087ad8944c1f3e0de12f436ce870e9e0f797c529f162649cee306e8",
+    "src/config/i18n.js": "sha256:6cca7051de8408a4c49a28104388590fc8548c5f3521f03f8da8e6dc991c6ecf",
+    "src/config/difficulties.js": "sha256:dfed571fdf226fd99a6b094c66f08e8dfb01250eaacfc4d7b5ca2e92ff3bbaae",
+    "src/config/biomes.js": "sha256:3c34c20a5d8cb79566b940348b2c6ecb78da414a58199b6ab923ff8e99842152",
+    "src/config/gameplay.js": "sha256:e4654d28eb4d29c582e705d16d2654cdb79095c19b72da2bdcc8c3d7c920f266",
+    "src/entities/bird.js": "sha256:d78db252c0cc0450d707e7b398acec3edab6cd4198f3c422b56b2baa7f197352",
+    "src/entities/pipe.js": "sha256:9e3041384d300ebbdfd0eb001f37c18583bacf6a4f92c0a8b242b73cc1d67dfb",
+    "src/entities/bonus_orb.js": "sha256:b3d545496891477f844e227f8c0db94e830ef7bb153672f4652d29c8fbf8f55f",
+    "src/entities/power_up.js": "sha256:7c2e0da0ae250e0a5866b8fafafe9115b84650f872b61685bdce03f1f5e84477",
+    "src/entities/particle.js": "sha256:4b88951dc1ae23b9896b95219ea751eb987b6c625b7663a793818d9cfe83fded",
+    "src/rendering/background.js": "sha256:c6c647db38271cd4eb618ba284a8ed98499919c63442477ed3a97dc32620b034",
+    "src/rendering/render.js": "sha256:6335e907883a0620c1894c708030ec768d5ba74d7e3c2a806e5cd98519f3ac0d",
+    "src/systems/biome_system.js": "sha256:9089a8eccd6fad1d9408bf2796e692dd0641c8d45a9b7e1fc63d5d42b5018b4a",
+    "src/systems/collision.js": "sha256:13c970a2d869e538d58246694fca8a9be6d49b8766c90ad54b0bb1da63beaa67",
+    "src/systems/game_loop.js": "sha256:5c4e6b4739df26f1b74107ea66d78a3cfde799c5c045e4c3451734290cb51c16"
+  },
+  "node": "v26.3.0",
+  "browser": "161.0.8219.4",
+  "renderer": {
+    "backgroundSeedAtEnd": 3203551854
+  },
+  "method": "Original game modules with the adapter reset and step using Mulberry32 and dt=1. Original Background, entity draws and Render on the post-step state, separate background random stream. Adapter does not run the client combo countdown. Compare getState plus RNG, bird, biome, game time. Leaderboard hash uses the numeric input before serialization by solve_and_verify.js, J=1 and dot=0. Terminal survival is at the benchmark horizon.",
+  "size": [
+    400,
+    700
+  ],
+  "reference": {
+    "hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+    "score": 182,
+    "jumps": 161,
+    "tick": 3600,
+    "dead": false,
+    "combo": 3,
+    "shield": false,
+    "grown": false,
+    "biome": "neon_city",
+    "finalSeed": 3306648166
+  },
+  "events": {
+    "passed_pipe_steps": [
+      122,
+      220,
+      316,
+      408,
+      497,
+      584,
+      668,
+      749,
+      829,
+      906,
+      982,
+      1055,
+      1127,
+      1197,
+      1265,
+      1331,
+      1396,
+      1460,
+      1522,
+      1583,
+      1643,
+      1701,
+      1759,
+      1816,
+      1870,
+      1924,
+      1977,
+      2029,
+      2080,
+      2131,
+      2181,
+      2230,
+      2278,
+      2325,
+      2371,
+      2418,
+      2465,
+      2512,
+      2559,
+      2606,
+      2653,
+      2700,
+      2747,
+      2794,
+      2841,
+      2888,
+      2935,
+      2982,
+      3029,
+      3076,
+      3123,
+      3170,
+      3217,
+      3264,
+      3311,
+      3358,
+      3405,
+      3452,
+      3499,
+      3546,
+      3593
+    ],
+    "minimum_pipe_clearance_px": 5.060261952877113,
+    "minimum_step": 121,
+    "jumps_near_end": [
+      3566,
+      3568,
+      3570,
+      3599
+    ],
+    "shield_active_steps": 0,
+    "combo_changes": [
+      [
+        98,
+        2
+      ],
+      [
+        201,
+        3
+      ]
+    ],
+    "biomes": [
+      [
+        669,
+        "morning"
+      ],
+      [
+        1198,
+        "forenoon"
+      ],
+      [
+        1644,
+        "afternoon"
+      ],
+      [
+        1978,
+        "evening"
+      ],
+      [
+        2326,
+        "neon_city"
+      ]
+    ]
+  },
+  "selected": [
+    {
+      "frame": {
+        "n": 95,
+        "text": "俯冲进第一组管道，右下方的光球近在眼前",
+        "path": "gallery/skybobble/000095.png",
+        "sha256": "sha256:a042af72eb0faaf9833a7f3cbb307db2e810febb38e66c799fbf732b39858295"
+      },
+      "state": {
+        "n": 95,
+        "score": 0,
+        "combo": 1,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 406.40000000000003,
+        "vy": 4.099999999999998,
+        "hit": 14,
+        "gaps": [
+          [
+            76.66026195287708,
+            75.33973804712292
+          ]
+        ],
+        "biome": "night",
+        "orbs": [
+          [
+            155,
+            428.3521733695023,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 121,
+        "text": "拾到光球后连续起跳，碰撞边界距上管只剩约 5.06 像素",
+        "path": "gallery/skybobble/000121.png",
+        "sha256": "sha256:637c81068c2f834937917fc46421a920dcd4c70ed945f2eface94ef64465cd00"
+      },
+      "state": {
+        "n": 121,
+        "score": 0,
+        "combo": 2,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 334.80000000000007,
+        "vy": -0.3000000000000016,
+        "hit": 14,
+        "gaps": [
+          [
+            5.060261952877113,
+            146.9397380471229
+          ]
+        ],
+        "biome": "night",
+        "orbs": [
+          [
+            380,
+            380.96520184774425,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 127,
+        "text": "擦过管口，第一组管道拿到双倍的 2 分",
+        "path": "gallery/skybobble/000127.png",
+        "sha256": "sha256:9f751ae642c957617f5c03a67c3dfc94951fb006d2dac46273dbced75798b560"
+      },
+      "state": {
+        "n": 127,
+        "score": 2,
+        "combo": 2,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 344.55000000000007,
+        "vy": 2.9999999999999982,
+        "hit": 14,
+        "gaps": [],
+        "biome": "night",
+        "orbs": [
+          [
+            361.58000000000004,
+            382.42000322034403,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 206,
+        "text": "第二颗光球到手，连击升至三倍",
+        "path": "gallery/skybobble/000206.png",
+        "sha256": "sha256:d14d4c4c19ff00267c5ada45affd69c7fc8d62221ba5f5e2ea517b299c56a61e"
+      },
+      "state": {
+        "n": 206,
+        "score": 2,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 363.20000000000016,
+        "vy": -4.700000000000001,
+        "hit": 14,
+        "gaps": [
+          [
+            74.74533643182383,
+            77.25466356817617
+          ]
+        ],
+        "biome": "night",
+        "orbs": [
+          [
+            119.05000000000058,
+            372.35721898247726,
+            true
+          ],
+          [
+            421.58000000000004,
+            427.088662930244,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 955,
+        "text": "晨光下向右下方的光球靠近，当前 29 分",
+        "path": "gallery/skybobble/000955.png",
+        "sha256": "sha256:0dcb499690d951395463d4bbbb039ac1006cd6154d974aeb14666bf53e1527d8"
+      },
+      "state": {
+        "n": 955,
+        "score": 29,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 299.65000000000055,
+        "vy": 1.3499999999999985,
+        "hit": 14,
+        "gaps": [],
+        "biome": "morning",
+        "orbs": [
+          [
+            180.6000000000003,
+            326.58635359449056,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 1451,
+        "text": "飞到正午，放过上方光球，从开口下半部起跳",
+        "path": "gallery/skybobble/001451.png",
+        "sha256": "sha256:c3031e7e46ccc2041da3285949250abcb208fad53d64c9585e039ec02cecaca2"
+      },
+      "state": {
+        "n": 1451,
+        "score": 50,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 345.5500000000008,
+        "vy": -7.45,
+        "hit": 14,
+        "gaps": [
+          [
+            94.02061140369705,
+            57.979388596302954
+          ]
+        ],
+        "biome": "forenoon",
+        "orbs": [
+          [
+            113.61500000000024,
+            276.14239230558866,
+            false
+          ],
+          [
+            416.25,
+            331.5043869486726,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "J"
+      }
+    },
+    {
+      "frame": {
+        "n": 1926,
+        "text": "午后已得 77 分，向上飞过管口，碰撞余量约 20 像素",
+        "path": "gallery/skybobble/001926.png",
+        "sha256": "sha256:38e546164aaf5a284e13356c5c41f50a2f9e13fbfbec5d6a9dcfe4053953450c"
+      },
+      "state": {
+        "n": 1926,
+        "score": 77,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 171.70000000000078,
+        "vy": -2.5000000000000018,
+        "hit": 14,
+        "gaps": [
+          [
+            19.615644733236024,
+            132.38435526676398
+          ]
+        ],
+        "biome": "afternoon",
+        "orbs": [
+          [
+            361.4250000000003,
+            294.01641431616883,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 2210,
+        "text": "夕阳下穿过第 31 组管道，累计 92 分",
+        "path": "gallery/skybobble/002210.png",
+        "sha256": "sha256:2ca58f66a6ea908fe356caefb08f9b1f7dcc03b581960f214a8c71a9a322077f"
+      },
+      "state": {
+        "n": 2210,
+        "score": 92,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 352.70000000000084,
+        "vy": -3.0500000000000016,
+        "hit": 14,
+        "gaps": [],
+        "biome": "evening",
+        "orbs": [
+          [
+            192.2499999999994,
+            372.72631652026837,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 3531,
+        "text": "霓虹城里贴近上管，碰撞边界还差约 16 像素",
+        "path": "gallery/skybobble/003531.png",
+        "sha256": "sha256:e748659bf087d3aba3f0bcc9897ba6de62ffe87529bbbdb2fea86c0b231ee96d"
+      },
+      "state": {
+        "n": 3531,
+        "score": 176,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 120.30000000000109,
+        "vy": -0.3000000000000016,
+        "hit": 14,
+        "gaps": [
+          [
+            16.03548848182072,
+            135.96451151817928
+          ]
+        ],
+        "biome": "neon_city",
+        "orbs": [
+          [
+            167,
+            197.30897566965194,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 3564,
+        "text": "穿过第 60 组后急速下落，下一处缺口低了许多",
+        "path": "gallery/skybobble/003564.png",
+        "sha256": "sha256:7c202202bd421edc12c989a1925a08d8fc17106c3b51d5f97f1a7bdcf5e54153"
+      },
+      "state": {
+        "n": 3564,
+        "score": 179,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 418.95000000000107,
+        "vy": 17.85000000000001,
+        "hit": 14,
+        "gaps": [],
+        "biome": "neon_city",
+        "orbs": [
+          [
+            258,
+            386.0605197467048,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 3586,
+        "text": "三次起跳止住下坠，在最后一组管道间拾到光球",
+        "path": "gallery/skybobble/003586.png",
+        "sha256": "sha256:277676c81dbdeac203a805514d95c0938068a4d754a9f3e0e150c29d98631a19"
+      },
+      "state": {
+        "n": 3586,
+        "score": 179,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 356.8000000000012,
+        "vy": 1.3499999999999985,
+        "hit": 14,
+        "gaps": [
+          [
+            55.176624541358365,
+            96.82337545864164
+          ]
+        ],
+        "biome": "neon_city",
+        "orbs": [
+          [
+            115,
+            379.4609298027218,
+            true
+          ],
+          [
+            420.5,
+            456.8507078393328,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    },
+    {
+      "frame": {
+        "n": 3600,
+        "text": "第 61 组再得 3 分，计时结束时仍在飞行",
+        "path": "gallery/skybobble/003600.png",
+        "sha256": "sha256:742d696a40d7919b8bb583c206660d4fb4c8915b6291afb2f798f4a4fef16cbd"
+      },
+      "state": {
+        "n": 3600,
+        "score": 182,
+        "combo": 3,
+        "shield": false,
+        "timer": 0,
+        "grown": false,
+        "y": 401.5500000000012,
+        "vy": -6.9,
+        "hit": 14,
+        "gaps": [],
+        "biome": "neon_city",
+        "orbs": [
+          [
+            329.5,
+            450.3404411540514,
+            false
+          ]
+        ],
+        "power": [],
+        "action": "."
+      }
+    }
+  ],
+  "trace_definition": "SHA-256 of one lowercase hex state SHA-256 per line including initial state and LF after each. State projection defined in state.js or the Rainbowball adapter getState. Observation vs no-draw is exact within runtime.",
+  "cross_runtime": {
+    "states_differ": 179,
+    "maxima": {
+      ".bonusOrbs[].glowIntensity": [
+        1.1102230246251565e-16,
+        6,
+        0.8700884265980185,
+        0.8700884265980187
+      ],
+      ".pipes[].glowIntensity": [
+        1.1102230246251565e-16,
+        11,
+        0.8700884265980185,
+        0.8700884265980187
+      ],
+      ".bonusOrbs[].y": [
+        5.684341886080802e-14,
+        1215,
+        427.65186769830757,
+        427.6518676983075
+      ]
+    }
+  },
+  "passes": [
+    {
+      "states": 3601,
+      "reference_trace_sha256": "sha256:07b5eb7aa31de870c2beb2cf2270b01cb74fcb2a32e0fff33ffecd509dd6eb8d",
+      "trajectory": "sha256:2b8320e80d02995ce8691f955481884e61392fed21be24bd05727051363b3eee",
+      "terminal": "sha256:29f43318b1340fcb98ab5da0d522e6bdd843211f42448071591b3f4e3430399b",
+      "observed_hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+      "events_file_sha256": "sha256:b12ec71775c2e8b5947b3ab52cb233998471ce29d18567bf3720932b61dea9a8",
+      "png": {
+        "95": "sha256:a042af72eb0faaf9833a7f3cbb307db2e810febb38e66c799fbf732b39858295",
+        "121": "sha256:637c81068c2f834937917fc46421a920dcd4c70ed945f2eface94ef64465cd00",
+        "127": "sha256:9f751ae642c957617f5c03a67c3dfc94951fb006d2dac46273dbced75798b560",
+        "206": "sha256:d14d4c4c19ff00267c5ada45affd69c7fc8d62221ba5f5e2ea517b299c56a61e",
+        "955": "sha256:0dcb499690d951395463d4bbbb039ac1006cd6154d974aeb14666bf53e1527d8",
+        "1451": "sha256:c3031e7e46ccc2041da3285949250abcb208fad53d64c9585e039ec02cecaca2",
+        "1926": "sha256:38e546164aaf5a284e13356c5c41f50a2f9e13fbfbec5d6a9dcfe4053953450c",
+        "2210": "sha256:2ca58f66a6ea908fe356caefb08f9b1f7dcc03b581960f214a8c71a9a322077f",
+        "3531": "sha256:e748659bf087d3aba3f0bcc9897ba6de62ffe87529bbbdb2fea86c0b231ee96d",
+        "3564": "sha256:7c202202bd421edc12c989a1925a08d8fc17106c3b51d5f97f1a7bdcf5e54153",
+        "3586": "sha256:277676c81dbdeac203a805514d95c0938068a4d754a9f3e0e150c29d98631a19",
+        "3600": "sha256:742d696a40d7919b8bb583c206660d4fb4c8915b6291afb2f798f4a4fef16cbd"
+      }
+    },
+    {
+      "states": 3601,
+      "reference_trace_sha256": "sha256:07b5eb7aa31de870c2beb2cf2270b01cb74fcb2a32e0fff33ffecd509dd6eb8d",
+      "trajectory": "sha256:2b8320e80d02995ce8691f955481884e61392fed21be24bd05727051363b3eee",
+      "terminal": "sha256:29f43318b1340fcb98ab5da0d522e6bdd843211f42448071591b3f4e3430399b",
+      "observed_hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+      "events_file_sha256": "sha256:b12ec71775c2e8b5947b3ab52cb233998471ce29d18567bf3720932b61dea9a8",
+      "png": {
+        "95": "sha256:a042af72eb0faaf9833a7f3cbb307db2e810febb38e66c799fbf732b39858295",
+        "121": "sha256:637c81068c2f834937917fc46421a920dcd4c70ed945f2eface94ef64465cd00",
+        "127": "sha256:9f751ae642c957617f5c03a67c3dfc94951fb006d2dac46273dbced75798b560",
+        "206": "sha256:d14d4c4c19ff00267c5ada45affd69c7fc8d62221ba5f5e2ea517b299c56a61e",
+        "955": "sha256:0dcb499690d951395463d4bbbb039ac1006cd6154d974aeb14666bf53e1527d8",
+        "1451": "sha256:c3031e7e46ccc2041da3285949250abcb208fad53d64c9585e039ec02cecaca2",
+        "1926": "sha256:38e546164aaf5a284e13356c5c41f50a2f9e13fbfbec5d6a9dcfe4053953450c",
+        "2210": "sha256:2ca58f66a6ea908fe356caefb08f9b1f7dcc03b581960f214a8c71a9a322077f",
+        "3531": "sha256:e748659bf087d3aba3f0bcc9897ba6de62ffe87529bbbdb2fea86c0b231ee96d",
+        "3564": "sha256:7c202202bd421edc12c989a1925a08d8fc17106c3b51d5f97f1a7bdcf5e54153",
+        "3586": "sha256:277676c81dbdeac203a805514d95c0938068a4d754a9f3e0e150c29d98631a19",
+        "3600": "sha256:742d696a40d7919b8bb583c206660d4fb4c8915b6291afb2f798f4a4fef16cbd"
+      }
+    }
+  ]
+}

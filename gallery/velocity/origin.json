@@ -1,0 +1,1513 @@
+{
+  "game_id": "ext_js_velocity_rush",
+  "run_file": "submissions/runs/ext_js_velocity_rush_baseline_circuit_1lap_terzo.json",
+  "run_sha256": "sha256:aea564462707b5c4891f922408536d6a128fbc29264289c96438e999b24736a3",
+  "commit": "d6aea3098be3807882261930c7f2002991d296f8",
+  "source": "https://github.com/hunghdvn/car-racing",
+  "source_files": {
+    "ASSETS.md": "sha256:6d3f3b386f57bca328885a1d43cf82eaaf9d2c802e0902941f4c27f60c6c45a0",
+    "LICENSE": "sha256:83659f88233f0557390b5e82a991ef3e14c6081c205b7168674f34b865894807",
+    "README.md": "sha256:928f574ef2a6c0c73658961c25d700423fa4eb88f4310d5b9cba134da7fc664e",
+    "index.html": "sha256:accaec8937e344ae3a15dedc095de4933e0b0d42dccbddaf375da91cf2286796",
+    "package-lock.json": "sha256:c516576f639b9d4b56bdfe4c755d9e1b677e0410bd6cce5a05214cb106267122",
+    "package.json": "sha256:82ee8503050b8d4bc7ecd0a45cf701f1962b7fc7d3514c984363e0689c6063bf",
+    "src/assets/CarLibrary.ts": "sha256:1c77dd14092485cc8967f6fa7759146f867efebaf61ce3d6988e89e955bfb101",
+    "src/assets/CarModel.ts": "sha256:de0f8f36eb681079ec9cdd677a0fa3457af5ecef936601910ff63eed81a136a4",
+    "src/assets/CarRigs.ts": "sha256:db807a1d0ffd21a1c93a44c5e1468b7bd654282ec5de1e54926dc86f1beadd79",
+    "src/assets/CarShared.ts": "sha256:de386e43adde92da00d6457c46016ae3f1e0aa6977024c77b9fdf58f1187f7ff",
+    "src/assets/MaterialSpecs.ts": "sha256:e7cd3f777f287aa4399f8f508bfd30f62933cc9ffaa65aaf881b562b7cfaf1f9",
+    "src/assets/Textures.ts": "sha256:128593a5614b7e3858bdeb6d621587accb343d8bafb4a8beb69585e4b557ad47",
+    "src/assets/car-contract.json": "sha256:0af577a79cf514a721aec391b0e60e6ae24ca30fe9bc3485c905257df6d965f8",
+    "src/camera/ChaseCamera.ts": "sha256:a821d8ac88a040f64f0a7839c8c86b74d4d20b89b201c06a0379bdeac6d13837",
+    "src/config.ts": "sha256:c217d20220c7f6431158eb53698c59c73e5d478928609d4828da64eda1907c66",
+    "src/core/Audio.ts": "sha256:43b5593f545bac1439ce93f1d9eaac946ea9436c23ebad6df55bdc435132051d",
+    "src/core/Debug.ts": "sha256:6562758319e98419318f1abfd6e60c8f9896372aaf2f2d35b56a2f7438218ce3",
+    "src/core/Input.ts": "sha256:7b67b45095bd6acddc05fe3a6172db713256da4696a3817091b17c21d718649e",
+    "src/core/ParticleManager.ts": "sha256:279566c1b3812fb612513f28525320e94293cf0aff60e1f717b849190f9bb16c",
+    "src/core/PerfPolicy.ts": "sha256:d12ecf0ddeb697d47ff4f3e5d13a8643b31fc557849a154d30e8634d5511149b",
+    "src/core/Renderer.ts": "sha256:f66fec0ab4a23352c91c9659bf4506b1d6d4cb27d27661474c15d0e346adc748",
+    "src/core/SkidMarks.ts": "sha256:5c70429511e5e4d6aee116d461af95bd0b7dbf580425ae83d2923f3b7a1474d9",
+    "src/core/SkyEnv.ts": "sha256:138d009a91d283e5f240780b63cb092fc97dc3a76017f7c15797f7d9e3f5bec0",
+    "src/core/globals.ts": "sha256:6bdbd5c54effb22db1b273d2d8c785f63f64c410698e474a4e4cd3113854455a",
+    "src/dev/harness.ts": "sha256:1019015b9ec3aa8996b69f5e1c0a4be5b6f1a369740fb78cc8b34078cb942b64",
+    "src/game/Game.ts": "sha256:2dacd64d9bc4c6e3c0e90eb20a470cb7d85b13747d50e6aa39529c160ac569bd",
+    "src/game/RaceDirector.ts": "sha256:436d8abbb559d784bff3dbf38bd7e722a2562ed3fb60723e1edd2e649afc3ec6",
+    "src/main.ts": "sha256:734e1e22cc3ed7771fa32205f7f3ecd51fe23ce5f110fadd869a889d324c5d28",
+    "src/three-addons.d.ts": "sha256:cda4c9de2aa3dbed052eb473195d45a1646599122d1ae7abed8d7637e0238f0d",
+    "src/ui/UIManager.ts": "sha256:5d0864ea222412ce36b00d055c6cc50e18a28d34027a0b4df8f5cffc7b1db299",
+    "src/util.ts": "sha256:fa14d90f27dba9d8098cf673409fa8a22237b8658382772baa1309325744dacb",
+    "src/vehicles/AIVehicle.ts": "sha256:36717d6f4154d57009cf3e1da097a5237f97b7ebed8bcbef6a85952bf240393e",
+    "src/vehicles/CarSpecs.ts": "sha256:eea9be41ed52b631ed46f0b57972e32534d732a3b843c50f0d8629ae5036de55",
+    "src/vehicles/CarTuning.ts": "sha256:bee450a651c009e4c709349fb6aca589b0ce70201aea2d51d4178089d46ee8ed",
+    "src/vehicles/PlayerVehicle.ts": "sha256:f6c0d18828b0b70d88a4350a10d984a231743340e1c1c34fef4b01fe5adbb6d6",
+    "src/vehicles/TrackProbe.ts": "sha256:6a3546c13dd097659392ed7ac199642a037528c67f1c63ca24a7bdee025fa76a",
+    "src/vehicles/Vehicle.ts": "sha256:9d3e0a57b1e99d2a739394ff75f66c2a9ed722efdba7c42a5db536563f488936",
+    "src/vehicles/VehiclePhysics.ts": "sha256:5c98fb6f5d7b96ecd5619208d0bc5cbaf6968e85fbc08d746eb3f5f8eab04166",
+    "src/vite-env.d.ts": "sha256:1b58e8e0cc5a50ee4dfdb87cf8d4c483a38835da8dbc520b2ccd527a5b546ca3",
+    "src/world/BuildingKit.ts": "sha256:f1185b6b227bd7ae30fb1489c3dafe6829856fd0182206076427ea27351bb7cd",
+    "src/world/CircuitDressing.ts": "sha256:e4fa6eaadef3b906964af7f813b35eeeab3925b3d2b9048f34aed4d6535fbe42",
+    "src/world/ComposeKit.ts": "sha256:e208acf1334ff28976fbece2d67cdc33cc9330e08f70fd67abf7776551682343",
+    "src/world/PropKit.ts": "sha256:199dd9cf2525a124c4d241eb36a27d010c0673b85cdad94a35a6f242f80fc176",
+    "src/world/RoadBuilder.ts": "sha256:0ed545851a8e5e045e2cc8d3c50ac39163d84dbe2546890a05ef4cfad2abfb0f",
+    "src/world/ShadowStreamer.ts": "sha256:d61a9352d2bfb1defd24e2dce1bea4528b955114af21ff2dc4e4b3e924dd4f0c",
+    "src/world/SpurKit.ts": "sha256:cd5ef28684f9a13fd7e520b33d92e110fc951ebaf8df3f2d45d5ca9d4140a123",
+    "src/world/StaticBatch.ts": "sha256:8b28cfe34a28cbe03cc65ea83046bb195f5c3319db85808e69f54a72e4fb9b29",
+    "src/world/StaticMerge.ts": "sha256:c531c5f8ae13b7b34b529d994fa4434d876d27e6b62b1ad6534c5a5645754a5f",
+    "src/world/Terrain.ts": "sha256:822c1f577cab8d2f6191dc9346fad1cb5843a98da8923e879893045e2c7359bf",
+    "src/world/TrackSlice.ts": "sha256:7711e560d7b8d657fd2c316f5b6f410d835f1c7c95bb8136938890008d049642",
+    "src/world/TrackSpline.ts": "sha256:47a787a4c1e184ed75d54f1bc8ade119676792091bdea997bd13e57ccd132542",
+    "src/world/VegetationKit.ts": "sha256:81d21d935b4cb221e14dc3d932833d71ab738658a933523d39d382bb371b686b",
+    "src/world/Water.ts": "sha256:df98dc0396e48088b9da387713b55c0b87b26c325fc7aa2b347ef4ec87a4b6d5",
+    "styles.css": "sha256:e6e924f77b79fa547bac8cda3e99aed5d8f845183e9fed705a6b9fa1b71657a6",
+    "tsconfig.json": "sha256:623989a84f5de159bcc47fb2c156e3becea51944e8a078a671907cd5496325f1",
+    "vite.config.ts": "sha256:61d2f53b79321df6ea24495a5a35842ee488403fc749fb4ea9a8c37e29b224cb"
+  },
+  "packages": {
+    "three": {
+      "version": "0.168.0",
+      "integrity": "sha512-6m6jXtDwMJEK/GGMbAOTSAmxNdzKvvBzgd7q8bE/7Tr6m7PaBh5kKLrN7faWtlglXbzj7sVba48Idwx+NRsZXw=="
+    },
+    "@esbuild/darwin-arm64": {
+      "version": "0.21.5",
+      "integrity": "sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O9wclZ7kUMv2WRFr4HKjXp/5t8JZ11QbQfUS6/cRCKGwYhtNAY88kQ=="
+    }
+  },
+  "adapter": "harness/adapters/ext_js_velocity_rush/adapter.ts",
+  "adapter_sha256": "sha256:3d95994f4a80babf4b790a5be08ca3fd66ff0ae0c8c3813063a0adad60161aa5",
+  "bench_head": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "historical_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+  "historical_actions_sha256": "sha256:e78ecfbe9c25188881165abcfb467a3d06057c0a591fd08efe1f473db9662ab3",
+  "historical_hash_match": true,
+  "actions_hash_match": true,
+  "adapter_double_replay": {
+    "finished": true,
+    "finishTicks": 8471,
+    "finishTimeS": 70.592,
+    "lapTimesS": [
+      70.592
+    ],
+    "impacts": 0,
+    "wallHits": 0,
+    "maxImpact": 0,
+    "respawns": 0,
+    "airborneTicks": 53,
+    "driftTicks": 0,
+    "nitroTicks": 0,
+    "shortcutEntered": 0,
+    "maxSpeed": 61.03,
+    "avgSpeed": 44.56,
+    "laps": 1,
+    "cpsPassed": 0,
+    "progress": 3141.223,
+    "determinismHash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+    "actionsSha256": "sha256:e78ecfbe9c25188881165abcfb467a3d06057c0a591fd08efe1f473db9662ab3"
+  },
+  "trace_sha256": "sha256:194b862a47ccff2d310be2362cb73d986d190b5e595d0dc4b06fdb129cdebaa3",
+  "agent": "baseline_lane_pilot_v1",
+  "tick_rate_hz": 120,
+  "level": "circuit_1lap_terzo",
+  "rng_seed": 20260917,
+  "node": "v26.3.0",
+  "native": {
+    "stock": {
+      "tick": 8471,
+      "bench": false,
+      "pre": 384,
+      "seed": 20260917,
+      "model": "Vector Zero",
+      "paint": 3784810,
+      "procedural": true,
+      "audio_unlocked": false,
+      "impacts": 0,
+      "respawns": 0,
+      "spurs": [],
+      "cps": [
+        {
+          "tick": 452,
+          "cp": 1,
+          "s": 65.22807222307478,
+          "lat": 0.18410896463992837
+        },
+        {
+          "tick": 827,
+          "cp": 2,
+          "s": 195.52568783038697,
+          "lat": -0.4878275918597714
+        },
+        {
+          "tick": 1332,
+          "cp": 3,
+          "s": 325.9625152236265,
+          "lat": 0.4375524447019221
+        },
+        {
+          "tick": 1666,
+          "cp": 4,
+          "s": 456.23345117474884,
+          "lat": -0.9743502611302505
+        },
+        {
+          "tick": 1952,
+          "cp": 5,
+          "s": 586.4646565261523,
+          "lat": -0.7024631814121927
+        },
+        {
+          "tick": 2282,
+          "cp": 6,
+          "s": 716.8357539041725,
+          "lat": -1.1697829515322413
+        },
+        {
+          "tick": 2643,
+          "cp": 7,
+          "s": 847.0398503884552,
+          "lat": 0.9707402122249325
+        },
+        {
+          "tick": 2970,
+          "cp": 8,
+          "s": 977.3974839121917,
+          "lat": -0.2287369712503215
+        },
+        {
+          "tick": 3283,
+          "cp": 9,
+          "s": 1107.8052869294995,
+          "lat": -0.40980059126401835
+        },
+        {
+          "tick": 3632,
+          "cp": 10,
+          "s": 1237.9786711410945,
+          "lat": 0.28167583708113897
+        },
+        {
+          "tick": 3999,
+          "cp": 11,
+          "s": 1368.4816983383096,
+          "lat": -0.5191847715632435
+        },
+        {
+          "tick": 4286,
+          "cp": 12,
+          "s": 1498.734044896008,
+          "lat": -0.7443396680765957
+        },
+        {
+          "tick": 4551,
+          "cp": 13,
+          "s": 1628.8318999045594,
+          "lat": -0.7871731200155334
+        },
+        {
+          "tick": 4815,
+          "cp": 14,
+          "s": 1759.153662058258,
+          "lat": -0.36339648864975715
+        },
+        {
+          "tick": 5138,
+          "cp": 15,
+          "s": 1890.057988494605,
+          "lat": 0.23062772279901966
+        },
+        {
+          "tick": 5497,
+          "cp": 16,
+          "s": 2019.8122060207052,
+          "lat": -0.3247567449376429
+        },
+        {
+          "tick": 5791,
+          "cp": 17,
+          "s": 2149.9583945525906,
+          "lat": -1.2503295830486212
+        },
+        {
+          "tick": 6061,
+          "cp": 18,
+          "s": 2280.280657870648,
+          "lat": -0.6721496347796714
+        },
+        {
+          "tick": 6321,
+          "cp": 19,
+          "s": 2410.599784502726,
+          "lat": -0.3782711823438961
+        },
+        {
+          "tick": 6613,
+          "cp": 20,
+          "s": 2540.932009882847,
+          "lat": -0.10728359751716988
+        },
+        {
+          "tick": 7045,
+          "cp": 21,
+          "s": 2671.42048737658,
+          "lat": 0.18828571962355478
+        },
+        {
+          "tick": 7445,
+          "cp": 22,
+          "s": 2801.459931308522,
+          "lat": -0.7266802763952174
+        },
+        {
+          "tick": 7973,
+          "cp": 23,
+          "s": 2931.7949588765123,
+          "lat": -0.1572913352721565
+        },
+        {
+          "tick": 8317,
+          "cp": 24,
+          "s": 3062.1723900186166,
+          "lat": -1.420128218408673
+        }
+      ],
+      "row": {
+        "id": 0,
+        "position": 1,
+        "laps": 1,
+        "progress": 3141.2233498773176,
+        "fraction": 1,
+        "checkpoints": 0,
+        "finished": true,
+        "finishTime": 70.59166666666891
+      },
+      "standings": [
+        {
+          "id": 0,
+          "position": 1,
+          "laps": 1,
+          "progress": 3141.2233498773176,
+          "fraction": 1,
+          "checkpoints": 0,
+          "finished": true,
+          "finishTime": 70.59166666666891
+        },
+        {
+          "id": 2,
+          "position": 2,
+          "laps": 0,
+          "progress": 2993.3693740490376,
+          "fraction": 0.9572303427440103,
+          "checkpoints": 23,
+          "finished": false,
+          "finishTime": 0
+        },
+        {
+          "id": 3,
+          "position": 3,
+          "laps": 0,
+          "progress": 2951.871053837554,
+          "fraction": 0.9439598617857561,
+          "checkpoints": 22,
+          "finished": false,
+          "finishTime": 0
+        },
+        {
+          "id": 4,
+          "position": 4,
+          "laps": 0,
+          "progress": 2889.6477242395845,
+          "fraction": 0.9240618633515801,
+          "checkpoints": 22,
+          "finished": false,
+          "finishTime": 0
+        },
+        {
+          "id": 5,
+          "position": 5,
+          "laps": 0,
+          "progress": 2887.6549566139347,
+          "fraction": 0.9234246090074129,
+          "checkpoints": 22,
+          "finished": false,
+          "finishTime": 0
+        },
+        {
+          "id": 1,
+          "position": 6,
+          "laps": 0,
+          "progress": 2878.8082663619907,
+          "fraction": 0.9205955828219262,
+          "checkpoints": 22,
+          "finished": false,
+          "finishTime": 0
+        }
+      ],
+      "state_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+      "matches_historical_hash": true,
+      "per_tick_comparison": {
+        "x": {
+          "first_diff": 694,
+          "different_ticks": 7551,
+          "max_abs_diff": 5.343281372915953e-12
+        },
+        "y": {
+          "first_diff": 705,
+          "different_ticks": 6823,
+          "max_abs_diff": 5.702105454474804e-13
+        },
+        "z": {
+          "first_diff": 689,
+          "different_ticks": 7145,
+          "max_abs_diff": 7.158718062783009e-12
+        },
+        "yaw": {
+          "first_diff": 1267,
+          "different_ticks": 7028,
+          "max_abs_diff": 3.9968028886505635e-15
+        },
+        "speed": {
+          "first_diff": 253,
+          "different_ticks": 7189,
+          "max_abs_diff": 2.984279490192421e-13
+        },
+        "slip": {
+          "first_diff": 979,
+          "different_ticks": 9,
+          "max_abs_diff": 8.673617379884035e-19
+        },
+        "lat": {
+          "first_diff": 690,
+          "different_ticks": 7669,
+          "max_abs_diff": 7.603362384145385e-12
+        }
+      },
+      "last_state": {
+        "tick": 8471,
+        "x": -159.415540242033,
+        "y": 1.1140014948720476,
+        "z": 24.90497818475515,
+        "yaw": -1.5181198587546163,
+        "vy": 0,
+        "speed": 42.72089020254205,
+        "slip": 0,
+        "s": 0.22954949542502048,
+        "lat": 0.8990397926773296,
+        "nitroVal": 100,
+        "nitro": false,
+        "air": false,
+        "drift": false,
+        "spur": false,
+        "cp": 0,
+        "laps": 1
+      }
+    }
+  },
+  "frames": [
+    {
+      "tick": 54,
+      "zone": "start",
+      "height_m": 0,
+      "action": [
+        0.026,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 0.45,
+      "director_s": 0.4416666666666672,
+      "standing": {
+        "id": 0,
+        "position": 6,
+        "laps": 0,
+        "progress": 1.1797256744680453,
+        "fraction": 0.0003772568870067072,
+        "checkpoints": 0,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "19",
+        "clock": "0:00.44",
+        "progress": "0%",
+        "position": "6/6",
+        "visible": "6\n/6\nPOSITION\n0:00.44\nBEST —\n0%\nLAP 1/1\n19\nKM/H\nNITRO\nD1"
+      },
+      "camera": [
+        -178.0548299903801,
+        3.347247938097653,
+        22.45311550371705
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 2167,
+        "tris": 828314
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-0054.png",
+      "sha256": "sha256:dd743150dbf6f7d106d64dbfab67121b53487a36b69b7f50c4244a3fc1c17686",
+      "seconds": 0.45,
+      "hud_time": "0:00.44",
+      "kmh": 19,
+      "physics_kmh": 19.7031,
+      "s_m": 3114.4159,
+      "lat_m": -1.5016,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 0,
+      "moment": "绿色 GO 信号覆盖玩家车顶，橙车从右侧并排起跑。玩家全油门，原生速度表 19 km/h。"
+    },
+    {
+      "tick": 160,
+      "zone": "start",
+      "height_m": 0,
+      "action": [
+        -0.023,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 1.3333333333333333,
+      "director_s": 1.3249999999999977,
+      "standing": {
+        "id": 0,
+        "position": 6,
+        "laps": 0,
+        "progress": 10.32985153547088,
+        "fraction": 0.0033033167946187264,
+        "checkpoints": 0,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "56",
+        "clock": "0:01.32",
+        "progress": "0%",
+        "position": "6/6",
+        "visible": "6\n/6\nPOSITION\n0:01.32\nBEST —\n0%\nLAP 1/1\n56\nKM/H\nNITRO\nD2"
+      },
+      "camera": [
+        -170.12704305915437,
+        3.2131944445707377,
+        22.790042375208845
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 2217,
+        "tris": 899100
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-0160.png",
+      "sha256": "sha256:4a2a75a568fa70dc5d22eef3fcf0d0733aa2d9775b780c1f2e293762a39a016b",
+      "seconds": 1.333333,
+      "hud_time": "0:01.32",
+      "kmh": 56,
+      "physics_kmh": 57.2348,
+      "s_m": 3123.8616,
+      "lat_m": -0.7715,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 0,
+      "moment": "棋盘格起跑线在前，橙车先行，红车和深色车挤进追车镜头的前景。原版 HUD 此刻显示第 6 位。"
+    },
+    {
+      "tick": 590,
+      "zone": "coastal",
+      "height_m": 0,
+      "action": [
+        -0.1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 4.916666666666667,
+      "director_s": 4.908333333333367,
+      "standing": {
+        "id": 0,
+        "position": 2,
+        "laps": 0,
+        "progress": 126.21955412957627,
+        "fraction": 0.040362939538270005,
+        "checkpoints": 1,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "150",
+        "clock": "0:04.90",
+        "progress": "4%",
+        "position": "2/6",
+        "visible": "2\n/6\nPOSITION\n0:04.90\nBEST —\n4%\nLAP 1/1\n150\nKM/H\nNITRO\nD4"
+      },
+      "camera": [
+        -58.93829622894896,
+        2.934024469325116,
+        17.390755314435253
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1561,
+        "tris": 616988
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-0590.png",
+      "sha256": "sha256:01f04fdeebb3f2745b6b013d3b575d75c0dd138ff752841a2c3aa19969934bb4",
+      "seconds": 4.916667,
+      "hud_time": "0:04.90",
+      "kmh": 150,
+      "physics_kmh": 149.7179,
+      "s_m": 112.7955,
+      "lat_m": 0.3838,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 1,
+      "moment": "海岸公路上，绿车沿中线追赶前方橙车，HUD 已从第 6 位升至第 2 位，车速 150 km/h。"
+    },
+    {
+      "tick": 887,
+      "zone": "coastal",
+      "height_m": 0,
+      "action": [
+        -0.059,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 7.391666666666667,
+      "director_s": 7.38333333333349,
+      "standing": {
+        "id": 0,
+        "position": 2,
+        "laps": 0,
+        "progress": 224.90076713669728,
+        "fraction": 0.07191957005908915,
+        "checkpoints": 2,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "96",
+        "clock": "0:07.38",
+        "progress": "7%",
+        "position": "2/6",
+        "visible": "2\n/6\nPOSITION\n0:07.38\nBEST —\n7%\nLAP 1/1\n96\nKM/H\nNITRO\nD3"
+      },
+      "camera": [
+        39.12171574267122,
+        3.297232718781251,
+        -1.5561915039410321
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1656,
+        "tris": 677471
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-0887.png",
+      "sha256": "sha256:81cf6fef0ca3337846eb7fc811ada5aa40c72cb1b31720ebe121c746b830284a",
+      "seconds": 7.391667,
+      "hud_time": "0:07.38",
+      "kmh": 96,
+      "physics_kmh": 96.5924,
+      "s_m": 211.3786,
+      "lat_m": -0.2662,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 2,
+      "moment": "橙车先上跳台，绿车沿白色双箭头靠近坡脚。右侧 BIG AIR AHEAD 路牌清晰可见。"
+    },
+    {
+      "tick": 971,
+      "zone": "coastal",
+      "height_m": 1.2689622368741242,
+      "action": [
+        0.156,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 8.091666666666667,
+      "director_s": 8.083333333333515,
+      "standing": {
+        "id": 0,
+        "position": 5,
+        "laps": 0,
+        "progress": 242.6468544022126,
+        "fraction": 0.07759447718642319,
+        "checkpoints": 2,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "93",
+        "clock": "0:08.08",
+        "progress": "8%",
+        "position": "5/6",
+        "visible": "5\n/6\nPOSITION\n0:08.08\nBEST —\n8%\nLAP 1/1\n93\nKM/H\nNITRO\nD3"
+      },
+      "camera": [
+        57.255949281368366,
+        4.917187529085837,
+        -0.30166210141895916
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1812,
+        "tris": 753230
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-0971.png",
+      "sha256": "sha256:557842f1fae984cf4bc2783de21f95c4d0c8023ddd40fe5c5825a57c31cd5722",
+      "seconds": 8.091667,
+      "hud_time": "0:08.08",
+      "kmh": 93,
+      "physics_kmh": 93.8589,
+      "s_m": 229.0354,
+      "lat_m": 0.1765,
+      "airborne": true,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 2,
+      "moment": "绿车离开坡顶，右前方是橙车，红车从画面下方跟上。该帧处于原生物理判定的 53 帧腾空区间。"
+    },
+    {
+      "tick": 1090,
+      "zone": "coastal",
+      "height_m": 0,
+      "action": [
+        0.14,
+        0.426,
+        0.646,
+        0,
+        0
+      ],
+      "sim_s": 9.083333333333334,
+      "director_s": 9.075000000000125,
+      "standing": {
+        "id": 0,
+        "position": 3,
+        "laps": 0,
+        "progress": 271.71240589691314,
+        "fraction": 0.08688916298782208,
+        "checkpoints": 2,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "117",
+        "clock": "0:09.07",
+        "progress": "9%",
+        "position": "3/6",
+        "visible": "3\n/6\nPOSITION\n0:09.07\nBEST —\n9%\nLAP 1/1\n117\nKM/H\nNITRO\nD4"
+      },
+      "camera": [
+        85.03394017305313,
+        3.5994269671115364,
+        3.4118273750232566
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1753,
+        "tris": 747138
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-1090.png",
+      "sha256": "sha256:8253fa1a073debcc8d054bc90b5127b3b0cc58357aa45e822b6ad62ae1f1e6f2",
+      "seconds": 9.083333,
+      "hud_time": "0:09.07",
+      "kmh": 117,
+      "physics_kmh": 115.5691,
+      "s_m": 257.9894,
+      "lat_m": -0.2895,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 2,
+      "moment": "落地后与橙车并排行驶，右侧可见水塔。HUD 显示第 3 位，玩家同时给出 0.426 油门与 0.646 制动。"
+    },
+    {
+      "tick": 1840,
+      "zone": "industrial",
+      "height_m": 0,
+      "action": [
+        0.147,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 15.333333333333334,
+      "director_s": 15.32499999999977,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 549.0316624962948,
+        "fraction": 0.17557130470595655,
+        "checkpoints": 4,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "198",
+        "clock": "0:15.32",
+        "progress": "18%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:15.32\nBEST —\n18%\nLAP 1/1\n198\nKM/H\nNITRO\nD6"
+      },
+      "camera": [
+        332.39053515135197,
+        7.825993783920712,
+        115.4509878291996
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1645,
+        "tris": 559936
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-1840.png",
+      "sha256": "sha256:d7482484f88cd49aa87eb983d082d443a0b97b39d78d88cb204f70269ff02857",
+      "seconds": 15.333333,
+      "hud_time": "0:15.32",
+      "kmh": 198,
+      "physics_kmh": 197.7312,
+      "s_m": 535.6019,
+      "lat_m": -0.8889,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 4,
+      "moment": "玩家升至首位，以表显 198 km/h 穿过仓库与集装箱之间的工业区直路。"
+    },
+    {
+      "tick": 3020,
+      "zone": "industrial",
+      "height_m": 0,
+      "action": [
+        0.031,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 25.166666666666668,
+      "director_s": 25.158333333332546,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 1009.6800221614011,
+        "fraction": 0.32287908136375043,
+        "checkpoints": 8,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "166",
+        "clock": "0:25.15",
+        "progress": "32%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:25.15\nBEST —\n32%\nLAP 1/1\n166\nKM/H\nNITRO\nD5"
+      },
+      "camera": [
+        487.5428130445193,
+        13.661272720441024,
+        529.5263835488021
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1616,
+        "tris": 638100
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-3020.png",
+      "sha256": "sha256:c590461490e48e6b5170d91c581512ced9c1c6b31cd3f4fc40281bcdd7ce04d5",
+      "seconds": 25.166667,
+      "hud_time": "0:25.15",
+      "kmh": 166,
+      "physics_kmh": 166.0051,
+      "s_m": 996.1085,
+      "lat_m": -0.6705,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 8,
+      "moment": "两侧边坡收窄，前方隧道入口和成排顶灯显现。此时仍在全油门加速。"
+    },
+    {
+      "tick": 3266,
+      "zone": "tunnel",
+      "height_m": 0,
+      "action": [
+        0.007,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 27.216666666666665,
+      "director_s": 27.20833333333243,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 1113.5166931454737,
+        "fraction": 0.3560843426379484,
+        "checkpoints": 8,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "196",
+        "clock": "0:27.20",
+        "progress": "35%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:27.20\nBEST —\n35%\nLAP 1/1\n196\nKM/H\nNITRO\nD5"
+      },
+      "camera": [
+        471.36462951995236,
+        15.465044976915305,
+        630.8559805210526
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 919,
+        "tris": 388877
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-3266.png",
+      "sha256": "sha256:ae4010a1c5933338e032fcf9d05b150f95784c4e9e5c0ffc3fbfa45c959343ff",
+      "seconds": 27.216667,
+      "hud_time": "0:27.20",
+      "kmh": 196,
+      "physics_kmh": 195.8123,
+      "s_m": 1099.9524,
+      "lat_m": -0.6566,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 8,
+      "moment": "车身沿隧道中线左侧通过，连续顶灯在路面投下亮斑，速度表已升到 196 km/h。"
+    },
+    {
+      "tick": 3439,
+      "zone": "tunnel",
+      "height_m": 0,
+      "action": [
+        0.155,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sim_s": 28.658333333333335,
+      "director_s": 28.649999999999014,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 1193.577067471629,
+        "fraction": 0.381686334901528,
+        "checkpoints": 9,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "186",
+        "clock": "0:28.64",
+        "progress": "38%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:28.64\nBEST —\n38%\nLAP 1/1\n186\nKM/H\nNITRO\nD5"
+      },
+      "camera": [
+        456.6415328373239,
+        17.040822733078375,
+        709.5799573095976
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 694,
+        "tris": 350988
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-3439.png",
+      "sha256": "sha256:928618df34ebf126aaebc01f49b6f70eef860f09192f55c56c1eaf02b995a718",
+      "seconds": 28.658333,
+      "hud_time": "0:28.64",
+      "kmh": 186,
+      "physics_kmh": 185.673,
+      "s_m": 1180.0153,
+      "lat_m": -0.4741,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 9,
+      "moment": "驶近洞口，前方赛道向右转。输入为零油门、全制动，速度表降到 186 km/h。"
+    },
+    {
+      "tick": 4070,
+      "zone": "elevated",
+      "height_m": 0,
+      "action": [
+        0.142,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 33.916666666666664,
+      "director_s": 33.90833333333205,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 1412.638735910768,
+        "fraction": 0.45173865713746614,
+        "checkpoints": 11,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "191",
+        "clock": "0:33.90",
+        "progress": "45%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:33.90\nBEST —\n45%\nLAP 1/1\n191\nKM/H\nNITRO\nD5"
+      },
+      "camera": [
+        322.53715555857474,
+        21.042614984021213,
+        866.8116893652051
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1587,
+        "tris": 829895
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-4070.png",
+      "sha256": "sha256:dbb38c4be8901f6e26375aa65f3a5ed07ede4a0e0f9d5d7515c1dc6fdbc9c240",
+      "seconds": 33.916667,
+      "hud_time": "0:33.90",
+      "kmh": 191,
+      "physics_kmh": 191.4217,
+      "s_m": 1399.1488,
+      "lat_m": -0.7106,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 11,
+      "moment": "离开隧道后沿高架路驶向右弯，护栏外可见两侧楼顶，进度 45%。"
+    },
+    {
+      "tick": 4540,
+      "zone": "elevated",
+      "height_m": 0,
+      "action": [
+        0.103,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 37.833333333333336,
+      "director_s": 37.8249999999985,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 1636.8558134696027,
+        "fraction": 0.5234395945030356,
+        "checkpoints": 12,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "216",
+        "clock": "0:37.82",
+        "progress": "52%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:37.82\nBEST —\n52%\nLAP 1/1\n216\nKM/H\nNITRO\nD6"
+      },
+      "camera": [
+        102.76132239578104,
+        22.67859783451779,
+        897.8530599228885
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1470,
+        "tris": 952649
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-4540.png",
+      "sha256": "sha256:bfbdde95ee4d261b9cd5d324e5fe6f51dab367f279290fc8cbc163b0322b8538",
+      "seconds": 37.833333,
+      "hud_time": "0:37.82",
+      "kmh": 216,
+      "physics_kmh": 216.1491,
+      "s_m": 1623.3952,
+      "lat_m": -0.7945,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 12,
+      "moment": "高架路过半，夕阳照亮右侧护栏与桥面，HUD 为第 1 位、216 km/h。"
+    },
+    {
+      "tick": 5090,
+      "zone": "elevated",
+      "height_m": 0,
+      "action": [
+        -0.09,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 42.416666666666664,
+      "director_s": 42.40833333333157,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 1883.5656081551278,
+        "fraction": 0.6023333332352141,
+        "checkpoints": 14,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "178",
+        "clock": "0:42.40",
+        "progress": "60%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:42.40\nBEST —\n60%\nLAP 1/1\n178\nKM/H\nNITRO\nD5"
+      },
+      "camera": [
+        -139.28790597566876,
+        21.620143403601087,
+        846.9556191377993
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 602,
+        "tris": 776459
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-5090.png",
+      "sha256": "sha256:87abb57d05c90e0080e44bed7e203ebdf827d455919525f5d3f795058cbd00ca",
+      "seconds": 42.416667,
+      "hud_time": "0:42.40",
+      "kmh": 178,
+      "physics_kmh": 178.6302,
+      "s_m": 1869.6868,
+      "lat_m": 1.3915,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 14,
+      "moment": "驶近高架末端，车身在弯道上侧倾。桥面右侧可见被夕阳照亮的山坡，进度 60%。"
+    },
+    {
+      "tick": 6350,
+      "zone": "final",
+      "height_m": 0,
+      "action": [
+        0.122,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 52.916666666666664,
+      "director_s": 52.90833333333097,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 2438.5910498970247,
+        "fraction": 0.7798213500620803,
+        "checkpoints": 19,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "220",
+        "clock": "0:52.90",
+        "progress": "78%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n0:52.90\nBEST —\n78%\nLAP 1/1\n220\nKM/H\nNITRO\nD6"
+      },
+      "camera": [
+        -457.5133125854574,
+        14.950232609667951,
+        462.44546059877206
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1008,
+        "tris": 728618
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-6350.png",
+      "sha256": "sha256:faecce4e0d0c5cc026931014f580da04d8ffe741d3f1ba0da55a6c508eeba978",
+      "seconds": 52.916667,
+      "hud_time": "0:52.90",
+      "kmh": 220,
+      "physics_kmh": 219.7098,
+      "s_m": 2425.4928,
+      "lat_m": -0.631,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 19,
+      "moment": "本圈物理速度峰值 61.0305 m/s，约 219.71 km/h。HUD 显示 220 km/h，夕阳下的下坡路通向城市。"
+    },
+    {
+      "tick": 7430,
+      "zone": "start",
+      "height_m": 0,
+      "action": [
+        0.141,
+        0.367,
+        0.712,
+        0,
+        0
+      ],
+      "sim_s": 61.916666666666664,
+      "director_s": 61.90833333333046,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 2810.2273778066915,
+        "fraction": 0.8986645414921761,
+        "checkpoints": 21,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "145",
+        "clock": "1:01.90",
+        "progress": "90%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n1:01.90\nBEST —\n90%\nLAP 1/1\n145\nKM/H\nNITRO\nD4"
+      },
+      "camera": [
+        -461.48492491325936,
+        9.844396898696909,
+        95.01742416059237
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 726,
+        "tris": 453279
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-7430.png",
+      "sha256": "sha256:c078ffb5f1707004b287f9c991c3a8ddc92f69cb45f0ac3fb505fa5b214de7d2",
+      "seconds": 61.916667,
+      "hud_time": "1:01.90",
+      "kmh": 145,
+      "physics_kmh": 144.7026,
+      "s_m": 2796.6696,
+      "lat_m": -0.771,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 21,
+      "moment": "沿路灯和护栏间的右弯回城，进度 90%，制动输入 0.712，表显 145 km/h。"
+    },
+    {
+      "tick": 8370,
+      "zone": "start",
+      "height_m": 0,
+      "action": [
+        -0.164,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sim_s": 69.75,
+      "director_s": 69.74166666666824,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 0,
+        "progress": 3098.6841778288313,
+        "fraction": 0.9909082865995615,
+        "checkpoints": 24,
+        "finished": false,
+        "finishTime": 0
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "191",
+        "clock": "1:09.74",
+        "progress": "99%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n1:09.74\nBEST —\n99%\nLAP 1/1\n191\nKM/H\nNITRO\nD5"
+      },
+      "camera": [
+        -213.96017310000315,
+        4.404447366926137,
+        22.621778143007997
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1994,
+        "tris": 768717
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-8370.png",
+      "sha256": "sha256:506a2f425ad466e6176383ada41916fcefe760cb9304cbd36efd37799b5073b0",
+      "seconds": 69.75,
+      "hud_time": "1:09.74",
+      "kmh": 191,
+      "physics_kmh": 191.3505,
+      "s_m": 3085.4027,
+      "lat_m": -0.3376,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 24,
+      "moment": "全部检查点已过，FINISH 横幅与棋盘格终点线同时入镜，进度 99%，表显 191 km/h。"
+    },
+    {
+      "tick": 8471,
+      "zone": "coastal",
+      "height_m": 0,
+      "action": [
+        0.246,
+        0.648,
+        0.397,
+        0,
+        0
+      ],
+      "sim_s": 70.59166666666667,
+      "director_s": 70.59166666666891,
+      "standing": {
+        "id": 0,
+        "position": 1,
+        "laps": 1,
+        "progress": 3141.2233498773176,
+        "fraction": 1,
+        "checkpoints": 0,
+        "finished": true,
+        "finishTime": 70.59166666666891
+      },
+      "phase": "racing",
+      "hud": {
+        "speed": "154",
+        "clock": "1:10.59",
+        "progress": "100%",
+        "position": "1/6",
+        "visible": "1\n/6\nPOSITION\n1:10.59\nBEST —\n100%\nLAP 1/1\n154\nKM/H\nNITRO\nD4"
+      },
+      "camera": [
+        -170.8747760010165,
+        3.3646522265378938,
+        25.1140936204709
+      ],
+      "quality": "high",
+      "render": {
+        "calls": 1590,
+        "tris": 688918
+      },
+      "audio_unlocked": false,
+      "glError": 0,
+      "file": "velocity-8471.png",
+      "sha256": "sha256:b87ac22cea09ea4eb942f7390ae5d2f91ab3beca35633bf758b79fe64e185884",
+      "seconds": 70.591667,
+      "hud_time": "1:10.59",
+      "kmh": 154,
+      "physics_kmh": 153.7952,
+      "s_m": 0.2295,
+      "lat_m": 0.899,
+      "airborne": false,
+      "nitro": false,
+      "drift": false,
+      "checkpoints": 0,
+      "moment": "第 1 位跨过棋盘线，原版 RaceDirector 判定玩家完赛。HUD 为 1:10.59、100%、154 km/h，五辆 AI 尚未全部抵达。"
+    }
+  ],
+  "network_requests": [],
+  "page_errors": [],
+  "browser": "161.0.8219.4",
+  "shell": "/Users/guoshaoyang/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+  "shell_args": [
+    "--single-process",
+    "--in-process-gpu",
+    "--no-zygote",
+    "--renderer-process-limit=1",
+    "--num-raster-threads=1",
+    "--js-flags=--single-threaded",
+    "--mute-audio",
+    "--disable-background-networking",
+    "--disable-breakpad",
+    "--disable-component-update",
+    "--disable-dev-shm-usage",
+    "--disable-gpu-shader-disk-cache",
+    "--no-first-run",
+    "--use-gl=angle",
+    "--use-angle=swiftshader",
+    "--enable-unsafe-swiftshader",
+    "--disable-extensions",
+    "--host-resolver-rules=MAP * ~NOTFOUND"
+  ],
+  "playwright": "1.62.0",
+  "viewport": [
+    1440,
+    810
+  ],
+  "resource_usage": {
+    "target_cores": 0.78,
+    "elapsed_s": 265.879,
+    "cpu_s": 72.301,
+    "mean_cores": 0.2719,
+    "nice": 18
+  },
+  "level_id": "circuit_1lap_terzo",
+  "agent_id": "baseline_lane_pilot_v1",
+  "final_score": 70.592,
+  "metric_label": "finish_time_s",
+  "finish_time_s": 70.592,
+  "finished": true,
+  "matched": true,
+  "frame_count": 17,
+  "recommended": [
+    "velocity-0887.png",
+    "velocity-0971.png",
+    "velocity-1090.png",
+    "velocity-3266.png",
+    "velocity-6350.png",
+    "velocity-8370.png",
+    "velocity-8471.png"
+  ],
+  "commit_sha": "d6aea3098be3807882261930c7f2002991d296f8",
+  "determinism_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+  "actions_sha256": "sha256:e78ecfbe9c25188881165abcfb467a3d06057c0a591fd08efe1f473db9662ab3",
+  "actual_observations": [
+    "榜单中的 Vector Zero 单圈基线。8,471 次输入以 120 Hz 完成 1 圈，原生判定第 1 名，成绩 70.5916667 秒，按榜单取三位小数为 70.592 秒。",
+    "24 个检查点按顺序全部通过，第 8317 帧通过最后一个检查点。第 8471 帧玩家已完成一圈，其他车仍在跑，未追加输入等待结算页。",
+    "第 950 至 1002 帧腾空，共 53 帧。第 971 帧车身定位点高出路面采样值约 1.269 米。未用氮气和手刹，未触发支路奖励，零碰撞、零重生。",
+    "有些画面的路面可见原游戏的深色多边形斑块，保留原图未修饰。",
+    "原始提交、重新生成的基线策略、两次 Node 适配器回放、游戏内按同一口径采样的轨迹哈希全部吻合。无历史 PNG 摘要可作像素级比对。"
+  ],
+  "tas_comparison": {
+    "run_file": "submissions/runs/ext_js_velocity_rush_tas_circuit_1lap_terzo_v3.json",
+    "reference": "tas/comparison.json",
+    "adapter_finished": true,
+    "adapter_hash_match": true,
+    "stock_finished": false,
+    "stock_hash_match": false,
+    "stock_s_m": 3120.0218119695887,
+    "stock_cp": 24,
+    "second_bonus_tick": 6504,
+    "extra_nitro": 26,
+    "first_nitro_activation_difference": 6524,
+    "reason": "原版每场仅奖励一次，榜单适配器对第二次触发又加了 26 点氮气。未在主图中使用这条记录。"
+  },
+  "policy_regeneration": {
+    "count": 8471,
+    "firstDifference": null,
+    "actionsSha256": "sha256:e78ecfbe9c25188881165abcfb467a3d06057c0a591fd08efe1f473db9662ab3",
+    "stateHash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+    "allMatch": true
+  },
+  "input": {
+    "order": [
+      "steer",
+      "throttle",
+      "brake",
+      "handbrake",
+      "nitro"
+    ],
+    "count": 8471,
+    "nonzero_ticks": [
+      8463,
+      7926,
+      2378,
+      0,
+      0
+    ],
+    "source": "leaderboard run.actions, no interpolation or extension",
+    "tick_convention": "1-based number of actions completed, seconds=tick/120. Each screenshot retains the original DOM timer, sampled speed and map. Game.stepSim updates the director before player physics. The final director-only read consumes no additional vehicle action."
+  },
+  "trajectory": {
+    "trace": "stock-trace.json",
+    "sha256": "sha256:5346db0cc98743f2bbe4a868cc09e491bd53ceb17fd0b8ae0b97a7846c1ec845",
+    "airborne_ticks_inclusive": [
+      [
+        950,
+        1002
+      ]
+    ],
+    "max_abs_lateral_m": 1.651440012196456,
+    "max_speed_tick": 6350,
+    "max_speed_kmh": 219.70975951923492,
+    "ordered_cp": 24,
+    "last_cp_tick": 8317,
+    "last_tick_s_m": 0.22954949542502048,
+    "last_tick_laps": 1,
+    "hash_scope": "Published SHA-256 uses one state sample per 60 ticks and a rounded final row, not raw float bytes or rendered pixels. See native.stock.per_tick_comparison for full trace deviations."
+  },
+  "provenance": {
+    "repo": "https://github.com/hunghdvn/car-racing",
+    "commit": "d6aea3098be3807882261930c7f2002991d296f8",
+    "license": "MIT (LICENSE) incl. upstream procedural art per ASSETS.md",
+    "files_verified_against_git_tree": 56,
+    "leaderboard": "data/leaderboard.json",
+    "renderer": "Original Game.start, Renderer.render, ChaseCamera, UIManager, index.html and styles.css. Headless WebGL2 SwiftShader, 1440x810 full-page viewport PNG, game high tier. No external models, retouching, cropping, resizing, sound or server. Page on about:blank, offline, no permitted requests. Only GPU submissions between selected frames omitted. Input.poll supplies run tuples. In-game clock at 120 Hz. UI popup TTL follows simulation time. Native forceProcedural=true, same switch as ?proc=1. No dev shot poses. AI field enabled as in Game, not used by the published single-player adapter.",
+    "asset_audit": "A Git 2.39 object-presence check auto-fetched four public CC-licensed upstream blobs (930, carrera, centenario, r34) into the isolated temporary partial clone. All four isolated packs were discarded, never checked out, loaded or rendered. The temporary clone remote was disabled. No Terzo GLB or paid assets used.",
+    "validation": "No historical screenshot SHA available. PNG digests are for this capture. GPU driver logged readback stalls and the game emitted Three.js alphaMap warnings during mesh construction. No WebGL or JS page errors during capture."
+  },
+  "scripts": {
+    "prepare.py": "sha256:120d4977024ca6d1f502659d0d399fb6dd114c5640301e479288a4c6457d0106",
+    "verify.py": "sha256:b388aaf8809ac08885e6083f46b8874198bbc5d5b591a6543a0faee33c47df5f",
+    "capture.py": "sha256:dcfb17fbcfa5d0c10cd5bcc3dfd8f51f6b2daea51593dc206e04f252bf36e414",
+    "replay.ts": "sha256:7e75cb8d67187849798f4e28388424aa0035b891edf5d2a5f06e39c80fc82e61",
+    "cpu.py": "sha256:ba1dd1df38576d8fd7b1fb38bccf11e96c0d827bf264cc98a3e4dda3212979e1",
+    "generated_inputs.py": "sha256:2ebba907085da61f768134302d55a0e8e6c219769147d710838ec640b9a08ad5",
+    "receipt.py": "sha256:9b9795b6661c1bf2a178b16b26e78d6f46c2f2e03b27869f4ab0f73bbe42259e"
+  }
+}

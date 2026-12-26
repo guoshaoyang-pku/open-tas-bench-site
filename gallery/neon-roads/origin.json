@@ -1,0 +1,68 @@
+{
+  "game_id": "ext_js_neon_roads",
+  "run_file": "submissions/runs/ext_js_neon_roads_w4r3_tas_speed_beam_v2_seed0.json",
+  "run_sha256": "sha256:feb492a34e05fb8d7f6492b9ece2a29c00166ee7a23c2504730d4ec13a5545a9",
+  "source": "42d689d5a43718df8d918b98464db1479e31149a",
+  "actions_sha256": "sha256:816945a927679b2d188547a6ce199462d63e31d0a437c4f0412907bb2f221b6c",
+  "rng_seed": 0,
+  "level_id": "w4r3",
+  "agent_id": "tas_speed_beam_v2",
+  "final_score": 1765,
+  "metric_label": "ticks",
+  "frames_or_moves": 1765,
+  "tick_rate_hz": 120,
+  "determinism_hash": "sha256:0cd1c2300993489d0c85465fdf406be5c8f072b3d64775bfecceade6e9169d83",
+  "receipt_sha256": "sha256:d87e1e086913abec8928f7dd663ba92b8e92d6756e1784c7950263fd4039f021",
+  "version": "42d689d5a43718df8d918b98464db1479e31149a",
+  "capture": "Upstream Session, GameView and Hud. Headless WebGL, nopost, ghost from the same-level baseline.",
+  "limitations": "原版计时器显示到百分之一秒。途中差值为游戏估算，终点差距按实际步数计算。关闭后处理，字体使用本地回退。",
+  "frame_indexing": "120 Hz, after n actions",
+  "frames": [
+    {
+      "n": 1360,
+      "text": "空中分线，右侧是同关基线幽灵",
+      "path": "gallery/neon-roads/001360.png",
+      "sha256": "sha256:1e9b51a29988eace48b21ba82056f1028c3c40f6eaac2b5c7015017fc9dc407e"
+    },
+    {
+      "n": 1588,
+      "text": "提前落上加速带，速度表达到 270",
+      "path": "gallery/neon-roads/001588.png",
+      "sha256": "sha256:497d13e37cfa3f8069d3800ae2c4b0aeaf5108729f687741e467ea9e3cb3a632"
+    },
+    {
+      "n": 1610,
+      "text": "向左驶出加速带",
+      "path": "gallery/neon-roads/001610.png",
+      "sha256": "sha256:16d171f880c2ec423fdf9465ed19fafbf33f83fb2d2da3bc1fef92d956047754"
+    },
+    {
+      "n": 1698,
+      "text": "从赛道左侧飞向终点",
+      "path": "gallery/neon-roads/001698.png",
+      "sha256": "sha256:082ca5db6dbbbffdaf6806455c8754e90091213c29ffe2cf7fdec78200a8db9e"
+    },
+    {
+      "n": 1765,
+      "text": "第 1,765 步通关",
+      "path": "gallery/neon-roads/001765.png",
+      "sha256": "sha256:b655988129530bfaee23dfac19dd18d7d41507775d210b0f1fb2d8621044aac9"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_neon_roads_w4r3_tas_speed_beam_v2_seed0.json",
+    "run_sha256": "sha256:feb492a34e05fb8d7f6492b9ece2a29c00166ee7a23c2504730d4ec13a5545a9",
+    "sources": [
+      "harness/adapters/ext_js_neon_roads/adapter.mjs",
+      "harness/adapters/ext_js_neon_roads/neon_roads_engine.mjs"
+    ],
+    "observed_hash": "sha256:0cd1c2300993489d0c85465fdf406be5c8f072b3d64775bfecceade6e9169d83",
+    "steps": 1765,
+    "score": 1765,
+    "finished": true,
+    "actions_sha256": "sha256:816945a927679b2d188547a6ce199462d63e31d0a437c4f0412907bb2f221b6c",
+    "stable": true,
+    "exact": true
+  },
+  "scope": "A replay hash measures the benchmark simulation, not rendered pixels."
+}

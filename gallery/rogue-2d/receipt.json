@@ -1,0 +1,753 @@
+{
+  "game_id": "ext_rogue_2d_js",
+  "run_file": "submissions/runs/ext_rogue_2d_js_scripted_explorer_combat_seed99.json",
+  "run_sha256": "sha256:28abc1a21a9233c1e29720789ac36963fcd9992ee5854d3345d262facc5c05ce",
+  "source": "8f9ce2c2226d1569f53ae67c83dfd567da8ea0a1",
+  "determinism_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+  "observed_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+  "agent": "scripted_explorer_combat",
+  "level": "full_clear_all10_hp100_120t",
+  "seed": 99,
+  "actions": 120,
+  "actions_json_sha256": "sha256:c1820a7686276a5b76da02e842714312a2d2e58a0eece0834c23cd03383aa575",
+  "score": 1116,
+  "solved": false,
+  "cache": "/private/tmp/open-tas-ext-batch12/rogue-2d-game",
+  "commit": "8f9ce2c2226d1569f53ae67c83dfd567da8ea0a1",
+  "verified_git_blobs": {
+    "index.html": "sha256:25b022cd4ceda0d1176101fbf4f3a2f3d879220b849aa6b76ca347e446b65385",
+    "index.js": "sha256:ca0288b14e69299580f4932107e11c6f8047e16ee9d8a268820df8d2edbde4a6",
+    "images/tile-.png": "sha256:909844e1155036e02e950eb9cae60d515418307fddf42cfbce2e9c0dc2a90c52",
+    "images/tile-E.png": "sha256:44b718b0bce445f3f9ed23816706b6c0acb8684942db1ba410a1261f4873b45e",
+    "images/tile-HP.png": "sha256:2a7da82cf25e77db43b29325e386f765edca4c4f505174bea0778c98a2111ab2",
+    "images/tile-P.png": "sha256:4e624d900d1703c55aef9cc3dad19791c747f2b77f97d9fb0d74a571b33ca863",
+    "images/tile-SW.png": "sha256:a6a7a0db2fe8b4369741d9667259f1145fa1b0837ec1e899164992aed416d1db",
+    "images/tile-W.png": "sha256:5e28ee7e23a72b47a4a30907a8abd042ae9a47ef90a862a2140a080cad892afb"
+  },
+  "offline_page_sha256": "sha256:2029522308a5059d0a4aa0164da6be7f540a5a194188007c8859a991c22e7d28",
+  "adapter_sha256": "sha256:17109afecd2cd9fa7a70f05c273ade3170ff7c3e47e5be9d04b5fb6db698faf9",
+  "script_sha256": "sha256:f6ff4b1d774fff2cda0afaf67cd02d0b98a259f6913d04276e87d0ebc2d974b8",
+  "renderer": "Upstream Game.init, keydown handlers, DOM tiles and CSS, seeded LCG. Native .field browser clip. Removed external font links and unused jQuery reference in temporary HTML. Zero host body horizontal margins to avoid clipping 6 px of tiles at either edge. No changes to the game, sprites, game CSS or grid.",
+  "verification": "Two separate headless Chromium launches plus two fresh unmodified Node adapter VMs. Every browser sample, including tick zero, compared against its corresponding adapter state before checking the independently computed replay hash, trace hash and native PNG bytes.",
+  "passes": [
+    {
+      "trace": "sha256:5e08d791be84d4d6f4412c16576be1bf0f2225e13d9b7de32997d8e0872f982a",
+      "hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+      "score": 1116,
+      "chromium": "161.0.8219.4",
+      "node": "v26.3.0",
+      "adapter_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+      "adapter_trace": "sha256:5e08d791be84d4d6f4412c16576be1bf0f2225e13d9b7de32997d8e0872f982a",
+      "states_checked_including_initial": 121,
+      "full_states_sha256": "sha256:0d1dba7666d26b326b450eaeb514e076dc79701cac3e37241243f8e89d8ed77c",
+      "loaded_files": 8,
+      "offline": true,
+      "errors": [],
+      "frame_sha256": [
+        "sha256:06c7636efbaabed4e452aef6ae1e11e581da7094376a345bf803363839bee135",
+        "sha256:8f0510f581ff0d0774c17b92721a659546dc200b113e2bd97232cab176fcf364",
+        "sha256:73dab4fe9df849c56e6359bc482cde42444e4fff449c2c7dfe12979506290be5",
+        "sha256:7d0a1b0c22ee915fc9bf2f7632c453c65994caf3553486506eb041a9aae694f5",
+        "sha256:aff994a45073fe44aa86ba2e624e03dd0c9f85dc5e7b68faea5e2deb0616015a",
+        "sha256:4ecd36936b9c51c5f4aaae6086e75f180a331322d14694f7b54d20d248b6fbe4",
+        "sha256:b597c98e700e294632c9ec7dd399e4077a0f9725ee9d8e78a8a19d543f2be710",
+        "sha256:8c767800f36327b8f52792c59c2ddbeda998d993ec60649e4b466c0b57fe08e1",
+        "sha256:2ca24ecfbd8fb679062e54ae59f8cd685df9a7a29300c89ddea711377196b3cf",
+        "sha256:88cf3139c24bb302389ed2d9a64af791aed3bc693b78053148199ee3e00f48be",
+        "sha256:8e9d65e17496dd4ef2310fa7351aacb18a269ea8180837ee9e7fe29aa4024df8",
+        "sha256:9f937ae048e6b670b79168ec6aaa259b91a2d93a2f48c1d0d25af600e4a8253e"
+      ]
+    },
+    {
+      "trace": "sha256:5e08d791be84d4d6f4412c16576be1bf0f2225e13d9b7de32997d8e0872f982a",
+      "hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+      "score": 1116,
+      "chromium": "161.0.8219.4",
+      "node": "v26.3.0",
+      "adapter_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+      "adapter_trace": "sha256:5e08d791be84d4d6f4412c16576be1bf0f2225e13d9b7de32997d8e0872f982a",
+      "states_checked_including_initial": 121,
+      "full_states_sha256": "sha256:0d1dba7666d26b326b450eaeb514e076dc79701cac3e37241243f8e89d8ed77c",
+      "loaded_files": 8,
+      "offline": true,
+      "errors": [],
+      "frame_sha256": [
+        "sha256:06c7636efbaabed4e452aef6ae1e11e581da7094376a345bf803363839bee135",
+        "sha256:8f0510f581ff0d0774c17b92721a659546dc200b113e2bd97232cab176fcf364",
+        "sha256:73dab4fe9df849c56e6359bc482cde42444e4fff449c2c7dfe12979506290be5",
+        "sha256:7d0a1b0c22ee915fc9bf2f7632c453c65994caf3553486506eb041a9aae694f5",
+        "sha256:aff994a45073fe44aa86ba2e624e03dd0c9f85dc5e7b68faea5e2deb0616015a",
+        "sha256:4ecd36936b9c51c5f4aaae6086e75f180a331322d14694f7b54d20d248b6fbe4",
+        "sha256:b597c98e700e294632c9ec7dd399e4077a0f9725ee9d8e78a8a19d543f2be710",
+        "sha256:8c767800f36327b8f52792c59c2ddbeda998d993ec60649e4b466c0b57fe08e1",
+        "sha256:2ca24ecfbd8fb679062e54ae59f8cd685df9a7a29300c89ddea711377196b3cf",
+        "sha256:88cf3139c24bb302389ed2d9a64af791aed3bc693b78053148199ee3e00f48be",
+        "sha256:8e9d65e17496dd4ef2310fa7351aacb18a269ea8180837ee9e7fe29aa4024df8",
+        "sha256:9f937ae048e6b670b79168ec6aaa259b91a2d93a2f48c1d0d25af600e4a8253e"
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "tick": 1,
+      "player": {
+        "x": 14,
+        "y": 8,
+        "hp": 100,
+        "maxHp": 100,
+        "atk": 10
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 19,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 38,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e2",
+          "x": 13,
+          "y": 12,
+          "hp": 40
+        },
+        {
+          "id": "e3",
+          "x": 21,
+          "y": 11,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 25,
+          "y": 17,
+          "hp": 40
+        },
+        {
+          "id": "e5",
+          "x": 12,
+          "y": 10,
+          "hp": 40
+        },
+        {
+          "id": "e6",
+          "x": 2,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e7",
+          "x": 16,
+          "y": 17,
+          "hp": 40
+        },
+        {
+          "id": "e8",
+          "x": 19,
+          "y": 20,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 18,
+          "y": 17,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 0,
+      "swordsPicked": 0,
+      "potionsPicked": 0,
+      "dead": false,
+      "score": 100,
+      "grid_sha256": "sha256:179f14ed6613045c13ecf1ebad8bee8bd1e8f3982a58b155db2d7a37310a55f6",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:06c7636efbaabed4e452aef6ae1e11e581da7094376a345bf803363839bee135"
+    },
+    {
+      "tick": 4,
+      "player": {
+        "x": 15,
+        "y": 10,
+        "hp": 100,
+        "maxHp": 100,
+        "atk": 20
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 19,
+          "y": 14,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 37,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e2",
+          "x": 12,
+          "y": 12,
+          "hp": 40
+        },
+        {
+          "id": "e3",
+          "x": 21,
+          "y": 12,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 25,
+          "y": 16,
+          "hp": 40
+        },
+        {
+          "id": "e5",
+          "x": 12,
+          "y": 11,
+          "hp": 40
+        },
+        {
+          "id": "e6",
+          "x": 3,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e7",
+          "x": 14,
+          "y": 18,
+          "hp": 40
+        },
+        {
+          "id": "e8",
+          "x": 20,
+          "y": 20,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 19,
+          "y": 17,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 0,
+      "swordsPicked": 1,
+      "potionsPicked": 0,
+      "dead": false,
+      "score": 150,
+      "grid_sha256": "sha256:f092b3eedf8e49d3ca3dcd7c5b005a89e3968a98bc0290dbbe0655ac91d4116a",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:8f0510f581ff0d0774c17b92721a659546dc200b113e2bd97232cab176fcf364"
+    },
+    {
+      "tick": 7,
+      "player": {
+        "x": 15,
+        "y": 12,
+        "hp": 92,
+        "maxHp": 100,
+        "atk": 20
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 21,
+          "y": 15,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 38,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e2",
+          "x": 14,
+          "y": 12,
+          "hp": 20
+        },
+        {
+          "id": "e3",
+          "x": 20,
+          "y": 12,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 25,
+          "y": 15,
+          "hp": 40
+        },
+        {
+          "id": "e5",
+          "x": 13,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e6",
+          "x": 3,
+          "y": 14,
+          "hp": 40
+        },
+        {
+          "id": "e7",
+          "x": 13,
+          "y": 16,
+          "hp": 40
+        },
+        {
+          "id": "e8",
+          "x": 19,
+          "y": 20,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 20,
+          "y": 17,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 0,
+      "swordsPicked": 1,
+      "potionsPicked": 0,
+      "dead": false,
+      "score": 142,
+      "grid_sha256": "sha256:e06f6d23fb72911c5493b4761541c6cdcc9b90a2796479b3639955ba7e098b2b",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:73dab4fe9df849c56e6359bc482cde42444e4fff449c2c7dfe12979506290be5"
+    },
+    {
+      "tick": 11,
+      "player": {
+        "x": 15,
+        "y": 13,
+        "hp": 76,
+        "maxHp": 100,
+        "atk": 20
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 20,
+          "y": 16,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 36,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e3",
+          "x": 18,
+          "y": 14,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 25,
+          "y": 15,
+          "hp": 40
+        },
+        {
+          "id": "e6",
+          "x": 4,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e7",
+          "x": 13,
+          "y": 18,
+          "hp": 40
+        },
+        {
+          "id": "e8",
+          "x": 18,
+          "y": 19,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 20,
+          "y": 17,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 2,
+      "swordsPicked": 1,
+      "potionsPicked": 0,
+      "dead": false,
+      "score": 326,
+      "grid_sha256": "sha256:cf0a48e3984cdbb6f2402615fcf2ef67788297ad5a594f97dbd1b8aa0799aea0",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:7d0a1b0c22ee915fc9bf2f7632c453c65994caf3553486506eb041a9aae694f5"
+    },
+    {
+      "tick": 20,
+      "player": {
+        "x": 16,
+        "y": 21,
+        "hp": 76,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 20,
+          "y": 15,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 35,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e3",
+          "x": 20,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 24,
+          "y": 17,
+          "hp": 40
+        },
+        {
+          "id": "e6",
+          "x": 7,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e7",
+          "x": 11,
+          "y": 19,
+          "hp": 40
+        },
+        {
+          "id": "e8",
+          "x": 21,
+          "y": 17,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 20,
+          "y": 16,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 2,
+      "swordsPicked": 2,
+      "potionsPicked": 0,
+      "dead": false,
+      "score": 376,
+      "grid_sha256": "sha256:897695050fbcef5eec5ca55e99334ab15696b2fa1c383b25ce44750347c0f3e0",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:aff994a45073fe44aa86ba2e624e03dd0c9f85dc5e7b68faea5e2deb0616015a"
+    },
+    {
+      "tick": 39,
+      "player": {
+        "x": 15,
+        "y": 15,
+        "hp": 98,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 18,
+          "y": 16,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 38,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e3",
+          "x": 20,
+          "y": 16,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 24,
+          "y": 18,
+          "hp": 40
+        },
+        {
+          "id": "e6",
+          "x": 12,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e7",
+          "x": 13,
+          "y": 14,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 19,
+          "y": 18,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 3,
+      "swordsPicked": 2,
+      "potionsPicked": 1,
+      "dead": false,
+      "score": 508,
+      "grid_sha256": "sha256:647fce83a134be9823c267ff674e00bf3b1da98fbbd5d8acadfd740e99fa01c6",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:4ecd36936b9c51c5f4aaae6086e75f180a331322d14694f7b54d20d248b6fbe4"
+    },
+    {
+      "tick": 55,
+      "player": {
+        "x": 12,
+        "y": 12,
+        "hp": 82,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 17,
+          "y": 21,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 38,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e3",
+          "x": 15,
+          "y": 13,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 25,
+          "y": 15,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 18,
+          "y": 19,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 5,
+      "swordsPicked": 2,
+      "potionsPicked": 1,
+      "dead": false,
+      "score": 692,
+      "grid_sha256": "sha256:0f2d6ff47b2edcab353ac0b28b13a9099c609a29edacd32c5590ae1216fdde0e",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:b597c98e700e294632c9ec7dd399e4077a0f9725ee9d8e78a8a19d543f2be710"
+    },
+    {
+      "tick": 67,
+      "player": {
+        "x": 21,
+        "y": 13,
+        "hp": 96,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 15,
+          "y": 21,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 34,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 24,
+          "y": 18,
+          "hp": 40
+        },
+        {
+          "id": "e9",
+          "x": 18,
+          "y": 17,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 6,
+      "swordsPicked": 2,
+      "potionsPicked": 2,
+      "dead": false,
+      "score": 816,
+      "grid_sha256": "sha256:6d05f08a4050e4ea9b5382cd79759489f6f168c3dbca85e656e2f811776140ff",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:8c767800f36327b8f52792c59c2ddbeda998d993ec60649e4b466c0b57fe08e1"
+    },
+    {
+      "tick": 84,
+      "player": {
+        "x": 25,
+        "y": 17,
+        "hp": 72,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e0",
+          "x": 15,
+          "y": 20,
+          "hp": 40
+        },
+        {
+          "id": "e1",
+          "x": 37,
+          "y": 7,
+          "hp": 40
+        },
+        {
+          "id": "e4",
+          "x": 25,
+          "y": 18,
+          "hp": 10
+        }
+      ],
+      "enemiesSlain": 7,
+      "swordsPicked": 2,
+      "potionsPicked": 2,
+      "dead": false,
+      "score": 892,
+      "grid_sha256": "sha256:83709ad71afde30402e460a7261b6b98382e1bf492d117f3cb3d8f9657bddd91",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:2ca24ecfbd8fb679062e54ae59f8cd685df9a7a29300c89ddea711377196b3cf"
+    },
+    {
+      "tick": 99,
+      "player": {
+        "x": 16,
+        "y": 14,
+        "hp": 56,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e1",
+          "x": 38,
+          "y": 7,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 9,
+      "swordsPicked": 2,
+      "potionsPicked": 2,
+      "dead": false,
+      "score": 1076,
+      "grid_sha256": "sha256:93422ce5c25d0a0d44e757db7e626bbeddf3474fb2f62ab563e1c676e6a5f996",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:88cf3139c24bb302389ed2d9a64af791aed3bc693b78053148199ee3e00f48be"
+    },
+    {
+      "tick": 105,
+      "player": {
+        "x": 10,
+        "y": 14,
+        "hp": 86,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e1",
+          "x": 38,
+          "y": 7,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 9,
+      "swordsPicked": 2,
+      "potionsPicked": 3,
+      "dead": false,
+      "score": 1116,
+      "grid_sha256": "sha256:cbbaf8eb9b1d139a4bafeb39093e9eda26a04d326f3144eaab08bc871973d31b",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:8e9d65e17496dd4ef2310fa7351aacb18a269ea8180837ee9e7fe29aa4024df8"
+    },
+    {
+      "tick": 120,
+      "player": {
+        "x": 25,
+        "y": 14,
+        "hp": 86,
+        "maxHp": 100,
+        "atk": 30
+      },
+      "enemies": [
+        {
+          "id": "e1",
+          "x": 33,
+          "y": 7,
+          "hp": 40
+        }
+      ],
+      "enemiesSlain": 9,
+      "swordsPicked": 2,
+      "potionsPicked": 3,
+      "dead": false,
+      "score": 1116,
+      "grid_sha256": "sha256:7c074dea4d8562664b9a9854f8409728511d61bf01719f53d88a0bafa0ff73b0",
+      "width": 1440,
+      "height": 864,
+      "sha256": "sha256:9f937ae048e6b670b79168ec6aaa259b91a2d93a2f48c1d0d25af600e4a8253e"
+    }
+  ],
+  "limitations": "种子 99，120 步用尽，未达满血全歼目标。原版单层地图，保留游戏自身的 HTML、CSS 和六种贴图，仅截取可玩区域。离线移除页面左右默认外边距及外部字体和未用的 jQuery。"
+}

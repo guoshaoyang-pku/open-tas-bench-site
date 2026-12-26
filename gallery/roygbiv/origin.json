@@ -1,0 +1,1186 @@
+{
+  "game_id": "ext_roygbiv",
+  "run_file": "submissions/runs/ext_roygbiv_scripted_dodge_fire_seed42.json",
+  "run_sha256": "sha256:f5349c146fd9b4ae0c4e13e8d38b42a6c5382784ba3675ee5b9e47800d7211c6",
+  "source": "21f7817c41045a93187375176d0a4f9f3050055b",
+  "adapter": "harness/adapters/ext_roygbiv/adapter.js",
+  "adapter_sha256": "sha256:e7ab466293abd5f942cfa763bab76b2dfa296ae3d115a08e499707ebab9d9573",
+  "actions_sha256": "sha256:0d4c930494fd46800619c26bf75bae7f6493731902fceef15b9aabfef83e84ad",
+  "tick_rate_hz": 60,
+  "rng_seed": 42,
+  "steps": 7663,
+  "runtime": {
+    "node": "v26.3.0",
+    "puppeteer": "25.11.0",
+    "executable_sha256": "sha256:ad3cf5ce958e43a6e3457d6f4d9df0a0c1483fc24ffb36a30530e88d726a82f8",
+    "priority": 17,
+    "network": "offline, CDP pipe, sandbox denies IP",
+    "audio_disabled": true
+  },
+  "resources": {
+    "src/index-80.html": "sha256:5209f560976603b29bc76e40717555a415329df0b76ae72f5d4babf0d2b5dee5",
+    "audio_removed_html_sha256": "sha256:a1d502227821c3a754e90c1fbc47f6433516fcc106bd314aeb231646022057e7"
+  },
+  "reference_vm": {
+    "state_count": 7663,
+    "start_hash": "sha256:24803adf4d3a207e30b4d828c039a6c8ef04a7673035cc6c8603616084295835",
+    "trajectory": "sha256:8bebebe88a3d8d8999e3ac7a8711aa9b189e4ef629037b04fc919a1b27c6379e",
+    "observed_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+    "same_start": true,
+    "same_trajectory": false,
+    "same_summary": true,
+    "delta": {
+      "divergent_frames": 5426,
+      "first_frame": 94,
+      "field_diffs": {
+        "state.P.ang": {
+          "count": 3602,
+          "max_abs": 1.2499778989649712e-10
+        },
+        "state.ents[].x": {
+          "count": 153424,
+          "max_abs": 1.2729216791740328e-08
+        },
+        "state.ents[].y": {
+          "count": 155561,
+          "max_abs": 6.760160431440454e-09
+        },
+        "state.drops[].y": {
+          "count": 61595,
+          "max_abs": 6.649173656114726e-09
+        },
+        "state.drops[].x": {
+          "count": 55850,
+          "max_abs": 1.4149748039926635e-08
+        },
+        "state.P.x": {
+          "count": 1923,
+          "max_abs": 1.40506273282881e-10
+        },
+        "state.P.y": {
+          "count": 2295,
+          "max_abs": 1.1030465429939795e-10
+        },
+        "state.camX": {
+          "count": 896,
+          "max_abs": 2.5011104298755527e-12
+        },
+        "state.hearts[].y": {
+          "count": 28389,
+          "max_abs": 5.600668373517692e-09
+        },
+        "state.hearts[].vx": {
+          "count": 28402,
+          "max_abs": 1.4264571746025467e-09
+        },
+        "state.hearts[].vy": {
+          "count": 27813,
+          "max_abs": 3.189249753177137e-09
+        },
+        "state.hearts[].x": {
+          "count": 27695,
+          "max_abs": 4.257685759512242e-09
+        },
+        "state.boss.x": {
+          "count": 41,
+          "max_abs": 2.8421709430404007e-13
+        },
+        "state.boss.y": {
+          "count": 41,
+          "max_abs": 7.105427357601002e-13
+        },
+        "state.camY": {
+          "count": 31,
+          "max_abs": 6.139089236967266e-12
+        }
+      },
+      "peak_abs": 1.4149748039926635e-08,
+      "peak_value": {
+        "n": 7041,
+        "key": "state.drops[].x",
+        "vm": 101.54625358651145,
+        "browser": 101.5462536006612
+      },
+      "non_numeric_diffs": 0
+    }
+  },
+  "upstream": "js13kGames/roygbiv",
+  "renderer": "Upstream Canvas 2D, 1280x720 viewport, native 568x320 canvas.toDataURL PNG.",
+  "silent_mode": "Inline audio removed before HTML evaluation. Muted callbacks preserve the two RNG-consuming calls in hit and pickup.",
+  "cross_runtime": "Full browser state is byte-identical across both browser passes. Node VM summary and benchmark hash match. Unrounded Node and browser trajectories differ slightly in floating point fields only.",
+  "state_hashing": "SHA-256 of LF-joined post-input sha256:<hex> digests, with no trailing LF. State serialization is JSON.stringify of captureSimState or adapter getState.",
+  "action_hashing": "SHA-256 of JSON.stringify(run.actions)",
+  "rounds": [
+    {
+      "trajectory": "sha256:9f8a50482d49a7570256cfc89cf430ca67241d20474386fdc876e7478c5ca9b1",
+      "states_sha256": "sha256:2edc11900935f340e9b6bddaa484c52b1511b92e3c9b3c8a7e8f8a4744b37ce5",
+      "state_count": 7663,
+      "observed_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+      "start_hash": "sha256:24803adf4d3a207e30b4d828c039a6c8ef04a7673035cc6c8603616084295835",
+      "summary": {
+        "ticks": 7663,
+        "mode": "dead",
+        "time_s": 118.715,
+        "kills": 191,
+        "score": 191,
+        "lvl": 7,
+        "max_lvl": 7,
+        "lit": 0,
+        "hits_taken": 9,
+        "hit_ticks": [
+          6784,
+          6911,
+          7259,
+          7348,
+          7410,
+          7475,
+          7541,
+          7601,
+          7663
+        ],
+        "first_death_tick": 7663,
+        "band_unlock_ticks": {
+          "1": 0,
+          "2": 1378,
+          "3": 2646,
+          "4": 3918,
+          "5": 5103,
+          "6": 6428,
+          "7": 7179
+        },
+        "upgrades_picked": [
+          "WIDE LOAD",
+          "SPRINT",
+          "MAGNET",
+          "DOWNPOUR",
+          "HALO",
+          "PRISM"
+        ],
+        "max_enemies_on_screen": 61,
+        "max_hearts_on_screen": 34,
+        "boss_spawn_tick": 7623,
+        "boss_max_phase": 0,
+        "boss_min_hp": 322,
+        "boss_defeated": false,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS",
+          "PAINT_IT_BACK",
+          "FULL_SPECTRUM",
+          "THIN_RED_LINE"
+        ],
+        "solved": false,
+        "determinism_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d"
+      },
+      "blocked": [],
+      "errors": [],
+      "viewport": [
+        1280,
+        720
+      ],
+      "canvas": [
+        568,
+        320
+      ],
+      "pixel_sample_count": 65,
+      "pixel_manifest_sha256": "sha256:840b39f65280a631b3fc582ded5b817916fe4752dc5209e1a577dcaa167570f5"
+    },
+    {
+      "trajectory": "sha256:9f8a50482d49a7570256cfc89cf430ca67241d20474386fdc876e7478c5ca9b1",
+      "states_sha256": "sha256:2edc11900935f340e9b6bddaa484c52b1511b92e3c9b3c8a7e8f8a4744b37ce5",
+      "state_count": 7663,
+      "observed_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+      "start_hash": "sha256:24803adf4d3a207e30b4d828c039a6c8ef04a7673035cc6c8603616084295835",
+      "summary": {
+        "ticks": 7663,
+        "mode": "dead",
+        "time_s": 118.715,
+        "kills": 191,
+        "score": 191,
+        "lvl": 7,
+        "max_lvl": 7,
+        "lit": 0,
+        "hits_taken": 9,
+        "hit_ticks": [
+          6784,
+          6911,
+          7259,
+          7348,
+          7410,
+          7475,
+          7541,
+          7601,
+          7663
+        ],
+        "first_death_tick": 7663,
+        "band_unlock_ticks": {
+          "1": 0,
+          "2": 1378,
+          "3": 2646,
+          "4": 3918,
+          "5": 5103,
+          "6": 6428,
+          "7": 7179
+        },
+        "upgrades_picked": [
+          "WIDE LOAD",
+          "SPRINT",
+          "MAGNET",
+          "DOWNPOUR",
+          "HALO",
+          "PRISM"
+        ],
+        "max_enemies_on_screen": 61,
+        "max_hearts_on_screen": 34,
+        "boss_spawn_tick": 7623,
+        "boss_max_phase": 0,
+        "boss_min_hp": 322,
+        "boss_defeated": false,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS",
+          "PAINT_IT_BACK",
+          "FULL_SPECTRUM",
+          "THIN_RED_LINE"
+        ],
+        "solved": false,
+        "determinism_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d"
+      },
+      "blocked": [],
+      "errors": [],
+      "viewport": [
+        1280,
+        720
+      ],
+      "canvas": [
+        568,
+        320
+      ],
+      "pixel_sample_count": 65,
+      "pixel_manifest_sha256": "sha256:840b39f65280a631b3fc582ded5b817916fe4752dc5209e1a577dcaa167570f5"
+    }
+  ],
+  "pixel_samples": [
+    {
+      "n": 1,
+      "sha256": "sha256:f4b4eb241d5365a2e517bbc2c9df525014232d0d73e2184eb8f8db73a371ae92"
+    },
+    {
+      "n": 230,
+      "sha256": "sha256:2c9a6ce7b8b3d4b3d6f91c7c3c68bb03ff142de49913eaaaeb3a952f861b6604"
+    },
+    {
+      "n": 352,
+      "sha256": "sha256:0dd435fc2b2ba7748ba80692d3e5177714b94c8779bc197cc1719aaa5f49b2ae"
+    },
+    {
+      "n": 516,
+      "sha256": "sha256:ec29f600a2e2c5a8543e964bf24ce925151a07241d3d41560d1eeaa1d4f5a5bc"
+    },
+    {
+      "n": 690,
+      "sha256": "sha256:d2ac231ffdd98b0906cfbfdb7320b271e838128ab9903be160ff9d68242556ff"
+    },
+    {
+      "n": 825,
+      "sha256": "sha256:43161cf640bce3bbc879838d80aacf7200d7c97cd88994c06714b3121da5778a"
+    },
+    {
+      "n": 990,
+      "sha256": "sha256:bacb5f04fbfb35c67f602151960b889af2165cf53af150308aaaee264332291b"
+    },
+    {
+      "n": 1150,
+      "sha256": "sha256:536df9808b31016ec57088e2da98cdc5a128e35546faceeef675c0eabae670ed"
+    },
+    {
+      "n": 1250,
+      "sha256": "sha256:cdc592e95304967f70cc18005385472017fbb3920a7fc9733f1450da808cf90b"
+    },
+    {
+      "n": 1377,
+      "sha256": "sha256:5c6756c0e4fc26dde6a40863724193dbb11b1f832f56b195e73123084372d953"
+    },
+    {
+      "n": 1378,
+      "sha256": "sha256:721cdd7f9e88c3add772b9b64d0d27e5436ab193efb0c07988e067b046ec9042"
+    },
+    {
+      "n": 1410,
+      "sha256": "sha256:59b3e0ae665dd0d7dce45bdb96691b116676de852d9e65c943e82ea809f774e9"
+    },
+    {
+      "n": 1600,
+      "sha256": "sha256:e4d8206734f14cb4932fb7fdd21050885c6e59743f9bb3251116bf6ad25efac4"
+    },
+    {
+      "n": 1820,
+      "sha256": "sha256:34fa59e16c0e0fc24b112fc4706073285236cba3944353b64a507cd276b23ca0"
+    },
+    {
+      "n": 2040,
+      "sha256": "sha256:ea73140119455e78482f49aedecfef80c84b6babe81ce0d9a05d820252489d2d"
+    },
+    {
+      "n": 2240,
+      "sha256": "sha256:f2de40c5982b2b25b549a3ba9c6c2226cd3cf2c724a5c681df52ee2ae7a1d91c"
+    },
+    {
+      "n": 2490,
+      "sha256": "sha256:d84e38fa23bf1ee4092829bb3568b5e458d36a2b36c4b43ff7dc370715755281"
+    },
+    {
+      "n": 2645,
+      "sha256": "sha256:bb3758c7ac66d3cee4492d297629e932bc73febbec5780909675023fb1ae0b91"
+    },
+    {
+      "n": 2700,
+      "sha256": "sha256:1c864a93c294a56eaa4bced0dcbecbb512af84464640ce4ea8b263b530e66e7f"
+    },
+    {
+      "n": 2900,
+      "sha256": "sha256:d8f9eebc448d3f870364ef5b3a0779e57d3f07e88ee5e83848e028a0f2a2f122"
+    },
+    {
+      "n": 3140,
+      "sha256": "sha256:32630e4a586a8407df52f509dac79b3550cae7efcd6f09bae4d0536d295b03c8"
+    },
+    {
+      "n": 3450,
+      "sha256": "sha256:7b465153e59722fa296404a6ca55aee9e8859a2ceba5bade744e0fd43ea438c4"
+    },
+    {
+      "n": 3750,
+      "sha256": "sha256:07ac37c92b214685b313e638951f6e0305b7f5a64ace2b9bba6ca2da0316cf4e"
+    },
+    {
+      "n": 3917,
+      "sha256": "sha256:9ddfc83e925803b7f338699e4b29134edf11040cab7e874ad28189f6d1172738"
+    },
+    {
+      "n": 3950,
+      "sha256": "sha256:a705edd0d87b1f489366383e86badad28771f4de6eff1198f37ef7b767797582"
+    },
+    {
+      "n": 4080,
+      "sha256": "sha256:56b838226edce3802778b79bc0ac3ddc284280b8d756f0ced61d7592ef8a8560"
+    },
+    {
+      "n": 4300,
+      "sha256": "sha256:98c581b83974703f2c22d06573874ba6ed1444f4dad8e3a2b65c041fe0ab0385"
+    },
+    {
+      "n": 4500,
+      "sha256": "sha256:e2c16902f5157a0869cddd49fa23650c21025651d1cd9697eaaad37be5da2bc3"
+    },
+    {
+      "n": 4800,
+      "sha256": "sha256:ba6c745a5a5fb5c269b1dfc332043660c3901520d88cf31180429c16c3dddb07"
+    },
+    {
+      "n": 5000,
+      "sha256": "sha256:5c8d182a1af729e072755165dc0f535b31d92fb88d86920017d98b3654ba12ea"
+    },
+    {
+      "n": 5102,
+      "sha256": "sha256:238069bed41ea47d45252f8f59755b1b6b4e1f8a39605a9b5ece5eb767ffdd9f"
+    },
+    {
+      "n": 5170,
+      "sha256": "sha256:61bed4d690cf4df88ebb5b8abbd1802451d3a49b9f8e2318fb58bb1cb3dbf12c"
+    },
+    {
+      "n": 5400,
+      "sha256": "sha256:5f1fb7667f986f482f4933573033bb6f2a68781f785ac244f931d7872ec22de3"
+    },
+    {
+      "n": 5580,
+      "sha256": "sha256:1bf9ff10ec648002247b07953a7e62e17ce17555eadf9748009c7a635605c026"
+    },
+    {
+      "n": 5800,
+      "sha256": "sha256:d3c212f50d6473e5f3e5342fb55d0e3000ebaf8101fd2e8477078071eb6a71e9"
+    },
+    {
+      "n": 6000,
+      "sha256": "sha256:adcd66ac3d8c26e8815e1c0383d65acf7570b6e0269b6c09579f56af1719dfda"
+    },
+    {
+      "n": 6260,
+      "sha256": "sha256:fe1188876a4fd980d76fa7980d651ea08c4f111333423f6ea4d100a7c6213a64"
+    },
+    {
+      "n": 6427,
+      "sha256": "sha256:41656184b52b139f349d71d6dfa0fded8e0420f074dd466ba546e913949cfa1b"
+    },
+    {
+      "n": 6480,
+      "sha256": "sha256:59347578174f5995ecab6f8851f10dc51dfe39b81ae1c2624bf95d5da885f503"
+    },
+    {
+      "n": 6550,
+      "sha256": "sha256:73cf21e0a1048927dc22c0242abd4a85ba41067cb8d7382ea4e3b81218e8d7a8"
+    },
+    {
+      "n": 6710,
+      "sha256": "sha256:4dd07e6772ed00253b8f0005d0831735f2831363f65c8b0d2e3690d000dbda9e"
+    },
+    {
+      "n": 6784,
+      "sha256": "sha256:b978e58b7ed15cb231b05ca3576efafe0be2dbac2114b2336698958890dc012f"
+    },
+    {
+      "n": 6850,
+      "sha256": "sha256:cf969005490dd6d586dcc85484d5576028f4ff752a47fc7bbda682437ef3ae51"
+    },
+    {
+      "n": 6911,
+      "sha256": "sha256:831d12531acb0fd03ac0e1762cb92187d6e3cbadc0e15d3b909b7ca2dfe994a2"
+    },
+    {
+      "n": 7020,
+      "sha256": "sha256:707d32a42cd76076356f361ff7b6867360445e4de5e155bb258f9d1bbc014d2a"
+    },
+    {
+      "n": 7178,
+      "sha256": "sha256:77815c3bc45e6acfcc669ec71f975d16ffb5932427376a38ac9577dd2f90e615"
+    },
+    {
+      "n": 7179,
+      "sha256": "sha256:35439923eba0437e4fd8743d4da57a5882b8feee81152580c111096debeed1fc"
+    },
+    {
+      "n": 7200,
+      "sha256": "sha256:bd9db3827c2db3b05d9b26917d9df8cc358c0c969c2e0c023924f60fe86b6105"
+    },
+    {
+      "n": 7250,
+      "sha256": "sha256:c54b053e14b1718ea0b461e5f6a62b59fd6839edd32dd3f8f7c405d68903d977"
+    },
+    {
+      "n": 7259,
+      "sha256": "sha256:1ed765d3406cca0aa7210abb425a48472657dc90e73a080c22cbdf4b0d8be51b"
+    },
+    {
+      "n": 7320,
+      "sha256": "sha256:993d9310f0aebb0b11972c313c4176ca79a2d68d4dde1ad221bcbd818ef2ede6"
+    },
+    {
+      "n": 7350,
+      "sha256": "sha256:0a5a60ed3b9b42914ce3b92c4dba7b06493ba8d97f2491e0e5addeb4cdc35bd0"
+    },
+    {
+      "n": 7400,
+      "sha256": "sha256:a2bd3a1ad2d7a1d42ea7ae6fb5c187811067c632bbe785966f7cdc34fa2066dc"
+    },
+    {
+      "n": 7475,
+      "sha256": "sha256:3007aa6f534f7038425f93104032a09616808d484a5094a5a088a103a0e0bcec"
+    },
+    {
+      "n": 7530,
+      "sha256": "sha256:ba180d635a75798fd96d0cac94f37a74fe92fcc193d4b1a799f18d8cd24e713d"
+    },
+    {
+      "n": 7600,
+      "sha256": "sha256:080ab697f86b0bca7da048519c6616d5aa5b6d32b1b7c11f06c192d7e586dd46"
+    },
+    {
+      "n": 7623,
+      "sha256": "sha256:46cea7d63a2fc707c3772caa16b85372d5a8ee658136ebde40f120367e666966"
+    },
+    {
+      "n": 7629,
+      "sha256": "sha256:9e3a169a1da4da74ad003be23542d1e91cc438b983d50f6d610661cf41239f42"
+    },
+    {
+      "n": 7636,
+      "sha256": "sha256:5fe142350608c016c8497168e03039ada8a51e16e26de36ae6bbce69a90ad5b6"
+    },
+    {
+      "n": 7642,
+      "sha256": "sha256:b1cbf7651fbb3f1310515c53b4ad38d7b23fbc03e69ef2d792b9cf32e0c0681b"
+    },
+    {
+      "n": 7650,
+      "sha256": "sha256:5e66659dafa922d5e33680d4916ac968ae12024d74d280181ec02b1030e7b2d9"
+    },
+    {
+      "n": 7656,
+      "sha256": "sha256:323ecb8cabbba53897130d5ee9082d583df2e064dbe8ebb9c48043d87cfda4ba"
+    },
+    {
+      "n": 7660,
+      "sha256": "sha256:71bc699266628825d2b4dd8d6670016116bab7274291b586bc9aeaf9ea2421af"
+    },
+    {
+      "n": 7662,
+      "sha256": "sha256:5fd86ce61902ff5e373215b6ba4190ea3d2c63facda3ec2d211c0e366958ea17"
+    },
+    {
+      "n": 7663,
+      "sha256": "sha256:2a1107eb17865849caa28a26d479e1654b536eb2f37870f9e4be2478b749dcb8"
+    }
+  ],
+  "capture_script_sha256": "sha256:75a1084eae738ca524bde66d947e5af9319479e4615e2c8cd43792becaf17a27",
+  "selected": [
+    {
+      "n": 230,
+      "action": "DL",
+      "state_sha256": "sha256:2f235c8f64ab42ce2e3dd37ce1122ff10bcab9850a75df4578799cc7422ca737",
+      "state": {
+        "mode": "play",
+        "T": 3.790333333333335,
+        "P": {
+          "x": 1493.0392833283352,
+          "y": 1878.1080065775623,
+          "r": 14,
+          "vx": -144.95689014324222,
+          "vy": 144.95689014324222,
+          "ifr": 0,
+          "fireCd": -1.0503333333333191,
+          "ang": 2.3028162704377464
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 5,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 1,
+        "lit": 1,
+        "lvl": 1,
+        "slot": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "cards": [],
+        "entsCount": 3,
+        "heartsCount": 0,
+        "shotsCount": 0,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD"
+        ]
+      },
+      "png_sha256": "sha256:2c9a6ce7b8b3d4b3d6f91c7c3c68bb03ff142de49913eaaaeb3a952f861b6604"
+    },
+    {
+      "n": 990,
+      "action": "UL",
+      "state_sha256": "sha256:3a5916fd1a31d737af101106eb02996934fc4f9fa3535c9441a74d489975f362",
+      "state": {
+        "mode": "play",
+        "T": 15.983999999999536,
+        "P": {
+          "x": 1247.7003908391832,
+          "y": 2153.6123630752936,
+          "r": 14,
+          "vx": -144.95689014324222,
+          "vy": -144.95689014324222,
+          "ifr": 0,
+          "fireCd": 0.40666666666666423,
+          "ang": -0.7358642264363019
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 5,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 12,
+        "lit": 1,
+        "lvl": 1,
+        "slot": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "cards": [],
+        "entsCount": 7,
+        "heartsCount": 0,
+        "shotsCount": 5,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD"
+        ]
+      },
+      "png_sha256": "sha256:bacb5f04fbfb35c67f602151960b889af2165cf53af150308aaaee264332291b"
+    },
+    {
+      "n": 1377,
+      "action": "DL",
+      "state_sha256": "sha256:2161dc2207ee0d0b9fa0141e3095b8f574ac5cd1f3fe62efa14156d1f7f34756",
+      "state": {
+        "mode": "up",
+        "T": 22.03266666666712,
+        "P": {
+          "x": 1457.6114732207523,
+          "y": 1999.8856418561893,
+          "r": 14,
+          "vx": -144.95689014324222,
+          "vy": 144.95689014324222,
+          "ifr": 0,
+          "fireCd": 0.3043333333333234,
+          "ang": -1.8395475360754419
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 5,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 22,
+        "lit": 1,
+        "lvl": 1,
+        "slot": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "cards": [
+          4,
+          5,
+          6
+        ],
+        "entsCount": 6,
+        "heartsCount": 0,
+        "shotsCount": 3,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD"
+        ]
+      },
+      "png_sha256": "sha256:5c6756c0e4fc26dde6a40863724193dbb11b1f832f56b195e73123084372d953"
+    },
+    {
+      "n": 1410,
+      "action": "L",
+      "state_sha256": "sha256:eb7717e1d7b696ce7b150bef2d834475d369986c8cf2782905ed71bd05b2c913",
+      "state": {
+        "mode": "play",
+        "T": 22.453666666667175,
+        "P": {
+          "x": 1377.8653147722052,
+          "y": 2015.8570739058425,
+          "r": 14,
+          "vx": -205,
+          "vy": 0,
+          "ifr": 0,
+          "fireCd": 0.3376666666666592,
+          "ang": 2.3536902252176266
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 23,
+        "lit": 2,
+        "lvl": 2,
+        "slot": [
+          1,
+          6,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "cards": [
+          4,
+          5,
+          6
+        ],
+        "entsCount": 6,
+        "heartsCount": 0,
+        "shotsCount": 6,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD"
+        ]
+      },
+      "png_sha256": "sha256:59b3e0ae665dd0d7dce45bdb96691b116676de852d9e65c943e82ea809f774e9"
+    },
+    {
+      "n": 2240,
+      "action": "UL",
+      "state_sha256": "sha256:a2c47d63bf338a33135d421a1e5381718dbcd68e995ae715e0f080c40ca8fa3e",
+      "state": {
+        "mode": "play",
+        "T": 35.65633333333493,
+        "P": {
+          "x": 1330.8228347500597,
+          "y": 2120.928323739772,
+          "r": 14,
+          "vx": -144.95689014324222,
+          "vy": -144.95689014324222,
+          "ifr": 0,
+          "fireCd": 0.3733333333333431,
+          "ang": -1.9647541986359713
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 37,
+        "lit": 2,
+        "lvl": 2,
+        "slot": [
+          1,
+          6,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "cards": [
+          4,
+          5,
+          6
+        ],
+        "entsCount": 14,
+        "heartsCount": 0,
+        "shotsCount": 8,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD"
+        ]
+      },
+      "png_sha256": "sha256:f2de40c5982b2b25b549a3ba9c6c2226cd3cf2c724a5c681df52ee2ae7a1d91c"
+    },
+    {
+      "n": 3950,
+      "action": "R",
+      "state_sha256": "sha256:28da39ea0b80145b5b755bb50c50d6b793afca0482c82e56e4ef3aaa3c4aed7a",
+      "state": {
+        "mode": "play",
+        "T": 61.9346666666668,
+        "P": {
+          "x": 1866.5746014003778,
+          "y": 795.5501037160376,
+          "r": 14,
+          "vx": 276.75,
+          "vy": 0,
+          "ifr": 0,
+          "fireCd": 0.2733333333332851,
+          "ang": -1.7093676845058738
+        },
+        "S": {
+          "spd": 276.75,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 480
+        },
+        "kills": 84,
+        "lit": 4,
+        "lvl": 4,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          -1,
+          -1,
+          -1
+        ],
+        "cards": [
+          12,
+          14,
+          13
+        ],
+        "entsCount": 33,
+        "heartsCount": 0,
+        "shotsCount": 5,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD"
+        ]
+      },
+      "png_sha256": "sha256:a705edd0d87b1f489366383e86badad28771f4de6eff1198f37ef7b767797582"
+    },
+    {
+      "n": 5580,
+      "action": "N",
+      "state_sha256": "sha256:6d62da261032343289fd16015d314ffde38a039ab965a66bb38bfbecfd87b65e",
+      "state": {
+        "mode": "play",
+        "T": 87.63933333333345,
+        "P": {
+          "x": 1793.9680676521346,
+          "y": 228.22780753232323,
+          "r": 14,
+          "vx": 0,
+          "vy": 0,
+          "ifr": 0,
+          "fireCd": 0.44,
+          "ang": 2.488631216849402
+        },
+        "S": {
+          "spd": 276.75,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 480
+        },
+        "kills": 119,
+        "lit": 5,
+        "lvl": 5,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          17,
+          -1,
+          -1
+        ],
+        "cards": [
+          18,
+          17,
+          19
+        ],
+        "entsCount": 60,
+        "heartsCount": 6,
+        "shotsCount": 8,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS"
+        ]
+      },
+      "png_sha256": "sha256:1bf9ff10ec648002247b07953a7e62e17ce17555eadf9748009c7a635605c026"
+    },
+    {
+      "n": 6550,
+      "action": "DL",
+      "state_sha256": "sha256:aaa52397d8f163bcf1787c8be5649c182672e57f45367330526b0c13837cead3",
+      "state": {
+        "mode": "play",
+        "T": 102.74533333333308,
+        "P": {
+          "x": 293.88359546054795,
+          "y": 310.3655567007654,
+          "r": 14,
+          "vx": -195.69180169337702,
+          "vy": 195.69180169337702,
+          "ifr": 0,
+          "fireCd": 0.049666666666553255,
+          "ang": -0.30165034643270244
+        },
+        "S": {
+          "spd": 276.75,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 480
+        },
+        "kills": 141,
+        "lit": 6,
+        "lvl": 6,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          17,
+          23,
+          -1
+        ],
+        "cards": [
+          21,
+          22,
+          23
+        ],
+        "entsCount": 60,
+        "heartsCount": 3,
+        "shotsCount": 0,
+        "boss": null,
+        "wdHit": 0,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS"
+        ]
+      },
+      "png_sha256": "sha256:73cf21e0a1048927dc22c0242abd4a85ba41067cb8d7382ea4e3b81218e8d7a8"
+    },
+    {
+      "n": 6784,
+      "action": "L",
+      "state_sha256": "sha256:7dc89b655544fce53f109503701621b244ebc301ebfcfb540bd5134cf2ca635f",
+      "state": {
+        "mode": "play",
+        "T": 106.25833333333306,
+        "P": {
+          "x": 68.69871806038967,
+          "y": 287.76172895485104,
+          "r": 14,
+          "vx": -276.75,
+          "vy": 0,
+          "ifr": 0.9,
+          "fireCd": 0.08999999999989838,
+          "ang": 1.026668157561718
+        },
+        "S": {
+          "spd": 276.75,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 3.8760000000000003,
+          "mag": 480
+        },
+        "kills": 151,
+        "lit": 5,
+        "lvl": 6,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          17,
+          23,
+          -1
+        ],
+        "cards": [
+          21,
+          22,
+          23
+        ],
+        "entsCount": 60,
+        "heartsCount": 15,
+        "shotsCount": 0,
+        "boss": null,
+        "wdHit": 1,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS"
+        ]
+      },
+      "png_sha256": "sha256:b978e58b7ed15cb231b05ca3576efafe0be2dbac2114b2336698958890dc012f"
+    },
+    {
+      "n": 7320,
+      "action": "L",
+      "state_sha256": "sha256:d1553cb0c209e6451732c593259f387fc117b1a492fcecbdfdf6e11007902b75",
+      "state": {
+        "mode": "play",
+        "T": 113.72966666666663,
+        "P": {
+          "x": 20,
+          "y": 54.21493109262809,
+          "r": 14,
+          "vx": -276.75,
+          "vy": 0,
+          "ifr": 0.09833333333310149,
+          "fireCd": 0.18299999999992542,
+          "ang": 1.2797525176276823
+        },
+        "S": {
+          "spd": 276.75,
+          "cd": 0.44,
+          "pel": 8,
+          "rng": 0.3,
+          "dmg": 4.352,
+          "mag": 480
+        },
+        "kills": 183,
+        "lit": 5,
+        "lvl": 7,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          17,
+          23,
+          26
+        ],
+        "cards": [
+          24,
+          26,
+          25
+        ],
+        "entsCount": 45,
+        "heartsCount": 16,
+        "shotsCount": 0,
+        "boss": null,
+        "wdHit": 1,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS",
+          "PAINT_IT_BACK",
+          "FULL_SPECTRUM"
+        ]
+      },
+      "png_sha256": "sha256:993d9310f0aebb0b11972c313c4176ca79a2d68d4dde1ad221bcbd818ef2ede6"
+    },
+    {
+      "n": 7623,
+      "action": "D",
+      "state_sha256": "sha256:5fa8c8cdf4b76ba1a8983682c5e5567170ce55198c4873a9f0933be2c0568b39",
+      "state": {
+        "mode": "play",
+        "T": 118.04866666666672,
+        "P": {
+          "x": 23.99930048054784,
+          "y": 369.5602928623505,
+          "r": 14,
+          "vx": 0,
+          "vy": 205,
+          "ifr": 0.6623333333332649,
+          "fireCd": 0.332999999999969,
+          "ang": 0.38077678652327773
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 5,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 191,
+        "lit": 0,
+        "lvl": 7,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          17,
+          23,
+          26
+        ],
+        "cards": [
+          24,
+          26,
+          25
+        ],
+        "entsCount": 37,
+        "heartsCount": 19,
+        "shotsCount": 0,
+        "boss": {
+          "x": 299.06274217200456,
+          "y": 200.57580184426757,
+          "hp": 322,
+          "mhp": 322,
+          "r": 58,
+          "phase": 0,
+          "mode": 0
+        },
+        "wdHit": 1,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS",
+          "PAINT_IT_BACK",
+          "FULL_SPECTRUM",
+          "THIN_RED_LINE"
+        ]
+      },
+      "png_sha256": "sha256:46cea7d63a2fc707c3772caa16b85372d5a8ee658136ebde40f120367e666966"
+    },
+    {
+      "n": 7663,
+      "action": "DL",
+      "state_sha256": "sha256:06bf369140f3885835857715ab708bc40fad93f2d8326dee00f962472c92a2a9",
+      "state": {
+        "mode": "dead",
+        "T": 118.71533333333335,
+        "P": {
+          "x": 20,
+          "y": 441.06452864759973,
+          "r": 14,
+          "vx": -144.95689014324222,
+          "vy": 144.95689014324222,
+          "ifr": 0.9,
+          "fireCd": 0.1066666666665699,
+          "ang": -2.334877566859501
+        },
+        "S": {
+          "spd": 205,
+          "cd": 0.44,
+          "pel": 5,
+          "rng": 0.3,
+          "dmg": 3.4,
+          "mag": 160
+        },
+        "kills": 191,
+        "lit": 0,
+        "lvl": 7,
+        "slot": [
+          1,
+          6,
+          9,
+          13,
+          17,
+          23,
+          26
+        ],
+        "cards": [
+          24,
+          26,
+          25
+        ],
+        "entsCount": 37,
+        "heartsCount": 34,
+        "shotsCount": 0,
+        "boss": {
+          "x": 263.8358308456818,
+          "y": 226.885203813476,
+          "hp": 322,
+          "mhp": 322,
+          "r": 58,
+          "phase": 0,
+          "mode": 0
+        },
+        "wdHit": 1,
+        "achievements": [
+          "FIRST_BLOOD",
+          "HUNDRED_HORNS",
+          "PAINT_IT_BACK",
+          "FULL_SPECTRUM",
+          "THIN_RED_LINE"
+        ]
+      },
+      "png_sha256": "sha256:2a1107eb17865849caa28a26d479e1654b536eb2f37870f9e4be2478b749dcb8"
+    }
+  ]
+}

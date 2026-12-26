@@ -1,0 +1,87 @@
+{
+  "schema": "otb-deep-capture-v1",
+  "status": "offline_candidate_not_submitted",
+  "video_sha256": "sha256:4d81e5290e9cf8842c77cd286949a48842536416453632e0376b3646e0942449",
+  "files": {
+    "run": {
+      "path": "gallery/aiwana-deep-794/final.json",
+      "sha256": "sha256:ec9f8f07a64f3fdf1c24058da8d0d71e5326ea32435dfb5391805568b908d56b"
+    },
+    "proof": {
+      "path": "gallery/aiwana-deep-794/proof.json",
+      "sha256": "sha256:d3e113ff5e63b532591513aa00f457094ed1eedf41218296d7a155853e114535"
+    },
+    "trace": {
+      "path": "gallery/aiwana-deep-794/inputs.jsonl",
+      "sha256": "sha256:e945686b9f75efe6966d93c9bea1393f727f3aa9875bded2e9c61437e26ab560"
+    },
+    "hashes": {
+      "path": "gallery/aiwana-deep-794/pixel-hashes.json",
+      "sha256": "sha256:f107b02a03b58387d94de4a0b5eef7ab37c61305a7f09b7c6fa021cd4a92a780"
+    },
+    "source_receipt": {
+      "path": "gallery/aiwana-deep-794/final.receipt.json",
+      "sha256": "sha256:6287bd64df548e3ccb15b3e112d2f770fd6d3d7ba20a567ac8b86d513e8db62f"
+    },
+    "dual_run_proof": {
+      "path": "gallery/aiwana-deep-794/dual-run-proof.json",
+      "sha256": "sha256:c39dc75537e836eb15a1e34c7fd945cc7e122affd5da69ccb7fea73ca5b86bcf"
+    },
+    "timeline": {
+      "path": "gallery/aiwana-deep-794/timeline.json",
+      "sha256": "sha256:23b176263f87abbca951995469a14de0c8f0975c3ac91ae482aa02e4225ea002"
+    },
+    "capture": {
+      "path": "gallery/aiwana-deep-794/capture.json",
+      "sha256": "sha256:327636c046e37a04bfa12fb61bc627d103d79f6c9f5dfbacf9b6e9089bd8f7a2"
+    },
+    "probes": {
+      "path": "gallery/aiwana-deep-794/probes.json",
+      "sha256": "sha256:57f334e8da6ae85123587ea2f94648052b61af11677846e0a9eb38c92b50c015"
+    }
+  },
+  "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c",
+  "upstream": "ab9315958e7963cc468b41358bbb4dd08569366376a2f22dafba8d1a5e86a53b",
+  "upstream_commit": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+  "independent": [
+    {
+      "pid": 74769,
+      "replay": {
+        "file": "final.json",
+        "sha256": "ec9f8f07a64f3fdf1c24058da8d0d71e5326ea32435dfb5391805568b908d56b",
+        "ticks": 794,
+        "clear": true,
+        "deaths": 0,
+        "alerts": [
+          "clear"
+        ],
+        "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+        "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c"
+      }
+    },
+    {
+      "pid": 74840,
+      "replay": {
+        "file": "final.json",
+        "sha256": "ec9f8f07a64f3fdf1c24058da8d0d71e5326ea32435dfb5391805568b908d56b",
+        "ticks": 794,
+        "clear": true,
+        "deaths": 0,
+        "alerts": [
+          "clear"
+        ],
+        "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+        "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c"
+      }
+    }
+  ],
+  "media": {
+    "frames": 794,
+    "fps": 50.0,
+    "width": 800,
+    "height": 608
+  },
+  "render_runs": 2,
+  "rgba_comparison": "All 794 per-frame RGBA SHA-256 hashes identical across two independent render passes (a.json == b.json). H.264 YUV420P is lossy (pass-b PSNR avg 55.03-57.61 dB).",
+  "capture_command": "See deep794/capture.sh"
+}

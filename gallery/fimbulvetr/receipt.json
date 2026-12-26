@@ -1,0 +1,2189 @@
+{
+  "game_id": "ext_js_fimbulvetr",
+  "run_file": "submissions/runs/ext_js_fimbulvetr_d3_haugkonungr_tas_optimal.json",
+  "run_sha256": "sha256:8cb61aacc8e1a1f6f0d93ad88a4fd2c8cc9e68c4a64d9d3d0c3139916befea37",
+  "source": "6e2b2d46",
+  "determinism_hash": "sha256:207a87c251a0bca90844a48ecb1c978e71a0b44f4b151f8ba53c84291e66a8b7",
+  "observed_hash": "sha256:207a87c251a0bca90844a48ecb1c978e71a0b44f4b151f8ba53c84291e66a8b7",
+  "upstream_repo": "https://github.com/ErikHellman/Fimbulvetr",
+  "upstream_commit": "6e2b2d46829a477c50ece33bdb4fac643619c80e",
+  "batch_source": "harness/adapters/external_smoke_batch37.json",
+  "category": "地牢、冒险与角色成长",
+  "source_tree_sha256": "sha256:ff81ed3e5dd0c73dba7431eae9111b0178b58f5239a4a9b2e3ce33b4d1bdb44e",
+  "source_blobs_verified": 789,
+  "license": "MIT License\n\nCopyright (c) 2026 Erik Hellman\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "key_sources": {
+    "src/core/sim/sim.ts": "sha256:ee1d228c711ff0a6d5a7c31aa645ad5fadc33942c3ccdd7ec3aa859cc2243a7c",
+    "tests/fixtures/saves/v1-m4b.json": "sha256:39765ceda783e924820a1ce46a62cadf6bb2a793c1b16250159c9dc818e48eab",
+    "src/shell/scenes/PlayScene.ts": "sha256:6f011d2d1025f0373473cd3b4da3e23f43fb668a3765ed548fa823a2dcc225b9",
+    "src/shell/scenes/UiScene.ts": "sha256:312afc50cb30d1c9bfdc3e30814db21271f64b0366f2a8aff4c13d201a944c38",
+    "src/shell/scenes/BootScene.ts": "sha256:b0908b41e8d8cb75be29b00902bda932ff34a50a1c54e7c58cd5dc58dbd110ee",
+    "public/atlases/manifest.json": "sha256:290b7bc2cad06a2fd8047d0bafb15f2d5685ae1e729a05d2b4b66b9bc199698c"
+  },
+  "adapters": {
+    "harness/adapters/ext_js_fimbulvetr/adapter.ts": "sha256:4884596284945d3ee9fe74373ba2f7e12c8ff5b5398698f5f91d50b1484565b6",
+    "harness/adapters/ext_js_fimbulvetr/scenarios.ts": "sha256:ed975c049462e1cdcc890def501bf29c0818a79b76c516ca502a5b30d08f481b"
+  },
+  "actions_sha256": "sha256:212f2fe231882be80c5cdacd3d52e774ab1a3fcf614e65b7aa895416e646761a",
+  "actions_basis": "SHA-256 of JSON.stringify(actions)",
+  "action_count": 537,
+  "seed": 3003,
+  "tick_rate_hz": 60,
+  "summary": {
+    "cleared": true,
+    "deaths": 0,
+    "ticks": 880,
+    "simSeconds": 14.6667,
+    "hpStart": 28,
+    "hpEnd": 16,
+    "maxHp": 28,
+    "bossHpEnd": 0,
+    "bossMaxHp": 24,
+    "damageTaken": 12,
+    "simHashHex": "0x790735ec",
+    "actionsSha256": "sha256:212f2fe231882be80c5cdacd3d52e774ab1a3fcf614e65b7aa895416e646761a",
+    "determinismHash": "sha256:207a87c251a0bca90844a48ecb1c978e71a0b44f4b151f8ba53c84291e66a8b7",
+    "trace": "sha256:c9a20df3790462f95929fcce6df57af831726f242e9c6e194c9e3d5075fbc6d8",
+    "sc": {
+      "id": "d3_haugkonungr",
+      "name": "The Haugbúi King (Dungeon 3 Boss)",
+      "region": "haugar",
+      "dungeon": "d3",
+      "dungeonName": "Konungshaugr",
+      "screen": "d3_r19",
+      "bossId": "haugkonungr",
+      "bossFlag": "st_d3_boss_dead",
+      "saveFile": "v1-m4b.json",
+      "seed": 3003,
+      "spawn": {
+        "x": 320,
+        "y": 288
+      },
+      "slots": [
+        "bow",
+        "bombs"
+      ],
+      "maxTicks": 4800,
+      "notes": "Haugar / Konungshaugr boss: shoot arrow into blazing crown during lower/charge tell to fell the King, slash while fallen, dodge sweeps/archers/axes."
+    }
+  },
+  "trace_basis": "Step and unsigned Sim.hash(), separated by a comma and LF.",
+  "renderer": "src/shell/scenes/{BootScene,PlayScene,UiScene}.ts with stock Phaser WebGL renderer, bundled atlas overrides, camera shake off. InputLatch.consume reads recorded frames at 60 Hz. No audio, telemetry or autosave.",
+  "offline": true,
+  "browser": "161.0.8219.4",
+  "external_requests": 0,
+  "repeated_runs": [
+    {
+      "node_trace": "sha256:c9a20df3790462f95929fcce6df57af831726f242e9c6e194c9e3d5075fbc6d8",
+      "browser_trace": "sha256:c9a20df3790462f95929fcce6df57af831726f242e9c6e194c9e3d5075fbc6d8",
+      "observed_hash": "sha256:207a87c251a0bca90844a48ecb1c978e71a0b44f4b151f8ba53c84291e66a8b7"
+    },
+    {
+      "node_trace": "sha256:c9a20df3790462f95929fcce6df57af831726f242e9c6e194c9e3d5075fbc6d8",
+      "browser_trace": "sha256:c9a20df3790462f95929fcce6df57af831726f242e9c6e194c9e3d5075fbc6d8",
+      "observed_hash": "sha256:207a87c251a0bca90844a48ecb1c978e71a0b44f4b151f8ba53c84291e66a8b7"
+    }
+  ],
+  "pngs": [
+    {
+      "n": 10,
+      "png_pass1": "sha256:12c5f42023510ec21f5702b61d532da4647a0cd35f39bc621bd3d9dda361cc73",
+      "sha256": "sha256:12c5f42023510ec21f5702b61d532da4647a0cd35f39bc621bd3d9dda361cc73",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 244,
+      "png_pass1": "sha256:5b2e8589b8910590bca17234109d941bb2ef6880ce225597aadbbffa3bba8afe",
+      "sha256": "sha256:5b2e8589b8910590bca17234109d941bb2ef6880ce225597aadbbffa3bba8afe",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 285,
+      "png_pass1": "sha256:9158daeb71f36dd226432acfb0bade08b9328181dbd838bf8d49b4636ee1577a",
+      "sha256": "sha256:9158daeb71f36dd226432acfb0bade08b9328181dbd838bf8d49b4636ee1577a",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 297,
+      "png_pass1": "sha256:b56ff462b4b50c4d09e01a6e5afa29090214f610620d917a15c2a6ff6b7fe29d",
+      "sha256": "sha256:b56ff462b4b50c4d09e01a6e5afa29090214f610620d917a15c2a6ff6b7fe29d",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 390,
+      "png_pass1": "sha256:9a2dc46bc11458fc6a922399390802a9dd244418d3bb0bdea485c7007d8ee00e",
+      "sha256": "sha256:9a2dc46bc11458fc6a922399390802a9dd244418d3bb0bdea485c7007d8ee00e",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 520,
+      "png_pass1": "sha256:3a33616e8f7c4ba995a6b8c4ef040489b1be1b84c2a1c2fc67ef1a52bebd10b5",
+      "sha256": "sha256:3a33616e8f7c4ba995a6b8c4ef040489b1be1b84c2a1c2fc67ef1a52bebd10b5",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 561,
+      "png_pass1": "sha256:e78829d156814b9d7fe9caf26606e82a11c67be162ba5983fb916a83f4d267c1",
+      "sha256": "sha256:e78829d156814b9d7fe9caf26606e82a11c67be162ba5983fb916a83f4d267c1",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 640,
+      "png_pass1": "sha256:9cb61d7cd2d6f4955bdf1827a34e0350873cb8eb773aa2e9807d8d7b80f5e993",
+      "sha256": "sha256:9cb61d7cd2d6f4955bdf1827a34e0350873cb8eb773aa2e9807d8d7b80f5e993",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 780,
+      "png_pass1": "sha256:a71456a52804ee8a574494002aae70d0ac8dd2b253318c787fa1d67a1a3c2ec9",
+      "sha256": "sha256:a71456a52804ee8a574494002aae70d0ac8dd2b253318c787fa1d67a1a3c2ec9",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 838,
+      "png_pass1": "sha256:cdd3e7e9d07a10c0228d51fe6bd2c9202dbc296a13f874dce75e3fb32ffa87c2",
+      "sha256": "sha256:cdd3e7e9d07a10c0228d51fe6bd2c9202dbc296a13f874dce75e3fb32ffa87c2",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 872,
+      "png_pass1": "sha256:4effe4b6b6b9452ad77f84c2e8912825f9c3b202c10f86f4330fab79fadf2ee5",
+      "sha256": "sha256:4effe4b6b6b9452ad77f84c2e8912825f9c3b202c10f86f4330fab79fadf2ee5",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "n": 880,
+      "png_pass1": "sha256:c37ce8e47db392a0d80afdc4da734e7b1545f46dbdd76163b613e68e700a0e51",
+      "sha256": "sha256:c37ce8e47db392a0d80afdc4da734e7b1545f46dbdd76163b613e68e700a0e51",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "pixel_difference_bounds": {},
+  "observations": {
+    "samples": [
+      {
+        "tick": 10,
+        "hero": [
+          "hero",
+          "move",
+          10,
+          "walk",
+          28,
+          321,
+          273,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "throne",
+          10,
+          "idle",
+          24,
+          328,
+          110,
+          "s"
+        ],
+        "others": [],
+        "events": []
+      },
+      {
+        "tick": 244,
+        "hero": [
+          "hero",
+          "shoot",
+          9,
+          "bow",
+          28,
+          310,
+          257,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "lower",
+          9,
+          "lower",
+          24,
+          320,
+          184,
+          "s"
+        ],
+        "others": [
+          [
+            "arrow",
+            "fly",
+            9,
+            "fly",
+            1,
+            310,
+            202,
+            "n"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 247,
+        "hero": [
+          "hero",
+          "shoot",
+          12,
+          "bow",
+          28,
+          310,
+          257,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "lower",
+          12,
+          "lower",
+          24,
+          320,
+          184,
+          "s"
+        ],
+        "others": [],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 0
+          }
+        ]
+      },
+      {
+        "tick": 248,
+        "hero": [
+          "hero",
+          "shoot",
+          13,
+          "bow",
+          28,
+          310,
+          257,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          0,
+          "fallen",
+          24,
+          320,
+          184,
+          "s"
+        ],
+        "others": [],
+        "events": [
+          {
+            "t": "shake",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "tick": 281,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack1",
+          28,
+          315,
+          215,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          33,
+          "fallen",
+          22,
+          320,
+          184,
+          "s"
+        ],
+        "others": [],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 285,
+        "hero": [
+          "hero",
+          "attack",
+          7,
+          "attack1",
+          28,
+          315,
+          215,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          37,
+          "fallen",
+          22,
+          320,
+          184,
+          "s"
+        ],
+        "others": [],
+        "events": []
+      },
+      {
+        "tick": 289,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack2",
+          28,
+          315,
+          215,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          41,
+          "fallen",
+          20,
+          320,
+          184,
+          "s"
+        ],
+        "others": [],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 297,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack3",
+          28,
+          315,
+          215,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          49,
+          "fallen",
+          16,
+          320,
+          184,
+          "s"
+        ],
+        "others": [],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 4
+          }
+        ]
+      },
+      {
+        "tick": 298,
+        "hero": [
+          "hero",
+          "attack",
+          4,
+          "attack3",
+          28,
+          315,
+          215,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "rise",
+          0,
+          "roar",
+          16,
+          320,
+          184,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "rise",
+            0,
+            "idle",
+            4,
+            248,
+            208,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "rise",
+            0,
+            "idle",
+            4,
+            392,
+            208,
+            "s"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 390,
+        "hero": [
+          "hero",
+          "move",
+          76,
+          "walk",
+          28,
+          307,
+          283,
+          "s"
+        ],
+        "boss": [
+          "haugkonungr",
+          "stalk",
+          52,
+          "walk",
+          16,
+          316,
+          210,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "loose",
+            7,
+            "loose",
+            4,
+            255,
+            214,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "loose",
+            7,
+            "loose",
+            4,
+            383,
+            213,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            8,
+            "fly",
+            1,
+            275,
+            235,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            8,
+            "fly",
+            1,
+            359,
+            231,
+            "s"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 398,
+        "hero": [
+          "hero",
+          "hurt",
+          0,
+          "hurt",
+          26,
+          306,
+          286,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "stalk",
+          60,
+          "walk",
+          16,
+          316,
+          214,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            7,
+            "idle",
+            4,
+            255,
+            214,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            7,
+            "idle",
+            4,
+            383,
+            213,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            16,
+            "fly",
+            1,
+            335,
+            252,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 1,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 515,
+        "hero": [
+          "hero",
+          "hurt",
+          0,
+          "hurt",
+          24,
+          301,
+          305,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "lower",
+          27,
+          "lower",
+          16,
+          311,
+          258,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            11,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            17,
+            "tell",
+            4,
+            369,
+            232,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            3,
+            "fly",
+            1,
+            301,
+            280,
+            "n"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 1,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 518,
+        "hero": [
+          "hero",
+          "hurt",
+          3,
+          "hurt",
+          24,
+          304,
+          309,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "charge",
+          0,
+          "charge",
+          16,
+          311,
+          258,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            14,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            20,
+            "tell",
+            4,
+            369,
+            232,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            6,
+            "fly",
+            1,
+            301,
+            265,
+            "n"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 519,
+        "hero": [
+          "hero",
+          "hurt",
+          4,
+          "hurt",
+          24,
+          304,
+          310,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "charge",
+          1,
+          "charge",
+          16,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            15,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            21,
+            "tell",
+            4,
+            369,
+            232,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 0
+          }
+        ]
+      },
+      {
+        "tick": 520,
+        "hero": [
+          "hero",
+          "hurt",
+          5,
+          "hurt",
+          24,
+          305,
+          310,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          0,
+          "fallen",
+          16,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            16,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            22,
+            "tell",
+            4,
+            369,
+            232,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "shake",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "tick": 545,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack1",
+          24,
+          308,
+          291,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          25,
+          "fallen",
+          14,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            41,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            15,
+            "idle",
+            4,
+            369,
+            232,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            24,
+            "fly",
+            1,
+            309,
+            302,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 553,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack2",
+          24,
+          308,
+          291,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          33,
+          "fallen",
+          12,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            49,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            23,
+            "idle",
+            4,
+            369,
+            232,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 561,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack3",
+          24,
+          308,
+          291,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          41,
+          "fallen",
+          8,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            57,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            31,
+            "idle",
+            4,
+            369,
+            232,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 4
+          }
+        ]
+      },
+      {
+        "tick": 562,
+        "hero": [
+          "hero",
+          "attack",
+          4,
+          "attack3",
+          24,
+          308,
+          291,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "rise",
+          0,
+          "roar",
+          8,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            58,
+            "idle",
+            4,
+            260,
+            223,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            32,
+            "idle",
+            4,
+            369,
+            232,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "rise",
+            0,
+            "idle",
+            4,
+            239,
+            285,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "rise",
+            0,
+            "idle",
+            4,
+            383,
+            285,
+            "s"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 627,
+        "hero": [
+          "hero",
+          "move",
+          49,
+          "walk",
+          24,
+          340,
+          313,
+          "e"
+        ],
+        "boss": [
+          "haugkonungr",
+          "hurl",
+          0,
+          "sweep",
+          8,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            10,
+            "idle",
+            4,
+            265,
+            232,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            16,
+            "tell",
+            4,
+            364,
+            240,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            4,
+            "tell",
+            4,
+            248,
+            289,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            25,
+            "walk",
+            4,
+            383,
+            284,
+            "w"
+          ],
+          [
+            "arrow",
+            "fly",
+            19,
+            "fly",
+            1,
+            301,
+            295,
+            "s"
+          ],
+          [
+            "axe",
+            "fly",
+            1,
+            "fly",
+            1,
+            312,
+            246,
+            "s"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 640,
+        "hero": [
+          "hero",
+          "move",
+          62,
+          "walk",
+          24,
+          355,
+          303,
+          "e"
+        ],
+        "boss": [
+          "haugkonungr",
+          "stalk",
+          1,
+          "walk",
+          8,
+          311,
+          261,
+          "s"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            23,
+            "idle",
+            4,
+            265,
+            232,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "loose",
+            5,
+            "loose",
+            4,
+            364,
+            240,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            17,
+            "tell",
+            4,
+            248,
+            289,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            38,
+            "walk",
+            4,
+            389,
+            281,
+            "w"
+          ],
+          [
+            "axe",
+            "fly",
+            14,
+            "fly",
+            1,
+            331,
+            280,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            6,
+            "fly",
+            1,
+            358,
+            259,
+            "s"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 780,
+        "hero": [
+          "hero",
+          "move",
+          17,
+          "walk",
+          20,
+          439,
+          275,
+          "n"
+        ],
+        "boss": [
+          "haugkonungr",
+          "hurl",
+          7,
+          "sweep",
+          8,
+          357,
+          287,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "keep",
+            103,
+            "walk",
+            4,
+            312,
+            253,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            24,
+            "idle",
+            4,
+            369,
+            248,
+            "s"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            65,
+            "walk",
+            4,
+            281,
+            290,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "recover",
+            32,
+            "idle",
+            4,
+            399,
+            246,
+            "s"
+          ],
+          [
+            "axe",
+            "fly",
+            8,
+            "fly",
+            1,
+            381,
+            269,
+            "e"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 820,
+        "hero": [
+          "hero",
+          "hurt",
+          0,
+          "hurt",
+          16,
+          447,
+          275,
+          "w"
+        ],
+        "boss": [
+          "haugkonungr",
+          "stalk",
+          35,
+          "walk",
+          8,
+          375,
+          284,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "keep",
+            143,
+            "walk",
+            4,
+            332,
+            256,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            4,
+            "walk",
+            4,
+            371,
+            249,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            105,
+            "walk",
+            4,
+            300,
+            288,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            12,
+            "walk",
+            4,
+            394,
+            243,
+            "s"
+          ],
+          [
+            "axe",
+            "back",
+            47,
+            "fly",
+            1,
+            456,
+            270,
+            "e"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 1,
+            "blocked": false,
+            "dealt": 4
+          }
+        ]
+      },
+      {
+        "tick": 838,
+        "hero": [
+          "hero",
+          "shoot",
+          2,
+          "bow",
+          16,
+          423,
+          283,
+          "w"
+        ],
+        "boss": [
+          "haugkonungr",
+          "lower",
+          14,
+          "lower",
+          8,
+          376,
+          284,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "draw",
+            15,
+            "tell",
+            4,
+            333,
+            257,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            22,
+            "walk",
+            4,
+            373,
+            249,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            123,
+            "walk",
+            4,
+            309,
+            288,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            30,
+            "walk",
+            4,
+            388,
+            237,
+            "s"
+          ],
+          [
+            "axe",
+            "back",
+            65,
+            "fly",
+            1,
+            402,
+            273,
+            "e"
+          ],
+          [
+            "arrow",
+            "fly",
+            2,
+            "fly",
+            1,
+            403,
+            283,
+            "w"
+          ]
+        ],
+        "events": []
+      },
+      {
+        "tick": 840,
+        "hero": [
+          "hero",
+          "shoot",
+          4,
+          "bow",
+          16,
+          423,
+          283,
+          "w"
+        ],
+        "boss": [
+          "haugkonungr",
+          "lower",
+          16,
+          "lower",
+          8,
+          376,
+          284,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "draw",
+            17,
+            "tell",
+            4,
+            333,
+            257,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            24,
+            "walk",
+            4,
+            372,
+            249,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            125,
+            "walk",
+            4,
+            310,
+            288,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            32,
+            "walk",
+            4,
+            387,
+            236,
+            "s"
+          ],
+          [
+            "axe",
+            "back",
+            67,
+            "fly",
+            1,
+            396,
+            273,
+            "e"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 0
+          }
+        ]
+      },
+      {
+        "tick": 841,
+        "hero": [
+          "hero",
+          "shoot",
+          5,
+          "bow",
+          16,
+          423,
+          283,
+          "w"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          0,
+          "fallen",
+          8,
+          376,
+          284,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "draw",
+            18,
+            "tell",
+            4,
+            333,
+            257,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            25,
+            "walk",
+            4,
+            372,
+            249,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            126,
+            "walk",
+            4,
+            311,
+            288,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "keep",
+            33,
+            "walk",
+            4,
+            387,
+            236,
+            "s"
+          ],
+          [
+            "axe",
+            "back",
+            68,
+            "fly",
+            1,
+            393,
+            273,
+            "e"
+          ]
+        ],
+        "events": [
+          {
+            "t": "shake",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "tick": 864,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack1",
+          16,
+          408,
+          284,
+          "w"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          23,
+          "fallen",
+          6,
+          376,
+          284,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            9,
+            "idle",
+            4,
+            333,
+            257,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            17,
+            "tell",
+            4,
+            370,
+            247,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            21,
+            "tell",
+            4,
+            311,
+            288,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            13,
+            "tell",
+            4,
+            384,
+            232,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 872,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack2",
+          16,
+          408,
+          284,
+          "w"
+        ],
+        "boss": [
+          "haugkonungr",
+          "fallen",
+          31,
+          "fallen",
+          4,
+          376,
+          284,
+          "e"
+        ],
+        "others": [
+          [
+            "bogdraugr",
+            "recover",
+            17,
+            "idle",
+            4,
+            333,
+            257,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "loose",
+            1,
+            "loose",
+            4,
+            370,
+            247,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "loose",
+            5,
+            "loose",
+            4,
+            311,
+            288,
+            "e"
+          ],
+          [
+            "bogdraugr",
+            "draw",
+            21,
+            "tell",
+            4,
+            384,
+            232,
+            "s"
+          ],
+          [
+            "arrow",
+            "fly",
+            6,
+            "fly",
+            1,
+            335,
+            283,
+            "e"
+          ],
+          [
+            "arrow",
+            "fly",
+            2,
+            "fly",
+            1,
+            375,
+            249,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 2
+          }
+        ]
+      },
+      {
+        "tick": 880,
+        "hero": [
+          "hero",
+          "attack",
+          3,
+          "attack3",
+          16,
+          408,
+          284,
+          "w"
+        ],
+        "others": [
+          [
+            "arrow",
+            "fly",
+            14,
+            "fly",
+            1,
+            367,
+            281,
+            "e"
+          ],
+          [
+            "arrow",
+            "fly",
+            6,
+            "fly",
+            1,
+            394,
+            250,
+            "s"
+          ],
+          [
+            "arrows",
+            "idle",
+            0,
+            "idle",
+            1,
+            333,
+            257,
+            "s"
+          ],
+          [
+            "heart",
+            "idle",
+            0,
+            "idle",
+            1,
+            370,
+            247,
+            "s"
+          ],
+          [
+            "silver",
+            "idle",
+            0,
+            "idle",
+            1,
+            311,
+            288,
+            "s"
+          ],
+          [
+            "arrows",
+            "idle",
+            0,
+            "idle",
+            1,
+            384,
+            232,
+            "s"
+          ]
+        ],
+        "events": [
+          {
+            "t": "hit",
+            "target": 8,
+            "blocked": false,
+            "dealt": 4
+          },
+          {
+            "t": "killed",
+            "id": 8,
+            "def": "haugkonungr",
+            "x": 376.1815534307427,
+            "y": 284.22535798970216
+          },
+          {
+            "t": "killed",
+            "id": 16,
+            "def": "bogdraugr",
+            "x": 332.53319758551953,
+            "y": 256.5228948113978
+          },
+          {
+            "t": "killed",
+            "id": 17,
+            "def": "bogdraugr",
+            "x": 369.5350291687081,
+            "y": 247.20199525500323
+          },
+          {
+            "t": "killed",
+            "id": 24,
+            "def": "bogdraugr",
+            "x": 311.4712402339286,
+            "y": 287.8184015510535
+          },
+          {
+            "t": "killed",
+            "id": 25,
+            "def": "bogdraugr",
+            "x": 384.12471112477834,
+            "y": 232.1241431490737
+          },
+          {
+            "t": "shake",
+            "amount": 6
+          },
+          {
+            "t": "bossDead"
+          }
+        ]
+      }
+    ],
+    "terminal": {
+      "tick": 880,
+      "hero": [
+        "hero",
+        "attack",
+        3,
+        "attack3",
+        16,
+        408,
+        284,
+        "w"
+      ],
+      "others": [
+        [
+          "lock",
+          "idle",
+          0,
+          "open",
+          1,
+          312,
+          350,
+          "s"
+        ],
+        [
+          "lock",
+          "idle",
+          0,
+          "open",
+          1,
+          328,
+          350,
+          "s"
+        ],
+        [
+          "shutter",
+          "idle",
+          0,
+          "closed",
+          1,
+          312,
+          350,
+          "s"
+        ],
+        [
+          "shutter",
+          "idle",
+          0,
+          "closed",
+          1,
+          328,
+          350,
+          "s"
+        ],
+        [
+          "shutter",
+          "idle",
+          0,
+          "open",
+          1,
+          632,
+          174,
+          "s"
+        ],
+        [
+          "shutter",
+          "idle",
+          0,
+          "open",
+          1,
+          632,
+          190,
+          "s"
+        ],
+        [
+          "brazier",
+          "idle",
+          0,
+          "burn",
+          1,
+          136,
+          174,
+          "s"
+        ],
+        [
+          "brazier",
+          "idle",
+          0,
+          "burn",
+          1,
+          504,
+          174,
+          "s"
+        ],
+        [
+          "arrow_pot",
+          "rest",
+          0,
+          "idle",
+          1,
+          72,
+          78,
+          "s"
+        ],
+        [
+          "arrow_pot",
+          "rest",
+          0,
+          "idle",
+          1,
+          568,
+          78,
+          "s"
+        ],
+        [
+          "arrow_pot",
+          "rest",
+          0,
+          "idle",
+          1,
+          72,
+          286,
+          "s"
+        ],
+        [
+          "arrow_pot",
+          "rest",
+          0,
+          "idle",
+          1,
+          568,
+          286,
+          "s"
+        ],
+        [
+          "arrow",
+          "fly",
+          14,
+          "fly",
+          1,
+          367,
+          281,
+          "e"
+        ],
+        [
+          "arrow",
+          "fly",
+          6,
+          "fly",
+          1,
+          394,
+          250,
+          "s"
+        ],
+        [
+          "arrows",
+          "idle",
+          0,
+          "idle",
+          1,
+          333,
+          257,
+          "s"
+        ],
+        [
+          "heart",
+          "idle",
+          0,
+          "idle",
+          1,
+          370,
+          247,
+          "s"
+        ],
+        [
+          "silver",
+          "idle",
+          0,
+          "idle",
+          1,
+          311,
+          288,
+          "s"
+        ],
+        [
+          "arrows",
+          "idle",
+          0,
+          "idle",
+          1,
+          384,
+          232,
+          "s"
+        ]
+      ],
+      "events": [
+        {
+          "t": "hit",
+          "target": 8,
+          "blocked": false,
+          "dealt": 4
+        },
+        {
+          "t": "killed",
+          "id": 8,
+          "def": "haugkonungr",
+          "x": 376.1815534307427,
+          "y": 284.22535798970216
+        },
+        {
+          "t": "killed",
+          "id": 16,
+          "def": "bogdraugr",
+          "x": 332.53319758551953,
+          "y": 256.5228948113978
+        },
+        {
+          "t": "killed",
+          "id": 17,
+          "def": "bogdraugr",
+          "x": 369.5350291687081,
+          "y": 247.20199525500323
+        },
+        {
+          "t": "killed",
+          "id": 24,
+          "def": "bogdraugr",
+          "x": 311.4712402339286,
+          "y": 287.8184015510535
+        },
+        {
+          "t": "killed",
+          "id": 25,
+          "def": "bogdraugr",
+          "x": 384.12471112477834,
+          "y": 232.1241431490737
+        },
+        {
+          "t": "shake",
+          "amount": 6
+        },
+        {
+          "t": "bossDead"
+        }
+      ]
+    },
+    "entity_fields": [
+      "definition",
+      "state",
+      "ticks_in_state",
+      "animation",
+      "hp",
+      "rounded_x",
+      "rounded_y",
+      "facing"
+    ],
+    "others_scope": "excludes twelve fixed room fixtures except in terminal",
+    "asset_files": 111,
+    "atlas_frames": 3863,
+    "atlas_tiles": 100,
+    "phaser": "4.2.1",
+    "phaser_bundle_sha256": "sha256:66348b1b5141e49b7d5ebbe688cddcb502eab1cb00f21c538686a5b2c5abe4de",
+    "phaser_license": "The MIT License (MIT)\n\nCopyright (c) 2026 Richard Davey, Phaser Studio Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+  }
+}

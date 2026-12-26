@@ -1,0 +1,3664 @@
+{
+  "game_id": "ext_py_knightfall_solitaire",
+  "run_file": "submissions/runs/ext_py_knightfall_solitaire_tas_solver_deal_10005.json",
+  "source": "2c7784ae00e4",
+  "run_sha256": "sha256:84b8458daa162eb86e3217fd13d04708cceae886e9dabe7cb26e9579f1814619",
+  "determinism_hash": "sha256:1ba1116e84e1833c48dd13d9374344a27351301b3ffda743473d10fac5831e05",
+  "observed_hash": "sha256:1ba1116e84e1833c48dd13d9374344a27351301b3ffda743473d10fac5831e05",
+  "provenance": {
+    "repo": "https://github.com/knightfall-cs/solitaire-ai",
+    "commit": "2c7784ae00e446b73317e75416b35770feb4d5a1",
+    "tree": "ca21716622245b77e424befebe25100e9e0d890d",
+    "licenses": {
+      "LICENSE": "MIT License\n\nCopyright (c) 2026\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "files": {
+      "LICENSE": {
+        "git_blob": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+        "sha256": "sha256:1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+      },
+      "README.md": {
+        "git_blob": "ff4f0e46302c26feb1af4e5603c30b0a018068d7",
+        "sha256": "sha256:ea05e3372013862d4efeacc1e390f33633b39e809df59f68addef494fa9e26ab"
+      },
+      "animator.py": {
+        "git_blob": "9bd7076ff3a48dc5be3811dcb729d8ec3e5f827c",
+        "sha256": "sha256:6decf3794c2518aa5fb5309f3ea34ef06d661e218ec316d9dedf935d7b04d7d0"
+      },
+      "card_renderer.py": {
+        "git_blob": "41fa8924069691d523902d6e436f1e79adcdbde6",
+        "sha256": "sha256:1f5a3a3a624fe22fec521976ba376994dc2b172fb31eefb4e7087d8fa60a4e9b"
+      },
+      "main_gui.py": {
+        "git_blob": "367aa0ecf9ed176bb6df4836e6e83c38af52c428",
+        "sha256": "sha256:ab8b5b3e1d47cea972088ecfcd0734d3d8976f6cff0bd960336bf57d80d9032d"
+      },
+      "requirements.txt": {
+        "git_blob": "f11bd9b8a8195aac3c9edf1f081c78b7361f2e60",
+        "sha256": "sha256:1c687c7a4404508b7beefa158c8100dec6e3c55fe29e1489c8ce006621b7b6f3"
+      },
+      "solitaire_engine.py": {
+        "git_blob": "41d5ba3eae88cb365bb9375b0b501b16f3cd26ab",
+        "sha256": "sha256:cb2846420db4f509a495a6efae41486b3b4321a7def8739b2fcabc3e77f33fff"
+      }
+    },
+    "generated_by_upstream": {},
+    "matching_vendored_subset": {},
+    "dependencies": {},
+    "adapter_files": {
+      "UPSTREAM.md": "sha256:72a8d257a30492af8f6c1398d53d459ddcc37320c2cca389942791fd2ca0f41c",
+      "adapter.py": "sha256:2ebaf12b01f735aee5ff370be48cc7ff17ed7edc376b51557904989e17f49b3f"
+    }
+  },
+  "level_id": "deal_10005",
+  "agent_id": "tas_solver",
+  "rng_seed": 10005,
+  "inputs": [
+    "tableau_to_tableau:3:3:0",
+    "tableau_to_foundation:3",
+    "draw_stock",
+    "waste_to_foundation",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_tableau:2",
+    "tableau_to_tableau:4:4:2",
+    "tableau_to_tableau:1:1:4",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_foundation",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_tableau:3",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_tableau:6",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_tableau:0",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_tableau:3",
+    "waste_to_tableau:0",
+    "waste_to_tableau:1",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "draw_stock",
+    "waste_to_tableau:1",
+    "tableau_to_tableau:6:6:1",
+    "tableau_to_tableau:6:5:1",
+    "tableau_to_tableau:4:3:6",
+    "tableau_to_tableau:2:2:4",
+    "tableau_to_foundation:2",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:1",
+    "draw_stock",
+    "waste_to_tableau:2",
+    "tableau_to_tableau:4:2:2",
+    "tableau_to_foundation:4",
+    "draw_stock",
+    "waste_to_foundation",
+    "waste_to_tableau:0",
+    "tableau_to_tableau:2:0:0",
+    "tableau_to_tableau:6:4:2",
+    "tableau_to_tableau:6:3:5",
+    "waste_to_tableau:4",
+    "waste_to_tableau:4",
+    "tableau_to_tableau:3:1:4",
+    "draw_stock",
+    "waste_to_tableau:4",
+    "waste_to_foundation",
+    "waste_to_foundation",
+    "draw_stock",
+    "waste_to_tableau:5",
+    "waste_to_tableau:3",
+    "waste_to_foundation",
+    "tableau_to_foundation:6",
+    "tableau_to_foundation:1",
+    "waste_to_tableau:3",
+    "waste_to_tableau:3",
+    "tableau_to_tableau:0:9:3",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:1",
+    "tableau_to_tableau:3:3:0",
+    "tableau_to_foundation:3",
+    "tableau_to_foundation:1",
+    "tableau_to_tableau:0:7:3",
+    "tableau_to_foundation:0",
+    "tableau_to_tableau:3:1:0",
+    "tableau_to_foundation:3",
+    "tableau_to_tableau:4:2:1",
+    "tableau_to_foundation:4",
+    "tableau_to_tableau:1:1:4",
+    "tableau_to_foundation:1",
+    "tableau_to_foundation:5",
+    "tableau_to_foundation:2",
+    "tableau_to_tableau:6:1:2",
+    "tableau_to_foundation:6",
+    "waste_to_tableau:1",
+    "tableau_to_tableau:5:5:1",
+    "tableau_to_tableau:5:4:3",
+    "tableau_to_tableau:5:3:2",
+    "tableau_to_foundation:5",
+    "tableau_to_foundation:5",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:4",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:5",
+    "tableau_to_foundation:2",
+    "tableau_to_foundation:1",
+    "tableau_to_foundation:1",
+    "tableau_to_foundation:1",
+    "tableau_to_foundation:2",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:3",
+    "tableau_to_foundation:2",
+    "tableau_to_foundation:0",
+    "tableau_to_foundation:2"
+  ],
+  "frames_or_moves": 122,
+  "input_count": 122,
+  "final_score": 5920,
+  "method": "原版 Pygame 离屏绘制。图号按榜单输入计数，原版 Moves 不计三次废牌回收，终局显示 119。选帧包含最后一张归位后的获胜提示。",
+  "independent_recomputation": {
+    "actions": "sha256:fbbe75943cf6fb530317a7f6e5724fcc7db21cca27fe7c29926f8414e2fcfe6d",
+    "state": "sha256:1ba1116e84e1833c48dd13d9374344a27351301b3ffda743473d10fac5831e05",
+    "determinism": "sha256:1ba1116e84e1833c48dd13d9374344a27351301b3ffda743473d10fac5831e05"
+  },
+  "pass_log_hashes": [
+    "sha256:7653fdb3c6f6d7bae2afbf90bf18fb90b1ade4dfcc8f0f4b14bbb8846a4e0584",
+    "sha256:7653fdb3c6f6d7bae2afbf90bf18fb90b1ade4dfcc8f0f4b14bbb8846a4e0584"
+  ],
+  "identical_png_bytes_both_passes": true,
+  "frames": [
+    {
+      "n": 0,
+      "text": "第四列的黑桃 Q 可以接到第一列方块 K 下。翻牌前，桌上共有 21 张暗牌。",
+      "path": "gallery/solitaire-ai/step-000.png",
+      "sha256": "sha256:5be3a1ec9303adb221c123d01576e938aa04f210c2d99cc6e1277a15a4a92d41"
+    },
+    {
+      "n": 1,
+      "text": "挪走黑桃 Q，翻出梅花 A。它可以直接进入上方的花色区。",
+      "path": "gallery/solitaire-ai/step-001.png",
+      "sha256": "sha256:f90dec4031b8e402bd102bb83fe650f19ea175a05b188b9c0f6b8d22e61f9a95"
+    },
+    {
+      "n": 2,
+      "text": "梅花 A 归位后，第四列翻出方块 6。",
+      "path": "gallery/solitaire-ai/step-002.png",
+      "sha256": "sha256:a1b414abd100c9ec736ab9b031bdd673b20299ec7af86f13f6352b92460dd9e3"
+    },
+    {
+      "n": 40,
+      "text": "第七列的红心 6 下有一张梅花 5。第二列正好以梅花 7 结尾。",
+      "path": "gallery/solitaire-ai/step-040.png",
+      "sha256": "sha256:c09d8fb873e84e2999321eb5d6d8b3878ba5efa8e318a7f17dae8298202550cd"
+    },
+    {
+      "n": 41,
+      "text": "两张一起移到第二列，第七列翻出红心 4。",
+      "path": "gallery/solitaire-ai/step-041.png",
+      "sha256": "sha256:83482da534e1fd07ce1f73c75ba2b99d4e62defb244442bb88cd53599896f860"
+    },
+    {
+      "n": 42,
+      "text": "红心 4 接到梅花 5 下，露出梅花 K。第五列的方块 Q 现在有了去处。",
+      "path": "gallery/solitaire-ai/step-042.png",
+      "sha256": "sha256:3ae4a7b0a969da569fd418abe0dc1cd67a11b5a1d356820366df2e7868a0b7ee"
+    },
+    {
+      "n": 45,
+      "text": "方块 Q 和梅花 J 移到梅花 K 下。第三列也得以翻开，露出黑桃 8。",
+      "path": "gallery/solitaire-ai/step-045.png",
+      "sha256": "sha256:b9123831fc1b0d2f6e60ca728e4c0f818f1dc5bc7df19cfe46853f1233414fac"
+    },
+    {
+      "n": 57,
+      "text": "第一列从方块 K 排到黑桃 4，桌面还剩八张暗牌。",
+      "path": "gallery/solitaire-ai/step-057.png",
+      "sha256": "sha256:d25d483d2e4719fd9c69184d7e75dcb753050d0d7555f521dad3b54a25588737"
+    },
+    {
+      "n": 91,
+      "text": "废牌堆最后一张红心 K 移进第二列，刚好能接走第六列的梅花 Q 和方块 J。",
+      "path": "gallery/solitaire-ai/step-091.png",
+      "sha256": "sha256:51f8eff67e0ea147d99f2e7fb54abb7a82832b800c152005cc1b52e7f2caba1c"
+    },
+    {
+      "n": 96,
+      "text": "第六列的五张暗牌全部翻开。四个花色区已经收进 26 张牌。",
+      "path": "gallery/solitaire-ai/step-096.png",
+      "sha256": "sha256:34c0833516143ad00058c8c8fdf4be5351979920a62315c7be1649f8699ddddf"
+    },
+    {
+      "n": 121,
+      "text": "只剩第三列的梅花 K。其余三个花色都已经排到 K。",
+      "path": "gallery/solitaire-ai/step-121.png",
+      "sha256": "sha256:ab959d09b48d443be5b46438521d5f00fbb37b7489dc99c04137258b9711c948"
+    },
+    {
+      "n": 122,
+      "text": "梅花 K 归位，四个花色各 13 张。原版显示获胜，得分 5920。",
+      "path": "gallery/solitaire-ai/step-122.png",
+      "sha256": "sha256:91d91beb6a1cc1a7249b0905cc854fe3b949466eefb7c0e3c020702b6bafa545"
+    }
+  ],
+  "decoded": [
+    {
+      "n": 0,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:b3c613d844f4ddb6a6ed6bebefb116d2752333fc523be39662095bae5555a94e"
+    },
+    {
+      "n": 1,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:04bf0630cbf326cd8459abdd97a97d6e9874e7fecdb460b4f222f6efd17ea4be"
+    },
+    {
+      "n": 2,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:e4991f619a5adba4635c167963d72d8c9860bd9c87380d24678b9d75f9dc4286"
+    },
+    {
+      "n": 40,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:2b9adedba5748449ee6e2959642cda7f5c8448c5fc41970f351c3fdc93fe6561"
+    },
+    {
+      "n": 41,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:20c5c837b42b6737c5e2383f791a5cec78ebe71fa63e8d1722ddcce9b7281a50"
+    },
+    {
+      "n": 42,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:348b124771197ca082aa31ec05355813b3d15c712d90005cfe6323b15288e413"
+    },
+    {
+      "n": 45,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:2ac1e955ec1a167845da17febdf4e48dac90aabf5d2354d6d27c710cde51b140"
+    },
+    {
+      "n": 57,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:499e688024459fd231c808809974e21dbb86a41fd35beb1c7303fc691d1a065b"
+    },
+    {
+      "n": 91,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:abb860509b9ed44245a033b69dd27b9c6d71cd65f6318bfca926431d6f2c94c2"
+    },
+    {
+      "n": 96,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:413d46b2a8d471865e87ab927ad41fc6421871a8264d10b682810542f32165fa"
+    },
+    {
+      "n": 121,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:e5efa8d440a9ad574f803581d65368234788647aa81a428ef9754314b87636ee"
+    },
+    {
+      "n": 122,
+      "width": 1280,
+      "height": 880,
+      "rgb_sha256": "sha256:6f84539151494384706a69e3efe947abdcacf12a25402166f164c26ce659424e"
+    }
+  ],
+  "replay": {
+    "run_file": "submissions/runs/ext_py_knightfall_solitaire_tas_solver_deal_10005.json",
+    "trace": [
+      {
+        "n": 0,
+        "hash": "sha256:425d034f031659b6d8aa0ec97fe3827559bdad125534246353aa052d8ef8ea9f",
+        "score": 0,
+        "moves": 0,
+        "hidden": 21,
+        "piles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 24,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦]",
+          "#[J♣]",
+          "##[5♥]",
+          "###[Q♠]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 1,
+        "hash": "sha256:abda9bc13a9baea1ef5b14adf9b0f6ed4b20dac8afc1fa3c2572746416f3babf",
+        "score": 20,
+        "moves": 1,
+        "hidden": 20,
+        "piles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 24,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "##[A♣]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 2,
+        "hash": "sha256:cf1b49f4e560fa67af3d557c828fd65136f93a703036c91ef2d6329aae705240",
+        "score": 140,
+        "moves": 2,
+        "hidden": 19,
+        "piles": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "stock": 24,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 3,
+        "hash": "sha256:d23498b1df19a39d91e8896ed9fca8d1659b0b093ab92d38f96c5af125356e1b",
+        "score": 140,
+        "moves": 3,
+        "hidden": 19,
+        "piles": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "stock": 21,
+        "waste": 3,
+        "top": "[A♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 4,
+        "hash": "sha256:144ac17f35c3364f577ab7d6e6316e88be925643cb165b3b8bb7caf0df960257",
+        "score": 240,
+        "moves": 4,
+        "hidden": 19,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 21,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 5,
+        "hash": "sha256:65259d2b8cd2312b5c548ef7e7c8812919811532f3e955aad32edba663a7e1c3",
+        "score": 240,
+        "moves": 5,
+        "hidden": 19,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 18,
+        "waste": 5,
+        "top": "[7♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 6,
+        "hash": "sha256:e973507b43d7ca52cb719c05af77c03b3f526a932912499a39fbe5dcc03354d4",
+        "score": 240,
+        "moves": 6,
+        "hidden": 19,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 15,
+        "waste": 8,
+        "top": "[8♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 7,
+        "hash": "sha256:99be14b1873200bf47ae3b801e90826c8d187b6b0459de31bb553ad57a736389",
+        "score": 240,
+        "moves": 7,
+        "hidden": 19,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 11,
+        "top": "[4♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 8,
+        "hash": "sha256:7a493e407b651995f14958f6db0d1a8243c78609ea1071fa2344a3316cb16234",
+        "score": 260,
+        "moves": 8,
+        "hidden": 19,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 10,
+        "top": "[J♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥][4♠]",
+          "#[6♦]",
+          "####[3♥]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 9,
+        "hash": "sha256:e61a8a8020a3965ca75e1e833b8df51950c0e6cd9c2ca7bcee8f05a75b2cbe31",
+        "score": 280,
+        "moves": 9,
+        "hidden": 18,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 10,
+        "top": "[J♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "#[J♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 10,
+        "hash": "sha256:037aaa1d14d17728b4ccd868a1c00c77cc4d26a49270a6035c0e32ffe0e70a94",
+        "score": 300,
+        "moves": 10,
+        "hidden": 17,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 10,
+        "top": "[J♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 11,
+        "hash": "sha256:c1b79973776c4f8b9b9c52a69289ba806865fec7035b00269ef3a715425c0af1",
+        "score": 300,
+        "moves": 11,
+        "hidden": 17,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "waste": 13,
+        "top": "[2♦]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 12,
+        "hash": "sha256:40d3cbd320bd9adb8ebc2dbbaf476a48de554e0d0e91f5cc7131d039ff39517a",
+        "score": 300,
+        "moves": 12,
+        "hidden": 17,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 6,
+        "waste": 16,
+        "top": "[4♦]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 13,
+        "hash": "sha256:45b7a380e2d5dbc3fec2bace5a24367cd266709d430bbff061c2fceee7669fb2",
+        "score": 300,
+        "moves": 13,
+        "hidden": 17,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 3,
+        "waste": 19,
+        "top": "[3♣]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 14,
+        "hash": "sha256:2afc7d56294c9e73bcbc0e3dd0646707549a970c7888176b06b775668a65f3d8",
+        "score": 300,
+        "moves": 14,
+        "hidden": 17,
+        "piles": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "stock": 0,
+        "waste": 22,
+        "top": "[A♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 15,
+        "hash": "sha256:3912541ec4a750a730b19f1b5a1989dbe2c5a9afed63f4a2fad2f3076cd84694",
+        "score": 400,
+        "moves": 15,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 0,
+        "waste": 21,
+        "top": "[10♣]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 16,
+        "hash": "sha256:476ce4596ab582a2dbc34b129fce88bdb6147a6bbef034c083ac97073d2432f6",
+        "score": 380,
+        "moves": 15,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 21,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 17,
+        "hash": "sha256:1bd7fae48424c00387f04abdad858a7be7884ae247e1dccc23d69f49472c95f6",
+        "score": 380,
+        "moves": 16,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 18,
+        "waste": 3,
+        "top": "[7♣]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 18,
+        "hash": "sha256:df050226b08f7fea6ebf4762bb0b3a66cdd804918e6aff8ddc70ea7032b2edb0",
+        "score": 380,
+        "moves": 17,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 15,
+        "waste": 6,
+        "top": "[5♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 19,
+        "hash": "sha256:f538149e2caaf9df81f77361f9dd350c9c5338f03d3af7faf62229f38ef33776",
+        "score": 400,
+        "moves": 18,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 15,
+        "waste": 5,
+        "top": "[7♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 20,
+        "hash": "sha256:a9cfa804ab0bfa0b0863d495ec9aca4b8c5a3cdec65aa1aeb3a34225604037f8",
+        "score": 400,
+        "moves": 19,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 8,
+        "top": "[9♦]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 21,
+        "hash": "sha256:3368e004ec1e4f23a3977ce7813013f448d68f1971dbc9646da8533e8ea0b99f",
+        "score": 400,
+        "moves": 20,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "waste": 11,
+        "top": "[3♦]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 22,
+        "hash": "sha256:cd2ffb0c1a6836a8504f9444147443fff40b556a241b922b727a69d727856ea6",
+        "score": 400,
+        "moves": 21,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 6,
+        "waste": 14,
+        "top": "[10♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 23,
+        "hash": "sha256:3502c33095f54bd20f51be05f3f75333afa3868ebb9c555d847b77d7e72c2511",
+        "score": 400,
+        "moves": 22,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 3,
+        "waste": 17,
+        "top": "[5♣]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥]"
+        ]
+      },
+      {
+        "n": 24,
+        "hash": "sha256:34aecbd8e8c6fad87b0bffd70d16d52b17604fb85ed7de10cbe179179d711641",
+        "score": 420,
+        "moves": 23,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 3,
+        "waste": 16,
+        "top": "[3♠]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 25,
+        "hash": "sha256:66f0eaa28b4e79ea7367a1a1be3f6af38504c987e93e9333f8b5b3f27999c3b5",
+        "score": 420,
+        "moves": 24,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 0,
+        "waste": 19,
+        "top": "[10♣]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 26,
+        "hash": "sha256:e67a5637db66cca46c2c50c29e3ba6e93648fdc68b4254878c3f058565c4a913",
+        "score": 400,
+        "moves": 24,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 19,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 27,
+        "hash": "sha256:0abf6ecb1c07698859f1fa7ddf361ad507fedb5b87e876408f9eb7d777ea68e0",
+        "score": 400,
+        "moves": 25,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 16,
+        "waste": 3,
+        "top": "[7♣]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 28,
+        "hash": "sha256:2b0f62a5518539914640e81242a96fbc27e01c4c5d662e1ed45aa77a7b1ce487",
+        "score": 400,
+        "moves": 26,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 13,
+        "waste": 6,
+        "top": "[7♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 29,
+        "hash": "sha256:9b7abe37b26982b9ec5bf39bd478881c23f8c9f9bc6eccb133bc8d8d1e8c8135",
+        "score": 400,
+        "moves": 27,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 10,
+        "waste": 9,
+        "top": "[J♥]",
+        "columns": [
+          "[K♦][Q♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 30,
+        "hash": "sha256:f76e8068d4022a2890ecfa6bc93fa4be71ba9c72aa0260408064c882ff1267ee",
+        "score": 420,
+        "moves": 28,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 10,
+        "waste": 8,
+        "top": "[9♦]",
+        "columns": [
+          "[K♦][Q♠][J♥]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 31,
+        "hash": "sha256:1f10068234ffcb748b14752895272dae121dacc800f9a60b5c98cbb0f70f0849",
+        "score": 420,
+        "moves": 29,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 7,
+        "waste": 11,
+        "top": "[2♦]",
+        "columns": [
+          "[K♦][Q♠][J♥]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 32,
+        "hash": "sha256:0d33acf68182bbf30938e84e664df6f4a0f92ee3a20d1b4cd2844d199acbc276",
+        "score": 420,
+        "moves": 30,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 4,
+        "waste": 14,
+        "top": "[4♦]",
+        "columns": [
+          "[K♦][Q♠][J♥]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 33,
+        "hash": "sha256:05dfd0d7d49510021c88e38543842bd4121f2ed293835c940d78a06f6d441898",
+        "score": 440,
+        "moves": 31,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 4,
+        "waste": 13,
+        "top": "[10♠]",
+        "columns": [
+          "[K♦][Q♠][J♥]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 34,
+        "hash": "sha256:73897403bbc4535a867e57091ddc80f7089d1e7ef71641e96913cfcdf6464006",
+        "score": 460,
+        "moves": 32,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 4,
+        "waste": 12,
+        "top": "[8♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 35,
+        "hash": "sha256:965a20e69e8dd0f3cf5ac9308686b9db42cf7c27008083630a1bee2290bc4ded",
+        "score": 480,
+        "moves": 33,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 4,
+        "waste": 11,
+        "top": "[2♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 36,
+        "hash": "sha256:d0c70d0ff673c0bef764b34ffc532a12a0dd123b9f67f2e7f7c701d72df76c1e",
+        "score": 480,
+        "moves": 34,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "waste": 14,
+        "top": "[7♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 37,
+        "hash": "sha256:a37a2918654b56f67a5197d4ad02eab94029d123ef886e3a53db8ffe644ad5ef",
+        "score": 480,
+        "moves": 35,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 0,
+        "waste": 15,
+        "top": "[10♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 38,
+        "hash": "sha256:af9819e167ca39d6fc9f11055d866c3ee5aa586ec70548641242d3527e8f7bd3",
+        "score": 460,
+        "moves": 35,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 15,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 39,
+        "hash": "sha256:4541ed6a306f3cd791d88a5032289da8a6c0e8d387a371a05b9f91716352ad03",
+        "score": 460,
+        "moves": 36,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 3,
+        "top": "[7♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 40,
+        "hash": "sha256:ab9648916fe74df6f25b146ca954a7ec88bd95686f8d85ce50057c0aa3ad3c70",
+        "score": 480,
+        "moves": 37,
+        "hidden": 17,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "######[6♥][5♣]"
+        ]
+      },
+      {
+        "n": 41,
+        "hash": "sha256:b7b6f3c3bb01551ad9ccb24aab1715d59460d9710e5160cc55d36ca0a72693cb",
+        "score": 500,
+        "moves": 38,
+        "hidden": 16,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "#####[4♥]"
+        ]
+      },
+      {
+        "n": 42,
+        "hash": "sha256:7f46cc8d9bcf1445e29294aadfdd5e4b3ce2fd58167145b752f0b0afe7afcfde",
+        "score": 520,
+        "moves": 39,
+        "hidden": 15,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣][4♥]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "###[Q♦][J♣]",
+          "#####[Q♣]",
+          "####[K♣]"
+        ]
+      },
+      {
+        "n": 43,
+        "hash": "sha256:9fae5d2855690e4b35fd606f78563425145043a3e9eef555ed2903d64d6e2c6e",
+        "score": 540,
+        "moves": 40,
+        "hidden": 14,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣][4♥]",
+          "##[5♥][4♠][3♥]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 44,
+        "hash": "sha256:501b5f284393a5440c8b2bea5a0eebf56dfc42f44b41acb2653ae0338b1c29a0",
+        "score": 560,
+        "moves": 41,
+        "hidden": 13,
+        "piles": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣][4♥]",
+          "#[2♥]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠][5♥][4♠][3♥]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 45,
+        "hash": "sha256:54b230f10a2b318016a6f60e909f381094149a77f0b782570b89805cd297bccc",
+        "score": 680,
+        "moves": 42,
+        "hidden": 12,
+        "piles": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣][4♥]",
+          "[8♠]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠][5♥][4♠][3♥]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 46,
+        "hash": "sha256:0b89b78a542b55e78db1313e8fa183e43c013e6cce07bad25645edadd895fb08",
+        "score": 780,
+        "moves": 43,
+        "hidden": 12,
+        "piles": [
+          1,
+          3,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣][4♥]",
+          "[8♠]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠][5♥][4♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 47,
+        "hash": "sha256:e04c7b1a622b643ffc0231ecf37c3d13e31183b42f8398dc8556945f8283ac16",
+        "score": 880,
+        "moves": 44,
+        "hidden": 12,
+        "piles": [
+          1,
+          4,
+          1,
+          0
+        ],
+        "stock": 12,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠][5♥][4♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 48,
+        "hash": "sha256:4d41b79fe213c8137c8a3993b18f077d3136672bef943f76e72ad9d819130790",
+        "score": 880,
+        "moves": 45,
+        "hidden": 12,
+        "piles": [
+          1,
+          4,
+          1,
+          0
+        ],
+        "stock": 9,
+        "waste": 5,
+        "top": "[7♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠][5♥][4♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 49,
+        "hash": "sha256:e22313433ccdf4427720e1e9ca878788dc8c1fe5a75b30cd1450b36cfbff3b91",
+        "score": 900,
+        "moves": 46,
+        "hidden": 12,
+        "piles": [
+          1,
+          4,
+          1,
+          0
+        ],
+        "stock": 9,
+        "waste": 4,
+        "top": "[7♠]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠][7♥]",
+          "#[6♦][5♠][4♦]",
+          "##[6♠][5♥][4♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 50,
+        "hash": "sha256:00fc27f365bf2f4bcad435c08c334d1aea07dad7ccfcd40a6c2a7a878e0efbc6",
+        "score": 920,
+        "moves": 47,
+        "hidden": 11,
+        "piles": [
+          1,
+          4,
+          1,
+          0
+        ],
+        "stock": 9,
+        "waste": 4,
+        "top": "[7♠]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠][7♥][6♠][5♥][4♠]",
+          "#[6♦][5♠][4♦]",
+          "#[2♣]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 51,
+        "hash": "sha256:2b89acb7996b79499586354036e8c220434fd55da48b7923bc4d6e3304ab88fd",
+        "score": 1040,
+        "moves": 48,
+        "hidden": 10,
+        "piles": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "stock": 9,
+        "waste": 4,
+        "top": "[7♠]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠][7♥][6♠][5♥][4♠]",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 52,
+        "hash": "sha256:e3031137c89ffdc336f0e8862ff6d08c4d3b49c15eef84d35f4dba6d947a512c",
+        "score": 1040,
+        "moves": 49,
+        "hidden": 10,
+        "piles": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "stock": 6,
+        "waste": 7,
+        "top": "[A♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠][7♥][6♠][5♥][4♠]",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 53,
+        "hash": "sha256:7bb146f2648de4118d9779648fd163476b7dee06acb194dc39cb2687d7b6f03d",
+        "score": 1140,
+        "moves": 50,
+        "hidden": 10,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 6,
+        "top": "[9♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠][7♥][6♠][5♥][4♠]",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 54,
+        "hash": "sha256:f2a645dee61a70199bab204dc7ed40961329b106f7c6bb4c91522b5f960aa459",
+        "score": 1160,
+        "moves": 51,
+        "hidden": 10,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 5,
+        "top": "[8♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[8♠][7♥][6♠][5♥][4♠]",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 55,
+        "hash": "sha256:0e992adc4ddd2922ae580ce578740a5162c7a27b65d49f49db25a11e7a1a4d41",
+        "score": 1160,
+        "moves": 52,
+        "hidden": 10,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 5,
+        "top": "[8♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣]",
+          "####[K♣][Q♦][J♣]"
+        ]
+      },
+      {
+        "n": 56,
+        "hash": "sha256:c93c33fcd830b7f62628fe4533fb9b9e48ef5d9ab513e3e35f88dc4b66524f71",
+        "score": 1180,
+        "moves": 53,
+        "hidden": 9,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 5,
+        "top": "[8♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣]",
+          "###[J♦]"
+        ]
+      },
+      {
+        "n": 57,
+        "hash": "sha256:44f30a0920fa84ebf8fd57f203302b4f509f800f2eb05ced0ed487b0b8731e0f",
+        "score": 1200,
+        "moves": 54,
+        "hidden": 8,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 5,
+        "top": "[8♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "#[6♦][5♠][4♦]",
+          "[9♠]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 58,
+        "hash": "sha256:a6ee55d96c52e5fa1c2c0a129774a8877df37057c5cda36f1244ad127645ee82",
+        "score": 1220,
+        "moves": 55,
+        "hidden": 8,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 4,
+        "top": "[7♠]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "#[6♦][5♠][4♦]",
+          "[9♠][8♥]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 59,
+        "hash": "sha256:b14eeff508a63ab0412d0bc63776cdd4034759702a1c957ab229af9e565e4362",
+        "score": 1240,
+        "moves": 56,
+        "hidden": 8,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 3,
+        "top": "[6♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "#[6♦][5♠][4♦]",
+          "[9♠][8♥][7♠]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 60,
+        "hash": "sha256:011b4febfbec72a50932b74206a6e258c56482b19919b285eacb366f920a621c",
+        "score": 1260,
+        "moves": 57,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 6,
+        "waste": 3,
+        "top": "[6♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 61,
+        "hash": "sha256:cbd76c56ab57678ce469aed0fd3d23f6d1f7a15ab4169df1d49e94b265d7e933",
+        "score": 1260,
+        "moves": 58,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 3,
+        "waste": 6,
+        "top": "[3♠]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 62,
+        "hash": "sha256:e08e60765519637bbd31ea8f0673e53a6798eb14cfb02ce85f9d39b491692355",
+        "score": 1280,
+        "moves": 59,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          1
+        ],
+        "stock": 3,
+        "waste": 5,
+        "top": "[2♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 63,
+        "hash": "sha256:a06f40dbc218ef4b21a1d6863d71ed23a1eb3834cd7c257edc711ae68eed9526",
+        "score": 1380,
+        "moves": 60,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          2
+        ],
+        "stock": 3,
+        "waste": 4,
+        "top": "[3♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 64,
+        "hash": "sha256:6e27d0e8ce8ea249ccced7cd9af4f10eb2c73bc16297fcd944621c9152a18498",
+        "score": 1480,
+        "moves": 61,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "stock": 3,
+        "waste": 3,
+        "top": "[6♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 65,
+        "hash": "sha256:3152b98b9566684373cc294a1ef46b9b534f82fe4efcf26ced38fe1cdd665d54",
+        "score": 1480,
+        "moves": 62,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "stock": 0,
+        "waste": 6,
+        "top": "[10♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 66,
+        "hash": "sha256:27fce7eeb4d02005812caae3f9848be29dd1e5e0c4ee7a52d6b7c7032a567823",
+        "score": 1500,
+        "moves": 63,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "stock": 0,
+        "waste": 5,
+        "top": "[7♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 67,
+        "hash": "sha256:dfdbcf38378428598f53ac23c8563c94f925a5dffbf00e91f46735f32a8f72c3",
+        "score": 1520,
+        "moves": 64,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "stock": 0,
+        "waste": 4,
+        "top": "[3♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 68,
+        "hash": "sha256:bd84eac18f4d320938a6a81401469807dda15a1c6ac3c77b97da000e8f022a51",
+        "score": 1620,
+        "moves": 65,
+        "hidden": 7,
+        "piles": [
+          1,
+          4,
+          3,
+          3
+        ],
+        "stock": 0,
+        "waste": 3,
+        "top": "[6♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "##[4♣]"
+        ]
+      },
+      {
+        "n": 69,
+        "hash": "sha256:e0d652604b3909de82d35dd5fc059d06c7e117c0183ff6b9ca7646efeb64fa6d",
+        "score": 1740,
+        "moves": 66,
+        "hidden": 6,
+        "piles": [
+          1,
+          4,
+          4,
+          3
+        ],
+        "stock": 0,
+        "waste": 3,
+        "top": "[6♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥][5♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 70,
+        "hash": "sha256:4a7b1044053a675b4323ba0a1f709f4d62c0ee3cff00734e5e659d89e5d6617d",
+        "score": 1840,
+        "moves": 67,
+        "hidden": 6,
+        "piles": [
+          1,
+          4,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 3,
+        "top": "[6♣]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 71,
+        "hash": "sha256:c8795850f8a64b5489b3041e41c49b97f0bbcb74972dae9942b9695edf898231",
+        "score": 1860,
+        "moves": 68,
+        "hidden": 6,
+        "piles": [
+          1,
+          4,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 2,
+        "top": "[5♦]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 72,
+        "hash": "sha256:1dbcb25619bf1143b8102484599eb07303aff5c9aeada5156a8bd33bfbceec46",
+        "score": 1880,
+        "moves": 69,
+        "hidden": 6,
+        "piles": [
+          1,
+          4,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥][4♠]",
+          "[9♣][8♦][7♣][6♥]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♣][5♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 73,
+        "hash": "sha256:daf5b7fe44da4c1d527e4a1592995ff274c4e86e1f30856731efee7ffdffc251",
+        "score": 1880,
+        "moves": 70,
+        "hidden": 6,
+        "piles": [
+          1,
+          4,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♥]",
+          "[9♣][8♦][7♣][6♥]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♣][5♦][4♠]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 74,
+        "hash": "sha256:7eb6621ff26be5bf94a3516f1c5a8641c357bd6259e2dec1bed466bde4886976",
+        "score": 1980,
+        "moves": 71,
+        "hidden": 6,
+        "piles": [
+          1,
+          5,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠]",
+          "[9♣][8♦][7♣][6♥]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♣][5♦][4♠]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 75,
+        "hash": "sha256:cf8e03b9977f7f53b49cebff5ba35936bd9f06c5f471e0e0c5445af803660e6c",
+        "score": 2080,
+        "moves": 72,
+        "hidden": 6,
+        "piles": [
+          1,
+          6,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠]",
+          "[9♣][8♦][7♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♣][5♦][4♠]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 76,
+        "hash": "sha256:bf0db5de1245f09cfe79ca92291bb32692cc4a163c06442e25028399464ae908",
+        "score": 2080,
+        "moves": 73,
+        "hidden": 6,
+        "piles": [
+          1,
+          6,
+          5,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♦][4♠]",
+          "[9♣][8♦][7♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 77,
+        "hash": "sha256:47c6ac1ce8143a74e127e63b51945216dbc960b5cbc085d4944f2885ed1aab08",
+        "score": 2180,
+        "moves": 74,
+        "hidden": 6,
+        "piles": [
+          1,
+          6,
+          6,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♦][4♠]",
+          "[9♣][8♦][7♣]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 78,
+        "hash": "sha256:710161ff1876cb2732d332d3ae74facf15d78118fccf29fb33139e9c2a54a43c",
+        "score": 2280,
+        "moves": 75,
+        "hidden": 6,
+        "piles": [
+          1,
+          6,
+          7,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥][6♠][5♦][4♠]",
+          "[9♣][8♦]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 79,
+        "hash": "sha256:afaad6421fd941a3582a7624e7682b2f64c003a60c24157a03a4ab128886197a",
+        "score": 2280,
+        "moves": 76,
+        "hidden": 6,
+        "piles": [
+          1,
+          6,
+          7,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♥]",
+          "[9♣][8♦]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♠][5♦][4♠]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 80,
+        "hash": "sha256:7a3876b233d3e7a1f4c80a6d4b4d80575573aef0e7e1d0c019d30562cff8ca79",
+        "score": 2380,
+        "moves": 77,
+        "hidden": 6,
+        "piles": [
+          1,
+          7,
+          7,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠]",
+          "[9♣][8♦]",
+          "[K♣][Q♦][J♣]",
+          "[8♣][7♦][6♠][5♦][4♠]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 81,
+        "hash": "sha256:e970ba942c6d6baf8c21e928ffd4868e6bc930ab6c632b2b61d03e780226eebc",
+        "score": 2380,
+        "moves": 78,
+        "hidden": 6,
+        "piles": [
+          1,
+          7,
+          7,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[9♣][8♦]",
+          "[K♣][Q♦][J♣]",
+          "[8♣]",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 82,
+        "hash": "sha256:148bcc300f2bc55736b785e184e2ea3fdc33ffea75e3175d21cb105f697f12a5",
+        "score": 2480,
+        "moves": 79,
+        "hidden": 6,
+        "piles": [
+          1,
+          7,
+          8,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[9♣][8♦]",
+          "[K♣][Q♦][J♣]",
+          "",
+          "[9♠][8♥][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 83,
+        "hash": "sha256:446831e6bf891fedcce4d434c3f7359c444d10f0d2d1d8d0e5a5dacc4121776a",
+        "score": 2480,
+        "moves": 80,
+        "hidden": 6,
+        "piles": [
+          1,
+          7,
+          8,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[9♣][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "[K♣][Q♦][J♣]",
+          "",
+          "[9♠][8♥]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 84,
+        "hash": "sha256:9c6f7d8e27b08602a54cfead56e406e09d7191ce7b0a3652d8b3b509805d4f6f",
+        "score": 2580,
+        "moves": 81,
+        "hidden": 6,
+        "piles": [
+          1,
+          8,
+          8,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[9♣][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "[K♣][Q♦][J♣]",
+          "",
+          "[9♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 85,
+        "hash": "sha256:95b649ac5bb8ccf5c82b0aac39e73aa4ff90653c1d19a5646bd40e05bdd82a67",
+        "score": 2580,
+        "moves": 82,
+        "hidden": 6,
+        "piles": [
+          1,
+          8,
+          8,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[9♣]",
+          "[K♣][Q♦][J♣]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 86,
+        "hash": "sha256:2d9823a82eb01790e04ea0db565252f1c58e596934d80b2d7202e3850f741a0e",
+        "score": 2680,
+        "moves": 83,
+        "hidden": 6,
+        "piles": [
+          1,
+          8,
+          9,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "",
+          "[K♣][Q♦][J♣]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦][10♣]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 87,
+        "hash": "sha256:b19b2059c0873c0a7f62d6dd92e995f71477f3e84937e3171f21b21aab92bd6e",
+        "score": 2780,
+        "moves": 84,
+        "hidden": 6,
+        "piles": [
+          1,
+          8,
+          10,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "",
+          "[K♣][Q♦][J♣]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 88,
+        "hash": "sha256:a962b40de1013faf74275264adf29e4490cf37235f55408b0717043251f6e996",
+        "score": 2880,
+        "moves": 85,
+        "hidden": 6,
+        "piles": [
+          1,
+          8,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "",
+          "[K♣][Q♦]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "#[J♠]"
+        ]
+      },
+      {
+        "n": 89,
+        "hash": "sha256:4480e217f5ae93244bd307b8f9ee12034882a0fc7e177e04583b272f8dfe7f43",
+        "score": 2900,
+        "moves": 86,
+        "hidden": 5,
+        "piles": [
+          1,
+          8,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "",
+          "[K♣][Q♦][J♠]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          "[9♥]"
+        ]
+      },
+      {
+        "n": 90,
+        "hash": "sha256:56d26185b74fea5431eb4134cc90b69ebbd89e8bd9f81a4c1dc28b7a3cbf6dca",
+        "score": 3000,
+        "moves": 87,
+        "hidden": 5,
+        "piles": [
+          1,
+          9,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 1,
+        "top": "[K♥]",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "",
+          "[K♣][Q♦][J♠]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          ""
+        ]
+      },
+      {
+        "n": 91,
+        "hash": "sha256:24abbcc7310d5471845217bfed65f0f393add2c0770e9fae57a3c99dd070d007",
+        "score": 3020,
+        "moves": 88,
+        "hidden": 5,
+        "piles": [
+          1,
+          9,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥]",
+          "[K♣][Q♦][J♠]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#####[Q♣][J♦]",
+          ""
+        ]
+      },
+      {
+        "n": 92,
+        "hash": "sha256:bba98b96abe7ae1b4c2cc1cc2ec87d45c4b4444b79f155f997a352c363f497c2",
+        "score": 3040,
+        "moves": 89,
+        "hidden": 4,
+        "piles": [
+          1,
+          9,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠]",
+          "",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "####[K♠]",
+          ""
+        ]
+      },
+      {
+        "n": 93,
+        "hash": "sha256:9a5240cd28a6a9cf135e6c93ac583e55b3b5863606512d5a3025b31b9dfc8c69",
+        "score": 3060,
+        "moves": 90,
+        "hidden": 3,
+        "piles": [
+          1,
+          9,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "###[10♦]",
+          ""
+        ]
+      },
+      {
+        "n": 94,
+        "hash": "sha256:3a9ea59109e7e463bcfbb621318cb0ddfe5727363df3fedf18b9dac9b181e870",
+        "score": 3080,
+        "moves": 91,
+        "hidden": 2,
+        "piles": [
+          1,
+          9,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "##[2♠]",
+          ""
+        ]
+      },
+      {
+        "n": 95,
+        "hash": "sha256:7371cb627a855d081ee87c32b9f09cffd9e7c9ea5175cc7ce4efcea2143b969a",
+        "score": 3200,
+        "moves": 92,
+        "hidden": 1,
+        "piles": [
+          2,
+          9,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "#[10♥]",
+          ""
+        ]
+      },
+      {
+        "n": 96,
+        "hash": "sha256:c61ce8c21882be10a71db85d11d8ce56baae42d38a376116a6348ef777f4b133",
+        "score": 3320,
+        "moves": 93,
+        "hidden": 0,
+        "piles": [
+          2,
+          10,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠][4♦][3♠]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 97,
+        "hash": "sha256:5c653bc04362f5312b444dbe097902c20b068fddb8329bb79f31823df78efb19",
+        "score": 3420,
+        "moves": 94,
+        "hidden": 0,
+        "piles": [
+          3,
+          10,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦][4♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠][4♦]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 98,
+        "hash": "sha256:0ba1654cbfe3931c24b892216ec0f84678855481ee0d85bd5d96f09465dfc998",
+        "score": 3520,
+        "moves": 95,
+        "hidden": 0,
+        "piles": [
+          4,
+          10,
+          11,
+          3
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠][4♦]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 99,
+        "hash": "sha256:389aa92b50dec9f46d2a5de1f4c488276913c73f05b5c63e84340c11bddc2a67",
+        "score": 3620,
+        "moves": 96,
+        "hidden": 0,
+        "piles": [
+          4,
+          10,
+          11,
+          4
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠][5♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 100,
+        "hash": "sha256:9cd9214f2d0c240307cd03e749ef041134187645e7cba9e58e0bf2bee1e3e3f3",
+        "score": 3720,
+        "moves": 97,
+        "hidden": 0,
+        "piles": [
+          4,
+          10,
+          11,
+          5
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦][5♠]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 101,
+        "hash": "sha256:8ee1d8bbb69f6fd885914fb09dcf40f861877a1dae221df70b17088eae71e8c3",
+        "score": 3820,
+        "moves": 98,
+        "hidden": 0,
+        "piles": [
+          5,
+          10,
+          11,
+          5
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦][6♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 102,
+        "hash": "sha256:8befe505f1e155ddc4df1383bf01cf90df93947fba2bbb1f8b0ba71296259f91",
+        "score": 3920,
+        "moves": 99,
+        "hidden": 0,
+        "piles": [
+          6,
+          10,
+          11,
+          5
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠][6♦]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 103,
+        "hash": "sha256:ea0dfd809ca596b951a1d0195dc531c19210ff2d6324f117be6cd00c9ead8134",
+        "score": 4020,
+        "moves": 100,
+        "hidden": 0,
+        "piles": [
+          6,
+          10,
+          11,
+          6
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠][7♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 104,
+        "hash": "sha256:c47b63d8fe0971670c4bff1222072982a04f062ebf50a9d85fe4ccb6f486d809",
+        "score": 4120,
+        "moves": 101,
+        "hidden": 0,
+        "piles": [
+          6,
+          10,
+          11,
+          7
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦][7♠]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 105,
+        "hash": "sha256:6d5525f8ccc14b319485ac6931c330dd459c5295e5269d5283228cb644877868",
+        "score": 4220,
+        "moves": 102,
+        "hidden": 0,
+        "piles": [
+          7,
+          10,
+          11,
+          7
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦][8♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 106,
+        "hash": "sha256:80f7d668582ad5085c07458d2fbd60ce22791c93ff9b08761bbe7b4bd6f288d0",
+        "score": 4320,
+        "moves": 103,
+        "hidden": 0,
+        "piles": [
+          8,
+          10,
+          11,
+          7
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠][8♦]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 107,
+        "hash": "sha256:189654d26a7211a4b553dd7a21c75f6a16656d8bf49b544c9e6c9275e5b6feee",
+        "score": 4420,
+        "moves": 104,
+        "hidden": 0,
+        "piles": [
+          8,
+          10,
+          11,
+          8
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "[9♠]",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 108,
+        "hash": "sha256:956aa530a5044d29a8ae5a35d963d66eb96bc9959086aba075eb349a1ff3a2ba",
+        "score": 4520,
+        "moves": 105,
+        "hidden": 0,
+        "piles": [
+          9,
+          10,
+          11,
+          8
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠][9♦]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 109,
+        "hash": "sha256:2b8e202dbac829d9d2922e1afed6496782d9bc646a595bae670864d3adefda96",
+        "score": 4620,
+        "moves": 106,
+        "hidden": 0,
+        "piles": [
+          9,
+          10,
+          11,
+          9
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥][10♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 110,
+        "hash": "sha256:690298c0fa2586457c6cf271393183d949308492476b7b32c8b06ce6a1a69af2",
+        "score": 4720,
+        "moves": 107,
+        "hidden": 0,
+        "piles": [
+          10,
+          10,
+          11,
+          9
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠][J♥]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 111,
+        "hash": "sha256:26c86ab86af0b43885c39886fc1885bd857932ca1cceb3a3fb7526b3950adaac",
+        "score": 4820,
+        "moves": 108,
+        "hidden": 0,
+        "piles": [
+          10,
+          11,
+          11,
+          9
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "",
+          "[Q♥]",
+          ""
+        ]
+      },
+      {
+        "n": 112,
+        "hash": "sha256:ea74fcb80790bd2db4aa4974b857f70da583d64b93ae73e87fb705b79d901eb9",
+        "score": 4920,
+        "moves": 109,
+        "hidden": 0,
+        "piles": [
+          10,
+          12,
+          11,
+          9
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠][10♦]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 113,
+        "hash": "sha256:f6a40d1dd8337681a8ffe2a976bd973a512a758e7e370cdd5f7cb452921f95cc",
+        "score": 5020,
+        "moves": 110,
+        "hidden": 0,
+        "piles": [
+          10,
+          12,
+          11,
+          10
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[K♥][Q♣][J♦]",
+          "[K♣][Q♦][J♠]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 114,
+        "hash": "sha256:0b608c0926d4ae5a284cb3c87edd63739b353e395245152dc72ad5fee8887f40",
+        "score": 5120,
+        "moves": 111,
+        "hidden": 0,
+        "piles": [
+          10,
+          12,
+          11,
+          11
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[K♥][Q♣]",
+          "[K♣][Q♦][J♠]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 115,
+        "hash": "sha256:d6d8bc4710efd4a8f6018f069d763f0a7e93c158a4480b9fffc5c1602a21d10d",
+        "score": 5220,
+        "moves": 112,
+        "hidden": 0,
+        "piles": [
+          10,
+          12,
+          12,
+          11
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "[K♥]",
+          "[K♣][Q♦][J♠]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 116,
+        "hash": "sha256:b1638dd08cb8af2ab8ee8e6127dd8ed62c0c989976196d1a17cdf396d0154dee",
+        "score": 5320,
+        "moves": 113,
+        "hidden": 0,
+        "piles": [
+          10,
+          13,
+          12,
+          11
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "",
+          "[K♣][Q♦][J♠]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 117,
+        "hash": "sha256:5100686e7991075dcd298febd476b7fda933414ca5c6a18c76b98437295c38ea",
+        "score": 5420,
+        "moves": 114,
+        "hidden": 0,
+        "piles": [
+          11,
+          13,
+          12,
+          11
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦][Q♠]",
+          "",
+          "[K♣][Q♦]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 118,
+        "hash": "sha256:c82b7d412a8dea239b93fa9c6e0be7a55bdd7c93565bcb3f33c05fc79b443728",
+        "score": 5520,
+        "moves": 115,
+        "hidden": 0,
+        "piles": [
+          12,
+          13,
+          12,
+          11
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦]",
+          "",
+          "[K♣][Q♦]",
+          "[K♠]",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 119,
+        "hash": "sha256:69ff26b8225cc59b7ec36c52fa975c7a77433347cbe61ad9c1eaafa15128b8e4",
+        "score": 5620,
+        "moves": 116,
+        "hidden": 0,
+        "piles": [
+          13,
+          13,
+          12,
+          11
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦]",
+          "",
+          "[K♣][Q♦]",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 120,
+        "hash": "sha256:ecd91aa79825e5e618c21d4439f52533766da07b944592c5371c0b6e002b023b",
+        "score": 5720,
+        "moves": 117,
+        "hidden": 0,
+        "piles": [
+          13,
+          13,
+          12,
+          12
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "[K♦]",
+          "",
+          "[K♣]",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 121,
+        "hash": "sha256:e0408cd9039a60090ce51c63229d87845444f25a9a4acafcfc32b929e1365a68",
+        "score": 5820,
+        "moves": 118,
+        "hidden": 0,
+        "piles": [
+          13,
+          13,
+          12,
+          13
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "",
+          "",
+          "[K♣]",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "n": 122,
+        "hash": "sha256:1ba1116e84e1833c48dd13d9374344a27351301b3ffda743473d10fac5831e05",
+        "score": 5920,
+        "moves": 119,
+        "hidden": 0,
+        "piles": [
+          13,
+          13,
+          13,
+          13
+        ],
+        "stock": 0,
+        "waste": 0,
+        "top": "",
+        "columns": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ],
+    "final": {
+      "game_id": "ext_py_knightfall_solitaire",
+      "commit_sha": "2c7784ae00e4",
+      "rng_seed": 10005,
+      "reason": "win",
+      "score": 5920,
+      "move_count": 119,
+      "actions_len": 122,
+      "foundation": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            4
+          ]
+        ]
+      ],
+      "tableau": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "waste": [],
+      "stock": []
+    },
+    "observed_hash": "sha256:1ba1116e84e1833c48dd13d9374344a27351301b3ffda743473d10fac5831e05",
+    "actions_sha256": "sha256:fbbe75943cf6fb530317a7f6e5724fcc7db21cca27fe7c29926f8414e2fcfe6d",
+    "pygame": "2.6.1",
+    "driver": "dummy"
+  }
+}

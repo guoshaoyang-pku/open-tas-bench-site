@@ -1,0 +1,506 @@
+{
+  "game_id": "ext_bsp_roguelike",
+  "run_file": "submissions/runs/ext_bsp_roguelike_scripted_bsp_explorer_seed99.json",
+  "run_sha256": "sha256:5100d9cd055355979a10001136a11a31a8e50e988c81347634db7d11718f63f3",
+  "source": "efdc2aff1faec568ed4d9df57b2507803d839f84",
+  "determinism_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+  "observed_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+  "agent": "scripted_bsp_explorer",
+  "level": "floor5_kills15_lat180",
+  "seed": 99,
+  "actions": 1500,
+  "actions_json_sha256": "sha256:59a5b5b6ae86010194065b3b9d2f26ddb3ffe50f41110da1d658617d48bb75ac",
+  "score": 130,
+  "solved": false,
+  "cache": "/private/tmp/open-tas-ext-batch13/js13kGames-Entry",
+  "commit": "efdc2aff1faec568ed4d9df57b2507803d839f84",
+  "verified_git_blobs": {
+    "index.html": "sha256:da3f24a38e4f8ca542bc68ea353c40c2a0800e4fb78a6444da813cf64457410c",
+    "style.css": "sha256:329920945073df3ab130cd870b5594237611be853a80e9a6fc176726aa5620a2",
+    "util.js": "sha256:2620af569c506e9593266d6fae58863bca5a4c94bc3395d054652dc8d63f7965",
+    "messages.js": "sha256:c27476d701977742c04c47b75a9227f9f35cb73256ea03a29f35e19c1f636da6",
+    "terminal.js": "sha256:d7f45d56b7732d8d3282b473eef5a264bbe90c4be9eb7bd182088b3ce3f6b200",
+    "entities.js": "sha256:6ad798c851ee925d09bf300618f605fdaf69622c011ed9a636b34dac78e45533",
+    "BSP.js": "sha256:4810dc24b8048304c833b2d05b772c017901098914fb451488e782cadb47e442",
+    "items.js": "sha256:a8e5cca0a005f85cf85921b5ffaa322a0c5271be7da2abd1a9c2c6fbe28b9ac9",
+    "dungeon.js": "sha256:ca25c22d8c244cd3f74f2a883b6fa19611f39184e25d18d46545e55226e6ae8a",
+    "scenes.js": "sha256:46a2a8165c9705f5406ccacf12ac6f65177f55d25053e5f587d9cc739987f1b8",
+    "main.js": "sha256:a1f977277aea435aa6d181ef1df3748ea562cf94d7505f2520860bcad1128698"
+  },
+  "offline_page_sha256": "sha256:da3f24a38e4f8ca542bc68ea353c40c2a0800e4fb78a6444da813cf64457410c",
+  "adapter_sha256": "sha256:0c9707c1ae1f2bd9a0f4a802d55f690148db7f42cd239106514c2f9a5f2e2cad",
+  "script_sha256": "sha256:f6ff4b1d774fff2cda0afaf67cd02d0b98a259f6913d04276e87d0ebc2d974b8",
+  "renderer": "Upstream gameLoop() on every action, seeded mulberry32, timers suspended per adapter. Native #screen Canvas PNG.",
+  "verification": "Two separate headless Chromium launches plus two fresh unmodified Node adapter VMs. Every browser sample, including tick zero, compared against its corresponding adapter state before checking the independently computed replay hash, trace hash and native PNG bytes.",
+  "passes": [
+    {
+      "trace": "sha256:fa45312b6e9849e71d96ea11d9cfbdabb9b57dd1f11900161da5b86cc2d8649c",
+      "hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+      "score": 130,
+      "chromium": "161.0.8219.4",
+      "node": "v26.3.0",
+      "adapter_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+      "adapter_trace": "sha256:fa45312b6e9849e71d96ea11d9cfbdabb9b57dd1f11900161da5b86cc2d8649c",
+      "states_checked_including_initial": 1501,
+      "full_states_sha256": "sha256:ea22c7a591e58f1ba2349a79e106e083eda7e47113c8dbf6c3677e82f7c3bc6f",
+      "loaded_files": 11,
+      "offline": true,
+      "errors": [],
+      "frame_sha256": [
+        "sha256:35783c9ffc314ac188fd011db2f4d546b747eaf5a964d58671b7f0f1d401f85c",
+        "sha256:2c81dba11622e2ed49c67a33f8452be5c157ad15d7dcc16eafbff3d302e42c09",
+        "sha256:421c3461e31c29935f933391fd52780a1f2fe8410d054b7c35a30257f64c563f",
+        "sha256:17be6dda7a0ae38b598c54089826d69befbedfb228a1efde5052f6dded74366d",
+        "sha256:fa424fef2b277b56e052bcfd7badb46b6a4f607b4a72b610fb4cf4fe602837c1",
+        "sha256:271bf94b23442a913078e681ce28f76a30fe9230a58159b346de4c19ea9511ec",
+        "sha256:02ee3302e4fc49134bd14791b8892f5c1d88710a79423df31642873f48cfb444",
+        "sha256:a54ab1ea566b05e22486247176cbb018215545ac933a031a58c9f7bdfef14377",
+        "sha256:39986fcdfe14d0e9c8ac604a8efa8e2992493811560fe04a35c01cff48a5735d",
+        "sha256:3039a5a3ccc23131aea78edb15ad13805d9c1286b03da63adca3e3e5630bdcfc",
+        "sha256:c912a9eb97142f8ffb86654b150ee395bf26cba6c3ae6f608ad2231bf6add727"
+      ]
+    },
+    {
+      "trace": "sha256:fa45312b6e9849e71d96ea11d9cfbdabb9b57dd1f11900161da5b86cc2d8649c",
+      "hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+      "score": 130,
+      "chromium": "161.0.8219.4",
+      "node": "v26.3.0",
+      "adapter_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+      "adapter_trace": "sha256:fa45312b6e9849e71d96ea11d9cfbdabb9b57dd1f11900161da5b86cc2d8649c",
+      "states_checked_including_initial": 1501,
+      "full_states_sha256": "sha256:ea22c7a591e58f1ba2349a79e106e083eda7e47113c8dbf6c3677e82f7c3bc6f",
+      "loaded_files": 11,
+      "offline": true,
+      "errors": [],
+      "frame_sha256": [
+        "sha256:35783c9ffc314ac188fd011db2f4d546b747eaf5a964d58671b7f0f1d401f85c",
+        "sha256:2c81dba11622e2ed49c67a33f8452be5c157ad15d7dcc16eafbff3d302e42c09",
+        "sha256:421c3461e31c29935f933391fd52780a1f2fe8410d054b7c35a30257f64c563f",
+        "sha256:17be6dda7a0ae38b598c54089826d69befbedfb228a1efde5052f6dded74366d",
+        "sha256:fa424fef2b277b56e052bcfd7badb46b6a4f607b4a72b610fb4cf4fe602837c1",
+        "sha256:271bf94b23442a913078e681ce28f76a30fe9230a58159b346de4c19ea9511ec",
+        "sha256:02ee3302e4fc49134bd14791b8892f5c1d88710a79423df31642873f48cfb444",
+        "sha256:a54ab1ea566b05e22486247176cbb018215545ac933a031a58c9f7bdfef14377",
+        "sha256:39986fcdfe14d0e9c8ac604a8efa8e2992493811560fe04a35c01cff48a5735d",
+        "sha256:3039a5a3ccc23131aea78edb15ad13805d9c1286b03da63adca3e3e5630bdcfc",
+        "sha256:c912a9eb97142f8ffb86654b150ee395bf26cba6c3ae6f608ad2231bf6add727"
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "tick": 29,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 116,
+      "bits": 1,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread"
+      ],
+      "installed": [
+        "Multithread"
+      ],
+      "scripts": [],
+      "enemiesSlain": 1,
+      "enemiesRemaining": 4,
+      "player": {
+        "x": 20,
+        "y": 16
+      },
+      "dead": false,
+      "progressScore": 10,
+      "terminal_tail": [
+        "<< Enemy tried to cut your connection, but failed!",
+        ">> Missed your attack",
+        "<< Enemy is trying to cut your connection, increased latency by 15ms !",
+        "<< Enemy tried to cut your connection, but failed!"
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:35783c9ffc314ac188fd011db2f4d546b747eaf5a964d58671b7f0f1d401f85c"
+    },
+    {
+      "tick": 166,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 153,
+      "bits": 1,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread"
+      ],
+      "installed": [
+        "Multithread"
+      ],
+      "scripts": [],
+      "enemiesSlain": 1,
+      "enemiesRemaining": 4,
+      "player": {
+        "x": 25,
+        "y": 24
+      },
+      "dead": false,
+      "progressScore": 10,
+      "terminal_tail": [
+        ">> Missed your attack",
+        "<< Enemy is trying to cut your connection, increased latency by 15ms !",
+        "<< Enemy tried to cut your connection, but failed!",
+        "<< Stepped on a worm trap, your connection is slowly degrading."
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:2c81dba11622e2ed49c67a33f8452be5c157ad15d7dcc16eafbff3d302e42c09"
+    },
+    {
+      "tick": 210,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 178,
+      "bits": 1,
+      "memory": 3,
+      "passwords": 1,
+      "programs": [
+        "Multithread"
+      ],
+      "installed": [
+        "Multithread"
+      ],
+      "scripts": [
+        "Ping"
+      ],
+      "enemiesSlain": 1,
+      "enemiesRemaining": 4,
+      "player": {
+        "x": 12,
+        "y": 35
+      },
+      "dead": false,
+      "progressScore": 10,
+      "terminal_tail": [
+        "<< Enemy tried to cut your connection, but failed!",
+        "<< Stepped on a worm trap, your connection is slowly degrading.",
+        "<< Obtained Ping item!",
+        "<< Obtained password item!"
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:421c3461e31c29935f933391fd52780a1f2fe8410d054b7c35a30257f64c563f"
+    },
+    {
+      "tick": 227,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 178,
+      "bits": 1,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping"
+      ],
+      "enemiesSlain": 1,
+      "enemiesRemaining": 4,
+      "player": {
+        "x": 11,
+        "y": 23
+      },
+      "dead": false,
+      "progressScore": 10,
+      "terminal_tail": [
+        "<< Obtained password item!",
+        "<< Obtained Denial_Of_Service item!",
+        ">>> install Denial_Of_Service",
+        "Successfully installed Denial_Of_Service"
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:17be6dda7a0ae38b598c54089826d69befbedfb228a1efde5052f6dded74366d"
+    },
+    {
+      "tick": 296,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 178,
+      "bits": 2,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping"
+      ],
+      "enemiesSlain": 2,
+      "enemiesRemaining": 3,
+      "player": {
+        "x": 35,
+        "y": 23
+      },
+      "dead": false,
+      "progressScore": 20,
+      "terminal_tail": [
+        "<< Obtained Denial_Of_Service item!",
+        ">>> install Denial_Of_Service",
+        "Successfully installed Denial_Of_Service",
+        "<< Enemy tried to cut your connection, but failed!"
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:fa424fef2b277b56e052bcfd7badb46b6a4f607b4a72b610fb4cf4fe602837c1"
+    },
+    {
+      "tick": 335,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 178,
+      "bits": 2,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping",
+        "Scan"
+      ],
+      "enemiesSlain": 2,
+      "enemiesRemaining": 3,
+      "player": {
+        "x": 32,
+        "y": 2
+      },
+      "dead": false,
+      "progressScore": 20,
+      "terminal_tail": [
+        "Successfully installed Denial_Of_Service",
+        "<< Enemy tried to cut your connection, but failed!",
+        "<< Obtained password item!",
+        "<< Obtained Scan item!"
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:271bf94b23442a913078e681ce28f76a30fe9230a58159b346de4c19ea9511ec"
+    },
+    {
+      "tick": 373,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 204,
+      "bits": 3,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping",
+        "Scan"
+      ],
+      "enemiesSlain": 3,
+      "enemiesRemaining": 2,
+      "player": {
+        "x": 35,
+        "y": 14
+      },
+      "dead": false,
+      "progressScore": 30,
+      "terminal_tail": [
+        "<< Enemy tried to cut your connection, but failed!",
+        "<< Obtained password item!",
+        "<< Obtained Scan item!",
+        "<< Enemy is trying to cut your connection, increased latency by 26ms !"
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:02ee3302e4fc49134bd14791b8892f5c1d88710a79423df31642873f48cfb444"
+    },
+    {
+      "tick": 421,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 242,
+      "bits": 3,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping",
+        "Scan"
+      ],
+      "enemiesSlain": 3,
+      "enemiesRemaining": 2,
+      "player": {
+        "x": 33,
+        "y": 22
+      },
+      "dead": false,
+      "progressScore": 30,
+      "terminal_tail": [
+        "<< Obtained password item!",
+        "<< Obtained Scan item!",
+        "<< Enemy is trying to cut your connection, increased latency by 26ms !",
+        "<< Stepped on a worm trap, your connection is slowly degrading."
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:a54ab1ea566b05e22486247176cbb018215545ac933a031a58c9f7bdfef14377"
+    },
+    {
+      "tick": 436,
+      "level": 1,
+      "maxLevel": 1,
+      "version": 1,
+      "latency": 248,
+      "bits": 3,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping",
+        "Scan"
+      ],
+      "enemiesSlain": 3,
+      "enemiesRemaining": 2,
+      "player": {
+        "x": 33,
+        "y": 33
+      },
+      "dead": false,
+      "progressScore": 30,
+      "terminal_tail": [
+        "<< Obtained password item!",
+        "<< Obtained Scan item!",
+        "<< Enemy is trying to cut your connection, increased latency by 26ms !",
+        "<< Stepped on a worm trap, your connection is slowly degrading."
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:39986fcdfe14d0e9c8ac604a8efa8e2992493811560fe04a35c01cff48a5735d"
+    },
+    {
+      "tick": 444,
+      "level": 2,
+      "maxLevel": 2,
+      "version": 1,
+      "latency": 248,
+      "bits": 3,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping"
+      ],
+      "enemiesSlain": 3,
+      "enemiesRemaining": 10,
+      "player": {
+        "x": 20,
+        "y": 11
+      },
+      "dead": false,
+      "progressScore": 130,
+      "terminal_tail": [
+        "<< Stepped on a worm trap, your connection is slowly degrading.",
+        "!! You reached your goal!",
+        ">>> Scan",
+        "Scanning surroundings..."
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:3039a5a3ccc23131aea78edb15ad13805d9c1286b03da63adca3e3e5630bdcfc"
+    },
+    {
+      "tick": 1500,
+      "level": 2,
+      "maxLevel": 2,
+      "version": 1,
+      "latency": 248,
+      "bits": 3,
+      "memory": 3,
+      "passwords": 0,
+      "programs": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "scripts": [
+        "Ping"
+      ],
+      "enemiesSlain": 3,
+      "enemiesRemaining": 10,
+      "player": {
+        "x": 17,
+        "y": 6
+      },
+      "dead": false,
+      "progressScore": 130,
+      "terminal_tail": [
+        "<< Stepped on a worm trap, your connection is slowly degrading.",
+        "!! You reached your goal!",
+        ">>> Scan",
+        "Scanning surroundings..."
+      ],
+      "width": 600,
+      "height": 640,
+      "sha256": "sha256:c912a9eb97142f8ffb86654b150ee395bf26cba6c3ae6f608ad2231bf6add727"
+    }
+  ],
+  "limitations": "种子 99，1,500 步后延迟为 248 毫秒。未达到第 5 层、击败 15 名敌人且延迟不高于 180 毫秒的目标。截图保留原版画布和状态栏，左侧文字终端见证据摘录。"
+}

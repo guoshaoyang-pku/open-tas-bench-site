@@ -1,0 +1,474 @@
+{
+  "run_file": "submissions/runs/ext_js_karakuri_pin_rescue_l5_tas_timing_search.json",
+  "run_sha256": "sha256:8c59789afc23f40351d4ab68936198a83ff5115324de79afeef3751799dcbaff",
+  "game_id": "ext_js_karakuri",
+  "source": "be2671728b",
+  "actions_json_sha256": "sha256:27412f3cc8723d7060e0e572c67c9a76cd4302e75efb25c1245bb7d7b35a0d5f",
+  "adapter_sha256": "sha256:3948286caed8e98eb98f188a6f20517f906b3f63aa81134034db39efb09acda7",
+  "runtime": "v22.24.0 x64",
+  "runs": [
+    {
+      "solved": true,
+      "status": "won",
+      "loss": null,
+      "ticks": 102,
+      "sim_ms": 1700,
+      "actions": [
+        "tick=0 pull pin=1",
+        "tick=0 pull pin=3",
+        "tick=5 pull pin=0"
+      ],
+      "executed": [
+        {
+          "at": 0,
+          "pin": 1
+        },
+        {
+          "at": 0,
+          "pin": 3
+        },
+        {
+          "at": 5,
+          "pin": 0
+        }
+      ],
+      "final_pos": {
+        "x": 273.5092,
+        "y": 397.0285
+      },
+      "gold_pos": null,
+      "actions_sha256": "sha256:27412f3cc8723d7060e0e572c67c9a76cd4302e75efb25c1245bb7d7b35a0d5f",
+      "state_sha256": "sha256:c9d6e92da7ba830272a7770df0e8ee603a4e6650084433a4e5369be8a7da1cdc",
+      "determinism_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2"
+    },
+    {
+      "solved": true,
+      "status": "won",
+      "loss": null,
+      "ticks": 102,
+      "sim_ms": 1700,
+      "actions": [
+        "tick=0 pull pin=1",
+        "tick=0 pull pin=3",
+        "tick=5 pull pin=0"
+      ],
+      "executed": [
+        {
+          "at": 0,
+          "pin": 1
+        },
+        {
+          "at": 0,
+          "pin": 3
+        },
+        {
+          "at": 5,
+          "pin": 0
+        }
+      ],
+      "final_pos": {
+        "x": 273.5092,
+        "y": 397.0285
+      },
+      "gold_pos": null,
+      "actions_sha256": "sha256:27412f3cc8723d7060e0e572c67c9a76cd4302e75efb25c1245bb7d7b35a0d5f",
+      "state_sha256": "sha256:c9d6e92da7ba830272a7770df0e8ee603a4e6650084433a4e5369be8a7da1cdc",
+      "determinism_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2"
+    }
+  ],
+  "upstream": {
+    "upstream": "johnmorrisdotca/karakuri",
+    "commit": "be2671728b5e6df05ecdb7818bbe85dd070dee18",
+    "files": {
+      "LICENSE": "sha256:75bc5ad712430e9b2af9fea9a85b0062598c0be38084c70e3ec0fd641feefc41",
+      "package.json": "sha256:c82a5ea49566f74ef2cec08051628c3bbb0a9cb4a9750a31d710b4dd1bc0f7c4",
+      "src/draw.ts": "sha256:eca1c61c5f405c2c5cc9eebb40ea7c2fa36768134400aa001906ee50ae7c4ab9",
+      "src/physics/bodies.ts": "sha256:98e7ef3ca67d6cc48792cd508a303e3c995ade54d5a5679d14779304be1bb2ad",
+      "src/physics/fluid.ts": "sha256:3e1e028bdbc435a43a6e84a6b07630227ff900726d5b51fbea9f5d222a46d34e",
+      "src/physics/geometry.ts": "sha256:b4e705e164315d0ab32e20c60e368499894ac8d34fc0414c41fb1ad18846f9f9",
+      "src/physics/physics.test.ts": "sha256:c80d3ae7cfdd5bb3fe71bd4cb4439ea2e896d0338ecbb52d1786dbe30d53d636",
+      "src/physics/rope.ts": "sha256:b2184543b33811b6fae1c2a897a58404199ead27427c0353944d5cd628947f2c",
+      "src/pin-rescue-view.ts": "sha256:81e8da77869edd7fdadcf375da1eac83959b3eb242c3d2c3b6fe83ae7a8333e2",
+      "src/pin-rescue.levels.ts": "sha256:e09b73874ab0c9ffa92022561250355974a0f21af67ecc6b65d28e054d2295ef",
+      "src/pin-rescue.test.ts": "sha256:865084fe4fb083ae6162f60eaefe9396bb436dda48863a4ae7a98829704d65a1",
+      "src/pin-rescue.ts": "sha256:69775e98cc23f4061bbec4de3a80174e4c4d8fbc1fdbfea00f922f06461f7645",
+      "src/strings-fr.data.ts": "sha256:6534ee29b496f4877081faa12f139f183740ddb4c2bebb3f893c63930aa8d128",
+      "src/strings.ts": "sha256:73ddb69fab15a525fca3173755ea3955538cbd76924531737a6681e3508c17e5",
+      "src/theme.ts": "sha256:a7d9d406783bd0fb810c59278a479148fe83f99123f31949175bb9f520d70fd5"
+    }
+  },
+  "renderer": "src/pin-rescue-view.ts · pinRescueController, original pointer handlers, tick, draw and light theme",
+  "tick_rate_hz": 60,
+  "rng_seed": 0,
+  "agent_id": "tas_timing_search",
+  "level_id": "pin_rescue_l5",
+  "steps": 102,
+  "score": 102,
+  "trace": {
+    "count": 102,
+    "trace_sha256": "sha256:5b789f62979a62176cec035b7caa70d4bf6630ea77fa9f1bfe29c0c2543bc1fa",
+    "samples": [
+      [
+        6,
+        "playing",
+        125,
+        232.625,
+        0,
+        [
+          0.08333333333333333,
+          0.49999999999999994,
+          0,
+          0.49999999999999994
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ],
+      [
+        19,
+        "playing",
+        125,
+        241.125,
+        0,
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ],
+      [
+        36,
+        "playing",
+        125,
+        312.3125,
+        0,
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ],
+      [
+        50,
+        "playing",
+        146.71640915213996,
+        353.0372350672339,
+        0,
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ],
+      [
+        64,
+        "playing",
+        188.77696260836652,
+        373.7049208172761,
+        0,
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ],
+      [
+        78,
+        "playing",
+        236.04047871543594,
+        394.8628173275935,
+        6,
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ],
+      [
+        102,
+        "won",
+        273.50920850532646,
+        397.0284858800509,
+        20,
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        {
+          "node_vector_stored_in_trace": true,
+          "length": 582
+        }
+      ]
+    ],
+    "observed_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2",
+    "columns": "step status heroX heroY stones pinPulls pinNumbersRounded6",
+    "format": "SHA256 over JSON.stringify(row) + LF, one per completed physics step. Separate from the ranked digest.",
+    "repeat_sha256": "sha256:5b789f62979a62176cec035b7caa70d4bf6630ea77fa9f1bfe29c0c2543bc1fa"
+  },
+  "selected_frames": {
+    "browser": "161.0.8219.4",
+    "resources": [
+      "work/karakuri/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "size": [
+      720,
+      960
+    ],
+    "view_data_sha256": null,
+    "client_trace_sha256": "sha256:5b789f62979a62176cec035b7caa70d4bf6630ea77fa9f1bfe29c0c2543bc1fa",
+    "frames": [
+      {
+        "n": 0,
+        "sha256": "sha256:4ae3bed49195aa70a06fcb9f932624b19c29b0d66964ac9261bf30a27c11831c",
+        "state": {
+          "step": 0,
+          "status": "playing",
+          "tick": 0,
+          "hero": {
+            "x": 125,
+            "y": 232.625
+          },
+          "stones": 0,
+          "pulled": []
+        }
+      },
+      {
+        "n": 6,
+        "sha256": "sha256:308911a6a131870e6e028fba8048ae195b03da19239713b4db05dc6f7ab7daa1",
+        "state": {
+          "step": 6,
+          "status": "playing",
+          "tick": 6,
+          "hero": {
+            "x": 125,
+            "y": 232.625
+          },
+          "stones": 0,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      },
+      {
+        "n": 19,
+        "sha256": "sha256:52aff1a76b9b23b74fbff34d32b1d7742e3c8e28c1f539769111bb03c680c337",
+        "state": {
+          "step": 19,
+          "status": "playing",
+          "tick": 19,
+          "hero": {
+            "x": 125,
+            "y": 241.125
+          },
+          "stones": 0,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      },
+      {
+        "n": 36,
+        "sha256": "sha256:49b1f3d3115d898621e34b61797c44662a7ae6abbb7cbbb60dcfd0596514b792",
+        "state": {
+          "step": 36,
+          "status": "playing",
+          "tick": 36,
+          "hero": {
+            "x": 125,
+            "y": 312.3125
+          },
+          "stones": 0,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      },
+      {
+        "n": 50,
+        "sha256": "sha256:e52b78404e4b6bfdf2eaa9672c6f77fdedec0ee50a80081980ce1ca0101bbf07",
+        "state": {
+          "step": 50,
+          "status": "playing",
+          "tick": 50,
+          "hero": {
+            "x": 146.71640915213996,
+            "y": 353.0372350672339
+          },
+          "stones": 0,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      },
+      {
+        "n": 64,
+        "sha256": "sha256:fa2c69619f29b2cc031a6366f9f81501e139cbf1cc3c05a6c562fad55ba95728",
+        "state": {
+          "step": 64,
+          "status": "playing",
+          "tick": 64,
+          "hero": {
+            "x": 188.77696260836652,
+            "y": 373.7049208172761
+          },
+          "stones": 0,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      },
+      {
+        "n": 78,
+        "sha256": "sha256:74845b91f2637c0e987b522a917c858e948c49e999092e850fdca74b02d9f50e",
+        "state": {
+          "step": 78,
+          "status": "playing",
+          "tick": 78,
+          "hero": {
+            "x": 236.04047871543594,
+            "y": 394.8628173275935
+          },
+          "stones": 6,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      },
+      {
+        "n": 102,
+        "sha256": "sha256:45123012c05078e68e650ed22d878f85869f510fe96ceca178f927703a69b7ad",
+        "state": {
+          "step": 102,
+          "status": "won",
+          "tick": 102,
+          "hero": {
+            "x": 273.50920850532646,
+            "y": 397.0284858800509
+          },
+          "stones": 20,
+          "pulled": [
+            {
+              "pin": 1,
+              "at": 0
+            },
+            {
+              "pin": 3,
+              "at": 0
+            },
+            {
+              "pin": 0,
+              "at": 5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "second_capture_sha256": "sha256:c9cab7d0f55a5b9ba981936a529f3b671cd4870de36e340316c4879d726e9ad7",
+  "first_capture_sha256": "sha256:c9cab7d0f55a5b9ba981936a529f3b671cd4870de36e340316c4879d726e9ad7",
+  "capture_detail": "Browser replay independently checked against the Node x64 trace at every step. Native visual modules only. No sound.",
+  "event_counts": {},
+  "frames_manifest_sha256": "sha256:5229f5021f9c51159e96baa9440047bab3760b032fa48d2cd8f656ca88a8fafe",
+  "capture_inputs": {
+    "bundle.js": "sha256:926181fca4f957fe6ec1c8bb0daec94371bfac6a596f041cb5e01cfd9a4a71d9",
+    "inputs.json": "sha256:71e76c32912dbc5518e897ca5dbb0a3fc5cef203a003c0e92965b63e81c3a783",
+    "game.html": "sha256:f4b6a0da2314cf2ab7a7dec51a033578fb8f4e2730ca1d19a14beb5cdf8a1639",
+    "entry.ts": "sha256:aa83c0d56132b71345acb28b8b985cd4e2747c5334c446b6041d108cb5611b40"
+  }
+}

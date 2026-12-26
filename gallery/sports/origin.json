@@ -1,0 +1,319 @@
+{
+  "game_id": "ext_js_footballsim",
+  "run_file": "submissions/runs/ext_js_footballsim_tas_v2_seed42.json",
+  "run_sha256": "sha256:21f1e94125f55907abf2027b466471e6645944539b5e3bf352a5904fa8b7e457",
+  "repo_head": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "harness_sha256": "sha256:ceb0511bc4ee5a1c250097626c8ee56ade9a1f6a51934196fb288e5931c6eee8",
+  "seed": 42,
+  "level_id": "full_match_20k_this_vs_that",
+  "final_score": 2,
+  "metric_label": "goal_diff",
+  "determinism_hash": "sha256:8b96517cf8ea62090e5e72fb96d082cb280d73ae256fb00b6ec0ba2ca7134aab",
+  "actions_sha256": "sha256:66e0e8af1133b5f1e82c08e7b0c526c04ba0ccb2e3861e387d2d10edadfa0ccf",
+  "matched": true,
+  "leaderboard_verified": true,
+  "original": {
+    "seed": 42,
+    "total_ticks": 20000,
+    "ko_team": "ThisTeam",
+    "ht_score": [
+      1,
+      0
+    ],
+    "goals_for": 2,
+    "goals_against": 0,
+    "goal_diff": 2,
+    "result": "win",
+    "our_shots": {
+      "total": 22,
+      "on": 2,
+      "off": 20
+    },
+    "opp_shots": {
+      "total": 11,
+      "on": 2,
+      "off": 9
+    },
+    "our_corners": 0,
+    "opp_corners": 0,
+    "our_freekicks": 0,
+    "opp_freekicks": 0,
+    "our_penalties": 0,
+    "opp_penalties": 0,
+    "our_fouls": 0,
+    "opp_fouls": 0,
+    "subs_used": 0,
+    "applied_subs": [],
+    "avg_fitness_end": 28.35,
+    "actions_sha256": "sha256:66e0e8af1133b5f1e82c08e7b0c526c04ba0ccb2e3861e387d2d10edadfa0ccf",
+    "determinism_hash": "sha256:8b96517cf8ea62090e5e72fb96d082cb280d73ae256fb00b6ec0ba2ca7134aab"
+  },
+  "captured": {
+    "seed": 42,
+    "total_ticks": 20000,
+    "ko_team": "ThisTeam",
+    "ht_score": [
+      1,
+      0
+    ],
+    "goals_for": 2,
+    "goals_against": 0,
+    "goal_diff": 2,
+    "result": "win",
+    "our_shots": {
+      "total": 22,
+      "on": 2,
+      "off": 20
+    },
+    "opp_shots": {
+      "total": 11,
+      "on": 2,
+      "off": 9
+    },
+    "our_corners": 0,
+    "opp_corners": 0,
+    "our_freekicks": 0,
+    "opp_freekicks": 0,
+    "our_penalties": 0,
+    "opp_penalties": 0,
+    "our_fouls": 0,
+    "opp_fouls": 0,
+    "subs_used": 0,
+    "applied_subs": [],
+    "avg_fitness_end": 28.35,
+    "actions_sha256": "sha256:66e0e8af1133b5f1e82c08e7b0c526c04ba0ccb2e3861e387d2d10edadfa0ccf",
+    "determinism_hash": "sha256:8b96517cf8ea62090e5e72fb96d082cb280d73ae256fb00b6ec0ba2ca7134aab"
+  },
+  "goal_ticks": [
+    7691,
+    17901
+  ],
+  "frame_ticks": [
+    1388,
+    4208,
+    8103,
+    10327,
+    19968
+  ],
+  "frames_or_moves": 20000,
+  "commit_sha": "ea35bbd3245af9c822f7db5cb359b119fb60ab33",
+  "score": [
+    2,
+    0
+  ],
+  "reproduce": "./reproduce.sh /path/to/open-tas-bench",
+  "renderer_files_sha256": {
+    "src/game/scenes/MatchScene.ts": "sha256:eacbfdf343f67877ea28a5ea1f9e0b1c675522dd124a50d15cfd7d108b07463a",
+    "src/game/services/FieldEntityManager.ts": "sha256:3538a93615688b02f7d1a7cf2ca1428d0ece545ef6df12754df659dc8e3b39ad",
+    "src/game/entities/Ball.ts": "sha256:8281eb9c406d62d90ba105bb6060c9e062db85aaa2145f9e93c6a8d59dcb4e26",
+    "src/game/entities/Player.ts": "sha256:9c6d6a377802d1fe3bc413f187c63a15d9501ad693ec1a1bb6467783b09e905f",
+    "public/assets/pitch/default.webp": "sha256:235d02ba824de71f1aae4bad1903eea39f1770aaf2498baba74d31bb1c3dc5c8"
+  },
+  "png_repeat_verified": true,
+  "source": {
+    "upstream": "https://github.com/eozgit/footballsim/tree/ea35bbd3245af9c822f7db5cb359b119fb60ab33",
+    "published_engine": "footballsim@5.0.5",
+    "npm_gitHead": "ea35bbd3245af9c822f7db5cb359b119fb60ab33",
+    "renderer": "https://github.com/eozgit/footballsim-demo/tree/ec5490d5d1268f4ed48ad324f57afafe28bf949f",
+    "lock": {
+      "footballsim": "5.0.5",
+      "phaser": "3.90.0",
+      "react": "19.1.0",
+      "zustand": "5.0.9"
+    },
+    "browser": "161.0.8219.4",
+    "capture": "Original Phaser MatchScene / FieldEntityManager. Local file, disabled WebGL, muted, canvas.toDataURL(image/png), no overlays, scaling or edits. Post-tick snapshots (1-based) forwarded to MatchManager as STATE_UPDATED and checked after tweens settle."
+  },
+  "frames": [
+    {
+      "frame": 1388,
+      "file": "footballsim_01388.png",
+      "width": 1050,
+      "height": 680,
+      "sha256": "sha256:870cf392a097274bdd23455e5662f6b675744cfda93b7a6fca31d6a12361c9a7",
+      "bytes": 1560064,
+      "ball": [
+        502,
+        120
+      ],
+      "last_touch": "Aiden Smith",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "kitPair": {
+        "home": {
+          "body": 16711680,
+          "detail": 16777215,
+          "gk": 16776960
+        },
+        "away": {
+          "body": 16777215,
+          "detail": 8900331,
+          "gk": 16753920
+        }
+      },
+      "players_verified": 22,
+      "ball_canvas": [
+        120,
+        502,
+        1
+      ],
+      "pitch": "pitch-default",
+      "phaser": "3.90.0"
+    },
+    {
+      "frame": 4208,
+      "file": "footballsim_04208.png",
+      "width": 1050,
+      "height": 680,
+      "sha256": "sha256:b4f44e892110ae991028342e9529e154a7c049af58afb53e2b151631bc26709b",
+      "bytes": 1558576,
+      "ball": [
+        252,
+        446
+      ],
+      "last_touch": "Bill Johnson",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "kitPair": {
+        "home": {
+          "body": 16711680,
+          "detail": 16777215,
+          "gk": 16776960
+        },
+        "away": {
+          "body": 16777215,
+          "detail": 8900331,
+          "gk": 16753920
+        }
+      },
+      "players_verified": 22,
+      "ball_canvas": [
+        446,
+        252,
+        1
+      ],
+      "pitch": "pitch-default",
+      "phaser": "3.90.0"
+    },
+    {
+      "frame": 8103,
+      "file": "footballsim_08103.png",
+      "width": 1050,
+      "height": 680,
+      "sha256": "sha256:c7a0eee5381d057762dd89ab8a7160c9ad488f36dea5cfcc92fe5bac8d82807b",
+      "bytes": 1560919,
+      "ball": [
+        540,
+        850
+      ],
+      "last_touch": "Wayne Smith",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "kitPair": {
+        "home": {
+          "body": 16711680,
+          "detail": 16777215,
+          "gk": 16776960
+        },
+        "away": {
+          "body": 16777215,
+          "detail": 8900331,
+          "gk": 16753920
+        }
+      },
+      "players_verified": 22,
+      "ball_canvas": [
+        850,
+        540,
+        1
+      ],
+      "pitch": "pitch-default",
+      "phaser": "3.90.0"
+    },
+    {
+      "frame": 10327,
+      "file": "footballsim_10327.png",
+      "width": 1050,
+      "height": 680,
+      "sha256": "sha256:22d60470a0affc9ba7ab0177e99f865f2c5a8a3b5c0ca46f63c9c2a1d58fef97",
+      "bytes": 1560824,
+      "ball": [
+        247,
+        200
+      ],
+      "last_touch": "Emma Smith",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "kitPair": {
+        "home": {
+          "body": 16711680,
+          "detail": 16777215,
+          "gk": 16776960
+        },
+        "away": {
+          "body": 16777215,
+          "detail": 8900331,
+          "gk": 16753920
+        }
+      },
+      "players_verified": 22,
+      "ball_canvas": [
+        200,
+        247,
+        1
+      ],
+      "pitch": "pitch-default",
+      "phaser": "3.90.0"
+    },
+    {
+      "frame": 19968,
+      "file": "footballsim_19968.png",
+      "width": 1050,
+      "height": 680,
+      "sha256": "sha256:58b2dcabfa5bbc120536da8f29ffc944ebf41550e3625482866e77029b88501b",
+      "bytes": 1559281,
+      "ball": [
+        320,
+        1002
+      ],
+      "last_touch": "Aiden Smith",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "kitPair": {
+        "home": {
+          "body": 16711680,
+          "detail": 16777215,
+          "gk": 16776960
+        },
+        "away": {
+          "body": 16777215,
+          "detail": 8900331,
+          "gk": 16753920
+        }
+      },
+      "players_verified": 22,
+      "ball_canvas": [
+        1002,
+        320,
+        1
+      ],
+      "pitch": "pitch-default",
+      "phaser": "3.90.0"
+    }
+  ],
+  "limitations": [
+    "The benchmark supplies no shirt numbers or kit colors. Only the display copies use the official demo default teams’ shirt numbers and color fields by slot. A repeatable valid kit pair is selected through TeamProvider. No visual metadata enters the engine.",
+    "The demo worker is replaced by a local replay port. These are sampled match states, not continuous video. The source game canvas omits the separate React dashboard. Scores are checked in the official simulation store and recorded per frame.",
+    "The demo Boot scene refers to a missing preloader-only default.png. The live MatchScene uses the provided pitch-default (default.webp), checked on every capture."
+  ]
+}

@@ -1,0 +1,819 @@
+{
+  "run_file": "submissions/runs/ext_js_learning_checkers_opening_br_01_tas_solver.json",
+  "run_sha256": "sha256:2eacaa89b0f511c9cdd8d7cc96ba09bd66e7009baa7ec7e7acd147d29d20e319",
+  "game_id": "ext_js_learning_checkers",
+  "source": "742596ac54bbc8ea670f2726fe1b4413a4f86079",
+  "determinism_hash": "sha256:69754e1a301d468f65323a85d3b8d257146a4abfd221ea9b05a967c1ca20e0be",
+  "observed_hash": "sha256:69754e1a301d468f65323a85d3b8d257146a4abfd221ea9b05a967c1ca20e0be",
+  "ranked_units": 45,
+  "agent_id": "tas_solver",
+  "level_id": "opening_br_01",
+  "rng_seed": 42,
+  "score": 155,
+  "inputs": [
+    "4,5->5,4",
+    "3,2->4,3",
+    "5,4->3,2x1",
+    "2,1->4,3x1",
+    "6,5->5,4",
+    "4,3->6,5x1",
+    "5,6->7,4x1",
+    "1,0->2,1",
+    "3,6->4,5",
+    "2,1->3,2",
+    "0,5->1,4",
+    "3,0->2,1",
+    "1,4->0,3",
+    "1,2->2,3",
+    "2,5->3,4",
+    "0,1->1,2",
+    "2,7->3,6",
+    "3,2->4,3",
+    "6,7->5,6",
+    "4,3->2,5x1",
+    "3,6->1,0x3",
+    "1,2->2,3",
+    "1,6->0,5",
+    "7,2->6,3",
+    "1,0->5,4",
+    "6,1->7,2",
+    "5,4->4,3",
+    "5,2->3,4x1",
+    "7,4->3,0x2",
+    "5,0->6,1",
+    "3,0->4,1",
+    "6,1->5,2",
+    "4,1->1,4x1",
+    "7,0->6,1",
+    "4,5->2,3x1",
+    "5,2->4,3",
+    "2,3->1,2",
+    "6,1->5,2",
+    "1,2->2,1",
+    "5,2->6,3",
+    "1,4->2,5",
+    "6,3->5,4",
+    "2,5->5,2x1",
+    "7,2->6,3",
+    "5,2->7,4x1",
+    "5,4->4,5",
+    "5,6->3,4x1"
+  ],
+  "upstream": {
+    "repo": "felipersteles/learning-checkers",
+    "commit": "742596ac54bbc8ea670f2726fe1b4413a4f86079",
+    "files": {
+      "LICENSE": "sha256:fe27fd8a76fc6a0acbe37174e38596e02d564ddd1ff07e25cc293c976fda5723",
+      "README.md": "sha256:ea5440a12b84c1fc771234359ec7c4001910cfac98340bfb0e143ffa41fcfc22",
+      "apple-touch-icon.png": "sha256:4ab5c683951e49c45cd85bcae31fc4463f0a85b0f19c2421f13d1849d0ac1d0f",
+      "favicon-96.png": "sha256:c02b8fa52cb0ef1a6f34624cfeb578d18361c31345964c9df4743f816ce5962c",
+      "favicon.ico": "sha256:91d1bf5510191c615e101c5e7461a373b6fe7ec0d0dd729a2b16ab00eb707aa7",
+      "game.js": "sha256:acd2cd60973f75e63eee4bdba270ed0e6057573bc9ba4cf6a5c44939368cd2be",
+      "i18n.js": "sha256:37f3ece406bffeb3004ebef42f4b8d16837dde94d62005d2e74a14d7c473c0ed",
+      "index.html": "sha256:b8eb54aad7c175fcc3d38338dc414fac0e41159e3bf5c1cb846fd4776b8d428e",
+      "machine.js": "sha256:a887ba765743f1fdb01352074c30c5f50e6ca7db297ee24747238e1b1f5dde72",
+      "menu.js": "sha256:090bc91551281fa7d4815c555eaa523c908bef8ff698b526f25cf6762ec5bd27",
+      "script.js": "sha256:1bda483c33e06fabf3834e8a14886d6686064210aca7af470b8564e232442245",
+      "style.css": "sha256:ece43b4e22372e9442970d657e74c4a8fe47bb14550322798be83cd2c6b1e70c"
+    },
+    "adapter": {
+      "UPSTREAM.md": "sha256:e253bfe569dfe91307d374062034f19e7c4b4cf95ce409fa545748ed0e6b1b90",
+      "engine.mjs": "sha256:0a0e71f3fc2b56a6ae2d6bd9f14ed7b2deb88e331908129938017655fca1bd6c",
+      "run_and_verify.mjs": "sha256:feee5f913b3b75fa2b6113dd37d6c886d834207d10fc63b655fff20eb3bd0463",
+      "scenarios.mjs": "sha256:7dd321b2b17d76b352246a3e0c3908727a87870b0632671de0f7bbf0a478d584",
+      "solver.mjs": "sha256:f382a0b06ac112dfd743d1878a5126113316bc69e20347d7ef1581484f49ddcd"
+    }
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2026 Felipe Teles\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "method": "Original index.html and GameController in local two-player mode, Brazilian rules. Click the source piece and highlighted landing square. Fixed crop including player panels and native win banner.",
+  "scripts": {
+    "agents.mjs": "sha256:0200563844183b42ae0fe9e3d15ef2241277d57d598958134850dd97d4d2eff9",
+    "replay.py": "sha256:f5dd8a1d6dc2abc1e0c49dfa82b75697edc8005440701ee15e86be379364ab2a",
+    "build.sh": "sha256:7033735b39335d6ffba7318d54e6f1e7b35bdcafb9e0c8f501050b9da370608d",
+    "package.py": "sha256:d0eb65f6806efc8941e9b7b3e6a3a68d2f6001615b65bec0fca119ff0be4b0e3",
+    "captions.py": "sha256:1831c9f87cc9b9f2a6220da9af26a6fedf0e358efe4f1ea88a51034fcc34cabe"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "actions_sha256": "sha256:727996587abd1122f8253458d1709ce27ffe7e10eeb42c67f8d2ec87afdb1ad7",
+    "state_sha256": "sha256:451848efcdd424669dc30799e221f47cb96d8822755e344481e6e31e5308de4f",
+    "observed_hash": "sha256:69754e1a301d468f65323a85d3b8d257146a4abfd221ea9b05a967c1ca20e0be",
+    "payload": {
+      "game_id": "ext_js_learning_checkers",
+      "commit_sha": "742596ac54bbc8ea670f2726fe1b4413a4f86079",
+      "level_id": "opening_br_01",
+      "version": "brazilian",
+      "agent_id": "tas_solver",
+      "opponent": "upstream_machine_medium_d3",
+      "rng_seed": 42,
+      "actions_sha256": "sha256:727996587abd1122f8253458d1709ce27ffe7e10eeb42c67f8d2ec87afdb1ad7",
+      "state_sha256": "sha256:451848efcdd424669dc30799e221f47cb96d8822755e344481e6e31e5308de4f"
+    },
+    "state": {
+      "level_id": "opening_br_01",
+      "version": "brazilian",
+      "outcome": "win",
+      "endReason": "all_captured",
+      "plies": 45,
+      "finalBoard": "......../..w...../......../w......./...w...W/w......./.......w/w...w...",
+      "finalMaterialDiff": 10
+    },
+    "nodes": 38775
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "board": ".b.b.b.b/b.b.b.b./.b.b.b.b/......../......../w.w.w.w./.w.w.w.w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 1,
+        "move": "4,5->5,4",
+        "board": ".b.b.b.b/b.b.b.b./.b.b.b.b/......../.....w../w.w...w./.w.w.w.w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 2,
+        "move": "3,2->4,3",
+        "board": ".b.b.b.b/b.b.b.b./.b...b.b/....b.../.....w../w.w...w./.w.w.w.w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 3,
+        "move": "5,4->3,2x1",
+        "board": ".b.b.b.b/b.b.b.b./.b.w.b.b/......../......../w.w...w./.w.w.w.w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 4,
+        "move": "2,1->4,3x1",
+        "board": ".b.b.b.b/b...b.b./.b...b.b/....b.../......../w.w...w./.w.w.w.w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 5,
+        "move": "6,5->5,4",
+        "board": ".b.b.b.b/b...b.b./.b...b.b/....b.../.....w../w.w...../.w.w.w.w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 6,
+        "move": "4,3->6,5x1",
+        "board": ".b.b.b.b/b...b.b./.b...b.b/......../......../w.w...b./.w.w.w.w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 7,
+        "move": "5,6->7,4x1",
+        "board": ".b.b.b.b/b...b.b./.b...b.b/......../.......w/w.w...../.w.w...w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 8,
+        "move": "1,0->2,1",
+        "board": "...b.b.b/b.b.b.b./.b...b.b/......../.......w/w.w...../.w.w...w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 9,
+        "move": "3,6->4,5",
+        "board": "...b.b.b/b.b.b.b./.b...b.b/......../.......w/w.w.w.../.w.....w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 10,
+        "move": "2,1->3,2",
+        "board": "...b.b.b/b...b.b./.b.b.b.b/......../.......w/w.w.w.../.w.....w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 11,
+        "move": "0,5->1,4",
+        "board": "...b.b.b/b...b.b./.b.b.b.b/......../.w.....w/..w.w.../.w.....w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 12,
+        "move": "3,0->2,1",
+        "board": ".....b.b/b.b.b.b./.b.b.b.b/......../.w.....w/..w.w.../.w.....w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 13,
+        "move": "1,4->0,3",
+        "board": ".....b.b/b.b.b.b./.b.b.b.b/w......./.......w/..w.w.../.w.....w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 14,
+        "move": "1,2->2,3",
+        "board": ".....b.b/b.b.b.b./...b.b.b/w.b...../.......w/..w.w.../.w.....w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 15,
+        "move": "2,5->3,4",
+        "board": ".....b.b/b.b.b.b./...b.b.b/w.b...../...w...w/....w.../.w.....w/w.w.w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 16,
+        "move": "0,1->1,2",
+        "board": ".....b.b/..b.b.b./.b.b.b.b/w.b...../...w...w/....w.../.w.....w/w.w.w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 17,
+        "move": "2,7->3,6",
+        "board": ".....b.b/..b.b.b./.b.b.b.b/w.b...../...w...w/....w.../.w.w...w/w...w.w.",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 18,
+        "move": "3,2->4,3",
+        "board": ".....b.b/..b.b.b./.b...b.b/w.b.b.../...w...w/....w.../.w.w...w/w...w.w.",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 19,
+        "move": "6,7->5,6",
+        "board": ".....b.b/..b.b.b./.b...b.b/w.b.b.../...w...w/....w.../.w.w.w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 20,
+        "move": "4,3->2,5x1",
+        "board": ".....b.b/..b.b.b./.b...b.b/w.b...../.......w/..b.w.../.w.w.w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 21,
+        "move": "3,6->1,0x3",
+        "board": ".W...b.b/....b.b./.b...b.b/w......./.......w/....w.../.w...w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 22,
+        "move": "1,2->2,3",
+        "board": ".W...b.b/....b.b./.....b.b/w.b...../.......w/....w.../.w...w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 23,
+        "move": "1,6->0,5",
+        "board": ".W...b.b/....b.b./.....b.b/w.b...../.......w/w...w.../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 24,
+        "move": "7,2->6,3",
+        "board": ".W...b.b/....b.b./.....b../w.b...b./.......w/w...w.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 25,
+        "move": "1,0->5,4",
+        "board": ".....b.b/....b.b./.....b../w.b...b./.....W.w/w...w.../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 26,
+        "move": "6,1->7,2",
+        "board": ".....b.b/....b.../.....b.b/w.b...b./.....W.w/w...w.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 27,
+        "move": "5,4->4,3",
+        "board": ".....b.b/....b.../.....b.b/w.b.W.b./.......w/w...w.../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 28,
+        "move": "5,2->3,4x1",
+        "board": ".....b.b/....b.../.......b/w.b...b./...b...w/w...w.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 29,
+        "move": "7,4->3,0x2",
+        "board": "...W.b.b/......../.......b/w.b...../...b..../w...w.../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 30,
+        "move": "5,0->6,1",
+        "board": "...W...b/......b./.......b/w.b...../...b..../w...w.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 31,
+        "move": "3,0->4,1",
+        "board": ".......b/....W.b./.......b/w.b...../...b..../w...w.../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 32,
+        "move": "6,1->5,2",
+        "board": ".......b/....W.../.....b.b/w.b...../...b..../w...w.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 33,
+        "move": "4,1->1,4x1",
+        "board": ".......b/......../.....b.b/w......./.W.b..../w...w.../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 34,
+        "move": "7,0->6,1",
+        "board": "......../......b./.....b.b/w......./.W.b..../w...w.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 35,
+        "move": "4,5->2,3x1",
+        "board": "......../......b./.....b.b/w.w...../.W....../w......./.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 36,
+        "move": "5,2->4,3",
+        "board": "......../......b./.......b/w.w.b.../.W....../w......./.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 37,
+        "move": "2,3->1,2",
+        "board": "......../......b./.w.....b/w...b.../.W....../w......./.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 38,
+        "move": "6,1->5,2",
+        "board": "......../......../.w...b.b/w...b.../.W....../w......./.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 39,
+        "move": "1,2->2,1",
+        "board": "......../..w...../.....b.b/w...b.../.W....../w......./.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 40,
+        "move": "5,2->6,3",
+        "board": "......../..w...../.......b/w...b.b./.W....../w......./.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 41,
+        "move": "1,4->2,5",
+        "board": "......../..w...../.......b/w...b.b./......../w.W...../.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 42,
+        "move": "6,3->5,4",
+        "board": "......../..w...../.......b/w...b.../.....b../w.W...../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 43,
+        "move": "2,5->5,2x1",
+        "board": "......../..w...../.....W.b/w......./.....b../w......./.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 44,
+        "move": "7,2->6,3",
+        "board": "......../..w...../.....W../w.....b./.....b../w......./.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 45,
+        "move": "5,2->7,4x1",
+        "board": "......../..w...../......../w......./.....b.W/w......./.....w.w/w...w...",
+        "turn": "black",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 46,
+        "move": "5,4->4,5",
+        "board": "......../..w...../......../w......./.......W/w...b.../.....w.w/w...w...",
+        "turn": "white",
+        "banner": "",
+        "score": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "n": 47,
+        "move": "5,6->3,4x1",
+        "board": "......../..w...../......../w......./...w...W/w......./.......w/w...w...",
+        "turn": null,
+        "banner": "TAS wins!",
+        "score": [
+          "1",
+          "0"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:917c7bac0485946f7a88b551444645ca35289caab67e394998831bd80228724a",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 2,
+        "name": "ply-002.png",
+        "sha256": "sha256:07ab84cedbf626c0ebaee5824ffcd9f12505a6d8304436a57229e4b0218020b8",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 7,
+        "name": "ply-007.png",
+        "sha256": "sha256:3522d02d7441c67406ae26e150c3bafbb362f89eb3f78ba83e1759f1bce2d03a",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 16,
+        "name": "ply-016.png",
+        "sha256": "sha256:28a6ce4dfa87367eaa45016bb043a2b8d2901490119654ae919e06936abb1879",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 20,
+        "name": "ply-020.png",
+        "sha256": "sha256:8636d6d0e3bc5080406504bbfe08b57b649c1c92613a061665ec32b9447fced5",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 21,
+        "name": "ply-021.png",
+        "sha256": "sha256:8bc7602182cf6f9b5ec026b82e1d70ed1838c35c10657eb42426c21ff671e5f2",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 25,
+        "name": "ply-025.png",
+        "sha256": "sha256:dec601cce4501cd28556113d48c67a86e8828397462240c0b6cd4f42b5be98d0",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 28,
+        "name": "ply-028.png",
+        "sha256": "sha256:1cbf0f441fca4c5fda628f67b5afba0a3db957dc0059efe97019c0485ce3e09b",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 29,
+        "name": "ply-029.png",
+        "sha256": "sha256:33daed9c6d9fa941392abfe80d309cfc4f1a4875a9ffe1fe40565cdecd778234",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 35,
+        "name": "ply-035.png",
+        "sha256": "sha256:7b5bc1f9d95380bdcaffc78f25969515a7e2e209f8eb4d181949b00243cd29a0",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 45,
+        "name": "ply-045.png",
+        "sha256": "sha256:e2039bd00ea0cb1cb43695ac45c47eb7e8777586fcde6fc24f37426f7030d116",
+        "size": [
+          828,
+          624
+        ]
+      },
+      {
+        "n": 47,
+        "name": "ply-047.png",
+        "sha256": "sha256:a02e91516aea730ab953ff1aec46c3540fd0ca05c421bc4ae7d2a9f2506794da",
+        "size": [
+          828,
+          624
+        ]
+      }
+    ],
+    "routed_files": {
+      "game.js": "sha256:acd2cd60973f75e63eee4bdba270ed0e6057573bc9ba4cf6a5c44939368cd2be",
+      "i18n.js": "sha256:37f3ece406bffeb3004ebef42f4b8d16837dde94d62005d2e74a14d7c473c0ed",
+      "index.html": "sha256:b8eb54aad7c175fcc3d38338dc414fac0e41159e3bf5c1cb846fd4776b8d428e",
+      "machine.js": "sha256:a887ba765743f1fdb01352074c30c5f50e6ca7db297ee24747238e1b1f5dde72",
+      "menu.js": "sha256:090bc91551281fa7d4815c555eaa523c908bef8ff698b526f25cf6762ec5bd27",
+      "script.js": "sha256:1bda483c33e06fabf3834e8a14886d6686064210aca7af470b8564e232442245",
+      "style.css": "sha256:ece43b4e22372e9442970d657e74c4a8fe47bb14550322798be83cd2c6b1e70c"
+    },
+    "selector": ".board-wrapper",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:819669235ac173cebc1f5c4fd97423fec8cff8c1a58ead22c64241d9b02155eb",
+      "state_trace_sha256": "sha256:ddf832a423c450f513ebd620dfb7f0d2c347e196cc440ae534f6975b999c0940",
+      "observed_hash": "sha256:69754e1a301d468f65323a85d3b8d257146a4abfd221ea9b05a967c1ca20e0be",
+      "png_sha256": [
+        "sha256:917c7bac0485946f7a88b551444645ca35289caab67e394998831bd80228724a",
+        "sha256:07ab84cedbf626c0ebaee5824ffcd9f12505a6d8304436a57229e4b0218020b8",
+        "sha256:3522d02d7441c67406ae26e150c3bafbb362f89eb3f78ba83e1759f1bce2d03a",
+        "sha256:28a6ce4dfa87367eaa45016bb043a2b8d2901490119654ae919e06936abb1879",
+        "sha256:8636d6d0e3bc5080406504bbfe08b57b649c1c92613a061665ec32b9447fced5",
+        "sha256:8bc7602182cf6f9b5ec026b82e1d70ed1838c35c10657eb42426c21ff671e5f2",
+        "sha256:dec601cce4501cd28556113d48c67a86e8828397462240c0b6cd4f42b5be98d0",
+        "sha256:1cbf0f441fca4c5fda628f67b5afba0a3db957dc0059efe97019c0485ce3e09b",
+        "sha256:33daed9c6d9fa941392abfe80d309cfc4f1a4875a9ffe1fe40565cdecd778234",
+        "sha256:7b5bc1f9d95380bdcaffc78f25969515a7e2e209f8eb4d181949b00243cd29a0",
+        "sha256:e2039bd00ea0cb1cb43695ac45c47eb7e8777586fcde6fc24f37426f7030d116",
+        "sha256:a02e91516aea730ab953ff1aec46c3540fd0ca05c421bc4ae7d2a9f2506794da"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:819669235ac173cebc1f5c4fd97423fec8cff8c1a58ead22c64241d9b02155eb",
+      "state_trace_sha256": "sha256:ddf832a423c450f513ebd620dfb7f0d2c347e196cc440ae534f6975b999c0940",
+      "observed_hash": "sha256:69754e1a301d468f65323a85d3b8d257146a4abfd221ea9b05a967c1ca20e0be",
+      "png_sha256": [
+        "sha256:917c7bac0485946f7a88b551444645ca35289caab67e394998831bd80228724a",
+        "sha256:07ab84cedbf626c0ebaee5824ffcd9f12505a6d8304436a57229e4b0218020b8",
+        "sha256:3522d02d7441c67406ae26e150c3bafbb362f89eb3f78ba83e1759f1bce2d03a",
+        "sha256:28a6ce4dfa87367eaa45016bb043a2b8d2901490119654ae919e06936abb1879",
+        "sha256:8636d6d0e3bc5080406504bbfe08b57b649c1c92613a061665ec32b9447fced5",
+        "sha256:8bc7602182cf6f9b5ec026b82e1d70ed1838c35c10657eb42426c21ff671e5f2",
+        "sha256:dec601cce4501cd28556113d48c67a86e8828397462240c0b6cd4f42b5be98d0",
+        "sha256:1cbf0f441fca4c5fda628f67b5afba0a3db957dc0059efe97019c0485ce3e09b",
+        "sha256:33daed9c6d9fa941392abfe80d309cfc4f1a4875a9ffe1fe40565cdecd778234",
+        "sha256:7b5bc1f9d95380bdcaffc78f25969515a7e2e209f8eb4d181949b00243cd29a0",
+        "sha256:e2039bd00ea0cb1cb43695ac45c47eb7e8777586fcde6fc24f37426f7030d116",
+        "sha256:a02e91516aea730ab953ff1aec46c3540fd0ca05c421bc4ae7d2a9f2506794da"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema": "otb-garage-film-receipt-v1",
+  "id": "garage-w77-drag-visible-108",
+  "status": "independent_unranked",
+  "leaderboard": false,
+  "mode": "drag",
+  "existing_receipt_path": "gallery/garage-w77-drag-visible-108/receipt.json",
+  "existing_receipt_sha256": "sha256:9d0bd2bfe2d20884c55cd1b28ae8cae25d012f85ef28da4326830df8fb5b4e98",
+  "source": {
+    "repository": "https://github.com/NewKrok/nape-js",
+    "commit": "b6b0e867a670ed8678446a91bc281c66500d8a9d",
+    "license": "MIT plus original Nape notice (upstream/LICENSE)",
+    "files": {
+      "LICENSE": "90bf8f7d5ccbe1ca761e8a8746a31f9097647dd2fcc7dd94e6b0b6d8915fd179",
+      "docs/demo-page.js": "21d6005a9afc5f9b30bd65976dad824290addcb9aadf2b5b23709c3eb64610b7",
+      "docs/demo-runner.js": "ab5bf3cca832a223d83c1c90753fbc142a1f50ac7197bfdc636c103e817c204a",
+      "docs/demos/contraption-garage.js": "f1ff81fcc5546824d2f1aabc54c362bfdbb7e8d1a6dd1c898ef821a47233ee31",
+      "docs/renderer.js": "102412702be6c0adae379519c3fdbf693415b9c92f36d89d2ee88dc35f0ffd4c",
+      "docs/renderers/canvas2d-adapter.js": "ef4449ed9fb8678a48d4efa11efaa5122ce0bcb02ba4379ce7d6967544d33cf7",
+      "docs/renderers/shared-colors.js": "2d0377a48b594cc1a5d82cb133a1e27184367be36d44ba16e4c01034fb5ec4e8",
+      "docs/style.css": "c43ed69607cdf2d77751cb5459dfc5ebc5d2c906c0739cf7fc4bbba7ea6a3542",
+      "docs/walls.js": "ba51dafa71947ee8b51014ed72259ef72a4592ea4bed2de3182adc4c1783848f",
+      "docs/worker-bridge.js": "09b86732b5169eb9e851a6b68c3c48a8387b9426f91a601c1e6eff6a2ae8f4bf",
+      "packages/nape-js/package.json": "3a9fd6e74cc80abbb17034c9a088ec110f99f1771510bc9cf96d8ec9323970ec"
+    }
+  },
+  "runtime": {
+    "client": "DemoRunner + Canvas2DAdapter",
+    "engine": "3.43.5",
+    "canvas_version": "1.2.1",
+    "node_version": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "backdrop_hex": "#0a0e14",
+    "backdrop_source": "upstream/docs/style.css (.canvas-wrap background: #0a0e14)",
+    "note": "Unmodified Canvas2DAdapter RGBA output verified bit-for-bit against garagefast gallery PNGs before Porter-Duff source-over compositing onto upstream .canvas-wrap #0a0e14 for opaque H.264 yuv420p encoding."
+  },
+  "input_binding": {
+    "actions_sha256": "sha256:85703c0230142a942c7e743435a6c17ee56788715ffaddf5f70d6640ea738fb0",
+    "trace_sha256": "sha256:b284d270fea6f362558bbfadb92cb258b62b7cbef2406e23870509118e85d400",
+    "hold_sha256": "sha256:5fccac927d123363ffa62fb41cff3c4e0f20f9787d4dfb4e2f4f95d246ee415d",
+    "verified_gallery_anchors": 12
+  },
+  "video": {
+    "path": "gallery/garage-w77-drag-visible-108/garage-w77-drag-visible-108.mp4",
+    "sha256": "sha256:8f15e5d6a934d25d6717dc5dd5b0e856237a0159f2f675b6286a4fef4d9cc963",
+    "bytes": 480969,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "faststart": true,
+    "stream_count": 1,
+    "audio_streams": 0,
+    "width": 900,
+    "height": 500,
+    "fps": 60,
+    "frames": 230,
+    "duration_s": 3.833333,
+    "text": "原版无声录像（60 fps，230 帧，3.833 秒，起始至胜利确认后 2.000 秒）。第 108 步（1.800 秒）货球首次入圈（距中心 43.61 px，球心屏幕 x=802.59，终点圈完整在画内），第 109 步亮起胜利提示。胜后 2 秒（及 10 秒复核）球心全程稳留圈内未弹出，末帧近乎静止（距中心 19.03 px，速率 0.04 px/s）。"
+  },
+  "win_trigger": {
+    "goal_center_world": [
+      3194.0,
+      326.0
+    ],
+    "goal_trigger_radius_px": 48.0,
+    "pre_trigger_frame": 107,
+    "pre_trigger_pts_s": 1.783333,
+    "pre_trigger_dist_px": 48.2115,
+    "first_trigger_frame": 108,
+    "first_trigger_pts_s": 1.8,
+    "first_trigger_dist_px": 43.6105,
+    "first_trigger_cargo_world": [
+      3150.5733,
+      322.0002,
+      267.2127,
+      98.529
+    ],
+    "first_trigger_cargo_screen": [
+      802.586,
+      322.0002
+    ],
+    "first_trigger_camera_x": 2347.9873,
+    "first_trigger_goal_screen_x": 846.0127,
+    "first_trigger_cargo_center_on_screen": true,
+    "first_trigger_cargo_body_on_screen": true,
+    "first_trigger_goal_circle_fully_on_screen": true,
+    "first_trigger_offscreen_clipping_note": "Both cargo body [778.59, 826.59] and entire pulsing goal circle (center x=846.01, max pulse right edge 897.85 < 900) are fully on-screen.",
+    "win_confirm_frame": 109,
+    "win_confirm_pts_s": 1.816667,
+    "win_time_s": 1.8,
+    "hud_displayed_seconds": "1.8",
+    "prior_route_comparison": {
+      "prior_id": "garage-w77-drag-stills",
+      "prior_tick": 68,
+      "prior_entry_screen_x": 980.1646,
+      "prior_triggered_offscreen": true
+    }
+  },
+  "post_win_stability": {
+    "video_post_win_frames": 120,
+    "video_post_win_seconds": 2.0,
+    "video_last_frame": 229,
+    "win_phase_held_all_frames": true,
+    "cargo_stays_inside_goal_circle_2s": true,
+    "cargo_bounces_out_of_goal_circle": false,
+    "cargo_stays_inside_goal_circle_10s": true,
+    "goal_circle_exit_frames_in_video": [],
+    "goal_circle_reentry_frames_in_video": [],
+    "first_exit_frame": null,
+    "first_exit_pts_s": null,
+    "frames_outside_goal_circle_in_video": 0,
+    "min_goal_dist_px_in_2s": 2.474,
+    "max_goal_dist_px_in_2s": 43.6105,
+    "final_2s_frame": 229,
+    "final_2s_cargo_world": [
+      3212.9051,
+      328.2,
+      -0.0396,
+      -0.0
+    ],
+    "final_2s_cargo_screen": [
+      858.9053,
+      328.2
+    ],
+    "final_2s_goal_dist_px": 19.0326,
+    "final_2s_speed_px_s": 0.0396,
+    "final_2s_in_goal_circle": true,
+    "offscreen_post_win_center_frames": 0,
+    "offscreen_post_win_body_frames": 0,
+    "peak_cargo_screen_x_post_win": 859.472,
+    "min_cargo_screen_x_post_win": 802.586,
+    "offscreen_post_win_detail": null
+  },
+  "dual_run_verification": {
+    "fresh_processes": 2,
+    "pids": [
+      31803,
+      31853
+    ],
+    "states_identical": true,
+    "raw_rgba_identical": true,
+    "composited_rgba_identical": true,
+    "mp4_bytes_identical": true,
+    "raw_rgba_stream_sha256": "sha256:b1ae396e5a957cc156c9b5b492ecaa801fb57b2820afdd2cb0db49a9b861e742",
+    "composited_rgba_stream_sha256": "sha256:471578775f72c5a2921739530eb5f5be0002dfab15c5aa642026b396511277aa",
+    "trace_sha256": "sha256:b284d270fea6f362558bbfadb92cb258b62b7cbef2406e23870509118e85d400",
+    "hold_sha256": "sha256:5fccac927d123363ffa62fb41cff3c4e0f20f9787d4dfb4e2f4f95d246ee415d"
+  },
+  "decode_verification": {
+    "strict_decode_frames": 230,
+    "keyframes": 5,
+    "largest_gop": 60,
+    "decoded_framehash_sha256": "sha256:aff1db023df59c2fc9dab2348877e47972559ef155b52b2389ce5273626c275f",
+    "decoded_yuv_list_sha256": "sha256:fd0c3fc5d4e054395547284016acd7b7dc93743e46c02860be28505001e07162",
+    "gallery_anchors_compared": 11,
+    "max_gallery_rgb_mae": 2.44227
+  },
+  "files": {
+    "garage-w77-drag-visible-108.mp4": {
+      "path": "gallery/garage-w77-drag-visible-108/garage-w77-drag-visible-108.mp4",
+      "sha256": "sha256:8f15e5d6a934d25d6717dc5dd5b0e856237a0159f2f675b6286a4fef4d9cc963"
+    },
+    "timeline.json": {
+      "path": "gallery/garage-w77-drag-visible-108/timeline.json",
+      "sha256": "sha256:5e7bb259c7318f49767738e9c8dee04effde96cc589df77dc619a666029614c6"
+    },
+    "timeline.csv": {
+      "path": "gallery/garage-w77-drag-visible-108/timeline.csv",
+      "sha256": "sha256:9e1980c7b1b6062eec1dbca402c2cb05ec7af21a1fa37eca63e9b91d219a63da"
+    }
+  }
+}

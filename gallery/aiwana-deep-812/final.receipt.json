@@ -1,0 +1,327 @@
+{
+  "prior_clear_ticks": 852,
+  "ticks_saved": 40,
+  "score": 10000,
+  "previous": 10000,
+  "gain": 0,
+  "gain_over_board": 9793,
+  "ticks": 812,
+  "provenance": {
+    "run_and_verify.mjs": "1aeecdfd21e53e9242abb2a8e9645784d651ddee68d6668d084d7f6f1df0ef15",
+    "aiwana_adapter.mjs": "b9c54ffbb4610e30611bb721962c98fe1d3002792723ba85797054fe68fa0036",
+    "aiwana.html": "ab9315958e7963cc468b41358bbb4dd08569366376a2f22dafba8d1a5e86a53b"
+  },
+  "parameters": {
+    "seed": {
+      "len": 4,
+      "dx": 10,
+      "dy": 4,
+      "dv": 4,
+      "time": 0,
+      "dj": 32,
+      "floor": 3,
+      "plat": 10,
+      "fall": 3,
+      "yscale": 0.65,
+      "risk": 1
+    },
+    "finish": {
+      "dx": 6,
+      "dy": 8,
+      "dv": 1,
+      "dj": 6,
+      "ground": 5,
+      "fall": 2,
+      "idle": 1,
+      "time": 2.2,
+      "platform": 15
+    },
+    "approach": {
+      "dx": 7,
+      "dy": 3,
+      "dv": 1,
+      "dj": 18,
+      "ground": 0,
+      "fall": 3,
+      "idle": 0.5,
+      "time": 1,
+      "platform": 0
+    },
+    "width": 12
+  },
+  "stats": {
+    "count": 22615,
+    "dead": 416,
+    "unique": 8901,
+    "ticks": 812,
+    "score": 10000,
+    "x": 38,
+    "y": 531.9999999999999,
+    "stages": [
+      {
+        "stage": "map",
+        "ticks": 876,
+        "steps": 8547
+      },
+      {
+        "stage": "suffix",
+        "ticks": 827,
+        "steps": 16622
+      },
+      {
+        "stage": "bridge",
+        "ticks": 820,
+        "steps": 19185
+      },
+      {
+        "stage": "climb",
+        "ticks": 815,
+        "steps": 21767
+      },
+      {
+        "stage": "descent",
+        "ticks": 812,
+        "steps": 22615
+      }
+    ]
+  },
+  "actions_sha256": "2a9a1c00260544542a43f83f9f53b24e57d366026bfb050351aad621211763ae",
+  "trace_sha256": "34f5d089370c83179b6dcb2561e323e6e0c695903ee6633a08aad775444a6cfd",
+  "mirror_matches_every_tick": true,
+  "sector_transitions": [
+    {
+      "tick": 1,
+      "sector": "S1_top_corridor",
+      "x": 83,
+      "y": 139
+    },
+    {
+      "tick": 170,
+      "sector": "S2_top_right_plat1",
+      "x": 572,
+      "y": 32
+    },
+    {
+      "tick": 246,
+      "sector": "S3_right_zigzag_shaft",
+      "x": 730,
+      "y": 151.80000000000004
+    },
+    {
+      "tick": 252,
+      "sector": "S2_top_right_plat1",
+      "x": 712,
+      "y": 146.60000000000005
+    },
+    {
+      "tick": 267,
+      "sector": "S3_right_zigzag_shaft",
+      "x": 673,
+      "y": 152.10000000000005
+    },
+    {
+      "tick": 391,
+      "sector": "S4_mid_pit_plat2",
+      "x": 481,
+      "y": 405.89999999999975
+    },
+    {
+      "tick": 409,
+      "sector": "S3_right_zigzag_shaft",
+      "x": 533,
+      "y": 403.9
+    },
+    {
+      "tick": 428,
+      "sector": "S4_mid_pit_plat2",
+      "x": 590,
+      "y": 409.5100000000001
+    },
+    {
+      "tick": 435,
+      "sector": "S3_right_zigzag_shaft",
+      "x": 611,
+      "y": 400.1950000000001
+    },
+    {
+      "tick": 459,
+      "sector": "S4_mid_pit_plat2",
+      "x": 683,
+      "y": 409.95500000000015
+    },
+    {
+      "tick": 471,
+      "sector": "S5_bottom_corridor",
+      "x": 704,
+      "y": 504.8450000000001
+    },
+    {
+      "tick": 605,
+      "sector": "S6_center_climb_shaft",
+      "x": 305,
+      "y": 501.4
+    },
+    {
+      "tick": 724,
+      "sector": "S7_left_descent",
+      "x": 250,
+      "y": 203
+    },
+    {
+      "tick": 812,
+      "sector": "S8_warp_clear",
+      "x": 38,
+      "y": 531.9999999999999
+    }
+  ],
+  "rounds": [
+    {
+      "state": {
+        "tick": 812,
+        "time": 812,
+        "level": 1,
+        "started": true,
+        "finished": true,
+        "deaths": 0,
+        "player": {
+          "x": 38,
+          "y": 531.9999999999999,
+          "hsp": -3,
+          "vsp": 9.4,
+          "jump": 1,
+          "djump": 1,
+          "uplk": 0,
+          "zlk": 0,
+          "xscale": -1,
+          "dead": 0,
+          "onplatform": 0
+        },
+        "warp": {
+          "x": 32,
+          "y": 544
+        },
+        "platforms": [
+          {
+            "x": 648,
+            "y": 64,
+            "hsp": -2
+          },
+          {
+            "x": 680,
+            "y": 448,
+            "hsp": -2
+          }
+        ],
+        "saves": [
+          {
+            "x": 32,
+            "y": 64,
+            "saved": 0
+          },
+          {
+            "x": 672,
+            "y": 512,
+            "saved": 0
+          }
+        ],
+        "bulletsCount": 0,
+        "bloodCount": 0,
+        "alerts": [
+          "clear"
+        ]
+      },
+      "hash": "sha256:6833dce1c40e41462ea63b5178657f1ef8e86a43d026b5bcefa338297e679e9e",
+      "metrics": {
+        "max_x": 744,
+        "max_y": 555,
+        "min_dist_to_warp": 18.07,
+        "furthest_sector": "S8_warp_clear",
+        "rooms_reached": [
+          "S1_top_corridor",
+          "S2_top_right_plat1",
+          "S3_right_zigzag_shaft",
+          "S4_mid_pit_plat2",
+          "S5_bottom_corridor",
+          "S6_center_climb_shaft",
+          "S7_left_descent",
+          "S8_warp_clear"
+        ],
+        "sectors_count": 8
+      }
+    },
+    {
+      "state": {
+        "tick": 812,
+        "time": 812,
+        "level": 1,
+        "started": true,
+        "finished": true,
+        "deaths": 0,
+        "player": {
+          "x": 38,
+          "y": 531.9999999999999,
+          "hsp": -3,
+          "vsp": 9.4,
+          "jump": 1,
+          "djump": 1,
+          "uplk": 0,
+          "zlk": 0,
+          "xscale": -1,
+          "dead": 0,
+          "onplatform": 0
+        },
+        "warp": {
+          "x": 32,
+          "y": 544
+        },
+        "platforms": [
+          {
+            "x": 648,
+            "y": 64,
+            "hsp": -2
+          },
+          {
+            "x": 680,
+            "y": 448,
+            "hsp": -2
+          }
+        ],
+        "saves": [
+          {
+            "x": 32,
+            "y": 64,
+            "saved": 0
+          },
+          {
+            "x": 672,
+            "y": 512,
+            "saved": 0
+          }
+        ],
+        "bulletsCount": 0,
+        "bloodCount": 0,
+        "alerts": [
+          "clear"
+        ]
+      },
+      "hash": "sha256:6833dce1c40e41462ea63b5178657f1ef8e86a43d026b5bcefa338297e679e9e",
+      "metrics": {
+        "max_x": 744,
+        "max_y": 555,
+        "min_dist_to_warp": 18.07,
+        "furthest_sector": "S8_warp_clear",
+        "rooms_reached": [
+          "S1_top_corridor",
+          "S2_top_right_plat1",
+          "S3_right_zigzag_shaft",
+          "S4_mid_pit_plat2",
+          "S5_bottom_corridor",
+          "S6_center_climb_shaft",
+          "S7_left_descent",
+          "S8_warp_clear"
+        ],
+        "sectors_count": 8
+      }
+    }
+  ]
+}

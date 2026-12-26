@@ -1,0 +1,544 @@
+{
+  "run_file": "submissions/runs/ext_js_hayao_js_small_flame_tas_fast_gold_seed42.json",
+  "game_id": "ext_js_hayao_js_small_flame",
+  "run_sha256": "sha256:ff997ebaa33d5cbd9de2214cab22152edc0a0d72f4231f6e1fac63ea0c0ce029",
+  "source": "2522b8bc",
+  "commit": "2522b8bc2ed9aee8aa7d9f0417b449572f94e39f",
+  "repo": "hellojanpacan/hayao-js",
+  "adapter": "harness/adapters/ext_js_hayao_js/adapter.mjs",
+  "adapter_sha256": "sha256:6984169c3f777383f062e9b73bbfbcb6afaf05f9913fe25b1df6523bcc3d2da4",
+  "actions_sha256": "sha256:1a12caa45a15d1781019c9daac05ce8b0851859fba31d2b960a0928f255828c4",
+  "rng_seed": 42,
+  "steps": 107,
+  "tick_rate_hz": 60,
+  "score": 2893,
+  "observed_hash": "sha256:7e41145583bee658a87015cafd360ca06faeedfeafbea9898900f0b8314b54aa",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:25a1fb8e86ee82ac019d4ebaa45788617bb6e357010991d3c253d8820b508701",
+      "observed_hash": "sha256:7e41145583bee658a87015cafd360ca06faeedfeafbea9898900f0b8314b54aa"
+    },
+    {
+      "trace_sha256": "sha256:25a1fb8e86ee82ac019d4ebaa45788617bb6e357010991d3c253d8820b508701",
+      "observed_hash": "sha256:7e41145583bee658a87015cafd360ca06faeedfeafbea9898900f0b8314b54aa"
+    }
+  ],
+  "summary": {
+    "game": "small_flame",
+    "seed": 42,
+    "rng_used": false,
+    "solved": true,
+    "won": true,
+    "deaths": 0,
+    "ticks": 107,
+    "fuel_at_win": 0.94,
+    "min_fuel": 0.44,
+    "medal": "gold",
+    "embers_collected": 2,
+    "embers_total": 4,
+    "pops": 1,
+    "final_x": 471.094,
+    "final_y": 116.857,
+    "score": 2893,
+    "end_reason": "won",
+    "actions_sha256": "sha256:1a12caa45a15d1781019c9daac05ce8b0851859fba31d2b960a0928f255828c4",
+    "determinism_hash": "sha256:7e41145583bee658a87015cafd360ca06faeedfeafbea9898900f0b8314b54aa"
+  },
+  "events": [
+    [
+      1,
+      {
+        "popped": true,
+        "thrusting": true,
+        "landed": false,
+        "refueled": false,
+        "emberIndex": -1,
+        "emptied": false,
+        "reachedGoal": false,
+        "died": false
+      }
+    ],
+    [
+      46,
+      {
+        "popped": false,
+        "thrusting": true,
+        "landed": false,
+        "refueled": true,
+        "emberIndex": 3,
+        "emptied": false,
+        "reachedGoal": false,
+        "died": false
+      }
+    ],
+    [
+      103,
+      {
+        "popped": false,
+        "thrusting": true,
+        "landed": false,
+        "refueled": true,
+        "emberIndex": 0,
+        "emptied": false,
+        "reachedGoal": false,
+        "died": false
+      }
+    ],
+    [
+      107,
+      {
+        "popped": false,
+        "thrusting": true,
+        "landed": false,
+        "refueled": false,
+        "emberIndex": -1,
+        "emptied": false,
+        "reachedGoal": true,
+        "died": false
+      }
+    ]
+  ],
+  "render_method": "Small Flame 原版 createWorld、FlameView、Canvas2DRenderer 和 showScreen。@hayao 按原始模块路径导出渲染和逻辑，音效接口为空。全程比较 FlameView.sim。末帧包含原生 DOM 结算层。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "hellojanpacan/hayao-js",
+    "commit": "2522b8bc2ed9aee8aa7d9f0417b449572f94e39f",
+    "files": {
+      "LICENSE": "sha256:ea74372233e195a72aac1abc8d1ac68b9e1cfb7cd96f57c307140c4b5c1334e4",
+      "README.md": "sha256:348cb633d78aded34390cead78977f4da8f4a7a2f0370a51a526127a0993201c",
+      "examples/small-flame/game.ts": "sha256:366909c896babb0c1aea4e0d5618a9e5ea8817b91fcb7f45d5cbe80136516a19",
+      "examples/small-flame/logic.ts": "sha256:5cd890938f231350e8cc51e19985e11ada3ef87f335a0ea9fd0f89e6dd2834fc",
+      "examples/small-flame/main.ts": "sha256:9d4e4e9cce9ab448e3aa22038eb3026562e6b6236261836cb7dbed48d0bf8699",
+      "package.json": "sha256:e7b54c9cd44501f18f61d0c1363c692ac60ed08bfd7f7ff5377e84f1f91ebb06",
+      "src/anim/blend.ts": "sha256:03480293eafef644328c7d8c3526a22fb13305ddfed234b76ac7e64200d3204c",
+      "src/anim/clip.ts": "sha256:9f35fad3be85948e38712195d530c8eb0dd8e9b162a5e1c8d2f28539d3de963a",
+      "src/anim/ik.ts": "sha256:399998cca6957dae1c0732aae0df323a628406a0dedc6178e89b6585470db3a5",
+      "src/anim/skeleton.ts": "sha256:a645112f5411777b862408782b04b4925c844ac20c2bf741872d58a84d7a9ffc",
+      "src/app/game.ts": "sha256:13a6ef713bd2738414290d35fb4758969ace629b59ef05b9fa1d506f5c3ec1cf",
+      "src/art/autotile.ts": "sha256:da9742a085ab6c7fc195e62f93c4d488b56b0acc5124668595f5c614d12da2f1",
+      "src/art/bitmapFont.ts": "sha256:da01e2b462373e3e6accda42037031de9619eedea9892255a31e27dace2cca3f",
+      "src/art/card.ts": "sha256:30272bd5655cf14373f9305b9aa65988b526ae3e3ad8760b10101c580be1c155",
+      "src/art/cardGlyphs.ts": "sha256:deadbdd46d5a4698cdc639c61c8530b1436115594e0545cc97e70d5b013456de",
+      "src/art/crest.ts": "sha256:1ff86b4b3e6c29cb19749fdd081ce23e998a16cc525c43cf1a3fbb093b428734",
+      "src/art/duotone.ts": "sha256:0f0240cd6aca72961626ed834cc4258a0982bacf41f8c6a61834485661bb52d0",
+      "src/art/font5.ts": "sha256:0e51bb6f50afb6b6b5af052ffd3b63e285469dfa91007de757e302483e0a0b6c",
+      "src/art/fontMetrics.ts": "sha256:7b95c0708ffdc14e430ecbc870643b7febe519d99ed3f22060242a9f9dfb59ee",
+      "src/art/hero.ts": "sha256:af97872aeb76030457a458d1e63efda127224d7bd3a34ac177bb4f6431db40bc",
+      "src/art/overpassMetrics.ts": "sha256:e3b36cc4b7a609dbeaffe4240b4fede5fd4f4caa56152d64147d8b0a238ac1e4",
+      "src/art/palette.ts": "sha256:96fa640ce05c0e41a365dbbef712518587d6ed1988c5f9a1abf873a2a5a00dd2",
+      "src/art/shapes.ts": "sha256:901cb95c2adf3a0fa29f5a45bb82c06d567afc151c25f02a47bd6c7c251a6c30",
+      "src/art/texture.ts": "sha256:712b81fe9e55f32ca25936acc4181adda3e41b9c252901978596c751972539db",
+      "src/content/level.ts": "sha256:c0c1e5c39c5a6b441fcfee62815234929ac5279894123fc78b9e4e1ff1588992",
+      "src/core/clock.ts": "sha256:957fa508566d874c151d4bdbeef4a344cfd7f4ca05f1c9cfdaf2f9bd123a7434",
+      "src/core/dmath.ts": "sha256:32fee9590eed34dbe6c3cb2479c58104b6b3b4d3a1d2023aa0528c0cc82f1160",
+      "src/core/errors.ts": "sha256:3a410c33853568c12b3d0f3abb24b12f057dfed0db7d50edb5eff348d0bfd331",
+      "src/core/events.ts": "sha256:4ee1acdf00cf0b09122812fec06738285bc4daa669f87c10dd6652341984898d",
+      "src/core/hash.ts": "sha256:dbc68b0ffadfa84c8c6b2dc8b0a501da4d6f62aee327f089952612eb017b19cd",
+      "src/core/math.ts": "sha256:5850d28068dc1b193d73c42c9952259afe5d719e8670f0f6f241e5b80db713f9",
+      "src/core/projection.ts": "sha256:32ffa01cd9614c8f8f091029c78c4864a94e4ea5a2111ed72118320cedf847ac",
+      "src/core/rng.ts": "sha256:f623102d169484424c07339a3800c5dbd79227cf757f911525362a2afe5a5d4e",
+      "src/index.ts": "sha256:25571d276a69786a60e97735047ca7ad13ec79ab9c21ebd62ff90f9ada63b784",
+      "src/input/actions.ts": "sha256:99fb9a96fe2c6171893dbcd361628800f711ef5513f4dc01c8cf471c2ee5efc0",
+      "src/input/device.ts": "sha256:46c720110f66ed5503d1c5590a96437b65c9e300c07004acac687d7e388d7735",
+      "src/input/gamepad.ts": "sha256:12eeb7728c2fee542f5e98990871943843bf39c5bdce982047faa68626f939b8",
+      "src/input/haptics.ts": "sha256:1593224b9215e365660d23799dc54fa648cf8ce242677454103326c6f4fff86c",
+      "src/input/source.ts": "sha256:9c0a690b62283afd5d46030e4027f17c46ff1839d7d80635d7cce78f76eefa89",
+      "src/logic/coroutine.ts": "sha256:7f3275934e4c2bee15f3058ab590f20208a378e9074ec2ab02a066668e010226",
+      "src/logic/fsm.ts": "sha256:5c84c481971a26043b7cb198cf9a8bd788958114eb295d4ca415ba14c0aaf8d9",
+      "src/logic/graph.ts": "sha256:46c6260d24fe3e10b6c2fd8936f71615170b65cc7c786c4ea94119a29ad169b7",
+      "src/logic/history.ts": "sha256:bde897234655d3114e275e641fea89607ec207881fd717f51877dda580050059",
+      "src/logic/random.ts": "sha256:e52473204f87cb6cfe32f790e4901e34011c341590d811b3b574ba76c3803eda",
+      "src/persist/achievements.ts": "sha256:14ea2ceb8de89d842844bd85bec4c0c8252cf77af5cbe96e5cd5fe349448c637",
+      "src/persist/codec.ts": "sha256:f135cc9a20c58378192cc267c247c0ce38cbe67d345c0d3236e98a4b54e73c5c",
+      "src/persist/save.ts": "sha256:4e16cb001ec59fa2d7a9462f9bdf76d2b18e664aefbc09336b93f619f0f78589",
+      "src/persist/storage.ts": "sha256:7de18ebe7c0657900e98800a801f0aed2dc3da4dd288b4d39ba4f9a52770d6e6",
+      "src/physics/aabb.ts": "sha256:bf3a07b99af7ab0f6f8fbae3a52c7b4fc6a4c30a9ce7cdaad3e7c98926485b93",
+      "src/physics/platformer.ts": "sha256:3f0f1eb3c1194318099474e1c60f5b0b72896f11378c6b7324ed1f9aa938cd79",
+      "src/physics/raycast.ts": "sha256:42fcd72e2558b97fc3af0ef53f8815b94209603a95cc1ccf8adc682e635f3ccc",
+      "src/physics/rigidBody.ts": "sha256:48eb86ab2bb5946fc75e7b92367afd9e3861ea4523e53b81c2274b7b40c1191a",
+      "src/physics/rigidCollide.ts": "sha256:0be545e67126470f8ccb2fca5baa2c9ff5e94adbe4a67301c12a552877f5f694",
+      "src/physics/rigidJoints.ts": "sha256:45044c2b58e1d37209c862bad90aee65f53fcd33d0ea27f83b8c3c444c185370",
+      "src/physics/rigidQueries.ts": "sha256:d761256f11e140b3448e7029c7aa87c45c4045c6a8102a518d47e14502518f89",
+      "src/physics/rigidStep.ts": "sha256:0c805224b042d1379d362f18c6aa4d42218cf278769b6732e36826a0591983cd",
+      "src/physics/spatialHash.ts": "sha256:28803215c6b411c68845a5b21365efedacd0b2d4065f069968c0d68476fd3b0d",
+      "src/physics/tilemap.ts": "sha256:46aec29d7b33f3ce462fd4f04954dde057f3a8b22ebea831f9a3126967fbbc1e",
+      "src/render/canvas.ts": "sha256:54a6921fcdca0caafb8f3b81ed19008a86bf8dfd5c0dd504d2d7accd711a2196",
+      "src/render/canvas2d-core.ts": "sha256:417d6a9a8e0303676800bfed011b5f036e1dc19dbe053edbf47028df3e73d6bc",
+      "src/render/commands.ts": "sha256:fb204433a72621bf7f77c2c97528c154ab951d70614180069739e54b523b81ad",
+      "src/render/headless.ts": "sha256:45c89147d04aef7c7180146e2c3220c85a287ce2db571cebd88e4af3d7af3d9e",
+      "src/render/lightRun.ts": "sha256:dda7c9bcde607424213a91de228582c0659abc2e7d7ea49fdee023cb230a1cea",
+      "src/render/nineSlice.ts": "sha256:3b729514c769dbf2ee52cdd8cba17fbe3eef19d13a12b3fc2541d01054fc0f57",
+      "src/render/paint.ts": "sha256:8fe5adb45ed8c573c2391d2cedc7678c672fd982d88ab4aabc83f4974f163d91",
+      "src/render/renderer.ts": "sha256:3f366245ed4628b9c5e8fe96b0ce8b47c2cef3a9730aae096f9a8919178879ad",
+      "src/render/svg.ts": "sha256:7213aa5e630ae30b1d2f68994d95b5f6fbb3aaea33906963bdaac3c767de7e15",
+      "src/render/svgString.ts": "sha256:367b26610068a0a4d5eae2d4e3e8c6187c57e73c45f8c73bf106a47646f63436",
+      "src/render/webgl.ts": "sha256:75925213833bdaa33558075dbe9195d0d55a5952d1d4f5a03315aad110a320a4",
+      "src/scene/cameraController.ts": "sha256:fa18b9446d10feda614782b10c40cdc910a9da632171055a8e074c9b9a7dd0eb",
+      "src/scene/clipPlayer.ts": "sha256:71da6ac305910781458c2ddc6f8eee67eefbccc2bdbba6f9146546da3ca36ce2",
+      "src/scene/floatingText.ts": "sha256:2299cac46214b0acedc578969ba8b35a0274422a434755ded7e7430a531f409f",
+      "src/scene/ikTarget.ts": "sha256:7eab39b84cf7483569855b06746d8866e0c934d9842d64ed802e956c2323747c",
+      "src/scene/iso.ts": "sha256:08c1af68b8edc7d10c80e5736459865f1b05dddaa7531bbb7729c8cdb4d33967",
+      "src/scene/light.ts": "sha256:a05e4e70e84a173cec2aa94dfe426511ce8bc596ac888d22ddaca0dbbaf02aa1",
+      "src/scene/node.ts": "sha256:1c5646f5ba6df9bb89b9c37470ddabdec7591e6a17446c8c155c9ffdd2cd5ad6",
+      "src/scene/nodes.ts": "sha256:fd45a201e5c886656c2f9f2f4c7a5fd576470d154805374c6f36b51c3b240ca6",
+      "src/scene/parallax.ts": "sha256:af067a5deeeb61b99850e2196e7683d7c34877d02d0418343fc9b43df4a7aa94",
+      "src/scene/particles.ts": "sha256:c9d252239371cc4d84b9c5b954050fbff004a06d09b712a088f49bbe356c990c",
+      "src/scene/pool.ts": "sha256:9e805c6ecfc4a3d82ad5a6069f04f4eb5440fab68c1c02da2bbf11b4693419f5",
+      "src/scene/registry.ts": "sha256:21e9154ec99d3d9a75c20395f1d2df32eab8583bd3de1e0ccf4b270aaef24aaa",
+      "src/scene/shadow2d.ts": "sha256:8f3208a1911ed689f92e01e84966d901c3be15897b1290afb7f5a6dac0ba2336",
+      "src/scene/skeletonDebug.ts": "sha256:c8d91e4a1b342d94d45d9ad9ea85bcb66e0cf52c0b0b0a963d1aaa033968e7fd",
+      "src/scene/tileLayer.ts": "sha256:a42ade914b87abbd1880e275e3a1cb7cda94ecc7ee04fd8f0a827e873de7c791",
+      "src/scene/tween.ts": "sha256:58dfff5fdf5ef39acfe8f09af6402093d64fc127a511e899c601ac48c0a2b6f5",
+      "src/scene/verletChain.ts": "sha256:ff57a560da7fe655f390d4efb3916aa426aa3c7b09762bccec1fa6f4632d2bb2",
+      "src/ui/overlay.ts": "sha256:d3295c7e953d5c02bc71f798f93be09137e6275be652c41e06789b2407ce0b31",
+      "src/world.ts": "sha256:0b58a61c713c0f6cc1354f9645318d414b00f7d23dba10bea2005b3e64f108a7",
+      "src/app/tuning.ts": "sha256:0760ca74075442cb2a0bb2d66b896671ca06c980d546743d96b77162670d21f7"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 107,
+        "overlay": "✦ You reached the lantern\nFuel left: 94% — gold flight.\nFeather a cleaner line to keep more of the flame.\nFly again",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:25a1fb8e86ee82ac019d4ebaa45788617bb6e357010991d3c253d8820b508701",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 5,
+            "sha256": "sha256:f20ce27baf3874f3d0e6b4a668fff9c978dd5e14d60e8398cea35f12d06ad468",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:2d29ee106481801a3de6c749c683025c3e2f7da70b64f6572b48fe4c76289193"
+          },
+          {
+            "n": 22,
+            "sha256": "sha256:5a3ce469fa60eaa3cda0710cc4e4fc96792c5419e1afcc146e1170920a910cf6",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:ca946bb0eb8159adf0892d9459a82fefdeb0e1c8c55132ad450fb6db9ed32172"
+          },
+          {
+            "n": 40,
+            "sha256": "sha256:86776cd7006ccbdd52eaa4beeedc02da1b7e5c584e9e3a5d3d59ba655dc6243c",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:39cd3644133177973573f880857f9233fbf03cf0fbe1979a0ded2b72d20f5862"
+          },
+          {
+            "n": 50,
+            "sha256": "sha256:c9fa7ec8b138a018a80e3929522cce51e55113d6261578f6970d2d85b7e380e4",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:00b5d5d5bbcee2bbf0eb4a62b4b499414063f961767cc19bbf8186c518b6815c"
+          },
+          {
+            "n": 69,
+            "sha256": "sha256:04bd931e67a195b6ec1fffef14a1230fb31517277840f4d9bef4136fb5b6b0ca",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:25221c7a1ffacf50ca3a34caaaa75bc09f0e5df73412eb519cc3048819af907c"
+          },
+          {
+            "n": 88,
+            "sha256": "sha256:0263d2c8444df76fd2dbb275444a903a5c5560107f40e42083cb225a4af033b1",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:55c10b81c9e77f6a437688bce6777dadf1c15eb31e9ff55b3d6ed27cae0036fa"
+          },
+          {
+            "n": 103,
+            "sha256": "sha256:f694ecd1c9229812a96def6fccf9a5d2a8a37db4e2c52ae703b0a08540708447",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:fa5886d853c97213d7be478fb98f748d7f310a704af0aa50fe2a69c6e2bbd0ff"
+          },
+          {
+            "n": 107,
+            "sha256": "sha256:2e5d6832799e65715d71f6215c99f5a3a98592bcd7b1d26ca5d9370179369a10",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:e2ff1e28331a3a341db6d696c2f07d02a4d8bf74142d2d79a3a061423b258d1f"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 107,
+        "overlay": "✦ You reached the lantern\nFuel left: 94% — gold flight.\nFeather a cleaner line to keep more of the flame.\nFly again",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:25a1fb8e86ee82ac019d4ebaa45788617bb6e357010991d3c253d8820b508701",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 5,
+            "sha256": "sha256:f20ce27baf3874f3d0e6b4a668fff9c978dd5e14d60e8398cea35f12d06ad468",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:2d29ee106481801a3de6c749c683025c3e2f7da70b64f6572b48fe4c76289193"
+          },
+          {
+            "n": 22,
+            "sha256": "sha256:5a3ce469fa60eaa3cda0710cc4e4fc96792c5419e1afcc146e1170920a910cf6",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:ca946bb0eb8159adf0892d9459a82fefdeb0e1c8c55132ad450fb6db9ed32172"
+          },
+          {
+            "n": 40,
+            "sha256": "sha256:86776cd7006ccbdd52eaa4beeedc02da1b7e5c584e9e3a5d3d59ba655dc6243c",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:39cd3644133177973573f880857f9233fbf03cf0fbe1979a0ded2b72d20f5862"
+          },
+          {
+            "n": 50,
+            "sha256": "sha256:c9fa7ec8b138a018a80e3929522cce51e55113d6261578f6970d2d85b7e380e4",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:00b5d5d5bbcee2bbf0eb4a62b4b499414063f961767cc19bbf8186c518b6815c"
+          },
+          {
+            "n": 69,
+            "sha256": "sha256:04bd931e67a195b6ec1fffef14a1230fb31517277840f4d9bef4136fb5b6b0ca",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:25221c7a1ffacf50ca3a34caaaa75bc09f0e5df73412eb519cc3048819af907c"
+          },
+          {
+            "n": 88,
+            "sha256": "sha256:0263d2c8444df76fd2dbb275444a903a5c5560107f40e42083cb225a4af033b1",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:55c10b81c9e77f6a437688bce6777dadf1c15eb31e9ff55b3d6ed27cae0036fa"
+          },
+          {
+            "n": 103,
+            "sha256": "sha256:f694ecd1c9229812a96def6fccf9a5d2a8a37db4e2c52ae703b0a08540708447",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:fa5886d853c97213d7be478fb98f748d7f310a704af0aa50fe2a69c6e2bbd0ff"
+          },
+          {
+            "n": 107,
+            "sha256": "sha256:2e5d6832799e65715d71f6215c99f5a3a98592bcd7b1d26ca5d9370179369a10",
+            "size": [
+              1280,
+              720
+            ],
+            "rgba_sha256": "sha256:e2ff1e28331a3a341db6d696c2f07d02a4d8bf74142d2d79a3a061423b258d1f"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:1ea9fe48e3877e75e868c2d5bdba5d3e3b3909ad6fcf0dd5ac568b3bcca4483b",
+    "driver_sha256": "sha256:3ece59de7746a0d51c6a51e9fdcadf56cecf5f703b0a96658ac3cc48866271a5"
+  },
+  "samples": {
+    "5": {
+      "x": 215.77777777777777,
+      "y": 626.8571428571429,
+      "vx": 143.33333333333334,
+      "vy": -300,
+      "facing": 1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.8999999999999999,
+      "emberTaken": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 5
+    },
+    "22": {
+      "x": 279.11111111111103,
+      "y": 541.8571428571429,
+      "vx": 230,
+      "vy": -300,
+      "facing": 1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.7299999999999998,
+      "emberTaken": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 22
+    },
+    "40": {
+      "x": 333.11111111111086,
+      "y": 451.8571428571429,
+      "vx": 30,
+      "vy": -300,
+      "facing": -1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.5499999999999996,
+      "emberTaken": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 40
+    },
+    "50": {
+      "x": 359.7777777777775,
+      "y": 401.8571428571429,
+      "vx": 230,
+      "vy": -300,
+      "facing": 1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.96,
+      "emberTaken": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 50
+    },
+    "69": {
+      "x": 432.19444444444383,
+      "y": 306.8571428571429,
+      "vx": 205,
+      "vy": -300,
+      "facing": -1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.7699999999999998,
+      "emberTaken": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 69
+    },
+    "88": {
+      "x": 438.3388888888883,
+      "y": 211.8571428571429,
+      "vx": 41.33333333333333,
+      "vy": -300,
+      "facing": 1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.5799999999999996,
+      "emberTaken": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 88
+    },
+    "103": {
+      "x": 462.71111111111054,
+      "y": 136.8571428571429,
+      "vx": 104.99999999999994,
+      "vy": -300,
+      "facing": 1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.9799999999999995,
+      "emberTaken": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "dead": false,
+      "won": false,
+      "ticks": 103
+    },
+    "107": {
+      "x": 471.09444444444387,
+      "y": 116.85714285714289,
+      "vx": 121.49999999999996,
+      "vy": -300,
+      "facing": 1,
+      "onGround": false,
+      "coyote": 0,
+      "buffer": 0,
+      "ramp": 0.07,
+      "fuel": 0.9399999999999995,
+      "emberTaken": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "dead": false,
+      "won": true,
+      "ticks": 107
+    }
+  },
+  "verifier_sha256": "sha256:6348eeca83e6b421cd016ffb9933c6498f44143f815c17a36929ae31939cc6e2",
+  "render_entry_sha256": "sha256:4c790d3328104daefb6ed1b4b92c37defbac66e3f98330dc3908c40d8260a667",
+  "adapter_core_sha256": "sha256:ad599d3b0ca7ac969d5ade3485d4c22a83d417604ea5abd3a3d016b89d3711f9",
+  "license_text": "MIT License\n\nCopyright (c) 2026 Jan Pacan (hellojanpacan)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

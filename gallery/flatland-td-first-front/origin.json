@@ -1,0 +1,558 @@
+{
+  "game_id": "ext_js_koala_tower",
+  "run_file": "submissions/runs/ext_js_koala_tower_tier1_front1_fresh_tas_seq_evo_seed42.json",
+  "run_sha256": "sha256:067f25f756aacdb38939fdb87f006ba501b708d63bb8602e64225e202e05721e",
+  "source": "08d85d2793e939370e3f2fa036f16a4a833adf4d",
+  "determinism_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+  "observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+  "limitations": "原版 800 × 800 战场，不含外围升级面板。按榜单配置关闭粒子和震屏，使用简化动态效果。终局核心被毁。",
+  "upstream": "https://github.com/Shik3i/KoalaTower",
+  "commit": "08d85d2793e939370e3f2fa036f16a4a833adf4d",
+  "git_tree": "092e98b07f9794eec79d5d1d01a7d85615a2bfd9",
+  "renderer": "PixiGameView / GameEngine · PixiJS 8.23.0 · pixi-filters 6.1.5",
+  "renderer_sources": {
+    "src/lib/game/render/BackgroundRenderer.ts": "sha256:61925f840bcbfb7b79716faf29a945bfdadb922e31d351e222957ee1850d6aaf",
+    "src/lib/game/render/EffectsRenderer.ts": "sha256:27dd1b10a79f6b06df4e4e1371d83643592fc655733fca3dbfe710fa9fc47300",
+    "src/lib/game/render/EnemyRenderer.ts": "sha256:b05b481efa55b9979e0cc01d8c9fa3bb373fe7e5d32dc944dd3ad28e3c13c158",
+    "src/lib/game/render/PixiGameView.ts": "sha256:a566ece98a0e06c22cf4054bb236d51b3caaf5e46cb1b4aa7fc688831e3178f8",
+    "src/lib/game/render/PixiLayers.ts": "sha256:211043064a408a83abfe423b1370034da949a7c0741f61c8af3cfdc5a54e232a",
+    "src/lib/game/render/ProjectileRenderer.ts": "sha256:48d46a2ff9129e5eadd15d41a48bd51e82e4ba13bb08a81b23a5b5d557e0cd64",
+    "src/lib/game/render/TowerRenderer.ts": "sha256:81584eee0fbe915fffe16610d2abfd0ed5134933f74825bc10a0885d6c1fec78",
+    "src/lib/game/render/renderUtils.ts": "sha256:2e95fc512b82ecb0e022188495b22f3220f01e6218d61f625f948f05eae653eb"
+  },
+  "upstream_manifest_sha256": "sha256:a61d0bf177c56bc69cd3ca40179bbdb00f73d5020a9a41f0d05765366678c61f",
+  "upstream_licenses": {
+    "LICENSE": "MIT License\n\nCopyright (c) 2026 KoalaDev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "benchmark_driver": "harness/adapters/ext_js_koala_tower/adapter.mjs",
+  "benchmark_driver_sha256": "sha256:181f69f926f859059eb7f04cfc27190d3b6951d22c721ef6360de24e6e256f0d",
+  "bundle_sha256": "sha256:4ce525bcb9585748d0e44edec0a48b5c45f7954ad797f32eabcbf016d8fe0079",
+  "harness_sha256": "sha256:9bc268d73bd9ef0ee4764041beae7595f137a167d68530bf6e80a31871199cdf",
+  "chromium": "161.0.8219.4",
+  "headless": true,
+  "offline": true,
+  "silent": true,
+  "artifacts": "selected PNGs only",
+  "actions_sha256": "sha256:f3e24990498a74b009400fd93f6f7419fd70a9682a2bd40c8443d999410b9c5a",
+  "actions_consumed": 41,
+  "terminal": {
+    "game_id": "ext_js_koala_tower",
+    "commit_sha": "08d85d2793e939370e3f2fa036f16a4a833adf4d",
+    "level_id": "tier1_front1_fresh",
+    "rng_seed": 42,
+    "actions_sha256": "sha256:f3e24990498a74b009400fd93f6f7419fd70a9682a2bd40c8443d999410b9c5a",
+    "snap": {
+      "ticks": 35089,
+      "sim_seconds": 584.816667,
+      "wave_reached": 16,
+      "waves_cleared": 15,
+      "kills": 453,
+      "bosses_defeated": 1,
+      "coins": 99,
+      "cash": 31,
+      "hp_remaining": 0,
+      "max_hp": 928,
+      "tower_damage_taken": 3244.1053,
+      "first_tower_damage_wave": 1,
+      "total_damage_dealt": 225855,
+      "energy_spent": 795,
+      "crits_dealt": 22,
+      "game_over": true,
+      "rng_calls": 6689,
+      "rng_final_state": 2096995007,
+      "final_levels": {
+        "damage": 13,
+        "fireRate": 8,
+        "critChance": 4,
+        "critMultiplier": 5,
+        "maxHp": 8,
+        "regen": 3
+      },
+      "rejected_commands": 0,
+      "final_score": 150453
+    }
+  },
+  "score": 150453,
+  "level_id": "tier1_front1_fresh",
+  "seed": 42,
+  "tick_rate_hz": 60,
+  "leaderboard_frames_or_moves": 35089,
+  "updates": 35089,
+  "passes": [
+    {
+      "trace_sha256": "sha256:f9d9b125484846302d77a86f229bbb385dc985cc5d1e6df647e5da2918f0e22d",
+      "observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+      "png_sha256": [
+        "sha256:f82fd8ea0888798e9d3114286fe34586df0c85330f616c5862a27056a6bbf96c",
+        "sha256:2b3b3e54e15f19e489c01ab800feda9e3ea0cf15e02090b6fcc6a382020d8964",
+        "sha256:8cc398634960f931026514256f879dd9f87c76cbce074b998a9b93c25abde12a",
+        "sha256:e3c667983b6c060d530352f907e2183ca7c27ca620fd7a8bf09db0b54b96c93e",
+        "sha256:28f23aa13226551b08292db2491ad4acbc231d400111813efe8d096ecb413e27",
+        "sha256:65079cca5898d26fdb1348f3ffb66f4bb953a51a450475950c56391227fb1ae8",
+        "sha256:805eb87066f314a4e889cc5c54cfb10989018afe27e7d568756f8b8cb4c70101",
+        "sha256:241e5bf7a33a54d2ab4ef56445ccbe20f42f2f53e899086180312ae97734aaf2",
+        "sha256:65ab2bc77938d7635ee8ebcb74877b18b368ee5deeee2cfeee3fc268ad1a3a5e",
+        "sha256:e5a7eb942a6a1c0becce8b00ed8f14891bf5768e79a47ca6b898d94f034dbe41"
+      ],
+      "requests_blocked": []
+    },
+    {
+      "trace_sha256": "sha256:f9d9b125484846302d77a86f229bbb385dc985cc5d1e6df647e5da2918f0e22d",
+      "observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+      "png_sha256": [
+        "sha256:f82fd8ea0888798e9d3114286fe34586df0c85330f616c5862a27056a6bbf96c",
+        "sha256:2b3b3e54e15f19e489c01ab800feda9e3ea0cf15e02090b6fcc6a382020d8964",
+        "sha256:8cc398634960f931026514256f879dd9f87c76cbce074b998a9b93c25abde12a",
+        "sha256:e3c667983b6c060d530352f907e2183ca7c27ca620fd7a8bf09db0b54b96c93e",
+        "sha256:28f23aa13226551b08292db2491ad4acbc231d400111813efe8d096ecb413e27",
+        "sha256:65079cca5898d26fdb1348f3ffb66f4bb953a51a450475950c56391227fb1ae8",
+        "sha256:805eb87066f314a4e889cc5c54cfb10989018afe27e7d568756f8b8cb4c70101",
+        "sha256:241e5bf7a33a54d2ab4ef56445ccbe20f42f2f53e899086180312ae97734aaf2",
+        "sha256:65ab2bc77938d7635ee8ebcb74877b18b368ee5deeee2cfeee3fc268ad1a3a5e",
+        "sha256:e5a7eb942a6a1c0becce8b00ed8f14891bf5768e79a47ca6b898d94f034dbe41"
+      ],
+      "requests_blocked": []
+    }
+  ],
+  "stills": [
+    {
+      "n": 361,
+      "facts": {
+        "ticks": 361,
+        "sim_seconds": 6.016667,
+        "wave_reached": 1,
+        "waves_cleared": 1,
+        "kills": 0,
+        "bosses_defeated": 0,
+        "coins": 0,
+        "cash": 7,
+        "hp_remaining": 403,
+        "max_hp": 403,
+        "tower_damage_taken": 0,
+        "first_tower_damage_wave": 0,
+        "total_damage_dealt": 0,
+        "energy_spent": 93,
+        "crits_dealt": 0,
+        "game_over": false,
+        "rng_calls": 81,
+        "rng_final_state": 2327942831,
+        "final_levels": {
+          "damage": 4,
+          "fireRate": 1,
+          "critChance": 3,
+          "critMultiplier": 0,
+          "maxHp": 3,
+          "regen": 1
+        },
+        "rejected_commands": 0,
+        "final_score": 10000,
+        "enemies": 8,
+        "enemyTypes": [
+          "normal"
+        ],
+        "shots": 1
+      },
+      "sha256": "sha256:f82fd8ea0888798e9d3114286fe34586df0c85330f616c5862a27056a6bbf96c",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 4378,
+      "facts": {
+        "ticks": 4378,
+        "sim_seconds": 72.966667,
+        "wave_reached": 3,
+        "waves_cleared": 3,
+        "kills": 48,
+        "bosses_defeated": 0,
+        "coins": 12,
+        "cash": 7,
+        "hp_remaining": 506,
+        "max_hp": 506,
+        "tower_damage_taken": 47,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 9570,
+        "energy_spent": 144,
+        "crits_dealt": 0,
+        "game_over": false,
+        "rng_calls": 847,
+        "rng_final_state": 853049797,
+        "final_levels": {
+          "damage": 5,
+          "fireRate": 1,
+          "critChance": 4,
+          "critMultiplier": 0,
+          "maxHp": 4,
+          "regen": 1
+        },
+        "rejected_commands": 0,
+        "final_score": 30048,
+        "enemies": 9,
+        "enemyTypes": [
+          "normal",
+          "fast"
+        ],
+        "shots": 1
+      },
+      "sha256": "sha256:2b3b3e54e15f19e489c01ab800feda9e3ea0cf15e02090b6fcc6a382020d8964",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 13757,
+      "facts": {
+        "ticks": 13757,
+        "sim_seconds": 229.283333,
+        "wave_reached": 7,
+        "waves_cleared": 7,
+        "kills": 172,
+        "bosses_defeated": 0,
+        "coins": 34,
+        "cash": 8,
+        "hp_remaining": 573.7776,
+        "max_hp": 610,
+        "tower_damage_taken": 773,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 48578,
+        "energy_spent": 275,
+        "crits_dealt": 5,
+        "game_over": false,
+        "rng_calls": 2624,
+        "rng_final_state": 4255256426,
+        "final_levels": {
+          "damage": 7,
+          "fireRate": 4,
+          "critChance": 4,
+          "critMultiplier": 2,
+          "maxHp": 5,
+          "regen": 2
+        },
+        "rejected_commands": 0,
+        "final_score": 70172,
+        "enemies": 10,
+        "enemyTypes": [
+          "normal",
+          "tank"
+        ],
+        "shots": 1
+      },
+      "sha256": "sha256:8cc398634960f931026514256f879dd9f87c76cbce074b998a9b93c25abde12a",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 18482,
+      "facts": {
+        "ticks": 18482,
+        "sim_seconds": 308.033333,
+        "wave_reached": 9,
+        "waves_cleared": 9,
+        "kills": 228,
+        "bosses_defeated": 0,
+        "coins": 42,
+        "cash": 11,
+        "hp_remaining": 715,
+        "max_hp": 715,
+        "tower_damage_taken": 1135,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 69952,
+        "energy_spent": 330,
+        "crits_dealt": 6,
+        "game_over": false,
+        "rng_calls": 3488,
+        "rng_final_state": 1885186634,
+        "final_levels": {
+          "damage": 8,
+          "fireRate": 4,
+          "critChance": 4,
+          "critMultiplier": 2,
+          "maxHp": 6,
+          "regen": 2
+        },
+        "rejected_commands": 0,
+        "final_score": 90228,
+        "enemies": 7,
+        "enemyTypes": [
+          "normal"
+        ],
+        "shots": 1
+      },
+      "sha256": "sha256:e3c667983b6c060d530352f907e2183ca7c27ca620fd7a8bf09db0b54b96c93e",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 21528,
+      "facts": {
+        "ticks": 21528,
+        "sim_seconds": 358.8,
+        "wave_reached": 10,
+        "waves_cleared": 10,
+        "kills": 268,
+        "bosses_defeated": 0,
+        "coins": 47,
+        "cash": 26,
+        "hp_remaining": 680.8039,
+        "max_hp": 715,
+        "tower_damage_taken": 1183,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 87014,
+        "energy_spent": 385,
+        "crits_dealt": 6,
+        "game_over": false,
+        "rng_calls": 4034,
+        "rng_final_state": 1192740564,
+        "final_levels": {
+          "damage": 9,
+          "fireRate": 5,
+          "critChance": 4,
+          "critMultiplier": 2,
+          "maxHp": 6,
+          "regen": 2
+        },
+        "rejected_commands": 0,
+        "final_score": 100268,
+        "enemies": 2,
+        "enemyTypes": [
+          "boss",
+          "normal"
+        ],
+        "shots": 0
+      },
+      "sha256": "sha256:28f23aa13226551b08292db2491ad4acbc231d400111813efe8d096ecb413e27",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 22068,
+      "facts": {
+        "ticks": 22068,
+        "sim_seconds": 367.8,
+        "wave_reached": 10,
+        "waves_cleared": 10,
+        "kills": 269,
+        "bosses_defeated": 0,
+        "coins": 47,
+        "cash": 28,
+        "hp_remaining": 538.0408,
+        "max_hp": 715,
+        "tower_damage_taken": 1335,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 91099,
+        "energy_spent": 385,
+        "crits_dealt": 7,
+        "game_over": false,
+        "rng_calls": 4052,
+        "rng_final_state": 4096154126,
+        "final_levels": {
+          "damage": 9,
+          "fireRate": 5,
+          "critChance": 4,
+          "critMultiplier": 2,
+          "maxHp": 6,
+          "regen": 2
+        },
+        "rejected_commands": 0,
+        "final_score": 100269,
+        "enemies": 1,
+        "enemyTypes": [
+          "boss"
+        ],
+        "shots": 0
+      },
+      "sha256": "sha256:65079cca5898d26fdb1348f3ffb66f4bb953a51a450475950c56391227fb1ae8",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 23714,
+      "facts": {
+        "ticks": 23714,
+        "sim_seconds": 395.233333,
+        "wave_reached": 11,
+        "waves_cleared": 11,
+        "kills": 282,
+        "bosses_defeated": 1,
+        "coins": 55,
+        "cash": 27,
+        "hp_remaining": 434.1961,
+        "max_hp": 715,
+        "tower_damage_taken": 1646,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 102373,
+        "energy_spent": 423,
+        "crits_dealt": 7,
+        "game_over": false,
+        "rng_calls": 4367,
+        "rng_final_state": 1218800261,
+        "final_levels": {
+          "damage": 10,
+          "fireRate": 5,
+          "critChance": 4,
+          "critMultiplier": 2,
+          "maxHp": 6,
+          "regen": 2
+        },
+        "rejected_commands": 0,
+        "final_score": 110282,
+        "enemies": 10,
+        "enemyTypes": [
+          "normal",
+          "tank"
+        ],
+        "shots": 1
+      },
+      "sha256": "sha256:805eb87066f314a4e889cc5c54cfb10989018afe27e7d568756f8b8cb4c70101",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 32041,
+      "facts": {
+        "ticks": 32041,
+        "sim_seconds": 534.016667,
+        "wave_reached": 15,
+        "waves_cleared": 15,
+        "kills": 413,
+        "bosses_defeated": 1,
+        "coins": 95,
+        "cash": 7,
+        "hp_remaining": 821,
+        "max_hp": 821,
+        "tower_damage_taken": 2071,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 185958,
+        "energy_spent": 735,
+        "crits_dealt": 18,
+        "game_over": false,
+        "rng_calls": 6042,
+        "rng_final_state": 2484887692,
+        "final_levels": {
+          "damage": 13,
+          "fireRate": 8,
+          "critChance": 4,
+          "critMultiplier": 4,
+          "maxHp": 7,
+          "regen": 3
+        },
+        "rejected_commands": 0,
+        "final_score": 150413,
+        "enemies": 7,
+        "enemyTypes": [
+          "ranged",
+          "tank",
+          "normal"
+        ],
+        "shots": 2
+      },
+      "sha256": "sha256:241e5bf7a33a54d2ab4ef56445ccbe20f42f2f53e899086180312ae97734aaf2",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 34867,
+      "facts": {
+        "ticks": 34867,
+        "sim_seconds": 581.116667,
+        "wave_reached": 16,
+        "waves_cleared": 16,
+        "kills": 449,
+        "bosses_defeated": 1,
+        "coins": 99,
+        "cash": 23,
+        "hp_remaining": 761.2632,
+        "max_hp": 928,
+        "tower_damage_taken": 2477,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 221415,
+        "energy_spent": 795,
+        "crits_dealt": 21,
+        "game_over": false,
+        "rng_calls": 6638,
+        "rng_final_state": 3176419056,
+        "final_levels": {
+          "damage": 13,
+          "fireRate": 8,
+          "critChance": 4,
+          "critMultiplier": 5,
+          "maxHp": 8,
+          "regen": 3
+        },
+        "rejected_commands": 0,
+        "final_score": 160449,
+        "enemies": 11,
+        "enemyTypes": [
+          "tank",
+          "normal",
+          "fast"
+        ],
+        "shots": 1
+      },
+      "sha256": "sha256:65ab2bc77938d7635ee8ebcb74877b18b368ee5deeee2cfeee3fc268ad1a3a5e",
+      "size": [
+        800,
+        800
+      ]
+    },
+    {
+      "n": 35089,
+      "facts": {
+        "ticks": 35089,
+        "sim_seconds": 584.816667,
+        "wave_reached": 16,
+        "waves_cleared": 15,
+        "kills": 453,
+        "bosses_defeated": 1,
+        "coins": 99,
+        "cash": 31,
+        "hp_remaining": 0,
+        "max_hp": 928,
+        "tower_damage_taken": 3244.1053,
+        "first_tower_damage_wave": 1,
+        "total_damage_dealt": 225855,
+        "energy_spent": 795,
+        "crits_dealt": 22,
+        "game_over": true,
+        "rng_calls": 6689,
+        "rng_final_state": 2096995007,
+        "final_levels": {
+          "damage": 13,
+          "fireRate": 8,
+          "critChance": 4,
+          "critMultiplier": 5,
+          "maxHp": 8,
+          "regen": 3
+        },
+        "rejected_commands": 0,
+        "final_score": 150453,
+        "enemies": 10,
+        "enemyTypes": [
+          "tank",
+          "normal"
+        ],
+        "shots": 0
+      },
+      "sha256": "sha256:e5a7eb942a6a1c0becce8b00ed8f14891bf5768e79a47ca6b898d94f034dbe41",
+      "size": [
+        800,
+        800
+      ]
+    }
+  ]
+}

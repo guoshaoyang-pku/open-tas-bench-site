@@ -1,0 +1,375 @@
+{
+  "id": "html5-asteroids",
+  "run_file": "submissions/runs/ext_asteroids_aim_dodge_solver_seed42.json",
+  "game_id": "ext_asteroids",
+  "source": "930301cbda83ed3b120f64b801d937d077ee2da0",
+  "run_sha256": "sha256:36cb726cdafe715a60c981efdcaa6f2f467d049c8db462dd7d634f9a7441f17e",
+  "determinism_hash": "sha256:a280dc8d1fba21da02b0f6a8a9043f2a289f63f1b33d6cbad818b8ac710f1892",
+  "actions_sha256": "sha256:6e154c46bf10c2624434377515623cbc77a92eebdd91becdea62adf18eb770ad",
+  "blobs": {
+    "vector_battle_regular.typeface.js": "sha256:d32880ab5bbff0aa81c64e379c16b90b248b5e95ce6a2bf341349a43628b652a",
+    "game.js": "sha256:e43597fb5325f1b043429b978bc2828b15ae2427d4e1176f24d54fc4395a370f",
+    "index.html": "sha256:ad2fc18dde55ff56583ded46f634e110195f96b15176155155eb29ffe62b33bf"
+  },
+  "adapter": "harness/adapters/ext_asteroids/run_asteroids.mjs",
+  "adapter_sha256": "sha256:b54ec18aea7bd3f1b1faf53e32e2d12d5b2e254353b77173e6bcfb0df4824c79",
+  "size": [
+    780,
+    540
+  ],
+  "rate": 60,
+  "seed": 42,
+  "node": "v26.3.0",
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "passes": [
+    {
+      "states": 3601,
+      "trace_sha256": "sha256:9023a7cfa166fbaab44e3d55665e2a6969dbddceb380345abce048d5d6872eec",
+      "observed_hash": "sha256:a280dc8d1fba21da02b0f6a8a9043f2a289f63f1b33d6cbad818b8ac710f1892",
+      "images": [
+        "sha256:b6cc094db23579b1df679b103027f203b0fa7c225c4bcef0342a2c38bfedaefd",
+        "sha256:3857dd38c63993b83d0d0cb33055a29b037cd61149df55e7ede84f9e1c3a1457",
+        "sha256:265555fcbfe559b0695718fcb49a6993fbbe7c45587ae73de443f31389dd23da",
+        "sha256:fc8434393c5e8f8da8a33bbaf6d954bd7bfc424de088f8433b09274bab61d177",
+        "sha256:62f9292ec6e7b4c132f78661a97d478204a2f140a6164222f2c66b00eb4e1fbc",
+        "sha256:8f9dc793caf61587764fd1706f56bd47b8382f179b66eb361f4d19ce146d42af",
+        "sha256:f90654945077db7c9849a9ec69d593a4ef5c8e5559b0babb40f5a8c768b67305",
+        "sha256:53453a16f3b5c7d672335a036b9c5540835e099ff3205c6740d8b3b47a2f9fe5",
+        "sha256:99730a8d1253d7b0e595e5f2fd9c56747bbd1ef7509a119970bbe8cb6cb6446c",
+        "sha256:a4b4ad63ca6d1bbfc2b822134a71dd8f4ac000b2c6ea8d64758d15811b41225f"
+      ]
+    },
+    {
+      "states": 3601,
+      "trace_sha256": "sha256:9023a7cfa166fbaab44e3d55665e2a6969dbddceb380345abce048d5d6872eec",
+      "observed_hash": "sha256:a280dc8d1fba21da02b0f6a8a9043f2a289f63f1b33d6cbad818b8ac710f1892",
+      "images": [
+        "sha256:b6cc094db23579b1df679b103027f203b0fa7c225c4bcef0342a2c38bfedaefd",
+        "sha256:3857dd38c63993b83d0d0cb33055a29b037cd61149df55e7ede84f9e1c3a1457",
+        "sha256:265555fcbfe559b0695718fcb49a6993fbbe7c45587ae73de443f31389dd23da",
+        "sha256:fc8434393c5e8f8da8a33bbaf6d954bd7bfc424de088f8433b09274bab61d177",
+        "sha256:62f9292ec6e7b4c132f78661a97d478204a2f140a6164222f2c66b00eb4e1fbc",
+        "sha256:8f9dc793caf61587764fd1706f56bd47b8382f179b66eb361f4d19ce146d42af",
+        "sha256:f90654945077db7c9849a9ec69d593a4ef5c8e5559b0babb40f5a8c768b67305",
+        "sha256:53453a16f3b5c7d672335a036b9c5540835e099ff3205c6740d8b3b47a2f9fe5",
+        "sha256:99730a8d1253d7b0e595e5f2fd9c56747bbd1ef7509a119970bbe8cb6cb6446c",
+        "sha256:a4b4ad63ca6d1bbfc2b822134a71dd8f4ac000b2c6ea8d64758d15811b41225f"
+      ]
+    }
+  ],
+  "reference": {
+    "trace_sha256": "sha256:9023a7cfa166fbaab44e3d55665e2a6969dbddceb380345abce048d5d6872eec",
+    "compared": 3601,
+    "exact": 3601,
+    "encoding": "JSON.stringify of each adapter state including tick 0, LF-separated, no trailing LF"
+  },
+  "samples": [
+    {
+      "n": 121,
+      "state_sha256": "sha256:b558143f6df484ec19f93c400a24f3423081f209367ea317d5f516f0547b31ce",
+      "state": {
+        "ticks": 121,
+        "fsm_state": "run",
+        "score": 0,
+        "lives": 2,
+        "total_asteroids_cfg": 2,
+        "ship": {
+          "visible": true,
+          "x": 389.991027,
+          "y": 269.537298,
+          "rot": 353.333333,
+          "vx": -0.016151,
+          "vy": -0.555086
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 2,
+        "visible_ship_bullets": 0,
+        "visible_alien_bullets": 0,
+        "sprite_count": 17
+      }
+    },
+    {
+      "n": 454,
+      "state_sha256": "sha256:e7e301acc5f9d79f95922e7bb4358b0f4f32b083c6ef1c6f0de00c6e83518cc4",
+      "state": {
+        "ticks": 454,
+        "fsm_state": "run",
+        "score": 520,
+        "lives": 2,
+        "total_asteroids_cfg": 2,
+        "ship": {
+          "visible": true,
+          "x": 56.49775,
+          "y": 481.677597,
+          "rot": 43.333333,
+          "vx": -1.739396,
+          "vy": -1.235063
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 15,
+        "visible_ship_bullets": 3,
+        "visible_alien_bullets": 0,
+        "sprite_count": 31
+      }
+    },
+    {
+      "n": 836,
+      "state_sha256": "sha256:6847a967a84095390bc6f6a7a8255a1d2b79c594ca036bcb125d82f0570db436",
+      "state": {
+        "ticks": 836,
+        "fsm_state": "run",
+        "score": 580,
+        "lives": 2,
+        "total_asteroids_cfg": 2,
+        "ship": {
+          "visible": true,
+          "x": 467.875077,
+          "y": 219.569854,
+          "rot": 80,
+          "vx": -1.739396,
+          "vy": -1.235063
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 17,
+        "visible_ship_bullets": 4,
+        "visible_alien_bullets": 0,
+        "sprite_count": 33
+      }
+    },
+    {
+      "n": 1267,
+      "state_sha256": "sha256:06905181adefd2e410f6ed0e36083f5914dbcd5e052a6cf5fcfb43350a3331c2",
+      "state": {
+        "ticks": 1267,
+        "fsm_state": "run",
+        "score": 2200,
+        "lives": 2,
+        "total_asteroids_cfg": 2,
+        "ship": {
+          "visible": true,
+          "x": 51.386403,
+          "y": 464.523948,
+          "rot": 193.333333,
+          "vx": -1.739396,
+          "vy": -1.235063
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 8,
+        "visible_ship_bullets": 1,
+        "visible_alien_bullets": 0,
+        "sprite_count": 23
+      }
+    },
+    {
+      "n": 1967,
+      "state_sha256": "sha256:e9e44d34325129c6789aa744f047bb1e46264b722ede0eb55dbb31296e0ad56d",
+      "state": {
+        "ticks": 1967,
+        "fsm_state": "run",
+        "score": 3640,
+        "lives": 2,
+        "total_asteroids_cfg": 3,
+        "ship": {
+          "visible": true,
+          "x": 155.750154,
+          "y": 524.90479,
+          "rot": 20,
+          "vx": -1.739396,
+          "vy": -1.235063
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 3,
+        "visible_ship_bullets": 1,
+        "visible_alien_bullets": 0,
+        "sprite_count": 18
+      }
+    },
+    {
+      "n": 2500,
+      "state_sha256": "sha256:54f7baa5118fdd0b9d4c2f22e6bfd7094ca918c4ce85b1ce907d59194ed5ca6b",
+      "state": {
+        "ticks": 2500,
+        "fsm_state": "run",
+        "score": 4420,
+        "lives": 2,
+        "total_asteroids_cfg": 3,
+        "ship": {
+          "visible": true,
+          "x": 421.491188,
+          "y": 159.189012,
+          "rot": 220,
+          "vx": -1.739396,
+          "vy": -1.235063
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 19,
+        "visible_ship_bullets": 5,
+        "visible_alien_bullets": 0,
+        "sprite_count": 34
+      }
+    },
+    {
+      "n": 2977,
+      "state_sha256": "sha256:1ea1d06e39d1bcb189dc5a274fe027e1731b204b9c1e4e7998bc8c877454cef4",
+      "state": {
+        "ticks": 2977,
+        "fsm_state": "player_died",
+        "score": 6220,
+        "lives": 1,
+        "total_asteroids_cfg": 3,
+        "ship": {
+          "visible": false,
+          "x": 747.144745,
+          "y": 376.69727,
+          "rot": 256.666667,
+          "vx": -1.739396,
+          "vy": -1.235063
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 15,
+        "visible_ship_bullets": 1,
+        "visible_alien_bullets": 0,
+        "sprite_count": 32
+      }
+    },
+    {
+      "n": 3502,
+      "state_sha256": "sha256:7b847bb2cda5136f91007378c98f100a65833a4d11133937d1b332329c5f5fce",
+      "state": {
+        "ticks": 3502,
+        "fsm_state": "run",
+        "score": 6940,
+        "lives": 1,
+        "total_asteroids_cfg": 3,
+        "ship": {
+          "visible": true,
+          "x": 390,
+          "y": 270,
+          "rot": 50,
+          "vx": 0,
+          "vy": 0
+        },
+        "big_alien_visible": true,
+        "visible_asteroids": 11,
+        "visible_ship_bullets": 5,
+        "visible_alien_bullets": 3,
+        "sprite_count": 26
+      }
+    },
+    {
+      "n": 3542,
+      "state_sha256": "sha256:7561cc990f91eae0a28be6a279f147f60bc4451202631f7e955f6b9e51c11612",
+      "state": {
+        "ticks": 3542,
+        "fsm_state": "run",
+        "score": 7140,
+        "lives": 1,
+        "total_asteroids_cfg": 3,
+        "ship": {
+          "visible": true,
+          "x": 390,
+          "y": 270,
+          "rot": 13.333333,
+          "vx": 0,
+          "vy": 0
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 11,
+        "visible_ship_bullets": 4,
+        "visible_alien_bullets": 3,
+        "sprite_count": 27
+      }
+    },
+    {
+      "n": 3600,
+      "state_sha256": "sha256:00d760334050cf65d8101a765fb1d22aa6e2f7ee1fcb615afe6372b64665e6de",
+      "state": {
+        "ticks": 3600,
+        "fsm_state": "run",
+        "score": 7140,
+        "lives": 1,
+        "total_asteroids_cfg": 3,
+        "ship": {
+          "visible": true,
+          "x": 390,
+          "y": 270,
+          "rot": 260,
+          "vx": 0,
+          "vy": 0
+        },
+        "big_alien_visible": false,
+        "visible_asteroids": 11,
+        "visible_ship_bullets": 3,
+        "visible_alien_bullets": 1,
+        "sprite_count": 26
+      }
+    }
+  ],
+  "frames": [
+    {
+      "n": 121,
+      "text": "飞船从中央出发，两块大陨石近在眼前",
+      "path": "gallery/html5-asteroids/0121.png",
+      "sha256": "sha256:b6cc094db23579b1df679b103027f203b0fa7c225c4bcef0342a2c38bfedaefd"
+    },
+    {
+      "n": 454,
+      "text": "沿左下角射击，场上有 15 块碎片",
+      "path": "gallery/html5-asteroids/0454.png",
+      "sha256": "sha256:3857dd38c63993b83d0d0cb33055a29b037cd61149df55e7ede84f9e1c3a1457"
+    },
+    {
+      "n": 836,
+      "text": "飞船位于右上方，朝右侧碎片群射击",
+      "path": "gallery/html5-asteroids/0836.png",
+      "sha256": "sha256:265555fcbfe559b0695718fcb49a6993fbbe7c45587ae73de443f31389dd23da"
+    },
+    {
+      "n": 1267,
+      "text": "靠近左下边界，贴近一组小碎片",
+      "path": "gallery/html5-asteroids/1267.png",
+      "sha256": "sha256:fc8434393c5e8f8da8a33bbaf6d954bd7bfc424de088f8433b09274bab61d177"
+    },
+    {
+      "n": 1967,
+      "text": "首批已清空，第二批三块大陨石入场",
+      "path": "gallery/html5-asteroids/1967.png",
+      "sha256": "sha256:62f9292ec6e7b4c132f78661a97d478204a2f140a6164222f2c66b00eb4e1fbc"
+    },
+    {
+      "n": 2500,
+      "text": "五发子弹在场，分数升到 4,420",
+      "path": "gallery/html5-asteroids/2500.png",
+      "sha256": "sha256:8f9dc793caf61587764fd1706f56bd47b8382f179b66eb361f4d19ce146d42af"
+    },
+    {
+      "n": 2977,
+      "text": "飞船被击毁，右上角只剩一架备机",
+      "path": "gallery/html5-asteroids/2977.png",
+      "sha256": "sha256:f90654945077db7c9849a9ec69d593a4ef5c8e5559b0babb40f5a8c768b67305"
+    },
+    {
+      "n": 3502,
+      "text": "重生后守在中央，向右上方的飞碟开火",
+      "path": "gallery/html5-asteroids/3502.png",
+      "sha256": "sha256:53453a16f3b5c7d672335a036b9c5540835e099ff3205c6740d8b3b47a2f9fe5"
+    },
+    {
+      "n": 3542,
+      "text": "飞碟被击落，得分从 6,940 升至 7,140",
+      "path": "gallery/html5-asteroids/3542.png",
+      "sha256": "sha256:99730a8d1253d7b0e595e5f2fd9c56747bbd1ef7509a119970bbe8cb6cb6446c"
+    },
+    {
+      "n": 3600,
+      "text": "到达一分钟时限，场上还剩 11 块陨石",
+      "path": "gallery/html5-asteroids/3600.png",
+      "sha256": "sha256:a4b4ad63ca6d1bbfc2b822134a71dd8f4ac000b2c6ea8d64758d15811b41225f"
+    }
+  ],
+  "renderer": "Unmodified upstream Canvas 2D in offline headless Chromium, original CSS background and gameplay HUD where present. No audio files or external fonts."
+}

@@ -1,0 +1,1424 @@
+{
+  "id": "out-of-office",
+  "game_id": "ext_out_of_office",
+  "run_file": "submissions/runs/ext_out_of_office_scripted_kite_aim_seed42.json",
+  "source": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+  "run_sha256": "sha256:3fcbda1d69338a7f587858cd109fad0b3532accefc21a486ebbc132d3460bba8",
+  "determinism_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+  "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+  "provenance": {
+    "upstream": "https://github.com/js13kGames/out-of-office",
+    "license": "Apache-2.0",
+    "verified_files": {
+      "LICENSE": "sha256:c8bcdf5760b024d1f7d5d8c4c1834481f8451568591ba601e28dc436efc03f85",
+      "src/00_boot.js": "sha256:cef5a266a0e224a1bb8181f09fbd75c9ccdc19ba6732c580b53fd8225aa02a91",
+      "src/10_core.js": "sha256:3cfb11bb409f549b98b34b353d572c2148cc080c0524be45a218d6d079fbb3e3",
+      "src/12_font.js": "sha256:27b7285d443b3a44c45e6d8b911fc4f3af52e225bd9efa750abed6dfbf45d74f",
+      "src/20_data.js": "sha256:63f5e6617128321b2e26772de5ecee1612f427b12c5da0a182ca7ae0d8271e7d",
+      "src/30_state.js": "sha256:dab45549e8d300fc5efbff8ffd03efbe75e492ff3aac9ddb9495b074159bcd69",
+      "src/40_sprites.js": "sha256:0be3754b864a99e5634777ce206898372c4cb91e6640b44dce83ac3676296547",
+      "src/50_meadow.js": "sha256:18569ae5b3294b93fdc902c7630eeefdabf79d7cde9daf230e84d834f0e82ca9",
+      "src/60_input.js": "sha256:4409e4f78bc7961dd06059515198db54d05616a427acaa54d882db7794144c83",
+      "src/70_player.js": "sha256:40babbfbf02513c4f48390a9c7b5db3efc4b8abba7eb735d867b0f60e4c688e4",
+      "src/72_bullets.js": "sha256:aa115c9ddff3d089d7ba03c9a37ebb02c854f61d82135377272d3631b550c037",
+      "src/74_enemies.js": "sha256:ffce59d76432d176195699d56d3c29ff9eb18ee41942034561c61a51fe300acc",
+      "src/76_wells.js": "sha256:ee85fdc7da2fae2fe6c92cb8b6736b91af51ee0876f4520b25e392d2ab084b45",
+      "src/80_draw.js": "sha256:b384818066b35a07fe329949f7db5c701d54df4a210802cc4bc8c6ecc55c1710",
+      "src/82_screens.js": "sha256:a57b8c24cb0d1a3864d56a17519012d76b8e73cefa8637bfd2d1866e996c5261",
+      "src/90_loop.js": "sha256:76af3d7adf861494f440d99a339149bd1fa81629c6aa52ac6a990b515795875f"
+    },
+    "benchmark_head": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+    "benchmark": {
+      "submissions/runs/ext_out_of_office_scripted_kite_aim_seed42.json": "sha256:3fcbda1d69338a7f587858cd109fad0b3532accefc21a486ebbc132d3460bba8",
+      "harness/adapters/ext_out_of_office/adapter.js": "sha256:cc39f9b21ed90bd0795f05748d7089f360add4bc5876b0cf212f466f6f17615e",
+      "data/leaderboard.json": "sha256:a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1"
+    },
+    "seed": 42,
+    "level_id": "meadow_normal",
+    "agent_id": "scripted_kite_aim_agent",
+    "hz": 60,
+    "actions": 10800,
+    "steps": 10791,
+    "actions_sha256": "sha256:ae925eacaa232620352b7ff66267944ddc1b1bd6c842a6b5cb8a5e5f12bed789",
+    "category": "射击、弹幕与生存",
+    "node": "v26.3.0",
+    "nice": 17,
+    "scripts": {
+      "office.cjs": "sha256:759e48bcf129d508eb97ca630ba96cf2dc685ce03c19d30ff0404eadf3daec32",
+      "common.cjs": "sha256:a6ade4ee4bbea7a0973a20ea1ae03c7bd991bafecf5ecb2a07697a2243d80741",
+      "run.sh": "sha256:811d9b0185f55edc141b092d1ca39d1675ce828da4066a6bfd2241ed6b3fa27a"
+    }
+  },
+  "canvasInfo": {
+    "version": "0.1.100",
+    "binary": [
+      {
+        "name": "skia.darwin-arm64.node",
+        "sha256": "sha256:a9c429727b4a133e34e60c5ffa7f701541ffe941afa9574abe6273a1648c342d"
+      }
+    ]
+  },
+  "method": "One reference and two fresh rendered VMs. Unchanged repository adapter source and step / computeHash. Original render() on every non-perk tick. Real Canvas 2D provided via VM document. Render uses a copy of flower growth and restores PRNG state, retaining native banner countdown. Every adapter observation and metric checked against the reference. Complete raw RGBA streams and every sampled PNG identical across rendered passes.",
+  "excluded": [
+    "14_audio.js",
+    "16_music.js"
+  ],
+  "silent_stub_sha256": "sha256:ca184fe9d71383a01842e0ff02de710708f0d6bbdf96e7a0bd9decad50a6a40d",
+  "passes": [
+    {
+      "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+      "metrics": {
+        "st": "play",
+        "t": 10791,
+        "tm": 10777,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1868,
+        "lvl": 10,
+        "xp": 7912,
+        "bosses": 1,
+        "best_combo": 1796,
+        "enemies_alive": 709,
+        "wells_alive": 6,
+        "ash_pct": 17,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 53.35,
+        "player_y": 886.9,
+        "prng_state": 99555567,
+        "actions_taken": 10800
+      },
+      "trace_sha256": "sha256:4d8bbf1cedec923e2db6a35ac153fe2703771e3b7f623191b55dbc260f95a574",
+      "draws": 0,
+      "rngRestores": 0,
+      "all_rgba_sha256": null,
+      "candidates": 0
+    },
+    {
+      "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+      "metrics": {
+        "st": "play",
+        "t": 10791,
+        "tm": 10777,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1868,
+        "lvl": 10,
+        "xp": 7912,
+        "bosses": 1,
+        "best_combo": 1796,
+        "enemies_alive": 709,
+        "wells_alive": 6,
+        "ash_pct": 17,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 53.35,
+        "player_y": 886.9,
+        "prng_state": 99555567,
+        "actions_taken": 10800
+      },
+      "trace_sha256": "sha256:4d8bbf1cedec923e2db6a35ac153fe2703771e3b7f623191b55dbc260f95a574",
+      "draws": 10791,
+      "rngRestores": 192,
+      "all_rgba_sha256": "sha256:73d4acb68b0676911284fffb5f8c9678df621e7ca08127c3c5d350cdde0380aa",
+      "candidates": 259
+    },
+    {
+      "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+      "metrics": {
+        "st": "play",
+        "t": 10791,
+        "tm": 10777,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1868,
+        "lvl": 10,
+        "xp": 7912,
+        "bosses": 1,
+        "best_combo": 1796,
+        "enemies_alive": 709,
+        "wells_alive": 6,
+        "ash_pct": 17,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 53.35,
+        "player_y": 886.9,
+        "prng_state": 99555567,
+        "actions_taken": 10800
+      },
+      "trace_sha256": "sha256:4d8bbf1cedec923e2db6a35ac153fe2703771e3b7f623191b55dbc260f95a574",
+      "draws": 10791,
+      "rngRestores": 192,
+      "all_rgba_sha256": "sha256:73d4acb68b0676911284fffb5f8c9678df621e7ca08127c3c5d350cdde0380aa",
+      "candidates": 259
+    }
+  ],
+  "events": [
+    {
+      "i": 408,
+      "tick": 408,
+      "st": "perk",
+      "wave": 1,
+      "kills": 40,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 409,
+      "t": 408,
+      "action": "P:2",
+      "options": [
+        "SUPERNUMERARY",
+        "COLOURFAST",
+        "HARD LIGHT"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 409,
+      "tick": 408,
+      "st": "play",
+      "wave": 1,
+      "kills": 40,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 1084,
+      "tick": 1083,
+      "st": "perk",
+      "wave": 1,
+      "kills": 70,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 1085,
+      "t": 1083,
+      "action": "P:0",
+      "options": [
+        "SECOND WIND",
+        "A SNACK",
+        "OVERTIME"
+      ],
+      "chosen": "SECOND WIND"
+    },
+    {
+      "i": 1085,
+      "tick": 1083,
+      "st": "play",
+      "wave": 1,
+      "kills": 70,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 1807,
+      "tick": 1805,
+      "st": "play",
+      "wave": 2,
+      "kills": 113,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 1949,
+      "tick": 1947,
+      "st": "perk",
+      "wave": 2,
+      "kills": 136,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 1950,
+      "t": 1947,
+      "action": "P:1",
+      "options": [
+        "LONG BLINK",
+        "GALLOP",
+        "FULL SPECTRUM"
+      ],
+      "chosen": "GALLOP"
+    },
+    {
+      "i": 1950,
+      "tick": 1947,
+      "st": "play",
+      "wave": 2,
+      "kills": 136,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 2321,
+      "tick": 2318,
+      "st": "perk",
+      "wave": 2,
+      "kills": 196,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 2322,
+      "t": 2318,
+      "action": "P:1",
+      "options": [
+        "GLITTER HOOVES",
+        "FROSTBITE",
+        "LONG SHOT"
+      ],
+      "chosen": "FROSTBITE"
+    },
+    {
+      "i": 2322,
+      "tick": 2318,
+      "st": "play",
+      "wave": 2,
+      "kills": 196,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 2814,
+      "tick": 2810,
+      "st": "perk",
+      "wave": 2,
+      "kills": 278,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 2815,
+      "t": 2810,
+      "action": "P:0",
+      "options": [
+        "STEADY HOOVES",
+        "AMMO BELT",
+        "SHARP HORN"
+      ],
+      "chosen": "STEADY HOOVES"
+    },
+    {
+      "i": 2815,
+      "tick": 2810,
+      "st": "play",
+      "wave": 2,
+      "kills": 278,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 3601,
+      "tick": 3596,
+      "st": "perk",
+      "wave": 2,
+      "kills": 420,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 3602,
+      "t": 3596,
+      "action": "P:2",
+      "options": [
+        "STEADY HOOVES",
+        "FULL SPECTRUM",
+        "HORN OF PLENTY"
+      ],
+      "chosen": "HORN OF PLENTY"
+    },
+    {
+      "i": 3602,
+      "tick": 3596,
+      "st": "play",
+      "wave": 2,
+      "kills": 420,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 3612,
+      "tick": 3606,
+      "st": "play",
+      "wave": 3,
+      "kills": 420,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 4735,
+      "tick": 4729,
+      "st": "perk",
+      "wave": 3,
+      "kills": 609,
+      "hp": 100,
+      "bosses": 0
+    },
+    {
+      "i": 4736,
+      "t": 4729,
+      "action": "P:2",
+      "options": [
+        "GLASS HORN",
+        "GALLOP",
+        "THICK HIDE"
+      ],
+      "chosen": "THICK HIDE"
+    },
+    {
+      "i": 4736,
+      "tick": 4729,
+      "st": "play",
+      "wave": 3,
+      "kills": 609,
+      "hp": 130,
+      "bosses": 0
+    },
+    {
+      "i": 5414,
+      "tick": 5407,
+      "st": "play",
+      "wave": 4,
+      "kills": 728,
+      "hp": 130,
+      "bosses": 0
+    },
+    {
+      "i": 5885,
+      "tick": 5878,
+      "st": "play",
+      "wave": 4,
+      "kills": 810,
+      "hp": 122.32,
+      "bosses": 0
+    },
+    {
+      "i": 6078,
+      "tick": 6071,
+      "st": "play",
+      "wave": 4,
+      "kills": 857,
+      "hp": 114.64,
+      "bosses": 0
+    },
+    {
+      "i": 6100,
+      "tick": 6093,
+      "st": "play",
+      "wave": 4,
+      "kills": 860,
+      "hp": 106.96,
+      "bosses": 0
+    },
+    {
+      "i": 6123,
+      "tick": 6116,
+      "st": "play",
+      "wave": 4,
+      "kills": 864,
+      "hp": 99.28,
+      "bosses": 0
+    },
+    {
+      "i": 6350,
+      "tick": 6343,
+      "st": "perk",
+      "wave": 4,
+      "kills": 913,
+      "hp": 99.28,
+      "bosses": 0
+    },
+    {
+      "i": 6351,
+      "t": 6343,
+      "action": "P:2",
+      "options": [
+        "COLOURFAST",
+        "LONG BLINK",
+        "HARD LIGHT"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 6351,
+      "tick": 6343,
+      "st": "play",
+      "wave": 4,
+      "kills": 913,
+      "hp": 99.28,
+      "bosses": 0
+    },
+    {
+      "i": 6753,
+      "tick": 6745,
+      "st": "play",
+      "wave": 4,
+      "kills": 983,
+      "hp": 91.6,
+      "bosses": 0
+    },
+    {
+      "i": 6887,
+      "tick": 6879,
+      "st": "play",
+      "wave": 4,
+      "kills": 1007,
+      "hp": 83.92,
+      "bosses": 0
+    },
+    {
+      "i": 6907,
+      "tick": 6899,
+      "st": "play",
+      "wave": 4,
+      "kills": 1013,
+      "hp": 76.24,
+      "bosses": 0
+    },
+    {
+      "i": 7034,
+      "tick": 7026,
+      "st": "play",
+      "wave": 4,
+      "kills": 1034,
+      "hp": 68.56,
+      "bosses": 0
+    },
+    {
+      "i": 7216,
+      "tick": 7208,
+      "st": "play",
+      "wave": 5,
+      "kills": 1072,
+      "hp": 68.56,
+      "bosses": 0
+    },
+    {
+      "i": 7379,
+      "tick": 7371,
+      "st": "play",
+      "wave": 5,
+      "kills": 1104,
+      "hp": 60.56,
+      "bosses": 0
+    },
+    {
+      "i": 7465,
+      "tick": 7457,
+      "st": "play",
+      "wave": 5,
+      "kills": 1120,
+      "hp": 52.56,
+      "bosses": 0
+    },
+    {
+      "i": 7580,
+      "tick": 7572,
+      "st": "play",
+      "wave": 5,
+      "kills": 1140,
+      "hp": 44.56,
+      "bosses": 0
+    },
+    {
+      "i": 7650,
+      "tick": 7642,
+      "st": "play",
+      "wave": 5,
+      "kills": 1155,
+      "hp": 36.56,
+      "bosses": 0
+    },
+    {
+      "i": 7695,
+      "tick": 7687,
+      "st": "play",
+      "wave": 5,
+      "kills": 1170,
+      "hp": 28.56,
+      "bosses": 0
+    },
+    {
+      "i": 7808,
+      "tick": 7800,
+      "st": "play",
+      "wave": 5,
+      "kills": 1191,
+      "hp": 20.56,
+      "bosses": 0
+    },
+    {
+      "i": 7935,
+      "tick": 7927,
+      "st": "play",
+      "wave": 5,
+      "kills": 1203,
+      "hp": 20.56,
+      "bosses": 1
+    },
+    {
+      "i": 8510,
+      "tick": 8502,
+      "st": "perk",
+      "wave": 5,
+      "kills": 1332,
+      "hp": 20.56,
+      "bosses": 1
+    },
+    {
+      "i": 8511,
+      "t": 8502,
+      "action": "P:2",
+      "options": [
+        "A SNACK",
+        "FULL SPECTRUM",
+        "THICK HIDE"
+      ],
+      "chosen": "THICK HIDE"
+    },
+    {
+      "i": 8511,
+      "tick": 8502,
+      "st": "play",
+      "wave": 5,
+      "kills": 1332,
+      "hp": 50.56,
+      "bosses": 1
+    },
+    {
+      "i": 8753,
+      "tick": 8744,
+      "st": "play",
+      "wave": 5,
+      "kills": 1394,
+      "hp": 42.56,
+      "bosses": 1
+    },
+    {
+      "i": 8776,
+      "tick": 8767,
+      "st": "play",
+      "wave": 5,
+      "kills": 1399,
+      "hp": 34.56,
+      "bosses": 1
+    },
+    {
+      "i": 8818,
+      "tick": 8809,
+      "st": "play",
+      "wave": 5,
+      "kills": 1410,
+      "hp": 26.56,
+      "bosses": 1
+    },
+    {
+      "i": 8868,
+      "tick": 8859,
+      "st": "play",
+      "wave": 5,
+      "kills": 1419,
+      "hp": 18.56,
+      "bosses": 1
+    },
+    {
+      "i": 9028,
+      "tick": 9019,
+      "st": "play",
+      "wave": 6,
+      "kills": 1458,
+      "hp": 18.56,
+      "bosses": 1
+    },
+    {
+      "i": 9289,
+      "tick": 9280,
+      "st": "play",
+      "wave": 6,
+      "kills": 1512,
+      "hp": 10.24,
+      "bosses": 1
+    },
+    {
+      "i": 9316,
+      "tick": 9307,
+      "st": "play",
+      "wave": 6,
+      "kills": 1517,
+      "hp": 1.92,
+      "bosses": 1
+    },
+    {
+      "i": 10314,
+      "tick": 10305,
+      "st": "play",
+      "wave": 6,
+      "kills": 1737,
+      "hp": 60,
+      "bosses": 1
+    }
+  ],
+  "samples": [
+    {
+      "n": 225,
+      "action_index": 225,
+      "action": "F@219,157",
+      "metrics": {
+        "st": "play",
+        "t": 225,
+        "tm": 225,
+        "dead": 0,
+        "wave": 1,
+        "kills": 19,
+        "lvl": 1,
+        "xp": 24,
+        "bosses": 0,
+        "best_combo": 19,
+        "enemies_alive": 5,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1280,
+        "player_y": 720,
+        "prng_state": 541018415,
+        "actions_taken": 225
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 19,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          160,
+          90
+        ],
+        "aim": [
+          219,
+          157
+        ],
+        "visible": 5,
+        "bosses": [],
+        "banner": null,
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:9cf43b53af66a946a42400184ec36c23d691838ab0a9a8f20d59453eb2a06a9b",
+      "rgba_sha256": "sha256:9de5825ef2ab2c315424e9b960b299831f2ad3d74448cb1b27d46a34a1552637",
+      "sha256": "sha256:0f9003cca31518434ffa571686139d73e55cea47a36817e408c72d7b6a46edfd",
+      "path": "gallery/out-of-office/tick-00225.png",
+      "text": "第 225 步　·　第一波，朝右下方的墨井发射彩虹弹"
+    },
+    {
+      "n": 945,
+      "action_index": 946,
+      "action": "F@61,82",
+      "metrics": {
+        "st": "play",
+        "t": 945,
+        "tm": 941,
+        "dead": 0,
+        "wave": 1,
+        "kills": 58,
+        "lvl": 2,
+        "xp": 122,
+        "bosses": 0,
+        "best_combo": 48,
+        "enemies_alive": 38,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1351.24,
+        "player_y": 788.34,
+        "prng_state": 821338898,
+        "actions_taken": 946
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "YELLOW ARC",
+        "ammo": 18,
+        "combo": 7,
+        "rails": 0,
+        "bolts": 3,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          160.0000000000009,
+          90.00000000000045
+        ],
+        "aim": [
+          61,
+          82
+        ],
+        "visible": 14,
+        "bosses": [],
+        "banner": null,
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:31179c3ceb9c8b4154f84178005bb4ca013ff028443087e3ac3722ca3b79790d",
+      "rgba_sha256": "sha256:bf1a63290b9f01b9e24ddb053851ddcdad6ac0cc65f78a0177219838d074d873",
+      "sha256": "sha256:11d81c8a9579fa7c7aafbd4eeadfa95cdc6f44a297c28988b20f94a16133c333",
+      "path": "gallery/out-of-office/tick-00945.png",
+      "text": "第 945 步　·　黄色电弧连向左侧敌群"
+    },
+    {
+      "n": 1083,
+      "action_index": 1084,
+      "action": "F@75,41",
+      "metrics": {
+        "st": "perk",
+        "t": 1083,
+        "tm": 1079,
+        "dead": 0,
+        "wave": 1,
+        "kills": 70,
+        "lvl": 3,
+        "xp": 138,
+        "bosses": 0,
+        "best_combo": 48,
+        "enemies_alive": 44,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1410.27,
+        "player_y": 840.12,
+        "prng_state": 1322800457,
+        "actions_taken": 1084
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "YELLOW ARC",
+        "ammo": 8,
+        "combo": 19,
+        "rails": 0,
+        "bolts": 3,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          160.0087819864225,
+          90.004515215443
+        ],
+        "aim": [
+          75,
+          41
+        ],
+        "visible": 2,
+        "bosses": [],
+        "banner": null,
+        "options": [
+          "SECOND WIND",
+          "A SNACK",
+          "OVERTIME"
+        ],
+        "lit": 0
+      },
+      "state_sha256": "sha256:fd989983d18fdae3e0c557c56c31be320004f7aba467861a0160e447c736b8a3",
+      "rgba_sha256": "sha256:058c302847e74b331dfa927c3e3c8afec140efb433aee8cd63b8fce24cb0d61e",
+      "sha256": "sha256:8e8e38a15d72ea1d154f92e8dc57abda88b28c59a01354c745e36f645a4005a3",
+      "path": "gallery/out-of-office/tick-01083.png",
+      "text": "第 1,083 步　·　升到 3 级，随后选下左侧的 SECOND WIND"
+    },
+    {
+      "n": 1805,
+      "action_index": 1807,
+      "action": "F@80,76",
+      "metrics": {
+        "st": "play",
+        "t": 1805,
+        "tm": 1801,
+        "dead": 0,
+        "wave": 2,
+        "kills": 113,
+        "lvl": 3,
+        "xp": 204,
+        "bosses": 0,
+        "best_combo": 48,
+        "enemies_alive": 73,
+        "wells_alive": 2,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1396.9,
+        "player_y": 779.63,
+        "prng_state": 2139825741,
+        "actions_taken": 1807
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 41,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          161.04022314848226,
+          89.99999080185012
+        ],
+        "aim": [
+          80,
+          76
+        ],
+        "visible": 21,
+        "bosses": [],
+        "banner": "WAVE 2: MOTH",
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:f5dffca93da6c1a1251b24bdcb63933b36cbfe79a51704c27e0bd3f8f7e34130",
+      "rgba_sha256": "sha256:fcbd0ff1e7d21c8de5c5bcee22e01db34f28f4e9a5a32d44a27da10a1b23d6f2",
+      "sha256": "sha256:93d109d08d9992417a39676f6d9bb9cc927acd4a4cc5c72b611fd03be7e7811a",
+      "path": "gallery/out-of-office/tick-01805.png",
+      "text": "第 1,805 步　·　第二波开始，向左扫射迎面而来的敌群"
+    },
+    {
+      "n": 4425,
+      "action_index": 4431,
+      "action": "F@81,82",
+      "metrics": {
+        "st": "play",
+        "t": 4425,
+        "tm": 4421,
+        "dead": 0,
+        "wave": 3,
+        "kills": 551,
+        "lvl": 7,
+        "xp": 1808,
+        "bosses": 0,
+        "best_combo": 479,
+        "enemies_alive": 67,
+        "wells_alive": 3,
+        "ash_pct": 1,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1240.4,
+        "player_y": 682.14,
+        "prng_state": 1068941060,
+        "actions_taken": 4431
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 479,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          162.54819434353954,
+          89.62171865198638
+        ],
+        "aim": [
+          81,
+          82
+        ],
+        "visible": 22,
+        "bosses": [],
+        "banner": null,
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:62056b79ab81f8be3d8a374cf7cab1f6325134bc6a2ef7384e2599c42c93f97d",
+      "rgba_sha256": "sha256:bfdb47f2d4ad2d93084bca3895098ded719e7f09bec98a900d73d747b5a9278f",
+      "sha256": "sha256:bbdd69a68ee600519501dd48f32d644911b2ca2459badb91f0bc217966b27f1b",
+      "path": "gallery/out-of-office/tick-04425.png",
+      "text": "第 4,425 步　·　第三波，沿失去颜色的草地边缘向左射击"
+    },
+    {
+      "n": 6900,
+      "action_index": 6908,
+      "action": "W,A,F@233,80",
+      "metrics": {
+        "st": "play",
+        "t": 6900,
+        "tm": 6896,
+        "dead": 0,
+        "wave": 4,
+        "kills": 1013,
+        "lvl": 9,
+        "xp": 3775,
+        "bosses": 0,
+        "best_combo": 941,
+        "enemies_alive": 173,
+        "wells_alive": 4,
+        "ash_pct": 3,
+        "player_hp": 76.24,
+        "player_mhp": 130,
+        "player_x": 802.33,
+        "player_y": 953.22,
+        "prng_state": 147677786,
+        "actions_taken": 6908
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 941,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 19,
+        "rush": 0,
+        "shake": 4,
+        "blinks": 3,
+        "player": [
+          158.3749625084331,
+          82.11512972089884
+        ],
+        "aim": [
+          233,
+          80
+        ],
+        "visible": 26,
+        "bosses": [],
+        "banner": "UNLOCKED: A THOUSAND",
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:0eb7361ad0a4de9db3feb84fb237ad6a8900fe3bc9f10e582549b4b836d14d8c",
+      "rgba_sha256": "sha256:f4040047e5b695729815e7d2a853329e4ecd7460d96a7213f07743a2a2a1b8e9",
+      "sha256": "sha256:5b84f47c00da3a69129d5b0dfa9be6fa3d91bb5455b002f659acde4deb661645",
+      "path": "gallery/out-of-office/tick-06900.png",
+      "text": "第 6,900 步　·　第四波，击杀数已过千，向左上方撤退"
+    },
+    {
+      "n": 7245,
+      "action_index": 7253,
+      "action": "A,F@248,81",
+      "metrics": {
+        "st": "play",
+        "t": 7245,
+        "tm": 7241,
+        "dead": 0,
+        "wave": 5,
+        "kills": 1082,
+        "lvl": 9,
+        "xp": 4104,
+        "bosses": 0,
+        "best_combo": 1010,
+        "enemies_alive": 200,
+        "wells_alive": 5,
+        "ash_pct": 3,
+        "player_hp": 68.56,
+        "player_mhp": 130,
+        "player_x": 668.32,
+        "player_y": 981.57,
+        "prng_state": 87003305,
+        "actions_taken": 7253
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1010,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          158.87132212177215,
+          88.03524936592544
+        ],
+        "aim": [
+          248,
+          81
+        ],
+        "visible": 20,
+        "bosses": [
+          {
+            "name": "CENSOR",
+            "hp": 180,
+            "max": 180,
+            "x": 67.74162856315326,
+            "y": 158.2556475984378
+          }
+        ],
+        "banner": "WAVE 5: CENSOR",
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:1b8501533f934ddb4209658a58ac15c52dcb8eb03d6d773e0e361d196a22a1ff",
+      "rgba_sha256": "sha256:f894e0cb212bf1412dce6a4f132f2a9fc31803ae64df50557aeedffe2a0d738d",
+      "sha256": "sha256:c448ebc04a088359fe7dd31c2f54914929f31e39cb646eb5ff853a15700a4591",
+      "path": "gallery/out-of-office/tick-07245.png",
+      "text": "第 7,245 步　·　第五波，首领 CENSOR 从左下方进入视野"
+    },
+    {
+      "n": 7800,
+      "action_index": 7808,
+      "action": "A,S,F@204,133",
+      "metrics": {
+        "st": "play",
+        "t": 7800,
+        "tm": 7796,
+        "dead": 0,
+        "wave": 5,
+        "kills": 1191,
+        "lvl": 9,
+        "xp": 4563,
+        "bosses": 0,
+        "best_combo": 1119,
+        "enemies_alive": 279,
+        "wells_alive": 5,
+        "ash_pct": 4,
+        "player_hp": 20.56,
+        "player_mhp": 130,
+        "player_x": 413.76,
+        "player_y": 851.05,
+        "prng_state": 364813709,
+        "actions_taken": 7808
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1119,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 20,
+        "rush": 0,
+        "shake": 5,
+        "blinks": 3,
+        "player": [
+          153.8371901003248,
+          94.07944535081356
+        ],
+        "aim": [
+          204,
+          133
+        ],
+        "visible": 50,
+        "bosses": [
+          {
+            "name": "CENSOR",
+            "hp": 73.75,
+            "max": 180,
+            "x": 242.19394332142286,
+            "y": 101.35126116904848
+          }
+        ],
+        "banner": null,
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:44329dfc3f2c8476291e8e452af851b7e8639e2c5373cee97f481b5f0406af0a",
+      "rgba_sha256": "sha256:4bce485426e60cfb6977dd974a99b0a8a37cbd1a4e83b2886a3544a2500071a0",
+      "sha256": "sha256:c6b4c44d95f99a1f551a0d0d861474d8b11edd2631322df74f2d6b25d85ec215",
+      "path": "gallery/out-of-office/tick-07800.png",
+      "text": "第 7,800 步　·　首领逼到右侧，独角兽还剩 20.56 点生命"
+    },
+    {
+      "n": 7950,
+      "action_index": 7958,
+      "action": "A,F@237,64",
+      "metrics": {
+        "st": "play",
+        "t": 7950,
+        "tm": 7936,
+        "dead": 0,
+        "wave": 5,
+        "kills": 1207,
+        "lvl": 9,
+        "xp": 4769,
+        "bosses": 1,
+        "best_combo": 1135,
+        "enemies_alive": 305,
+        "wells_alive": 5,
+        "ash_pct": 4,
+        "player_hp": 20.56,
+        "player_mhp": 130,
+        "player_x": 324.86,
+        "player_y": 892.25,
+        "prng_state": 2103960621,
+        "actions_taken": 7958
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1135,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          155.8486619197564,
+          88.48426498945082
+        ],
+        "aim": [
+          237,
+          64
+        ],
+        "visible": 57,
+        "bosses": [],
+        "banner": "UNLOCKED: OFFICE CLOSED",
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:01f94884f38103250326bef82d8a2a8ef36252b4c127d8679d637287f2dae917",
+      "rgba_sha256": "sha256:df86d43c2554b399a0ad28b2fdb578c7b174a76d3585b85a4185cb52a2b57d06",
+      "sha256": "sha256:edf4b4461bd312092360d1a930b0634aa91c3b6e074bceeb3555363a6b153e8f",
+      "path": "gallery/out-of-office/tick-07950.png",
+      "text": "第 7,950 步　·　首领已倒下，解锁 OFFICE CLOSED"
+    },
+    {
+      "n": 10200,
+      "action_index": 10209,
+      "action": "A,S,F@91,92",
+      "metrics": {
+        "st": "play",
+        "t": 10200,
+        "tm": 10186,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1729,
+        "lvl": 10,
+        "xp": 7097,
+        "bosses": 1,
+        "best_combo": 1657,
+        "enemies_alive": 588,
+        "wells_alive": 6,
+        "ash_pct": 13,
+        "player_hp": 1.92,
+        "player_mhp": 160,
+        "player_x": 6,
+        "player_y": 173.42,
+        "prng_state": 295924843,
+        "actions_taken": 10209
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1657,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          53.99999999992388,
+          99.0217272167657
+        ],
+        "aim": [
+          91,
+          92
+        ],
+        "visible": 135,
+        "bosses": [],
+        "banner": null,
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:5d478fde728e351b42320d01a397a9b41421c691672b1a9937fabbd2e31c7402",
+      "rgba_sha256": "sha256:7eb40fe1037c5ee6f9832c958f4dd4877d0b4d9f14f13e6aa09d5142703a6d7b",
+      "sha256": "sha256:22be7b479369064f5e7e84cbbb85b4faa8027dc8714f623704c4fee3b37ffb35",
+      "path": "gallery/out-of-office/tick-10200.png",
+      "text": "第 10,200 步　·　第六波，退到左侧边界，生命只剩 1.92"
+    },
+    {
+      "n": 10305,
+      "action_index": 10314,
+      "action": "A,S,F@66,69",
+      "metrics": {
+        "st": "play",
+        "t": 10305,
+        "tm": 10291,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1737,
+        "lvl": 10,
+        "xp": 7174,
+        "bosses": 1,
+        "best_combo": 1665,
+        "enemies_alive": 618,
+        "wells_alive": 6,
+        "ash_pct": 13,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 6,
+        "player_y": 299.54,
+        "prng_state": 1495636389,
+        "actions_taken": 10314
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1665,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 120,
+        "rush": 0,
+        "shake": 5,
+        "blinks": 3,
+        "player": [
+          53.99999999999997,
+          96.89212003512887
+        ],
+        "aim": [
+          66,
+          69
+        ],
+        "visible": 156,
+        "bosses": [],
+        "banner": "SECOND WIND",
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:4c91758d6c2957bbdccfb1e2b79c5c1496b54e270c2e18b9efdd437e81c4d2bf",
+      "rgba_sha256": "sha256:5b9ddfe700dac86d9b30355f0e4f2e118c84cf410cb1ce94d281ae542ae0c048",
+      "sha256": "sha256:e2798518e28a304526be7523ef05ccc9ac108b69618eef5d97aed526d210f18f",
+      "path": "gallery/out-of-office/tick-10305.png",
+      "text": "第 10,305 步　·　SECOND WIND 触发，生命回到 60"
+    },
+    {
+      "n": 10791,
+      "action_index": 10800,
+      "action": "S,D,F@107,15",
+      "metrics": {
+        "st": "play",
+        "t": 10791,
+        "tm": 10777,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1868,
+        "lvl": 10,
+        "xp": 7912,
+        "bosses": 1,
+        "best_combo": 1796,
+        "enemies_alive": 709,
+        "wells_alive": 6,
+        "ash_pct": 17,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 53.35,
+        "player_y": 886.9,
+        "prng_state": 99555567,
+        "actions_taken": 10800
+      },
+      "display": {
+        "difficulty": "NORMAL",
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1796,
+        "rails": 0,
+        "bolts": 0,
+        "frz": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 0,
+        "rush": 0,
+        "shake": 0,
+        "blinks": 3,
+        "player": [
+          101.35097397793776,
+          94.14535126772114
+        ],
+        "aim": [
+          107,
+          15
+        ],
+        "visible": 24,
+        "bosses": [],
+        "banner": null,
+        "options": [],
+        "lit": 0
+      },
+      "state_sha256": "sha256:13a0576f412c2c1bc410a38d6231189d2963a953a0ff74a0e376b3c0ed16acaa",
+      "rgba_sha256": "sha256:74aa839c33f4ae339500192adde329d39d164d925f82ee04906295a40ece056e",
+      "sha256": "sha256:3cce5c83aa8a19636e722d6e922ecc19d979b978292390f80e0cbf1aed2aeba9",
+      "path": "gallery/out-of-office/tick-10791.png",
+      "text": "第 10,791 步　·　输入结束，独角兽仍在移动射击，累计 1,868 杀"
+    }
+  ],
+  "native_size": [
+    320,
+    180
+  ],
+  "limitations": "普通难度，种子 42。榜单到 10,800 条输入结束，含 9 次不推进帧数的升级选择，未通关。原生画布 320 × 180，场地边界外原本为深色。绘制时隔离花朵生长数组并恢复随机数状态，避免影响榜单轨迹。仅展示选帧。",
+  "coverage": "game",
+  "license_text": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright 2026 Raimon Ràfols Montané\n   \n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n",
+  "selection_sha256": "sha256:6d7263b08cdfd27a4366f44b05774c3b61d839ffa1492a4925a152b83ec18936"
+}

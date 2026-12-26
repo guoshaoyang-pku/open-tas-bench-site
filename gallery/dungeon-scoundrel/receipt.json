@@ -1,0 +1,3072 @@
+{
+  "game_id": "ext_js_dungeonscoundrel",
+  "run_file": "submissions/runs/ext_js_dungeonscoundrel_classic_hard_tactical_scoundrel_seed42.json",
+  "run_sha256": "sha256:15652dc71b7d33e5e21736b35cad6945be40d2326f34b0462fbfc0547d4117dd",
+  "agent_id": "ext_js_dungeonscoundrel_tactical_scoundrel",
+  "level_id": "classic-hard-clear-v1",
+  "rng_seed": 42,
+  "source": "ea1642b5b0e094d887abc5e55015699a46e05f37c",
+  "source_equals_git_head": false,
+  "upstream_commit": "ea1642b5b0e094d887abc5e5508c24969ca23cc0",
+  "upstream_version": "1.8.3",
+  "upstream_repo": "https://github.com/ehgzao/DungeonScoundrel",
+  "license": "MIT License\n\nCopyright (c) 2025 Dungeon Scoundrel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+  "provenance": "The 41-character submission value also appears in run_and_verify.py. The local checkout and adapter UPSTREAM.md agree on the distinct 40-character Git pin. Every file loaded from public/ was checked against its Git blob. The index digest is before removal of network hints and optional script tags.",
+  "upstream_md_sha256": "sha256:263dbac6022ccf5b6cd340f4ed5de80041b7fa0eeb99eb649f4c3bfc2d146031",
+  "adapter_sha256": "sha256:4932c9c77161d23f49c363ffb0f498123daad312b1ec5de341ffc540d35ecf7c",
+  "adapter_helpers_sha256": "sha256:27a8b08841401ae81b4dd30154e11980fae3893addfbeab99d9efc81a4177476",
+  "assets_sha256": {
+    "assets/images/avatar-scoundrel.webp": "sha256:bd365775320ac8b48ab4d808bcfe97663f94ccad9455b9de0bf78bb0ed407895",
+    "assets/images/dungeon-bg.webp": "sha256:c6192161f8e34b1cacacd59bf307a2f189c82ca7286057f70a9225cad5b34bc5",
+    "assets/images/title-logo.webp": "sha256:41b504a1a1c8e336a591049eb4ea5e9d01266bd3063130fbdaf1fb63d6f83263",
+    "index.html": "sha256:7dde3f679b6e204a5181782bc8faa1aad919e8a5d03f0bb0d690d716ed2728e6",
+    "src/js/config/game-constants.js": "sha256:71a84d66811e1550397bfb5b5f2732082adeaf7075a54ba4c5e1731845d07fc3",
+    "src/js/core/silent-logging.js": "sha256:3c07d23476342d8512d0c56b43b57e8a4d2e384815a1b69436fd80bb49a9df69",
+    "src/js/data/adventures.js": "sha256:7bbbb7a25b50fba72df5376394a6af082dc0226d85f29a5de0d2b27e0788b61a",
+    "src/js/data/game-data.js": "sha256:4a241c32321afa0bc4833c0e5d066954278cbfdb4bb26797d14cfdb686a78fc9",
+    "src/js/game.js": "sha256:65ecb93f4e03b6f8218117e5cd1e33b0acd5b37452557665f99e77fec57f622d",
+    "src/js/modules/game-classes.js": "sha256:9a89df152e0904b3c810a90e8dde93d341533ee806775ec4f9e1ced6cc33dbc6",
+    "src/js/modules/game-combat.js": "sha256:0ec1017f2fc04f0b288a7a160f0e2154e17cc885ebf0c71554d4ce8a6dd63253",
+    "src/js/modules/game-deck.js": "sha256:68e4ee85fbb08ff9641f4a0243e63e2227a19692d86cacddfa469e903cbfee4f",
+    "src/js/modules/game-economy.js": "sha256:bceb39d6df1847a7980c8f3077d08a0a0c39a5b402669ed770a7e595c51e1350",
+    "src/js/modules/game-events.js": "sha256:bb26981291c19fc9fbfb3a8f09192b431fa3936ce46f848e9ed03c4601f2f2c4",
+    "src/js/modules/game-relics.js": "sha256:76fe9a89690030ba9d7b8e39f40e9db82aefd160d5fe4b2419a413c8c4ec4cd2",
+    "src/js/modules/game-shop.js": "sha256:88ea3a115caafbf49b4775b1a71d10b77bb81528adbca39645a54dd77071d317",
+    "src/js/modules/game-sounds.js": "sha256:0de736f0089307105010d89cb8a5ddbbf69f2bb6aabcef9f4f43828d6d50ecea",
+    "src/js/modules/game-state.js": "sha256:06cccfa2754b9751c4c40ab64eacd5e3c6202160f52e509081bef405619a3ea1",
+    "src/js/systems/achievements.js": "sha256:9487e7034f0ebc8603696221be81e69b94baf07060f4ef0377f96147e1fb8e95",
+    "src/js/systems/leaderboard.js": "sha256:948410aaeefde927ae659795a86068beec71b235d9463a6826e0c6534e2a384d",
+    "src/js/systems/stats.js": "sha256:b614bc887f0a1f001b3e6dc8834a291ed28e989306326f746f352cd0de873b37",
+    "src/js/utils/helpers.js": "sha256:31bd7458735109c06d7cd341bc7b7fe1b92e43ec3a577d31791a24c29b1b2694",
+    "src/styles/animations.css": "sha256:baa0ee8fbce479f6327dfc7675557e9bc4ffd8db1fb2b7019a7592bb6efc00e8",
+    "src/styles/components/buttons.css": "sha256:dc1d37c3cfc83ea17b89b4f320447cd6e852625c873d9e0e94b74678a0bebf32",
+    "src/styles/components/waitlist.css": "sha256:a51245e58c39c70a321d78201a79c400bbeeb054a181aa20df1d656cb01637ff",
+    "src/styles/scrollbar.css": "sha256:20eaeb7190844d953ebbb81b869c87affef26b336608926f633e2966224679fc",
+    "src/styles/styles.css": "sha256:5fc74e710c37a844d0583539cedc4cd83310126aa7eacbeea03429a9c19e1fd7",
+    "src/styles/variables.css": "sha256:fbdec61ec67b9d7048253fa26260b0ccc55b57e2fcc5db9ff8f860b7cb498b37"
+  },
+  "skipped_scripts": [
+    "https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js",
+    "src/config/firebase-config.js",
+    "src/js/core/audio-context.js",
+    "src/js/core/error-handler.js",
+    "src/js/core/firebase-auth.js",
+    "src/js/features/inline-scripts.js",
+    "src/js/firebase-ready.js",
+    "src/js/init-emailjs.js",
+    "src/js/modules/adventure-map.js",
+    "src/js/modules/adventure-run.js",
+    "src/js/modules/in-game-tutorial.js",
+    "src/js/register-sw.js",
+    "src/js/systems/codex.js",
+    "src/js/systems/music.js",
+    "src/js/utils/mobile-optimization.js",
+    "src/js/utils/offline-storage.js"
+  ],
+  "runtime": {
+    "node": "v26.3.0",
+    "playwright": "1.62.1",
+    "headless_shell": "161.0.8219.4",
+    "viewport": {
+      "width": 1200,
+      "height": 976
+    },
+    "deviceScaleFactor": 1,
+    "locale": "en-US",
+    "reducedMotion": "reduce",
+    "audio": false,
+    "offline": true,
+    "serviceWorkers": "block",
+    "foreign": [],
+    "errors": []
+  },
+  "method": "The original neutral Scoundrel class initializes the UI without skills. The adapter reset clears class state before the seeded deal. The browser consumes submission actions in order, checks each card identity before invoking the original DOM click, and uses adapter avoidRoom twice. Native updateUI, card previews, and defeat screen draw the unedited full viewport. Hover previews match the next click. Toast expiry uses the original timer pause and resume. Math.random is seeded for cosmetic text. Gameplay uses upstream seedRunRng.",
+  "limitations": "原版 1.8.3 界面和战斗模块按榜单规则运行，初始生命 20，自动发牌，每步计 2 秒。第 6、18 步由适配器回避，原版此时禁用回避按钮。榜单提交号有 41 位，原样保留。实际源码按 UPSTREAM.md 固定在 ea1642b5b0e0。离线使用系统字体。",
+  "scope": "The digest covers the adapter canonical object below. Room, deck, discard, tooltips and HUD are separate observations. specialsUsed is not initialized in the benchmark and serializes as null after the special. It is outside the digest.",
+  "determinism_hash": "sha256:349c15e8a2ebd50dea9f1ebd532dce4ab4c36e944de5927d90086e1392b6f10e",
+  "observed_hash": "sha256:349c15e8a2ebd50dea9f1ebd532dce4ab4c36e944de5927d90086e1392b6f10e",
+  "adapter_policy_reexecution_hash": "sha256:349c15e8a2ebd50dea9f1ebd532dce4ab4c36e944de5927d90086e1392b6f10e",
+  "frames_or_moves": 20,
+  "final_score": 373,
+  "final_hp": -3,
+  "solved": false,
+  "canonical": {
+    "level_id": "classic-hard-clear-v1",
+    "seed": 42,
+    "policy": "tactical_scoundrel",
+    "end_reason": "death",
+    "final_score": 373,
+    "final_hp": -3,
+    "actions": [
+      {
+        "step": 1,
+        "action": "click_card",
+        "index": 3,
+        "card": "7♦(7)"
+      },
+      {
+        "step": 2,
+        "action": "click_card",
+        "index": 1,
+        "card": "10♠(10)"
+      },
+      {
+        "step": 3,
+        "action": "click_card",
+        "index": 0,
+        "card": "5♦(5)"
+      },
+      {
+        "step": 4,
+        "action": "click_card",
+        "index": 0,
+        "card": "7♥(7)"
+      },
+      {
+        "step": 5,
+        "action": "click_card",
+        "index": 2,
+        "card": "4♣(4)"
+      },
+      {
+        "step": 6,
+        "action": "avoid_room",
+        "ok": true
+      },
+      {
+        "step": 7,
+        "action": "click_card",
+        "index": 2,
+        "card": "9♣(9)"
+      },
+      {
+        "step": 8,
+        "action": "click_card",
+        "index": 0,
+        "card": "3♥(3)"
+      },
+      {
+        "step": 9,
+        "action": "click_card",
+        "index": 0,
+        "card": "J♠(11)"
+      },
+      {
+        "step": 10,
+        "action": "click_card",
+        "index": 0,
+        "card": "SP:dodge"
+      },
+      {
+        "step": 11,
+        "action": "click_card",
+        "index": 2,
+        "card": "10♦(10)"
+      },
+      {
+        "step": 12,
+        "action": "click_card",
+        "index": 0,
+        "card": "3♠(3)"
+      },
+      {
+        "step": 13,
+        "action": "click_card",
+        "index": 0,
+        "card": "2♦(2)"
+      },
+      {
+        "step": 14,
+        "action": "click_card",
+        "index": 3,
+        "card": "10♥(10)"
+      },
+      {
+        "step": 15,
+        "action": "click_card",
+        "index": 2,
+        "card": "K♠(13)"
+      },
+      {
+        "step": 16,
+        "action": "click_card",
+        "index": 1,
+        "card": "5♣(5)"
+      },
+      {
+        "step": 17,
+        "action": "click_card",
+        "index": 0,
+        "card": "3♣(3)"
+      },
+      {
+        "step": 18,
+        "action": "avoid_room",
+        "ok": true
+      },
+      {
+        "step": 19,
+        "action": "click_card",
+        "index": 2,
+        "card": "2♣(2)"
+      },
+      {
+        "step": 20,
+        "action": "click_card",
+        "index": 1,
+        "card": "8♠(8)"
+      }
+    ],
+    "trace": [
+      {
+        "s": 1,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 7,
+        "rc": 0,
+        "ms": 0,
+        "dk": 46,
+        "g": 0,
+        "sc": 0
+      },
+      {
+        "s": 2,
+        "hp": 17,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 0,
+        "ms": 1,
+        "dk": 46,
+        "g": 2,
+        "sc": 12
+      },
+      {
+        "s": 3,
+        "hp": 17,
+        "maxHp": 20,
+        "w": 5,
+        "rc": 0,
+        "ms": 1,
+        "dk": 46,
+        "g": 2,
+        "sc": 12
+      },
+      {
+        "s": 4,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 5,
+        "rc": 1,
+        "ms": 1,
+        "dk": 42,
+        "g": 6,
+        "sc": 68
+      },
+      {
+        "s": 5,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 2,
+        "dk": 42,
+        "g": 8,
+        "sc": 86
+      },
+      {
+        "s": 6,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 2,
+        "dk": 39,
+        "g": 8,
+        "sc": 86
+      },
+      {
+        "s": 7,
+        "hp": 11,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 3,
+        "dk": 39,
+        "g": 12,
+        "sc": 102
+      },
+      {
+        "s": 8,
+        "hp": 14,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 3,
+        "dk": 39,
+        "g": 12,
+        "sc": 102
+      },
+      {
+        "s": 9,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 2,
+        "ms": 4,
+        "dk": 35,
+        "g": 17,
+        "sc": 170
+      },
+      {
+        "s": 10,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 2,
+        "ms": 4,
+        "dk": 35,
+        "g": 17,
+        "sc": 170
+      },
+      {
+        "s": 11,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 10,
+        "rc": 2,
+        "ms": 4,
+        "dk": 35,
+        "g": 17,
+        "sc": 170
+      },
+      {
+        "s": 12,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 10,
+        "rc": 2,
+        "ms": 5,
+        "dk": 35,
+        "g": 21,
+        "sc": 185
+      },
+      {
+        "s": 13,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 2,
+        "rc": 3,
+        "ms": 5,
+        "dk": 31,
+        "g": 24,
+        "sc": 240
+      },
+      {
+        "s": 14,
+        "hp": 13,
+        "maxHp": 20,
+        "w": 2,
+        "rc": 3,
+        "ms": 5,
+        "dk": 31,
+        "g": 24,
+        "sc": 240
+      },
+      {
+        "s": 15,
+        "hp": 13,
+        "maxHp": 20,
+        "w": 2,
+        "rc": 3,
+        "ms": 6,
+        "dk": 31,
+        "g": 28,
+        "sc": 256
+      },
+      {
+        "s": 16,
+        "hp": 10,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 3,
+        "ms": 7,
+        "dk": 31,
+        "g": 31,
+        "sc": 271
+      },
+      {
+        "s": 17,
+        "hp": 7,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 8,
+        "dk": 27,
+        "g": 38,
+        "sc": 344
+      },
+      {
+        "s": 18,
+        "hp": 7,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 8,
+        "dk": 24,
+        "g": 38,
+        "sc": 344
+      },
+      {
+        "s": 19,
+        "hp": 5,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 9,
+        "dk": 24,
+        "g": 40,
+        "sc": 356
+      },
+      {
+        "s": 20,
+        "hp": -3,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 10,
+        "dk": 24,
+        "g": 44,
+        "sc": 373
+      }
+    ]
+  },
+  "states": [
+    {
+      "trace": {
+        "s": 0,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 0,
+        "ms": 0,
+        "dk": 46,
+        "g": 0,
+        "sc": 0
+      },
+      "room": [
+        "5♦(5)",
+        "10♠(10)",
+        "7♥(7)",
+        "7♦(7)"
+      ],
+      "weapon": "none",
+      "discard": [],
+      "deck": [
+        "3♥(3)",
+        "J♠(11)",
+        "4♣(4)",
+        "9♣(9)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 0,
+      "stats": {
+        "roomsCleared": 0,
+        "roomsAvoided": 0,
+        "monstersSlain": 0,
+        "weaponsEquipped": 0,
+        "potionsUsed": 0,
+        "totalHealing": 0,
+        "totalDamage": 0,
+        "maxCombo": 0,
+        "shopsVisited": 0
+      },
+      "earned": 0,
+      "end": null,
+      "slain_by": null,
+      "gameOver": false,
+      "ui": {
+        "hp": "20 / 20",
+        "gold": "0",
+        "deck": "46",
+        "rooms": "0",
+        "score": "0",
+        "time": "⏱️ 00:00",
+        "room": [
+          [
+            "5",
+            "♦"
+          ],
+          [
+            "10",
+            "♠"
+          ],
+          [
+            "7",
+            "♥"
+          ],
+          [
+            "7",
+            "♦"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      },
+      "hover": "⬆️ Better Weapon! (0 → 7)",
+      "hoverIndex": 3
+    },
+    {
+      "trace": {
+        "s": 1,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 7,
+        "rc": 0,
+        "ms": 0,
+        "dk": 46,
+        "g": 0,
+        "sc": 0
+      },
+      "room": [
+        "5♦(5)",
+        "10♠(10)",
+        "7♥(7)"
+      ],
+      "weapon": "7♦(7)",
+      "discard": [],
+      "deck": [
+        "3♥(3)",
+        "J♠(11)",
+        "4♣(4)",
+        "9♣(9)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 0,
+      "stats": {
+        "roomsCleared": 0,
+        "roomsAvoided": 0,
+        "monstersSlain": 0,
+        "weaponsEquipped": 1,
+        "potionsUsed": 0,
+        "totalHealing": 0,
+        "totalDamage": 0,
+        "maxCombo": 0,
+        "shopsVisited": 0
+      },
+      "earned": 0,
+      "end": null,
+      "slain_by": null,
+      "gameOver": false,
+      "ui": {
+        "hp": "20 / 20",
+        "gold": "0",
+        "deck": "46",
+        "rooms": "0",
+        "score": "0",
+        "time": "⏱️ 00:02",
+        "room": [
+          [
+            "5",
+            "♦"
+          ],
+          [
+            "10",
+            "♠"
+          ],
+          [
+            "7",
+            "♥"
+          ]
+        ],
+        "weapon": [
+          [
+            "7",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      },
+      "hover": "⚔️ Fight: -3 HP ",
+      "hoverIndex": 1
+    },
+    {
+      "trace": {
+        "s": 2,
+        "hp": 17,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 0,
+        "ms": 1,
+        "dk": 46,
+        "g": 2,
+        "sc": 12
+      },
+      "room": [
+        "5♦(5)",
+        "7♥(7)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)"
+      ],
+      "deck": [
+        "3♥(3)",
+        "J♠(11)",
+        "4♣(4)",
+        "9♣(9)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 0,
+      "stats": {
+        "roomsCleared": 0,
+        "roomsAvoided": 0,
+        "monstersSlain": 1,
+        "weaponsEquipped": 1,
+        "potionsUsed": 0,
+        "totalHealing": 0,
+        "totalDamage": 3,
+        "maxCombo": 0,
+        "shopsVisited": 0
+      },
+      "earned": 2,
+      "end": null,
+      "slain_by": "a 10♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "17 / 20",
+        "gold": "2",
+        "deck": "46",
+        "rooms": "0",
+        "score": "12",
+        "time": "⏱️ 00:04",
+        "room": [
+          [
+            "5",
+            "♦"
+          ],
+          [
+            "7",
+            "♥"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 3,
+        "hp": 17,
+        "maxHp": 20,
+        "w": 5,
+        "rc": 0,
+        "ms": 1,
+        "dk": 46,
+        "g": 2,
+        "sc": 12
+      },
+      "room": [
+        "7♥(7)"
+      ],
+      "weapon": "5♦(5)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)"
+      ],
+      "deck": [
+        "3♥(3)",
+        "J♠(11)",
+        "4♣(4)",
+        "9♣(9)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 0,
+      "stats": {
+        "roomsCleared": 0,
+        "roomsAvoided": 0,
+        "monstersSlain": 1,
+        "weaponsEquipped": 2,
+        "potionsUsed": 0,
+        "totalHealing": 0,
+        "totalDamage": 3,
+        "maxCombo": 0,
+        "shopsVisited": 0
+      },
+      "earned": 2,
+      "end": null,
+      "slain_by": "a 10♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "17 / 20",
+        "gold": "2",
+        "deck": "46",
+        "rooms": "0",
+        "score": "12",
+        "time": "⏱️ 00:06",
+        "room": [
+          [
+            "7",
+            "♥"
+          ]
+        ],
+        "weapon": [
+          [
+            "5",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 4,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 5,
+        "rc": 1,
+        "ms": 1,
+        "dk": 42,
+        "g": 6,
+        "sc": 68
+      },
+      "room": [
+        "3♥(3)",
+        "J♠(11)",
+        "4♣(4)",
+        "9♣(9)"
+      ],
+      "weapon": "5♦(5)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)"
+      ],
+      "deck": [
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 0,
+      "stats": {
+        "roomsCleared": 1,
+        "roomsAvoided": 0,
+        "monstersSlain": 1,
+        "weaponsEquipped": 2,
+        "potionsUsed": 1,
+        "totalHealing": 3,
+        "totalDamage": 3,
+        "maxCombo": 0,
+        "shopsVisited": 0
+      },
+      "earned": 6,
+      "end": null,
+      "slain_by": "a 10♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "20 / 20",
+        "gold": "6",
+        "deck": "42",
+        "rooms": "1",
+        "score": "68",
+        "time": "⏱️ 00:08",
+        "room": [
+          [
+            "3",
+            "♥"
+          ],
+          [
+            "J",
+            "♠"
+          ],
+          [
+            "4",
+            "♣"
+          ],
+          [
+            "9",
+            "♣"
+          ]
+        ],
+        "weapon": [
+          [
+            "5",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      },
+      "hover": "⚔️ Perfect! No damage! ",
+      "hoverIndex": 2
+    },
+    {
+      "trace": {
+        "s": 5,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 2,
+        "dk": 42,
+        "g": 8,
+        "sc": 86
+      },
+      "room": [
+        "3♥(3)",
+        "J♠(11)",
+        "9♣(9)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)"
+      ],
+      "deck": [
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 1,
+      "avoids": 0,
+      "stats": {
+        "roomsCleared": 1,
+        "roomsAvoided": 0,
+        "monstersSlain": 2,
+        "weaponsEquipped": 2,
+        "potionsUsed": 1,
+        "totalHealing": 3,
+        "totalDamage": 3,
+        "maxCombo": 1,
+        "shopsVisited": 0
+      },
+      "earned": 8,
+      "end": null,
+      "slain_by": "a 10♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "20 / 20",
+        "gold": "8",
+        "deck": "42",
+        "rooms": "1",
+        "score": "86",
+        "time": "⏱️ 00:10",
+        "room": [
+          [
+            "3",
+            "♥"
+          ],
+          [
+            "J",
+            "♠"
+          ],
+          [
+            "9",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 6,
+        "hp": 20,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 2,
+        "dk": 39,
+        "g": 8,
+        "sc": 86
+      },
+      "room": [
+        "3♥(3)",
+        "J♠(11)",
+        "9♣(9)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)"
+      ],
+      "deck": [
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 1,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 1,
+        "roomsAvoided": 1,
+        "monstersSlain": 2,
+        "weaponsEquipped": 2,
+        "potionsUsed": 1,
+        "totalHealing": 3,
+        "totalDamage": 3,
+        "maxCombo": 1,
+        "shopsVisited": 0
+      },
+      "earned": 8,
+      "end": null,
+      "slain_by": "a 10♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "20 / 20",
+        "gold": "8",
+        "deck": "39",
+        "rooms": "1",
+        "score": "86",
+        "time": "⏱️ 00:12",
+        "room": [
+          [
+            "3",
+            "♥"
+          ],
+          [
+            "J",
+            "♠"
+          ],
+          [
+            "9",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      },
+      "hover": "⚠️ No weapon! Damage: -9 HP",
+      "hoverIndex": 2
+    },
+    {
+      "trace": {
+        "s": 7,
+        "hp": 11,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 3,
+        "dk": 39,
+        "g": 12,
+        "sc": 102
+      },
+      "room": [
+        "3♥(3)",
+        "J♠(11)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)"
+      ],
+      "deck": [
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 1,
+        "roomsAvoided": 1,
+        "monstersSlain": 3,
+        "weaponsEquipped": 2,
+        "potionsUsed": 1,
+        "totalHealing": 3,
+        "totalDamage": 12,
+        "maxCombo": 1,
+        "shopsVisited": 0
+      },
+      "earned": 12,
+      "end": null,
+      "slain_by": "a 9♣ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "11 / 20",
+        "gold": "12",
+        "deck": "39",
+        "rooms": "1",
+        "score": "102",
+        "time": "⏱️ 00:14",
+        "room": [
+          [
+            "3",
+            "♥"
+          ],
+          [
+            "J",
+            "♠"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      },
+      "hover": "💚 Heal: +3 HP",
+      "hoverIndex": 0
+    },
+    {
+      "trace": {
+        "s": 8,
+        "hp": 14,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 1,
+        "ms": 3,
+        "dk": 39,
+        "g": 12,
+        "sc": 102
+      },
+      "room": [
+        "J♠(11)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)"
+      ],
+      "deck": [
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)",
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 1,
+        "roomsAvoided": 1,
+        "monstersSlain": 3,
+        "weaponsEquipped": 2,
+        "potionsUsed": 2,
+        "totalHealing": 6,
+        "totalDamage": 12,
+        "maxCombo": 1,
+        "shopsVisited": 0
+      },
+      "earned": 12,
+      "end": null,
+      "slain_by": "a 9♣ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "14 / 20",
+        "gold": "12",
+        "deck": "39",
+        "rooms": "1",
+        "score": "102",
+        "time": "⏱️ 00:16",
+        "room": [
+          [
+            "J",
+            "♠"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 9,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 2,
+        "ms": 4,
+        "dk": 35,
+        "g": 17,
+        "sc": 170
+      },
+      "room": [
+        "SP:dodge",
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)"
+      ],
+      "deck": [
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 2,
+        "roomsAvoided": 1,
+        "monstersSlain": 4,
+        "weaponsEquipped": 2,
+        "potionsUsed": 2,
+        "totalHealing": 6,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0
+      },
+      "earned": 17,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "3 / 20",
+        "gold": "17",
+        "deck": "35",
+        "rooms": "2",
+        "score": "170",
+        "time": "⏱️ 00:18",
+        "room": [
+          [
+            "🛡️",
+            "✨"
+          ],
+          [
+            "3",
+            "♠"
+          ],
+          [
+            "2",
+            "♦"
+          ],
+          [
+            "10",
+            "♦"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      },
+      "hover": "✨ Avoid next damage",
+      "hoverIndex": 0
+    },
+    {
+      "trace": {
+        "s": 10,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 2,
+        "ms": 4,
+        "dk": 35,
+        "g": 17,
+        "sc": 170
+      },
+      "room": [
+        "3♠(3)",
+        "2♦(2)",
+        "10♦(10)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge"
+      ],
+      "deck": [
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": true,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 2,
+        "roomsAvoided": 1,
+        "monstersSlain": 4,
+        "weaponsEquipped": 2,
+        "potionsUsed": 2,
+        "totalHealing": 6,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 17,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "3 / 20",
+        "gold": "17",
+        "deck": "35",
+        "rooms": "2",
+        "score": "170",
+        "time": "⏱️ 00:20",
+        "room": [
+          [
+            "3",
+            "♠"
+          ],
+          [
+            "2",
+            "♦"
+          ],
+          [
+            "10",
+            "♦"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 11,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 10,
+        "rc": 2,
+        "ms": 4,
+        "dk": 35,
+        "g": 17,
+        "sc": 170
+      },
+      "room": [
+        "3♠(3)",
+        "2♦(2)"
+      ],
+      "weapon": "10♦(10)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge"
+      ],
+      "deck": [
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": true,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 2,
+        "roomsAvoided": 1,
+        "monstersSlain": 4,
+        "weaponsEquipped": 3,
+        "potionsUsed": 2,
+        "totalHealing": 6,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 17,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "3 / 20",
+        "gold": "17",
+        "deck": "35",
+        "rooms": "2",
+        "score": "170",
+        "time": "⏱️ 00:22",
+        "room": [
+          [
+            "3",
+            "♠"
+          ],
+          [
+            "2",
+            "♦"
+          ]
+        ],
+        "weapon": [
+          [
+            "10",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 12,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 10,
+        "rc": 2,
+        "ms": 5,
+        "dk": 35,
+        "g": 21,
+        "sc": 185
+      },
+      "room": [
+        "2♦(2)"
+      ],
+      "weapon": "10♦(10)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)"
+      ],
+      "deck": [
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)",
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": true,
+      "combo": 1,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 2,
+        "roomsAvoided": 1,
+        "monstersSlain": 5,
+        "weaponsEquipped": 3,
+        "potionsUsed": 2,
+        "totalHealing": 6,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 21,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "3 / 20",
+        "gold": "21",
+        "deck": "35",
+        "rooms": "2",
+        "score": "185",
+        "time": "⏱️ 00:24",
+        "room": [
+          [
+            "2",
+            "♦"
+          ]
+        ],
+        "weapon": [
+          [
+            "10",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 13,
+        "hp": 3,
+        "maxHp": 20,
+        "w": 2,
+        "rc": 3,
+        "ms": 5,
+        "dk": 31,
+        "g": 24,
+        "sc": 240
+      },
+      "room": [
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)",
+        "10♥(10)"
+      ],
+      "weapon": "2♦(2)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)"
+      ],
+      "deck": [
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": true,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 3,
+        "roomsAvoided": 1,
+        "monstersSlain": 5,
+        "weaponsEquipped": 4,
+        "potionsUsed": 2,
+        "totalHealing": 6,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 24,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "3 / 20",
+        "gold": "24",
+        "deck": "31",
+        "rooms": "3",
+        "score": "240",
+        "time": "⏱️ 00:26",
+        "room": [
+          [
+            "3",
+            "♣"
+          ],
+          [
+            "5",
+            "♣"
+          ],
+          [
+            "K",
+            "♠"
+          ],
+          [
+            "10",
+            "♥"
+          ]
+        ],
+        "weapon": [
+          [
+            "2",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      },
+      "hover": "💚 Heal: +10 HP",
+      "hoverIndex": 3
+    },
+    {
+      "trace": {
+        "s": 14,
+        "hp": 13,
+        "maxHp": 20,
+        "w": 2,
+        "rc": 3,
+        "ms": 5,
+        "dk": 31,
+        "g": 24,
+        "sc": 240
+      },
+      "room": [
+        "3♣(3)",
+        "5♣(5)",
+        "K♠(13)"
+      ],
+      "weapon": "2♦(2)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)"
+      ],
+      "deck": [
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": true,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 3,
+        "roomsAvoided": 1,
+        "monstersSlain": 5,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 24,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "13 / 20",
+        "gold": "24",
+        "deck": "31",
+        "rooms": "3",
+        "score": "240",
+        "time": "⏱️ 00:28",
+        "room": [
+          [
+            "3",
+            "♣"
+          ],
+          [
+            "5",
+            "♣"
+          ],
+          [
+            "K",
+            "♠"
+          ]
+        ],
+        "weapon": [
+          [
+            "2",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      },
+      "hover": "🛡️ Dodge: No damage! ",
+      "hoverIndex": 2
+    },
+    {
+      "trace": {
+        "s": 15,
+        "hp": 13,
+        "maxHp": 20,
+        "w": 2,
+        "rc": 3,
+        "ms": 6,
+        "dk": 31,
+        "g": 28,
+        "sc": 256
+      },
+      "room": [
+        "3♣(3)",
+        "5♣(5)"
+      ],
+      "weapon": "2♦(2)",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)",
+        "K♠(13)"
+      ],
+      "deck": [
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 3,
+        "roomsAvoided": 1,
+        "monstersSlain": 6,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 23,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 28,
+      "end": null,
+      "slain_by": "a J♠ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "13 / 20",
+        "gold": "28",
+        "deck": "31",
+        "rooms": "3",
+        "score": "256",
+        "time": "⏱️ 00:30",
+        "room": [
+          [
+            "3",
+            "♣"
+          ],
+          [
+            "5",
+            "♣"
+          ]
+        ],
+        "weapon": [
+          [
+            "2",
+            "♦"
+          ]
+        ],
+        "message": "",
+        "result": ""
+      },
+      "hover": "⚔️ Fight: -3 HP ",
+      "hoverIndex": 1
+    },
+    {
+      "trace": {
+        "s": 16,
+        "hp": 10,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 3,
+        "ms": 7,
+        "dk": 31,
+        "g": 31,
+        "sc": 271
+      },
+      "room": [
+        "3♣(3)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)",
+        "K♠(13)",
+        "2♦(2)",
+        "5♣(5)"
+      ],
+      "deck": [
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 3,
+        "roomsAvoided": 1,
+        "monstersSlain": 7,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 26,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 31,
+      "end": null,
+      "slain_by": "a 5♣ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "10 / 20",
+        "gold": "31",
+        "deck": "31",
+        "rooms": "3",
+        "score": "271",
+        "time": "⏱️ 00:32",
+        "room": [
+          [
+            "3",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 17,
+        "hp": 7,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 8,
+        "dk": 27,
+        "g": 38,
+        "sc": 344
+      },
+      "room": [
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)",
+        "K♠(13)",
+        "2♦(2)",
+        "5♣(5)",
+        "3♣(3)"
+      ],
+      "deck": [
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 1,
+      "stats": {
+        "roomsCleared": 4,
+        "roomsAvoided": 1,
+        "monstersSlain": 8,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 29,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 38,
+      "end": null,
+      "slain_by": "a 3♣ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "7 / 20",
+        "gold": "38",
+        "deck": "27",
+        "rooms": "4",
+        "score": "344",
+        "time": "⏱️ 00:34",
+        "room": [
+          [
+            "Q",
+            "♠"
+          ],
+          [
+            "8",
+            "♠"
+          ],
+          [
+            "2",
+            "♣"
+          ],
+          [
+            "J",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 18,
+        "hp": 7,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 8,
+        "dk": 24,
+        "g": 38,
+        "sc": 344
+      },
+      "room": [
+        "Q♠(12)",
+        "8♠(8)",
+        "2♣(2)",
+        "J♣(11)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)",
+        "K♠(13)",
+        "2♦(2)",
+        "5♣(5)",
+        "3♣(3)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)"
+      ],
+      "deck": [
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 2,
+      "stats": {
+        "roomsCleared": 4,
+        "roomsAvoided": 2,
+        "monstersSlain": 8,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 29,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 38,
+      "end": null,
+      "slain_by": "a 3♣ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "7 / 20",
+        "gold": "38",
+        "deck": "24",
+        "rooms": "4",
+        "score": "344",
+        "time": "⏱️ 00:36",
+        "room": [
+          [
+            "Q",
+            "♠"
+          ],
+          [
+            "8",
+            "♠"
+          ],
+          [
+            "2",
+            "♣"
+          ],
+          [
+            "J",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      }
+    },
+    {
+      "trace": {
+        "s": 19,
+        "hp": 5,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 9,
+        "dk": 24,
+        "g": 40,
+        "sc": 356
+      },
+      "room": [
+        "Q♠(12)",
+        "8♠(8)",
+        "J♣(11)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)",
+        "K♠(13)",
+        "2♦(2)",
+        "5♣(5)",
+        "3♣(3)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♣(2)"
+      ],
+      "deck": [
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 2,
+      "stats": {
+        "roomsCleared": 4,
+        "roomsAvoided": 2,
+        "monstersSlain": 9,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 31,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 40,
+      "end": null,
+      "slain_by": "a 2♣ monster",
+      "gameOver": false,
+      "ui": {
+        "hp": "5 / 20",
+        "gold": "40",
+        "deck": "24",
+        "rooms": "4",
+        "score": "356",
+        "time": "⏱️ 00:38",
+        "room": [
+          [
+            "Q",
+            "♠"
+          ],
+          [
+            "8",
+            "♠"
+          ],
+          [
+            "J",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": ""
+      },
+      "hover": "⚠️ No weapon! Damage: -8 HP",
+      "hoverIndex": 1
+    },
+    {
+      "trace": {
+        "s": 20,
+        "hp": -3,
+        "maxHp": 20,
+        "w": 0,
+        "rc": 4,
+        "ms": 10,
+        "dk": 24,
+        "g": 44,
+        "sc": 373
+      },
+      "room": [
+        "Q♠(12)",
+        "J♣(11)"
+      ],
+      "weapon": "none",
+      "discard": [
+        "7♦(7)",
+        "10♠(10)",
+        "7♥(7)",
+        "5♦(5)",
+        "4♣(4)",
+        "SP:super_heal",
+        "8♣(8)",
+        "9♦(9)",
+        "9♣(9)",
+        "3♥(3)",
+        "J♠(11)",
+        "SP:dodge",
+        "3♠(3)",
+        "10♦(10)",
+        "10♥(10)",
+        "K♠(13)",
+        "2♦(2)",
+        "5♣(5)",
+        "3♣(3)",
+        "5♥(5)",
+        "3♦(3)",
+        "A♠(14)",
+        "2♣(2)",
+        "8♠(8)"
+      ],
+      "deck": [
+        "2♠(2)",
+        "A♣(14)",
+        "Q♣(12)",
+        "5♠(5)",
+        "SP:super_heal",
+        "6♦(6)",
+        "9♠(9)",
+        "6♣(6)",
+        "7♠(7)",
+        "7♣(7)",
+        "8♦(8)",
+        "2♥(2)",
+        "9♥(9)",
+        "SP:treasure",
+        "4♠(4)",
+        "K♣(13)",
+        "4♥(4)",
+        "4♦(4)",
+        "SP:dodge",
+        "6♥(6)",
+        "SP:time_warp",
+        "8♥(8)",
+        "6♠(6)",
+        "10♣(10)"
+      ],
+      "controls": {
+        "evadeDisabled": true,
+        "classless": true,
+        "sound": false,
+        "difficulty": "hard",
+        "mode": "classic"
+      },
+      "dodge": false,
+      "combo": 0,
+      "avoids": 2,
+      "stats": {
+        "roomsCleared": 4,
+        "roomsAvoided": 2,
+        "monstersSlain": 10,
+        "weaponsEquipped": 4,
+        "potionsUsed": 3,
+        "totalHealing": 16,
+        "totalDamage": 39,
+        "maxCombo": 1,
+        "shopsVisited": 0,
+        "specialsUsed": null
+      },
+      "earned": 44,
+      "end": "death",
+      "slain_by": "a 8♠ monster",
+      "gameOver": true,
+      "ui": {
+        "hp": "-3 / 20",
+        "gold": "44",
+        "deck": "24",
+        "rooms": "4",
+        "score": "373",
+        "time": "⏱️ 00:40",
+        "room": [
+          [
+            "Q",
+            "♠"
+          ],
+          [
+            "J",
+            "♣"
+          ]
+        ],
+        "weapon": [],
+        "message": "",
+        "result": "💀 DEFEAT\n\nAnother scoundrel falls to the abyss. Slain by a 8♠ monster.\n\n📊 Run Statistics:\n\n🚪 Rooms Cleared: 4\n\n⚔️ Monsters Slain: 10\n\n💰 Gold Earned: 44\n\n🔥 Max Combo: 1x\n\n💔 Damage Taken: 39\n\n⏱️ Time: 0m40s\n\n🏺 Shop Visits: 0\n\n💊 Potions Used: 3\n\n📿 Relics: None\n\nScore: 🚪 200 + ⚔️ 100 + 💰 88 + 🔥 5 - ⏱️ 20\n\nFinal Score:\n\n373\n\n🎮 PLAY AGAIN"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "n": 0,
+      "text": "开局有两把武器。先拿方块 7，把方块 5 留给下一场战斗。",
+      "path": "gallery/dungeon-scoundrel/step-00.png",
+      "sha256": "sha256:660a16f8ae6eece339e19aefdc8e0f898c31ab42e7b7ac5c0bbd638d580ffb4b"
+    },
+    {
+      "n": 1,
+      "text": "黑桃 10 比武器高 3 点。这次交锋会损失 3 点生命，武器也会折断。",
+      "path": "gallery/dungeon-scoundrel/step-01.png",
+      "sha256": "sha256:3ef247d704287eeb83e8416c7d2ee7bac580ea1d8848399ada64688dc7a8e3d9"
+    },
+    {
+      "n": 4,
+      "text": "红心 7 补满生命。方块 5 只能用一次，先打梅花 4 可以无伤取胜。",
+      "path": "gallery/dungeon-scoundrel/step-04.png",
+      "sha256": "sha256:1e2ce70d02d8fe810caa4940f02d1c1c93d60cf3f340c46a5d2867913e17f853"
+    },
+    {
+      "n": 6,
+      "text": "回避弃掉牌库顶的 3 张牌，桌上的梅花 9 和黑桃 J 还在。",
+      "path": "gallery/dungeon-scoundrel/step-06.png",
+      "sha256": "sha256:b07e2f8a8bd0c5b77c890bc3358ffea110ea0259ed04663ae722ddc972bf532a"
+    },
+    {
+      "n": 7,
+      "text": "徒手打完梅花 9，生命降到 11。此时硬接黑桃 J 会致命，红心 3 正好能救场。",
+      "path": "gallery/dungeon-scoundrel/step-07.png",
+      "sha256": "sha256:5ffc1127720c4c33411c3b7412ef918c7d6d584a6a49d31fce1568639de280c2"
+    },
+    {
+      "n": 9,
+      "text": "喝药后扛下黑桃 J，只剩 3 点生命。新一轮先拿紫色闪避牌。",
+      "path": "gallery/dungeon-scoundrel/step-09.png",
+      "sha256": "sha256:07ea21cef0f73ec04ae1ebe13a0bb687abce39f96aab34f969a8ab91e3ff3b2c"
+    },
+    {
+      "n": 13,
+      "text": "方块 10 挡住黑桃 3，闪避还在。换上方块 2 后，红心 10 能把生命从 3 补到 13。",
+      "path": "gallery/dungeon-scoundrel/step-13.png",
+      "sha256": "sha256:7cb88c2024e7becdcc916e30a7a2d234461488b217c178c7045da7d08f02d700"
+    },
+    {
+      "n": 14,
+      "text": "黑桃 K 牌角显示会损失 11 点，悬停提示却显示无伤。留到现在的闪避将抵消这次攻击。",
+      "path": "gallery/dungeon-scoundrel/step-14.png",
+      "sha256": "sha256:fd241ecb197261255ce17e03fa1b991cf24b186d21760cbb4c7ef6a5a1443b57"
+    },
+    {
+      "n": 15,
+      "text": "击败黑桃 K 后仍有 13 点生命。闪避已用掉，接下来打梅花 5 要损失 3 点。",
+      "path": "gallery/dungeon-scoundrel/step-15.png",
+      "sha256": "sha256:1f12dae24c197b834e9cf7c3761c9d9abc240a27f509a7712092d8046c547207"
+    },
+    {
+      "n": 17,
+      "text": "还剩 7 点生命，手里没有武器。新一轮翻出四张怪物牌，只有梅花 2 低于当前生命。",
+      "path": "gallery/dungeon-scoundrel/step-17.png",
+      "sha256": "sha256:b99353c04785953f19205139734be2cb5d4955cf952dc0817038076d8b2428cc"
+    },
+    {
+      "n": 19,
+      "text": "再次回避后打掉梅花 2，剩下的三张牌都足以致命。最小的黑桃 8 也要扣 8 点。",
+      "path": "gallery/dungeon-scoundrel/step-19.png",
+      "sha256": "sha256:36ab255b0d392f1e73159dbf1ce64771731bd5dc6ea12053f062d2ed66c71f85"
+    },
+    {
+      "n": 20,
+      "text": "黑桃 8 将生命从 5 降到 −3。本局清掉 4 个房间，击败 10 只怪物，结算 373 分。",
+      "path": "gallery/dungeon-scoundrel/step-20.png",
+      "sha256": "sha256:6b7d7881caac473c000bbd48a5de282e08e4eb99cc392adc0e109c2633ad447c"
+    }
+  ]
+}

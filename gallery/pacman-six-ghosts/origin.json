@@ -1,0 +1,657 @@
+{
+  "game_id": "ext_js_pacman",
+  "run_file": "submissions/runs/ext_js_pacman_tas_v2_subtile_tour_beam_v2_seed99.json",
+  "run_sha256": "sha256:76da5d9a8ed1102ecf4d512f42a8af4eab5a0a46230b43e9f5dd1e2dfd446a03",
+  "source": "127d13545f0b171d74d15f0f39e48b6c3e62ba8a",
+  "determinism_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+  "observed_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+  "level_id": "level3_6ghosts_full_clear_0death",
+  "agent_id": "subtile_tour_beam_v2",
+  "rng_seed": 99,
+  "tick_rate_hz": 50,
+  "actions_sha256": "sha256:fc657cdb0928bed539ea8b5165d10f0db6e30020fb21986ea0b8ed72ce976ce6",
+  "category": "arcade",
+  "category_map_sha256": "sha256:aa1dea456e25d924761e51fa4d3ef5e457d1605a701db4007ddae19475b6883d",
+  "repository": "chatton/Pacman",
+  "source_files_checked_against_git_blobs": {
+    "js/script.js": "sha256:1960561ae43858338a66b46b2ee521fb89b75039f89a0e4e58dff36c84bb2900",
+    "res/levels/level3.txt": "sha256:9972407748c1517ec2966e0ee3daf1740781c9543600b66a0fc57006375ce8d3",
+    "index.html": "sha256:ddc3e6141c0dc565865e92c87e1a7d2c30a9cbebc7433ab7914d6c6225ff6c3f",
+    "LICENSE": "sha256:d936739e14e1e208aa6c41e8dbff200f715cd6e96ede0095c6ca02e5f73cef7f",
+    "res/space.jpg": "sha256:9b9bf36ddb70962b1eaacafd4ac633f206554b0fdb514751bd113c93d9bf9266"
+  },
+  "license": "MIT License\n\nCopyright (c) 2017 CHatton\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "adapter": "harness/adapters/ext_js_pacman/adapter.js",
+  "adapter_sha256": "sha256:3ce08fe10668f17d16c86b8648a7a0e3dcfef62b40d0176e8e8b1311f85d2544",
+  "capture_script_sha256": "sha256:7d94258e0ee9322e8bceb009c12f52238892fe4635921ba51261c91489090b9a",
+  "runtime": {
+    "node": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "canvas": "0.1.100"
+  },
+  "renderer": "js/script.js start() via native RAF callback → canvas after checker.update(), avatars drawn pre-update",
+  "size": [
+    650,
+    650
+  ],
+  "font_fallback": null,
+  "draw_image_calls": {
+    "res/space.jpg": 1398
+  },
+  "step_origin": 1,
+  "trace_definition": "SHA-256 over one JSON.stringify(adapter snapshot) + LF per input, in order. Frogger render callback precedes tick++ so snapshot.tick is reported as completed input count.",
+  "control": {
+    "observed_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+    "ticks": 1397,
+    "score": 7100,
+    "trace_sha256": "sha256:48297527c3f6541e3c61f65c35f123718c2bf341b703536db6eaf764be6b2a7b"
+  },
+  "render_A": {
+    "observed_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+    "ticks": 1397,
+    "score": 7100,
+    "trace_sha256": "sha256:48297527c3f6541e3c61f65c35f123718c2bf341b703536db6eaf764be6b2a7b"
+  },
+  "render_B": {
+    "observed_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+    "ticks": 1397,
+    "score": 7100,
+    "trace_sha256": "sha256:48297527c3f6541e3c61f65c35f123718c2bf341b703536db6eaf764be6b2a7b"
+  },
+  "png_byte_identity": true,
+  "terminal": {
+    "tick": 1397,
+    "gridWidth": 14,
+    "gridHeight": 14,
+    "grid": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "G",
+        " ",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        " ",
+        " ",
+        "S",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "G",
+        " ",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        " ",
+        " ",
+        "P",
+        "#"
+      ],
+      [
+        "#",
+        " ",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        " ",
+        "#",
+        "#",
+        "#",
+        "#",
+        " ",
+        "#"
+      ],
+      [
+        "#",
+        "P",
+        " ",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        " ",
+        " ",
+        "G",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "H",
+        " ",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        " ",
+        " ",
+        "G",
+        "#"
+      ],
+      [
+        "#",
+        " ",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        " ",
+        "#",
+        "#",
+        "#",
+        "#",
+        " ",
+        "#"
+      ],
+      [
+        "#",
+        "P",
+        " ",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        " ",
+        " ",
+        "G",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "H",
+        " ",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        " ",
+        " ",
+        "G",
+        "#"
+      ],
+      [
+        "#",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ]
+    ],
+    "tileSize": 50,
+    "pacman": {
+      "x": 604,
+      "y": 621,
+      "gx": 12,
+      "gy": 12,
+      "radius": 20,
+      "lives": 2,
+      "dx": 3,
+      "dy": 0,
+      "dir": "RIGHT"
+    },
+    "ghosts": [
+      {
+        "x": 363.0000000000031,
+        "y": 521.4000000000048,
+        "gx": 7,
+        "gy": 10,
+        "dx": 0,
+        "dy": 0.8,
+        "dir": "DOWN"
+      },
+      {
+        "x": 363.0000000000031,
+        "y": 549.4000000000027,
+        "gx": 7,
+        "gy": 10,
+        "dx": 0,
+        "dy": 0.8,
+        "dir": "DOWN"
+      },
+      {
+        "x": 375.40000000000447,
+        "y": 610.9999999999977,
+        "gx": 7,
+        "gy": 12,
+        "dx": 0.8,
+        "dy": 0,
+        "dir": "RIGHT"
+      },
+      {
+        "x": 399.4000000000048,
+        "y": 638.9999999999948,
+        "gx": 7,
+        "gy": 12,
+        "dx": 0.8,
+        "dy": 0,
+        "dir": "RIGHT"
+      },
+      {
+        "x": 418.6000000000051,
+        "y": 162.99999999999557,
+        "gx": 8,
+        "gy": 3,
+        "dx": -0.8,
+        "dy": 0,
+        "dir": "LEFT"
+      },
+      {
+        "x": 298.6000000000034,
+        "y": 622.9999999999973,
+        "gx": 5,
+        "gy": 12,
+        "dx": 0.8,
+        "dy": 0,
+        "dir": "RIGHT"
+      }
+    ],
+    "dots": [],
+    "pellets": [
+      {
+        "x": 625,
+        "y": 175,
+        "gx": 12,
+        "gy": 3,
+        "kind": "PowerPellet"
+      },
+      {
+        "x": 75,
+        "y": 375,
+        "gx": 1,
+        "gy": 7,
+        "kind": "PathPellet"
+      },
+      {
+        "x": 75,
+        "y": 475,
+        "gx": 1,
+        "gy": 9,
+        "kind": "PowerPellet"
+      }
+    ],
+    "ghostsScared": false,
+    "showPath": true,
+    "dotsTotal": 69,
+    "dotsRemaining": 0,
+    "dotsEaten": 69,
+    "pelletsEaten": 2,
+    "ghostsEaten": 1,
+    "score": 7100,
+    "targetScore": 6900,
+    "dead": false,
+    "deathTick": null,
+    "won": true,
+    "endReason": "maze_cleared",
+    "upstreamGameOver": true
+  },
+  "frames": [
+    {
+      "n": 200,
+      "action": "RIGHT",
+      "score_after": 900,
+      "drawn_player": [
+        313,
+        126
+      ],
+      "dots_drawn": 60,
+      "dots_after": 60,
+      "ghosts_eaten": 0,
+      "nearest_after": {
+        "n": 200,
+        "ghost_index": 1,
+        "ghost_box": [
+          211.800000000001,
+          175,
+          12.5,
+          12.5
+        ],
+        "player_box": [
+          296,
+          106,
+          40,
+          40
+        ],
+        "dx": 71.699999999999,
+        "dy": 29,
+        "gap": 71.699999999999
+      },
+      "sha256": "sha256:59b068f5d31957a533f3f63b8e89ba0d1e1f4867c8ca30d63ca9b0129a4fa13b"
+    },
+    {
+      "n": 893,
+      "action": "LEFT",
+      "score_after": 4400,
+      "drawn_player": [
+        340,
+        474
+      ],
+      "dots_drawn": 27,
+      "dots_after": 27,
+      "ghosts_eaten": 1,
+      "nearest_after": {
+        "n": 893,
+        "ghost_index": 3,
+        "ghost_box": [
+          385.0000000000046,
+          346.1999999999996,
+          12.5,
+          12.5
+        ],
+        "player_box": [
+          317,
+          454,
+          40,
+          40
+        ],
+        "dx": 28.000000000004604,
+        "dy": 95.30000000000041,
+        "gap": 95.30000000000041
+      },
+      "sha256": "sha256:e8498e1053763a83a8953e5e8be4a4669860a0468a9e1329bede4d1545dfb2c1"
+    },
+    {
+      "n": 1196,
+      "action": "DOWN",
+      "score_after": 6000,
+      "drawn_player": [
+        76,
+        603
+      ],
+      "dots_drawn": 11,
+      "dots_after": 11,
+      "ghosts_eaten": 1,
+      "nearest_after": {
+        "n": 1196,
+        "ghost_index": 5,
+        "ghost_box": [
+          308.2000000000035,
+          500.6000000000034,
+          12.5,
+          12.5
+        ],
+        "player_box": [
+          56,
+          586,
+          40,
+          40
+        ],
+        "dx": 212.2000000000035,
+        "dy": 72.89999999999662,
+        "gap": 212.2000000000035
+      },
+      "sha256": "sha256:b68fbfd226c53c7a5cd0778892a7c3504c6b9e4998954472ac426e0a29e3af9b"
+    },
+    {
+      "n": 1278,
+      "action": "RIGHT",
+      "score_after": 6500,
+      "drawn_player": [
+        301,
+        624
+      ],
+      "dots_drawn": 7,
+      "dots_after": 6,
+      "ghosts_eaten": 1,
+      "nearest_after": {
+        "n": 1278,
+        "ghost_index": 3,
+        "ghost_box": [
+          337.0000000000039,
+          606.1999999999966,
+          12.5,
+          12.5
+        ],
+        "player_box": [
+          284,
+          604,
+          40,
+          40
+        ],
+        "dx": 13.000000000003922,
+        "dy": -14.699999999996635,
+        "gap": 13.000000000003922
+      },
+      "sha256": "sha256:7a4d956ce2eaf783328f765d59e50a0ca09853a55052403b07d764ec5d76bb39"
+    },
+    {
+      "n": 1299,
+      "action": "RIGHT",
+      "score_after": 6500,
+      "drawn_player": [
+        328,
+        600
+      ],
+      "dots_drawn": 6,
+      "dots_after": 6,
+      "ghosts_eaten": 1,
+      "nearest_after": {
+        "n": 1299,
+        "ghost_index": 3,
+        "ghost_box": [
+          337.0000000000039,
+          622.9999999999957,
+          12.5,
+          12.5
+        ],
+        "player_box": [
+          311,
+          580,
+          40,
+          40
+        ],
+        "dx": -13.999999999996078,
+        "dy": 2.99999999999568,
+        "gap": 2.99999999999568
+      },
+      "sha256": "sha256:bbb3a770b910aa5bdd8f44e57189101e89e04f83f8d1f4578fece77c230d16b5"
+    },
+    {
+      "n": 1396,
+      "action": "DOWN",
+      "score_after": 7000,
+      "drawn_player": [
+        601,
+        618
+      ],
+      "dots_drawn": 1,
+      "dots_after": 1,
+      "ghosts_eaten": 1,
+      "nearest_after": {
+        "n": 1396,
+        "ghost_index": 3,
+        "ghost_box": [
+          398.6000000000048,
+          638.9999999999948,
+          12.5,
+          12.5
+        ],
+        "player_box": [
+          581,
+          601,
+          40,
+          40
+        ],
+        "dx": 169.8999999999952,
+        "dy": -2.0000000000052296,
+        "gap": 169.8999999999952
+      },
+      "sha256": "sha256:b33c7c1a5d7188af63b593aafab0c2b1ef6a6216464d08060a0a49987aa089b0"
+    }
+  ],
+  "events": [
+    {
+      "n": 428,
+      "ghosts_eaten": 0,
+      "show_path": false,
+      "scared": true,
+      "dots": 19,
+      "won": false
+    },
+    {
+      "n": 893,
+      "ghosts_eaten": 1,
+      "show_path": false,
+      "scared": true,
+      "dots": 42,
+      "won": false
+    },
+    {
+      "n": 928,
+      "ghosts_eaten": 1,
+      "show_path": false,
+      "scared": false,
+      "dots": 44,
+      "won": false
+    },
+    {
+      "n": 1177,
+      "ghosts_eaten": 1,
+      "show_path": true,
+      "scared": false,
+      "dots": 57,
+      "won": false
+    },
+    {
+      "n": 1397,
+      "ghosts_eaten": 1,
+      "show_path": true,
+      "scared": false,
+      "dots": 69,
+      "won": true
+    }
+  ],
+  "terminal_score_screen_sha256": "sha256:8fdd614d3bdb4d0d32761435e01059911ed3510139e11d52cf660197cf1deb6d",
+  "closest_after_path_pellet": {
+    "n": 1298,
+    "ghost_index": 3,
+    "ghost_box": [
+      337.0000000000039,
+      622.1999999999957,
+      12.5,
+      12.5
+    ],
+    "player_box": [
+      308,
+      580,
+      40,
+      40
+    ],
+    "dx": -10.999999999996078,
+    "dy": 2.1999999999957254,
+    "gap": 2.1999999999957254
+  },
+  "metric": "Minimum over steps 1177..1397 and all ghosts of max(dx,dy), where dx/dy are the signed axis separations in the client rectanglesCollide test, in native canvas pixels. Positive means no overlap."
+}

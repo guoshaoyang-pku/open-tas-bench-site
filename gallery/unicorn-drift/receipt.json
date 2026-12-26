@@ -1,0 +1,589 @@
+{
+  "game_id": "ext_js_unicorn_drift",
+  "run_file": "submissions/runs/ext_js_unicorn_drift_tas_mpc_beam_seed42.json",
+  "run_sha256": "sha256:4463ca764383957f9c8b1c455a481f64ac84d0b4b98e727747642482f14b1db9",
+  "source": "c97ffe0c6cb6c5a63a540662092e2a8ff1882ffe",
+  "determinism_hash": "sha256:1f4214ac19e9454d507943a2f7612ff72699d58421e19444ab927488b443980b",
+  "observed_hash": "sha256:1f4214ac19e9454d507943a2f7612ff72699d58421e19444ab927488b443980b",
+  "upstream": "https://github.com/BenjaminWFox/unicorn-drift-js13kgames-2026/commit/c97ffe0c6cb6c5a63a540662092e2a8ff1882ffe",
+  "full_commit": "c97ffe0c6cb6c5a63a540662092e2a8ff1882ffe",
+  "git_tree": "6646fcdc2f8ee22c1c72adca45a16583accc5280",
+  "tree_objects": 7,
+  "dependencies": {},
+  "method": "Original player, keyboard events, WebGL, camera and HUD. Audio and relay startup disabled. Two private fields exported for observation only. No AI or network ghost.",
+  "harness": {
+    "harness/adapters/ext_js_unicorn_drift/adapter.mjs": "sha256:8fbac50f5830cf1b0fdc483aefa981370f5c526f0fcda90c2757f5195a5d4394",
+    "harness/adapters/ext_js_unicorn_drift/core/constants.mjs": "sha256:24d28dc76cb480d33de008abe985a3b3b5b4c41429e99b2f95c7ecbe7a4931ef",
+    "harness/adapters/ext_js_unicorn_drift/core/input.mjs": "sha256:b5d1487d0eddfe6c47b4d2845bf02934cdd442322f3d255f5598847eb9c66766",
+    "harness/adapters/ext_js_unicorn_drift/core/path.mjs": "sha256:0198e78880fdc81429ff539ecf3d0fbe0452b542560056855ea235d6cd7969ee",
+    "harness/adapters/ext_js_unicorn_drift/core/player.mjs": "sha256:ba378e3660f95c1d36e24e1a730fbe75b00ca0fa626920edff6cd976df20aef8",
+    "harness/adapters/ext_js_unicorn_drift/core/road.mjs": "sha256:b1aec3a00906a04a4f357e67857ec0f5c9e698dd9610fbb4466ab02fdd69b200",
+    "harness/adapters/ext_js_unicorn_drift/core/sparks.mjs": "sha256:e1d10ab8edd77b286bce82a962a37a903bfbfe39703bceca9b540678e4ae7cff"
+  },
+  "original_blobs": {
+    "index.html": "sha256:955f8d415a715563895ad1184adc72f03d1aaeddd41cd690a67913febda15def",
+    "LICENSE": "sha256:16bfd2c721b1026c8d784d7f8edc231f9c81953eff7ca688053473cb419e6ce6",
+    "README.md": "sha256:801a76db006f3b0f418c1994b02fb2388159acca7880784bbfbffbec7caace4e",
+    "package.json": "sha256:fe409452d9d9baf78b4d31c62f926fba8fc4c950ddb8c7b52b760721e00c549d",
+    "src/ladder.ts": "sha256:ad002ce973fbef25e3ce6350c6fa0ea53eba60e220250f2ca91f226a37403032",
+    "src/path.ts": "sha256:320cd5f39b39fea43407579004e274fb99b80e621b343781288b17011e2afb14",
+    "src/ghost.ts": "sha256:a0de123dac2ff1f607c9e8bf586d35f854f1f880a78da639e66f0ad07d81b900",
+    "src/styles.css": "sha256:e94a8e6877663942def46f5c57b7325e5f93f5bf53035da37c3c709d615149b9",
+    "src/math.ts": "sha256:f5e81bfa641aa16f191840c117ea145d218c4fbe0bcbb8940d346a648bf99a01",
+    "src/road.ts": "sha256:4e5799dd677b596e665e5365954a96b4140529b0f0c468b1639ee468f8af6327",
+    "src/input.ts": "sha256:2ba004f415d43f58028110a73e5a4ba0f46572423916c64702c35f203d44195e",
+    "src/unicarn.ts": "sha256:cdfe8f9b0df3d8dab4544145f16f7d7a2fdac19f44add78eb889f30fb9ce860e",
+    "src/player.ts": "sha256:a7b6f3103041b4a4d79e4a6ff76dd4d1d94d09768001f9fd3289ca6c1cb00a54",
+    "src/stars.ts": "sha256:046526fe1895313bf2ee0f29e7c9980fc31c5e9944e62a32186b1a2c25f4dbfc",
+    "src/constants.ts": "sha256:24d28dc76cb480d33de008abe985a3b3b5b4c41429e99b2f95c7ecbe7a4931ef",
+    "src/gl.ts": "sha256:fa0825b96a91705139fde2f8acb015ef14d59f24320c8e7871c695113c43aa25",
+    "src/ui.ts": "sha256:edc7154bb2445d100a2da3b28a6a1809fa87ce8bc0d27e8024171b2a4df962b9",
+    "src/index.ts": "sha256:011cf2ee71e4607742bcbb821b431ef5c0d9fbb154b1df97befd28728d05c3e2",
+    "src/sparks.ts": "sha256:0a5b44bc23bd1a8c7a48e9aae6ef43e8f6d1f04f073546d6a2c88cb23cecfb7b",
+    "src/save.ts": "sha256:b315cf64f85f97aab17b1c99d357e252f52f28f557afceae94403d13baaa6422"
+  },
+  "compiler_sha256": "sha256:b81b084018b48549fced4d72ac6a9d820aec907aff4ec546aef4a8703fee8dcc",
+  "bundle_sha256": "sha256:0664bc4e05c88995f8caaf3f36d28eb97056378dd32fe8866aa21213adc31700",
+  "browser": "161.0.8219.4",
+  "input_sha256": "sha256:ae288e4087ace830ed4e6d6812f4d0bac1860b6d38fdfce2beaa1d7a4a1df2e1",
+  "canonical_payload": "[true,2774,43.2,2315.479712,0.673715,-0.009731,11.385348,12.218286,0,0,1763,121,29,28735]",
+  "canonical_summary": {
+    "finished": true,
+    "ticks": 2774,
+    "race_time_sec": 43.2,
+    "dist": 2315.479712,
+    "track_len": 1157.402999,
+    "target_dist": 2314.805997,
+    "laps": 2,
+    "s": 0.673715,
+    "x": -0.009731,
+    "heading": 11.385348,
+    "travel": 12.218286,
+    "speed": 0,
+    "max_speed": 84.24342,
+    "crashes": 0,
+    "drift_ticks": 1763,
+    "drift_boost_count": 121,
+    "boost_pad_hits": 29,
+    "max_slide_charge": 0.320988,
+    "drift_score": 28735,
+    "rng_calls": 0
+  },
+  "steps": 2774,
+  "frame_numbers": "one-based after the named input",
+  "full_input": true,
+  "selected_stills_only": true,
+  "state_columns": "s x heading travel speed slip hop hopV slide slideCharge glued falling countdown raceTime dist finished lastTime wheel boosting exitBoost padAt",
+  "adapter_trace_sha256": "sha256:208a5d06ee1b0a1a1bb33e220e073e31d03a6fbbb7919d0b5e5209837930d5bc",
+  "browser_passes": [
+    {
+      "hash": "sha256:1f4214ac19e9454d507943a2f7612ff72699d58421e19444ab927488b443980b",
+      "trace": "sha256:8e29e494fc77feafa9144426e16b99d7b2670ec3c6b8f688e4ac54e10030af3b",
+      "png": [
+        "sha256:e5b0afbb3bd63b63106ee1661fb639d085b30e9513835ebfdb0c34f5762ee4a9",
+        "sha256:909d2e3c29cef6c5273d0b436625eb15c8794c8a97e03bbdf23ea53185d97bd5",
+        "sha256:73a1f33e5877e40c5d33acf310317c87d8409642a624918f35ff077fec8cc873",
+        "sha256:9e166ec79ffee0bb8dfaa654feddf99b4f88fde38f601b19fe6d7ac9a24dc770",
+        "sha256:f3a88f413fd4f418001550b2b277bb72c0a416fa15fff5b2f64752f4c5154e0d",
+        "sha256:b75ff89f3f9e3cfe2fa76df02a467418dca2bb68f97425fa425aff9a831a30ea",
+        "sha256:a4a5e15203c8813a62508ac88396bc7bdad6298f60f0586f4041f3b49e8d94dd",
+        "sha256:1cfe5ad488e3a5b774e69922c59acd82376c7d37c5b5bb05c5a25639bea2679f",
+        "sha256:217d1329c481a5b6294f35b4ba908e95b507869d9e7f6e6ff92c167eec95893f",
+        "sha256:cc778f6dfe77b5867694e7eb1f0d018a08c1082e9776734d4b2ff9386b783d85",
+        "sha256:a80baae0176b974af0ceba349910487481c0f18dfe4ec2f2937bc9c79864bb43",
+        "sha256:7c0f8df24fc8dba4bca67a9d9ed4ae2d284f73f82031fa809a9ef6f6e95361b2"
+      ]
+    },
+    {
+      "hash": "sha256:1f4214ac19e9454d507943a2f7612ff72699d58421e19444ab927488b443980b",
+      "trace": "sha256:8e29e494fc77feafa9144426e16b99d7b2670ec3c6b8f688e4ac54e10030af3b",
+      "png": [
+        "sha256:e5b0afbb3bd63b63106ee1661fb639d085b30e9513835ebfdb0c34f5762ee4a9",
+        "sha256:909d2e3c29cef6c5273d0b436625eb15c8794c8a97e03bbdf23ea53185d97bd5",
+        "sha256:73a1f33e5877e40c5d33acf310317c87d8409642a624918f35ff077fec8cc873",
+        "sha256:9e166ec79ffee0bb8dfaa654feddf99b4f88fde38f601b19fe6d7ac9a24dc770",
+        "sha256:f3a88f413fd4f418001550b2b277bb72c0a416fa15fff5b2f64752f4c5154e0d",
+        "sha256:b75ff89f3f9e3cfe2fa76df02a467418dca2bb68f97425fa425aff9a831a30ea",
+        "sha256:a4a5e15203c8813a62508ac88396bc7bdad6298f60f0586f4041f3b49e8d94dd",
+        "sha256:1cfe5ad488e3a5b774e69922c59acd82376c7d37c5b5bb05c5a25639bea2679f",
+        "sha256:217d1329c481a5b6294f35b4ba908e95b507869d9e7f6e6ff92c167eec95893f",
+        "sha256:cc778f6dfe77b5867694e7eb1f0d018a08c1082e9776734d4b2ff9386b783d85",
+        "sha256:a80baae0176b974af0ceba349910487481c0f18dfe4ec2f2937bc9c79864bb43",
+        "sha256:7c0f8df24fc8dba4bca67a9d9ed4ae2d284f73f82031fa809a9ef6f6e95361b2"
+      ]
+    }
+  ],
+  "cross_runtime_different_scalars": 2813,
+  "cross_runtime_max_abs_delta": 3.552713678800501e-15,
+  "network_errors": [],
+  "frames": [
+    {
+      "n": 175,
+      "file": "0175.png",
+      "sha256": "sha256:e5b0afbb3bd63b63106ee1661fb639d085b30e9513835ebfdb0c34f5762ee4a9",
+      "state": {
+        "tick": 175,
+        "scene": 1
+      },
+      "action": "N",
+      "reference_row": [
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.08333333333333898,
+        0,
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "extra": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "n": 246,
+      "file": "0246.png",
+      "sha256": "sha256:909d2e3c29cef6c5273d0b436625eb15c8794c8a97e03bbdf23ea53185d97bd5",
+      "state": {
+        "tick": 246,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        22.478372594837747,
+        0.20027556665633975,
+        -0.5511955178271483,
+        0.41107767320940103,
+        59.21883432098765,
+        -0.9622731910365493,
+        1.045,
+        4.700000000000001,
+        2.396333333333333,
+        0.09876543209876543,
+        0,
+        0,
+        0,
+        1.0833333333333344,
+        22.478372594837747,
+        0,
+        0,
+        59.2630076708414,
+        25.987654320987655,
+        0,
+        -1
+      ],
+      "extra": [
+        1.0471222382327787,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 344,
+      "file": "0344.png",
+      "sha256": "sha256:73a1f33e5877e40c5d33acf310317c87d8409642a624918f35ff077fec8cc873",
+      "state": {
+        "tick": 344,
+        "scene": 1
+      },
+      "action": "WL",
+      "reference_row": [
+        109.91964757587868,
+        -0.4862221818079705,
+        -0.4129883045017395,
+        -0.4993451692833912,
+        33.978388888888894,
+        0.08635686478165168,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2.716666666666662,
+        109.91964757587868,
+        0,
+        0,
+        273.8737565733817,
+        0,
+        0,
+        -1
+      ],
+      "extra": [
+        26.771241219793822,
+        -0.9704873748120935,
+        2,
+        6
+      ]
+    },
+    {
+      "n": 443,
+      "file": "0443.png",
+      "sha256": "sha256:9e166ec79ffee0bb8dfaa654feddf99b4f88fde38f601b19fe6d7ac9a24dc770",
+      "state": {
+        "tick": 443,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        174.70799897734622,
+        -2.73249127572919,
+        -0.5976196626447728,
+        0.31761451353529574,
+        59.80784669492287,
+        -0.9152341761800686,
+        1.1144444444444443,
+        4.166666666666668,
+        2.396333333333333,
+        0.1111111111111111,
+        0,
+        0,
+        0,
+        4.3666666666666565,
+        174.70799897734622,
+        0,
+        0,
+        430.97154024256014,
+        50.111111111111114,
+        0.09604938271604946,
+        -1
+      ],
+      "extra": [
+        1.509497808038949,
+        1,
+        3,
+        8
+      ]
+    },
+    {
+      "n": 924,
+      "file": "0924.png",
+      "sha256": "sha256:f3a88f413fd4f418001550b2b277bb72c0a416fa15fff5b2f64752f4c5154e0d",
+      "state": {
+        "tick": 924,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        603.8519690347533,
+        -0.8797716323668984,
+        1.5710786162671189,
+        2.643152502959701,
+        82.65109465020576,
+        -1.0720738866925823,
+        0.44166666666666665,
+        7.9,
+        2.396333333333333,
+        0.037037037037037035,
+        0,
+        0,
+        0,
+        12.383333333333528,
+        603.8519690347533,
+        0,
+        0,
+        1506.2129163936968,
+        49.37037037037037,
+        0.15839506172839507,
+        -1
+      ],
+      "extra": [
+        0.4826189484189162,
+        1,
+        11,
+        32
+      ]
+    },
+    {
+      "n": 1270,
+      "file": "1270.png",
+      "sha256": "sha256:b75ff89f3f9e3cfe2fa76df02a467418dca2bb68f97425fa425aff9a831a30ea",
+      "state": {
+        "tick": 1270,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        936.3838277453483,
+        0.032779983132217624,
+        3.680416800731395,
+        4.6677642054096955,
+        55.55894327514286,
+        -0.9873474046783004,
+        1.3516666666666668,
+        0.4333333333333351,
+        2.396333333333333,
+        0.024691358024691357,
+        0,
+        0,
+        0,
+        18.15000000000025,
+        936.3838277453483,
+        0,
+        0,
+        2331.9800085966144,
+        24.246913580246915,
+        0.18493827160493825,
+        -1
+      ],
+      "extra": [
+        1.3517235199626534,
+        1,
+        14,
+        47
+      ]
+    },
+    {
+      "n": 1514,
+      "file": "1514.png",
+      "sha256": "sha256:a4a5e15203c8813a62508ac88396bc7bdad6298f60f0586f4041f3b49e8d94dd",
+      "state": {
+        "tick": 1514,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        0.5008182338331153,
+        -0.21120631856350242,
+        4.481528166615582,
+        5.563246736830525,
+        53.43575853194808,
+        -1.0817185702149432,
+        0.6783333333333333,
+        6.833333333333334,
+        2.396333333333333,
+        0.061728395061728385,
+        0,
+        0,
+        0,
+        22.216666666666686,
+        1157.9038167401363,
+        0,
+        0,
+        2889.280809407233,
+        24.617283950617285,
+        0.05839506172839509,
+        -1
+      ],
+      "extra": [
+        0.6806935507408015,
+        1,
+        16,
+        60
+      ]
+    },
+    {
+      "n": 1626,
+      "file": "1626.png",
+      "sha256": "sha256:1cfe5ad488e3a5b774e69922c59acd82376c7d37c5b5bb05c5a25639bea2679f",
+      "state": {
+        "tick": 1626,
+        "scene": 1
+      },
+      "action": "WL",
+      "reference_row": [
+        109.60025683637905,
+        -0.7307406908209092,
+        5.569660580439731,
+        5.484313521918777,
+        52.12988314872195,
+        0.08534705852095392,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        24.083333333333247,
+        1267.0032553426815,
+        0,
+        0,
+        3161.3022996692875,
+        25,
+        0,
+        -1
+      ],
+      "extra": [
+        26.835158849250668,
+        -0.9783982879536486,
+        18,
+        65
+      ]
+    },
+    {
+      "n": 2013,
+      "file": "2013.png",
+      "sha256": "sha256:217d1329c481a5b6294f35b4ba908e95b507869d9e7f6e6ff92c167eec95893f",
+      "state": {
+        "tick": 2013,
+        "scene": 1
+      },
+      "action": "WLD",
+      "reference_row": [
+        438.8766614798911,
+        0.686015092825143,
+        7.8909886022435805,
+        6.818689054951266,
+        82.06371648834019,
+        1.0722995472923147,
+        0.5644444444444444,
+        7.366666666666667,
+        2.396333333333333,
+        0.04938271604938271,
+        0,
+        0,
+        0,
+        30.53333333333288,
+        1596.279659986194,
+        0,
+        0,
+        3995.2223627814383,
+        49.49382716049382,
+        0.16888888888888892,
+        -1
+      ],
+      "extra": [
+        0.5893447993430629,
+        1,
+        23,
+        83
+      ]
+    },
+    {
+      "n": 2223,
+      "file": "2223.png",
+      "sha256": "sha256:cc778f6dfe77b5867694e7eb1f0d018a08c1082e9776734d4b2ff9386b783d85",
+      "state": {
+        "tick": 2223,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        637.4097274108976,
+        1.3992332497374171,
+        8.540174213083569,
+        9.583160111885185,
+        58.92068654922566,
+        -1.042985898801616,
+        0.6366666666666672,
+        -6.499999999999997,
+        2.363333333333333,
+        0.18518518518518515,
+        0,
+        0,
+        0,
+        34.033333333332685,
+        1794.8127259171995,
+        0,
+        0,
+        4488.795826221297,
+        26.85185185185185,
+        0,
+        -1
+      ],
+      "extra": [
+        0.7402568088450128,
+        1,
+        24,
+        94
+      ]
+    },
+    {
+      "n": 2641,
+      "file": "2641.png",
+      "sha256": "sha256:a80baae0176b974af0ceba349910487481c0f18dfe4ec2f2937bc9c79864bb43",
+      "state": {
+        "tick": 2641,
+        "scene": 1
+      },
+      "action": "WRD",
+      "reference_row": [
+        1022.1623196910441,
+        0.25123211712970794,
+        9.017804955792212,
+        9.888743839400764,
+        78.17857680056207,
+        -0.8709388836085523,
+        1.2266666666666666,
+        3.1000000000000014,
+        2.396333333333333,
+        0.13580246913580246,
+        0,
+        0,
+        0,
+        40.999999999998956,
+        2179.5653181973466,
+        0,
+        0,
+        5446.665102980169,
+        50.358024691358025,
+        0.06271604938271613,
+        -1
+      ],
+      "extra": [
+        1.230006220988226,
+        1,
+        29,
+        113
+      ]
+    },
+    {
+      "n": 2774,
+      "file": "2774.png",
+      "sha256": "sha256:7c0f8df24fc8dba4bca67a9d9ed4ae2d284f73f82031fa809a9ef6f6e95361b2",
+      "state": {
+        "tick": 2774,
+        "scene": 3
+      },
+      "action": "W",
+      "reference_row": [
+        0.6737153254910027,
+        -0.009731109309971179,
+        11.385347538747707,
+        12.2182857033642,
+        0,
+        -0.8329381646164933,
+        0.7450000000000004,
+        -5.966666666666664,
+        0,
+        0.17283950617283947,
+        0,
+        0,
+        0,
+        43.216666666665496,
+        2315.479712338096,
+        1,
+        43.19999999999883,
+        5781.186552069844,
+        49.60493827160494,
+        0.25839506172839505,
+        -1
+      ],
+      "extra": [
+        0.7450050102903921,
+        1,
+        29,
+        121
+      ]
+    }
+  ]
+}

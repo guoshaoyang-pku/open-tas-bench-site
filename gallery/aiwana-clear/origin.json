@@ -1,0 +1,1455 @@
+{
+  "status": "verified",
+  "primary": "deep",
+  "native_png_count": 21,
+  "repository": {
+    "root": "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771",
+    "commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+    "leaderboard": "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771/data/leaderboard.json",
+    "generated_at": "2026-12-26T03:06:35+00:00",
+    "total_runs": 5097,
+    "sha256": "a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1",
+    "main_board": "/Users/guoshaoyang/Desktop/workdir/open-tas-bench/data/leaderboard.json",
+    "main_board_identical": true,
+    "adapter": "harness/adapters/ext_iwanna/aiwana_adapter.mjs",
+    "adapter_sha256": "b9c54ffbb4610e30611bb721962c98fe1d3002792723ba85797054fe68fa0036"
+  },
+  "upstream": {
+    "repo": "omicronrex/aiwana.html",
+    "path": "/tmp/open-tas-iwanna-ext/aiwana.html/aiwana.html",
+    "commit": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+    "git_blob": "70fd085884be95c05432c204bfe0357fbadb8aa9",
+    "sha256": "ab9315958e7963cc468b41358bbb4dd08569366376a2f22dafba8d1a5e86a53b",
+    "license": "Renex Engine License, copyright 2021 renex",
+    "license_file": "/tmp/open-tas-iwanna-ext/aiwana.html/LICENSE.txt",
+    "playable_levels": [
+      1
+    ],
+    "title_level": 0,
+    "spikes": 60,
+    "platforms": 2,
+    "saves": 2,
+    "same_room": true,
+    "deep_clear_count": 0,
+    "deep_run_count": 4
+  },
+  "capture": {
+    "width": 800,
+    "height": 608,
+    "tick_rate_hz": 50,
+    "renderer": "upstream systemUpdate() / Canvas 2D via @napi-rs/canvas 0.1.100",
+    "node": "v26.3.0",
+    "decoded_inline_pngs": 16,
+    "method": "Each group is one fresh continuous AiwanaAdapter replay. Unmodified upstream drawing calls on an offscreen 2D canvas. No video extraction, overlay, rescaling, UI, audio, services or redrawing.",
+    "timing": "PNG tick N is the native canvas after systemUpdate using actions[N-1]. Time interval [start_ms,end_ms). Tick 0 is post-startGame, no action.",
+    "mapping": {
+      "L": "ArrowLeft",
+      "R": "ArrowRight",
+      "J": "Shift",
+      "Z": "z",
+      "": "no keys held"
+    },
+    "keys": "held_keys is the exact requested key set. events are dispatched key changes in order. effective_keys is vkLeft/Right/Up/Z immediately before systemUpdate. Keyup clears vkRaw first, so a key can remain effective until clearInput at the end of that tick.",
+    "hashes": "All hashes SHA-256 hex. Leaderboard hash uses JSON.stringify({actions,final_state}); state_sha256 hashes JSON.stringify(getState()) after the step. File hashes cover original bytes."
+  },
+  "excluded": [
+    {
+      "path": "/Users/guoshaoyang/Desktop/workdir/iwanna-mihoyo-tas/game/index.html",
+      "sha256": "2671bc35d7467fc2e8731ea78b9405734791244c72857dce89d3c4be31ac6ac9",
+      "reason": "双星试炼 / play mihoyo, 1280×720, different game"
+    },
+    {
+      "path": "/Users/guoshaoyang/Desktop/workdir/Iwanna-TAS-6m53s625-verified-inputs.zip",
+      "sha256": "673858ef89c2eb8fe1524602a8c6547affa22eaca6c8ce8486d39f0fc100f3eb",
+      "reason": "# iWanna 米哈游版 — TAS 离线回放证据\n\n普通/Hard，Kiana，120 Hz，14 关连续重放，0 死亡，49,635 帧（413.625 秒 / 6:53.625）。"
+    },
+    {
+      "path": "/Users/guoshaoyang/Desktop/workdir/TAS-全流程-零死亡.mp4",
+      "sha256": "c07fa007c13d80ad28486e13756963cd26b66b384a69ff288923d216f1892ea8",
+      "video_stream": {
+        "width": 960,
+        "height": 576,
+        "r_frame_rate": "30/1",
+        "duration": "419.633333",
+        "nb_frames": "12589",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "reason": "No matching benchmark run or authenticated input-to-video timing. Excluded."
+    },
+    {
+      "path": "/private/tmp/otb_verify_aiwana.png",
+      "sha256": "3e70ffa774bf58682639b132bad6fc543b119d4d77bac0ce4185551f88e4b4da",
+      "width": 1440,
+      "height": 960,
+      "reason": "Not a native 800×608 canvas, no tick proof."
+    }
+  ],
+  "inventory": [
+    {
+      "game_id": "ext_iwanna_aiwana",
+      "level_id": "level-1",
+      "agent_id": "baseline_hold_right",
+      "run_file": "submissions/runs/ext_iwanna_aiwana_level1_baseline.json",
+      "run_sha256": "cdfc13372aaec8740a50d3baf0435ca70edbc231adcec31b4608eda101663fb2",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 200,
+      "final_score": 133,
+      "cleared": false,
+      "deaths": 0,
+      "determinism_hash": "sha256:43540acd17f5204c0816db801419d8fc7cc7f9e8e3a80cbcac3a9d75d48d35d1",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    },
+    {
+      "game_id": "ext_iwanna_aiwana",
+      "level_id": "level-1",
+      "agent_id": "reactive_jump_agent",
+      "run_file": "submissions/runs/ext_iwanna_aiwana_level1_reactive_agent.json",
+      "run_sha256": "d1957d6a694bf988846c179ec00cb7461356b7edcd685922245f3dc1fdef2463",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 250,
+      "final_score": 110,
+      "cleared": false,
+      "deaths": 1,
+      "determinism_hash": "sha256:9e18dfce8724c3768597f7488fd58f9b31757c4b90b4641dd71bf0092af8f76a",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    },
+    {
+      "game_id": "ext_iwanna_aiwana",
+      "level_id": "level-1",
+      "agent_id": "waypoint_beam_search_clear",
+      "run_file": "submissions/runs/ext_iwanna_aiwana_level1_clear.json",
+      "run_sha256": "fab9fb4147d9e84832dac281de9a368348471a0b0bec0fa4b8434d5a4ac3580e",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 1140,
+      "final_score": 10000,
+      "cleared": true,
+      "deaths": 0,
+      "determinism_hash": "sha256:7f10dbf9294648a797dfd6531c7790b63e12b4dcd03f502d85e19b4a7bce1a30",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    },
+    {
+      "game_id": "ext_iwanna_deep",
+      "level_id": "level-1-full-gauntlet",
+      "agent_id": "baseline_noop",
+      "run_file": "submissions/runs/ext_iwanna_deep_baseline_noop.json",
+      "run_sha256": "6cc0271aa3c6aa5f9825321997927b93a9f663c0ac5b35d3b9f6d8ebbde78259",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 300,
+      "final_score": 0,
+      "cleared": false,
+      "deaths": 0,
+      "determinism_hash": "sha256:a3f1ae19847089183775425054e3b4784ad15ed224ba8ee03cacaec9c3a498db",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    },
+    {
+      "game_id": "ext_iwanna_deep",
+      "level_id": "level-1-full-gauntlet",
+      "agent_id": "beam_blind_warp_50k",
+      "run_file": "submissions/runs/ext_iwanna_deep_beam_blind_50k.json",
+      "run_sha256": "97ad29f40de67587c5ccf4a50868378bdd051d36151d49894370891da8a604c8",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 12,
+      "final_score": 0,
+      "cleared": false,
+      "deaths": 0,
+      "determinism_hash": "sha256:2048147756caf9f85e3d86431601f03ecb71be0f070f75660938c23315062281",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    },
+    {
+      "game_id": "ext_iwanna_deep",
+      "level_id": "level-1-full-gauntlet",
+      "agent_id": "beam_novelty_50k",
+      "run_file": "submissions/runs/ext_iwanna_deep_beam_novelty_50k.json",
+      "run_sha256": "bfc8aaf0f4513c55ac5de3c426237faec99a179cefa73dc5330cb189eb72a704",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 72,
+      "final_score": 207,
+      "cleared": false,
+      "deaths": 0,
+      "determinism_hash": "sha256:36cb247849caed878cb9dd53d38abe924e8c5e61436782abe38076ddb1d17be6",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    },
+    {
+      "game_id": "ext_iwanna_deep",
+      "level_id": "level-1-full-gauntlet",
+      "agent_id": "reactive_jump",
+      "run_file": "submissions/runs/ext_iwanna_deep_reactive_jump.json",
+      "run_sha256": "e4d50a1f33917fa5f937b8f0deb5a038eaee0cdde6d236901a361eca2c1d6c84",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 800,
+      "final_score": -693,
+      "cleared": false,
+      "deaths": 9,
+      "determinism_hash": "sha256:813acb20b2bbf21df18694b638ab2aa580e8bf89eb29bf8d96e9cecaa9f97299",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true
+    }
+  ],
+  "runs": [
+    {
+      "game_id": "ext_iwanna_deep",
+      "level_id": "level-1-full-gauntlet",
+      "agent_id": "beam_novelty_50k",
+      "run_file": "submissions/runs/ext_iwanna_deep_beam_novelty_50k.json",
+      "run_sha256": "bfc8aaf0f4513c55ac5de3c426237faec99a179cefa73dc5330cb189eb72a704",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 72,
+      "final_score": 207,
+      "cleared": false,
+      "deaths": 0,
+      "determinism_hash": "sha256:36cb247849caed878cb9dd53d38abe924e8c5e61436782abe38076ddb1d17be6",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true,
+      "tag": "deep",
+      "actions_sha256": "ac8a929f1b330786140ae9b951ae24b8f53115dcfd04c547c9c26dc8b920f8ed",
+      "input_trace": "deep/inputs.jsonl",
+      "input_trace_sha256": "371bcc7fe5979f0015a1f2b202fc66e404da4bcba0cf98bb2b0865e3343a4746",
+      "extra": {
+        "upstream_repo": "omicronrex/aiwana.html",
+        "upstream_license": "Renex Engine License (custom permissive-with-conditions, copyright 2021 renex)",
+        "level_2_exists": false,
+        "solved": false,
+        "cleared": false,
+        "deaths": 0,
+        "max_x": 287,
+        "max_y": 139,
+        "min_dist_to_warp": 412.21,
+        "furthest_sector": "S1_top_corridor",
+        "rooms_reached": [
+          "S1_top_corridor"
+        ],
+        "sectors_count": 1,
+        "final_player": {
+          "x": 284,
+          "y": 87.85849999999999,
+          "hsp": -3,
+          "vsp": 3.2264999999999997,
+          "jump": 1,
+          "djump": 0,
+          "uplk": 0,
+          "zlk": 0,
+          "xscale": -1,
+          "dead": 0,
+          "onplatform": 0
+        },
+        "warp": {
+          "x": 32,
+          "y": 544
+        },
+        "search_budget_ticks": 50000,
+        "search_ticks_used": 50000,
+        "budget_exhausted": true,
+        "dead_expansions_pruned": 1517,
+        "unique_states_visited": 13238,
+        "unique_16px_tiles_visited": 55,
+        "beam_width": 120
+      },
+      "native_png_count": 8,
+      "frames": [
+        {
+          "tick": 1,
+          "action_index": 0,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [
+            [
+              "keydown",
+              "ArrowRight"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 0,
+          "end_ms": 20,
+          "x": 83,
+          "y": 139,
+          "hsp": 3,
+          "vsp": 0,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "e4847a6e1563717cb9726d33d4cc2232164c15014b43170030ab7fef73941eb8",
+          "png": "deep/deep-0001.png",
+          "png_sha256": "132c0d8ce8d6c6e422aea7a5fffa6d30fd1d1cc53c9149a6d8686dfa69c97a86",
+          "player": {
+            "x": 83,
+            "y": 139,
+            "hsp": 3,
+            "vsp": 0,
+            "jump": 0,
+            "djump": 1,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 734,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 706,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 22,
+          "action_index": 21,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 420,
+          "end_ms": 440,
+          "x": 146,
+          "y": 139,
+          "hsp": 3,
+          "vsp": 0,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "517b08263025219a6346a1ea1315976d399d35ffdac9f03626649e68af374512",
+          "png": "deep/deep-0022.png",
+          "png_sha256": "159b9b4b98d284a79d6aff9d65f670f6ab876833ed16ab3b0616ba2a7949c22f",
+          "player": {
+            "x": 146,
+            "y": 139,
+            "hsp": 3,
+            "vsp": 0,
+            "jump": 0,
+            "djump": 1,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 692,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 724,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 40,
+          "action_index": 39,
+          "action": "RJ",
+          "held_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "start_ms": 780,
+          "end_ms": 800,
+          "x": 200,
+          "y": 130.9,
+          "hsp": 3,
+          "vsp": -8.1,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "9b4b81b40347dc193ae28119e5a32cb1e91cf34a51422f6fc20d60ca3b74f715",
+          "png": "deep/deep-0040.png",
+          "png_sha256": "4769340058059e810807756b698cdf0e42e7ed7d5a04c07f8ba29551bf905cfd",
+          "player": {
+            "x": 200,
+            "y": 130.9,
+            "hsp": 3,
+            "vsp": -8.1,
+            "jump": 1,
+            "djump": 1,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 656,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 688,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 51,
+          "action_index": 50,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 1000,
+          "end_ms": 1020,
+          "x": 233,
+          "y": 98.56,
+          "hsp": 3,
+          "vsp": 0.09500000000000008,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "7c3d582eeb8f20d48b1837c277acdf093c6357f25565a7e3a6b79cca4e84f74a",
+          "png": "deep/deep-0051.png",
+          "png_sha256": "a9d6daae096746f6466d2a0458889407f3bdd70a0675a35431c13f5a7af4904c",
+          "player": {
+            "x": 233,
+            "y": 98.56,
+            "hsp": 3,
+            "vsp": 0.09500000000000008,
+            "jump": 1,
+            "djump": 1,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 634,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 666,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 56,
+          "action_index": 55,
+          "action": "RJ",
+          "held_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "start_ms": 1100,
+          "end_ms": 1120,
+          "x": 248,
+          "y": 96.34,
+          "hsp": 3,
+          "vsp": -6.6,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "1bf21273c7b36f2787cc16c27e16ddec985c89cd656ed41c4032038997085580",
+          "png": "deep/deep-0056.png",
+          "png_sha256": "bca5e2648b13d964d0d6576167b248496d14f36c2206b869ba296098e3405d51",
+          "player": {
+            "x": 248,
+            "y": 96.34,
+            "hsp": 3,
+            "vsp": -6.6,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 624,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 656,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 60,
+          "action_index": 59,
+          "action": "",
+          "held_keys": [],
+          "events": [
+            [
+              "keyup",
+              "ArrowRight"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 1180,
+          "end_ms": 1200,
+          "x": 260,
+          "y": 76.91,
+          "hsp": 3,
+          "vsp": -2.0299999999999994,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "3b346b1017f082837553f830106f8492afff049eb5639a2751d1eca05643589c",
+          "png": "deep/deep-0060.png",
+          "png_sha256": "04d4f2db2d52dca561e8bb1dd3d1ff2db062b3488b55a2f852cedec84101ed22",
+          "player": {
+            "x": 260,
+            "y": 76.91,
+            "hsp": 3,
+            "vsp": -2.0299999999999994,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 616,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 648,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 64,
+          "action_index": 63,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 1260,
+          "end_ms": 1280,
+          "x": 269,
+          "y": 73.2465,
+          "hsp": 3,
+          "vsp": 0.026500000000000246,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "1330eb8b5a4113665df7e1b1d4cc67d5b38da8d44718e468174dca9edc4e0fee",
+          "png": "deep/deep-0064.png",
+          "png_sha256": "5570978cf25b26aeea923d33325e21f75e6e8d23e68e5c9f23c938b8d6dbea23",
+          "player": {
+            "x": 269,
+            "y": 73.2465,
+            "hsp": 3,
+            "vsp": 0.026500000000000246,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 608,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 640,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 72,
+          "action_index": 71,
+          "action": "L",
+          "held_keys": [
+            "ArrowLeft"
+          ],
+          "events": [],
+          "effective_keys": [
+            "ArrowLeft"
+          ],
+          "start_ms": 1420,
+          "end_ms": 1440,
+          "x": 284,
+          "y": 87.85849999999999,
+          "hsp": -3,
+          "vsp": 3.2264999999999997,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "867e89c6310f0d1f43e57f0b725a7ed0dbfd8f0e41b29e89dbf01e2a59be7dae",
+          "png": "deep/deep-0072.png",
+          "png_sha256": "9fa54a6ee739a9304dd996d8c9dc451fc144a9a04aa2d28df0fd19ebe0241862",
+          "player": {
+            "x": 284,
+            "y": 87.85849999999999,
+            "hsp": -3,
+            "vsp": 3.2264999999999997,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": -1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 624,
+              "y": 64,
+              "hsp": 2
+            },
+            {
+              "x": 624,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "game_id": "ext_iwanna_aiwana",
+      "level_id": "level-1",
+      "agent_id": "waypoint_beam_search_clear",
+      "run_file": "submissions/runs/ext_iwanna_aiwana_level1_clear.json",
+      "run_sha256": "fab9fb4147d9e84832dac281de9a368348471a0b0bec0fa4b8434d5a4ac3580e",
+      "rng_seed": 42,
+      "tick_rate_hz": 50,
+      "frames_or_moves": 1140,
+      "final_score": 10000,
+      "cleared": true,
+      "deaths": 0,
+      "determinism_hash": "sha256:7f10dbf9294648a797dfd6531c7790b63e12b4dcd03f502d85e19b4a7bce1a30",
+      "leaderboard_match": true,
+      "all_tick_states_matched": true,
+      "tag": "clear",
+      "actions_sha256": "abd12e1fe2a045d9c0aa6fe37d7843259bb426b13d1cc38ef49559430f6c5168",
+      "input_trace": "clear/inputs.jsonl",
+      "input_trace_sha256": "c1f501c81ff5073c5f82d037eb55671d0ee67ab5eac743ea978851eec8763083",
+      "extra": {
+        "upstream_repo": "omicronrex/aiwana.html",
+        "upstream_license": "Renex Engine License (custom permissive-with-conditions, copyright 2021 renex)",
+        "cleared": true,
+        "deaths": 0,
+        "final_player": {
+          "x": 45,
+          "y": 525.3425000000001,
+          "hsp": 3,
+          "vsp": 9.284500000000005,
+          "jump": 1,
+          "djump": 0,
+          "uplk": 0,
+          "zlk": 0,
+          "xscale": 1,
+          "dead": 0,
+          "onplatform": 0
+        },
+        "warp": {
+          "x": 32,
+          "y": 544
+        }
+      },
+      "native_png_count": 13,
+      "frames": [
+        {
+          "tick": 1,
+          "action_index": 0,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [
+            [
+              "keydown",
+              "ArrowRight"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 0,
+          "end_ms": 20,
+          "x": 83,
+          "y": 139,
+          "hsp": 3,
+          "vsp": 0,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "e4847a6e1563717cb9726d33d4cc2232164c15014b43170030ab7fef73941eb8",
+          "png": "clear/clear-0001.png",
+          "png_sha256": "132c0d8ce8d6c6e422aea7a5fffa6d30fd1d1cc53c9149a6d8686dfa69c97a86",
+          "player": {
+            "x": 83,
+            "y": 139,
+            "hsp": 3,
+            "vsp": 0,
+            "jump": 0,
+            "djump": 1,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 734,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 706,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 60,
+          "action_index": 59,
+          "action": "RJ",
+          "held_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "start_ms": 1180,
+          "end_ms": 1200,
+          "x": 260,
+          "y": 76.04500000000004,
+          "hsp": 3,
+          "vsp": -6.6,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "2a47d6dc86e5cc77ee85e01cdacb5832af2672a77e4dbb53083ef64c3d6cccf7",
+          "png": "clear/clear-0060.png",
+          "png_sha256": "04d4f2db2d52dca561e8bb1dd3d1ff2db062b3488b55a2f852cedec84101ed22",
+          "player": {
+            "x": 260,
+            "y": 76.04500000000004,
+            "hsp": 3,
+            "vsp": -6.6,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 616,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 648,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 183,
+          "action_index": 182,
+          "action": "RJ",
+          "held_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "start_ms": 3640,
+          "end_ms": 3660,
+          "x": 629,
+          "y": 33.8,
+          "hsp": 3,
+          "vsp": -6.6,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "463e0a543e08750be7b621ba0dc2f023bac4bdd30834a69dc44080f782f9d2c8",
+          "png": "clear/clear-0183.png",
+          "png_sha256": "a67f1a380e97d5931f34d0ac5c18c0196866c814dce60397cc4d319a9832d03c",
+          "player": {
+            "x": 629,
+            "y": 33.8,
+            "hsp": 3,
+            "vsp": -6.6,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 626,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 558,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 240,
+          "action_index": 239,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [
+            [
+              "keyup",
+              "ArrowLeft"
+            ],
+            [
+              "keydown",
+              "ArrowRight"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "ArrowRight"
+          ],
+          "start_ms": 4780,
+          "end_ms": 4800,
+          "x": 747,
+          "y": 142.40000000000003,
+          "hsp": 0,
+          "vsp": 9.200000000000003,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "dbf72d07e1de3c1a66280c6cb3cb9ac310f6180d07358967bcb10d5b5035f079",
+          "png": "clear/clear-0240.png",
+          "png_sha256": "1bbb1bc50a89739f3bae5234af5d3ab4c93a492a621f0a2ba4873d3712808c89",
+          "player": {
+            "x": 747,
+            "y": 142.40000000000003,
+            "hsp": 0,
+            "vsp": 9.200000000000003,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 704,
+              "y": 64,
+              "hsp": 2
+            },
+            {
+              "x": 672,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 315,
+          "action_index": 314,
+          "action": "LJ",
+          "held_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "start_ms": 6280,
+          "end_ms": 6300,
+          "x": 651,
+          "y": 169.675,
+          "hsp": -3,
+          "vsp": -0.729999999999999,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "298e8f777a9053cc2cf43be20fdae3adff383342e8fd85e2c476798b64221011",
+          "png": "clear/clear-0315.png",
+          "png_sha256": "d413ff213cdde9debe9cf5464764cb7aaa5ef86ae67d24e834b807b0aad131b1",
+          "player": {
+            "x": 651,
+            "y": 169.675,
+            "hsp": -3,
+            "vsp": -0.729999999999999,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": -1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 618,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 650,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 444,
+          "action_index": 443,
+          "action": "LJ",
+          "held_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "start_ms": 8860,
+          "end_ms": 8880,
+          "x": 505,
+          "y": 222.73499999999999,
+          "hsp": -3,
+          "vsp": -0.19999999999999807,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "5e5db3ae3e17c1abc4b6ed3251945b4989fe610928468b6a2ffa39c7b4d251a5",
+          "png": "clear/clear-0444.png",
+          "png_sha256": "746f0e7df91840b59eb27914783dcf6ac5095dee6710957b25c43099f278926a",
+          "player": {
+            "x": 505,
+            "y": 222.73499999999999,
+            "hsp": -3,
+            "vsp": -0.19999999999999807,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": -1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 616,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 568,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 690,
+          "action_index": 689,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 13780,
+          "end_ms": 13800,
+          "x": 578,
+          "y": 427,
+          "hsp": 3,
+          "vsp": 0,
+          "on_platform": true,
+          "finished": false,
+          "state_sha256": "c499820faf10d0e8bc94cc800e2f2fb26bb955dc409c54b5ad03cd4b79e43436",
+          "png": "clear/clear-0690.png",
+          "png_sha256": "0d1938d648dca6efcd1e6e4b7a8b6c176e33d890274189d946b64ce28df65194",
+          "player": {
+            "x": 578,
+            "y": 427,
+            "hsp": 3,
+            "vsp": 0,
+            "jump": 1,
+            "djump": 1,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 1
+          },
+          "platforms": [
+            {
+              "x": 636,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 548,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 721,
+          "action_index": 720,
+          "action": "RJ",
+          "held_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowRight",
+            "Shift"
+          ],
+          "start_ms": 14400,
+          "end_ms": 14420,
+          "x": 673,
+          "y": 433.7,
+          "hsp": 3,
+          "vsp": -6.6,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "5df0d51eae191f5eabb8b66cea798f83bfb7f94b3a1d76517c5f0def186e20ab",
+          "png": "clear/clear-0721.png",
+          "png_sha256": "2614b19051ab142f53fa0b5ced14b43a79bf5b9f03aa932c2e6b122da37e4de5",
+          "player": {
+            "x": 673,
+            "y": 433.7,
+            "hsp": 3,
+            "vsp": -6.6,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 642,
+              "y": 64,
+              "hsp": 2
+            },
+            {
+              "x": 610,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 792,
+          "action_index": 791,
+          "action": "LJ",
+          "held_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "start_ms": 15820,
+          "end_ms": 15840,
+          "x": 595,
+          "y": 512,
+          "hsp": -3,
+          "vsp": 0,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "140f0db5b367373ebf65ae72f01e5b4825450d7829bca8d7828af7efea64fb4a",
+          "png": "clear/clear-0792.png",
+          "png_sha256": "d3a69c638a9053db3c97eef6ad50b3dd1e41b3ecb730e0445063ad62446f99d5",
+          "player": {
+            "x": 595,
+            "y": 512,
+            "hsp": -3,
+            "vsp": 0,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": -1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 688,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 720,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 942,
+          "action_index": 941,
+          "action": "LJ",
+          "held_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keyup",
+              "ArrowRight"
+            ],
+            [
+              "keydown",
+              "ArrowLeft"
+            ],
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "ArrowRight",
+            "Shift"
+          ],
+          "start_ms": 18820,
+          "end_ms": 18840,
+          "x": 366,
+          "y": 370.73499999999996,
+          "hsp": 0,
+          "vsp": -4.1999999999999975,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "56c38fb3cde0fa9c57fb87652e86fb5fbb224787629d6302aa0bbc3ea01617c1",
+          "png": "clear/clear-0942.png",
+          "png_sha256": "66c770f4f77e254ee652e6bdaa7810abd8c1002aae0cfc1c1a8dbaaf70e859cc",
+          "player": {
+            "x": 366,
+            "y": 370.73499999999996,
+            "hsp": 0,
+            "vsp": -4.1999999999999975,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 644,
+              "y": 64,
+              "hsp": -2
+            },
+            {
+              "x": 540,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 1012,
+          "action_index": 1011,
+          "action": "LJ",
+          "held_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "start_ms": 20220,
+          "end_ms": 20240,
+          "x": 307,
+          "y": 166.5,
+          "hsp": -3,
+          "vsp": -6.499999999999998,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "4ca7f0f890c0b5cec7bead073bb146ab24591c92c70bbf3f4e5a17b104eb96bb",
+          "png": "clear/clear-1012.png",
+          "png_sha256": "cdf5039aad9c3cf1cabbc293a57cb3c5ef6b670feeb17a043b694f394d5cf805",
+          "player": {
+            "x": 307,
+            "y": 166.5,
+            "hsp": -3,
+            "vsp": -6.499999999999998,
+            "jump": 1,
+            "djump": 1,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": -1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 712,
+              "y": 64,
+              "hsp": 2
+            },
+            {
+              "x": 680,
+              "y": 448,
+              "hsp": 2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 1111,
+          "action_index": 1110,
+          "action": "LJ",
+          "held_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "events": [
+            [
+              "keydown",
+              "Shift"
+            ]
+          ],
+          "effective_keys": [
+            "ArrowLeft",
+            "Shift"
+          ],
+          "start_ms": 22200,
+          "end_ms": 22220,
+          "x": 69,
+          "y": 425.4,
+          "hsp": -3,
+          "vsp": -6.6,
+          "on_platform": false,
+          "finished": false,
+          "state_sha256": "414ab5f5f676b99b93bef7f02889586bd91c2dd65b65057e30ec0a9cca5d118b",
+          "png": "clear/clear-1111.png",
+          "png_sha256": "660c3bd905944e4c96c58f2b658627eaa5e525fadf0179b98a2aee28caa08c5b",
+          "player": {
+            "x": 69,
+            "y": 425.4,
+            "hsp": -3,
+            "vsp": -6.6,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 1,
+            "zlk": 0,
+            "xscale": -1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 654,
+              "y": 64,
+              "hsp": 2
+            },
+            {
+              "x": 594,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": []
+        },
+        {
+          "tick": 1140,
+          "action_index": 1139,
+          "action": "R",
+          "held_keys": [
+            "ArrowRight"
+          ],
+          "events": [],
+          "effective_keys": [
+            "ArrowRight"
+          ],
+          "start_ms": 22780,
+          "end_ms": 22800,
+          "x": 45,
+          "y": 525.3425000000001,
+          "hsp": 3,
+          "vsp": 9.284500000000005,
+          "on_platform": false,
+          "finished": true,
+          "state_sha256": "b2bada1233820592b0dad118f3bf92999698959ab0147e738820b54c0d62ccee",
+          "png": "clear/clear-1140.png",
+          "png_sha256": "4bb82e800ea716956ca03f88a61f749e265034af7a2d6c7b15caa8b435030e49",
+          "player": {
+            "x": 45,
+            "y": 525.3425000000001,
+            "hsp": 3,
+            "vsp": 9.284500000000005,
+            "jump": 1,
+            "djump": 0,
+            "uplk": 0,
+            "zlk": 0,
+            "xscale": 1,
+            "dead": 0,
+            "onplatform": 0
+          },
+          "platforms": [
+            {
+              "x": 712,
+              "y": 64,
+              "hsp": 2
+            },
+            {
+              "x": 536,
+              "y": 448,
+              "hsp": -2
+            }
+          ],
+          "alerts": [
+            "clear"
+          ]
+        }
+      ]
+    }
+  ],
+  "verify": "node /private/tmp/otb-wave77.cI55kf00/iwanna/recheck.mjs"
+}

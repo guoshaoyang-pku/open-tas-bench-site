@@ -1,0 +1,1447 @@
+{
+  "id": "rush-hour-truck-10",
+  "game_id": "ext_py_ai_search_problem",
+  "run_file": "submissions/runs/ext_py_ai_search_problem_map10_11v_truck_max_tas_opt.json",
+  "run_sha256": "sha256:2e48ef4c8b7b36ba18821909c88d84dc9181e6a08323803e62672341c96ccd1f",
+  "source": "9f1367e2df19477776c05044478d6a0ef3a8a39b",
+  "coverage": "game",
+  "pixel": false,
+  "unit": "步",
+  "determinism_hash": "sha256:b25b1ac3680bf2a1663a94932759dc52ce0d1874b1ffb5ad17472412a64c5615",
+  "observed_hash": "sha256:b25b1ac3680bf2a1663a94932759dc52ce0d1874b1ffb5ad17472412a64c5615",
+  "upstream": "NhanPhamThanh-IT/AI-Search-Problem",
+  "source_full": "9f1367e2df19477776c05044478d6a0ef3a8a39b",
+  "version_blobs_sha256": {
+    "src/config/__init__.py": "sha256:7da018d646ddeea793a70848e4f4d073daf875773da591e7fe26024565ec366f",
+    "src/config/config.json": "sha256:e63fddbe9b3ed6152b541287093fb0e4bba09ce0d62ca1463719590fb32fb373",
+    "src/config/settings.py": "sha256:928eacf639bb49bb348d92cbc97bc57c342ccd870c2986d80694ddd303270f19",
+    "src/core/__init__.py": "sha256:76afa64e05926dc1628dec3c340dd75134f6ecd13f4df5dbc16e43c24d44c844",
+    "src/core/board.py": "sha256:7ca863d9c88c84fac4fd67c3977ca8ad7cbfce0dbe8578ded9bacd533eaba6e9",
+    "src/core/map_loader.py": "sha256:8e9e535c334a3999ee4e1368cebacfc79834606e5dafaf98f8a9a96f11012f0e",
+    "src/core/vehicle.py": "sha256:5b7d6d153ab9032af3ebbb562fcdd0988db5c5f46cd383b85315ef69516e68c6",
+    "src/maps/map10.json": "sha256:4ddf54fc2ba37373233928db33666284a2f7b91be562d5b950d817cd06fbd9f3",
+    "src/solvers/__init__.py": "sha256:d606b061c5dd88d6fc892df1622ebbc5738b3e4ef94206de0060bc8a6e2a91c4",
+    "src/solvers/astar_solver.py": "sha256:162d5cc06ee4cf7e9108a61f0ba983044cce8ff843da5f947519c286b91cda17",
+    "src/solvers/base_solver.py": "sha256:bdf3fd6909ecbfa0863c30dca878056e989ad88657c8951a8917c41775ee5728",
+    "src/solvers/bfs_solver.py": "sha256:a5d7a12c532f5a8f10e56bc77ade089c359bbd40e46e3f5c52a9684a93a2513a",
+    "src/solvers/dfs_solver.py": "sha256:6fca1f70942137fbe80dec16b26fc8c7e53c44266e1f23caa4ec5b245b59ef6d",
+    "src/solvers/ucs_solver.py": "sha256:983acd0dc4566614ec6f0b875e8fe171fd708f03f36ccd54da79be0d97a96b8c"
+  },
+  "actions": [
+    "A:R",
+    "A:R",
+    "J:U",
+    "H:U",
+    "G:L",
+    "I:D",
+    "A:R",
+    "H:U",
+    "I:D",
+    "I:D",
+    "X:R",
+    "X:R",
+    "X:R",
+    "X:R"
+  ],
+  "seed": 42,
+  "level_id": "map10_11v_truck_max",
+  "actions_sha256": "sha256:9f344e0a744f667eca3596afc11a5927946e395557620f4483a3315c474f222d",
+  "won": true,
+  "matched_all_states": true,
+  "steps": [
+    {
+      "n": 0,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          1,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          4,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          2,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          0,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          1,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:9d35ba751bb19130a47c5519a3126e7ad5242088a5b232a7d435d631b07fb9c5",
+      "hash": "sha256:276673d25e7e38fd0300e1c0914f08ffe3e4f61648f05cff41acf68a42a5855d"
+    },
+    {
+      "n": 1,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          2,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          4,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          2,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          0,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          1,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:74d0882cafef24c7171c3ed45ecf2a8863588f137a093124c82e2840344a5f28",
+      "hash": "sha256:5dae0665b2cc9d4d4c591b4ca72b3cb076be5c7dda796c55e6c4851a99bdc6dd"
+    },
+    {
+      "n": 2,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          3,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          4,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          2,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          0,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          1,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:574f45ca7da08ed016a0d78fc46f3d1167ea8811e03973bf8a3d6089e79ee3b8",
+      "hash": "sha256:8c345e37a401776065ce4039a03d50a15c2125d2c35c93fb13c036c6390c8fdc"
+    },
+    {
+      "n": 3,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          3,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          4,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          2,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          0,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:e78a5e5d3c3375700c3d76ef0923e0188531736c97f6365d339e723a3aa20265",
+      "hash": "sha256:76479ba5ec05c935bf076cd0cde03262ebf9aa9a9fd7c27751712315fdeae1b3"
+    },
+    {
+      "n": 4,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          3,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          4,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          1,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          0,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:2e1fc23f1bed445f8c13e194ecb7fea5e99e445d535c4401ac2e20f7170769d1",
+      "hash": "sha256:114f2065d7caedc8c2eeac03a15f804e9e7717d61c355a5d0a2bc8855e3d73b1"
+    },
+    {
+      "n": 5,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          3,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          1,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          0,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:a530b50530236195ae228c914de000acebb6471c12763a7d3cffafc0d0bf0621",
+      "hash": "sha256:bd8f1363b6256b1d64f4de7ba024231af3eee83179b40cfb2f7aec215a43f094"
+    },
+    {
+      "n": 6,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          3,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          1,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          1,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:f0d003b009f6d4f08a6d2329de1580b835399bd721b4966bd42f37aee9561e61",
+      "hash": "sha256:d660ea98fc16c021662f27d2d734a5eae2b8fcc751e7b73b9a02e01d93ffae94"
+    },
+    {
+      "n": 7,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          1,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          1,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:0e553033306dae19a722227dc56b1280fd37573e56e72aa6381d8bd096702c3e",
+      "hash": "sha256:940de976be652045ceae6de94e49f0c5d7937fb9e6bdd9f9e1a0d4c3ebacf813"
+    },
+    {
+      "n": 8,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          1,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:0b107af0d80ff80955596534b61d09a8b996db699e0c4a31bf87eaa9bf45b886",
+      "hash": "sha256:cb1469f8d9d3d8192b44072781918e44fbd7074506e7ff394695299e7d860295"
+    },
+    {
+      "n": 9,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          2,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:01b91e82dedaff637253dc19b26bcb7e7300dc08642119cd4b74ceb54afa074f",
+      "hash": "sha256:53701c210e7dda86ebfe27a3a28a2a4075705cdfd42322cdb77116282c2df47d"
+    },
+    {
+      "n": 10,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          3,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          0,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:5e87bb09cbd0ce6ac6ee3120e9bf4bbb85f90380d96c677fe5f6ac961c744f7c",
+      "hash": "sha256:55804d534badfd36e254de83015697a6dea12dacd154fa1eafbed03f88799f77"
+    },
+    {
+      "n": 11,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          3,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          1,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:7b1b4ea203a773350ce2e3b757bf0de5f8f6a39bac5bd42f4ceada25059a20d3",
+      "hash": "sha256:18624c7f28a8ddc55f7bd2ef1d528dd878a2ab734c7376cfe55b22520824dd50"
+    },
+    {
+      "n": 12,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          3,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          2,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:dcbefedcdc1a452511e7fc48e821c4bf9eb45356f70e9ef0508a0b83958bc8ba",
+      "hash": "sha256:93f93802a8d37c733b23b87ff30bbb640aafe854679bfb52767c05d82e3dd1b9"
+    },
+    {
+      "n": 13,
+      "won": false,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          3,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          3,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:cf96c2ef1edcd284c3ebcc21618700b70e7f59d1a5ecc1715ebe7f079dd7da4e",
+      "hash": "sha256:2cbaaf0c817435021d39348163a73047da3569d0c3e234da67a16d149f2e526c"
+    },
+    {
+      "n": 14,
+      "won": true,
+      "vehicles": [
+        [
+          0,
+          4,
+          2,
+          "H",
+          "A"
+        ],
+        [
+          5,
+          0,
+          2,
+          "H",
+          "B"
+        ],
+        [
+          5,
+          3,
+          2,
+          "H",
+          "C"
+        ],
+        [
+          0,
+          0,
+          2,
+          "V",
+          "D"
+        ],
+        [
+          3,
+          0,
+          2,
+          "H",
+          "E"
+        ],
+        [
+          4,
+          2,
+          2,
+          "V",
+          "F"
+        ],
+        [
+          3,
+          3,
+          2,
+          "H",
+          "G"
+        ],
+        [
+          0,
+          3,
+          2,
+          "V",
+          "H"
+        ],
+        [
+          3,
+          5,
+          3,
+          "V",
+          "I"
+        ],
+        [
+          0,
+          2,
+          2,
+          "V",
+          "J"
+        ],
+        [
+          2,
+          4,
+          2,
+          "H",
+          "X"
+        ]
+      ],
+      "rgb": "sha256:13bebd835ff5de929d7a2de4df8f94e9562f007cc5608e343bc223b47bdc4307",
+      "hash": "sha256:d7fa92c7ad6a1cef99dad5aed9e9c01d74b960a1b76df07e51a6875e182453c7"
+    }
+  ],
+  "images": [
+    {
+      "n": 0,
+      "text": "第三行的红车 X 被 J、H 和最右侧的长车 I 挡住。",
+      "path": "gallery/rush-hour-truck-10/000.png",
+      "sha256": "sha256:4c659b31a31aa78038a10693b69f9269f34b560a8172c2fbc7e6f98bd3be2384",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:276673d25e7e38fd0300e1c0914f08ffe3e4f61648f05cff41acf68a42a5855d"
+    },
+    {
+      "n": 2,
+      "text": "顶行的 A 右移两格，给 J 留出上行空间。",
+      "path": "gallery/rush-hour-truck-10/002.png",
+      "sha256": "sha256:6d5cbfd21ac7dd21a48e2a75769c60b0c7ee144ae89e1a815054ca74c1cf8cf9",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:8c345e37a401776065ce4039a03d50a15c2125d2c35c93fb13c036c6390c8fdc"
+    },
+    {
+      "n": 3,
+      "text": "J 上移，红车前面空出一格。",
+      "path": "gallery/rush-hour-truck-10/003.png",
+      "sha256": "sha256:d9781c2ea860334081c988e8cc2a9c57950f631db1329314c5092e76d3fa8911",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:76479ba5ec05c935bf076cd0cde03262ebf9aa9a9fd7c27751712315fdeae1b3"
+    },
+    {
+      "n": 4,
+      "text": "H 上移一格，腾出第四行的位置。",
+      "path": "gallery/rush-hour-truck-10/004.png",
+      "sha256": "sha256:8d345f969e7216be4ec55019c5f9e927ebcabeea2555c27109e224d4a90ed0f1",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:114f2065d7caedc8c2eeac03a15f804e9e7717d61c355a5d0a2bc8855e3d73b1"
+    },
+    {
+      "n": 5,
+      "text": "G 左移，给最右侧长车让路。",
+      "path": "gallery/rush-hour-truck-10/005.png",
+      "sha256": "sha256:8b89dfaee9f062af7a210e656285a2ce9b58b87aacc9652c0d0cbbd51070f13d",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:bd8f1363b6256b1d64f4de7ba024231af3eee83179b40cfb2f7aec215a43f094"
+    },
+    {
+      "n": 6,
+      "text": "I 下移一格，右上角空了出来。",
+      "path": "gallery/rush-hour-truck-10/006.png",
+      "sha256": "sha256:6d2528e9a5c524381d0198878fda99f2ebfb6298a781c769ab8d9bcc94ccca95",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:d660ea98fc16c021662f27d2d734a5eae2b8fcc751e7b73b9a02e01d93ffae94"
+    },
+    {
+      "n": 7,
+      "text": "A 移到最右端，H 终于有地方上移。",
+      "path": "gallery/rush-hour-truck-10/007.png",
+      "sha256": "sha256:a8d70bd9194eacb7ab7826c1c5141620d23ac5badc888f9df891d91dd455c1cc",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:940de976be652045ceae6de94e49f0c5d7937fb9e6bdd9f9e1a0d4c3ebacf813"
+    },
+    {
+      "n": 8,
+      "text": "H 顶到上边，第三行只剩长车 I 挡路。",
+      "path": "gallery/rush-hour-truck-10/008.png",
+      "sha256": "sha256:85a4603ecd08cf4e3850bba35ec39e0e18bbdf7e2de773232fdaaae083e77e88",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:cb1469f8d9d3d8192b44072781918e44fbd7074506e7ff394695299e7d860295"
+    },
+    {
+      "n": 10,
+      "text": "I 再下移两格，红车前方完全畅通。",
+      "path": "gallery/rush-hour-truck-10/010.png",
+      "sha256": "sha256:ea4756e82e57e376f37a30e6b783f9e4c8379f1560de67efddc4c767b319cee7",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:55804d534badfd36e254de83015697a6dea12dacd154fa1eafbed03f88799f77"
+    },
+    {
+      "n": 12,
+      "text": "红车穿过棋盘中央。",
+      "path": "gallery/rush-hour-truck-10/012.png",
+      "sha256": "sha256:4324fe138ac62db908897d28fa7ac4a84b43cf92e0de1dac8af5108dc51319ff",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:93f93802a8d37c733b23b87ff30bbb640aafe854679bfb52767c05d82e3dd1b9"
+    },
+    {
+      "n": 14,
+      "text": "红车车头抵达右边界。",
+      "path": "gallery/rush-hour-truck-10/014.png",
+      "sha256": "sha256:0a3ef2df7bf5934da8b28f9bbe8ee15e4d08404d0a40de196c4b4aa3125cb66e",
+      "width": 360,
+      "height": 360,
+      "state_hash": "sha256:d7fa92c7ad6a1cef99dad5aed9e9c01d74b960a1b76df07e51a6875e182453c7"
+    }
+  ],
+  "payload": {
+    "map_file": "map10.json",
+    "solver": "astar",
+    "solved": true,
+    "path_length": 14,
+    "solution_cost": 31,
+    "nodes_expanded": 1495,
+    "actions_sha256": "sha256:9f344e0a744f667eca3596afc11a5927946e395557620f4483a3315c474f222d",
+    "state_sha256": "sha256:d7fa92c7ad6a1cef99dad5aed9e9c01d74b960a1b76df07e51a6875e182453c7",
+    "game_id": "ext_py_ai_search_problem",
+    "commit_sha": "9f1367e2df19477776c05044478d6a0ef3a8a39b",
+    "rng_seed": 42
+  },
+  "final_state_hash": "sha256:d7fa92c7ad6a1cef99dad5aed9e9c01d74b960a1b76df07e51a6875e182453c7",
+  "adapter": "harness/adapters/ext_py_ai_search_problem/adapter.py",
+  "adapter_sha256": "sha256:45e410ef600a786813d040614bd9708ded36d4fee8f8b996e79f0dfc6fb19eb7",
+  "renderer": "src/core/board.py Board.draw + src/core/vehicle.py Vehicle.draw_name, pygame.Surface cleared with SETTINGS[BG_COLOR]",
+  "pygame": "2.6.1"
+}

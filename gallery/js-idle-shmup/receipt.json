@@ -1,0 +1,1190 @@
+{
+  "run_file": "submissions/runs/ext_js_jsidleshmup_multistage_tas_seed42.json",
+  "game_id": "ext_js_jsidleshmup",
+  "run_sha256": "sha256:9a5bf9a66684885be65de600c43d54fecbd786374872ece849b6b2390da58a6c",
+  "source": "8b13939444",
+  "determinism_hash": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+  "provenance": {
+    "full_commit": "8b13939444c24f8fbad06d2426a25c8cb151c966",
+    "upstream": "https://github.com/vihithr/JSIdleShmup",
+    "license": "MIT",
+    "git_ls_tree_sha256": "sha256:ad241b3c82d28d8b1cb8212eb5253a253ee954d136f4894d239520e9f8e25b46",
+    "files": {
+      "LICENSE": {
+        "git_blob": "3eb5af784eef61ce96772d013bc5d2e35ff8c1c0",
+        "sha256": "sha256:22da88cc5a4feacffd282a6320b31ce2fc0743eeacb4b6340ec13746a373432d"
+      },
+      "index.html": {
+        "git_blob": "cd7a342375695c2eac9b0ddab74215ae689bf94e",
+        "sha256": "sha256:b5dfc9be82cf2f9faa461105e4654016c43ee56a1cdd706717bec63597d04d93"
+      },
+      "js/background.js": {
+        "git_blob": "c59b9399864ceac6df9fdbc640c6c56df45668d7",
+        "sha256": "sha256:cc00777d705bc127ee35526e045f4da929b7cdbca6489329e0f3e3e304efd7d0"
+      },
+      "js/collision.js": {
+        "git_blob": "5a0b0efa3a3e81dcdc4e3eb0ac348275813ed12f",
+        "sha256": "sha256:361c3a7b38e33874f8bafb83811ac9897fd0915d96aa851147b69265686a0e9d"
+      },
+      "js/core.js": {
+        "git_blob": "47f693fb9074314c742af05d9f0cecfd67d7a9dc",
+        "sha256": "sha256:a960f1ed2b6fbf708d45e98785aeb8d4014b031bc0d66811806e54d226887334"
+      },
+      "js/ecs-world.js": {
+        "git_blob": "a014389b7138dca65393ef8f0f8136592012f716",
+        "sha256": "sha256:6ec95235ed940abace914e5c276efe8a2a5db34929a31bfc6c412e52da74ee2a"
+      },
+      "js/enemies.js": {
+        "git_blob": "a3f61b621eec7b1f962bac4d8cdafb9452d28a87",
+        "sha256": "sha256:f691ab528e1f9bcc7b5adaa13773a64639eb705d1d57e4b9676fa0daa4e2f746"
+      },
+      "js/entities.js": {
+        "git_blob": "320f78a2e9716949634bbd1493b60b8a55d42d3b",
+        "sha256": "sha256:e7d0412217b1d607c672fa0cb0214783568d4f874421163f2eba6d3e5414d3a1"
+      },
+      "js/game.js": {
+        "git_blob": "06b76a38fd95666d8e9ecde0e825869f60d6ac00",
+        "sha256": "sha256:95feeaa042d06f18a0c4ffa642ca272b848e4ff57ffa140e35b5a3d500dcc6ea"
+      },
+      "js/stages.js": {
+        "git_blob": "73cfab936681539eb3c0c27fa0e45a495a6b3b03",
+        "sha256": "sha256:0a64934d4f37465b5efc1f855bff5beba5e2c3aed1757249e8e987c16fe82066"
+      },
+      "js/systems.js": {
+        "git_blob": "500085b3c18d18ca42e481ad41ec298f69659578",
+        "sha256": "sha256:2ef0ad47e8e67614ccb89a34822370825155e04db278e63b350bc97041b35780"
+      },
+      "js/vendor/BITECS-LICENSE": {
+        "git_blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+        "sha256": "sha256:1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+      },
+      "js/vendor/bitecs.js": {
+        "git_blob": "7072b9c2b95af2dc31e3928da872944f694ed54e",
+        "sha256": "sha256:8a831eafbf7daf65b1a255fcdf9d5c9f4e3a85f56fabe060074d894c3717252b"
+      }
+    },
+    "adapter_sha256": "sha256:c73192b078c4ba420e603a3c04575f0082d3b5055c72cb6904061358dffc960a",
+    "actions_sha256": "sha256:987bedbeb5794b0a8f5f1531c13d5f688170bc7c46dbd7a47b0cd97996c9fdae",
+    "seed": 42,
+    "inputs": 9145,
+    "tick_rate_hz": 60
+  },
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "dimensions": [
+    800,
+    600
+  ],
+  "observed_hash": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+  "terminal": {
+    "ticks": 9145,
+    "elapsed": 152.4166666666801,
+    "score": 126435,
+    "scoreRaw": 126435.3333333327,
+    "stage": 2,
+    "stagesCleared": 2,
+    "deaths": 0,
+    "hits": 0,
+    "shield": 3,
+    "power": 7,
+    "maxPower": 7,
+    "combo": 185,
+    "graze": 1712,
+    "bottomTime": 2.366666666666663,
+    "done": true,
+    "victory": true,
+    "bossSpawned": false,
+    "bossHp": 0,
+    "bossMaxHp": 0,
+    "maxEnemyBullets": 624,
+    "player": {
+      "x": 602.5,
+      "y": 442.7999999999997,
+      "vx": 151.3847126160293,
+      "vy": -20.270124812180143,
+      "r": 4,
+      "grazeR": 30,
+      "invuln": 0,
+      "dash": -0.006666666666666637,
+      "dashCd": 0,
+      "fireTimer": 0.03333333333333334
+    },
+    "bulletCount": 451,
+    "enemyCount": 17,
+    "itemCount": 0
+  },
+  "trace": {
+    "states": 9146,
+    "algorithm": "SHA-256 over LF-joined prefixed stock state hashes per inclusive chunk, then LF-joined prefixed chunk hashes. No trailing LF. State zero precedes input. Browser payload and stock adapter compared at every step after any draw.",
+    "sha256": "sha256:0c5b0fd5f8ce5eecd614cc5fdf475cf985f279ec2b614cc86a5cb1dcefaa882a",
+    "chunks": [
+      {
+        "first": 0,
+        "last": 99,
+        "sha256": "sha256:a5de932e223c8c247daaf3db33660532d74ed8fbdf7934a72059110c0f0ca1d5"
+      },
+      {
+        "first": 100,
+        "last": 199,
+        "sha256": "sha256:661e0548a4832c4fcd23afd80472defbfa33babc0015ad1f95b942869c2d40f9"
+      },
+      {
+        "first": 200,
+        "last": 299,
+        "sha256": "sha256:10281a1de6a1289b84ac06853691f046ac924b6a260e06eef628ff89b3c9219a"
+      },
+      {
+        "first": 300,
+        "last": 399,
+        "sha256": "sha256:8f27dae8012a5987e31aa9ad007e57a6170712152b32bfb7e371839ad3f3cc00"
+      },
+      {
+        "first": 400,
+        "last": 499,
+        "sha256": "sha256:21e3c4f728bcd4ea321a50d5aa59e8b67986428164c60a05c389895bbfda68ae"
+      },
+      {
+        "first": 500,
+        "last": 599,
+        "sha256": "sha256:515a4e9fe11fdb3a41687191c9840b1da936c7e9173b6059027a882fe7680536"
+      },
+      {
+        "first": 600,
+        "last": 699,
+        "sha256": "sha256:79fa680bfb51e8ae896734bb407b0aaa92a5baadc203f1f8a8de891a4cfc655b"
+      },
+      {
+        "first": 700,
+        "last": 799,
+        "sha256": "sha256:0c84df3c838860d7576c5c6752ad5ebca1c10ce7457e7897e38989067ffc458b"
+      },
+      {
+        "first": 800,
+        "last": 899,
+        "sha256": "sha256:05101bde642014530e90b43b67d11c1366dbdd284ac7a91b4e85bc211c7f443c"
+      },
+      {
+        "first": 900,
+        "last": 999,
+        "sha256": "sha256:4887c618dcc4d7080c728d202988e4a8ad7b05093c5bd329d67e6adf60c8d2cf"
+      },
+      {
+        "first": 1000,
+        "last": 1099,
+        "sha256": "sha256:20d67a6628fd87d9db207f5ed99f9012d3dc08242ea45771ca3842caecbb5325"
+      },
+      {
+        "first": 1100,
+        "last": 1199,
+        "sha256": "sha256:78bc7a260f53fbcff7f1ff350df64f2aaf96c556d240dc8024f37d5cb8c9f80b"
+      },
+      {
+        "first": 1200,
+        "last": 1299,
+        "sha256": "sha256:2a13c666de29fbb272aa6f794a32af6ffce12e1ce1dfe0e3fa5f498b02bf782b"
+      },
+      {
+        "first": 1300,
+        "last": 1399,
+        "sha256": "sha256:767a030dbabdbe89e908b5afcffd7d6883d6d2f37d3a6437394a1503cdda3f27"
+      },
+      {
+        "first": 1400,
+        "last": 1499,
+        "sha256": "sha256:5036d134cb277be960754a665788e115e324aedcdfc10660f6ce9f0d0a613c32"
+      },
+      {
+        "first": 1500,
+        "last": 1599,
+        "sha256": "sha256:e6ebb10948f445df6d45404769b07f94c0ca99b3e209cdbcddc0cbac072e5973"
+      },
+      {
+        "first": 1600,
+        "last": 1699,
+        "sha256": "sha256:72dc0ee8a53e84f7101f9e75e2495e3cf29f7861483a0418e0609a3c4b676b74"
+      },
+      {
+        "first": 1700,
+        "last": 1799,
+        "sha256": "sha256:f2426816833af9ef6a44755877194d706436429f09fcaf0897242d015a12898b"
+      },
+      {
+        "first": 1800,
+        "last": 1899,
+        "sha256": "sha256:54fc35e1810ea72216c51a9648a611be3873eaf840ba3e67f56fc635ca95ac52"
+      },
+      {
+        "first": 1900,
+        "last": 1999,
+        "sha256": "sha256:28cfacbb4b28a254bdb4e804acbba26575a6e0a6418cfe248b922937df5eb2ee"
+      },
+      {
+        "first": 2000,
+        "last": 2099,
+        "sha256": "sha256:50aa50d94657e50d5d6cdceb7cf68bc13da1d0d560fd450dabfd0516d49e9565"
+      },
+      {
+        "first": 2100,
+        "last": 2199,
+        "sha256": "sha256:e105eccecc7a8202c55099beffb1ea58302c7fbc25e0141dfc8e0c12883693a3"
+      },
+      {
+        "first": 2200,
+        "last": 2299,
+        "sha256": "sha256:3dbf48d1f27b76cf0de01b89342956921429bf94a46ef6cad398554b120c8450"
+      },
+      {
+        "first": 2300,
+        "last": 2399,
+        "sha256": "sha256:961f827928100725bae5f045e4dd893f31f1b60df892c0eef65eb498e1391a48"
+      },
+      {
+        "first": 2400,
+        "last": 2499,
+        "sha256": "sha256:13c03faa088dfda2e8f7590f52005dfc3cad07d6cffcf45dd9a01978361d0056"
+      },
+      {
+        "first": 2500,
+        "last": 2599,
+        "sha256": "sha256:9444fda618298132d23cb1b093842809a4f03cc9868ae07fa295ba94216c58f2"
+      },
+      {
+        "first": 2600,
+        "last": 2699,
+        "sha256": "sha256:b5b1fbe2440a13a963d4cf009531aa0bbc526ae48f2cceb7150a1d5150fe50a1"
+      },
+      {
+        "first": 2700,
+        "last": 2799,
+        "sha256": "sha256:adf6b86896cc969b29b1e47e2b2c8c74a8ffd2f320455a1166021553a45a16b3"
+      },
+      {
+        "first": 2800,
+        "last": 2899,
+        "sha256": "sha256:4a9f2617d06eb9feb2f2a1f10556f1cd1ca2ae569d08b915b385c039e3ca3795"
+      },
+      {
+        "first": 2900,
+        "last": 2999,
+        "sha256": "sha256:847bc1739705d3eb0c73a5db48e6472fef9fa86a62438c1ad4c3ed85ec0b82b0"
+      },
+      {
+        "first": 3000,
+        "last": 3099,
+        "sha256": "sha256:d0bd18b6bf45f2fcdefb38c64ec5159db6e716fbaca4c5eb7af3220648768461"
+      },
+      {
+        "first": 3100,
+        "last": 3199,
+        "sha256": "sha256:4c18723ef7eeb18675b768cbe7a25a39abfd1a4ad93c8971240a894f4ec66463"
+      },
+      {
+        "first": 3200,
+        "last": 3299,
+        "sha256": "sha256:71d2cd17259dd5536971a412a39c9f9786cc3709988995244b57bdca80e02421"
+      },
+      {
+        "first": 3300,
+        "last": 3399,
+        "sha256": "sha256:c10482c10d666f5ff59cd7bf5e206fdbe18607c57e6ba96b087d0978cfb6f61f"
+      },
+      {
+        "first": 3400,
+        "last": 3499,
+        "sha256": "sha256:ebcfd1d22b974b3ff9f9df3e3cb0fd8793fe94dd30f691f975af4063c2ff68a8"
+      },
+      {
+        "first": 3500,
+        "last": 3599,
+        "sha256": "sha256:9cf45c170b60f97435770b7fbc06a8b70a4a7d963c3222628bdfbe8fb6b049f3"
+      },
+      {
+        "first": 3600,
+        "last": 3699,
+        "sha256": "sha256:ed0f737c885ec74d02894724a389af04b9b675a87db02a714bde52c6cb1327e2"
+      },
+      {
+        "first": 3700,
+        "last": 3799,
+        "sha256": "sha256:0b96a3598d81b747aff8f863a0e6aea2f115c947e205798c99f35bb3b7bb8f76"
+      },
+      {
+        "first": 3800,
+        "last": 3899,
+        "sha256": "sha256:0c5c7a31581d5ca59580249a1d4e907ef2e39578bc3f558d364716e30b462036"
+      },
+      {
+        "first": 3900,
+        "last": 3999,
+        "sha256": "sha256:891e52c60ed05a6babae4d8d5ca8eeb2596ce9532fd699ec2892023061e21217"
+      },
+      {
+        "first": 4000,
+        "last": 4099,
+        "sha256": "sha256:fc0da331175ad243910401ce6f8fc81f11e35d8831474b35eb449fa88ca46baf"
+      },
+      {
+        "first": 4100,
+        "last": 4199,
+        "sha256": "sha256:03688362464bc0f8e70f9f02911effd8f35b13bdfb149d9cd81d3ad1a59f6612"
+      },
+      {
+        "first": 4200,
+        "last": 4299,
+        "sha256": "sha256:195b7f2d41c8cd91b3f68b4d6d055295bd2edbbbcd53ecab5cfd2f9012aa6b6a"
+      },
+      {
+        "first": 4300,
+        "last": 4399,
+        "sha256": "sha256:7d8b7ba24f98bf4ba20ff8395cc1e53dfb0cbcffd726f079316efdad2bb5be31"
+      },
+      {
+        "first": 4400,
+        "last": 4499,
+        "sha256": "sha256:a543ab0cb9f4f5212ebf88de0ae2e7ae17a7c499cb0aefa33713b53178afc1a3"
+      },
+      {
+        "first": 4500,
+        "last": 4599,
+        "sha256": "sha256:7085db0dcc38a3d77b64dc08dccaac7a5fd16f06d0c15b912c71c0262643b363"
+      },
+      {
+        "first": 4600,
+        "last": 4699,
+        "sha256": "sha256:efce3cab5cb68cfc2ed1d4cd925a81aa533de3ed5910b7cae7d9a4616348a516"
+      },
+      {
+        "first": 4700,
+        "last": 4799,
+        "sha256": "sha256:3002400155ea2e570446d14914840e430deae2e762e7e12e8be373afe2d6d618"
+      },
+      {
+        "first": 4800,
+        "last": 4899,
+        "sha256": "sha256:6cf20049c40adbfe587725eaa8c5f29a184eeb3598635f6896de69f41ec393d8"
+      },
+      {
+        "first": 4900,
+        "last": 4999,
+        "sha256": "sha256:3ce86e524efdc73ea1249307b7a8a186cdef3913a57b2b0d127969ce87a6a069"
+      },
+      {
+        "first": 5000,
+        "last": 5099,
+        "sha256": "sha256:d1e2da9c13f99a888d6561f5bcc5136d4de0d55a95e551d493bb5e0d47cf5b99"
+      },
+      {
+        "first": 5100,
+        "last": 5199,
+        "sha256": "sha256:fd2a1b78db3feab2df92b77179cd5767f74b3d83dbf9a7d034cc0116f3767099"
+      },
+      {
+        "first": 5200,
+        "last": 5299,
+        "sha256": "sha256:d7ae2a49a6e44e6007362ba2e8385b42a2a915e5301433584dffec9760f1b345"
+      },
+      {
+        "first": 5300,
+        "last": 5399,
+        "sha256": "sha256:8205314126b0cdc073762a9776da54c21628ddea6588bd3415d9cc6759b86b9d"
+      },
+      {
+        "first": 5400,
+        "last": 5499,
+        "sha256": "sha256:4a61f8984675422848b910ae675496694598db40483bd723b3e5c73d38f4dec4"
+      },
+      {
+        "first": 5500,
+        "last": 5599,
+        "sha256": "sha256:6f8a017ea93b7719afd02692a9c6abe03c0b613352b991edcbf1ba9922c1beba"
+      },
+      {
+        "first": 5600,
+        "last": 5699,
+        "sha256": "sha256:a0d691ffdf4233f380467d8baa54e74456fc5e4046a24fcb069aa63d0174a739"
+      },
+      {
+        "first": 5700,
+        "last": 5799,
+        "sha256": "sha256:15c6876d46c78a7f11001e6967c27a45838c24fac440ed9052f28ecddab8a9b4"
+      },
+      {
+        "first": 5800,
+        "last": 5899,
+        "sha256": "sha256:8b9783b03b8d3dbe51904c800b45480e0eacb4e737d812895be480b487c52c89"
+      },
+      {
+        "first": 5900,
+        "last": 5999,
+        "sha256": "sha256:cf65adc4944839a3f8287b82c0b54d30bb46b8287c986e945a722be3e1817ef5"
+      },
+      {
+        "first": 6000,
+        "last": 6099,
+        "sha256": "sha256:7bf3cecd2a904953339179ec1284338a9b66b89147aaf4c1ccdee066ee215755"
+      },
+      {
+        "first": 6100,
+        "last": 6199,
+        "sha256": "sha256:ec8c4c84cd9fb054ed4994b5880d2ddd74b87c80fc1c0687d150460e7bacf0a1"
+      },
+      {
+        "first": 6200,
+        "last": 6299,
+        "sha256": "sha256:6f209182c83478fb6a2b71e51188d04e56621618148c053945472dc8385c3be6"
+      },
+      {
+        "first": 6300,
+        "last": 6399,
+        "sha256": "sha256:9e2cf6802826f293087da541c6234553b7cb002530fa7ae47f1595beb219b27c"
+      },
+      {
+        "first": 6400,
+        "last": 6499,
+        "sha256": "sha256:56b8443bbeefc3f2a1830e35c4f10ce5d525b75056f5245b3fcc4bd6b623c7d5"
+      },
+      {
+        "first": 6500,
+        "last": 6599,
+        "sha256": "sha256:0396706b86432411d5771f3369c9b7c566682c72b60de831ff7d37f1abbef286"
+      },
+      {
+        "first": 6600,
+        "last": 6699,
+        "sha256": "sha256:06d0ff11b160c5f96a864ecb3cbd588b0b05179c3d0833d647a7cdbaa4cbe8ff"
+      },
+      {
+        "first": 6700,
+        "last": 6799,
+        "sha256": "sha256:62511094b9feff9a6570eb9eb5661c6cc1a269ff678548d18f90699e38c950d3"
+      },
+      {
+        "first": 6800,
+        "last": 6899,
+        "sha256": "sha256:35a0151e9438b9a7d807b2541847cc1e3e6ad3d61fe799c648e9d10ca60d8668"
+      },
+      {
+        "first": 6900,
+        "last": 6999,
+        "sha256": "sha256:77c696cf9c9295c7afe5ebd60b303168bf132d3e19a3a759b15e6c7bc2330719"
+      },
+      {
+        "first": 7000,
+        "last": 7099,
+        "sha256": "sha256:ffd3cab6b1ca92e47f60c942d23959b7920de856c8a4a3f0e3285a0049a1d22e"
+      },
+      {
+        "first": 7100,
+        "last": 7199,
+        "sha256": "sha256:5468d0af7b7aee3b2eb9ecbca69d01e9da22f51d561e04ca1e5afee8b0250f87"
+      },
+      {
+        "first": 7200,
+        "last": 7299,
+        "sha256": "sha256:0ab44d31bbbeee45057990aab5dd9a44c8f23e3b136228872b53a4b014eb22b8"
+      },
+      {
+        "first": 7300,
+        "last": 7399,
+        "sha256": "sha256:c268c1faeca6f3843482a3d426bc41baee5b91d4310650bfe0770432d5e9dee1"
+      },
+      {
+        "first": 7400,
+        "last": 7499,
+        "sha256": "sha256:6a0583eb9b145d5246edbe06ea0581c5cd9da8e8408122503954756335818e92"
+      },
+      {
+        "first": 7500,
+        "last": 7599,
+        "sha256": "sha256:2578279cb653dbbf25988b73b2968e538110dc9c2a523604aaf924a82a09a9f9"
+      },
+      {
+        "first": 7600,
+        "last": 7699,
+        "sha256": "sha256:f4b284ed8d6a93e941d02232e49fd2f4ea73619f610cfc10369d9e5d8812d8a7"
+      },
+      {
+        "first": 7700,
+        "last": 7799,
+        "sha256": "sha256:dbc43802021c2e3ce0df3a3b816c5873e36871a1dd5f873aa61fa6dcb71d2931"
+      },
+      {
+        "first": 7800,
+        "last": 7899,
+        "sha256": "sha256:5246c437c14ced78ba538bc06865ddcf84cb45816bca2aef3a719705a4d54c6b"
+      },
+      {
+        "first": 7900,
+        "last": 7999,
+        "sha256": "sha256:7f170260af44218d8c524d7ef5e7a44f179073b6e641c2aa16274470d6746374"
+      },
+      {
+        "first": 8000,
+        "last": 8099,
+        "sha256": "sha256:a345844eb3ce9ae7d3eb8ff12adc1658387ec3969cfec9e587c26f26d34ef29a"
+      },
+      {
+        "first": 8100,
+        "last": 8199,
+        "sha256": "sha256:f184bf0d8f2e9b867ccef3d000cc5e2e77158655066f8373094b17d929f878a6"
+      },
+      {
+        "first": 8200,
+        "last": 8299,
+        "sha256": "sha256:980be58417351d5283045ae582cf6b5a1396703e9e28e736d3dcf87c6c530bd9"
+      },
+      {
+        "first": 8300,
+        "last": 8399,
+        "sha256": "sha256:0d895622c405dce2ed18d63e5728f0e31f2d98e7db6e8cb0a531faa216543b3e"
+      },
+      {
+        "first": 8400,
+        "last": 8499,
+        "sha256": "sha256:9a1ca5d319dd9d8f88916bba9986057e0a3a0c7e483a6900d2bf0283fa91a6e4"
+      },
+      {
+        "first": 8500,
+        "last": 8599,
+        "sha256": "sha256:d76bde8a3136055cb0118c8d05ae330f5b9cf2a772de7d942d10fb427ac2f1e1"
+      },
+      {
+        "first": 8600,
+        "last": 8699,
+        "sha256": "sha256:14137bd4390cd436eddde4b7e5396b1b952ab2061b0cea036eb2b20756554b97"
+      },
+      {
+        "first": 8700,
+        "last": 8799,
+        "sha256": "sha256:c7e1e65d33b3771726404b26ddad8c55787a01334ae01050366411f5154f0f8d"
+      },
+      {
+        "first": 8800,
+        "last": 8899,
+        "sha256": "sha256:85a54c17066d6f088782941c4efc693432d2a7c7d6899458a58e4b200e86153d"
+      },
+      {
+        "first": 8900,
+        "last": 8999,
+        "sha256": "sha256:e0506737c74900c89165480888a1fcd1b5aa30604d328d31b0a96f688ccbbf06"
+      },
+      {
+        "first": 9000,
+        "last": 9099,
+        "sha256": "sha256:8f4219cf9694663064aa794109f209810c167ce4f30103eac59548d3be2b4bda"
+      },
+      {
+        "first": 9100,
+        "last": 9145,
+        "sha256": "sha256:a37524105cd7c6fbc336a3f0c2065489aaf6b2d11b79d0ac45afdf331892df26"
+      }
+    ]
+  },
+  "browser_script_sha256": "sha256:384c9731cc86bfc2d5ce443088ba77a3b728cf372bba07a0f93ea9c01cad3e7e",
+  "root_tree": "8e8dc861b5d66e9f7d7ebb28d0c5255729390cc6",
+  "renderer": "js/game.js · Game.render() → Background.draw() + SH.renderEntities() + Collision.draw()",
+  "capture": "保留 bitECS、手动输入、训练模式和原版关卡切换。使用上游 Background 的独立场景随机流，不干扰物理。每步比较包含敌机、弹丸与道具的原版适配器摘要。",
+  "limitations": "榜单目标为前两关，末帧已切到第三关。沿用训练模式，不显示粒子和飘字。画布外的网页计分栏未录入。",
+  "passes": [
+    {
+      "measurement_sha256": "sha256:12bbb3a63034ceed16c034b7bb82d3b63213a2a0eaf441da5901da805680c648",
+      "states": 9146,
+      "trace_sha256": "sha256:0c5b0fd5f8ce5eecd614cc5fdf475cf985f279ec2b614cc86a5cb1dcefaa882a",
+      "observed_hash": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+      "canvas_png_sha256": [
+        "sha256:8f6337710a3fae6a2b9c0ecc8b7d4b18fae01e36d661c854343402da9b817400",
+        "sha256:fc334158b1ff8c71a6147e01bb165d9b5929ba14c19c47f6ac8bc1abccbc14ba",
+        "sha256:43711723162b1a15f32b7813a57751f5538df737bf7b9af44b98caa911a6f89f",
+        "sha256:94f233fcad093fbdf940ad1c893500f3bb84a84050c0b4d2b00a4b3621283790",
+        "sha256:9a04f6508afbbaf29b7f919180960d2e9273df705b9f76240a1955d11cfd68b3",
+        "sha256:b88f48f339fff97cc9f395ae24ab7f9f84a4f662b0a984bf5351e0f4ebe37de0",
+        "sha256:caeb963d20b7c7422afc1709bbb72399e17c64afc9be1de60d0729de79829e59",
+        "sha256:f22afad144c4bdfeef7a5cb9741e789d58d63e7d25d90d1d3991c047399aba30",
+        "sha256:f3b85bb8338feee6591e3cf59399a094ad3c121f10c167afcdc8a19401561e56",
+        "sha256:097fbb6b23e7cf0adaf85a692abeba603ee864212a3c2134c30177e501bacde9",
+        "sha256:2711dbd37164a9ee1a359a7ed105087e39b3b57e1dccef76165930c52f39fbce",
+        "sha256:61501b52de05c5a8a5e05253cb7297e139f96f874180f593b5aace7562caf05f"
+      ]
+    },
+    {
+      "measurement_sha256": "sha256:12bbb3a63034ceed16c034b7bb82d3b63213a2a0eaf441da5901da805680c648",
+      "states": 9146,
+      "trace_sha256": "sha256:0c5b0fd5f8ce5eecd614cc5fdf475cf985f279ec2b614cc86a5cb1dcefaa882a",
+      "observed_hash": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+      "canvas_png_sha256": [
+        "sha256:8f6337710a3fae6a2b9c0ecc8b7d4b18fae01e36d661c854343402da9b817400",
+        "sha256:fc334158b1ff8c71a6147e01bb165d9b5929ba14c19c47f6ac8bc1abccbc14ba",
+        "sha256:43711723162b1a15f32b7813a57751f5538df737bf7b9af44b98caa911a6f89f",
+        "sha256:94f233fcad093fbdf940ad1c893500f3bb84a84050c0b4d2b00a4b3621283790",
+        "sha256:9a04f6508afbbaf29b7f919180960d2e9273df705b9f76240a1955d11cfd68b3",
+        "sha256:b88f48f339fff97cc9f395ae24ab7f9f84a4f662b0a984bf5351e0f4ebe37de0",
+        "sha256:caeb963d20b7c7422afc1709bbb72399e17c64afc9be1de60d0729de79829e59",
+        "sha256:f22afad144c4bdfeef7a5cb9741e789d58d63e7d25d90d1d3991c047399aba30",
+        "sha256:f3b85bb8338feee6591e3cf59399a094ad3c121f10c167afcdc8a19401561e56",
+        "sha256:097fbb6b23e7cf0adaf85a692abeba603ee864212a3c2134c30177e501bacde9",
+        "sha256:2711dbd37164a9ee1a359a7ed105087e39b3b57e1dccef76165930c52f39fbce",
+        "sha256:61501b52de05c5a8a5e05253cb7297e139f96f874180f593b5aace7562caf05f"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "n": 60,
+      "text": "第一关「虚空」，开局向右上方移动",
+      "path": "gallery/js-idle-shmup/000060.png",
+      "sha256": "sha256:25ff069973f0e5ef55fa4840a6887a7398a6cad76c2cd16a8003c65ac4e4c6c7",
+      "canvas_png_sha256": "sha256:8f6337710a3fae6a2b9c0ecc8b7d4b18fae01e36d661c854343402da9b817400",
+      "rgba_sha256": "sha256:a3c251855738630ee9ff2c02c0314c9b81f5af6830285bbf982ab1376b9c80dd",
+      "state_sha256": "sha256:3a1b47fd33dc53dce1899708b785d59367312a392f175ed01faee34875e900a6",
+      "metrics": {
+        "ticks": 60,
+        "elapsed": 1.0000000000000013,
+        "score": 0,
+        "scoreRaw": 0,
+        "stage": 0,
+        "stagesCleared": 0,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 2,
+        "maxPower": 2,
+        "combo": 0,
+        "graze": 0,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 4,
+        "player": {
+          "x": 504.5,
+          "y": 376,
+          "vx": 1.4043299493097507,
+          "vy": -0.06453382751534309,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.03333333333333334
+        },
+        "bulletCount": 4,
+        "enemyCount": 4,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 490,
+      "text": "穿到敌阵中间，迎面接近蓝色敌机",
+      "path": "gallery/js-idle-shmup/000490.png",
+      "sha256": "sha256:082e4fefb5dfc4633f04fba29c991b114dee83ebc00440c538dd0a62d9229915",
+      "canvas_png_sha256": "sha256:fc334158b1ff8c71a6147e01bb165d9b5929ba14c19c47f6ac8bc1abccbc14ba",
+      "rgba_sha256": "sha256:b3ba892a37dad6bce53c25b87dcd5f2ad510e0ee838d9cfabf035c74a97bf87c",
+      "state_sha256": "sha256:4a23cde7d6dc181fd78b6682678a31faef4b9f71ba7611a5f733021035da8d8f",
+      "metrics": {
+        "ticks": 490,
+        "elapsed": 8.166666666666652,
+        "score": 3830,
+        "scoreRaw": 3830,
+        "stage": 0,
+        "stagesCleared": 0,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 2,
+        "maxPower": 2,
+        "combo": 8,
+        "graze": 20,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 70,
+        "player": {
+          "x": 457.75,
+          "y": 277,
+          "vx": -12.517839592440009,
+          "vy": -211.3292075236661,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.03333333333333334
+        },
+        "bulletCount": 70,
+        "enemyCount": 23,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 1460,
+      "text": "向右绕过两圈菱形弹",
+      "path": "gallery/js-idle-shmup/001460.png",
+      "sha256": "sha256:79cd591d3f05518342825cb7a8d55c4ff894959e6a0139e1f3e3d8bc330ae7f8",
+      "canvas_png_sha256": "sha256:43711723162b1a15f32b7813a57751f5538df737bf7b9af44b98caa911a6f89f",
+      "rgba_sha256": "sha256:79118dd63bce42d351b5506437c08eb7c00ab676dbb073c419b1f666fba2d06a",
+      "state_sha256": "sha256:5615224e680914d23e474cf3c9da0c77caba1c757a95a49aafa0ae94c436028a",
+      "metrics": {
+        "ticks": 1460,
+        "elapsed": 24.333333333333233,
+        "score": 12575,
+        "scoreRaw": 12575,
+        "stage": 0,
+        "stagesCleared": 0,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 2,
+        "maxPower": 2,
+        "combo": 28,
+        "graze": 125,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 156,
+        "player": {
+          "x": 617.25,
+          "y": 376,
+          "vx": 127.2793422594869,
+          "vy": -251.5289861017087,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.003333333333333348
+        },
+        "bulletCount": 156,
+        "enemyCount": 24,
+        "itemCount": 1
+      }
+    },
+    {
+      "n": 2230,
+      "text": "迎战首领，从左侧空隙向上开火",
+      "path": "gallery/js-idle-shmup/002230.png",
+      "sha256": "sha256:1e32be2917d0f44543742b3180504b148503df153e9010cc6e98b63fe1fea7e7",
+      "canvas_png_sha256": "sha256:94f233fcad093fbdf940ad1c893500f3bb84a84050c0b4d2b00a4b3621283790",
+      "rgba_sha256": "sha256:10b38f0f4d8455639fef738cc9387bc78aa8581e280cc310a10fb4071afe792c",
+      "state_sha256": "sha256:6e1587de88bd4b680d5cab58f24145d41cc5452a49d5070695512b69d82dcd82",
+      "metrics": {
+        "ticks": 2230,
+        "elapsed": 37.16666666666584,
+        "score": 20893,
+        "scoreRaw": 20893,
+        "stage": 0,
+        "stagesCleared": 0,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 3,
+        "maxPower": 3,
+        "combo": 46,
+        "graze": 193,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": true,
+        "bossHp": 252,
+        "bossMaxHp": 260,
+        "maxEnemyBullets": 266,
+        "player": {
+          "x": 204.75,
+          "y": 436.5,
+          "vx": 21.944299471494347,
+          "vy": -54.65115847712314,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.05
+        },
+        "bulletCount": 264,
+        "enemyCount": 17,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 4230,
+      "text": "迎着扇形弹列输出，首领只剩 4 点生命",
+      "path": "gallery/js-idle-shmup/004230.png",
+      "sha256": "sha256:5abf93b3ffd70a2e574bc5de042847e9b8246fd4f0e2fb0330faa6291782e9b3",
+      "canvas_png_sha256": "sha256:9a04f6508afbbaf29b7f919180960d2e9273df705b9f76240a1955d11cfd68b3",
+      "rgba_sha256": "sha256:99fa68e231d6599edbc369ca6a7ffdb27f8d61b92543608f6590c61fe30689d0",
+      "state_sha256": "sha256:1ef631f1c9cfd086f25fdaf757df792aaa9c476cb612a9daca6923af48d14895",
+      "metrics": {
+        "ticks": 4230,
+        "elapsed": 70.49999999999729,
+        "score": 40856,
+        "scoreRaw": 40856,
+        "stage": 0,
+        "stagesCleared": 0,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 5,
+        "maxPower": 5,
+        "combo": 89,
+        "graze": 446,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": true,
+        "bossHp": 4,
+        "bossMaxHp": 260,
+        "maxEnemyBullets": 284,
+        "player": {
+          "x": 419.25,
+          "y": 326.5,
+          "vx": -102.25639661838218,
+          "vy": -110.75742157512417,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.020000000000000014
+        },
+        "bulletCount": 284,
+        "enemyCount": 20,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 4243,
+      "text": "第一关通过，背景切到「深海」",
+      "path": "gallery/js-idle-shmup/004243.png",
+      "sha256": "sha256:902d572ff720d4781cf54ed099d60d92f8f8762531659d4f30965795f0395c79",
+      "canvas_png_sha256": "sha256:b88f48f339fff97cc9f395ae24ab7f9f84a4f662b0a984bf5351e0f4ebe37de0",
+      "rgba_sha256": "sha256:c8b10a428da66c665e9bfe82af8b460f1d956959bb7969406ca0b3b0d11b80bd",
+      "state_sha256": "sha256:e2c215546bca66a0788f4b3dfa48a4068fd300fbcd2a8b4cbdb9ba70d71d30de",
+      "metrics": {
+        "ticks": 4243,
+        "elapsed": 70.71666666666394,
+        "score": 57306,
+        "scoreRaw": 57306,
+        "stage": 1,
+        "stagesCleared": 1,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 5,
+        "maxPower": 5,
+        "combo": 91,
+        "graze": 446,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 284,
+        "player": {
+          "x": 402.75,
+          "y": 343,
+          "vx": -20.53422495761228,
+          "vy": 105.4924430752111,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.03666666666666668
+        },
+        "bulletCount": 260,
+        "enemyCount": 18,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 5480,
+      "text": "贴左下方躲避，火力已升至 7 级",
+      "path": "gallery/js-idle-shmup/005480.png",
+      "sha256": "sha256:f6023ab2bd9b18e27230a49884fe372c50809dae12320d733a4b783aed5c7c46",
+      "canvas_png_sha256": "sha256:caeb963d20b7c7422afc1709bbb72399e17c64afc9be1de60d0729de79829e59",
+      "rgba_sha256": "sha256:7e0cf90f07c2df3a7c645f0028cb028b888220d3f2848aea4f7db2f7ce81bf1f",
+      "state_sha256": "sha256:18deb0bb02ed497a25aa930d856dee89e532a4c8f6c4abc5d10ef26ca4ca61c2",
+      "metrics": {
+        "ticks": 5480,
+        "elapsed": 91.33333333332943,
+        "score": 71801,
+        "scoreRaw": 71801,
+        "stage": 1,
+        "stagesCleared": 1,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 7,
+        "maxPower": 7,
+        "combo": 116,
+        "graze": 631,
+        "bottomTime": 0.19999999999999998,
+        "done": false,
+        "victory": false,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 590,
+        "player": {
+          "x": 43.5,
+          "y": 431,
+          "vx": 46.145792735623985,
+          "vy": 172.6801668195522,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": 0,
+          "dashCd": 0,
+          "fireTimer": 0.003333333333333348
+        },
+        "bulletCount": 590,
+        "enemyCount": 33,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 6190,
+      "text": "守住左侧窄缝，累计擦弹 846 次",
+      "path": "gallery/js-idle-shmup/006190.png",
+      "sha256": "sha256:20595e1408e8b169ef5541d8034f82acc1c78857d848b67a33681ed945c32e78",
+      "canvas_png_sha256": "sha256:f22afad144c4bdfeef7a5cb9741e789d58d63e7d25d90d1d3991c047399aba30",
+      "rgba_sha256": "sha256:92de59900f79e705d2e7ab8d480264559fee7befc7282e2313279670d1f8650e",
+      "state_sha256": "sha256:88576c07f0234f5c3eb3c0e0ab8ecbe14f808db005fd60df565f55ce640a9648",
+      "metrics": {
+        "ticks": 6190,
+        "elapsed": 103.1666666666621,
+        "score": 75187,
+        "scoreRaw": 75186.66666666648,
+        "stage": 1,
+        "stagesCleared": 1,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 7,
+        "maxPower": 7,
+        "combo": 125,
+        "graze": 846,
+        "bottomTime": 0.8333333333333343,
+        "done": false,
+        "victory": false,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 624,
+        "player": {
+          "x": 49,
+          "y": 429.89999999999975,
+          "vx": 7.085276626059269,
+          "vy": -91.28902061222242,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": -0.006666666666666637,
+          "dashCd": 0,
+          "fireTimer": 0.020000000000000014
+        },
+        "bulletCount": 621,
+        "enemyCount": 34,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 7000,
+      "text": "沿左边界上移，绕开成排黄弹",
+      "path": "gallery/js-idle-shmup/007000.png",
+      "sha256": "sha256:0d78916b1765992ce7d13a1cd95d2c981d5de6b401416d4a389e13a135e923ea",
+      "canvas_png_sha256": "sha256:f3b85bb8338feee6591e3cf59399a094ad3c121f10c167afcdc8a19401561e56",
+      "rgba_sha256": "sha256:9f89902184799191ccfae5a0ff8f202dc08c0df8391bdab570dd2d94b753e07c",
+      "state_sha256": "sha256:a2e24992324d0475b49622a3c58f6e6df0a934496624fcf257e00df52bcf5ef0",
+      "metrics": {
+        "ticks": 7000,
+        "elapsed": 116.66666666666133,
+        "score": 80197,
+        "scoreRaw": 80197.33333333296,
+        "stage": 1,
+        "stagesCleared": 1,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 7,
+        "maxPower": 7,
+        "combo": 133,
+        "graze": 1126,
+        "bottomTime": 1.4666666666666663,
+        "done": false,
+        "victory": false,
+        "bossSpawned": true,
+        "bossHp": 325,
+        "bossMaxHp": 325,
+        "maxEnemyBullets": 624,
+        "player": {
+          "x": 25.9,
+          "y": 213.99999999999977,
+          "vx": -34.20282256805092,
+          "vy": -170.47871986920933,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": -0.006666666666666637,
+          "dashCd": 0.8666666666666685,
+          "fireTimer": 0.020000000000000014
+        },
+        "bulletCount": 533,
+        "enemyCount": 34,
+        "itemCount": 0
+      }
+    },
+    {
+      "n": 7700,
+      "text": "横移到首领右下方，擦过一排黄弹",
+      "path": "gallery/js-idle-shmup/007700.png",
+      "sha256": "sha256:a51b742a29763e1e9746fcff607898d18c8e93bb2add7817e6b3b3c170e93a20",
+      "canvas_png_sha256": "sha256:097fbb6b23e7cf0adaf85a692abeba603ee864212a3c2134c30177e501bacde9",
+      "rgba_sha256": "sha256:3b6ef2907ec814070024f66ebedca5ea8bac2b1934b0ba99657281df6131babe",
+      "state_sha256": "sha256:0baf451ca59794e59c2d22f7ab2415355f0eb20db4e83d6143c514d07c3e2ff7",
+      "metrics": {
+        "ticks": 7700,
+        "elapsed": 128.3333333333276,
+        "score": 89791,
+        "scoreRaw": 89790.99999999937,
+        "stage": 1,
+        "stagesCleared": 1,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 7,
+        "maxPower": 7,
+        "combo": 149,
+        "graze": 1354,
+        "bottomTime": 2.3499999999999965,
+        "done": false,
+        "victory": false,
+        "bossSpawned": true,
+        "bossHp": 202,
+        "bossMaxHp": 325,
+        "maxEnemyBullets": 624,
+        "player": {
+          "x": 472.5,
+          "y": 448.2999999999997,
+          "vx": -14.237532929286981,
+          "vy": -31.075546629474637,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": -0.006666666666666637,
+          "dashCd": 0,
+          "fireTimer": 0.016666666666666673
+        },
+        "bulletCount": 571,
+        "enemyCount": 23,
+        "itemCount": 3
+      }
+    },
+    {
+      "n": 8750,
+      "text": "从右下方持续追击，首领余血 73",
+      "path": "gallery/js-idle-shmup/008750.png",
+      "sha256": "sha256:4864dd573dc96141a1f0f22f276ea4b7a1754db7e0f14bdaeb94c3234d7fe19c",
+      "canvas_png_sha256": "sha256:2711dbd37164a9ee1a359a7ed105087e39b3b57e1dccef76165930c52f39fbce",
+      "rgba_sha256": "sha256:983d373151118ea073741dacfead3a50cfd9b292e9943e96c56797cf7de12b1e",
+      "state_sha256": "sha256:e07652cb2cd683c4743b15228d72cbb9e339660cf7e22f35b9186814cd0c9980",
+      "metrics": {
+        "ticks": 8750,
+        "elapsed": 145.83333333334153,
+        "score": 103378,
+        "scoreRaw": 103377.99999999937,
+        "stage": 1,
+        "stagesCleared": 1,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 7,
+        "maxPower": 7,
+        "combo": 173,
+        "graze": 1591,
+        "bottomTime": 2.3499999999999965,
+        "done": false,
+        "victory": false,
+        "bossSpawned": true,
+        "bossHp": 73,
+        "bossMaxHp": 325,
+        "maxEnemyBullets": 624,
+        "player": {
+          "x": 679.5,
+          "y": 437.2999999999997,
+          "vx": 229.3786630289728,
+          "vy": 38.479934174963745,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": -0.006666666666666637,
+          "dashCd": 0,
+          "fireTimer": 0.016666666666666673
+        },
+        "bulletCount": 548,
+        "enemyCount": 17,
+        "itemCount": 2
+      }
+    },
+    {
+      "n": 9145,
+      "text": "第二关通过，第三关「霓虹都市」出现",
+      "path": "gallery/js-idle-shmup/009145.png",
+      "sha256": "sha256:4e6f4bac65b496d919e50d082d7ab627afdf9ebb3a0f687cd709e48547875ba3",
+      "canvas_png_sha256": "sha256:61501b52de05c5a8a5e05253cb7297e139f96f874180f593b5aace7562caf05f",
+      "rgba_sha256": "sha256:306d6bf3d9d864ad8c6d0664f84122e8c5da8d7dc44d39439edda1645d06d372",
+      "state_sha256": "sha256:9c4571765b8a389bd1b30018710524e5170d2dcdd5deee048c469d30bdca9d56",
+      "metrics": {
+        "ticks": 9145,
+        "elapsed": 152.4166666666801,
+        "score": 126435,
+        "scoreRaw": 126435.3333333327,
+        "stage": 2,
+        "stagesCleared": 2,
+        "deaths": 0,
+        "hits": 0,
+        "shield": 3,
+        "power": 7,
+        "maxPower": 7,
+        "combo": 185,
+        "graze": 1712,
+        "bottomTime": 2.366666666666663,
+        "done": true,
+        "victory": true,
+        "bossSpawned": false,
+        "bossHp": 0,
+        "bossMaxHp": 0,
+        "maxEnemyBullets": 624,
+        "player": {
+          "x": 602.5,
+          "y": 442.7999999999997,
+          "vx": 151.3847126160293,
+          "vy": -20.270124812180143,
+          "r": 4,
+          "grazeR": 30,
+          "invuln": 0,
+          "dash": -0.006666666666666637,
+          "dashCd": 0,
+          "fireTimer": 0.03333333333333334
+        },
+        "bulletCount": 451,
+        "enemyCount": 17,
+        "itemCount": 0
+      }
+    }
+  ],
+  "scope": "Selected native canvas frames after n inputs. Lossless RGB PNG with identical decoded RGBA. No audio or video.",
+  "network_requests": 0,
+  "stepwise_reference_matches": 9146
+}

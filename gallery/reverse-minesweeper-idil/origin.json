@@ -1,0 +1,1003 @@
+{
+  "id": "reverse-minesweeper-idil",
+  "title": "Reverse Minesweeper Studio · Idil",
+  "genre": "逻辑解谜 · 图案扫雷",
+  "description": "pisan-labs/reverse-minesweeper-studio 原版 Play 界面。作者用 41 颗地雷在 20×13 棋盘绘出隐藏像素字样 idil，求解器借二阶成对推理与数字和弦（chord）全程无猜清盘。",
+  "result": "62 手全清 219 安全格 · 7 单开 15 和弦 40 标雷 · 无猜通关显露图案",
+  "unit": "手",
+  "pixel": false,
+  "game_id": "ext_js_reverse_minesweeper",
+  "run_file": "submissions/runs/ext_js_reverse_minesweeper_preset_idil_tas.json",
+  "run_sha256": "sha256:631ac19c03e983a6177c2919122f6c4edf6e354ebbabfcabec8554e09c97983e",
+  "source": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "determinism_hash": "sha256:559761bbe57e4b36cc4bd0bc018af0f6f5403130c64e83220928230c796f2782",
+  "observed_hash": "sha256:559761bbe57e4b36cc4bd0bc018af0f6f5403130c64e83220928230c796f2782",
+  "limitations": "经本地 esbuild 无改动打包原版 TypeScript 与样式并在离线 Playwright 浏览器中运行 Play 模式；动作按榜单序列直接触发原版画布指针与右键标雷事件。",
+  "coverage": "game",
+  "poster": 9,
+  "agent_id": "tas_exact_tiered_chord_solver",
+  "level_id": "preset_idil_tas",
+  "rng_seed": 0,
+  "final_score": 219,
+  "frames_or_moves": 62,
+  "action_count": 62,
+  "basis": "native_play_mode_canvas_replay",
+  "hash_scope": "run identity, action digest, and canonical final game.ts state (status, opened, flags, cells)",
+  "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "upstream_repo": "pisan-labs/reverse-minesweeper-studio",
+  "upstream_commit": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "upstream_license": "MIT",
+  "upstream_git_verified": true,
+  "pinned_files": {
+    "LICENSE": "sha256:d6dc3e9441c3e4f54276e1690053962088c5ee5d914deba08f8dd3db187c29bf",
+    "index.html": "sha256:d2d5920bfc3b2fd89edf2a76fd105a2c1d213cffe207159dcb9e8f140c2241c6",
+    "src/main.ts": "sha256:d3eea7d485fcd9427d3967bba676dd154698543dd9dd5d0ed4ebb831ffd33ed1",
+    "src/core/board.ts": "sha256:fa899cfeac3e4ac7c1edced29bca5c82f9f671a13557e3aeb3a17140c8001734",
+    "src/core/game.ts": "sha256:ed965b998cbd50990ac6a3406cc9048f5b757c184cde37b8afadc8bc6f28c2ca",
+    "src/core/presets.ts": "sha256:9d4d2b8efe22ef51dae8a99abe74b1a3a69e0cdaba9c1eac740361b38595261e",
+    "src/core/share.ts": "sha256:7ee533afc49eda2eadfa7099de15c07aeff0d4c35ddeabfb7fa8f5fcee117827",
+    "src/core/solver.ts": "sha256:e0d458bc17fb9c5e74fd624e7fc481c7214403f90c40909bb84253cadc70770e",
+    "src/core/suggest.ts": "sha256:eb1367af9a59f3337ada2b8128a86f410b8806898d19070c5f413760601d9373",
+    "src/lib/hw-theme.js": "sha256:8e78682bb6c0f0a30c20687122363ec3a5bf020df14faaa5235a99d065d71d9c",
+    "src/ui/render.ts": "sha256:adbaba66d6aef43601716b8e32625e4c1ccf9e8144b1491baa71c99abf6420ea",
+    "src/ui/styles.css": "sha256:adf7353915bfba8a99767e1690678f0cee2440a0f4ce4992574098949903bf69",
+    "src/worker/solver.worker.ts": "sha256:d5c932e14dbbe5b7b8fac626c86020f080f75e4bc8f6efee0103214e2003d1cc"
+  },
+  "esbuild_bundle": {
+    "main": {
+      "esbuild": "sha256:e2dc9a52440a2a34f09434a2f4843cb1e30f84e40dcf238976ec61ef8cd7f36a",
+      "js_sha256": "sha256:b6c3910211d67ca83e7ea41e7c5496dc9824907763d4712105331792137a1795",
+      "css_sha256": "sha256:3c1a69c7b1d4da8fe83cac8eda790ac18c43d4d3be6f15b503d14f90606339d3",
+      "inputs": [
+        "src/core/board.ts",
+        "src/core/game.ts",
+        "src/core/presets.ts",
+        "src/core/share.ts",
+        "src/core/solver.ts",
+        "src/core/suggest.ts",
+        "src/lib/hw-theme.js",
+        "src/main.ts",
+        "src/ui/render.ts",
+        "src/ui/styles.css"
+      ]
+    },
+    "worker": {
+      "esbuild": "sha256:e2dc9a52440a2a34f09434a2f4843cb1e30f84e40dcf238976ec61ef8cd7f36a",
+      "js_sha256": "sha256:e12fc9270515bebd6ac903f5d4976e65faae55a4fcc7cece4ce52fedf427cc2e",
+      "css_sha256": null,
+      "inputs": [
+        "src/core/board.ts",
+        "src/core/solver.ts",
+        "src/core/suggest.ts",
+        "src/worker/solver.worker.ts"
+      ]
+    }
+  },
+  "chromium": "161.0.8219.4",
+  "viewport": {
+    "width": 1140,
+    "height": 780
+  },
+  "device_scale_factor": 1,
+  "clip": {
+    "x": 0,
+    "y": 135,
+    "width": 1140,
+    "height": 556
+  },
+  "remote_requests": [],
+  "page_errors": [],
+  "dual_run_identical": true,
+  "rounds": 2,
+  "steps": 62,
+  "states": 63,
+  "timeline_sha256": "sha256:234fd5cbd1dbdb8e181c222504fe4fe3b03fbe16ae4e9371ae8593d55474570b",
+  "timeline": [
+    {
+      "n": 0,
+      "action": null,
+      "opened": 0,
+      "flags": 0,
+      "status": "playing",
+      "ui_status": "Mines left: 41"
+    },
+    {
+      "n": 1,
+      "action": {
+        "type": "open",
+        "cell": 0,
+        "x": 0,
+        "y": 0
+      },
+      "opened": 182,
+      "flags": 0,
+      "status": "playing",
+      "ui_status": "Mines left: 41"
+    },
+    {
+      "n": 2,
+      "action": {
+        "type": "flag",
+        "cell": 50,
+        "x": 10,
+        "y": 2
+      },
+      "opened": 182,
+      "flags": 1,
+      "status": "playing",
+      "ui_status": "Mines left: 40"
+    },
+    {
+      "n": 3,
+      "action": {
+        "type": "flag",
+        "cell": 56,
+        "x": 16,
+        "y": 2
+      },
+      "opened": 182,
+      "flags": 2,
+      "status": "playing",
+      "ui_status": "Mines left: 39"
+    },
+    {
+      "n": 4,
+      "action": {
+        "type": "flag",
+        "cell": 62,
+        "x": 2,
+        "y": 3
+      },
+      "opened": 182,
+      "flags": 3,
+      "status": "playing",
+      "ui_status": "Mines left: 38"
+    },
+    {
+      "n": 5,
+      "action": {
+        "type": "flag",
+        "cell": 63,
+        "x": 3,
+        "y": 3
+      },
+      "opened": 182,
+      "flags": 4,
+      "status": "playing",
+      "ui_status": "Mines left: 37"
+    },
+    {
+      "n": 6,
+      "action": {
+        "type": "flag",
+        "cell": 64,
+        "x": 4,
+        "y": 3
+      },
+      "opened": 182,
+      "flags": 5,
+      "status": "playing",
+      "ui_status": "Mines left: 36"
+    },
+    {
+      "n": 7,
+      "action": {
+        "type": "flag",
+        "cell": 70,
+        "x": 10,
+        "y": 3
+      },
+      "opened": 182,
+      "flags": 6,
+      "status": "playing",
+      "ui_status": "Mines left: 35"
+    },
+    {
+      "n": 8,
+      "action": {
+        "type": "flag",
+        "cell": 76,
+        "x": 16,
+        "y": 3
+      },
+      "opened": 182,
+      "flags": 7,
+      "status": "playing",
+      "ui_status": "Mines left: 34"
+    },
+    {
+      "n": 9,
+      "action": {
+        "type": "flag",
+        "cell": 83,
+        "x": 3,
+        "y": 4
+      },
+      "opened": 182,
+      "flags": 8,
+      "status": "playing",
+      "ui_status": "Mines left: 33"
+    },
+    {
+      "n": 10,
+      "action": {
+        "type": "flag",
+        "cell": 90,
+        "x": 10,
+        "y": 4
+      },
+      "opened": 182,
+      "flags": 9,
+      "status": "playing",
+      "ui_status": "Mines left: 32"
+    },
+    {
+      "n": 11,
+      "action": {
+        "type": "flag",
+        "cell": 96,
+        "x": 16,
+        "y": 4
+      },
+      "opened": 182,
+      "flags": 10,
+      "status": "playing",
+      "ui_status": "Mines left: 31"
+    },
+    {
+      "n": 12,
+      "action": {
+        "type": "flag",
+        "cell": 103,
+        "x": 3,
+        "y": 5
+      },
+      "opened": 182,
+      "flags": 11,
+      "status": "playing",
+      "ui_status": "Mines left: 30"
+    },
+    {
+      "n": 13,
+      "action": {
+        "type": "flag",
+        "cell": 108,
+        "x": 8,
+        "y": 5
+      },
+      "opened": 182,
+      "flags": 12,
+      "status": "playing",
+      "ui_status": "Mines left: 29"
+    },
+    {
+      "n": 14,
+      "action": {
+        "type": "flag",
+        "cell": 109,
+        "x": 9,
+        "y": 5
+      },
+      "opened": 182,
+      "flags": 13,
+      "status": "playing",
+      "ui_status": "Mines left: 28"
+    },
+    {
+      "n": 15,
+      "action": {
+        "type": "flag",
+        "cell": 110,
+        "x": 10,
+        "y": 5
+      },
+      "opened": 182,
+      "flags": 14,
+      "status": "playing",
+      "ui_status": "Mines left: 27"
+    },
+    {
+      "n": 16,
+      "action": {
+        "type": "flag",
+        "cell": 116,
+        "x": 16,
+        "y": 5
+      },
+      "opened": 182,
+      "flags": 15,
+      "status": "playing",
+      "ui_status": "Mines left: 26"
+    },
+    {
+      "n": 17,
+      "action": {
+        "type": "flag",
+        "cell": 123,
+        "x": 3,
+        "y": 6
+      },
+      "opened": 182,
+      "flags": 16,
+      "status": "playing",
+      "ui_status": "Mines left: 25"
+    },
+    {
+      "n": 18,
+      "action": {
+        "type": "flag",
+        "cell": 127,
+        "x": 7,
+        "y": 6
+      },
+      "opened": 182,
+      "flags": 17,
+      "status": "playing",
+      "ui_status": "Mines left: 24"
+    },
+    {
+      "n": 19,
+      "action": {
+        "type": "flag",
+        "cell": 136,
+        "x": 16,
+        "y": 6
+      },
+      "opened": 182,
+      "flags": 18,
+      "status": "playing",
+      "ui_status": "Mines left: 23"
+    },
+    {
+      "n": 20,
+      "action": {
+        "type": "flag",
+        "cell": 143,
+        "x": 3,
+        "y": 7
+      },
+      "opened": 182,
+      "flags": 19,
+      "status": "playing",
+      "ui_status": "Mines left: 22"
+    },
+    {
+      "n": 21,
+      "action": {
+        "type": "flag",
+        "cell": 147,
+        "x": 7,
+        "y": 7
+      },
+      "opened": 182,
+      "flags": 20,
+      "status": "playing",
+      "ui_status": "Mines left: 21"
+    },
+    {
+      "n": 22,
+      "action": {
+        "type": "flag",
+        "cell": 156,
+        "x": 16,
+        "y": 7
+      },
+      "opened": 182,
+      "flags": 21,
+      "status": "playing",
+      "ui_status": "Mines left: 20"
+    },
+    {
+      "n": 23,
+      "action": {
+        "type": "flag",
+        "cell": 163,
+        "x": 3,
+        "y": 8
+      },
+      "opened": 182,
+      "flags": 22,
+      "status": "playing",
+      "ui_status": "Mines left: 19"
+    },
+    {
+      "n": 24,
+      "action": {
+        "type": "flag",
+        "cell": 167,
+        "x": 7,
+        "y": 8
+      },
+      "opened": 182,
+      "flags": 23,
+      "status": "playing",
+      "ui_status": "Mines left: 18"
+    },
+    {
+      "n": 25,
+      "action": {
+        "type": "flag",
+        "cell": 176,
+        "x": 16,
+        "y": 8
+      },
+      "opened": 182,
+      "flags": 24,
+      "status": "playing",
+      "ui_status": "Mines left: 17"
+    },
+    {
+      "n": 26,
+      "action": {
+        "type": "flag",
+        "cell": 182,
+        "x": 2,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 25,
+      "status": "playing",
+      "ui_status": "Mines left: 16"
+    },
+    {
+      "n": 27,
+      "action": {
+        "type": "flag",
+        "cell": 183,
+        "x": 3,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 26,
+      "status": "playing",
+      "ui_status": "Mines left: 15"
+    },
+    {
+      "n": 28,
+      "action": {
+        "type": "flag",
+        "cell": 184,
+        "x": 4,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 27,
+      "status": "playing",
+      "ui_status": "Mines left: 14"
+    },
+    {
+      "n": 29,
+      "action": {
+        "type": "flag",
+        "cell": 188,
+        "x": 8,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 28,
+      "status": "playing",
+      "ui_status": "Mines left: 13"
+    },
+    {
+      "n": 30,
+      "action": {
+        "type": "flag",
+        "cell": 189,
+        "x": 9,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 29,
+      "status": "playing",
+      "ui_status": "Mines left: 12"
+    },
+    {
+      "n": 31,
+      "action": {
+        "type": "flag",
+        "cell": 190,
+        "x": 10,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 30,
+      "status": "playing",
+      "ui_status": "Mines left: 11"
+    },
+    {
+      "n": 32,
+      "action": {
+        "type": "flag",
+        "cell": 196,
+        "x": 16,
+        "y": 9
+      },
+      "opened": 182,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 33,
+      "action": {
+        "type": "chord",
+        "cell": 51,
+        "x": 11,
+        "y": 2
+      },
+      "opened": 184,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 34,
+      "action": {
+        "type": "chord",
+        "cell": 55,
+        "x": 15,
+        "y": 2
+      },
+      "opened": 186,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 35,
+      "action": {
+        "type": "chord",
+        "cell": 211,
+        "x": 11,
+        "y": 10
+      },
+      "opened": 188,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 36,
+      "action": {
+        "type": "chord",
+        "cell": 215,
+        "x": 15,
+        "y": 10
+      },
+      "opened": 190,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 37,
+      "action": {
+        "type": "open",
+        "cell": 128,
+        "x": 8,
+        "y": 6
+      },
+      "opened": 191,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 38,
+      "action": {
+        "type": "open",
+        "cell": 168,
+        "x": 8,
+        "y": 8
+      },
+      "opened": 192,
+      "flags": 31,
+      "status": "playing",
+      "ui_status": "Mines left: 10"
+    },
+    {
+      "n": 39,
+      "action": {
+        "type": "flag",
+        "cell": 73,
+        "x": 13,
+        "y": 3
+      },
+      "opened": 192,
+      "flags": 32,
+      "status": "playing",
+      "ui_status": "Mines left: 9"
+    },
+    {
+      "n": 40,
+      "action": {
+        "type": "flag",
+        "cell": 193,
+        "x": 13,
+        "y": 9
+      },
+      "opened": 192,
+      "flags": 33,
+      "status": "playing",
+      "ui_status": "Mines left: 8"
+    },
+    {
+      "n": 41,
+      "action": {
+        "type": "chord",
+        "cell": 128,
+        "x": 8,
+        "y": 6
+      },
+      "opened": 195,
+      "flags": 33,
+      "status": "playing",
+      "ui_status": "Mines left: 8"
+    },
+    {
+      "n": 42,
+      "action": {
+        "type": "chord",
+        "cell": 71,
+        "x": 11,
+        "y": 3
+      },
+      "opened": 197,
+      "flags": 33,
+      "status": "playing",
+      "ui_status": "Mines left: 8"
+    },
+    {
+      "n": 43,
+      "action": {
+        "type": "chord",
+        "cell": 75,
+        "x": 15,
+        "y": 3
+      },
+      "opened": 199,
+      "flags": 33,
+      "status": "playing",
+      "ui_status": "Mines left: 8"
+    },
+    {
+      "n": 44,
+      "action": {
+        "type": "chord",
+        "cell": 195,
+        "x": 15,
+        "y": 9
+      },
+      "opened": 201,
+      "flags": 33,
+      "status": "playing",
+      "ui_status": "Mines left: 8"
+    },
+    {
+      "n": 45,
+      "action": {
+        "type": "open",
+        "cell": 169,
+        "x": 9,
+        "y": 8
+      },
+      "opened": 202,
+      "flags": 33,
+      "status": "playing",
+      "ui_status": "Mines left: 8"
+    },
+    {
+      "n": 46,
+      "action": {
+        "type": "flag",
+        "cell": 130,
+        "x": 10,
+        "y": 6
+      },
+      "opened": 202,
+      "flags": 34,
+      "status": "playing",
+      "ui_status": "Mines left: 7"
+    },
+    {
+      "n": 47,
+      "action": {
+        "type": "flag",
+        "cell": 150,
+        "x": 10,
+        "y": 7
+      },
+      "opened": 202,
+      "flags": 35,
+      "status": "playing",
+      "ui_status": "Mines left: 6"
+    },
+    {
+      "n": 48,
+      "action": {
+        "type": "flag",
+        "cell": 170,
+        "x": 10,
+        "y": 8
+      },
+      "opened": 202,
+      "flags": 36,
+      "status": "playing",
+      "ui_status": "Mines left: 5"
+    },
+    {
+      "n": 49,
+      "action": {
+        "type": "flag",
+        "cell": 173,
+        "x": 13,
+        "y": 8
+      },
+      "opened": 202,
+      "flags": 37,
+      "status": "playing",
+      "ui_status": "Mines left: 4"
+    },
+    {
+      "n": 50,
+      "action": {
+        "type": "chord",
+        "cell": 91,
+        "x": 11,
+        "y": 4
+      },
+      "opened": 204,
+      "flags": 37,
+      "status": "playing",
+      "ui_status": "Mines left: 4"
+    },
+    {
+      "n": 51,
+      "action": {
+        "type": "chord",
+        "cell": 95,
+        "x": 15,
+        "y": 4
+      },
+      "opened": 206,
+      "flags": 37,
+      "status": "playing",
+      "ui_status": "Mines left: 4"
+    },
+    {
+      "n": 52,
+      "action": {
+        "type": "chord",
+        "cell": 175,
+        "x": 15,
+        "y": 8
+      },
+      "opened": 208,
+      "flags": 37,
+      "status": "playing",
+      "ui_status": "Mines left: 4"
+    },
+    {
+      "n": 53,
+      "action": {
+        "type": "open",
+        "cell": 93,
+        "x": 13,
+        "y": 4
+      },
+      "opened": 209,
+      "flags": 37,
+      "status": "playing",
+      "ui_status": "Mines left: 4"
+    },
+    {
+      "n": 54,
+      "action": {
+        "type": "flag",
+        "cell": 113,
+        "x": 13,
+        "y": 5
+      },
+      "opened": 209,
+      "flags": 38,
+      "status": "playing",
+      "ui_status": "Mines left: 3"
+    },
+    {
+      "n": 55,
+      "action": {
+        "type": "flag",
+        "cell": 153,
+        "x": 13,
+        "y": 7
+      },
+      "opened": 209,
+      "flags": 39,
+      "status": "playing",
+      "ui_status": "Mines left: 2"
+    },
+    {
+      "n": 56,
+      "action": {
+        "type": "chord",
+        "cell": 111,
+        "x": 11,
+        "y": 5
+      },
+      "opened": 211,
+      "flags": 39,
+      "status": "playing",
+      "ui_status": "Mines left: 2"
+    },
+    {
+      "n": 57,
+      "action": {
+        "type": "chord",
+        "cell": 115,
+        "x": 15,
+        "y": 5
+      },
+      "opened": 213,
+      "flags": 39,
+      "status": "playing",
+      "ui_status": "Mines left: 2"
+    },
+    {
+      "n": 58,
+      "action": {
+        "type": "chord",
+        "cell": 191,
+        "x": 11,
+        "y": 9
+      },
+      "opened": 215,
+      "flags": 39,
+      "status": "playing",
+      "ui_status": "Mines left: 2"
+    },
+    {
+      "n": 59,
+      "action": {
+        "type": "flag",
+        "cell": 133,
+        "x": 13,
+        "y": 6
+      },
+      "opened": 215,
+      "flags": 40,
+      "status": "playing",
+      "ui_status": "Mines left: 1"
+    },
+    {
+      "n": 60,
+      "action": {
+        "type": "chord",
+        "cell": 131,
+        "x": 11,
+        "y": 6
+      },
+      "opened": 217,
+      "flags": 40,
+      "status": "playing",
+      "ui_status": "Mines left: 1"
+    },
+    {
+      "n": 61,
+      "action": {
+        "type": "open",
+        "cell": 3,
+        "x": 3,
+        "y": 0
+      },
+      "opened": 218,
+      "flags": 40,
+      "status": "playing",
+      "ui_status": "Mines left: 1"
+    },
+    {
+      "n": 62,
+      "action": {
+        "type": "open",
+        "cell": 43,
+        "x": 3,
+        "y": 2
+      },
+      "opened": 219,
+      "flags": 40,
+      "status": "won",
+      "ui_status": "Cleared!"
+    }
+  ],
+  "selected_frames": [
+    {
+      "n": 0,
+      "text": "预设 Idil（20×13，41 雷）进入 Play 模式，左上角绿框标出起点",
+      "path": "gallery/reverse-minesweeper-idil/000.png",
+      "sha256": "sha256:8f1d33cd96515c0e138c9c9235f08c6bb7ab7d1e05133c51ecc5f77bc7af1374",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:68975969a7083585f9fceac0af55b1b7cc9734f70197c577527530331e3270d5"
+    },
+    {
+      "n": 1,
+      "text": "首手打开起点 (0,0)，瞬间级联揭开外围 182/219 个安全格",
+      "path": "gallery/reverse-minesweeper-idil/001.png",
+      "sha256": "sha256:fd7d1686c4c40ad5313b75913657b461319840ae83dc97cfacd48618dd8ede35",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:67f50a6150a1d42e3665ac07a629e0b7f4937b509f262cec582de015b47e44bf"
+    },
+    {
+      "n": 16,
+      "text": "第 16 手已标出 15 颗地雷，右侧字母外廓开始显现",
+      "path": "gallery/reverse-minesweeper-idil/016.png",
+      "sha256": "sha256:96f1f8895f704d3e88c66ac078c064944db019be7c95aedd633263a7eb5cf363",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:40a5867d4c9ad51d8a83a8c8624761c7272b745d2e9effb3a134338c0e7c6158"
+    },
+    {
+      "n": 32,
+      "text": "第 32 手标齐首批 31 颗地雷，准备切入和弦连开阶段",
+      "path": "gallery/reverse-minesweeper-idil/032.png",
+      "sha256": "sha256:9d0cce527b8f724bf15cd18631cc5443f96f441e2337f68d868dbba1eb01fd4d",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:0a2386ba40d8eaf625c53916cc607ff70366b99d29da47124db9605668f3a568"
+    },
+    {
+      "n": 38,
+      "text": "第 38 手经多轮和弦与单点开启，安全格推进到 192/219",
+      "path": "gallery/reverse-minesweeper-idil/038.png",
+      "sha256": "sha256:54f07a97db41ecf2ae28c91dd20762e28c6e09abf3252e2479296c7cd426b972",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:09e719abd1dba661c2adad77db02b2c576884c71e2a036d17ffa463996e5558c"
+    },
+    {
+      "n": 45,
+      "text": "第 45 手继续通过成对推理向内部渗透，已开 202 格、标 33 雷",
+      "path": "gallery/reverse-minesweeper-idil/045.png",
+      "sha256": "sha256:6164c9d95ea9a5547a08a154b2b11b39f7159aaf3b92c67b2f832fe0b3a27315",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:455e8bd9757fb94d3446844f65aa2626882a1f84e99b04fc46f3b8c4bcb88c39"
+    },
+    {
+      "n": 53,
+      "text": "第 53 手已开 209 格、标 37 雷，仅余 4 颗地雷未标",
+      "path": "gallery/reverse-minesweeper-idil/053.png",
+      "sha256": "sha256:ffb55fa4aee919233e850a2396533d63800be113c3e547d16dd06179fe476712",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:989aa680e5e36097d4ec45940c212e3b6e64de6d1be4d543a0538689415e02b7"
+    },
+    {
+      "n": 58,
+      "text": "第 58 手在 (11,9) 触发和弦，安全格达到 215/219、标 39 雷",
+      "path": "gallery/reverse-minesweeper-idil/058.png",
+      "sha256": "sha256:5a392b98070ad97ac03aae82b157cae89049354a8936ad73df27d9b4512670a0",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:b1eb171bf1815352f8fb4fce7639ff0118ad75b705cc66255e898926d9454df9"
+    },
+    {
+      "n": 61,
+      "text": "第 61 手打开顶部 (3,0)，进度 218/219，仅剩最后 1 个安全格",
+      "path": "gallery/reverse-minesweeper-idil/061.png",
+      "sha256": "sha256:0c39cc29e5b6835b0d7a9667e737e0ef924bef1b9d96427f04a1cb00fd442fb9",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:7b0a47b1515171f6d4cc4feb967988556977b130bd15c496decee539e242b187"
+    },
+    {
+      "n": 62,
+      "text": "第 62 手揭开 (3,2) 全清 219 安全格，面板提示 Cleared! 并显露暗像素字样",
+      "path": "gallery/reverse-minesweeper-idil/062.png",
+      "sha256": "sha256:93d231f267ee68b2e21072e838ba99b61024ecedb1dfd0fa0bc910091b8499ec",
+      "width": 1140,
+      "height": 556,
+      "rgb_sha256": "sha256:779c2f97b58fa5873c163c090d995b14f9c84e1f643622e8bea28a3c1b8ac0f1"
+    }
+  ]
+}

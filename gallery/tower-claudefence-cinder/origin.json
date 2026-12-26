@@ -1,0 +1,706 @@
+{
+  "game_id": "ext_js_towerclaudefence",
+  "run_file": "submissions/runs/ext_js_towerclaudefence_cinder_forge_normal_tas_threat_earlycall.json",
+  "run_sha256": "sha256:e86f3dfd430030a391c2f8362a6491041cebbf6b0e970c6f26eebca4d7bfd374",
+  "source": "c023de1196ed0670d6b1b1b92bf42c91eb8d3848",
+  "determinism_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+  "observed_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+  "limitations": "原版战场、特效和结算界面，使用本机备用字体，未显示临时飘字。结算页只合计防御塔击杀 293 次，榜单按所有敌人死亡事件统计 294 次。",
+  "upstream": "https://github.com/petsto/towerclaudefence",
+  "commit": "c023de1196ed0670d6b1b1b92bf42c91eb8d3848",
+  "git_tree": "ae06bf3c35581c5d5bad14559fef1f78f4916e7b",
+  "renderer": "createRenderer / createFx / createHud · Three.js 0.186.1",
+  "renderer_sources": {
+    "src/render/camera.ts": "sha256:20fd4f94bcfe3d372c25feb4ad9075b22be7a9696af0d58832f5626d598b7a0f",
+    "src/render/fx.ts": "sha256:e7f6c27ae2f13de3fdb98c2c7a826bd318bc0f1538a2aebe52e09c57bd4f7369",
+    "src/render/hd/enemies/anvil_tread.ts": "sha256:0f425488fcbedc47209bc4b8d98ae76a1667b6af2787b175d35ec36ddac71404",
+    "src/render/hd/enemies/brood_carrier.ts": "sha256:7e7f616b90815ff0d2a11607b9ebea14b2e30b49c044a60d87709f2b4a3848ce",
+    "src/render/hd/enemies/choir_mother.ts": "sha256:443bc857659e3ad9115a2a01abfd7e604cc3c23d0c96cbdf64705246345489d1",
+    "src/render/hd/enemies/chorus.ts": "sha256:56a178e06b11a5b4e1d35ea6a514f8eca2ca7f57e85b251361a92700efa42ce4",
+    "src/render/hd/enemies/foundry_colossus.ts": "sha256:6d60dae6d1547b5677119413d23e62c07b70e1620ef1cb13b15d7192d2cc3dae",
+    "src/render/hd/enemies/husk_crawler.ts": "sha256:ed385e0bbd78f86d77169ca2ce408dbb99a06ca7a9d1e16fe1889a8388279e0a",
+    "src/render/hd/enemies/mender_unit.ts": "sha256:ae6c7dfe4eab42b931e17ef8678b7e1cab5fcf629a76f4308ddd125b5bf7285f",
+    "src/render/hd/enemies/rivet_walker.ts": "sha256:0f3067bf159980ad9ac662a636e9a3856354e841fd45e12cbf6eefac4512d7a8",
+    "src/render/hd/enemies/skitterling.ts": "sha256:ed58beba21c602e00658f8f876b58ecca7b13984c755bc0443b884006221d075",
+    "src/render/hd/enemies/spindle_drone.ts": "sha256:7101400087c889e45eac1f67f8d2ea910958dd084028dfc943e89c7dd3fb90f0",
+    "src/render/hd/index.ts": "sha256:c06ac868627f14b42ceeea835509eb273e51c5392e1b180d63573a2388bb261e",
+    "src/render/hd/kit.ts": "sha256:7f141f3a03150c3a7129517dd14bca5068080bbb6fdb51b9ce849054d65bceb0",
+    "src/render/hd/materials.ts": "sha256:16b1700e09f434901ea54029e9055e84a79a23b0b24ce926e5dd34846e1ffba8",
+    "src/render/hd/mine.ts": "sha256:6758c757abfd2084676b38dc1b645832453d5995f85bd62b05dbf1d2d2f398fe",
+    "src/render/hd/sprites.ts": "sha256:cb955af83dd0bd70b4d414f1f01dc6c3a5df6804b07466b33b59ae4aec592c2f",
+    "src/render/hd/terrain/bake.ts": "sha256:230d7c09f4b94ec7b821adef497b277c2834ebeb532f12fd777597c45bcb9c86",
+    "src/render/hd/terrain/build.ts": "sha256:ece7c09c043d1b781dac0bf62a554582c2caeac76ee46a25cb7033f810d8bb06",
+    "src/render/hd/terrain/material.ts": "sha256:d14a646c4545e8c2da78cb99e8dd1ab5c9b1fcf9e174c0d02f1244c57ed46474",
+    "src/render/hd/terrain/props.ts": "sha256:7ba3962630d348c93c925059c63acd12197d9f8af6d37e72f2c8b4cda24d62ed",
+    "src/render/hd/terrain/textures.ts": "sha256:c948dd36343626ea3a531c35907ad4f649f13c3e2399c2de200187b31e044153",
+    "src/render/hd/textures.ts": "sha256:ce2ac85c62236fbc5df7f39c70b1fc84c7377cae7d821b0d9117083c05df9b43",
+    "src/render/hd/towers/arc_coil.ts": "sha256:14b2667ccd4bb68574370e4c1a48acf0da557a29a4471595e343d11828fd3263",
+    "src/render/hd/towers/breacher.ts": "sha256:0c460b48b6c7b6deeb934594a50dac3d03f1f10ebd6c7580af0f4198142abeb9",
+    "src/render/hd/towers/longshot.ts": "sha256:afc2239b688383ebfae2c5bdddcf0920dbc219bbcc82111e07143319a5c12e3b",
+    "src/render/hd/towers/picket.ts": "sha256:2f5c940952d6785bcab48c43d3295b6eb115891e50a54ca8d79414eaab03b37d",
+    "src/render/hd/towers/stasis.ts": "sha256:a556b675b3e3e927ac7e52df396ea59eee5d8fcbeb3ff92169e1fcd363bc1711",
+    "src/render/hd/towers/thumper.ts": "sha256:d3431a5caf6c1ea101ddd90a60b231366f146b11e4403489a9cd25f863798390",
+    "src/render/index.ts": "sha256:3a2f99310b2bd52f36ec48bd671ec4808cc021b38681e81d379c05ec62c6cb8c",
+    "src/render/interp.ts": "sha256:aa7a45f931962f70dc3f6d619e9f6f216526b082f18364a11070ed241e79d8de",
+    "src/render/units.ts": "sha256:4a516f1cfa30d2599ea010e6da63a4f729e73bd5048683611c92cceabdd737f7",
+    "src/render/view.ts": "sha256:981085fd6b904c64bc0294f8cdbfac04ae9dcd594c130da9c533fb1d768a4ec8",
+    "src/sim/game.ts": "sha256:375f0ac4c0efae88be659d9120e013ec05c26c097c156229b4ea40a99b7bc9b2",
+    "src/ui/components.css": "sha256:2bc69f4b38c66d85847fb37f65d325b3ca4c87fcd636bc1405f8c3d7852248c2",
+    "src/ui/dom.ts": "sha256:21e5ac3be1cad0c939d2dc67cd03a935c2f003a5be9c7772bc87b77686d8ebc4",
+    "src/ui/home.css": "sha256:08cf60e59791a678962d0f69b1bb8109d8b4fe5337eb0217434fa36104d7a63c",
+    "src/ui/home.ts": "sha256:bb4ae7ed48081904acbaa1985051e010398ff2621367a297d75182dbe92b2017",
+    "src/ui/hud.css": "sha256:b3023372b3bb01b100731b77eeaffde99ba17658069a63ae4acf9b5648c9e8a3",
+    "src/ui/hud.ts": "sha256:4a94189dfef4bcf662c6f17bfabee4eb9dd6e5ae19804b52b0e2b5ef51f15e50",
+    "src/ui/icons.ts": "sha256:e237c66f2ed8ad7ca590a40f407da2c8664765852333cef8d9b395354d2469e4",
+    "src/ui/index.ts": "sha256:ae8ec08e3867306c8a4562a2e744fc40eeb99136bfef1b0e52530c8fae3bed94",
+    "src/ui/thumbnail.ts": "sha256:46be643100e43ca7e2552e544bb8d59fdb56289c3d313bb1f67b2e45bbeeff86",
+    "src/ui/tokens.css": "sha256:39fa93a9c2bc6f4fc117847c83baa3a235adf6d93be0547a0d870151b44a1253"
+  },
+  "upstream_manifest_sha256": "sha256:51910d0cd2eb4000c980a19359720a4c8f254d54625befcf11e04fa27d522dcf",
+  "upstream_licenses": {
+    "LICENSE": "MIT License\n\nCopyright (c) 2026 Petar Stoyanov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "benchmark_driver": "harness/adapters/ext_js_towerclaudefence/adapter.mjs",
+  "benchmark_driver_sha256": "sha256:fa8eb72161f2f4d3e0b74595cc0bac0a04099e459744bbe1daf6d1a27889d917",
+  "bundle_sha256": "sha256:67bade11c532fc3cee6f7c6d662c7b613871f8378b956abe8d165d88a4c1def0",
+  "harness_sha256": "sha256:3f24a2a7645582d68e00b351446e69ffc64f029617242119ba476e5b404aacf2",
+  "chromium": "161.0.8219.4",
+  "headless": true,
+  "offline": true,
+  "silent": true,
+  "artifacts": "selected PNGs only",
+  "actions_sha256": "sha256:5647d91cdf1b745f62ae48bd7fa03603e1c6ea2a6d49a445dac29f0f3e43b996",
+  "actions_consumed": 63,
+  "terminal": {
+    "mapId": "cinder-forge",
+    "difficultyId": "normal",
+    "status": "victory",
+    "ticks": 20554,
+    "time": 342.566667,
+    "cash": 764,
+    "lives": 20,
+    "startLives": 20,
+    "waveIndex": 17,
+    "waveCount": 18,
+    "kills": 294,
+    "leaks": 0,
+    "leakLives": 0,
+    "earlyBonusTotal": 1020,
+    "totalDamage": 85232.95,
+    "towersBuilt": 25,
+    "upgradesDone": 7,
+    "powersUsed": 13,
+    "wavesCalled": 18,
+    "rejected": 0,
+    "towers": [
+      {
+        "id": 1,
+        "defId": "arc_coil",
+        "col": 17,
+        "row": 8,
+        "level": 3,
+        "targeting": "first",
+        "kills": 52,
+        "totalDamage": 6063.5
+      },
+      {
+        "id": 2,
+        "defId": "arc_coil",
+        "col": 17,
+        "row": 9,
+        "level": 3,
+        "targeting": "first",
+        "kills": 50,
+        "totalDamage": 5242.55
+      },
+      {
+        "id": 3,
+        "defId": "arc_coil",
+        "col": 16,
+        "row": 8,
+        "level": 1,
+        "targeting": "first",
+        "kills": 33,
+        "totalDamage": 4656.99
+      },
+      {
+        "id": 4,
+        "defId": "arc_coil",
+        "col": 18,
+        "row": 8,
+        "level": 1,
+        "targeting": "first",
+        "kills": 35,
+        "totalDamage": 2573.03
+      },
+      {
+        "id": 5,
+        "defId": "arc_coil",
+        "col": 16,
+        "row": 9,
+        "level": 1,
+        "targeting": "first",
+        "kills": 39,
+        "totalDamage": 3973.19
+      },
+      {
+        "id": 6,
+        "defId": "arc_coil",
+        "col": 18,
+        "row": 9,
+        "level": 1,
+        "targeting": "first",
+        "kills": 19,
+        "totalDamage": 1936.34
+      },
+      {
+        "id": 7,
+        "defId": "breacher",
+        "col": 11,
+        "row": 9,
+        "level": 3,
+        "targeting": "strongest",
+        "kills": 6,
+        "totalDamage": 8162.76
+      },
+      {
+        "id": 8,
+        "defId": "breacher",
+        "col": 13,
+        "row": 9,
+        "level": 2,
+        "targeting": "strongest",
+        "kills": 4,
+        "totalDamage": 5966.21
+      },
+      {
+        "id": 9,
+        "defId": "breacher",
+        "col": 13,
+        "row": 10,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 9,
+        "totalDamage": 5197.71
+      },
+      {
+        "id": 10,
+        "defId": "breacher",
+        "col": 11,
+        "row": 8,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 7,
+        "totalDamage": 6059.7
+      },
+      {
+        "id": 11,
+        "defId": "breacher",
+        "col": 17,
+        "row": 5,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 5,
+        "totalDamage": 1935.06
+      },
+      {
+        "id": 12,
+        "defId": "breacher",
+        "col": 14,
+        "row": 9,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 7,
+        "totalDamage": 3582.05
+      },
+      {
+        "id": 13,
+        "defId": "breacher",
+        "col": 16,
+        "row": 5,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 7,
+        "totalDamage": 2383.58
+      },
+      {
+        "id": 14,
+        "defId": "breacher",
+        "col": 14,
+        "row": 10,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 5,
+        "totalDamage": 2424.54
+      },
+      {
+        "id": 15,
+        "defId": "breacher",
+        "col": 11,
+        "row": 5,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 1,
+        "totalDamage": 4737.19
+      },
+      {
+        "id": 16,
+        "defId": "arc_coil",
+        "col": 20,
+        "row": 7,
+        "level": 1,
+        "targeting": "first",
+        "kills": 2,
+        "totalDamage": 132.64
+      },
+      {
+        "id": 17,
+        "defId": "breacher",
+        "col": 18,
+        "row": 5,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 2,
+        "totalDamage": 1054.68
+      },
+      {
+        "id": 18,
+        "defId": "breacher",
+        "col": 10,
+        "row": 5,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 1,
+        "totalDamage": 4246.65
+      },
+      {
+        "id": 19,
+        "defId": "arc_coil",
+        "col": 20,
+        "row": 6,
+        "level": 1,
+        "targeting": "first",
+        "kills": 1,
+        "totalDamage": 119.26
+      },
+      {
+        "id": 20,
+        "defId": "arc_coil",
+        "col": 10,
+        "row": 8,
+        "level": 1,
+        "targeting": "first",
+        "kills": 4,
+        "totalDamage": 1664.03
+      },
+      {
+        "id": 21,
+        "defId": "breacher",
+        "col": 10,
+        "row": 9,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 0,
+        "totalDamage": 2152
+      },
+      {
+        "id": 22,
+        "defId": "breacher",
+        "col": 11,
+        "row": 4,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 0,
+        "totalDamage": 2596.2
+      },
+      {
+        "id": 23,
+        "defId": "breacher",
+        "col": 17,
+        "row": 4,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 4,
+        "totalDamage": 448.26
+      },
+      {
+        "id": 24,
+        "defId": "breacher",
+        "col": 21,
+        "row": 7,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 0,
+        "totalDamage": 70
+      },
+      {
+        "id": 25,
+        "defId": "breacher",
+        "col": 10,
+        "row": 4,
+        "level": 1,
+        "targeting": "strongest",
+        "kills": 0,
+        "totalDamage": 1543.5
+      }
+    ]
+  },
+  "score": 292250,
+  "level_id": "cinder_forge_normal",
+  "seed": "cinder-forge:normal",
+  "tick_rate_hz": 60,
+  "leaderboard_frames_or_moves": 20554,
+  "updates": 20554,
+  "passes": [
+    {
+      "trace_sha256": "sha256:3bef54a59d70935952212cf6173a4530c44510874783f73634c400a0062ffa21",
+      "observed_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+      "png_sha256": [
+        "sha256:d439d0d25a1f3069a09087f5b5568bf3084eea33a2eb102a1e59a35ba11f5e22",
+        "sha256:0bb709566c5fb29c4a455eb684c99805a0f7f54aee97aceaabf91c070fe2c856",
+        "sha256:96f4ca44718d43383d07dc0ad2d9ac266674306289f785d1f8ac5ff3829f2ac2",
+        "sha256:62184e9696c38f77362d1d705c366e6e34e8b5e80962c739b902ded860037ca0",
+        "sha256:f2cad27ec13e0d4a5f61f2ab0f840bdf651effec39be9702b0623ade66d65a3d",
+        "sha256:cbbf799df0fcbd138b614b14c330a75926ff13935d425a42f308b999038da59c",
+        "sha256:68905baa2e1b5c5cd2f6e1274f2e07426994693d3ad35e674d4b8b6a2000eedf",
+        "sha256:64d0235a49917a793ae0d44c166e27da1a21a2470b2fa4b4aa61b8615f7c88f9",
+        "sha256:95abb9b7aeda9828eae4c801f27eac995fc39b0ac9e6fca2e3eccf1817b643aa",
+        "sha256:217d55adc6fdf708ffd276bedc35618613b6ed6a39ab5990add7248356dd6170",
+        "sha256:e3f7f51b2aa64aeac35a848ce54405a0b2160edcdae7efb32ea8c54fa0c18a8e"
+      ],
+      "requests_blocked": []
+    },
+    {
+      "trace_sha256": "sha256:3bef54a59d70935952212cf6173a4530c44510874783f73634c400a0062ffa21",
+      "observed_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+      "png_sha256": [
+        "sha256:d439d0d25a1f3069a09087f5b5568bf3084eea33a2eb102a1e59a35ba11f5e22",
+        "sha256:0bb709566c5fb29c4a455eb684c99805a0f7f54aee97aceaabf91c070fe2c856",
+        "sha256:96f4ca44718d43383d07dc0ad2d9ac266674306289f785d1f8ac5ff3829f2ac2",
+        "sha256:62184e9696c38f77362d1d705c366e6e34e8b5e80962c739b902ded860037ca0",
+        "sha256:f2cad27ec13e0d4a5f61f2ab0f840bdf651effec39be9702b0623ade66d65a3d",
+        "sha256:cbbf799df0fcbd138b614b14c330a75926ff13935d425a42f308b999038da59c",
+        "sha256:68905baa2e1b5c5cd2f6e1274f2e07426994693d3ad35e674d4b8b6a2000eedf",
+        "sha256:64d0235a49917a793ae0d44c166e27da1a21a2470b2fa4b4aa61b8615f7c88f9",
+        "sha256:95abb9b7aeda9828eae4c801f27eac995fc39b0ac9e6fca2e3eccf1817b643aa",
+        "sha256:217d55adc6fdf708ffd276bedc35618613b6ed6a39ab5990add7248356dd6170",
+        "sha256:e3f7f51b2aa64aeac35a848ce54405a0b2160edcdae7efb32ea8c54fa0c18a8e"
+      ],
+      "requests_blocked": []
+    }
+  ],
+  "stills": [
+    {
+      "n": 560,
+      "facts": {
+        "n": 560,
+        "w": 1,
+        "kills": 0,
+        "leaks": 0,
+        "towersBuilt": 4,
+        "upgradesDone": 0,
+        "powersUsed": 0,
+        "earlyBonusTotal": 0,
+        "cash": 10,
+        "lives": 20,
+        "mobs": 12,
+        "shots": 0,
+        "status": "playing",
+        "enemyTypes": [
+          "skitterling",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:d439d0d25a1f3069a09087f5b5568bf3084eea33a2eb102a1e59a35ba11f5e22",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 2343,
+      "facts": {
+        "n": 2343,
+        "w": 3,
+        "kills": 26,
+        "leaks": 0,
+        "towersBuilt": 6,
+        "upgradesDone": 0,
+        "powersUsed": 1,
+        "earlyBonusTotal": 120,
+        "cash": 8,
+        "lives": 20,
+        "mobs": 8,
+        "shots": 0,
+        "status": "playing",
+        "enemyTypes": [
+          "husk_crawler",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:0bb709566c5fb29c4a455eb684c99805a0f7f54aee97aceaabf91c070fe2c856",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 4138,
+      "facts": {
+        "n": 4138,
+        "w": 5,
+        "kills": 50,
+        "leaks": 0,
+        "towersBuilt": 8,
+        "upgradesDone": 0,
+        "powersUsed": 2,
+        "earlyBonusTotal": 240,
+        "cash": 14,
+        "lives": 20,
+        "mobs": 5,
+        "shots": 4,
+        "status": "playing",
+        "enemyTypes": [
+          "husk_crawler",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:96f4ca44718d43383d07dc0ad2d9ac266674306289f785d1f8ac5ff3829f2ac2",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 5259,
+      "facts": {
+        "n": 5259,
+        "w": 7,
+        "kills": 61,
+        "leaks": 0,
+        "towersBuilt": 9,
+        "upgradesDone": 0,
+        "powersUsed": 2,
+        "earlyBonusTotal": 360,
+        "cash": 82,
+        "lives": 20,
+        "mobs": 10,
+        "shots": 3,
+        "status": "playing",
+        "enemyTypes": [
+          "rivet_walker",
+          "brood_carrier",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:62184e9696c38f77362d1d705c366e6e34e8b5e80962c739b902ded860037ca0",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 7770,
+      "facts": {
+        "n": 7770,
+        "w": 9,
+        "kills": 87,
+        "leaks": 0,
+        "towersBuilt": 12,
+        "upgradesDone": 0,
+        "powersUsed": 4,
+        "earlyBonusTotal": 480,
+        "cash": 166,
+        "lives": 20,
+        "mobs": 19,
+        "shots": 3,
+        "status": "playing",
+        "enemyTypes": [
+          "skitterling",
+          "choir_mother",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:f2cad27ec13e0d4a5f61f2ab0f840bdf651effec39be9702b0623ade66d65a3d",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 9972,
+      "facts": {
+        "n": 9972,
+        "w": 11,
+        "kills": 140,
+        "leaks": 0,
+        "towersBuilt": 13,
+        "upgradesDone": 2,
+        "powersUsed": 6,
+        "earlyBonusTotal": 600,
+        "cash": 90,
+        "lives": 20,
+        "mobs": 13,
+        "shots": 4,
+        "status": "playing",
+        "enemyTypes": [
+          "choir_mother",
+          "husk_crawler",
+          "brood_carrier",
+          "rivet_walker",
+          "mender_unit",
+          "spindle_drone",
+          "skitterling"
+        ]
+      },
+      "sha256": "sha256:cbbf799df0fcbd138b614b14c330a75926ff13935d425a42f308b999038da59c",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 11353,
+      "facts": {
+        "n": 11353,
+        "w": 13,
+        "kills": 169,
+        "leaks": 0,
+        "towersBuilt": 18,
+        "upgradesDone": 2,
+        "powersUsed": 7,
+        "earlyBonusTotal": 720,
+        "cash": 84,
+        "lives": 20,
+        "mobs": 5,
+        "shots": 4,
+        "status": "playing",
+        "enemyTypes": [
+          "skitterling",
+          "anvil_tread",
+          "husk_crawler",
+          "brood_carrier"
+        ]
+      },
+      "sha256": "sha256:68905baa2e1b5c5cd2f6e1274f2e07426994693d3ad35e674d4b8b6a2000eedf",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 14364,
+      "facts": {
+        "n": 14364,
+        "w": 15,
+        "kills": 191,
+        "leaks": 0,
+        "towersBuilt": 19,
+        "upgradesDone": 4,
+        "powersUsed": 8,
+        "earlyBonusTotal": 840,
+        "cash": 138,
+        "lives": 20,
+        "mobs": 20,
+        "shots": 10,
+        "status": "playing",
+        "enemyTypes": [
+          "anvil_tread",
+          "husk_crawler",
+          "rivet_walker",
+          "skitterling",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:64d0235a49917a793ae0d44c166e27da1a21a2470b2fa4b4aa61b8615f7c88f9",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 16350,
+      "facts": {
+        "n": 16350,
+        "w": 17,
+        "kills": 219,
+        "leaks": 0,
+        "towersBuilt": 23,
+        "upgradesDone": 4,
+        "powersUsed": 10,
+        "earlyBonusTotal": 960,
+        "cash": 108,
+        "lives": 20,
+        "mobs": 44,
+        "shots": 8,
+        "status": "playing",
+        "enemyTypes": [
+          "anvil_tread",
+          "brood_carrier",
+          "skitterling",
+          "rivet_walker",
+          "mender_unit"
+        ]
+      },
+      "sha256": "sha256:95abb9b7aeda9828eae4c801f27eac995fc39b0ac9e6fca2e3eccf1817b643aa",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 17982,
+      "facts": {
+        "n": 17982,
+        "w": 18,
+        "kills": 269,
+        "leaks": 0,
+        "towersBuilt": 25,
+        "upgradesDone": 5,
+        "powersUsed": 10,
+        "earlyBonusTotal": 1020,
+        "cash": 92,
+        "lives": 20,
+        "mobs": 24,
+        "shots": 9,
+        "status": "playing",
+        "enemyTypes": [
+          "anvil_tread",
+          "rivet_walker",
+          "skitterling",
+          "foundry_colossus",
+          "spindle_drone"
+        ]
+      },
+      "sha256": "sha256:217d55adc6fdf708ffd276bedc35618613b6ed6a39ab5990add7248356dd6170",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 20554,
+      "facts": {
+        "n": 20554,
+        "w": 18,
+        "kills": 294,
+        "leaks": 0,
+        "towersBuilt": 25,
+        "upgradesDone": 7,
+        "powersUsed": 13,
+        "earlyBonusTotal": 1020,
+        "cash": 764,
+        "lives": 20,
+        "mobs": 0,
+        "shots": 0,
+        "status": "victory",
+        "enemyTypes": []
+      },
+      "sha256": "sha256:e3f7f51b2aa64aeac35a848ce54405a0b2160edcdae7efb32ea8c54fa0c18a8e",
+      "size": [
+        1280,
+        800
+      ]
+    }
+  ]
+}

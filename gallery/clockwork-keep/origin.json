@@ -1,0 +1,767 @@
+{
+  "game_id": "ext_js_ludra_clockwork_keep",
+  "actions_sha256": "sha256:acd9cd6cc2dba419990b05d0d5368908179b6b56ba3be2f5cae5dab97e87e6f5",
+  "rng_seed": 1,
+  "level_id": "main",
+  "agent_id": "ext_js_ludra_tas",
+  "final_score": 1156,
+  "metric_label": "clear_frames",
+  "frames_or_moves": 1156,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+  "run_file": "submissions/runs/ext_js_ludra_clockwork_keep_tas_s1.json",
+  "run_sha256": "sha256:d5b3e567949bbe710651a7cc5f213354befbc316dbdfa7e07ec4fe506d6ac83d",
+  "source": "2787bb9a",
+  "receipt_sha256": "sha256:c1b7713b7a44d93b8561840a01a2c46aa9d5a8dc83b9c9b2699d43e332e87173",
+  "version": "2787bb9ab458e0b82291f348563fce2b6a643604",
+  "capture": "复用 Ludra 原版 captureFrames 的 960×540 离屏 Canvas 2D 截图。仅 TAS 种子 1，按字节复制原 PNG。",
+  "limitations": "原版离屏静帧，使用 Arial Bold 替代 Fredoka，未启用 WebGL 后处理。2 像素指碰撞框重叠宽度。触旗当帧的胜利文字尚未淡入。",
+  "frame_indexing": "60 Hz。F0 为初始状态，Fn 为执行 actions[n−1] 后的画面。时间为 n/60 秒。",
+  "frames": [
+    {
+      "n": 100,
+      "text": "向右越过第一排尖刺，关卡标题还在画面中央",
+      "path": "gallery/clockwork-keep/000100.png",
+      "sha256": "sha256:9285612ab3597451fedb7a7af3a855a1a17cb65ebc3ff98622d46b7d70739816"
+    },
+    {
+      "n": 122,
+      "text": "落在右侧石台边缘，碰撞框只搭上 2 像素",
+      "path": "gallery/clockwork-keep/000122.png",
+      "sha256": "sha256:2713f7232683b0bcded5da57fe56690b1715ab55defb60c2b8553aa2251f20ac"
+    },
+    {
+      "n": 195,
+      "text": "跳上高台 3 帧后，收下第一枚金币",
+      "path": "gallery/clockwork-keep/000195.png",
+      "sha256": "sha256:021ef1cdc1af75e974febb7c0c853d8c1a650f6064d8bae32f7ece831bf1011a"
+    },
+    {
+      "n": 265,
+      "text": "飞越第二排尖刺，在下落途中拿到第二枚金币",
+      "path": "gallery/clockwork-keep/000265.png",
+      "sha256": "sha256:886ceeef485fadc4cd5276af3e885b98af53f1151ec785faeb18efcae81aabfd"
+    },
+    {
+      "n": 282,
+      "text": "第二次踩住石台边缘，碰撞框仍只搭上 2 像素",
+      "path": "gallery/clockwork-keep/000282.png",
+      "sha256": "sha256:a4ecf8b47a29e667e17abb6250bec9ca8424c8771d292523d74667525ed36ac0"
+    },
+    {
+      "n": 773,
+      "text": "乘升降台到达上层，向左点亮存档灯",
+      "path": "gallery/clockwork-keep/000773.png",
+      "sha256": "sha256:f6f751968cce02ad7612aaf3c422fc1f7b926091f6f122ad1207492cf873399c"
+    },
+    {
+      "n": 843,
+      "text": "向左跳起，从正在升起的闸门下穿过",
+      "path": "gallery/clockwork-keep/000843.png",
+      "sha256": "sha256:91e84390822e97ffed0ca05f41b2fa3fca6ce1a2b91454753acf0eaeeca829c3"
+    },
+    {
+      "n": 869,
+      "text": "穿过闸门后，在下落途中拿到第三枚金币",
+      "path": "gallery/clockwork-keep/000869.png",
+      "sha256": "sha256:deb3ca664b67daf265a10f1707c7bbfc731de032e4e0bcb51b9e8568868f850a"
+    },
+    {
+      "n": 929,
+      "text": "跃过上层尖刺，收齐四枚金币",
+      "path": "gallery/clockwork-keep/000929.png",
+      "sha256": "sha256:e2a2067edc5cf52c435f9ddb8102c65b8a485e960eddc587fa8dbf643766c6ff"
+    },
+    {
+      "n": 1035,
+      "text": "此时没有按键输入，滑台载着角色向左移动",
+      "path": "gallery/clockwork-keep/001035.png",
+      "sha256": "sha256:41965a1ccb5d436df28f0ee4541781cdf0e9c0684fa751920d40ec12d7bce43e"
+    },
+    {
+      "n": 1081,
+      "text": "踏上左岸，蓝色终点旗就在前方",
+      "path": "gallery/clockwork-keep/001081.png",
+      "sha256": "sha256:46e43a2bfa52cc92ed5c8f7a24b4f4ed373ae429b10e79ca952c85e8f9132e1a"
+    },
+    {
+      "n": 1156,
+      "text": "触发终点旗，镜头拉远，胜利文字尚未淡入",
+      "path": "gallery/clockwork-keep/001156.png",
+      "sha256": "sha256:ba97a4ac367e68314e152bf19a6d001df8abc1550b504f0d7193c9fc5fe976d0"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_ludra_clockwork_keep_tas_s1.json",
+    "run_sha256": "sha256:d5b3e567949bbe710651a7cc5f213354befbc316dbdfa7e07ec4fe506d6ac83d",
+    "actions_sha256": "sha256:acd9cd6cc2dba419990b05d0d5368908179b6b56ba3be2f5cae5dab97e87e6f5",
+    "rng_seed": 1,
+    "observed_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+    "steps": 1156,
+    "score": 1156,
+    "finished": true,
+    "game_score": 4,
+    "lives": 3,
+    "deaths": 0,
+    "stable": true,
+    "exact": true,
+    "native_terminal_sha256": "sha256:ee43d61692282b843aad92666aff54325daf6a99d9e33d5229525d6cecd31c00",
+    "native_snapshot_chain_sha256": "sha256:6dd72db8ffeb33eb6173d3ec9aa659d67c65323cd83b1c2be5556562085fb3da",
+    "trace_sha256": "sha256:b0f8858592954f9433bad74872df2c62d5d7dbffc82e4489b72fafa9c0ae1700",
+    "samples_including_F0": 1157,
+    "events": 18,
+    "win": {
+      "type": "win",
+      "entity": "player",
+      "goal": "flag",
+      "x": 120,
+      "y": 440,
+      "frame": 1156,
+      "time": 19.266666666666666
+    },
+    "sources": [
+      "harness/adapters/ext_js_ludra/adapter.mjs"
+    ]
+  },
+  "scope": "适配器摘要未完整覆盖 transform 和 body。另用原版 World 按紧凑输入逐帧检查原生快照摘要链、角色运动、支撑平台和事件。图像逐张人工检查，再核对 SHA-256、角色色块与相机投影、三颗红心和分数。仅复核已有截图与采集记录，不重新渲染。SVG 的 use href 在采集时转为 xlink:href，未录制浏览器或音频，未验证浏览器像素一致性。",
+  "observed_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+  "compact_inputs": "right:77f, jump+right:25f, right:54f, jump+right:27f, right:54f, jump+right:19f, right:96f, wait:144f, right:36f, wait:216f, left:84f, jump+left:27f, left:57f, jump+left:27f, left:54f, wait:76f, left:83f",
+  "recorded_render": {
+    "renderer": "Ludra captureFrames + @napi-rs/canvas 0.1.100",
+    "width": 960,
+    "height": 540,
+    "warnings": [
+      "[ludra] could not load font \"Fredoka\": Error: offline",
+      "[ludra] postfx needs WebGL, which this browser doesn't provide."
+    ],
+    "matched_steps": 1156,
+    "font_sha256": "sha256:d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+    "assets": {
+      "assets/player.svg": "sha256:c6ddccfb46723c1ca388ea9fbf2bebd280cca2ce1cd9d6cb4b8e65d6ec47d663",
+      "assets/lift.svg": "sha256:f59c73254a83cf15dbbedc142241a75aa513a1b82588bd25800e67d868897dbe",
+      "assets/lantern.svg": "sha256:68db0d5b704fd3a85a9472c4bb44082efb401c52308c97d31e20873934ccc743",
+      "assets/gate.svg": "sha256:d4aa2b29949e4b013077202c0ad02751977bad82c8bda242396d0825afb9806d",
+      "assets/flag.svg": "sha256:218b2d9beb0c44a88b010bf3588d7d74ba8eaf5946f8019fd125925460797b9b",
+      "assets/stone.svg": "sha256:e741a2e64370ff7a8c6476e179b97e635e23fe471136cfa91614e1d004da7a6f",
+      "assets/coin.svg": "sha256:4752e946cd597c81c3ed03d2f83bf67771f1bf1294467ab0dc76854ba212f747",
+      "assets/spikes.svg": "sha256:ff8ae300235296cbb12495bd23cfe43dad5fe1a811c682117a74263a657b9a6d",
+      "shaders/glow.frag": "sha256:5137074844f17a73007e6975bad2d90c75931cdfdd408a81268aed6c7f1742a8"
+    }
+  },
+  "upstream": {
+    "repo": "https://github.com/ersingvn/ludra",
+    "archive_sha256": "sha256:3fc93265928962cef6a3004e46b5e231b29512e7edd3888a6f352a002d08964c",
+    "license": "MIT License\n\nCopyright (c) 2026 Ludra contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "adapter": "harness/adapters/ext_js_ludra/adapter.mjs",
+    "adapter_sha256": "sha256:03b43ce2d529f16c2e1b8037326cc94cec34763aa701a31dd9630e9953b61194",
+    "engine_refs": [
+      "packages/core/src/world.ts:703-757,2288-2304,2654-2676",
+      "packages/core/src/arcade.ts:53-92,139-144",
+      "packages/core/src/browser.ts:1081-1128",
+      "examples/clockwork-keep/scenes/main.scene.json"
+    ],
+    "scripts": {
+      "loader.mjs": "sha256:ef0d8fd15609f00c08deeccbec5de60e6b3fa5e4bd37b7b30476bf2d5143e9ab",
+      "capture.mjs": "sha256:f8a2ad7685db482d7c6e77679e9c8417576f9955a07003c04664ffb2b544a2c2",
+      "replay.mjs": "sha256:84dd5e05fc69514159d203af551081db1f935746c067087b97303346b2f562e9",
+      "run.sh": "sha256:afb6eb3a0d083244d205afa77cb444b8164bbdd34efdc83576bc647ec0b14f67",
+      "verify.py": "sha256:60c602c14ae1e7ccd4ec06c74495fc46fafd632cb602b00b697b30dbc69341f3"
+    },
+    "trace_file_sha256": "sha256:7d74c350cbd5951653095b3f636a62eb03947d9334677044af1682b05290b81b"
+  },
+  "original_receipt": "jump/ext_js_ludra_clockwork_keep/receipt.json",
+  "audit_node": "v26.3.0",
+  "measurements": {
+    "edges": [
+      {
+        "n": 122,
+        "player_right": 602,
+        "platform_left": 600,
+        "overlap_px": 2
+      },
+      {
+        "n": 282,
+        "player_right": 1242,
+        "platform_left": 1240,
+        "overlap_px": 2
+      }
+    ],
+    "lift_support": [
+      526,
+      761
+    ],
+    "glider_support": [
+      973,
+      1080
+    ],
+    "glider_wait": [
+      998,
+      1073
+    ],
+    "intervals": "首尾帧均含。世界坐标以像素计，向右和向下为正。"
+  },
+  "frame_checks": [
+    {
+      "n": 100,
+      "action_index": 99,
+      "action": "jump+right",
+      "x": 500,
+      "y": 859.3333333333325,
+      "vx": 240,
+      "vy": 10,
+      "grounded": false,
+      "support": null,
+      "coins": 0,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [],
+      "snapshot_sha256": "sha256:2aadffcda0fc311b302bd557e27f181e71107b592971ff4b0f7299bfa6a957f0",
+      "screen_before_shake": [
+        480,
+        319.33333333333246
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0100.png",
+      "sha256": "sha256:9285612ab3597451fedb7a7af3a855a1a17cb65ebc3ff98622d46b7d70739816",
+      "time_s": 1.6666666666666667,
+      "image": {
+        "rgba_sha256": "sha256:64d1b039db0e90a1ecf3d12537a270cdc26bdd55639f0e716eda4d83892a34e9",
+        "green_pixels": 167,
+        "green_bounds_inclusive": [
+          467,
+          311,
+          492,
+          323
+        ],
+        "hud_hearts": 3,
+        "hud_score": 0,
+        "digit_mask_sha256": "sha256:54e4b3e1c248404b87757bb78d09d9d4d3c90e3ce10edcddf8638d4b4ecb0edf"
+      },
+      "selected": true,
+      "review": "向右越过第一排尖刺，关卡标题还在画面中央"
+    },
+    {
+      "n": 122,
+      "action_index": 121,
+      "action": "right",
+      "x": 588,
+      "y": 982,
+      "vx": 240,
+      "vy": 0,
+      "grounded": true,
+      "support": "keep-25-15",
+      "coins": 0,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "land",
+          "entity": "player",
+          "x": 588,
+          "y": 1000,
+          "frame": 122,
+          "time": 2.033333333333333
+        }
+      ],
+      "snapshot_sha256": "sha256:2101310e9b891e1ee8564f4ebda0cbdb527bf6633dd0e824421ad7d1bb772e6e",
+      "screen_before_shake": [
+        480,
+        442
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0122.png",
+      "sha256": "sha256:2713f7232683b0bcded5da57fe56690b1715ab55defb60c2b8553aa2251f20ac",
+      "time_s": 2.033333333333333,
+      "image": {
+        "rgba_sha256": "sha256:a9145a1b1e067c709e574274ac81ee6bfa8640b4e032821cbb2bf632b90fc480",
+        "green_pixels": 172,
+        "green_bounds_inclusive": [
+          469,
+          430,
+          490,
+          445
+        ],
+        "hud_hearts": 3,
+        "hud_score": 0,
+        "digit_mask_sha256": "sha256:54e4b3e1c248404b87757bb78d09d9d4d3c90e3ce10edcddf8638d4b4ecb0edf"
+      },
+      "selected": true,
+      "review": "落在右侧石台边缘，碰撞框只搭上 2 像素"
+    },
+    {
+      "n": 195,
+      "action_index": 194,
+      "action": "right",
+      "x": 880,
+      "y": 902,
+      "vx": 240,
+      "vy": 0,
+      "grounded": true,
+      "support": "keep-23-20",
+      "coins": 1,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "keep-22-22",
+          "score": 1,
+          "x": 900,
+          "y": 898.0260604299771,
+          "frame": 195,
+          "time": 3.25
+        }
+      ],
+      "snapshot_sha256": "sha256:f857028cff959d3016a03ec0c38f9389f65796bc7dbd66b1ddb7f79e983ca3ab",
+      "screen_before_shake": [
+        480,
+        362
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0195.png",
+      "sha256": "sha256:021ef1cdc1af75e974febb7c0c853d8c1a650f6064d8bae32f7ece831bf1011a",
+      "time_s": 3.25,
+      "image": {
+        "rgba_sha256": "sha256:18daa6e7ea6872dabb10255cc70ba5ffae452b9627d7e372518351c4a1c5ad12",
+        "green_pixels": 172,
+        "green_bounds_inclusive": [
+          469,
+          350,
+          490,
+          365
+        ],
+        "hud_hearts": 3,
+        "hud_score": 1,
+        "digit_mask_sha256": "sha256:38abf95cdfbd15bc7cf91a283a32c1efa8fa83299c07312b1129a1f40c48d7b3"
+      },
+      "selected": true,
+      "review": "跳上高台 3 帧后，收下第一枚金币"
+    },
+    {
+      "n": 265,
+      "action_index": 264,
+      "action": "right",
+      "x": 1160,
+      "y": 867.6666666666656,
+      "vx": 240,
+      "vy": 160,
+      "grounded": false,
+      "support": null,
+      "coins": 2,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "keep-22-29",
+          "score": 1,
+          "x": 1180,
+          "y": 894.1260314630536,
+          "frame": 265,
+          "time": 4.416666666666667
+        }
+      ],
+      "snapshot_sha256": "sha256:d5cd632bf3f5032a0db6586eb421e203776665e219e07b4d8d50dd683d85e9be",
+      "screen_before_shake": [
+        480,
+        327.6666666666656
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0265.png",
+      "sha256": "sha256:886ceeef485fadc4cd5276af3e885b98af53f1151ec785faeb18efcae81aabfd",
+      "time_s": 4.416666666666667,
+      "image": {
+        "rgba_sha256": "sha256:cd4f258415e56bbf1667c980aa4163ea04afb79b22ccb4e8a69469f08640f74f",
+        "green_pixels": 167,
+        "green_bounds_inclusive": [
+          467,
+          320,
+          492,
+          332
+        ],
+        "hud_hearts": 3,
+        "hud_score": 2,
+        "digit_mask_sha256": "sha256:9d4de51c24ecf7559c809366d320539dc4c1b99ba38cc1ef66a3f3aedb6ff318"
+      },
+      "selected": true,
+      "review": "飞越第二排尖刺，在下落途中拿到第二枚金币"
+    },
+    {
+      "n": 282,
+      "action_index": 281,
+      "action": "right",
+      "x": 1228,
+      "y": 982,
+      "vx": 240,
+      "vy": 0,
+      "grounded": true,
+      "support": "keep-25-31",
+      "coins": 2,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "land",
+          "entity": "player",
+          "x": 1228,
+          "y": 1000,
+          "frame": 282,
+          "time": 4.7
+        }
+      ],
+      "snapshot_sha256": "sha256:e0faa48cf30bcaf12af7fe851b98b29fa8cc3c581cf5bcedb48b5cf080682779",
+      "screen_before_shake": [
+        480,
+        442
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0282.png",
+      "sha256": "sha256:a4ecf8b47a29e667e17abb6250bec9ca8424c8771d292523d74667525ed36ac0",
+      "time_s": 4.7,
+      "image": {
+        "rgba_sha256": "sha256:921f1a4b3cc5141d8d6b8cd1ab4669f7934255056091775d6225052340e4e538",
+        "green_pixels": 172,
+        "green_bounds_inclusive": [
+          469,
+          431,
+          490,
+          446
+        ],
+        "hud_hearts": 3,
+        "hud_score": 2,
+        "digit_mask_sha256": "sha256:9d4de51c24ecf7559c809366d320539dc4c1b99ba38cc1ef66a3f3aedb6ff318"
+      },
+      "selected": true,
+      "review": "第二次踩住石台边缘，碰撞框仍只搭上 2 像素"
+    },
+    {
+      "n": 773,
+      "action_index": 772,
+      "action": "left",
+      "x": 1582,
+      "y": 462,
+      "vx": -240,
+      "vy": 0,
+      "grounded": true,
+      "support": "keep-12-25",
+      "coins": 2,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "checkpoint",
+          "entity": "player",
+          "checkpoint": "lantern",
+          "x": 1560,
+          "y": 448,
+          "frame": 773,
+          "time": 12.883333333333333
+        }
+      ],
+      "snapshot_sha256": "sha256:75240ccd0b5b883a415ce6c5c84b5d7ff96c80f09bd5c0f8ec28971b8e32f494",
+      "screen_before_shake": [
+        622,
+        462
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0773.png",
+      "sha256": "sha256:f6f751968cce02ad7612aaf3c422fc1f7b926091f6f122ad1207492cf873399c",
+      "time_s": 12.883333333333333,
+      "image": {
+        "rgba_sha256": "sha256:e99ae403262c8114187c80c93fcc5b9636b8f6fc2efebb68812cbd94e6a63985",
+        "green_pixels": 172,
+        "green_bounds_inclusive": [
+          611,
+          450,
+          632,
+          465
+        ],
+        "hud_hearts": 3,
+        "hud_score": 2,
+        "digit_mask_sha256": "sha256:9d4de51c24ecf7559c809366d320539dc4c1b99ba38cc1ef66a3f3aedb6ff318"
+      },
+      "selected": true,
+      "review": "乘升降台到达上层，向左点亮存档灯"
+    },
+    {
+      "n": 843,
+      "action_index": 842,
+      "action": "jump+left",
+      "x": 1302,
+      "y": 370.33333333333354,
+      "vx": -240,
+      "vy": -350,
+      "grounded": false,
+      "support": null,
+      "coins": 2,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [],
+      "snapshot_sha256": "sha256:2d362d65ed4d56991fbc6adb04db536769e7470a2c1a7979ad2fb98b9f9d1dfe",
+      "screen_before_shake": [
+        480,
+        370.33333333333354
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0843.png",
+      "sha256": "sha256:91e84390822e97ffed0ca05f41b2fa3fca6ce1a2b91454753acf0eaeeca829c3",
+      "time_s": 14.049999999999999,
+      "image": {
+        "rgba_sha256": "sha256:5591225847d7b306048f26cf0d5deec9896582bb90e676582e37b240f03f1202",
+        "green_pixels": 186,
+        "green_bounds_inclusive": [
+          470,
+          355,
+          489,
+          372
+        ],
+        "hud_hearts": 3,
+        "hud_score": 2,
+        "digit_mask_sha256": "sha256:9d4de51c24ecf7559c809366d320539dc4c1b99ba38cc1ef66a3f3aedb6ff318"
+      },
+      "selected": true,
+      "review": "向左跳起，从正在升起的闸门下穿过"
+    },
+    {
+      "n": 869,
+      "action_index": 868,
+      "action": "left",
+      "x": 1198,
+      "y": 394.16666666666737,
+      "vx": -240,
+      "vy": 430,
+      "grounded": false,
+      "support": null,
+      "coins": 3,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "keep-10-30",
+          "score": 1,
+          "x": 1220,
+          "y": 419.8739685369464,
+          "frame": 869,
+          "time": 14.483333333333333
+        }
+      ],
+      "snapshot_sha256": "sha256:1aa36e716c6993036f42fc41299cf3cb7cbea66cf45c798ee4697f7d1299f3c6",
+      "screen_before_shake": [
+        480,
+        394.16666666666737
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0869.png",
+      "sha256": "sha256:deb3ca664b67daf265a10f1707c7bbfc731de032e4e0bcb51b9e8568868f850a",
+      "time_s": 14.483333333333333,
+      "image": {
+        "rgba_sha256": "sha256:8fa048ca682eb5b88326044a4a01b6d45229c58ca3d85f880437ef0fd18f3adb",
+        "green_pixels": 167,
+        "green_bounds_inclusive": [
+          467,
+          386,
+          492,
+          398
+        ],
+        "hud_hearts": 3,
+        "hud_score": 3,
+        "digit_mask_sha256": "sha256:041c86a76befadaecd0f8a8497cccadc94ee83a8a30bc05cbe912fea608b7593"
+      },
+      "selected": true,
+      "review": "穿过闸门后，在下落途中拿到第三枚金币"
+    },
+    {
+      "n": 929,
+      "action_index": 928,
+      "action": "jump+left",
+      "x": 958,
+      "y": 360.1666666666669,
+      "vx": -240,
+      "vy": -290,
+      "grounded": false,
+      "support": null,
+      "coins": 4,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "keep-8-24",
+          "score": 1,
+          "x": 980,
+          "y": 334.593630421735,
+          "frame": 929,
+          "time": 15.483333333333333
+        }
+      ],
+      "snapshot_sha256": "sha256:e76f73ff52472deb50b04c4e805fc78e3b8e7862d799aafeaab13bd44559a777",
+      "screen_before_shake": [
+        480,
+        360.1666666666669
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f0929.png",
+      "sha256": "sha256:e2a2067edc5cf52c435f9ddb8102c65b8a485e960eddc587fa8dbf643766c6ff",
+      "time_s": 15.483333333333333,
+      "image": {
+        "rgba_sha256": "sha256:876d1fd3b11a88f185cf06289497fac84d8113a1c6972aba8adc6a85b68b4b4d",
+        "green_pixels": 186,
+        "green_bounds_inclusive": [
+          470,
+          345,
+          489,
+          362
+        ],
+        "hud_hearts": 3,
+        "hud_score": 4,
+        "digit_mask_sha256": "sha256:ddab0b5eb160f24e145cbff51a8b0cd22a230f1f8827de34cfd5df2be09dc236"
+      },
+      "selected": true,
+      "review": "跃过上层尖刺，收齐四枚金币"
+    },
+    {
+      "n": 1035,
+      "action_index": 1034,
+      "action": "wait",
+      "x": 639.1370849898522,
+      "y": 462,
+      "vx": 0,
+      "vy": 0,
+      "grounded": true,
+      "support": "glider",
+      "coins": 4,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [],
+      "snapshot_sha256": "sha256:939df5feb663bc70745355ad138d4cbb824047756eece31896462fce5dd15007",
+      "screen_before_shake": [
+        480,
+        462
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f1035.png",
+      "sha256": "sha256:41965a1ccb5d436df28f0ee4541781cdf0e9c0684fa751920d40ec12d7bce43e",
+      "time_s": 17.25,
+      "image": {
+        "rgba_sha256": "sha256:0a5fc64f2d20fa2e93df71a113d9f639a099a31d7e54d8480e958435f5adf7ed",
+        "green_pixels": 172,
+        "green_bounds_inclusive": [
+          469,
+          451,
+          490,
+          466
+        ],
+        "hud_hearts": 3,
+        "hud_score": 4,
+        "digit_mask_sha256": "sha256:ddab0b5eb160f24e145cbff51a8b0cd22a230f1f8827de34cfd5df2be09dc236"
+      },
+      "selected": true,
+      "review": "此时没有按键输入，滑台载着角色向左移动"
+    },
+    {
+      "n": 1081,
+      "action_index": 1080,
+      "action": "left",
+      "x": 445.2821612368216,
+      "y": 462,
+      "vx": -240,
+      "vy": 0,
+      "grounded": true,
+      "support": "keep-12-0",
+      "coins": 4,
+      "lives": 3,
+      "deaths": 0,
+      "won": false,
+      "events": [],
+      "snapshot_sha256": "sha256:5f17edb271560db480aa8a125ac83ea95fae42df0b4542881e7f8674bde0aaf0",
+      "screen_before_shake": [
+        445.2821612368216,
+        462
+      ],
+      "zoom": 1,
+      "original": "frames/tas-s1-f1081.png",
+      "sha256": "sha256:46e43a2bfa52cc92ed5c8f7a24b4f4ed373ae429b10e79ca952c85e8f9132e1a",
+      "time_s": 18.016666666666666,
+      "image": {
+        "rgba_sha256": "sha256:6f94e1954b94cf62de89454d1f28966cd27d11be3d6042c976c6a6952713aa1e",
+        "green_pixels": 172,
+        "green_bounds_inclusive": [
+          434,
+          450,
+          455,
+          465
+        ],
+        "hud_hearts": 3,
+        "hud_score": 4,
+        "digit_mask_sha256": "sha256:ddab0b5eb160f24e145cbff51a8b0cd22a230f1f8827de34cfd5df2be09dc236"
+      },
+      "selected": true,
+      "review": "踏上左岸，蓝色终点旗就在前方"
+    },
+    {
+      "n": 1156,
+      "action_index": 1155,
+      "action": "left",
+      "x": 145.2821612368216,
+      "y": 462,
+      "vx": -240,
+      "vy": 0,
+      "grounded": true,
+      "support": "keep-12-0",
+      "coins": 4,
+      "lives": 3,
+      "deaths": 0,
+      "won": true,
+      "events": [
+        {
+          "type": "win",
+          "entity": "player",
+          "goal": "flag",
+          "x": 120,
+          "y": 440,
+          "frame": 1156,
+          "time": 19.266666666666666
+        }
+      ],
+      "snapshot_sha256": "sha256:ee43d61692282b843aad92666aff54325daf6a99d9e33d5229525d6cecd31c00",
+      "screen_before_shake": [
+        72.6410806184108,
+        231
+      ],
+      "zoom": 0.5,
+      "original": "frames/tas-s1-f1156.png",
+      "sha256": "sha256:ba97a4ac367e68314e152bf19a6d001df8abc1550b504f0d7193c9fc5fe976d0",
+      "time_s": 19.266666666666666,
+      "image": {
+        "rgba_sha256": "sha256:89f46a048df48b3fd8fd628d3b11c41a19a589ce72baed3d0c5ad93be468a5a1",
+        "green_pixels": 41,
+        "green_bounds_inclusive": [
+          66,
+          225,
+          76,
+          232
+        ],
+        "hud_hearts": 3,
+        "hud_score": 4,
+        "digit_mask_sha256": "sha256:ddab0b5eb160f24e145cbff51a8b0cd22a230f1f8827de34cfd5df2be09dc236"
+      },
+      "selected": true,
+      "review": "触发终点旗，镜头拉远，胜利文字尚未淡入"
+    }
+  ]
+}

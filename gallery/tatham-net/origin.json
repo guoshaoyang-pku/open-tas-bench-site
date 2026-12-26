@@ -1,0 +1,270 @@
+{
+  "game_id": "tatham-net",
+  "run_file": "submissions/runs/ext_tatham_hard_net_solver.json",
+  "run_sha256": "sha256:25dd06c0c4c50d6144c48230aca8ac7ed252c923bfe8936c03245e507aeb4bb2",
+  "source": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "determinism_hash": "sha256:5fbac7d170e6295a3302b838597930308f503bcf1049e2662b3432541492c270",
+  "observed_hash": "sha256:5fbac7d170e6295a3302b838597930308f503bcf1049e2662b3432541492c270",
+  "limitations": "按榜单求解串的前缀离屏截取原版棋盘，序号表示已读的解答项数，不代表鼠标操作或搜索顺序。213 项包含开头的求解标记和 121 次锁定。最后两项仅锁定已通电的格子。",
+  "frames": [
+    {
+      "n": 0,
+      "text": "中央电源所在的网络最初覆盖 19 格",
+      "path": "gallery/tatham-net/000000.png",
+      "sha256": "sha256:df8bfb750820d8c892180b3eabfd9b64fc7134617e53b63e72416d125d8a8f57"
+    },
+    {
+      "n": 36,
+      "text": "上方两行已锁定 19 格，全盘有 20 格通电",
+      "path": "gallery/tatham-net/000036.png",
+      "sha256": "sha256:c6c53a4d35aa495aae45e08662b80df5f366054399dd6eef167f29fa1638df9d"
+    },
+    {
+      "n": 66,
+      "text": "第 4 行第 4 格顺时针转动，通电范围从 21 格扩到 33 格",
+      "path": "gallery/tatham-net/000066.png",
+      "sha256": "sha256:c10155da602e89f30e233f0eda3056d0fe5a4e30dc7131d2a892c41c03e004f9"
+    },
+    {
+      "n": 88,
+      "text": "电源正上方的线路逆时针转动，一次接通 15 个新格",
+      "path": "gallery/tatham-net/000088.png",
+      "sha256": "sha256:df9cdfb3c59e7758beddf36a6a8f756641ebf50d03565786502b2200300cadf4"
+    },
+    {
+      "n": 106,
+      "text": "上半盘大多已锁定，65 格接上中央电源",
+      "path": "gallery/tatham-net/000106.png",
+      "sha256": "sha256:e9e7baaa0d2566d9865ff4fbe018cd8f034ac7b42870f1a5959c8ebd6cf4a432"
+    },
+    {
+      "n": 126,
+      "text": "电源下方的线路锁定，全盘已接通 74 格",
+      "path": "gallery/tatham-net/000126.png",
+      "sha256": "sha256:ca7c137a078027145e0855250d6aaf090652fdfe400772afb0969508d34d1d19"
+    },
+    {
+      "n": 162,
+      "text": "第 9 行第 3 格转向，通电格数从 86 增至 98",
+      "path": "gallery/tatham-net/000162.png",
+      "sha256": "sha256:8eaf0e5c0a43ec6b6153f52f89d71e3025496f5100fdfc352babda489f6ccf17"
+    },
+    {
+      "n": 180,
+      "text": "第 100 格锁定，仍有 11 格未通电",
+      "path": "gallery/tatham-net/000180.png",
+      "sha256": "sha256:3240e54dfee6cbaf889ea9a6fe184b8452b1c47669178f85b2ad61adac46be0c"
+    },
+    {
+      "n": 210,
+      "text": "只剩 2 格未通电，下一次旋转就能全通",
+      "path": "gallery/tatham-net/000210.png",
+      "sha256": "sha256:2dde94769bc928284d97d90147efaa0b30cf615c8acdd85d19a8d7a81443a563"
+    },
+    {
+      "n": 213,
+      "text": "最后两次锁定完成，121 格全部通电",
+      "path": "gallery/tatham-net/000213.png",
+      "sha256": "sha256:bf5a730d57cb843b2aeb0f2b68d3a1ee07a8c9b86ea770dab044ec725f73bbdd"
+    }
+  ],
+  "level_id": "11x11w-seed42",
+  "agent_id": "tatham_native_c_solver:net",
+  "rng_seed": 42,
+  "frames_or_moves": 213,
+  "final_score": 1.0,
+  "metric_label": "solved (1=verified)",
+  "tick_rate_hz": 0.0,
+  "version": "wave77-logic-1",
+  "scope": "game",
+  "actions_sha256": "sha256:99dc2729ad11083ee3ac87f83af1b16302980a211b8205d12ee83f190eb92581",
+  "capture": {
+    "upstream": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game": "net.c",
+    "tile_size": 80,
+    "renderer": "thegame.redraw -> drawing.c -> osx.m osx_drawing -> NSBitmapImageRep PNG",
+    "host": "macOS offline bitmap context, native board only, no window/status bar, no animation, no overlays or transforms",
+    "checks": "Render two separate processes, compare native states and original PNG bytes, decode and check unique fully opaque images.",
+    "sources": {
+      "LICENCE": "sha256:324cba4984cf02666dec301689f11806c75cee0bdef56bc81a5bdc75667dd68b",
+      "osx.m": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+      "puzzles.h": "sha256:cbab21a296ac9cf315a1029adaf2d8d659a4f6b49a533d7b9188a542699b8bc4",
+      "tree234.h": "sha256:5e10292e64c441eb445212b162c15d8f03e5ab5839b70891837783103c36a5fb",
+      "tree234.c": "sha256:25059d70746e8eb819494b551c6b76120eea86f7a62ac5770084490f09b77c49",
+      "net.c": "sha256:545823dba8e64b7068a1a841f086be367bccb5b7517964a0212b05da74a5a47e",
+      "tracks.c": "sha256:dbac4b0284ec8bda67513ae26df3a051dbf1d55867761ff3183f64753ae99773",
+      "untangle.c": "sha256:a6184d7ba3a432189b9a9cfd69d8d83e6647fb4e86f44001483729bce7d0f232",
+      "dsf.c": "sha256:59b093fd40d4cf15989a9b5d40b61dcff752064b2c8e7d702538abc329ed50d7",
+      "drawing.c": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+      "malloc.c": "sha256:9c4679518839e14b21e1dbc8c59481231f19f7b289f6a9617ff383930fd93169",
+      "misc.c": "sha256:f072026914a0ddda8ef9d2f5ce67cd8ef823757f2176664b2bbf15f6d22de0f4",
+      "random.c": "sha256:98b88773a03fdf5b02fa27ecfe96cd3383cc7d275bf58640890bfe628025e1ab",
+      "nullfe.c": "sha256:0931d3f1bdfc90ac3dde3beed1d02be894ebf5dbcfc34eca6699b7f4d431c107"
+    },
+    "adapter_files": {
+      "harness/adapters/ext_tatham_hard_budget/run_and_verify.py": "sha256:df9afee0241ead5580ea70c621144533b36622c59cae540e3dbbf9d0605af4c7",
+      "harness/adapters/ext_tatham_b4_api/headless_solve.c": "sha256:413f368d0c619ccc65297e71ccf9b780ba6921b9b6f1c67a02dbbc3c385153b2",
+      "harness/adapters/ext_tatham_b5_api/net_stub.c": "sha256:c284fcaf145d7d70e14a99cfc4b2dc99b549e0f185d8e6f9478da58b780b27c1"
+    },
+    "scripts": {
+      "run.sh": "sha256:de58fd0ab1130c2ef3f2d3f43566129ddf248e8c8432744367943ce9ab4e9cd4",
+      "reproduce.py": "sha256:28dab19e53ffd7ae12c21b71cd2e071aee95854d8b85bf729edb760e59739c6f",
+      "capture.m": "sha256:0ea2d28eb56ec7ef7e864bda88c816a44e6abad0e4e3a40d3e4686566650531b",
+      "inspect.c": "sha256:dc549c45be10624b7eaa504be4202746629a1d7fae6ebd41b62aa40d9fce8dcc",
+      "judge.py": "sha256:61128785175bfdb6289c79b7ff0a250908953fa6c86799bfa9aaace81e8b60e4",
+      "editorial.py": "sha256:e0b0727bbf168d5a7091ddb68a013c796fe4ba9e3dc178b42c373c3ca3f147f5"
+    },
+    "osx_extracted_sections_sha256": "sha256:e7f1b669f086ea11c4a9cdbfd2df4e7f70f3eb12f1d08993b8c1d4c75ea1c8e2",
+    "licence": "This software is copyright (c) 2004-2014 Simon Tatham.\n\nPortions copyright Richard Boulton, James Harvey, Mike Pinna, Jonas\nKölker, Dariusz Olszewski, Michael Schierl, Lambros Lambrou, Bernd\nSchmidt, Steffen Bauer, Lennard Sprong and Rogier Goossens.\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation files\n(the \"Software\"), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge,\npublish, distribute, sublicense, and/or sell copies of the Software,\nand to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS\nBE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\nACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "frame_indexing": "0 = original puzzle. n = first n submitted tokens joined by semicolons, with the adapter-stripped S; restored only for nonempty Tracks and Untangle prefixes.",
+  "hash_scope": "SHA-256 of complete canonical native solver stdout, including generated game ID, solution and status. Image hashes are separate.",
+  "adapter_replay": {
+    "observed_hash": "sha256:5fbac7d170e6295a3302b838597930308f503bcf1049e2662b3432541492c270",
+    "alt_seed_99_sha256": "sha256:b5d29771f5f2563c62490ed0c66bf3c2f8eeb490de1a0649312bcf70d4e1f125",
+    "reference_binary_sha256": "sha256:f2bf0bb734d5dc0b1fca08455d241b5d7538654b49cacc27d855abdd493ad7e1",
+    "solution_sha256": "sha256:9d83fb66deee2cac474572ba8450444c4763dc626015fcb51a7f92257492bb5b",
+    "prefix_input_sha256": "sha256:709036fd910188b71db12dcfef71af5358e69675abb405f60a693c20ea3dcf52",
+    "prefix_state_jsonl_sha256": "sha256:a73b3ab64b6c1d78624ea40bc8b9b22a0ca2b7aaf79557bd32b7834da862bf1d",
+    "full_solution_bytes": 1099,
+    "restored_prefix": "",
+    "game_id_str": "11x11w:312e1c5214d69cdc54199848bb5cceac1393d88ded41333ace7262ebe77debe78c4ee2a2a42651471b8e753a773774c7a44b3923d6713564664248c39",
+    "params": "11x11w",
+    "seed": 42,
+    "independently_checked": {
+      "method": "Toroidal flood fill from the centre after each operation",
+      "nodes": 121,
+      "connections": 120,
+      "locked": 121
+    },
+    "program": "ext_tatham_b4_api/headless_solve.c",
+    "generator_runs": 2,
+    "reference_binary_match": true,
+    "all_actions_match": true,
+    "status_orig": 0,
+    "status_solved": 1,
+    "prefix_count_including_initial": 214,
+    "first_solved": 211,
+    "final": {
+      "n": 213,
+      "status": 1,
+      "lit": 121,
+      "locked": 121
+    },
+    "render_runs": 2,
+    "render_png_bytes_identical": true
+  },
+  "frame_checks": [
+    {
+      "n": 0,
+      "status": 0,
+      "lit": 19,
+      "locked": 0,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:8d873c63f390d20807b03b2c76f08c0bf1e960bb27e5e4b73a87c5b84eb4aa3c",
+      "last_action": null
+    },
+    {
+      "n": 36,
+      "status": 0,
+      "lit": 20,
+      "locked": 19,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:6a7c7507a479d0af38ac26a8e5c8b6c0e4b40f0e796e1247821b5574923ee332",
+      "last_action": "L7,1"
+    },
+    {
+      "n": 66,
+      "status": 0,
+      "lit": 33,
+      "locked": 36,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:452cbcc667e35bac2129d64f209f4b92a7359d43e9911fee83248f95ba49b9ca",
+      "last_action": "C3,3"
+    },
+    {
+      "n": 88,
+      "status": 0,
+      "lit": 54,
+      "locked": 49,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:b161f42f28589b532bdaa3ebe5778eb017483dbcd618cf5a30b2d190ce499c15",
+      "last_action": "A5,4"
+    },
+    {
+      "n": 106,
+      "status": 0,
+      "lit": 65,
+      "locked": 60,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:77306c440f6de201358d7ab2796078318159fcdaf9caffa06dd5116608f0851c",
+      "last_action": "L4,5"
+    },
+    {
+      "n": 126,
+      "status": 0,
+      "lit": 74,
+      "locked": 72,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:82a572fd71ed9b8bac69dbb27c388301dd998d49327e7c059cd8340658c0f282",
+      "last_action": "L5,6"
+    },
+    {
+      "n": 162,
+      "status": 0,
+      "lit": 98,
+      "locked": 90,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:88046466213138708f53dc8715646b2c265ee6981af43c5cde54a73dd8d42b9a",
+      "last_action": "A2,8"
+    },
+    {
+      "n": 180,
+      "status": 0,
+      "lit": 110,
+      "locked": 100,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:4d7b2656fb15e160528c73ce99aea4e8df28751f53da656758eb268a292f45a3",
+      "last_action": "L0,9"
+    },
+    {
+      "n": 210,
+      "status": 0,
+      "lit": 119,
+      "locked": 119,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:4539f0a46d0af7f5fe7dca359ec233d4133630ceca92cfde2885c87a7de81f6b",
+      "last_action": "L8,10"
+    },
+    {
+      "n": 213,
+      "status": 1,
+      "lit": 121,
+      "locked": 121,
+      "width": 913,
+      "height": 913,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:6b22b1124a10528142ec941d3ffa2fb505221a2ece9d6d753ca13292384f30ae",
+      "last_action": "L10,10"
+    }
+  ]
+}

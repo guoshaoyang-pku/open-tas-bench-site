@@ -1,0 +1,1385 @@
+{
+  "game_id": "ext_js_arkanoid_mp",
+  "run_file": "submissions/runs/ext_js_arkanoid_mp_round_033_tas_v2.json",
+  "run_sha256": "sha256:ae720a3916f7558b307f8d1b9cc9e5d8944222ea2c944c0ab528d19b2f9e3d43",
+  "source": "d10b0dee708a",
+  "upstream_commit": "d10b0dee708ae97d965526e011545ac12d67b3ab",
+  "repo": "Guisardo/arkanoid-multiplayer",
+  "adapter": "harness/adapters/ext_js_arkanoid_mp/adapter.mjs",
+  "adapter_sha256": "sha256:268c792217b2d56154a8e46ce8cf58f79e9eda0472619a3584227f122c0a8ce4",
+  "category": "街机与反应",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": 76,
+  "steps": 845,
+  "expected_hash": "sha256:e5149e8c5d60bc33944b96b3ec861bb8e42bc96fe6adf4601aaa293f04ccce15",
+  "source_proof": {
+    "checked_against": "batch29 + commit tree + Git blob ids",
+    "tree_sha256": "sha256:8d6dae976d8a9fb463ed058f7b4a6ae325441e82eb837cb1a6002b34f1ac6474",
+    "library": "pixi.min.js",
+    "license_file": "LICENSE"
+  },
+  "source_files": {
+    "LICENSE": "sha256:a4bd01ae7c62f896e336d907c2169b7ab591c682e56d526a27b9020552bbed88",
+    "README.md": "sha256:4ba963105f0c07caecdab600b43b9ebccdf266bf4289090d3ffdcaebfa04c10a",
+    "package-lock.json": "sha256:70cac999f06c7928b86e3ed57d8c9916f0d2058beac1b081bf85fe7fdfa86d02",
+    "package.json": "sha256:7d39860e5f752950b76584916c5d4d996ab71038a18614d43950c25f491431a9",
+    "pixi.min.js": "sha256:9948591083793305468d73915a3ea85032dcf8e32eee7a1328585050d7a14d53",
+    "public/assets/boot/boot-atlas-MF4_Tg.webp.json": "sha256:004ca7eaab40a2cfee25e6e8bde492bbe21326122a293234b07cc27bc14eebcf",
+    "public/assets/boot/boot-atlas-XmXRuA.webp": "sha256:b1daf6297cee0d0f7e6c0e1743014498e6ed45d3abb4ababf41f3b513cf45d8e",
+    "public/assets/boot/boot-atlas-m8pXug.png": "sha256:4cc583502508089d73049764918c9a38baa36f63b172874e25c58c918751a488",
+    "public/assets/boot/boot-atlas-q2nDlg.png.json": "sha256:b5b20721aabb20c7fe0f294705e2a2537099f19229002be6b53c9879f41b451f",
+    "public/assets/gameplay/gameplay-atlas-1BU5zg@4x.webp.json": "sha256:6af4852dfca2c7cbb522432459017a34827ed743bab0a2e50178e986416b499d",
+    "public/assets/gameplay/gameplay-atlas-uzAGRQ@4x.png": "sha256:48fe1c492c80fbbe3f8ed935d2a4b87e6355cb4d8e852e06b26a25accf02827f",
+    "public/assets/gameplay/gameplay-atlas-w_SdNQ@4x.png.json": "sha256:a5c5ead78034f83285b674a09dd2e5ff9f9b8a42311e3c094990dc010a7ff3bc",
+    "public/assets/gameplay/gameplay-atlas-x-gKpg@4x.webp": "sha256:834e1d96c18dbb46b3eb39542be163e063734cd3471b8a6acadca0831faaa2e3",
+    "public/assets/manifest.json": "sha256:6ec5b1fd4c2697dcbf602633fcad184a9f12d977c8731bef19b09d96400f27cb",
+    "src/content/ASSETS.md": "sha256:10cd2791d6d8ccaee53e571bc544c6b188a03e29091d1b99d0eae750b64d05cc",
+    "src/content/bosses.ts": "sha256:8abe52d13ed44b1333031c821a58d223789fecbb72e6bc31defbb9e739c4aeab",
+    "src/content/capsulePills.ts": "sha256:2ca8cc766be3c9c96b1f21c70ad8bf8157bf92d6f8f13f3f367c45baffcb4cc3",
+    "src/content/levelFormat.ts": "sha256:5a63a42a8629e98cbc1445588ae0a0d4a4ac8233a45514ead5eaf855c86c79c6",
+    "src/content/levels/round-033.json": "sha256:082c0adaf32e35d637bc953b7e647eb8803bb476faa381d84e73613b9733d523",
+    "src/content/scoring.ts": "sha256:8823bc48ce9c9da71a02cd6aa1307dcb9782c08ea8a256c3ea54b1abc07d38f9",
+    "src/content/skinTypes.ts": "sha256:886a1900b98768cb13cdabf9a84ed5e71f85021df14aefeeac417b7bb56beccd",
+    "src/content/skins.ts": "sha256:2cf61f142444739246d4acd2439ecec4f5ae1a047cf301fecdaf3c7af35111ad",
+    "src/content/spriteFrames.ts": "sha256:b90ab499f9402143ebe94604486dc2129dbd64374ee3cf395e79a1477d3c15b0",
+    "src/content/themes.ts": "sha256:1ceec6c8c07d1f439b3415fb7a9b5c357b7fd2557bd3854a54b3093d227f561f",
+    "src/render/assetUrl.ts": "sha256:2af858fe27bc21f98ef8592dff996695d6b93d4cd8926c872f1cee7db396dea6",
+    "src/render/brickCracks.ts": "sha256:6ccf5a23fa44679d082cd485edcda7c7f03677d3d2b24084d9af805c04b2bbe8",
+    "src/render/brickFlash.ts": "sha256:27b28ebcf1b4aebfb5ea3b0c02a2f2f51504ace3087f8d3b798a5c5c65611a10",
+    "src/render/brickLayer.ts": "sha256:bd75e9d81c22cfe9d5d01d030fb20b59f4f80505c1932a4775947481061e0f64",
+    "src/render/colorMix.ts": "sha256:8d5aa0c535c97adb46322cf7e4f2f5f4d1a65ee2a0fc2e45b9df1cc265aa963c",
+    "src/render/effectPresets.ts": "sha256:05910a5701077b81efa312dd8ab87c512192835dc072c820d1c2f1a1a10ef42d",
+    "src/render/fieldView.ts": "sha256:8b777816c27beda9a36c20817240f7a851e471a8c6220c4c597d471e61844aa4",
+    "src/render/flash.ts": "sha256:289c2643303eaaeba125476c796edfe71181cf3f5489a41575ebb7254f724704",
+    "src/render/gameFont.ts": "sha256:f698354825ba908552be2e679cf26ad8a375adddaee114880180ce8e1465fa0c",
+    "src/render/hitStop.ts": "sha256:1d77e73d1acf7a2bedb1543ba3a14bbba75566c15d5ef2907e8a794393ca67e0",
+    "src/render/laserView.ts": "sha256:43ba620ccc73162dbbd4268c20291de43ecd202c048e79db5da85d52344c6dc4",
+    "src/render/launchGlyph.ts": "sha256:28160394c10233cabdbdc01f9d6c89c97388aa2a76b2bb7ce4392832a83d11e6",
+    "src/render/layout.ts": "sha256:4c853ce4f5b508f8ded6a4381fa3d902333785ac12c1a60f41632410746bd9a8",
+    "src/render/particles.ts": "sha256:417573db4e61791af11df362652389ac4f7ba7b7b0eadee40a6b0f36f403f78e",
+    "src/render/pillGlyphs.ts": "sha256:86c2cd1f314d9da7af8c7425fca0a4ec0d7069c5fb5b99862d8ca4dd19982950",
+    "src/render/sceneSync.ts": "sha256:c832c49622d6fe4a08fcd3283151cf0030c0c95cdb92c11c67bf548e8cc29f79",
+    "src/render/scorePops.ts": "sha256:32951749babbbfe1e1ee2f4345be8d13b0681b0d4ec5375259e4d1fbf8bf5901",
+    "src/render/skinPainter.ts": "sha256:458f5ed3d7867120c491ef468f53815c137439ff3fbe0a7e3f19d987f5d18bb2",
+    "src/render/skinSprites.ts": "sha256:eb8ebbf68d24ee289885792406ce925123b874ae1ece7a69ddb5bb4fd8dd9a8a",
+    "src/render/spriteSheet.ts": "sha256:bb74d6f32ccf1994063e4a7e4324742686bd22a45e7e1992542ad6a932317c06",
+    "src/render/squashStretch.ts": "sha256:ccc610feff15f6f3f4764b648aca4536e9afaccfd8b767330ec2c629a5b0dfba",
+    "src/render/themeBackground.ts": "sha256:893455fdc03b5df725a6ac56e80322b69a5d73f390446624432c4db441af04c6",
+    "src/render/traumaShake.ts": "sha256:6faa3b337239db74b201f1499ed96a2e1fb67694be3f77ee65e582c07b52bb40",
+    "src/render/visualEffects.ts": "sha256:c84abb126b34ddfd344ed0804de5d63d23b5e2612ec436eed1c89b5be687a8bc",
+    "src/shared/eventWatermark.ts": "sha256:9405453250c92729d30ed75c26920aebbd96d9b311352ab0a8fdb5f728bf3474",
+    "src/shared/gridConstants.ts": "sha256:bc50c12dcb7b8323a19ba04cacb47a0c64c27d5426a223c51a04683055377eb9",
+    "src/shared/playerColors.ts": "sha256:8b4e63c5040b8e1eaf0314ecff313aebf6c80e931bd9b1e42762c5de205eef6c",
+    "src/shared/protocol.ts": "sha256:298bd2126c2f13fa4ae26f0b66f0694042fa059331c4e64ee2f129adeea81c29",
+    "src/shared/simRates.ts": "sha256:2213d0350e54fab025c2dc3bf1f70acd90c3f96b8939578496ae4f0c50644fd9",
+    "src/sim/ballSpeed.ts": "sha256:6e321fa0d35f59b8f2c9b96d6963a01d86accd67d2510d237818a7f7f8e8975d",
+    "src/sim/bolts.ts": "sha256:c6e1b268b5375d851f888c8718db4dad1a32af1e80f9cd5ffde467ec83fba0b2",
+    "src/sim/boss.ts": "sha256:f7f93100577bc151db0c189d95c0dfa269716c577efde5b74842eeacaff09363",
+    "src/sim/brickProbe.ts": "sha256:643ec99af6fac7c3a1298f05e7ed6b2f46b9045ed129cdeccdf5672a12620b73",
+    "src/sim/capsules.ts": "sha256:116d0c332328254982d3351dbd6ed6b7c2801b263793a22d3fff38750cd683d5",
+    "src/sim/collision.ts": "sha256:00815f133b245ce6d28ebcf3fddf6505cdd8d332363bcd599acaa6cf8ce193be",
+    "src/sim/constants.ts": "sha256:ab7c36125340abd5be8b79e068d46cdfd301ecc96dd8fde4dfe2a19ed166954d",
+    "src/sim/laserWiring.ts": "sha256:98af4e77de1ca7f78ce0ccd3ce5f8b476457a6e23ac3ee57f9008654445514ff",
+    "src/sim/pool.ts": "sha256:dab87e00f45665e5d5918adf607468bb046801d3f73d4743e5de11f1fe248a6a",
+    "src/sim/roundSim.ts": "sha256:f48dfb8b5a82a8f8d41805f8793935829f8c734f844813394b836e9252ba1804",
+    "src/sim/simState.ts": "sha256:b006597ec159ce93fa27d3feb7bd65c84999aaf9f5ac4fdf1b7a10a718d75aea",
+    "src/ui/strings.ts": "sha256:b16bb4bef3a7c2d651f8d1347cc08a2bb00c0f2d16fe481ac829017744a0a956"
+  },
+  "method": "Original createRoundSim stepped once per decoded input. New upstream FieldView for each still, sync(snapshot,false), Pixi.js WebGL. No historical events, shake, flashes or accumulated graphics.",
+  "browser": {
+    "allowed": [
+      "assets/boot/boot-atlas-MF4_Tg.webp.json",
+      "assets/boot/boot-atlas-XmXRuA.webp",
+      "assets/gameplay/gameplay-atlas-1BU5zg@4x.webp.json",
+      "assets/gameplay/gameplay-atlas-x-gKpg@4x.webp",
+      "assets/manifest.json"
+    ],
+    "blocked": [],
+    "chromium": "161.0.8219.4"
+  },
+  "capture_runs": [
+    {
+      "pass_id": "A",
+      "client_trace_sha256": "sha256:a0921fdb10f4e7c2f0f9c5ef411fc38fc63f54c29f326be584233b0e8ebfe623",
+      "adapter_output_sha256": "sha256:23b9ba2c875a5f8637e5ca82e0efdb2c8b6640d9d9356debcfca91296b00f52f",
+      "png_sha256": [
+        "sha256:f0c499aa7783ed82ea7336bb6b2414e9d52e796c5ae91209acc4aefd18c13bce",
+        "sha256:6b6942619a67ed3919105e83ebff93a20181271ef0df9555a1d0524d0b2daa3b",
+        "sha256:a3a805d78500f965aa9eedfd5a2eb1b0eed0b3e381960dc78eb872c8686457ee",
+        "sha256:bf6fdcb5456053d8576492f987fae893bedfe57ecab10b3d6775ba1ae8ec0604",
+        "sha256:2ca94159d7d3548b0aff90a233d3b01bc130c9ada7a9d6bb54bf4789a6260908",
+        "sha256:a1d6fe8bfab8a12aa586ef967c131c67e3f4055bebec2c7ed6ed3d5a17619461",
+        "sha256:e4462b1993d4221eddbd36935642c4966eb9b981bff777a56af8fc4449097829",
+        "sha256:7dd5881834de7da54ae946422848ce156c3f0b9a6b404749a248514e827cc4d0",
+        "sha256:8b9cfd3f49eb84012788c5a99aea66df61c69c41e908e11a0b357a328be19b62",
+        "sha256:bef7194bd1ef5ee7bd3cd09963b375b17303de551decb5763dc4876345e2c232",
+        "sha256:bf8fa2f8286373da0c2cd3b57c02fa55231e10e12cbbee04e59835af16f6f61a",
+        "sha256:d166d4f8fe7a460297ad876303de3f2e8dd63322a16d9a6b3c19a02c5f36189c"
+      ]
+    },
+    {
+      "pass_id": "B",
+      "client_trace_sha256": "sha256:a0921fdb10f4e7c2f0f9c5ef411fc38fc63f54c29f326be584233b0e8ebfe623",
+      "adapter_output_sha256": "sha256:23b9ba2c875a5f8637e5ca82e0efdb2c8b6640d9d9356debcfca91296b00f52f",
+      "png_sha256": [
+        "sha256:f0c499aa7783ed82ea7336bb6b2414e9d52e796c5ae91209acc4aefd18c13bce",
+        "sha256:6b6942619a67ed3919105e83ebff93a20181271ef0df9555a1d0524d0b2daa3b",
+        "sha256:a3a805d78500f965aa9eedfd5a2eb1b0eed0b3e381960dc78eb872c8686457ee",
+        "sha256:bf6fdcb5456053d8576492f987fae893bedfe57ecab10b3d6775ba1ae8ec0604",
+        "sha256:2ca94159d7d3548b0aff90a233d3b01bc130c9ada7a9d6bb54bf4789a6260908",
+        "sha256:a1d6fe8bfab8a12aa586ef967c131c67e3f4055bebec2c7ed6ed3d5a17619461",
+        "sha256:e4462b1993d4221eddbd36935642c4966eb9b981bff777a56af8fc4449097829",
+        "sha256:7dd5881834de7da54ae946422848ce156c3f0b9a6b404749a248514e827cc4d0",
+        "sha256:8b9cfd3f49eb84012788c5a99aea66df61c69c41e908e11a0b357a328be19b62",
+        "sha256:bef7194bd1ef5ee7bd3cd09963b375b17303de551decb5763dc4876345e2c232",
+        "sha256:bf8fa2f8286373da0c2cd3b57c02fa55231e10e12cbbee04e59835af16f6f61a",
+        "sha256:d166d4f8fe7a460297ad876303de3f2e8dd63322a16d9a6b3c19a02c5f36189c"
+      ]
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "observed_hash": "sha256:e5149e8c5d60bc33944b96b3ec861bb8e42bc96fe6adf4601aaa293f04ccce15",
+    "basis": "upstream roundSim and snapshotDigest on each step, independent browser and Node runs",
+    "boss_hit_steps": [
+      60,
+      163,
+      290,
+      340,
+      390,
+      440,
+      490,
+      540,
+      541,
+      699,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845
+    ],
+    "minimum_projectile_paddle_box_gap": [
+      426,
+      1.2196680907279285
+    ],
+    "renderer": "webgl",
+    "assets": {
+      "error": null,
+      "atlasResolved": true,
+      "frames": [
+        "pixel-space.png",
+        "paddle-a-red.png",
+        "paddle-b-purple.png",
+        "paddle-c-blue.png",
+        "ball-base.png",
+        "particle-circle.png",
+        "particle-square.png",
+        "particle-triangle.png",
+        "particle-star.png",
+        "particle-streak.png",
+        "particle-debris.png",
+        "particle-splat.png",
+        "particle-ring.png"
+      ],
+      "missingFrames": []
+    },
+    "probes": {
+      "0": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "60": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "420": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "426": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "431": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "540": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "614": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "721": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "779": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "840": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "844": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      },
+      "845": {
+        "sprite": {
+          "paddles": [
+            {
+              "player": 0,
+              "drawnFrom": "sprite",
+              "frame": "paddle-a-red.png",
+              "width": 32,
+              "height": 6
+            }
+          ],
+          "balls": [
+            {
+              "drawnFrom": "sprite",
+              "width": 6,
+              "height": 6,
+              "tint": 16777215
+            }
+          ]
+        },
+        "hud": [
+          "replay",
+          "❤❤❤  000000  R33/33"
+        ]
+      }
+    }
+  },
+  "adapter_result": {
+    "cleared": true,
+    "phase": "roundClear",
+    "final_score": 0,
+    "ticks": 845,
+    "lives_remaining": 3,
+    "misses": 0,
+    "remaining_destructible": 0,
+    "boss_hp_remaining": 0,
+    "determinism_hash": "sha256:e5149e8c5d60bc33944b96b3ec861bb8e42bc96fe6adf4601aaa293f04ccce15"
+  },
+  "client_final": {
+    "n": 845,
+    "phase": "roundClear",
+    "boss": {
+      "x": 100.86163617088623,
+      "y": 44,
+      "hp": 0,
+      "phase": 2,
+      "dead": true
+    },
+    "balls": [
+      {
+        "x": 73.86163617088623,
+        "y": 62.386398024012244,
+        "vx": -31.749343158865713,
+        "vy": 200.4548402058194,
+        "attachedTo": null,
+        "owner": 0
+      }
+    ],
+    "shots": [],
+    "player": {
+      "player": 0,
+      "name": "replay",
+      "skinIndex": 0,
+      "paddle": {
+        "x": 58.36275000000001,
+        "y": 242,
+        "w": 32,
+        "h": 6,
+        "edge": "bottom"
+      },
+      "lives": 3,
+      "score": 0,
+      "meter": 0,
+      "target": -1,
+      "chain": 0,
+      "state": "playing",
+      "effects": {}
+    },
+    "events": [
+      {
+        "type": "bossHit",
+        "source": 0,
+        "target": -1,
+        "tick": 844
+      },
+      {
+        "type": "bossDead",
+        "source": 0,
+        "target": -1,
+        "tick": 844
+      },
+      {
+        "type": "roundClear",
+        "source": 0,
+        "target": -1,
+        "tick": 844
+      }
+    ]
+  },
+  "frames": [
+    {
+      "n": 0,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:0d1607deaab962d865b83252dd342667f45daac3e120061602521760093c2791",
+      "sha256": "sha256:f0c499aa7783ed82ea7336bb6b2414e9d52e796c5ae91209acc4aefd18c13bce",
+      "text": "第 33 关，首领有 16 点生命，球停在挡板上。",
+      "state": {
+        "n": 0,
+        "phase": "serve",
+        "boss": {
+          "x": 104,
+          "y": 44,
+          "hp": 16,
+          "phase": 1,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 104,
+            "y": 236,
+            "vx": 0,
+            "vy": 0,
+            "attachedTo": 0,
+            "owner": 0
+          }
+        ],
+        "shots": [],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 104,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": []
+      }
+    },
+    {
+      "n": 60,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:efb15afa8c5eb657b6c9140dad1c7a7ac919afabbb4e0e6744b05488eb021d60",
+      "sha256": "sha256:6b6942619a67ed3919105e83ebff93a20181271ef0df9555a1d0524d0b2daa3b",
+      "text": "球从正下方击中首领，生命降到 15。",
+      "state": {
+        "n": 60,
+        "phase": "play",
+        "boss": {
+          "x": 104,
+          "y": 44,
+          "hp": 15,
+          "phase": 1,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 124,
+            "y": 63,
+            "vx": 0,
+            "vy": 202.95360000000002,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 124,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "bossHit",
+            "source": 0,
+            "target": -1,
+            "tick": 59
+          }
+        ]
+      }
+    },
+    {
+      "n": 420,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:d4581e7e588c1747f669a7414ef571910d2e50146187df7b257849b74a2abc4c",
+      "sha256": "sha256:a3a805d78500f965aa9eedfd5a2eb1b0eed0b3e381960dc78eb872c8686457ee",
+      "text": "挡板向右移动，一颗弹丸正在右前方落下。",
+      "state": {
+        "n": 420,
+        "phase": "play",
+        "boss": {
+          "x": 104,
+          "y": 44,
+          "hp": 11,
+          "phase": 1,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 177.0409059280062,
+            "y": 70.0939643700234,
+            "vx": -143.50912886392607,
+            "vy": -143.5106047847234,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 87.0858549987704,
+            "y": 239.20354823182834,
+            "vx": -8.457072500614837,
+            "vy": 89.60177411591438
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 52.875,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": []
+      }
+    },
+    {
+      "n": 426,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:83823f33be24ef4ceb3663e51f4e60d39aa97049e1a396b8d5d345a12c4fa22d",
+      "sha256": "sha256:bf6fdcb5456053d8576492f987fae893bedfe57ecab10b3d6775ba1ae8ec0604",
+      "text": "弹丸擦过挡板右下角，两者碰撞框仅相距约 1.22 个场地单位。",
+      "state": {
+        "n": 426,
+        "phase": "play",
+        "boss": {
+          "x": 104,
+          "y": 44,
+          "hp": 11,
+          "phase": 1,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 162.68999304161363,
+            "y": 55.742903891551066,
+            "vx": -143.50912886392607,
+            "vy": -143.5106047847234,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 86.24014774870892,
+            "y": 248.16372564341975,
+            "vx": -8.457072500614837,
+            "vy": 89.60177411591438
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 67.875,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": []
+      }
+    },
+    {
+      "n": 431,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:bc4da7aecc7c129f87bf6a7e571f5f6e85ac22f47f8baeb259e2289426e5e60e",
+      "sha256": "sha256:2ca94159d7d3548b0aff90a233d3b01bc130c9ada7a9d6bb54bf4789a6260908",
+      "text": "弹丸已落到场地底边，3 条命都保住了。",
+      "state": {
+        "n": 431,
+        "phase": "play",
+        "boss": {
+          "x": 104,
+          "y": 44,
+          "hp": 11,
+          "phase": 1,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 150.73089896961983,
+            "y": 43.78368682615744,
+            "vx": -143.50912886392607,
+            "vy": -143.5106047847234,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 85.53539170699102,
+            "y": 255.63054015307927,
+            "vx": -8.457072500614837,
+            "vy": 89.60177411591438
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 80.375,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": []
+      }
+    },
+    {
+      "n": 540,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:e4ec6ea7779e43bddc3b5d0aecca8868b92b529fab362753377babed1e6d3773",
+      "sha256": "sha256:a1d6fe8bfab8a12aa586ef967c131c67e3f4055bebec2c7ed6ed3d5a17619461",
+      "text": "第 8 次命中，首领移向右侧，进入第二阶段。",
+      "state": {
+        "n": 540,
+        "phase": "play",
+        "boss": {
+          "x": 143.98629299902228,
+          "y": 44,
+          "hp": 8,
+          "phase": 2,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 131,
+            "y": 55.74290389155107,
+            "vx": 143.50912886392607,
+            "vy": 143.5106047847234,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 96.5918044897054,
+            "y": 194.79658244659362,
+            "vx": -4.938797006862685,
+            "vy": 89.86438829772894
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 113.21825,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "bossHit",
+            "source": 0,
+            "target": -1,
+            "tick": 539
+          }
+        ]
+      }
+    },
+    {
+      "n": 614,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:5fe128e95fcfd791ef87a356c95e3b9e3f8130ed990c5002fb65d680d689eae4",
+      "sha256": "sha256:e4462b1993d4221eddbd36935642c4966eb9b981bff777a56af8fc4449097829",
+      "text": "挡板右端救回球，上方三颗弹丸开始散开。",
+      "state": {
+        "n": 614,
+        "phase": "play",
+        "boss": {
+          "x": 90.64772563064916,
+          "y": 44,
+          "hp": 7,
+          "phase": 2,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 71.80087809446073,
+            "y": 232.99,
+            "vx": 143.50890259391758,
+            "vy": -143.51083105204808,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 99.2037979245593,
+            "y": 80.44496137564308,
+            "vx": -20.55515175188846,
+            "vy": 87.6212630384705
+          },
+          {
+            "x": 92.50045568192525,
+            "y": 77.57158161568364,
+            "vx": -49.283761363177916,
+            "vy": 75.30677835293004
+          },
+          {
+            "x": 106.48563292189564,
+            "y": 80.85237705820586,
+            "vx": 10.65271252240968,
+            "vy": 89.36733024945356
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 57.551000000000016,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "paddleBounce",
+            "source": 0,
+            "target": -1,
+            "tick": 613
+          }
+        ]
+      }
+    },
+    {
+      "n": 721,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:6bb26c6f8a3ec19aa8a118da86b9a61f1426b02cf384d3ed34ec91805afe3973",
+      "sha256": "sha256:7dd5881834de7da54ae946422848ce156c3f0b9a6b404749a248514e827cc4d0",
+      "text": "一轮散弹逼近底线，新一轮三发刚射出。",
+      "state": {
+        "n": 721,
+        "phase": "play",
+        "boss": {
+          "x": 104,
+          "y": 44,
+          "hp": 6,
+          "phase": 2,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 160.96368147410976,
+            "y": 98.79617960501997,
+            "vx": 143.50890259391758,
+            "vy": 143.51083105204808,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 62.5471106336911,
+            "y": 236.70288046091505,
+            "vx": -20.55515175188846,
+            "vy": 87.6212630384705
+          },
+          {
+            "x": 4.611081250924819,
+            "y": 211.8686696784084,
+            "vx": -49.283761363177916,
+            "vy": 75.30677835293004
+          },
+          {
+            "x": 125.48297025352663,
+            "y": 240.22411600306387,
+            "vx": 10.65271252240968,
+            "vy": 89.36733024945356
+          },
+          {
+            "x": 103.9161898402303,
+            "y": 61.49765678882692,
+            "vx": -5.02860958618167,
+            "vy": 89.85940732961554
+          },
+          {
+            "x": 103.40901542175028,
+            "y": 61.378672270074006,
+            "vx": -35.45907469498295,
+            "vy": 82.7203362044402
+          },
+          {
+            "x": 104.43347300088477,
+            "y": 61.436001795787156,
+            "vx": 26.008380053086558,
+            "vy": 86.16010774722957
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 92.91975000000002,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": []
+      }
+    },
+    {
+      "n": 779,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:2ddce21a64a717464558fe44fa3769f64a81a1ccbe29293c1aaf479ec5270d71",
+      "sha256": "sha256:8b9cfd3f49eb84012788c5a99aea66df61c69c41e908e11a0b357a328be19b62",
+      "text": "最后一次接球，球从挡板中部向左上方飞去。",
+      "state": {
+        "n": 779,
+        "phase": "play",
+        "boss": {
+          "x": 143.94518139018294,
+          "y": 44,
+          "hp": 6,
+          "phase": 2,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 111.71921331395365,
+            "y": 232.99,
+            "vx": -31.749343158865713,
+            "vy": -200.4548402058194,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 99.05520057358784,
+            "y": 148.36175054078885,
+            "vx": -5.02860958618167,
+            "vy": 89.85940732961554
+          },
+          {
+            "x": 69.13190988326669,
+            "y": 141.3416639343662,
+            "vx": -35.45907469498295,
+            "vy": 82.7203362044402
+          },
+          {
+            "x": 129.57490705220172,
+            "y": 144.72410595144245,
+            "vx": 26.008380053086558,
+            "vy": 86.16010774722957
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 114.56925000000001,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "paddleBounce",
+            "source": 0,
+            "target": -1,
+            "tick": 778
+          }
+        ]
+      }
+    },
+    {
+      "n": 840,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:6fc57c35ca435cf3c1cd57e0225002b1268e651754e76667351ccb87d3a695e5",
+      "sha256": "sha256:bef7194bd1ef5ee7bd3cd09963b375b17303de551decb5763dc4876345e2c232",
+      "text": "球贴近首领左侧，连续六次命中的第一击，剩 5 点生命。",
+      "state": {
+        "n": 840,
+        "phase": "play",
+        "boss": {
+          "x": 105.04707793231492,
+          "y": 44,
+          "hp": 5,
+          "phase": 2,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 79.09343824971776,
+            "y": 45.68182800686064,
+            "vx": -31.749343158865713,
+            "vy": 200.4548402058194,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 93.94278082763628,
+            "y": 239.71881465923158,
+            "vx": -5.02860958618167,
+            "vy": 89.85940732961554
+          },
+          {
+            "x": 33.08185061003394,
+            "y": 225.4406724088797,
+            "vx": -35.45907469498295,
+            "vy": 82.7203362044402
+          },
+          {
+            "x": 156.01676010617382,
+            "y": 232.32021549445855,
+            "vx": 26.008380053086558,
+            "vy": 86.16010774722957
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 49.11275000000001,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "bossHit",
+            "source": 0,
+            "target": -1,
+            "tick": 839
+          }
+        ]
+      }
+    },
+    {
+      "n": 844,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:c925c0f5ed5ab034708e939e7986d548faa6a81d54af9c36dfc96dd5a3989395",
+      "sha256": "sha256:bf8fa2f8286373da0c2cd3b57c02fa55231e10e12cbbee04e59835af16f6f61a",
+      "text": "球沿左侧下滑，首领只剩 1 点生命。场上有 6 颗弹丸。",
+      "state": {
+        "n": 844,
+        "phase": "play",
+        "boss": {
+          "x": 100.86163617088623,
+          "y": 44,
+          "hp": 1,
+          "phase": 2,
+          "dead": false
+        },
+        "balls": [
+          {
+            "x": 74.90656175028226,
+            "y": 59.045484020581924,
+            "vx": -31.749343158865713,
+            "vy": 200.4548402058194,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [
+          {
+            "x": 93.6075401885575,
+            "y": 245.7094418145393,
+            "vx": -5.02860958618167,
+            "vy": 89.85940732961554
+          },
+          {
+            "x": 30.71791229703507,
+            "y": 230.95536148917566,
+            "vx": -35.45907469498295,
+            "vy": 82.7203362044402
+          },
+          {
+            "x": 157.75065210971297,
+            "y": 238.06422267760715,
+            "vx": 26.008380053086558,
+            "vy": 86.16010774722957
+          },
+          {
+            "x": 102.45163942707183,
+            "y": 65.79677320034186,
+            "vx": -23.225408593922694,
+            "vy": 86.95159800512779
+          },
+          {
+            "x": 100.56240379449622,
+            "y": 64.91761449565803,
+            "vx": -51.563943082556506,
+            "vy": 73.76421743487064
+          },
+          {
+            "x": 104.52763019611086,
+            "y": 65.97675550580345,
+            "vx": 7.914452941662975,
+            "vy": 89.65133258705195
+          }
+        ],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 56.36275000000001,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "bossHit",
+            "source": 0,
+            "target": -1,
+            "tick": 843
+          }
+        ]
+      }
+    },
+    {
+      "n": 845,
+      "width": 624,
+      "height": 828,
+      "pixel_sha256": "sha256:3c39eb4f1bed527afd12a3cd639fac306c18070f6066852a713c1d729d5db54c",
+      "sha256": "sha256:d166d4f8fe7a460297ad876303de3f2e8dd63322a16d9a6b3c19a02c5f36189c",
+      "text": "第 16 次命中，首领和弹丸一同消失。原分为 0，关卡已通过。",
+      "state": {
+        "n": 845,
+        "phase": "roundClear",
+        "boss": {
+          "x": 100.86163617088623,
+          "y": 44,
+          "hp": 0,
+          "phase": 2,
+          "dead": true
+        },
+        "balls": [
+          {
+            "x": 73.86163617088623,
+            "y": 62.386398024012244,
+            "vx": -31.749343158865713,
+            "vy": 200.4548402058194,
+            "attachedTo": null,
+            "owner": 0
+          }
+        ],
+        "shots": [],
+        "player": {
+          "player": 0,
+          "name": "replay",
+          "skinIndex": 0,
+          "paddle": {
+            "x": 58.36275000000001,
+            "y": 242,
+            "w": 32,
+            "h": 6,
+            "edge": "bottom"
+          },
+          "lives": 3,
+          "score": 0,
+          "meter": 0,
+          "target": -1,
+          "chain": 0,
+          "state": "playing",
+          "effects": {}
+        },
+        "events": [
+          {
+            "type": "bossHit",
+            "source": 0,
+            "target": -1,
+            "tick": 844
+          },
+          {
+            "type": "bossDead",
+            "source": 0,
+            "target": -1,
+            "tick": 844
+          },
+          {
+            "type": "roundClear",
+            "source": 0,
+            "target": -1,
+            "tick": 844
+          }
+        ]
+      }
+    }
+  ]
+}

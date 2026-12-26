@@ -1,0 +1,1054 @@
+{
+  "seed": 42,
+  "tick_rate_hz": 60,
+  "agent_id": "luna_tas_v2_full_action_1tick_w256_tailbfs",
+  "level_id": "seed42_procedural_40chunks",
+  "final_score": 2682,
+  "steps": 2682,
+  "actions_sha256": "sha256:693e12d9930e24cabbfd960185c8e0c7192b4500f4404cc309fde8637e917490",
+  "limitations": "榜单适配器计算碰撞与胜负，原版 LunaScene 显示这些状态，截取画布，不含网页弹窗。独立对照中，直接用同一输入推进 Phaser 在第 1,093 步掉坑。通关与摘要只对应榜单模拟。",
+  "rounds": 2,
+  "dimensions": [
+    960,
+    540
+  ],
+  "upstream": {
+    "repo": "xnt/luna-adventures",
+    "commit": "b4b2ac0baea5f7cb10ca792c9530ee1135616b78",
+    "license": "MIT License\n\nCopyright (c) 2026 Vicente Plata\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "git_tree_receipt": "sha256:7b7be42a80df8282bc489fb167a6b55e2f740e001bc1ebae38bfaa4f43cceca8",
+    "files": {
+      "LICENSE": {
+        "git_blob": "acc8658c609baa7749c95199b1b898d7f664eced",
+        "sha256": "sha256:8afb0d5bbb31e66082d2caec7b4932b7fb2a5b5c50a1849273a5babe25f17259"
+      },
+      "package-lock.json": {
+        "git_blob": "a6811c5f6ef2b8929a0ae45205253c99fa4f9b0a",
+        "sha256": "sha256:b7d241479d1ef8b48d8f7a2e116ccba4892391afe1384b30ea5a1e07ff5eb3f0"
+      },
+      "package.json": {
+        "git_blob": "6ee0b34ce9aec50361cba72d30e5fb382769206a",
+        "sha256": "sha256:c87642ff82c261c3d51f52087fe0d8da5a4c6ed07d8298026de59831572d579d"
+      },
+      "index.html": {
+        "git_blob": "be13a442404d387cb3dfc010e1a1cb96f26713a2",
+        "sha256": "sha256:63d4c7dcfda76ff2fcfa03a95d8a14797a1588a43988b4cc303314d984ca350e"
+      },
+      "src/game/createGame.ts": {
+        "git_blob": "df319e9ed87bce7425124e4b3c0b9ca9f9d6e737",
+        "sha256": "sha256:350b475931113008ab1c5a8c7863c58b2f0e28c9a7dc9daec801c489591874c6"
+      },
+      "src/game/logic/constants/display.ts": {
+        "git_blob": "c61bb662fb415a82f296a656fc74732b4682ba8d",
+        "sha256": "sha256:ea33ea65986b31ae97316d88f26d10d4fc053fce8c70dc6d8c01006904cc86b1"
+      },
+      "src/game/logic/constants/enemies.ts": {
+        "git_blob": "8e36eac6a22afdaf9fd9e8cdb85049be0014661d",
+        "sha256": "sha256:fe84745be87d8737b135215f19043608fa6abe4cb9afbec6ca9b1b94bee5293b"
+      },
+      "src/game/logic/constants/index.ts": {
+        "git_blob": "474a05d93ff7ead98518dadbb1e3ee5a53a6f6a0",
+        "sha256": "sha256:d97787dfdcdf6e1b305cd8ec4f4fc1d7ec56c9115aaf95d3c9c8a4e39a27c8fc"
+      },
+      "src/game/logic/constants/items.ts": {
+        "git_blob": "a0b749230d305345ae2e895aa0917ee6baada41e",
+        "sha256": "sha256:493e1fa187f4835c2bdc8cc5eed93192ca05681f3b86ef9c1d7adb0e42a4f8ba"
+      },
+      "src/game/logic/constants/level.ts": {
+        "git_blob": "5f673338fa3c1a588a1c8fee4e4d0ce5bb1d3678",
+        "sha256": "sha256:20c2363c279de7a1fd66d7a588b92f6667e9499f374f7d67499a2dece440023f"
+      },
+      "src/game/logic/constants/player.ts": {
+        "git_blob": "0e3f57a9cd759e654a6df14cb319218520a12429",
+        "sha256": "sha256:8ee7dbe82cd20d1f1793bb79061ee21fc7cdc26d188a96aea9a63d1c9b5538d0"
+      },
+      "src/game/logic/health.ts": {
+        "git_blob": "930e3033f20167cb45e1a9512e4e08b09b16a167",
+        "sha256": "sha256:1b16a57eff5d31712c2b609974eb820d982d61de402ae5a53d9cdeaec6c948d8"
+      },
+      "src/game/logic/levelGenerator.ts": {
+        "git_blob": "b8e0fcec71f2ec695e458814db0cc3bf0b52498e",
+        "sha256": "sha256:48bd6d01c0bdb52e08cb0b73d57b622434b545e6355262edcb117ecb4abd57da"
+      },
+      "src/game/logic/levelPlan.ts": {
+        "git_blob": "e9ceae6ea5ed5192c8a8fd180f50b38f2f9b8793",
+        "sha256": "sha256:67bafeca52df4868add121a4664d131e1d5976b218b3b5f6a6bd5fae99eb0204"
+      },
+      "src/game/logic/random.ts": {
+        "git_blob": "a825deb94800a941f089cda618a81fa06d6c84b8",
+        "sha256": "sha256:d2da399b111ace321147d72f8bcd844c7f98f4ed1a456b60dcf5978d379916c8"
+      },
+      "src/game/logic/runController.ts": {
+        "git_blob": "46ca2a9b005b599df49c31523c3e861e4151d1e8",
+        "sha256": "sha256:e469f8d404a3504f61939d91ba3016e1c44686afa3dc3e91720b5d8f24dd5026"
+      },
+      "src/game/logic/types.ts": {
+        "git_blob": "383ab09d760ac9a68a93ea76d88a2c4f6b93ebe2",
+        "sha256": "sha256:00a3f6c994c1c36697836b9e0cc6dec25efd7121e7927baa3e62fe2fd803e4e7"
+      },
+      "src/game/scenes/LunaScene.ts": {
+        "git_blob": "1207b95de655874fae8870171768e58253eeadbc",
+        "sha256": "sha256:e0e2d3d32e160ff488db0e5bd8df5712700f121fcbabc76163c9efd8bde5bc19"
+      },
+      "src/game/themes/canadianNeighbourhood.ts": {
+        "git_blob": "9a6215f4bcef0b0fe78c480ff8a627869d62029a",
+        "sha256": "sha256:a7d7b71948a164b5ec11ee414c3d43d97848f572305568a90976bb4c87fb2d29"
+      },
+      "src/game/themes/index.ts": {
+        "git_blob": "8fde3dec58809358865d3a83efd928a786df9759",
+        "sha256": "sha256:112fc1b13f48d7363552ccf10febcca5ebff958afd4b4a03f785a6cd28cff14c"
+      },
+      "src/game/themes/matrixTheme.ts": {
+        "git_blob": "9db57fbbb08ef6fa050f004d57d6323d80c7a42d",
+        "sha256": "sha256:332bfe11e9a91c2a1377b9735c182dcd994dc3571bb199df0c099ca07152b869"
+      },
+      "src/game/themes/mexicanPuebloMagico.ts": {
+        "git_blob": "5a158581e13eac8431b42e1b735222ef96ab94c1",
+        "sha256": "sha256:96a1e0ff3e2c88965b8fabc035fb775716c8bf5cb1f20342a37d182d94f4867f"
+      },
+      "src/game/themes/sodaPopTheme.ts": {
+        "git_blob": "00ea4a138f4759e3ba51d5a58c23624b0b83e962",
+        "sha256": "sha256:09c40fc39d399e36240cca5711b43a218f675fab88741c12f9149598af1fcaeb"
+      },
+      "src/game/themes/themeService.ts": {
+        "git_blob": "c26ccb818ed8a47e0853cc7af53b182193d8f933",
+        "sha256": "sha256:bc1f3ee73f6f10c3d8da413148626ce713cc7ca6c65df6cfc3ed7ef57f535541"
+      },
+      "src/game/themes/themeUi.ts": {
+        "git_blob": "27f0c04b2eaf4a16254f94cddd6799978ecff958",
+        "sha256": "sha256:6c7aff76063e2270d0cbea1450476e9913e165caef7294f1c2685838e6b608e6"
+      },
+      "src/game/themes/types.ts": {
+        "git_blob": "14684dae6ce794ba05e7654518b644be2322e9d5",
+        "sha256": "sha256:6cec69a9f506a467f26777a5aac449070239e27ecc784dc5cfc414c702e628a3"
+      },
+      "src/main.ts": {
+        "git_blob": "e76f58e76a7b230d7f93ed8fcc716cbd37e06887",
+        "sha256": "sha256:6c4a2e2c1fd346c33422392e23692b00cfd7a784caff60b0a1c6ff0efe4e8e90"
+      },
+      "src/styles.css": {
+        "git_blob": "ca199cbe1af6fba486035992a1a5ad16c3f619f4",
+        "sha256": "sha256:e86e9b2d4e4c6040eebed61ff23528b4c0fc92ebe8e8e968d448e3525e4a8826"
+      }
+    },
+    "phaser_min_js": "sha256:e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7",
+    "locked_phaser": "3.90.0"
+  },
+  "trajectory_sha256": "sha256:44d6f3cf806da265187c34934228cd09ffc4668a3ee923e6d0c230b9fe381647",
+  "scene_trace_sha256": "sha256:1c5528c4d4b47fc9f228a37813cde9b852667a6b1134cf8c4715dca12eafbaf9",
+  "client": {
+    "info": {
+      "events": [
+        {
+          "n": 198,
+          "item": "food",
+          "id": 0,
+          "x": 1219.2,
+          "y": 426
+        },
+        {
+          "n": 261,
+          "foe": "cat",
+          "id": 5,
+          "x": 1550.6666666666704,
+          "y": 422,
+          "stomp": true
+        },
+        {
+          "n": 404,
+          "foe": "cat",
+          "id": 6,
+          "x": 2349.333333333333,
+          "y": 422,
+          "stomp": true
+        },
+        {
+          "n": 512,
+          "item": "food",
+          "id": 1,
+          "x": 3000,
+          "y": 426
+        },
+        {
+          "n": 666,
+          "item": "food",
+          "id": 2,
+          "x": 3875.2,
+          "y": 426
+        },
+        {
+          "n": 716,
+          "foe": "cat",
+          "id": 11,
+          "x": 4162.666666666673,
+          "y": 390,
+          "stomp": true
+        },
+        {
+          "n": 719,
+          "item": "food",
+          "id": 4,
+          "x": 4172.8,
+          "y": 394
+        },
+        {
+          "n": 752,
+          "foe": "cat",
+          "id": 13,
+          "x": 4365.333333333334,
+          "y": 422,
+          "stomp": true
+        },
+        {
+          "n": 871,
+          "item": "food",
+          "id": 5,
+          "x": 5036.8,
+          "y": 426
+        },
+        {
+          "n": 941,
+          "foe": "cat",
+          "id": 14,
+          "x": 5438.666666666671,
+          "y": 422,
+          "stomp": true
+        },
+        {
+          "n": 1150,
+          "foe": "cat",
+          "id": 16,
+          "x": 6597.333333333339,
+          "y": 422,
+          "stomp": true
+        },
+        {
+          "n": 1234,
+          "item": "food",
+          "id": 7,
+          "x": 7084.8,
+          "y": 426
+        },
+        {
+          "n": 1276,
+          "item": "food",
+          "id": 8,
+          "x": 7329.6,
+          "y": 426
+        },
+        {
+          "n": 1302,
+          "item": "drumstick",
+          "id": 9,
+          "x": 7480,
+          "y": 426
+        },
+        {
+          "n": 1330,
+          "foe": "cat",
+          "id": 18,
+          "x": 7640.000000000009,
+          "y": 326,
+          "stomp": true
+        },
+        {
+          "n": 1408,
+          "foe": "roomba",
+          "id": 19,
+          "x": 8077.666666666673,
+          "y": 429,
+          "stomp": false
+        },
+        {
+          "n": 1482,
+          "foe": "cat",
+          "id": 20,
+          "x": 8503.999999999996,
+          "y": 358,
+          "stomp": false
+        },
+        {
+          "n": 1813,
+          "foe": "cat",
+          "id": 24,
+          "x": 10323.999999999995,
+          "y": 422,
+          "stomp": true
+        },
+        {
+          "n": 1844,
+          "item": "drumstick",
+          "id": 12,
+          "x": 10540.8,
+          "y": 426
+        },
+        {
+          "n": 1862,
+          "foe": "cat",
+          "id": 25,
+          "x": 10655.999999999985,
+          "y": 422,
+          "stomp": false
+        },
+        {
+          "n": 1978,
+          "foe": "cat",
+          "id": 26,
+          "x": 11295.999999999978,
+          "y": 326,
+          "stomp": true
+        },
+        {
+          "n": 2123,
+          "item": "drumstick",
+          "id": 15,
+          "x": 12131.2,
+          "y": 394
+        },
+        {
+          "n": 2298,
+          "item": "food",
+          "id": 16,
+          "x": 13123.2,
+          "y": 426
+        },
+        {
+          "n": 2340,
+          "foe": "cat",
+          "id": 27,
+          "x": 13360,
+          "y": 390,
+          "stomp": true
+        },
+        {
+          "n": 2494,
+          "foe": "cat",
+          "id": 30,
+          "x": 14226.666666666646,
+          "y": 326,
+          "stomp": true
+        },
+        {
+          "n": 2531,
+          "item": "drumstick",
+          "id": 17,
+          "x": 14412.8,
+          "y": 362
+        }
+      ],
+      "theme": "The Matrix",
+      "seed": 42,
+      "foes": 32,
+      "items": 18,
+      "tiles": 118,
+      "phaser": "3.90.0",
+      "width": 960,
+      "height": 540,
+      "initial": {
+        "health": {
+          "hp": 3,
+          "immuneUntil": 0,
+          "starPowerUntil": 0
+        },
+        "isEnded": false,
+        "hasWon": false,
+        "statusText": "Theme: The Matrix"
+      },
+      "final": {
+        "health": {
+          "hp": 3,
+          "immuneUntil": 47183.333333333336,
+          "starPowerUntil": 47183.333333333336
+        },
+        "isEnded": true,
+        "hasWon": true,
+        "statusText": "Luna found her human! 💖 You win!"
+      },
+      "owner": [
+        15280,
+        422
+      ]
+    },
+    "browser": "161.0.8219.4",
+    "nonlocal_requests": [],
+    "errors": [],
+    "audio_calls": 0
+  },
+  "adapter_check": {
+    "determinism_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+    "actions_sha256": "sha256:693e12d9930e24cabbfd960185c8e0c7192b4500f4404cc309fde8637e917490"
+  },
+  "mode": "Benchmark adapter state playback on original LunaScene, Phaser Canvas. No Arcade integration in the captured scene. All 40 chunks, 118 platform rectangles and initial object lists checked. Read back all active body centres, active flags, health and victory every step. Display sprites use their original offsets. Camera, effects and progress by scene methods. Canvas only, excluding DOM overlay.",
+  "hash_basis": "computeDeterminismHash on benchmark adapter summary and input hash, independent of the Phaser native physics control",
+  "summary": {
+    "won": true,
+    "is_ended": true,
+    "end_reason": "won",
+    "ticks": 2682,
+    "seconds": 44.7,
+    "progress": 0.999714,
+    "max_x": 15275.67,
+    "final_x": 15275.67,
+    "final_y": 378,
+    "hp_remaining": 3,
+    "deaths": 0,
+    "damage_taken": 0,
+    "jumps": 32,
+    "items_collected": 12,
+    "food_collected": 8,
+    "drumsticks_collected": 4,
+    "total_items": 18,
+    "foes_defeated": 14,
+    "cats_stomped": 11,
+    "star_kills": 3,
+    "total_foes": 32,
+    "score": 3500
+  },
+  "plan_sha256": "sha256:05f376359541bb554230a0a07700330efdbaf8bf2a05847f9431889d1ae24624",
+  "arcade_control": {
+    "method": "Same seed, original controlsState set from each decodeAction before Phaser.Game.step at 60 Hz. Engine physics runs before scene update. No control frames included in gallery.",
+    "trace_sha256": "sha256:c809aa2bd61de37e7f793583f4dc807b068647e4905b278b54280e9765cdd74e",
+    "mismatch": {
+      "n": 1,
+      "observed": {
+        "n": 1,
+        "x": 120,
+        "y": 391.3333333333333,
+        "vx": -340,
+        "vy": 20,
+        "hp": 3,
+        "ended": false,
+        "won": false
+      },
+      "expected": {
+        "x": 114.33333333333333,
+        "y": 391.3333333333333,
+        "vx": -340,
+        "vy": 20,
+        "blockedDown": false,
+        "wasJumpPressed": false
+      }
+    },
+    "end": {
+      "n": 1093,
+      "x": 6240.333333333336,
+      "y": 481.5999999999997,
+      "vx": 0,
+      "vy": 0,
+      "hp": 0,
+      "ended": true,
+      "won": false
+    },
+    "status": {
+      "health": {
+        "hp": 0,
+        "immuneUntil": 883.3333333333333,
+        "starPowerUntil": 0
+      },
+      "isEnded": true,
+      "hasWon": false,
+      "statusText": "Luna fell into a pit!"
+    }
+  },
+  "game_id": "ext_js_luna_adventures",
+  "run_file": "submissions/runs/ext_js_luna_adventures_tas_v2_seed42.json",
+  "run_sha256": "sha256:d3367e183a32907feb394098d02602f0f02a6ac609db340731ef72c8483291b2",
+  "source": "b4b2ac0baea5f7cb10ca792c9530ee1135616b78",
+  "determinism_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+  "observed_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+  "adapter_sha256": {
+    "ext_js_luna_adventures/adapter.mjs": "sha256:b268f1da47cfbf4e4170f50a0507ae55eecad7710e7f60f26d146e2751c1f256",
+    "ext_js_luna_adventures/upstream/logic_bundle.mjs": "sha256:5898659231ce4f96911f9e19d7df8982c1049e234fc05b31fdff370b5d54c10e"
+  },
+  "frames": [
+    {
+      "n": 1,
+      "text": "开局先向左挪，右边是第一台扫地机器人",
+      "path": "gallery/luna-adventures/000001.png",
+      "sha256": "sha256:d53236892e690ce581e5246aa103c302cc863c385718263237cbc91ef7531975",
+      "rgb24_sha256": "sha256:c19ad4f6df773a42ab4ebc9717f6af7ca3842197d84d4a868a5a953c217e6485",
+      "record": {
+        "a": "LD",
+        "n": 1,
+        "controls": {
+          "left": true,
+          "right": false,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 114.33333333333333,
+          "y": 391.3333333333333,
+          "vx": -340,
+          "vy": 20,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 0,
+          "starPowerUntil": 0
+        },
+        "win": false,
+        "jumps": 0,
+        "items": 0,
+        "foes": 0,
+        "stomps": 0,
+        "stars": 0,
+        "legs": 0,
+        "digest": "sha256:c03d1793942315d4c127aaf617def42b270f5feeb24a85c379e09afbc8e8affc",
+        "display": {
+          "n": 1,
+          "x": 114.33333333333333,
+          "y": 390.3333333333333,
+          "scrollX": 0,
+          "visibleItems": 18,
+          "visibleFoes": 32,
+          "hp": 3,
+          "glow": false,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 256,
+      "text": "越过扫地机器人，向第一只猫落下",
+      "path": "gallery/luna-adventures/000256.png",
+      "sha256": "sha256:4c4e6057ee4257050072ad006a7c4943357c43fdaae82b8853114d89a27f2106",
+      "rgb24_sha256": "sha256:85882f1843a180e9efb0f42db22bb97c11cc47cd865ec72c7169a1dd5b186c45",
+      "record": {
+        "a": "RD",
+        "n": 256,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 1528.3333333333374,
+          "y": 360,
+          "vx": 340,
+          "vy": 320,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 0,
+          "starPowerUntil": 0
+        },
+        "win": false,
+        "jumps": 4,
+        "items": 1,
+        "foes": 0,
+        "stomps": 0,
+        "stars": 0,
+        "legs": 0,
+        "digest": "sha256:2876af7dd12bbb0e62994e3d7ee9d3dfae5e79b862248ab34ac566495151120a",
+        "display": {
+          "n": 256,
+          "x": 1528.3333333333374,
+          "y": 359,
+          "scrollX": 1223.162697823021,
+          "visibleItems": 17,
+          "visibleFoes": 32,
+          "hp": 3,
+          "glow": false,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 712,
+      "text": "前方台阶上，猫和食物挨在一起",
+      "path": "gallery/luna-adventures/000712.png",
+      "sha256": "sha256:bd17a3668d604a471037ad409235b9bdd614a082f9fcea485f7c1dd369735feb",
+      "rgb24_sha256": "sha256:d24e11446a6eca342392d702223faf734fc981901077138cd712b39d6e8dcab4",
+      "record": {
+        "a": "RD",
+        "n": 712,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 4112.33333333329,
+          "y": 360,
+          "vx": 340,
+          "vy": 320,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 0,
+          "starPowerUntil": 0
+        },
+        "win": false,
+        "jumps": 8,
+        "items": 3,
+        "foes": 2,
+        "stomps": 2,
+        "stars": 0,
+        "legs": 0,
+        "digest": "sha256:a1d6bafb87f561203f104887a5a4172c492122dc44537e015998790c3b9f1385",
+        "display": {
+          "n": 712,
+          "x": 4112.33333333329,
+          "y": 359,
+          "scrollX": 3807.166666655356,
+          "visibleItems": 15,
+          "visibleFoes": 30,
+          "hp": 3,
+          "glow": false,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 716,
+      "text": "踩中第 3 只猫后反弹，再过 3 步就能吃到食物",
+      "path": "gallery/luna-adventures/000716.png",
+      "sha256": "sha256:fa544c3a1663a5d55bf8884ba12d179cdb797a056661b553cdbd4b0be205ae44",
+      "rgb24_sha256": "sha256:2de9e3a2ef1d1fb90d404fb51f581203741595df32cd029e0297926ff0164a7a",
+      "record": {
+        "a": "RD",
+        "n": 716,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 4134.999999999958,
+          "y": 384.6666666666667,
+          "vx": 340,
+          "vy": -312,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 0,
+          "starPowerUntil": 0
+        },
+        "win": false,
+        "jumps": 8,
+        "items": 3,
+        "foes": 3,
+        "stomps": 3,
+        "stars": 0,
+        "legs": 0,
+        "digest": "sha256:2043e3c722f37eef06dbb3b4fef65ca708798782f75fbbf8a606d40f770cb265",
+        "display": {
+          "n": 716,
+          "x": 4134.999999999958,
+          "y": 383.6666666666667,
+          "scrollX": 3829.713934506655,
+          "visibleItems": 15,
+          "visibleFoes": 29,
+          "hp": 3,
+          "glow": false,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 1297,
+      "text": "跨过窄缝，前方是本局第一只鸡腿",
+      "path": "gallery/luna-adventures/001297.png",
+      "sha256": "sha256:87f9a22031e517a7cac72ef4cdd86f0cbffd10f45cbc882b5e4b0fafcc29b1ee",
+      "rgb24_sha256": "sha256:24761b66b1ea999eef8b6c95bc58bc22f6ce20cee33bda7ca240cd1239d10cf9",
+      "record": {
+        "a": "RD",
+        "n": 1297,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 7427.333333333468,
+          "y": 423,
+          "vx": 340,
+          "vy": 0,
+          "blockedDown": true,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 0,
+          "starPowerUntil": 0
+        },
+        "win": false,
+        "jumps": 13,
+        "items": 7,
+        "foes": 6,
+        "stomps": 6,
+        "stars": 0,
+        "legs": 0,
+        "digest": "sha256:c7dc50d0471b3ba75c624a08e2389afd59bde1d1e24301a8d26333be6ceee8f2",
+        "display": {
+          "n": 1297,
+          "x": 7427.333333333468,
+          "y": 422,
+          "scrollX": 7122.166665874916,
+          "visibleItems": 11,
+          "visibleFoes": 26,
+          "hp": 3,
+          "glow": false,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 1311,
+      "text": "吃到鸡腿后亮起光环，跳向高台",
+      "path": "gallery/luna-adventures/001311.png",
+      "sha256": "sha256:4aa643ac51d1106ed658df3d843a31522726b30b785416384ff6198fe465b663",
+      "rgb24_sha256": "sha256:56fbf7e860070ce5d95cfd968660f4af5dac8615e8e85ff44eb63f2d23a74fda",
+      "record": {
+        "a": "RD",
+        "n": 1311,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 7506.666666666805,
+          "y": 349.6666666666667,
+          "vx": 340,
+          "vy": -300,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 26700,
+          "starPowerUntil": 26700
+        },
+        "win": false,
+        "jumps": 14,
+        "items": 8,
+        "foes": 6,
+        "stomps": 6,
+        "stars": 0,
+        "legs": 1,
+        "digest": "sha256:46b903c00eb2377697094d264f663bf1221104ff6561902897ffabc4bb62ab36",
+        "display": {
+          "n": 1311,
+          "x": 7506.666666666805,
+          "y": 348.6666666666667,
+          "scrollX": 7201.263919318429,
+          "visibleItems": 10,
+          "visibleFoes": 26,
+          "hp": 3,
+          "glow": true,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 1405,
+      "text": "带着光环接近地面的扫地机器人",
+      "path": "gallery/luna-adventures/001405.png",
+      "sha256": "sha256:dcbab7063ee23ca10f6d77e01dbf0d9e3376ed6f3ac926ccfe8d4348cfde739c",
+      "rgb24_sha256": "sha256:2851a2e7bb0612ba06dda6ea8ec16fdba5d3c156853242d26b8d83152f1fc735",
+      "record": {
+        "a": "RD",
+        "n": 1405,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 8039.3333333335,
+          "y": 423,
+          "vx": 340,
+          "vy": 0,
+          "blockedDown": true,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 26700,
+          "starPowerUntil": 26700
+        },
+        "win": false,
+        "jumps": 14,
+        "items": 8,
+        "foes": 7,
+        "stomps": 7,
+        "stars": 0,
+        "legs": 1,
+        "digest": "sha256:d2f1096011a4042f5157343962eeb968c1289b710517b7a9c27f9ea42dfed3ed",
+        "display": {
+          "n": 1405,
+          "x": 8039.3333333335,
+          "y": 422,
+          "scrollX": 7734.164422610053,
+          "visibleItems": 10,
+          "visibleFoes": 25,
+          "hp": 3,
+          "glow": true,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 1408,
+      "text": "撞开机器人，借反弹离地",
+      "path": "gallery/luna-adventures/001408.png",
+      "sha256": "sha256:6d787ce80f822d6c706ffd306664b6f98bed2cc107af70560b354a1fd3ad2062",
+      "rgb24_sha256": "sha256:3edae2579c7314bdec70c14515d6d02a7c08e26baa60de5285b7b91febf47c4d",
+      "record": {
+        "a": "RD",
+        "n": 1408,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 8056.333333333501,
+          "y": 406.6666666666667,
+          "vx": 340,
+          "vy": -130,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 26700,
+          "starPowerUntil": 26700
+        },
+        "win": false,
+        "jumps": 15,
+        "items": 8,
+        "foes": 8,
+        "stomps": 7,
+        "stars": 1,
+        "legs": 1,
+        "digest": "sha256:5e1b59543ec73b4825e4c659bdf5e8d3c3bcf42dfe4354c8b12e89ae2317603e",
+        "display": {
+          "n": 1408,
+          "x": 8056.333333333501,
+          "y": 405.6666666666667,
+          "scrollX": 7751.03688533337,
+          "visibleItems": 10,
+          "visibleFoes": 24,
+          "hp": 3,
+          "glow": true,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 1974,
+      "text": "从上方接近高台上的猫，光环仍在",
+      "path": "gallery/luna-adventures/001974.png",
+      "sha256": "sha256:da32b5353b557df14819c4a2dc06598b6b4927cd34f332c8b2ee4e75be5b3e99",
+      "rgb24_sha256": "sha256:6b878e37fd33ca2776ceb3800bc07bc82b0894e75663b47b1b799e1d1f083e9d",
+      "record": {
+        "a": "RD",
+        "n": 1974,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 11263.666666666513,
+          "y": 276.6666666666667,
+          "vx": 340,
+          "vy": 240,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 35733.333333333336,
+          "starPowerUntil": 35733.333333333336
+        },
+        "win": false,
+        "jumps": 24,
+        "items": 9,
+        "foes": 11,
+        "stomps": 8,
+        "stars": 3,
+        "legs": 2,
+        "digest": "sha256:8b7ce728b03a385bb4fd91fe910ad45c843c6ec9e7aab601ecc44b3f355de889",
+        "display": {
+          "n": 1974,
+          "x": 11263.666666666513,
+          "y": 275.6666666666667,
+          "scrollX": 10958.499989498707,
+          "visibleItems": 9,
+          "visibleFoes": 21,
+          "hp": 3,
+          "glow": true,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 2492,
+      "text": "落向最后一只被踩中的猫，右侧还有一只鸡腿",
+      "path": "gallery/luna-adventures/002492.png",
+      "sha256": "sha256:faf8e25be78b4d56d1a0cdf877dc41865f4082de867947d02375e2fc59d67d43",
+      "rgb24_sha256": "sha256:53abe8e3313e72209f82675e8a6a95a522cabe40f46d2496b9dc366a8c44f739",
+      "record": {
+        "a": "RD",
+        "n": 2492,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 14198.999999999533,
+          "y": 292,
+          "vx": 340,
+          "vy": 140,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 40383.333333333336,
+          "starPowerUntil": 40383.333333333336
+        },
+        "win": false,
+        "jumps": 31,
+        "items": 11,
+        "foes": 13,
+        "stomps": 10,
+        "stars": 3,
+        "legs": 3,
+        "digest": "sha256:b6df32f2847880b9ff11cedad0c127fb761724c26b7d8babab29c3cd905acba1",
+        "display": {
+          "n": 2492,
+          "x": 14198.999999999533,
+          "y": 291,
+          "scrollX": 13893.83333298889,
+          "visibleItems": 7,
+          "visibleFoes": 19,
+          "hp": 3,
+          "glow": false,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 2670,
+      "text": "带着第 4 次强化跃过终点前的缺口",
+      "path": "gallery/luna-adventures/002670.png",
+      "sha256": "sha256:6f23690675c4d3cdf0a458e525d559eb7d1b010a750b261b503bab363ee84750",
+      "rgb24_sha256": "sha256:c5c45a76410dc19c860a02183b92e41c3238816866a5bea67791597ccf525c3b",
+      "record": {
+        "a": "RD",
+        "n": 2670,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 15207.666666666091,
+          "y": 332,
+          "vx": 340,
+          "vy": 100,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 47183.333333333336,
+          "starPowerUntil": 47183.333333333336
+        },
+        "win": false,
+        "jumps": 32,
+        "items": 12,
+        "foes": 14,
+        "stomps": 11,
+        "stars": 3,
+        "legs": 4,
+        "digest": "sha256:cbc598d08aea3d9cbd1b8e7fa030ccf013cba42b0f85d388bef26481806dcec2",
+        "display": {
+          "n": 2670,
+          "x": 15207.666666666091,
+          "y": 331,
+          "scrollX": 14902.497422253467,
+          "visibleItems": 6,
+          "visibleFoes": 18,
+          "hp": 3,
+          "glow": true,
+          "won": false
+        }
+      }
+    },
+    {
+      "n": 2682,
+      "text": "进入主人身边的判定范围，3 点生命全部保住",
+      "path": "gallery/luna-adventures/002682.png",
+      "sha256": "sha256:4a0abb90cdbd523530893c408c2bc2666f40cb9e454cbebd71fa0f9f734c0fce",
+      "rgb24_sha256": "sha256:717fb7e58a8adf035b2a57b77e6464c6d2cb5d19dec0222729f71eb43101ea76",
+      "record": {
+        "a": "RD",
+        "n": 2682,
+        "controls": {
+          "left": false,
+          "right": true,
+          "jump": false,
+          "dash": true
+        },
+        "l": {
+          "x": 15275.666666666084,
+          "y": 378,
+          "vx": 340,
+          "vy": 340,
+          "blockedDown": false,
+          "wasJumpPressed": false
+        },
+        "hp": {
+          "hp": 3,
+          "immuneUntil": 47183.333333333336,
+          "starPowerUntil": 47183.333333333336
+        },
+        "win": true,
+        "jumps": 32,
+        "items": 12,
+        "foes": 14,
+        "stomps": 11,
+        "stars": 3,
+        "legs": 4,
+        "digest": "sha256:df3fd27f36d2702ba268a80adbd46ca6f174d1da626c7241baaaea2cb3357e4b",
+        "display": {
+          "n": 2682,
+          "x": 15275.666666666084,
+          "y": 377,
+          "scrollX": 14970.316166805807,
+          "visibleItems": 6,
+          "visibleFoes": 18,
+          "hp": 3,
+          "glow": true,
+          "won": true
+        }
+      }
+    }
+  ],
+  "selected_png_bytes_match": true
+}

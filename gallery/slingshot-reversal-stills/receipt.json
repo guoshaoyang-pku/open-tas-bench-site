@@ -1,0 +1,671 @@
+{
+  "id": "slingshot-reversal-stills",
+  "title": "弹弓 · 单发四箱离柱 · 702 分",
+  "scope": "fuboki10/AngryBirds · 第三方独立客户端 · 自定义计分 · 未入榜",
+  "status": "independent_unranked",
+  "leaderboard": false,
+  "media": "Selected native PNG stills only. No video or audio. No observer view, overlays, crop or redraw.",
+  "source": {
+    "repo": "fuboki10/AngryBirds",
+    "commit": "d8b75cb1db52a90449793d30c707f834d0bc0351",
+    "files": {
+      "LICENSE": "70245116aee66d8646441d1af1786bd4aa83ae04487b5fc7583ea63a1f94b26e",
+      "index.html": "cd14e91f3c4b1a9cf2beaf9e5cfe6f3370ab292af49c769c3c45dcb5191d7b75",
+      "static/style.css": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "js/bird.js": "e9275fd3a278d47777bdca306834058edd3b7fb382d15ecefc9cc9b6be2dfeda",
+      "js/box.js": "81f905e1bce2328407c956cbb0156575b29f3ab583bb372530963acc72f14a9a",
+      "js/ground.js": "527939c97e83dbf1e45aedf8ba4b28aee94e75c9d7c72225137aeb444a6ba2a7",
+      "js/slingshot.js": "70be82795d52f74bb5c02b3870efcb3cfba1439d34e97ae51e13b9e77d518b09",
+      "game.js": "f7edab752ed8927860850c5498b45267ff3aff3caf6c9c2528665d76138f7799",
+      "assets/Background.jpg": "6821f27552a737eb00df909b971fa30e72875d47fbc7ac927f56d9390a845aea",
+      "assets/box.png": "285c2a6d5fcf1c4259bfc55e6461c91c6482fc4f74226316b74ccddad3ad98ad",
+      "assets/bird1.png": "1490a12d8bba79051290ec07bd50a03f1d00f04ba4e7e65d3eaeb875edaf2261"
+    },
+    "libs": {
+      "https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/p5.js": "9dddc92ce4253468b19573630f8acf13004db485c272c3d6ee3416d82f0733fc",
+      "https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.sound.min.js": "19d96ba1a9c25c582fd082da4d0d6fd2a9cdc5cf8540d8e35c00d6c66b6becf3",
+      "https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.dom.min.js": "dbfdd1dcd579cebca3d1f0e30f770387e48d89643f4c988c559cc0a3916b8625",
+      "https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.14.2/matter.min.js": "066bdbe292568a7f2baaadc69f03f3fe1c41b6a5da31d6472671d89694542dae"
+    }
+  },
+  "provenance": "本机 Git 固定提交、工作副本及依赖哈希。原页面和原图层离屏运行，音频扩展返回空内容。素材未单独核实再发布授权，静帧限本地核验。",
+  "Hz": 60,
+  "input": "第 1 帧前按下 (168,246)，接着每帧依次拖到 (150,18)、(6,432)、(24,493)，第 5 帧前松开。画布为 800 × 600。仅一次按下和松开，重跑至第 180 帧。",
+  "description": "向上拉后甩向左下，弹体出画，从地板下方折返。第 15 帧撞箱，第 22 帧四箱离柱，旧路线要到第 77 帧。主分从 647 提至 702。第 39 帧四箱全部越过右边界，保持至 180 帧。仅选弹体在画外的实帧，接触和边界由轨迹判定。",
+  "original_pb": {
+    "source_id": "slingshot-reversal",
+    "receipt_sha256": "69c9bb7487e6afa111eb1741b996e20df25165d6fde686384f166a0ab6be38cb",
+    "input_sha256": "4c81c0fb9629631ac22cb47e4ad8d5cfa930d2746727a16b762b80ff115e3d1c",
+    "trace_sha256": "fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491"
+  },
+  "wave76": {
+    "id": "slingshot",
+    "receipt_sha256": "e870788ff4a1ddc844985a38ff4f5115b6030227b8e404c3792963ffee0ca5a3",
+    "input_sha256": "94a8167731d47bb0a9e105f305ca8182b0dbb1880ca393070324d4a20d8cdfcd",
+    "trace_sha256": "480a7bdc4be3aced902dc3b09ff147f45bf567430884ffeba9b9cbed1670f01e",
+    "result": {
+      "hit": 27,
+      "clearedAt": [
+        51,
+        39,
+        76,
+        77
+      ],
+      "clearCount": 4,
+      "stableAt": 77,
+      "exitedAt": [
+        null,
+        109,
+        null,
+        null
+      ],
+      "exitCount": 1,
+      "exitStableAt": 109,
+      "score": 647,
+      "edgeScore": 72
+    },
+    "separate_edge_route": {
+      "hit": 17,
+      "clearedAt": [
+        21,
+        21,
+        null,
+        179
+      ],
+      "clearCount": 3,
+      "stableAt": 179,
+      "exitedAt": [
+        35,
+        34,
+        null,
+        null
+      ],
+      "exitCount": 2,
+      "exitStableAt": 35,
+      "score": 364,
+      "edgeScore": 327
+    },
+    "change": "旧主分路线第 27 帧首次撞箱，第 77 帧四箱离柱。新路线第 15 帧首次撞箱，离柱早 55 帧。旧副指标另用一发，只越过右界两箱。"
+  },
+  "observed": {
+    "id": "slingshot-reversal-stills",
+    "input_sha256": "4c81c0fb9629631ac22cb47e4ad8d5cfa930d2746727a16b762b80ff115e3d1c",
+    "trace_sha256": "fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491",
+    "rows": 180,
+    "node": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "client": "p5 0.9.0 + Matter.js 0.14.2",
+    "size": [
+      800,
+      600
+    ],
+    "playwright": "1.66.1",
+    "chromium": "161.0.8219.4",
+    "offlineFulfilled": 14,
+    "emptySoundAddon": true,
+    "emptyFieldHashes": {
+      "38": "702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac",
+      "39": "702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac",
+      "180": "702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac"
+    },
+    "trustedMouseAndTimers": {
+      "events": [
+        [
+          0,
+          "mousemove",
+          168,
+          246
+        ],
+        [
+          0,
+          "mousedown",
+          168,
+          246
+        ],
+        [
+          1,
+          "mousemove",
+          150,
+          18
+        ],
+        [
+          2,
+          "mousemove",
+          6,
+          432
+        ],
+        [
+          3,
+          "mousemove",
+          24,
+          493
+        ],
+        [
+          4,
+          "mouseup",
+          24,
+          493
+        ]
+      ],
+      "fired": [
+        10
+      ],
+      "timers": [
+        10
+      ]
+    },
+    "result": {
+      "hit": 15,
+      "clearedAt": [
+        20,
+        21,
+        20,
+        22
+      ],
+      "clearCount": 4,
+      "stableAt": 22,
+      "exitedAt": [
+        34,
+        38,
+        38,
+        39
+      ],
+      "exitCount": 4,
+      "exitStableAt": 39,
+      "score": 702,
+      "edgeScore": 685
+    },
+    "frames": [
+      {
+        "frame": 5,
+        "file": "frame-005.png",
+        "sha256": "7735762239461cbd80603e50f6ca4601739f21e778b2d9212691bfecd12720d5"
+      },
+      {
+        "frame": 8,
+        "file": "frame-008.png",
+        "sha256": "fc8dd91e2b3eee8a5c8cfc793b71cc677581715330dfbc85bdb054d5fe295e7f"
+      },
+      {
+        "frame": 11,
+        "file": "frame-011.png",
+        "sha256": "9217c0b442ba3bba9c9863eee08c1e856181971bbaf647bfc8acee3578037b5d"
+      },
+      {
+        "frame": 21,
+        "file": "frame-021.png",
+        "sha256": "c0dda2efe53f48d8ccdbabdf173a4fbd04f3751a5fc58454e2895abdf2e3036e"
+      },
+      {
+        "frame": 22,
+        "file": "frame-022.png",
+        "sha256": "a7acbd3b922ed4d7f5a1eb18515a35bfae0b3c268fb6a6a7ac15a4876a9e5c20"
+      },
+      {
+        "frame": 25,
+        "file": "frame-025.png",
+        "sha256": "8857b6741aa45d7f817355fcb2cbb8036408f48b6a4d8b0381150465b8afa142"
+      },
+      {
+        "frame": 30,
+        "file": "frame-030.png",
+        "sha256": "a6fc21273486659de54f322279fb1f244db82d709900d1c845aa20cf2f9e3506"
+      },
+      {
+        "frame": 34,
+        "file": "frame-034.png",
+        "sha256": "7b0715c067a5ae47d9fb999d873d8c983d4e502f5697f077d54ada04c9e21817"
+      },
+      {
+        "frame": 37,
+        "file": "frame-037.png",
+        "sha256": "a2716a99428eb6db1f128574a38af4b79431978e31377a75e53e22dca623626e"
+      },
+      {
+        "frame": 39,
+        "file": "frame-039.png",
+        "sha256": "702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac"
+      }
+    ]
+  },
+  "independent_check": {
+    "result": {
+      "hit": 15,
+      "clearedAt": [
+        20,
+        21,
+        20,
+        22
+      ],
+      "clearCount": 4,
+      "stableAt": 22,
+      "score": 702,
+      "exitedAt": [
+        34,
+        38,
+        38,
+        39
+      ],
+      "exitCount": 4,
+      "exitStableAt": 39,
+      "edgeScore": 685
+    },
+    "groundContacts": [
+      13
+    ],
+    "contacts": [
+      [
+        15,
+        "box0",
+        "box1"
+      ],
+      [
+        16,
+        "box1",
+        "box2"
+      ],
+      [
+        17,
+        "box3"
+      ]
+    ],
+    "bounds": {
+      "1": {
+        "projectile_xy": [
+          150,
+          257.93755273747524
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 64.43844266298285
+      },
+      "5": {
+        "projectile_xy": [
+          -45.711512803332646,
+          585.3824656022446
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 67.73284029082066
+      },
+      "6": {
+        "projectile_xy": [
+          -71.1132547966375,
+          732.7989896072185
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 69.35839169634843
+      },
+      "8": {
+        "projectile_xy": [
+          -39.56076323896565,
+          865.2218584784586
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 73.39144607593425
+      },
+      "11": {
+        "projectile_xy": [
+          133.6206932054105,
+          687.8243652940556
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 81.35706894395751
+      },
+      "12": {
+        "projectile_xy": [
+          197.06979455637043,
+          602.6657807663951
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 84.51304472962059
+      },
+      "13": {
+        "projectile_xy": [
+          259.96696203071775,
+          501.0691065214296
+        ],
+        "minX": [
+          408,
+          408,
+          408,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 87.91523853520481
+      },
+      "15": {
+        "projectile_xy": [
+          383.3431412366098,
+          310.75370893843046
+        ],
+        "minX": [
+          407.9642130578771,
+          408.1380463620198,
+          408,
+          408
+        ],
+        "leftmost": 407.9642130578771,
+        "top_box_y": 95.44845610714185
+      },
+      "16": {
+        "projectile_xy": [
+          399.45375893663874,
+          225.19639672455233
+        ],
+        "minX": [
+          423.7219239318479,
+          417.9707929966102,
+          424.70086309357123,
+          408
+        ],
+        "leftmost": 408,
+        "top_box_y": 99.5746291322842
+      },
+      "17": {
+        "projectile_xy": [
+          390.1494292133665,
+          154.60270014235795
+        ],
+        "minX": [
+          442.91600504158964,
+          432.141136742042,
+          442.1031342717194,
+          411.3306428601695
+        ],
+        "leftmost": 411.3306428601695,
+        "top_box_y": 98.71402357495869
+      },
+      "21": {
+        "projectile_xy": [
+          326.08501117402926,
+          -54.87783166904962
+        ],
+        "minX": [
+          544.420217882555,
+          497.5748783206586,
+          513.158360125287,
+          486.6893343369887
+        ],
+        "leftmost": 486.6893343369887,
+        "top_box_y": 29.213431974386967
+      },
+      "22": {
+        "projectile_xy": [
+          310.46729772704845,
+          -105.254337511075
+        ],
+        "minX": [
+          575.3120114121772,
+          515.8232172385522,
+          531.0016628747425,
+          505.1956192306736
+        ],
+        "leftmost": 505.1956192306736,
+        "top_box_y": 12.961434852681545
+      },
+      "34": {
+        "projectile_xy": [
+          134.8008545779752,
+          -650.9923912089204
+        ],
+        "minX": [
+          817.1489432595708,
+          746.2557383657524,
+          752.505430817396,
+          717.4704016510314
+        ],
+        "leftmost": 717.4704016510314,
+        "top_box_y": -148.94763564194375
+      },
+      "37": {
+        "projectile_xy": [
+          94.0960146073665,
+          -771.3545360242376
+        ],
+        "minX": [
+          877.8615585873281,
+          788.202837223099,
+          799.9719194020208,
+          767.8191052835776
+        ],
+        "leftmost": 767.8191052835776,
+        "top_box_y": -180.37021375718163
+      },
+      "38": {
+        "projectile_xy": [
+          80.79819112713295,
+          -810.1218303828047
+        ],
+        "minX": [
+          900.7444888589291,
+          802.3007796422687,
+          813.3511184067618,
+          784.3666621681518
+        ],
+        "leftmost": 784.3666621681518,
+        "top_box_y": -190.0819299771269
+      },
+      "39": {
+        "projectile_xy": [
+          67.63334588170174,
+          -848.2236740200083
+        ],
+        "minX": [
+          924.7570448049465,
+          816.4636682879717,
+          826.8190247814601,
+          800.7972007101422
+        ],
+        "leftmost": 800.7972007101422,
+        "top_box_y": -199.41875125709493
+      },
+      "180": {
+        "projectile_xy": [
+          -919.7399480367633,
+          -1872.5781576919737
+        ],
+        "minX": [
+          2347.6178798020933,
+          2010.478003390427,
+          1990.954915385484,
+          2052.4549321880786
+        ],
+        "leftmost": 1990.954915385484,
+        "top_box_y": 933.6250743566852
+      }
+    },
+    "criteria": "84 px square projected horizontally using its unrounded rotation. Count entire polygons disjoint from [408,492], separately minX > 800, stable through draw 180. Each score is count × 181 − latest qualifying draw. No in-game score or win.",
+    "stills": "Uncropped p5 canvas. Projectile outside canvas at all sampled instants, including the full rotated image. Only draw 39 retained from the identical empty fields at 38, 39 and 180.",
+    "trace": "One post-draw JSON row per frame, starting at 1. Body = x,y,angle,vx,vy,angular speed. Actions at index k precede draw k+1."
+  },
+  "repeated": {
+    "fresh_processes": 2,
+    "byte_identical": true,
+    "full_observations_match_mechanics": true,
+    "runs": [
+      {
+        "pass_id": "A",
+        "observation_sha256": "fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491",
+        "capture_sha256": "5d22bab718ddd47a7c17af094fcf724a91835b810b5d1ad57c1d0317a9e3813d",
+        "png_sha256": [
+          "7735762239461cbd80603e50f6ca4601739f21e778b2d9212691bfecd12720d5",
+          "fc8dd91e2b3eee8a5c8cfc793b71cc677581715330dfbc85bdb054d5fe295e7f",
+          "9217c0b442ba3bba9c9863eee08c1e856181971bbaf647bfc8acee3578037b5d",
+          "c0dda2efe53f48d8ccdbabdf173a4fbd04f3751a5fc58454e2895abdf2e3036e",
+          "a7acbd3b922ed4d7f5a1eb18515a35bfae0b3c268fb6a6a7ac15a4876a9e5c20",
+          "8857b6741aa45d7f817355fcb2cbb8036408f48b6a4d8b0381150465b8afa142",
+          "a6fc21273486659de54f322279fb1f244db82d709900d1c845aa20cf2f9e3506",
+          "7b0715c067a5ae47d9fb999d873d8c983d4e502f5697f077d54ada04c9e21817",
+          "a2716a99428eb6db1f128574a38af4b79431978e31377a75e53e22dca623626e",
+          "702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac"
+        ]
+      },
+      {
+        "pass_id": "B",
+        "observation_sha256": "fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491",
+        "capture_sha256": "5d22bab718ddd47a7c17af094fcf724a91835b810b5d1ad57c1d0317a9e3813d",
+        "png_sha256": [
+          "7735762239461cbd80603e50f6ca4601739f21e778b2d9212691bfecd12720d5",
+          "fc8dd91e2b3eee8a5c8cfc793b71cc677581715330dfbc85bdb054d5fe295e7f",
+          "9217c0b442ba3bba9c9863eee08c1e856181971bbaf647bfc8acee3578037b5d",
+          "c0dda2efe53f48d8ccdbabdf173a4fbd04f3751a5fc58454e2895abdf2e3036e",
+          "a7acbd3b922ed4d7f5a1eb18515a35bfae0b3c268fb6a6a7ac15a4876a9e5c20",
+          "8857b6741aa45d7f817355fcb2cbb8036408f48b6a4d8b0381150465b8afa142",
+          "a6fc21273486659de54f322279fb1f244db82d709900d1c845aa20cf2f9e3506",
+          "7b0715c067a5ae47d9fb999d873d8c983d4e502f5697f077d54ada04c9e21817",
+          "a2716a99428eb6db1f128574a38af4b79431978e31377a75e53e22dca623626e",
+          "702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac"
+        ]
+      }
+    ]
+  },
+  "frames": [
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-005.png",
+      "sha256": "sha256:7735762239461cbd80603e50f6ca4601739f21e778b2d9212691bfecd12720d5",
+      "text": "第 5 帧 · 刚松手，黑色弹带伸出左边缘。弹体中心已到 (−45.71,585.38)，仍连着弹带。",
+      "frame": 5,
+      "rgba_sha256": "d334927297461d73125b0e5095bec9ce90acb721e816ffdebac26ca8cee6b0dd",
+      "trace_line": 5
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-008.png",
+      "sha256": "sha256:fc8dd91e2b3eee8a5c8cfc793b71cc677581715330dfbc85bdb054d5fe295e7f",
+      "text": "第 8 帧 · 弹带向下绷紧。弹体中心在画外，纵坐标达到撞箱前最大值 865.22。",
+      "frame": 8,
+      "rgba_sha256": "cebc92362a85301d8da9d352975de214390137f8607fa468e586764bd7771bb4",
+      "trace_line": 8
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-011.png",
+      "sha256": "sha256:9217c0b442ba3bba9c9863eee08c1e856181971bbaf647bfc8acee3578037b5d",
+      "text": "第 11 帧 · 100 毫秒延时结束，弹带消失。弹体还在地板下方，第 13 帧接触地面，第 15 至 17 帧依次撞箱。",
+      "frame": 11,
+      "rgba_sha256": "24cba6749222053139c3d3ab21d23a6607e361b770e55c44192fb4516604058c",
+      "trace_line": 11
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-021.png",
+      "sha256": "sha256:c0dda2efe53f48d8ccdbabdf173a4fbd04f3751a5fc58454e2895abdf2e3036e",
+      "text": "第 21 帧 · 四箱向右翻滚。顶箱的最左顶点仍在 x = 486.69，尚未完全离开原柱。",
+      "frame": 21,
+      "rgba_sha256": "acdee75eef6b47a92f6bcc8c5863637698e21fd1134a279b5d1d37bf7df3fcac",
+      "trace_line": 21
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-022.png",
+      "sha256": "sha256:a7acbd3b922ed4d7f5a1eb18515a35bfae0b3c268fb6a6a7ac15a4876a9e5c20",
+      "text": "第 22 帧 · 最左顶点达到 x = 505.20。四箱从此都在原柱右侧，主分为 4 × 181 − 22 = 702。",
+      "frame": 22,
+      "rgba_sha256": "f5b3eb03e0d33d54e344e9c96e1ff0cb7478091e51eb639c0dbc3f5c9313fa02",
+      "trace_line": 22
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-025.png",
+      "sha256": "sha256:8857b6741aa45d7f817355fcb2cbb8036408f48b6a4d8b0381150465b8afa142",
+      "text": "第 25 帧 · 底箱接触地面，顶箱只剩一角露在画面上方。",
+      "frame": 25,
+      "rgba_sha256": "1d3dd57fcf6125d9d5d74b99503f920e8082170f00218167f42ded9b5e388909",
+      "trace_line": 25
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-030.png",
+      "sha256": "sha256:a6fc21273486659de54f322279fb1f244db82d709900d1c845aa20cf2f9e3506",
+      "text": "第 30 帧 · 底箱部分越过画面右沿，最左顶点仍在 x = 748.28。",
+      "frame": 30,
+      "rgba_sha256": "11d9144769e409f0bf0396d2192c5c836a31e980e55e23b0952c20face1a512b",
+      "trace_line": 30
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-034.png",
+      "sha256": "sha256:7b0715c067a5ae47d9fb999d873d8c983d4e502f5697f077d54ada04c9e21817",
+      "text": "第 34 帧 · 底箱整个越过右边界。中间两箱仍有一部分在画内，顶箱已在上方画外。",
+      "frame": 34,
+      "rgba_sha256": "7e662477f484dc4c2e18998e92b3ac3bf6ec95c1ce95104b8b745914ab74023a",
+      "trace_line": 34
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-037.png",
+      "sha256": "sha256:a2716a99428eb6db1f128574a38af4b79431978e31377a75e53e22dca623626e",
+      "text": "第 37 帧 · 右边缘还能看到一小块箱角。另有一箱最左顶点是 x = 799.972，仍不算完全出界。",
+      "frame": 37,
+      "rgba_sha256": "f9f3945fdca2dbdfe408e907027afa491070b112aeee29b8952b5e29ed09c171",
+      "trace_line": 37
+    },
+    {
+      "path": "gallery/slingshot-reversal-stills/frame-039.png",
+      "sha256": "sha256:702847a706ff16ca30c1857caf04560ddf576c1beb6d4781276880d3bb8b4cac",
+      "text": "第 39 帧 · 第 38 帧已看不到箱子，但最左顶点仍为 784.37。本帧达到 800.80，四箱全过右界，保持至第 180 帧。",
+      "frame": 39,
+      "rgba_sha256": "2bae8cff40ce2c13ab644197e2eadf9e5c0e0ef19ad5c5bad7c4d0c851b765ed",
+      "trace_line": 39
+    }
+  ],
+  "files": {
+    "actions.json": {
+      "path": "gallery/slingshot-reversal-stills/actions.json",
+      "sha256": "sha256:4c81c0fb9629631ac22cb47e4ad8d5cfa930d2746727a16b762b80ff115e3d1c"
+    },
+    "binding.json": {
+      "path": "gallery/slingshot-reversal-stills/binding.json",
+      "sha256": "sha256:a501e90a27b0cb61efccebec6997bb32549b4ec8390c8bfc5ecc82b253ed0eac"
+    },
+    "run.sh": {
+      "path": "gallery/slingshot-reversal-stills/run.sh",
+      "sha256": "sha256:68f815b027e04cc749babff976b1b5ab25630d69d82d6c71f822b9defeaff015"
+    },
+    "common.mjs": {
+      "path": "gallery/slingshot-reversal-stills/common.mjs",
+      "sha256": "sha256:ab5264242e596f3c49e7c0a3fe45446dc8178098a2dad7a8f63432c4d1f99fad"
+    },
+    "replay.mjs": {
+      "path": "gallery/slingshot-reversal-stills/replay.mjs",
+      "sha256": "sha256:212b2b963ed8a54ab468fbab8a5b9a941fd830ed0ba9d69d6f11adbb69c0220e"
+    },
+    "capture.json": {
+      "path": "gallery/slingshot-reversal-stills/capture.json",
+      "sha256": "sha256:5d22bab718ddd47a7c17af094fcf724a91835b810b5d1ad57c1d0317a9e3813d"
+    },
+    "trace.jsonl": {
+      "path": "gallery/slingshot-reversal-stills/trace.jsonl",
+      "sha256": "sha256:fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491"
+    }
+  },
+  "replay": "sh run.sh (requires the existing pinned, offline client and dependencies)"
+}

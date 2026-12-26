@@ -1,0 +1,3529 @@
+{
+  "game_id": "ext_js_azul_ludometer",
+  "run_file": "submissions/runs/ext_js_azul_ludometer_opening_seed_303_tas_alphabeta_v1_seed303.json",
+  "source": "c86f09a32e483a779f166e4f9efdeb961c8dd778",
+  "run_sha256": "sha256:c4922861f52899705694212cd3a57d575713a14046e8206a84a668b6fd07e9ad",
+  "determinism_hash": "sha256:1145d91b28444d16dd0f21a22ee98234f8df89ca23d955fd21e52a543133546e",
+  "observed_hash": "sha256:1145d91b28444d16dd0f21a22ee98234f8df89ca23d955fd21e52a543133546e",
+  "provenance": {
+    "repo": "https://github.com/RemiFabre/ludometer",
+    "commit": "c86f09a32e483a779f166e4f9efdeb961c8dd778",
+    "tree": "f47edaf698d6cd0f2ac66337fffae712d7a3101e",
+    "licenses": {
+      "LICENSE": "MIT License\n\nCopyright (c) 2026 Rémi Fabre\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "files": {
+      "LICENSE": {
+        "git_blob": "16bb5a0163d8a3bf5819e3d441f2c38cb36980c6",
+        "sha256": "sha256:8f5326eaeae3eb33bbe8c4b79af66783cc7549782d850e52e1b219718592a536"
+      },
+      "web/player/css/style.css": {
+        "git_blob": "3e364257cf72d409585bb5d1fb56c55750a23663",
+        "sha256": "sha256:3003f2c73e7502e36c3a65b82dd9ec7b00f90df02dba41e42f14397bc24246bf"
+      },
+      "web/player/index.html": {
+        "git_blob": "de341d85300cf957dfb1a970cc6f5c5f4f28239f",
+        "sha256": "sha256:93c7d123cc319ddda12515427141d4f52e8d8dbdbe78adac1fa0824b8050c5fb"
+      },
+      "web/player/js/app.js": {
+        "git_blob": "001b0120ca229bb16c6e8e1070c1c9185649a77d",
+        "sha256": "sha256:3542fa7824f73dc0be2d6b5db6964e925dc305ff3e87608762df15b9fa7a0b2e"
+      },
+      "web/player/js/engine.js": {
+        "git_blob": "7d4ad9f332488db83c2791798f97c9f6912701cc",
+        "sha256": "sha256:05a7befaa7b07c84e00c0eec97981abc1086bf1808bf221ef7381aaff6b1278b"
+      },
+      "web/player/js/game.js": {
+        "git_blob": "cbb3de093764e5e67ca931bfbe66b113f15230d9",
+        "sha256": "sha256:4acab5eb8f9d0f2575892401a70d614511780d8b512c1f167c28a732ff7d7dd1"
+      },
+      "web/player/js/record.js": {
+        "git_blob": "a301e9175a6cb484544937cbf1c7ec9f02e6d8cd",
+        "sha256": "sha256:c3ca928e9db0c1e53903dd43348981a69c7d279ba161e142912d1c96d6c2511b"
+      },
+      "web/player/js/report.js": {
+        "git_blob": "6959174eb5595c6cb0ccf03a35c85e99e15ed916",
+        "sha256": "sha256:74c521618a567f1080bcb5427949f1e9dd7f7e7b391f4c30f2c2a59789a50d91"
+      },
+      "web/player/ui/PORTING.md": {
+        "git_blob": "44932371c301919af298ddaebd89c3801c2032d4",
+        "sha256": "sha256:7673be2f48ee136471ece5701c011be1f7e19a71cd6d2d1e835d4ab78fbb7a86"
+      },
+      "web/player/ui/THEMING.md": {
+        "git_blob": "bed6329e9ff7cb3cbf66131c0ea95ad97752c544",
+        "sha256": "sha256:61776d74e8e43416b5a61042a57e738b8e09defca9611a56f286dbf2f929a204"
+      },
+      "web/player/ui/animate.js": {
+        "git_blob": "99a36ad7edab81ece1ff45ca3b73183ad030274c",
+        "sha256": "sha256:a323bae0311009fd4a6d41a6bbea5d04b8c56b5aefd24386fd6ce973701d932b"
+      },
+      "web/player/ui/board.css": {
+        "git_blob": "8daf7e5f4c139fa2f8a103159c6f1b80b2e0e213",
+        "sha256": "sha256:944a7ee4c662026a56892788c3573090dc6d2b20ec0f72376c4aaecb02093d87"
+      },
+      "web/player/ui/board.js": {
+        "git_blob": "57b99967b1e043448a4bb58acdc0260876072629",
+        "sha256": "sha256:3c3854cf8b33bd855b478068c2d4d2ae8f61fb0f6eaa940af797fca01998c700"
+      },
+      "web/player/ui/confirm.js": {
+        "git_blob": "a0f705d91ce3a84696a2dfc6ce18d2c14b685850",
+        "sha256": "sha256:36ae5c0e3dc30081a6d2706a159cb4f7c564d8699d73499f145bdffd7c0e916b"
+      },
+      "web/player/ui/dom.js": {
+        "git_blob": "95562adeb17614f323a9bd61c3cccc5689dc88ef",
+        "sha256": "sha256:2588455d53eae5d02319d09a1b4572b632838743672bac02d2d549a3eeaa7d55"
+      },
+      "web/player/ui/history.js": {
+        "git_blob": "f578ff10c292585d6d7a20491324afd87c781168",
+        "sha256": "sha256:5e264bedb209beb44d4567b2bb99eac8be192af9ee473fc1c0215c8434807bd0"
+      },
+      "web/player/ui/layout.js": {
+        "git_blob": "1b6e7e4e77cadd9a0b432af7e56db725248d38dc",
+        "sha256": "sha256:07241c79b71a40f24e6739823a80631cd052c89ba2bf72078911ee429fc3b36b"
+      },
+      "web/player/ui/log.js": {
+        "git_blob": "ef0912909da548e3a885027c177cd549f651c6de",
+        "sha256": "sha256:4cf2204a5d9cdaca16006fb38e2c67f169ad022f258aadcb02b11ce110e1bb3b"
+      },
+      "web/player/ui/popups.js": {
+        "git_blob": "c9efa869d136cf1c8ce9c8dc7c720bf933e961ea",
+        "sha256": "sha256:1bf8f02a6b928bccf2254c03fbb037cf601c88505bbf4a043df34b8d96a81e5c"
+      },
+      "web/player/ui/scoring.js": {
+        "git_blob": "454dde696bd1cef786145180373229588b76e894",
+        "sha256": "sha256:33dcfe151446c6ef1110928a4cd9fad31f94650b71e5ca91e7f89275cdc16e61"
+      },
+      "web/player/ui/settings.js": {
+        "git_blob": "46611c4dae20bd3c1dfd2e38afc213df64a1d765",
+        "sha256": "sha256:208b1e7304694836800bb3e3b8f63d43127ee917ae6e8bd2b9a1c07d4ee46908"
+      },
+      "web/player/ui/status.js": {
+        "git_blob": "1b91b36ea6edd1076d5e3c64e5bb14ee7412fe5d",
+        "sha256": "sha256:66dfe08879c7b1a8bd41503bb2e681b1572ac2cf0445ddbe60a4b2190b1a9ae1"
+      },
+      "web/player/ui/theme.css": {
+        "git_blob": "f9f9247cfc721e437481a06d13074547f86fb5aa",
+        "sha256": "sha256:f8cad9f588eaf6309246829ff5f0c1792ec65cff054504cb754146c1781e1d72"
+      }
+    },
+    "generated_by_upstream": {},
+    "matching_vendored_subset": {
+      "web/player/js/engine.js": "sha256:05a7befaa7b07c84e00c0eec97981abc1086bf1808bf221ef7381aaff6b1278b"
+    },
+    "dependencies": {},
+    "adapter_files": {
+      "UPSTREAM.md": "sha256:e334dfab5b3039910a0b344f86a1fb0514430d61be8a5b87322f5c99c9e84f75",
+      "adapter.mjs": "sha256:3e1029546096301f77d29876a3e080b89ed53a2a773f404fcfd0a91275e22b7b",
+      "run_and_verify.mjs": "sha256:f0bcf97335d6a9f52467e92679dea5c39e71e2ea106a7b9dddbb860950b123b8",
+      "scenarios.mjs": "sha256:82a0e931ea912adcd704af382786541d03d4c2a08b6c587ecd61e81fc96dcdb2"
+    }
+  },
+  "level_id": "opening_seed_303",
+  "agent_id": "tas_alphabeta_v1",
+  "rng_seed": 303,
+  "inputs": [
+    "P0:F0:yellow:L1",
+    "P1:F1:blue:L1",
+    "P0:F3:black:L2",
+    "P1:F4:blue:L2",
+    "P0:F2:blue:L3",
+    "P1:C:red:L5",
+    "P0:C:black:L4",
+    "P1:C:yellow:L3",
+    "P0:C:teal:L5",
+    "P1:F1:yellow:L1",
+    "P0:F0:blue:L2",
+    "P1:C:teal:L2",
+    "P0:C:blue:L1",
+    "P1:F4:black:L4",
+    "P0:C:red:L4",
+    "P1:F3:yellow:L3",
+    "P0:C:teal:L5",
+    "P1:F2:yellow:L5",
+    "P0:C:blue:L3",
+    "P1:F0:yellow:L2",
+    "P0:F1:red:L1",
+    "P1:F3:red:L1",
+    "P0:C:teal:L3",
+    "P1:C:black:L3",
+    "P0:F4:teal:L2",
+    "P1:F2:black:L4",
+    "P0:C:black:L5",
+    "P1:C:red:FL",
+    "P0:C:teal:L4",
+    "P1:C:blue:FL",
+    "P0:F3:yellow:L2",
+    "P1:C:red:L2",
+    "P0:F0:black:L1",
+    "P1:F1:black:L1",
+    "P0:C:teal:L4",
+    "P1:F2:teal:L3",
+    "P0:F4:teal:L4",
+    "P1:C:black:L4",
+    "P0:C:yellow:FL",
+    "P1:C:blue:FL",
+    "P0:C:red:L3",
+    "P1:F0:teal:L3",
+    "P0:F3:teal:L1",
+    "P1:C:black:L2",
+    "P0:C:yellow:L3",
+    "P1:F1:blue:L4",
+    "P0:C:red:L2",
+    "P1:F2:yellow:L5",
+    "P0:F4:blue:L4",
+    "P1:C:blue:L4",
+    "P0:C:black:L5",
+    "P1:C:yellow:L5"
+  ],
+  "frames_or_moves": 26,
+  "input_count": 52,
+  "final_score": 37,
+  "method": "图号按双方累计取砖次数，榜单计左方 26 手。原版游戏会话和桌面按记录推进。右方是基准的一步前瞻策略，未加载网站神经网络。",
+  "independent_recomputation": {
+    "actions": "sha256:25ca73ac7fac6c41421c9ce8ac11f69d3de4ee5a878e7903799e51f1584f4eea",
+    "state": "sha256:f5f08bfa1e60501f7f35e6d4b279ff6b253c530f23e68cc13a89ede2b89a66b2",
+    "determinism": "sha256:1145d91b28444d16dd0f21a22ee98234f8df89ca23d955fd21e52a543133546e"
+  },
+  "pass_log_hashes": [
+    "sha256:8995d7d7732f47484a657e2f224d3ba3a346982a9802a4445eda0484debb8e4d",
+    "sha256:8995d7d7732f47484a657e2f224d3ba3a346982a9802a4445eda0484debb8e4d"
+  ],
+  "identical_png_bytes_both_passes": true,
+  "frames": [
+    {
+      "n": 0,
+      "text": "看左边的五行空位。第一行只需一块，先从 1 号盘拿黄砖。",
+      "path": "gallery/faience/step-000.png",
+      "sha256": "sha256:e86042103d7845993bf5a3d36f9a18386bab8d027ab453444fb0dcd25e13a547"
+    },
+    {
+      "n": 6,
+      "text": "右边从中央拿走五块红砖，正好填满第五行，也拿走了先手标记。",
+      "path": "gallery/faience/step-006.png",
+      "sha256": "sha256:51dacf4dcf81c1ed285249ec524fccd11afe7d15b7e2f1f35cb370d46a45e960"
+    },
+    {
+      "n": 7,
+      "text": "左边一次取走四块黑砖，填满第四行。第一、二、四行都已凑齐。",
+      "path": "gallery/faience/step-007.png",
+      "sha256": "sha256:2abed521a3ee67f84e56aa3207680fe36c09fda3c7f6bdab3870546414582d14"
+    },
+    {
+      "n": 9,
+      "text": "第一轮结算。两边铺墙各得 3 分，右边因先手标记扣 1 分。",
+      "path": "gallery/faience/step-009.png",
+      "sha256": "sha256:c3193967f3b755606e29f0ba32d2b93ea2fc40dab032c24f10ad863b17c7dd47"
+    },
+    {
+      "n": 19,
+      "text": "第二轮结束，比分 11 比 10。左边墙上已有两对横向相连的砖。",
+      "path": "gallery/faience/step-019.png",
+      "sha256": "sha256:8d646ddcde8201629beab9e9b21d01795028c57153b5c4f49a5028a8fbcbcbc0"
+    },
+    {
+      "n": 23,
+      "text": "中央三块青砖填满第三行。左边也拿到下一轮先手，本轮要扣 1 分。",
+      "path": "gallery/faience/step-023.png",
+      "sha256": "sha256:280f7b76e56f56d577fa085b366b5d27dd68a3cb10b5b89612be7440f0182a78"
+    },
+    {
+      "n": 27,
+      "text": "中央剩四蓝、一红、一青。左边把一块黑砖存进第五行。",
+      "path": "gallery/faience/step-027.png",
+      "sha256": "sha256:85a007fdd44b0bf8a9fc210caa9e9400a034ad46df950d96291df02561d3e7a2"
+    },
+    {
+      "n": 29,
+      "text": "右边已把一块红砖放进扣分区。左边取走青砖，中央只剩四块蓝砖。",
+      "path": "gallery/faience/step-029.png",
+      "sha256": "sha256:7c416de4e5a2cf7a518a02df0a2e99c0cd161c706c04e5fbb51655ec7835b07c"
+    },
+    {
+      "n": 30,
+      "text": "右边五块砖落入扣分区，共扣 8 分。左边靠三处相连的砖拿到 13 分，扣 1 分后领先 10 分。",
+      "path": "gallery/faience/step-030.png",
+      "sha256": "sha256:bdc8f0fbc4207a1b1a57d6b8b12c3a117c550afdb2dea28b43636f09fdafa10f"
+    },
+    {
+      "n": 41,
+      "text": "第四轮结束。左边本轮净得 17 分，带着 40 比 20 的优势进入末轮。",
+      "path": "gallery/faience/step-041.png",
+      "sha256": "sha256:6a7bcd10a27840e0aea7581e24d5f39ff6027b129347b2025f2193bbfebf2ec0"
+    },
+    {
+      "n": 51,
+      "text": "左边把两块黑砖补进第五行。中央剩三黄，右边第五行只能再放一块。",
+      "path": "gallery/faience/step-051.png",
+      "sha256": "sha256:f8625b3d36da95998082f564e422754a28602d1bacb3a95c5f78919be3bb6086"
+    },
+    {
+      "n": 52,
+      "text": "墙面得分 62。完成两整行加 4 分，集齐同色五砖加 10 分，最终 76 比 39。",
+      "path": "gallery/faience/step-052.png",
+      "sha256": "sha256:fa511f06646d754789ae20ef77cbcc35c8485b0c74b31f119b4b3abeaa808fbe"
+    }
+  ],
+  "decoded": [
+    {
+      "n": 0,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:2696147cd80b93f365d2ebdc5c0ada31d8d5c7de98aefdd4e29ca3fd27ef33a9"
+    },
+    {
+      "n": 6,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:482d03cf41e77a509be8079032f3df16bb5572377cde25a691a5c0fd327441b5"
+    },
+    {
+      "n": 7,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:2f0582bd330191d11aa81f9afc01f62ed2669ddcc2c16998300e2987dfcd604a"
+    },
+    {
+      "n": 9,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:3c41865d6542969075750641df4e8c7347d599d4c4f121d6cbd8eefcfb51b065"
+    },
+    {
+      "n": 19,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:878662a016f16c44d918dfac996f8581d60f3095679d68172437cebd34527d4e"
+    },
+    {
+      "n": 23,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:ddee08decb0cc223822a38f1d6332d6045130177328bbd90a836d35a4a2e281e"
+    },
+    {
+      "n": 27,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:2f1e5145901626fd34087665aa6a9bcf0a817c40347c1298014df4b8db34d2f6"
+    },
+    {
+      "n": 29,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:bd76d8fcefe58a5315a70824b1fe15d3ba8ea7af5317803077a753439d119ab5"
+    },
+    {
+      "n": 30,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:4c3c1a5206209670c8b61ed280cf04e480471daf2db3f13e18ea4fe8767df329"
+    },
+    {
+      "n": 41,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:5e62b7aa0eb9f184298dce488b3370fbd2c288ee34ce14a2bbd0ee5b8dc9fc72"
+    },
+    {
+      "n": 51,
+      "width": 1180,
+      "height": 840,
+      "rgb_sha256": "sha256:31f2d5851ca29b4a97d22ad8602a6ae5eba14b683756dcf8b70c4f5db95b1a79"
+    },
+    {
+      "n": 52,
+      "width": 1180,
+      "height": 1145,
+      "rgb_sha256": "sha256:b49c58fb71e5f07357f75f8dcc7ffaf5188b746e3d05498b03fc80114e8200f8"
+    }
+  ],
+  "replay": {
+    "trace": [
+      {
+        "n": 0,
+        "hash": "sha256:01126d6686161c0a2600d33c62163ef9b44aa5955f8fab7cd35eb1d6af3773b5",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 0,
+        "move": "",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "hash": "sha256:8546cb68ff51ce2702898171cb43b267279e671dccd8d3255ed2e44e81db77be",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 1,
+        "move": "took 1 yellow from factory 1 → row 1",
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "hash": "sha256:1e78772135741a2f3d5404f90f4bc670092c5afcc10527c527084ba9fe1e4c39",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 0,
+        "move": "took 1 blue from factory 2 → row 1",
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "hash": "sha256:c2084b8ec091f5ab003f76ff442759b01d286fa8aaa6dc1645bc8c73ec8492e8",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 1,
+        "move": "took 2 black from factory 4 → row 2",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "hash": "sha256:863fa936f662bfb1ecbaec9e66aee26e5a976870e7cf773e425db6e07bf81756",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 0,
+        "move": "took 2 blue from factory 5 → row 2",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 5,
+        "hash": "sha256:2cdb2b60936a51e72ca96df3afc505c33094dc636315bb4daa820a83ea78b0b0",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 1,
+        "move": "took 1 blue from factory 3 → row 3",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 6,
+        "hash": "sha256:d69a4d6c2851ab0cd3203e49bdcd49f07df2099fb67403b60d0e05184511de06",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 0,
+        "move": "took 5 red from the center → row 5 + first-player marker",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            5
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "hash": "sha256:39a5bb6a396db6263f968d6b30ea0e1eedd7825d3255299d4fdd8f35389dcc97",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 1,
+        "move": "took 4 black from the center → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            5
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "hash": "sha256:57038832e9461eafcbd2e1f7206f6a5f6548cf7200b64e21b5e2e70c962f5f6d",
+        "round": 0,
+        "scores": [
+          0,
+          0
+        ],
+        "current": 0,
+        "move": "took 2 yellow from the center → row 3",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            0,
+            5
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 9,
+        "hash": "sha256:4e15a35ff59b6edb8e79f56f9b8ae96a240e113b306a45952e78bb9faf147b5a",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 1,
+        "move": "took 2 teal from the center → row 5",
+        "counts": [
+          [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "hash": "sha256:385942a642564db09f6b7a8cfd4945f1b4eb9db8329e11f6f41803948b716674",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 0,
+        "move": "took 1 yellow from factory 2 → row 1",
+        "counts": [
+          [
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 11,
+        "hash": "sha256:37cdbd453faef12a78996e8d8bda9715cc0577c51a87b666e8165d53aa15439a",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 1,
+        "move": "took 2 blue from factory 1 → row 2",
+        "counts": [
+          [
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "hash": "sha256:99a435c55e9055c2a17ae2b570a1171c59abb8f81edd884915add7d7461dab54",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 0,
+        "move": "took 2 teal from the center → row 2 + first-player marker",
+        "counts": [
+          [
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 13,
+        "hash": "sha256:71848277bf51451ce94b5b500a1cd5cc2c22ceacb3d3246de8dcc2a541111fc8",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 1,
+        "move": "took 1 blue from the center → row 1",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 14,
+        "hash": "sha256:9c72453699c529b343e67af4e8198f32aba67064b378b93b1d35c69e5a0cf285",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 0,
+        "move": "took 2 black from factory 5 → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 15,
+        "hash": "sha256:6131d932b36a3d456c7d1365766774b0d8fd2523aabcb4f2783feb7d2b22f205",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 1,
+        "move": "took 4 red from the center → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 16,
+        "hash": "sha256:b051fa5f20a6e20427a3bab865f85c421587b1e092570e9f5181776cc724314d",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 0,
+        "move": "took 1 yellow from factory 4 → row 3",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 17,
+        "hash": "sha256:9f94d315ec22bfedad236d3095985a3cf360146af3791c3115ca074e7be3e2b6",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 1,
+        "move": "took 3 teal from the center → row 5",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 18,
+        "hash": "sha256:0ff046294d3e24c3b9c7d68541957e34627dfc1dfffb6ba6bc8ccedb0b0f3826",
+        "round": 1,
+        "scores": [
+          3,
+          2
+        ],
+        "current": 0,
+        "move": "took 2 yellow from factory 3 → row 5",
+        "counts": [
+          [
+            1,
+            2,
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 19,
+        "hash": "sha256:88e9adf7bde443be3a9c4f8673b94a773a25c80bfbd6e4d9d789d91f29a67e96",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 1,
+        "move": "took 2 blue from the center → row 3",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 20,
+        "hash": "sha256:7a01519b1a0b1c357ab2a761711a66f692d8c9503b2128026bec77c3e1ef06a0",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 0,
+        "move": "took 2 yellow from factory 1 → row 2",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 21,
+        "hash": "sha256:687245e50c7fd8c226f7a1b224a9a0caacbbc4cab907888e778b20ebf5e6aeb8",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 1,
+        "move": "took 1 red from factory 2 → row 1",
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 22,
+        "hash": "sha256:4b83d689e969c0313e0d6cce40d99ca6263f3a28891d9fbfc5f64332feed9fe8",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 0,
+        "move": "took 1 red from factory 4 → row 1",
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 23,
+        "hash": "sha256:1b97e26b23636c501d5e71fd95d9a8f5f09e117a6115d9b74306d39ec35064e8",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 1,
+        "move": "took 3 teal from the center → row 3 + first-player marker",
+        "counts": [
+          [
+            1,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 24,
+        "hash": "sha256:da0094dd33d41d61433cea9bdb6760a4adae5e0b2fcec01b82ac2ef713464365",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 0,
+        "move": "took 3 black from the center → row 3",
+        "counts": [
+          [
+            1,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 25,
+        "hash": "sha256:363001e85b9cffb741637342c73c9760e8c41da637921b2b189f7c381fd7a3ae",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 1,
+        "move": "took 2 teal from factory 5 → row 2",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 26,
+        "hash": "sha256:0cd60d92925017118f672d0327644b50fadbe58945cf5b23b544fd8858a5b5c2",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 0,
+        "move": "took 1 black from factory 3 → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 27,
+        "hash": "sha256:a220e5e8982bfd7167e1fba41ce3e243c3fa5c6ce04ed3e78926644d8c285406",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 1,
+        "move": "took 1 black from the center → row 5",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 28,
+        "hash": "sha256:8e43b99b84b32c986a890f6efcaff7e0c0480cd2d9dbe2327853f851e4f3d223",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 0,
+        "move": "took 1 red from the center → the floor line",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 29,
+        "hash": "sha256:46ac393ea9507e2b038ddd8a868c612ed7797f2feb7d4d8512aff308d3c3b429",
+        "round": 2,
+        "scores": [
+          11,
+          10
+        ],
+        "current": 1,
+        "move": "took 1 teal from the center → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 30,
+        "hash": "sha256:314ea7db00cd17e7b75d55f59015179bc247edfac9abc3c6e64ef09aee15a859",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 0,
+        "move": "took 4 blue from the center → the floor line",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 31,
+        "hash": "sha256:b25d38dbfb5af1886e51e7cd583ab617c59e68d7cf702637f0cf9eabc0dfc2b4",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 1,
+        "move": "took 2 yellow from factory 4 → row 2",
+        "counts": [
+          [
+            0,
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 32,
+        "hash": "sha256:b982c5ca89b2516769d5e54fb28d478a672483072e05f7d141754e1d363013e5",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 0,
+        "move": "took 2 red from the center → row 2 + first-player marker",
+        "counts": [
+          [
+            0,
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 33,
+        "hash": "sha256:2978e0aadde0898c72618ef111ca4e1e0c1ff9f17d97b09641f9bf8210e4e04b",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 1,
+        "move": "took 1 black from factory 1 → row 1",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 34,
+        "hash": "sha256:8e1b8952f5ae6dc31bf60c39e15b7d206971be9ebd798278a59eb80948b7e8b3",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 0,
+        "move": "took 1 black from factory 2 → row 1",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            0,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 35,
+        "hash": "sha256:10650702512dcf02aadaa187fcbaaa92fbded11e4849349946a4f44187554fb1",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 1,
+        "move": "took 1 teal from the center → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            0,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 36,
+        "hash": "sha256:43bb201914a4d8de40831ff86fbf33991a1a1e5dff49b26207995dc97d21f622",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 0,
+        "move": "took 2 teal from factory 3 → row 3",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 37,
+        "hash": "sha256:4cb2302d4dcc257d4b5dce18a307bff18e25b3ea658e51dfaa5b0ede5f31b4dc",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 1,
+        "move": "took 2 teal from factory 5 → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            3,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 38,
+        "hash": "sha256:b90ea6e76e5debd8fb835e1a12930c4255dbf4133aae4da0c5a96f5299cbe2ba",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 0,
+        "move": "took 1 black from the center → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            4,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 39,
+        "hash": "sha256:79273b45d875c3bc52dbd2bfa2cdc73f85ed89ecae5550581c38bc515750d663",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 1,
+        "move": "took 1 yellow from the center → the floor line",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            4,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 40,
+        "hash": "sha256:d1cb07e3699bcccb7be49c48236386242b2875b1243ec42e443be6b7a78f5ae7",
+        "round": 3,
+        "scores": [
+          23,
+          13
+        ],
+        "current": 0,
+        "move": "took 3 blue from the center → the floor line",
+        "counts": [
+          [
+            1,
+            2,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            4,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 41,
+        "hash": "sha256:2cb622852fa381f33d21ecf26fae95beae873fe5294ef646adf29fe0a3b31114",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 1,
+        "move": "took 4 red from the center → row 3 (1 to the floor)",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 42,
+        "hash": "sha256:6a77404e52814a2535d1d7370afd0a7cf717bed170d368d11b33e7c9ac08ea33",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 0,
+        "move": "took 1 teal from factory 1 → row 3",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 43,
+        "hash": "sha256:641ca6e8b451ef72f5a3778271b554268dea4f9cae458bd83daa5fa6d0289bbd",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 1,
+        "move": "took 1 teal from factory 4 → row 1",
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 44,
+        "hash": "sha256:67461389a242ffdbf7eacc3f3fc3f808a98619728a33e4204525a28b139358ee",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 0,
+        "move": "took 2 black from the center → row 2 + first-player marker",
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            0,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 45,
+        "hash": "sha256:0a1b7d3f2b9e2010878dc0472d6951c9c9bc5fa07bef7c8a48210686430c4dc5",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 1,
+        "move": "took 3 yellow from the center → row 3",
+        "counts": [
+          [
+            1,
+            0,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            0,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 46,
+        "hash": "sha256:67c20ab44cd7efa21caea67579cfc109e64aa4a1da17b2a2f67d2be0db410c67",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 0,
+        "move": "took 2 blue from factory 2 → row 4",
+        "counts": [
+          [
+            1,
+            0,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 47,
+        "hash": "sha256:ca470028783b2fc32d0768df9ffe9d313ef226f300d1c1cc1434da2dce345a9f",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 1,
+        "move": "took 2 red from the center → row 2",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 48,
+        "hash": "sha256:8649e2e3824a1ffb6a4d80673564e764eadb658aeb88bd1f744504d9aed0bed0",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 0,
+        "move": "took 2 yellow from factory 3 → row 5",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            2,
+            4
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 49,
+        "hash": "sha256:c08e5998374b17f2e6304df3a4de09e282dc229778e35b2f52042f606beafab9",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 1,
+        "move": "took 1 blue from factory 5 → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            2,
+            4
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 50,
+        "hash": "sha256:a725b0f78a4425f40c557f2a680baec966ab64c18fbddd17c3b132af597db470",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 0,
+        "move": "took 1 blue from the center → row 4",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 51,
+        "hash": "sha256:038eae8e40be15acefd3c9f5386703be03ab38fb1bddbefd7677cc13f92d9baf",
+        "round": 4,
+        "scores": [
+          40,
+          20
+        ],
+        "current": 1,
+        "move": "took 2 black from the center → row 5",
+        "counts": [
+          [
+            1,
+            2,
+            3,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 52,
+        "hash": "sha256:6bdb50b9d6cc131dbc36edffd96987ff8549e50c254027cef010dc27d3a38d17",
+        "round": 4,
+        "scores": [
+          76,
+          39
+        ],
+        "current": 1,
+        "move": "took 3 yellow from the center → row 5 (2 to the floor)",
+        "counts": [
+          [
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "floor": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "final": {
+      "scores": [
+        76,
+        39
+      ],
+      "walls": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pl_color": [
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          3
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ]
+      ],
+      "pl_count": [
+        [
+          0,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "floor": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "round_index": 4,
+      "is_terminal": true,
+      "exhausted": false,
+      "outcome": 1
+    },
+    "actions_sha256": "sha256:25ca73ac7fac6c41421c9ce8ac11f69d3de4ee5a878e7903799e51f1584f4eea",
+    "state_sha256": "sha256:f5f08bfa1e60501f7f35e6d4b279ff6b253c530f23e68cc13a89ede2b89a66b2",
+    "observed_hash": "sha256:1145d91b28444d16dd0f21a22ee98234f8df89ca23d955fd21e52a543133546e",
+    "rounds": [
+      {
+        "round": 0,
+        "players": [
+          {
+            "seat": 0,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 1,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 4,
+                "color": 3,
+                "color_name": "black",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 1
+              },
+              {
+                "row": 3,
+                "col": 1,
+                "color": 3,
+                "color_name": "black",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 3
+              }
+            ],
+            "tiling_points": 3,
+            "carried_rows": [
+              {
+                "row": 2,
+                "color": 0,
+                "count": 1
+              },
+              {
+                "row": 4,
+                "color": 4,
+                "count": 2
+              }
+            ],
+            "floor": {
+              "tiles": [],
+              "marker": false,
+              "occupied": 0,
+              "penalty": 0,
+              "slot_penalties": []
+            },
+            "score_before": 0,
+            "score_after": 3,
+            "delta": 3
+          },
+          {
+            "seat": 1,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 0,
+                "color": 0,
+                "color_name": "blue",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 1,
+                "color": 0,
+                "color_name": "blue",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 1
+              },
+              {
+                "row": 4,
+                "col": 1,
+                "color": 2,
+                "color_name": "red",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 4
+              }
+            ],
+            "tiling_points": 3,
+            "carried_rows": [
+              {
+                "row": 2,
+                "color": 1,
+                "count": 2
+              }
+            ],
+            "floor": {
+              "tiles": [],
+              "marker": true,
+              "occupied": 1,
+              "penalty": -1,
+              "slot_penalties": [
+                -1
+              ]
+            },
+            "score_before": 0,
+            "score_after": 2,
+            "delta": 2
+          }
+        ],
+        "game_over": false,
+        "next_first_player": 1,
+        "scores_after": [
+          3,
+          2
+        ],
+        "labels": [
+          "You",
+          "1-ply AI"
+        ],
+        "sides": [
+          "human",
+          "ai"
+        ]
+      },
+      {
+        "round": 1,
+        "players": [
+          {
+            "seat": 0,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 0,
+                "color": 0,
+                "color_name": "blue",
+                "points": 2,
+                "h_run": 2,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 1,
+                "color": 0,
+                "color_name": "blue",
+                "points": 2,
+                "h_run": 1,
+                "v_run": 2,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 2,
+                "color": 0,
+                "color_name": "blue",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 2
+              },
+              {
+                "row": 3,
+                "col": 0,
+                "color": 2,
+                "color_name": "red",
+                "points": 2,
+                "h_run": 2,
+                "v_run": 1,
+                "discarded": 3
+              },
+              {
+                "row": 4,
+                "col": 3,
+                "color": 4,
+                "color_name": "teal",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 4
+              }
+            ],
+            "tiling_points": 8,
+            "carried_rows": [],
+            "floor": {
+              "tiles": [],
+              "marker": false,
+              "occupied": 0,
+              "penalty": 0,
+              "slot_penalties": []
+            },
+            "score_before": 3,
+            "score_after": 11,
+            "delta": 8
+          },
+          {
+            "seat": 1,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 1,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 4,
+                "h_run": 2,
+                "v_run": 2,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 0,
+                "color": 4,
+                "color_name": "teal",
+                "points": 4,
+                "h_run": 2,
+                "v_run": 2,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 3,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 1,
+                "h_run": 1,
+                "v_run": 1,
+                "discarded": 2
+              }
+            ],
+            "tiling_points": 9,
+            "carried_rows": [
+              {
+                "row": 3,
+                "color": 3,
+                "count": 2
+              },
+              {
+                "row": 4,
+                "color": 1,
+                "count": 2
+              }
+            ],
+            "floor": {
+              "tiles": [],
+              "marker": true,
+              "occupied": 1,
+              "penalty": -1,
+              "slot_penalties": [
+                -1
+              ]
+            },
+            "score_before": 2,
+            "score_after": 10,
+            "delta": 8
+          }
+        ],
+        "game_over": false,
+        "next_first_player": 1,
+        "scores_after": [
+          11,
+          10
+        ],
+        "labels": [
+          "You",
+          "1-ply AI"
+        ],
+        "sides": [
+          "human",
+          "ai"
+        ]
+      },
+      {
+        "round": 2,
+        "players": [
+          {
+            "seat": 0,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 2,
+                "color": 2,
+                "color_name": "red",
+                "points": 3,
+                "h_run": 3,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 0,
+                "color": 4,
+                "color_name": "teal",
+                "points": 4,
+                "h_run": 2,
+                "v_run": 2,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 1,
+                "color": 4,
+                "color_name": "teal",
+                "points": 6,
+                "h_run": 2,
+                "v_run": 4,
+                "discarded": 2
+              }
+            ],
+            "tiling_points": 13,
+            "carried_rows": [
+              {
+                "row": 3,
+                "color": 4,
+                "count": 1
+              },
+              {
+                "row": 4,
+                "color": 3,
+                "count": 1
+              }
+            ],
+            "floor": {
+              "tiles": [],
+              "marker": true,
+              "occupied": 1,
+              "penalty": -1,
+              "slot_penalties": [
+                -1
+              ]
+            },
+            "score_before": 11,
+            "score_after": 23,
+            "delta": 12
+          },
+          {
+            "seat": 1,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 2,
+                "color": 2,
+                "color_name": "red",
+                "points": 3,
+                "h_run": 3,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 2,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 5,
+                "h_run": 3,
+                "v_run": 2,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 0,
+                "color": 3,
+                "color_name": "black",
+                "points": 3,
+                "h_run": 1,
+                "v_run": 3,
+                "discarded": 2
+              }
+            ],
+            "tiling_points": 11,
+            "carried_rows": [
+              {
+                "row": 3,
+                "color": 3,
+                "count": 3
+              },
+              {
+                "row": 4,
+                "color": 1,
+                "count": 2
+              }
+            ],
+            "floor": {
+              "tiles": [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              "marker": false,
+              "occupied": 5,
+              "penalty": -8,
+              "slot_penalties": [
+                -1,
+                -1,
+                -2,
+                -2,
+                -2
+              ]
+            },
+            "score_before": 10,
+            "score_after": 13,
+            "delta": 3
+          }
+        ],
+        "game_over": false,
+        "next_first_player": 0,
+        "scores_after": [
+          23,
+          13
+        ],
+        "labels": [
+          "You",
+          "1-ply AI"
+        ],
+        "sides": [
+          "human",
+          "ai"
+        ]
+      },
+      {
+        "round": 3,
+        "players": [
+          {
+            "seat": 0,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 3,
+                "color": 3,
+                "color_name": "black",
+                "points": 4,
+                "h_run": 4,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 2,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 6,
+                "h_run": 3,
+                "v_run": 3,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 4,
+                "color": 2,
+                "color_name": "red",
+                "points": 2,
+                "h_run": 1,
+                "v_run": 2,
+                "discarded": 2
+              },
+              {
+                "row": 3,
+                "col": 2,
+                "color": 4,
+                "color_name": "teal",
+                "points": 7,
+                "h_run": 3,
+                "v_run": 4,
+                "discarded": 3
+              }
+            ],
+            "tiling_points": 19,
+            "carried_rows": [
+              {
+                "row": 4,
+                "color": 3,
+                "count": 1
+              }
+            ],
+            "floor": {
+              "tiles": [
+                1,
+                2
+              ],
+              "marker": false,
+              "occupied": 2,
+              "penalty": -2,
+              "slot_penalties": [
+                -1,
+                -1
+              ]
+            },
+            "score_before": 23,
+            "score_after": 40,
+            "delta": 17
+          },
+          {
+            "seat": 1,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 3,
+                "color": 3,
+                "color_name": "black",
+                "points": 4,
+                "h_run": 4,
+                "v_run": 1,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 3,
+                "color": 2,
+                "color_name": "red",
+                "points": 7,
+                "h_run": 4,
+                "v_run": 3,
+                "discarded": 1
+              },
+              {
+                "row": 3,
+                "col": 1,
+                "color": 3,
+                "color_name": "black",
+                "points": 2,
+                "h_run": 1,
+                "v_run": 2,
+                "discarded": 3
+              }
+            ],
+            "tiling_points": 13,
+            "carried_rows": [
+              {
+                "row": 2,
+                "color": 4,
+                "count": 2
+              },
+              {
+                "row": 4,
+                "color": 1,
+                "count": 2
+              }
+            ],
+            "floor": {
+              "tiles": [
+                0,
+                0,
+                0
+              ],
+              "marker": true,
+              "occupied": 4,
+              "penalty": -6,
+              "slot_penalties": [
+                -1,
+                -1,
+                -2,
+                -2
+              ]
+            },
+            "score_before": 13,
+            "score_after": 20,
+            "delta": 7
+          }
+        ],
+        "game_over": false,
+        "next_first_player": 1,
+        "scores_after": [
+          40,
+          20
+        ],
+        "labels": [
+          "You",
+          "1-ply AI"
+        ],
+        "sides": [
+          "human",
+          "ai"
+        ]
+      },
+      {
+        "round": 4,
+        "players": [
+          {
+            "seat": 0,
+            "tiles": [
+              {
+                "row": 0,
+                "col": 4,
+                "color": 4,
+                "color_name": "teal",
+                "points": 8,
+                "h_run": 5,
+                "v_run": 3,
+                "discarded": 0
+              },
+              {
+                "row": 1,
+                "col": 3,
+                "color": 2,
+                "color_name": "red",
+                "points": 7,
+                "h_run": 5,
+                "v_run": 2,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 3,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 7,
+                "h_run": 4,
+                "v_run": 3,
+                "discarded": 2
+              }
+            ],
+            "tiling_points": 22,
+            "carried_rows": [
+              {
+                "row": 3,
+                "color": 0,
+                "count": 1
+              },
+              {
+                "row": 4,
+                "color": 3,
+                "count": 3
+              }
+            ],
+            "floor": {
+              "tiles": [],
+              "marker": false,
+              "occupied": 0,
+              "penalty": 0,
+              "slot_penalties": []
+            },
+            "score_before": 40,
+            "score_after": 62,
+            "delta": 22
+          },
+          {
+            "seat": 1,
+            "tiles": [
+              {
+                "row": 1,
+                "col": 4,
+                "color": 3,
+                "color_name": "black",
+                "points": 5,
+                "h_run": 5,
+                "v_run": 1,
+                "discarded": 1
+              },
+              {
+                "row": 2,
+                "col": 1,
+                "color": 4,
+                "color_name": "teal",
+                "points": 7,
+                "h_run": 2,
+                "v_run": 5,
+                "discarded": 2
+              },
+              {
+                "row": 4,
+                "col": 0,
+                "color": 1,
+                "color_name": "yellow",
+                "points": 2,
+                "h_run": 2,
+                "v_run": 1,
+                "discarded": 4
+              }
+            ],
+            "tiling_points": 14,
+            "carried_rows": [
+              {
+                "row": 3,
+                "color": 0,
+                "count": 3
+              }
+            ],
+            "floor": {
+              "tiles": [
+                1,
+                1
+              ],
+              "marker": true,
+              "occupied": 3,
+              "penalty": -4,
+              "slot_penalties": [
+                -1,
+                -1,
+                -2
+              ]
+            },
+            "score_before": 20,
+            "score_after": 30,
+            "delta": 10
+          }
+        ],
+        "game_over": true,
+        "next_first_player": 1,
+        "scores_after": [
+          76,
+          39
+        ],
+        "labels": [
+          "You",
+          "1-ply AI"
+        ],
+        "sides": [
+          "human",
+          "ai"
+        ]
+      }
+    ],
+    "scoring": {
+      "winner": 0,
+      "winner_side": "human",
+      "headline": "You win!",
+      "scores": [
+        76,
+        39
+      ],
+      "bonuses": [
+        {
+          "seat": 0,
+          "rows": 2,
+          "row_points": 4,
+          "cols": 0,
+          "col_points": 0,
+          "colors": 1,
+          "color_points": 10,
+          "total": 14,
+          "score_before_bonus": 62,
+          "final_score": 76
+        },
+        {
+          "seat": 1,
+          "rows": 1,
+          "row_points": 2,
+          "cols": 1,
+          "col_points": 7,
+          "colors": 0,
+          "color_points": 0,
+          "total": 9,
+          "score_before_bonus": 30,
+          "final_score": 39
+        }
+      ],
+      "exhausted": false,
+      "rounds_played": 5
+    },
+    "run_file": "submissions/runs/ext_js_azul_ludometer_opening_seed_303_tas_alphabeta_v1_seed303.json",
+    "capture": {
+      "requests": {
+        "/": "sha256:93c7d123cc319ddda12515427141d4f52e8d8dbdbe78adac1fa0824b8050c5fb",
+        "/css/style.css": "sha256:3003f2c73e7502e36c3a65b82dd9ec7b00f90df02dba41e42f14397bc24246bf",
+        "/js/analytics.js": "sha256:8330344edd9ab20e21f6571ea9965f668b4d8c6eaa592c1c8b64a2b89562a507",
+        "/js/app.js": "sha256:964a36774eb234f43cf7d539349ce10dd50760008915a3e8c00c5443bca960fd",
+        "/js/engine.js": "sha256:05a7befaa7b07c84e00c0eec97981abc1086bf1808bf221ef7381aaff6b1278b",
+        "/js/game.js": "sha256:4acab5eb8f9d0f2575892401a70d614511780d8b512c1f167c28a732ff7d7dd1",
+        "/js/net.js": "sha256:c396cdea9588dbf2c0e4f17bbe4e05639b048e8a5b0c9babf4f37138b2000441",
+        "/js/record.js": "sha256:c3ca928e9db0c1e53903dd43348981a69c7d279ba161e142912d1c96d6c2511b",
+        "/js/report.js": "sha256:74c521618a567f1080bcb5427949f1e9dd7f7e7b391f4c30f2c2a59789a50d91",
+        "/js/upload.js": "sha256:18ba680230d46774ef0229ea991ee7da159b43c7d05d028a10edb6845b4857ec",
+        "/ui/animate.js": "sha256:a323bae0311009fd4a6d41a6bbea5d04b8c56b5aefd24386fd6ce973701d932b",
+        "/ui/board.css": "sha256:944a7ee4c662026a56892788c3573090dc6d2b20ec0f72376c4aaecb02093d87",
+        "/ui/board.js": "sha256:3c3854cf8b33bd855b478068c2d4d2ae8f61fb0f6eaa940af797fca01998c700",
+        "/ui/confirm.js": "sha256:36ae5c0e3dc30081a6d2706a159cb4f7c564d8699d73499f145bdffd7c0e916b",
+        "/ui/dom.js": "sha256:2588455d53eae5d02319d09a1b4572b632838743672bac02d2d549a3eeaa7d55",
+        "/ui/history.js": "sha256:5e264bedb209beb44d4567b2bb99eac8be192af9ee473fc1c0215c8434807bd0",
+        "/ui/layout.js": "sha256:07241c79b71a40f24e6739823a80631cd052c89ba2bf72078911ee429fc3b36b",
+        "/ui/log.js": "sha256:4cf2204a5d9cdaca16006fb38e2c67f169ad022f258aadcb02b11ce110e1bb3b",
+        "/ui/popups.js": "sha256:1bf8f02a6b928bccf2254c03fbb037cf601c88505bbf4a043df34b8d96a81e5c",
+        "/ui/scoring.js": "sha256:33dcfe151446c6ef1110928a4cd9fad31f94650b71e5ca91e7f89275cdc16e61",
+        "/ui/settings.js": "sha256:208b1e7304694836800bb3e3b8f63d43127ee917ae6e8bd2b9a1c07d4ee46908",
+        "/ui/status.js": "sha256:66dfe08879c7b1a8bd41503bb2e681b1572ac2cf0445ddbe60a4b2190b1a9ae1",
+        "/ui/theme.css": "sha256:f8cad9f588eaf6309246829ff5f0c1792ec65cff054504cb754146c1781e1d72"
+      },
+      "denied": [],
+      "errors": [],
+      "browser": "161.0.8219.4"
+    }
+  }
+}

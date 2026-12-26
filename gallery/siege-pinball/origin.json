@@ -1,0 +1,125 @@
+{
+  "rng_seed": 0,
+  "level_id": "siege_tas_v2",
+  "agent_id": "tas_v2_fine_timing_search",
+  "final_score": 20694600,
+  "metric_label": "pinball_score (higher_is_better)",
+  "frames_or_moves": 10800,
+  "tick_rate_hz": 60,
+  "game_id": "ext_js_siege_pinball",
+  "source": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+  "run_file": "submissions/runs/ext_js_siege_pinball_siege_tas_v2.json",
+  "run_sha256": "sha256:7f28f5c33fc968b091a3669b2c3a47027b8148d88092d52cb801f124dfc778e2",
+  "determinism_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+  "observed_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+  "version": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+  "actions_sha256": "sha256:075674041a841ad62238dc9081999162a8a62eebc5c74fbfea4f378f612d4b9d",
+  "action_digest_in_run": true,
+  "receipt_sha256": "sha256:c469c314ed859ee47f2a5665ecb5c8816fdcef57e29bd5e11c3b59c408243031",
+  "capture_script_sha256": "sha256:0b2656276930092a7ba82bb72bb598a66f7859f081398351bd5f97e2776f2537",
+  "capture": "上游 site/app.js 离屏绘制 Siege 台面，保留原始贴图与光效。按 (t+1)/60 秒设定视觉时钟。",
+  "frame_indexing": "t 从 0 开始，先应用输入，再记录该步结束后的状态与画面。",
+  "limitations": "截图只到首次攻城，原版画布不含网页计分栏。帧号从 0 起算。榜单在 10,800 步截分，此时首球仍在场。核验只覆盖 Siege 台面。",
+  "frames": [
+    {
+      "n": 18,
+      "text": "蓄力 18 帧后松杆，银球沿右侧发射道升起",
+      "path": "gallery/siege-pinball/000018.png",
+      "sha256": "sha256:39dcba7c51f4f1ff93aea505901cb5ecbbfa9f5757dbea16ba36ca76255ad538"
+    },
+    {
+      "n": 68,
+      "text": "撞亮左上方的弹跳柱，拿到首个 100 分",
+      "path": "gallery/siege-pinball/000068.png",
+      "sha256": "sha256:820a35d5ff202c5026f526524dfaa080b86a127dbc3e1e379a116e8a36849725"
+    },
+    {
+      "n": 228,
+      "text": "双挡板抬起，左挡板把球挑回场内",
+      "path": "gallery/siege-pinball/000228.png",
+      "sha256": "sha256:9d7881de0ffeaae9c446ef7a82cef536e69a4cbd2bf4b24f63ef3ec533d2a26e"
+    },
+    {
+      "n": 234,
+      "text": "第三面盾牌倒下，城门打开",
+      "path": "gallery/siege-pinball/000234.png",
+      "sha256": "sha256:95fc4b549ffba44e916da4fb24c93d6fb3c365451edf6ddab854182ec2441167"
+    },
+    {
+      "n": 276,
+      "text": "首次攻城加 10,000 分，三面盾牌复位",
+      "path": "gallery/siege-pinball/000276.png",
+      "sha256": "sha256:0e19ffe6e0e99e8f551e48206a0bd52df7f235eafc4731fbdf73e052c510e61d"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_siege_pinball_siege_tas_v2.json",
+    "run_sha256": "sha256:7f28f5c33fc968b091a3669b2c3a47027b8148d88092d52cb801f124dfc778e2",
+    "observed_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+    "actions_sha256": "sha256:075674041a841ad62238dc9081999162a8a62eebc5c74fbfea4f378f612d4b9d",
+    "score": 20694600,
+    "steps": 10800,
+    "report": "pinball_probes.json",
+    "report_sha256": "sha256:d3c0e420b4a540250671849faf5f243718a868a10900a1341479d0eacb9db46d",
+    "protocol": "Direct engine, two original replays. Unranked variants shift one event by one 60 Hz tick. Other events keep absolute timing. Stop at gameOver or original cap. Tick indices start at zero.",
+    "original": {
+      "game_id": "ext_js_siege_pinball",
+      "commit": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+      "table": "siege",
+      "ticks": 10800,
+      "score": 20694600,
+      "actions_sha256": "sha256:075674041a841ad62238dc9081999162a8a62eebc5c74fbfea4f378f612d4b9d",
+      "state_sha256": "sha256:17e467d3ccd08246fa01ae2273932a676c36b2914519072e910a8c4896cae74a",
+      "determinism_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+      "phase": "playing",
+      "firstDrain": null,
+      "drains": 0,
+      "keeps": 63,
+      "ballsLeft": 3
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "arch": "x64",
+      "os": "darwin"
+    }
+  },
+  "original_pngs": {
+    "frame-00018.png": "sha256:39dcba7c51f4f1ff93aea505901cb5ecbbfa9f5757dbea16ba36ca76255ad538",
+    "frame-00068.png": "sha256:820a35d5ff202c5026f526524dfaa080b86a127dbc3e1e379a116e8a36849725",
+    "frame-00228.png": "sha256:9d7881de0ffeaae9c446ef7a82cef536e69a4cbd2bf4b24f63ef3ec533d2a26e",
+    "frame-00234.png": "sha256:95fc4b549ffba44e916da4fb24c93d6fb3c365451edf6ddab854182ec2441167",
+    "frame-00276.png": "sha256:0e19ffe6e0e99e8f551e48206a0bd52df7f235eafc4731fbdf73e052c510e61d"
+  },
+  "original_trace_hashes": {
+    "trace.json": "sha256:270fd12703ba8f1837d533d296b727b7a92ac8998bb4b2a6c51878966a2577c5"
+  },
+  "capture_recheck_sha256": "sha256:2db0c7d846f10b89f662197404abc497b1a9f95dcfb7ec65ea1894809e2fdcd7",
+  "scope": "本包核对既有回放收据、原运行和图像字节。轨迹摘要与原图摘要分别校验。未重新运行游戏或渲染画面。",
+  "key_inputs": [
+    {
+      "frame": 18,
+      "input": "t=0–17 按住弹射杆，t=18 松开",
+      "result": "蓄力 18 帧（0.30 秒），达到满蓄力的 27.27%。球从右侧发射道起飞，首步结束时纵向速度为 -4383.3 单位/秒。"
+    },
+    {
+      "frame": 68,
+      "input": "保持全松开，沿用 t=18 的输入",
+      "result": "首次撞击弹跳柱，纵向速度从 +844.5 变为 −2127.1 单位/秒。第 1 级弹跳柱奖励 100 分，总分升至 100。"
+    },
+    {
+      "frame": 228,
+      "input": "同时按下左右挡板，保持 10 帧，t=238 松开",
+      "result": "只有左挡板触球，法向接近速度约 3993 单位/秒。球的纵向速度由 +245.7 变为 −5794.0 单位/秒，这次触球本身没有加分。"
+    },
+    {
+      "frame": 234,
+      "input": "继续按住左右挡板，沿用 t=228 的输入",
+      "result": "第 117、143 帧已分别击倒 0、1 号靶。此时 2 号靶被击倒，得 500 分，总分从 3650 升至 4150，城门打开。"
+    },
+    {
+      "frame": 276,
+      "input": "t=238 松开双挡板后保持无输入",
+      "result": "第 259 帧撞上侧弹板得 50 分，随后穿过城门，首次攻城得 10000 分。总分从 4450 升至 14450，三靶复位，攻城等级升至 2。"
+    }
+  ]
+}

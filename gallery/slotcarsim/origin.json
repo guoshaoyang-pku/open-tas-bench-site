@@ -1,0 +1,55 @@
+{
+  "game_id": "ext_js_slotcarsim",
+  "run_file": "submissions/runs/ext_js_slotcarsim_daytonaSweep_mpc_beam_tas.json",
+  "run_sha256": "sha256:3f476761b06426991dd75b6ce6023d9e0c3dbd74052e66b7fe1e42daf13a7ce0",
+  "source": "a92a13b837835f26bb9b06623c7a4cb1b0f93dcd",
+  "actions_sha256": "sha256:621159fa688b2a327ce2fb92f679fae9cad7145e7250a7d98bb11a57d1dab2ff",
+  "rng_seed": 1,
+  "level_id": "daytonaSweep_lane0_3lap",
+  "agent_id": "mpc_beam_tas",
+  "final_score": 575,
+  "metric_label": "ticks",
+  "frames_or_moves": 575,
+  "tick_rate_hz": 120,
+  "determinism_hash": "sha256:2a0e2cd9c8b8f439b74e1ad4ef8a557b79fe100d0b414929ce15e5523c4c7346",
+  "receipt_sha256": "sha256:76dbbf33d6da0b51585257947c3ffa5020e24e9ac89a4ceb8ef68cb8dcfa4b46",
+  "version": "a92a13b837835f26bb9b06623c7a4cb1b0f93dcd",
+  "capture": "Upstream src/render/scene.ts, low quality, table and chase cameras. Three.js 0.186.0 vs 0.185.1 lock.",
+  "limitations": "仅显示原版 WebGL 画布，追车相机在取景时重置。Three.js 版本与锁文件略有差异。第 449、471 步桌面穿入车身，原图留档，未选入图库。",
+  "frame_indexing": "120 Hz, after n actions",
+  "frames": [
+    {
+      "n": 441,
+      "text": "俯视第三圈，准备收油进弯",
+      "path": "gallery/slotcarsim/000441.png",
+      "sha256": "sha256:e7c207311ff566ae95bf7433ae9137d001b96af88aec687ff2b1c1caa04aab16"
+    },
+    {
+      "n": 534,
+      "text": "下桥后最后一步全油门",
+      "path": "gallery/slotcarsim/000534.png",
+      "sha256": "sha256:c76c2729529542b0c4f28be535f3a1df79b16f2d51f66805f851fe817f603d65"
+    },
+    {
+      "n": 575,
+      "text": "计圈器记录第三圈完成",
+      "path": "gallery/slotcarsim/000575.png",
+      "sha256": "sha256:e0d03f09d7c6f4bd42a4244e7e6af66cc5252e3672739f9825c8fe544bb24f55"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_slotcarsim_daytonaSweep_mpc_beam_tas.json",
+    "run_sha256": "sha256:3f476761b06426991dd75b6ce6023d9e0c3dbd74052e66b7fe1e42daf13a7ce0",
+    "sources": [
+      "harness/adapters/ext_js_slotcarsim/adapter.mjs"
+    ],
+    "observed_hash": "sha256:2a0e2cd9c8b8f439b74e1ad4ef8a557b79fe100d0b414929ce15e5523c4c7346",
+    "steps": 575,
+    "score": 575,
+    "finished": true,
+    "actions_sha256": "sha256:621159fa688b2a327ce2fb92f679fae9cad7145e7250a7d98bb11a57d1dab2ff",
+    "stable": true,
+    "exact": true
+  },
+  "scope": "A replay hash measures the benchmark simulation, not rendered pixels."
+}

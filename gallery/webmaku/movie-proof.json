@@ -1,0 +1,372 @@
+{
+  "id": "webmaku",
+  "game_id": "ext_js_webmaku",
+  "run_file": "submissions/runs/ext_js_webmaku_rolling_beam_graze.json",
+  "run_sha256": "sha256:56d3b85bb91a2e189360808e1c0a6d20ed249252d34304f2903f5be366b43aeb",
+  "source": "186f14400a661b0d5338334a6ffc2321dc66e724",
+  "determinism_hash": "sha256:594a260205b650224c73b0e4ae01ff1bc7e7dde4e771653bb6183c4d9f74fd72",
+  "observed_hash": "sha256:594a260205b650224c73b0e4ae01ff1bc7e7dde4e771653bb6183c4d9f74fd72",
+  "movie_path": "gallery/webmaku/webmaku.mp4",
+  "video_sha256": "sha256:19ef2f68c0308dcfb5149b4189bc1c5c2f29cb2239b9c760fca597d1680dec24",
+  "frames": 2758,
+  "fps": 60.0,
+  "duration_s": 45.96666666666667,
+  "text": "60 Hz，六阶段共 2,758 步，用时 45.967 秒。每步记录一帧，最后一帧通关。分数与擦弹计数在游戏画布外，单独记录。",
+  "receipt_sha256": "sha256:e987f1b7b918bcca633807f7bc46792ad56825b2547b5d656ba7c6eaaa901366",
+  "capture_receipt": {
+    "id": "webmaku",
+    "game_id": "ext_js_webmaku",
+    "run_file": "submissions/runs/ext_js_webmaku_rolling_beam_graze.json",
+    "run_sha256": "sha256:56d3b85bb91a2e189360808e1c0a6d20ed249252d34304f2903f5be366b43aeb",
+    "observed_hash": "sha256:594a260205b650224c73b0e4ae01ff1bc7e7dde4e771653bb6183c4d9f74fd72",
+    "determinism_hash": "sha256:594a260205b650224c73b0e4ae01ff1bc7e7dde4e771653bb6183c4d9f74fd72",
+    "adapter_hash": "sha256:594a260205b650224c73b0e4ae01ff1bc7e7dde4e771653bb6183c4d9f74fd72",
+    "matched": true,
+    "source": "186f14400a661b0d5338334a6ffc2321dc66e724",
+    "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+    "actions_sha256": "sha256:1ff264fd496a34332edab7dbba04a3aa526b4d774562ac47ae8e319193d2dd7c",
+    "client_trajectory_sha256": "sha256:724d44343ea6800d55c76f3db3d8b8ded10d5def7740d779fb47660b7fe3e271",
+    "hash_semantics": {
+      "run_sha256": "Exact benchmark submission JSON bytes.",
+      "observed_hash": "SHA-256 of compact JSON capture.payload in adapter key order, independently built from audited Chromium native state, supplied masks and IDs. Matches leaderboard determinism_hash and Node runEpisode. Excludes raw bullets and pixels.",
+      "client_trajectory_sha256": "Exact UTF-8 state.jsonl bytes for 2758 browser observations, LF after each line.",
+      "sha256": "Exact movie.mp4 bytes including faststart container."
+    },
+    "movie": "movie.mp4",
+    "sha256": "sha256:19ef2f68c0308dcfb5149b4189bc1c5c2f29cb2239b9c760fca597d1680dec24",
+    "bytes": 19493885,
+    "frames": 2758,
+    "fps": 60,
+    "duration": 45.96666666666667,
+    "width": 768,
+    "height": 896,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio": false,
+    "faststart": true,
+    "atom_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 32242,
+      "mdat": 32250
+    },
+    "timing": {
+      "unit": "seconds",
+      "tick_rate_hz": 60,
+      "frame_index_base": 0,
+      "tick_base": 1,
+      "mapping": "Tick n applies actions[n-1], then native update and draw. Frame index n-1 has PTS (n-1)/60 s and interval [(n-1)/60,n/60). Gallery labels show n/60 s.",
+      "clock_ms": "n*1000/60+1e-6",
+      "duration_exact": "2758/60",
+      "first_tick": 1,
+      "last_tick": 2758,
+      "first_pts": 0,
+      "last_pts": 2757000,
+      "time_base": "1/60000",
+      "pts_step": 1000,
+      "terminal_pts_seconds": 45.95,
+      "terminal_hold_frames": 0
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "start": 1,
+        "start_graze": 0,
+        "peak": 51,
+        "peak_tick": 360,
+        "end": 443,
+        "end_graze": 3,
+        "earned_graze": 3,
+        "end_score": 1030
+      },
+      {
+        "phase": 2,
+        "start": 444,
+        "start_graze": 3,
+        "peak": 67,
+        "peak_tick": 810,
+        "end": 855,
+        "end_graze": 15,
+        "earned_graze": 12,
+        "end_score": 2150
+      },
+      {
+        "phase": 3,
+        "start": 856,
+        "start_graze": 15,
+        "peak": 139,
+        "peak_tick": 1272,
+        "end": 1322,
+        "end_graze": 40,
+        "earned_graze": 25,
+        "end_score": 3400
+      },
+      {
+        "phase": 4,
+        "start": 1323,
+        "start_graze": 40,
+        "peak": 170,
+        "peak_tick": 1530,
+        "end": 1835,
+        "end_graze": 82,
+        "earned_graze": 42,
+        "end_score": 4820
+      },
+      {
+        "phase": 5,
+        "start": 1836,
+        "start_graze": 82,
+        "peak": 204,
+        "peak_tick": 2160,
+        "end": 2282,
+        "end_graze": 115,
+        "earned_graze": 33,
+        "end_score": 6150
+      },
+      {
+        "phase": 6,
+        "start": 2283,
+        "start_graze": 115,
+        "peak": 238,
+        "peak_tick": 2520,
+        "end": 2758,
+        "end_graze": 161,
+        "earned_graze": 46,
+        "end_score": 7610
+      }
+    ],
+    "final_score": 7610,
+    "graze": 161,
+    "deaths": 0,
+    "boss_killed": 6,
+    "victory": true,
+    "terminal": {
+      "tick": 2758,
+      "mask": 18,
+      "x": 391.5,
+      "y": 842.5,
+      "focus": false,
+      "cooldown": 3,
+      "boss_hp": 0,
+      "boss_killed": 6,
+      "graze": 161,
+      "score": 7610,
+      "enemy_count": 222,
+      "shot_count": 12,
+      "game_over": false,
+      "victory": true
+    },
+    "terminal_hud": [
+      "graze: 161",
+      "boss: CLEAR",
+      "score: 7610 (boss*1000+graze*10)"
+    ],
+    "verification": {
+      "png_pairs": 2758,
+      "unique_source_png": 2758,
+      "gallery_exact_ticks": [
+        304,
+        733,
+        1117,
+        1561,
+        2176,
+        2520,
+        2528,
+        2758
+      ],
+      "hud_ticks": 2758,
+      "client_state_ticks": 2758,
+      "decoded_frames": 2758,
+      "independent_direct_decode_match": true,
+      "unique_decoded_yuv420p": 2758,
+      "pts_verified": 2758,
+      "native_vs_decoded_yuv420p_psnr_db": {
+        "average": 56.397822,
+        "min": 52.760611,
+        "max": 72.56882
+      },
+      "rgb_sample_count": 30,
+      "native_vs_decoded_rgb_sample_psnr_db": {
+        "average": 34.420116,
+        "min": 32.015642,
+        "max": 42.489785
+      },
+      "correct_tick_beats_neighbors": 2758,
+      "min_advantage_over_adjacent_db": 19.59,
+      "min_advantage_tick": 20,
+      "peak_enemy_count": 238,
+      "peak_tick": 2520,
+      "projectile_batches": 46,
+      "exactly_equal_node_chromium_batches": 1,
+      "projectile_cross_runtime": {
+        "examined_enemy_samples": 351342,
+        "examined_shot_samples": 29083,
+        "max_position_error": 1.0231815394945443e-11,
+        "max_velocity_error": 1.3322676295501878e-15
+      }
+    },
+    "limitations": [
+      "Canvas only. Graze, score and boss: CLEAR are separate DOM values recorded in hud.jsonl. Native Canvas shows Congratulations! on tick 2758 only. No added hold.",
+      "Read-only closure observer in a separate replay. All its Canvas PNGs and HUD values match the unmodified render replay. External leaderboard provides inputs and summary, not a full trajectory.",
+      "Unrounded Chromium and Node projectile batches differ in 45 of 46 batches due to floating-point arithmetic. The leaderboard summary excludes those coordinates.",
+      "H.264 yuv420p is lossy. PNG equality refers to source captures and gallery. Full-frame PSNR uses matching BT.709 limited-range YUV420 conversion. RGB measurements include chroma subsampling and apply to the retained samples."
+    ],
+    "files": {
+      "capture.json": "sha256:c3583df6a10ac96d39322ce8340d85921e872e139c4f949afe905a17c3841889",
+      "state.jsonl": "sha256:724d44343ea6800d55c76f3db3d8b8ded10d5def7740d779fb47660b7fe3e271",
+      "hud.jsonl": "sha256:59db89436cd7f299ba2196e25bc5cfb9f46ac9f3fb2a8ea394fa578a2012d2f3",
+      "png.jsonl": "sha256:a6f4b7b6cb27db04e01481d0eb574403ab63651cca97add0712d14834ae8fd2f",
+      "projectiles.json": "sha256:abc3982b0b429657ad10d0051258c005d552fe6fc34653ef4c1f34ef3b2a0cf5",
+      "samples.json": "sha256:009a65fc5455bc7339f49449b869b8c2f6ee25edfb32fa25a4aa54d5252449e1",
+      "ffprobe.json": "sha256:d3396045af690c4e11b68e63c276d347e47bac0ddeb9e86ee5d912cdaaa39dea",
+      "pts.json": "sha256:b1127ab57616d16fe8c916468352b2f6a9172b506fc7f0c47bfd8f927b190efd",
+      "decoded.framehash": "sha256:40b54f2937f46fa1a088dc68d6d29ae611f188331eb140e488dd35db17cfa40c",
+      "psnr.log": "sha256:07894027bf6a77795f80cd8b5987d6e0a1f6dbfa3af6207a144bf082dc69d61d",
+      "previous.log": "sha256:10dfa755a653d767bbcd230249acfc684d2bdb48ee446ab09ca1b45264cf08e2",
+      "next.log": "sha256:4b3280cc2def66bfe99d2b19b4d6fb3d8734e0d7d90caeae8d2a3fe587917a31",
+      "rgb.log": "sha256:127c729ce1a134773ffe736b60564594551b1a1ce2dab721ac9be1f1965aefb8",
+      "readback.log": "sha256:6e4c8fbac115e801e6ffcb56fc569a49b7ced73bbffd7a1a8c163152da8abdfa",
+      "rgb-summary.log": "sha256:288fbd94c4e19e7a1d8057de45be1b695677ae4efdaf681202a0ce471cc23bcb",
+      "capture.mjs": "sha256:279be6172deab2fc0a103ba85ee94227c759508a33980033f5b534f53421843a",
+      "env.sh": "sha256:cb2e6d9ae290d77b9babc1ee80efd09c944ff13b878f3d58fc2abe838467156c",
+      "encode.sh": "sha256:2fb9dab9dc8f0a0ea2f81cf2f2db4fe67a883a5c0fe2e134904747d7d5afbe63",
+      "readback.sh": "sha256:ffec4a8490ab92097c943fcea9e8cb8259e3b8fd0f12d3ae8660ca4a71e2fbb1",
+      "alignment.sh": "sha256:083d3e6b343005d7fd89465bea7f56efa9b0fb5f8be8abbdfecb9d90721995e8",
+      "verify.sh": "sha256:d9d71fb9f676a47825e2d7f00151bc5a78deaad8a2922aca57ed01930da2ae96",
+      "check.py": "sha256:fb92c53e5b084cb8e92aaab1be0fe9b73cdc05536a34acb0ba4ffa33b958e06e"
+    }
+  },
+  "independent_checks": {
+    "id": "webmaku",
+    "sha256": "sha256:19ef2f68c0308dcfb5149b4189bc1c5c2f29cb2239b9c760fca597d1680dec24",
+    "size": 19493885,
+    "boxes": [
+      {
+        "offset": 0,
+        "size": 32,
+        "type": "ftyp"
+      },
+      {
+        "offset": 32,
+        "size": 32210,
+        "type": "moov"
+      },
+      {
+        "offset": 32242,
+        "size": 8,
+        "type": "free"
+      },
+      {
+        "offset": 32250,
+        "size": 19461635,
+        "type": "mdat"
+      }
+    ],
+    "frames": 2758,
+    "width": 768,
+    "height": 896,
+    "fps": 60.0,
+    "duration_s": 45.96666666666667,
+    "simulation_s": 45.96666666666667,
+    "sim_hz": 60,
+    "ticks": 2758,
+    "packet_pts_verified": 2758,
+    "decoded_frames": 2758,
+    "decoded_yuv420p_unique": 2758,
+    "adjacent_identical_frame0": [],
+    "keyframes": 49,
+    "samples": 10,
+    "png_comparisons": 8,
+    "max_gallery_rgb_mae": 2.3839881533668157,
+    "marks": [
+      {
+        "tick": 1,
+        "simulation_s": 0.016666666666666666,
+        "label": "第 1 阶段",
+        "phase": 1,
+        "through_tick": 443,
+        "end_score": 1030,
+        "graze": 3,
+        "frame0": 0,
+        "shown_tick": 1,
+        "pts_s": 0.0
+      },
+      {
+        "tick": 444,
+        "simulation_s": 7.4,
+        "label": "第 2 阶段",
+        "phase": 2,
+        "through_tick": 855,
+        "end_score": 2150,
+        "graze": 15,
+        "frame0": 443,
+        "shown_tick": 444,
+        "pts_s": 7.383333333333334
+      },
+      {
+        "tick": 856,
+        "simulation_s": 14.266666666666667,
+        "label": "第 3 阶段",
+        "phase": 3,
+        "through_tick": 1322,
+        "end_score": 3400,
+        "graze": 40,
+        "frame0": 855,
+        "shown_tick": 856,
+        "pts_s": 14.25
+      },
+      {
+        "tick": 1323,
+        "simulation_s": 22.05,
+        "label": "第 4 阶段",
+        "phase": 4,
+        "through_tick": 1835,
+        "end_score": 4820,
+        "graze": 82,
+        "frame0": 1322,
+        "shown_tick": 1323,
+        "pts_s": 22.033333333333335
+      },
+      {
+        "tick": 1836,
+        "simulation_s": 30.6,
+        "label": "第 5 阶段",
+        "phase": 5,
+        "through_tick": 2282,
+        "end_score": 6150,
+        "graze": 115,
+        "frame0": 1835,
+        "shown_tick": 1836,
+        "pts_s": 30.583333333333332
+      },
+      {
+        "tick": 2283,
+        "simulation_s": 38.05,
+        "label": "第 6 阶段",
+        "phase": 6,
+        "through_tick": 2758,
+        "end_score": 7610,
+        "graze": 161,
+        "frame0": 2282,
+        "shown_tick": 2283,
+        "pts_s": 38.03333333333333
+      },
+      {
+        "tick": 2520,
+        "simulation_s": 42.0,
+        "label": "238 发敌弹",
+        "frame0": 2519,
+        "shown_tick": 2520,
+        "pts_s": 41.983333333333334
+      },
+      {
+        "tick": 2758,
+        "simulation_s": 45.96666666666667,
+        "label": "六阶段通关，擦弹 161 次",
+        "frame0": 2757,
+        "shown_tick": 2758,
+        "pts_s": 45.95
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "rng_seed": 42,
+  "level_id": "asteroidal_lander_cool_spot",
+  "agent_id": "tas_traj_opt_mpc",
+  "final_score": 6134,
+  "metric_label": "fuel_remaining_pct",
+  "frames_or_moves": 2391,
+  "tick_rate_hz": 60,
+  "game_id": "ext_js_asteroidal_lander",
+  "source": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "run_file": "submissions/runs/ext_js_asteroidal_lander_tas_fuel_opt_seed42.json",
+  "run_sha256": "sha256:acc1b2f28255a9c4da2fc679038aee0c487d0695ea4797e116794c1184234e5b",
+  "determinism_hash": "sha256:26cf5519cb87e50e09eb9ed50fc272901b56ec78f6a47a512bc31acdc778735d",
+  "observed_hash": "sha256:26cf5519cb87e50e09eb9ed50fc272901b56ec78f6a47a512bc31acdc778735d",
+  "version": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "actions_sha256": "sha256:dae019b75dd3b7a093e645a81813af8b2b3a53db5ad961b1af04845d9ebc0522",
+  "action_digest_in_run": false,
+  "receipt_sha256": "sha256:47cd72eafe75de5572949184f3898f72c836e1852e438f6ac52c588050da5fa1",
+  "capture_script_sha256": "sha256:00f3edcf458d7cde2d2463ba0fb69f0b8a2b504b1842b86db777a2b632365626",
+  "capture": "上游场景、相机、纹理与仪表在 Skia 离屏画布绘制，保留种子 42 的初始条件。",
+  "frame_indexing": "帧号从 1 开始，每帧对应一次输入执行后的状态。画面速度为速率，碰撞阈值按速度向量变化量判定。",
+  "limitations": "按榜单固定初始朝向和地形种子。原版画布只绘制选定时刻，末图截于重启提示出现前。平台编号和得分取自回放记录，仪表只显示飞行数据。",
+  "frames": [
+    {
+      "n": 40,
+      "text": "左转调整朝向，主发动机还未点火",
+      "path": "gallery/lander-seed42/000040.png",
+      "sha256": "sha256:c05254f453b4ee0d2e549884a5c0f65fbd58c8c3e3dc40c061b76f033389f100"
+    },
+    {
+      "n": 694,
+      "text": "连续点火 340 帧，速度降到每秒 5.77 米",
+      "path": "gallery/lander-seed42/000694.png",
+      "sha256": "sha256:4ee6faec2beaf233cfd21d2beddab9c5e5a29ff7a2384330710779475cbd4c00"
+    },
+    {
+      "n": 2160,
+      "text": "离地 41.7 米，满推力向左转",
+      "path": "gallery/lander-seed42/002160.png",
+      "sha256": "sha256:cf572e63f353d1e68e01958e6f0f1b899e8ec0df65bf48088d76002d48983e5d"
+    },
+    {
+      "n": 2215,
+      "text": "首次触地，碰撞后仍以每秒 16.4 米移动",
+      "path": "gallery/lander-seed42/002215.png",
+      "sha256": "sha256:f4254c64e0b6f745bb92dbf4239952ae85c34d7725cd57aa8e180cb82caf50dd"
+    },
+    {
+      "n": 2391,
+      "text": "在 160 号平台停稳，损伤为零",
+      "path": "gallery/lander-seed42/002391.png",
+      "sha256": "sha256:1b62105161394ec3447e5a77b008129520d89a1505871f1fc3be0e594682e7d9"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_asteroidal_lander_tas_fuel_opt_seed42.json",
+    "run_sha256": "sha256:acc1b2f28255a9c4da2fc679038aee0c487d0695ea4797e116794c1184234e5b",
+    "observed_hash": "sha256:26cf5519cb87e50e09eb9ed50fc272901b56ec78f6a47a512bc31acdc778735d",
+    "actions_sha256": "sha256:dae019b75dd3b7a093e645a81813af8b2b3a53db5ad961b1af04845d9ebc0522",
+    "score": 6134,
+    "steps": 2391,
+    "report": "flight_probes.json",
+    "report_sha256": "sha256:f360e3fda1851426b97d68039110751ea1025f8f555e56717de43b892c32f7a7",
+    "protocol": "Original recorded actions replayed twice. Changes unranked. Tick indices start at zero. Stop at the last original input or earlier terminal event. Running/timeout does not prove eventual failure.",
+    "original": {
+      "outcome": "landed_cool_spot",
+      "ticks": 2391,
+      "impact": 0.04680246,
+      "remaining_fuel_pct": 61.3444,
+      "pad": 160,
+      "omega": 1.8634e-07,
+      "speed": 1.498e-05,
+      "score_at_horizon": 6134
+    }
+  },
+  "original_pngs": {
+    "tick-0040.png": "sha256:c05254f453b4ee0d2e549884a5c0f65fbd58c8c3e3dc40c061b76f033389f100",
+    "tick-0694.png": "sha256:4ee6faec2beaf233cfd21d2beddab9c5e5a29ff7a2384330710779475cbd4c00",
+    "tick-2160.png": "sha256:cf572e63f353d1e68e01958e6f0f1b899e8ec0df65bf48088d76002d48983e5d",
+    "tick-2215.png": "sha256:f4254c64e0b6f745bb92dbf4239952ae85c34d7725cd57aa8e180cb82caf50dd",
+    "tick-2391.png": "sha256:1b62105161394ec3447e5a77b008129520d89a1505871f1fc3be0e594682e7d9"
+  },
+  "original_trace_hashes": {
+    "trace.jsonl.gz": "sha256:a1eca5b370357483441016b6d7ac75c1b92710c58738326e04d800d5fe703b95"
+  },
+  "capture_recheck_sha256": "sha256:2db0c7d846f10b89f662197404abc497b1a9f95dcfb7ec65ea1894809e2fdcd7",
+  "scope": "本包核对既有回放收据、原运行和图像字节。轨迹摘要与原图摘要分别校验。未重新运行游戏或渲染画面。",
+  "key_inputs": [
+    {
+      "frame": 40,
+      "input": "L",
+      "result": "开局持续左转，角速度达到 -0.000200 rad/ms，主发动机尚未点火。此时高度 918.1 m。"
+    },
+    {
+      "frame": 694,
+      "input": "UR",
+      "result": "第 355–694 帧连续推力 340 帧，第 414 帧达到满油门。速度从第 354 帧的 128.615 降至 5.774 m/s，下一帧松开主推力。"
+    },
+    {
+      "frame": 2160,
+      "input": "UL",
+      "result": "第 1840–1911 帧短推后停推 32 帧，第 1944 帧再次点火。此时满推并左转，离地 41.71 m，速度 52.675 m/s。"
+    },
+    {
+      "frame": 2215,
+      "input": "UD",
+      "result": "保持满推并请求角速度阻尼，首次触地。碰撞前后速率分别为 39.750 和 16.436 m/s。速度向量变化量 0.04680246 低于硬着陆阈值 0.05，此帧尚未停稳。"
+    },
+    {
+      "frame": 2391,
+      "input": "D",
+      "result": "主推力关闭，输入阻尼。第 56 个接触帧在 160 号平台停稳，速度 0.008989 m/s，剩余燃料 61.3444%，损伤 0。"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "game_id": "ext_js_web_game_td",
+  "run_file": "submissions/runs/ext_js_web_game_td_lv3_spiral_tas_beam_upgrade_v1.json",
+  "rng_seed": 20260493,
+  "level_id": "lv3_spiral",
+  "agent_id": "tas_beam_upgrade_v1",
+  "final_score": 10,
+  "metric_label": "Waves cleared",
+  "frames_or_moves": 7975,
+  "tick_rate_hz": 60,
+  "determinism_hash": "sha256:f2dee2e054abfa2f43d66aac30ea7e45b1e09bd1b8aec33a9abcbc25df684820",
+  "run_sha256": "sha256:53544a09d0fa961ee695dffb591debd229845d789ffc46c59e01457994cecb0c",
+  "source": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "version": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "actions_sha256": "sha256:b8c87cdd062a65376b2c7a3e9c9d32f7bbddf566507d8ee5992402c1699bad1f",
+  "receipt_sha256": "sha256:9aa4b54ed95cd45e4c308fe0d8c6f0616f9991128a61482ce94d41e71158c9e6",
+  "capture": "Unmodified upstream GameEngine.tick at 60 Hz, GameEngine.getRenderSnapshot and Renderer.render on offscreen Canvas2D. Gold, lives, counts and geometry compared against the separate adapter. Selected frames precede the first measured mismatch. No React overlays.",
+  "limitations": "原版引擎与原版画布只展示第 70–820 步。第 853 步原版有 20 金，榜单适配器有 45 金。第 1,010 步原版无法建塔。完整成绩和摘要取自适配器。角落帧率按虚拟时钟计算。",
+  "frame_indexing": "Number of completed 1/60 second ticks, after commands at the indicated tick. Position checks to six decimal places. The simulation clock also drives the game's FPS label.",
+  "frames": [
+    {
+      "n": 70,
+      "text": "两名敌人从左上角进入，三座箭塔排在拐角",
+      "path": "gallery/web-game-td-spiral/000070.png",
+      "sha256": "sha256:fa6298286c6386cf7431096e0b830f5de55d34e67a795e146026213d243039dd"
+    },
+    {
+      "n": 250,
+      "text": "前锋进入箭塔之间，连续出现 20 点伤害",
+      "path": "gallery/web-game-td-spiral/000250.png",
+      "sha256": "sha256:fd95be72daac34581c9d1fd2acbe62fa6246e82459cfd753e6a07e77da18c474"
+    },
+    {
+      "n": 480,
+      "text": "九名敌人分布在两段直道上，前锋已接近底边",
+      "path": "gallery/web-game-td-spiral/000480.png",
+      "sha256": "sha256:ac9f6f4d0a98da2a04ac664d2bd007dc086d9c0d0a332e99dee15b7575a5ee7e"
+    },
+    {
+      "n": 580,
+      "text": "第一名敌人漏过防线，基地剩余 19 点生命",
+      "path": "gallery/web-game-td-spiral/000580.png",
+      "sha256": "sha256:ec32e1f9214a0bd8d79f7c470dabdd4298cb9cc199412936c29071907f3667ee"
+    },
+    {
+      "n": 740,
+      "text": "右侧直道出现 10 金奖励，三名敌人仍在前进",
+      "path": "gallery/web-game-td-spiral/000740.png",
+      "sha256": "sha256:f02ba26b040f0ba868c87b837a9cadd9a66f3a6c9abc26f19ce684a7b2bd06bd"
+    },
+    {
+      "n": 820,
+      "text": "最后一名敌人转入终点前的短直道",
+      "path": "gallery/web-game-td-spiral/000820.png",
+      "sha256": "sha256:16cfc5321514e944bd38cb7143d76756cb67417d7222276b6f0669c3ca3fd38d"
+    }
+  ],
+  "dimensions": [
+    640,
+    480
+  ],
+  "observed_hash": "sha256:f2dee2e054abfa2f43d66aac30ea7e45b1e09bd1b8aec33a9abcbc25df684820",
+  "adapter_replay": {
+    "observed_hash": "sha256:f2dee2e054abfa2f43d66aac30ea7e45b1e09bd1b8aec33a9abcbc25df684820",
+    "score": 10,
+    "steps": 7975,
+    "verifier_sha256": "sha256:30c685fbf5114b8cd035be2e3d3993d67cc09edaa6d6fdaedf49c1849b3018e9",
+    "exact": true,
+    "result": {
+      "status": "win",
+      "solved": true,
+      "waves_cleared": 10,
+      "total_waves": 10,
+      "lives_remaining": 1,
+      "starting_life": 20,
+      "gold_spent": 1250,
+      "money_remaining": 1510,
+      "score": 1610,
+      "enemies_spawned": 135,
+      "enemies_killed": 116,
+      "enemies_leaked": 19,
+      "final_path_length": 26,
+      "towers_count": 25,
+      "valid_actions": 35,
+      "invalid_actions": 0,
+      "ticks": 7975,
+      "state_sha256": "sha256:d1aed65176c83386b336bbfe90222d5a05f6380be16f65235d0c4430fa0b9f6b"
+    }
+  },
+  "scope": "The observed hash covers the benchmark simulation. PNG bytes and input file have separate SHA-256 digests.",
+  "capture_evidence": {
+    "upstream": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "renderer": "GameEngine.getRenderSnapshot() -> Renderer.render(), original upstream game and original sprites",
+    "adapter_sha256": "sha256:5350be81ab9ddfdfae090d26035f1a20eeb413d38ecaf30ac43206d13c4a8a90",
+    "capture_sha256": "sha256:835e9787be9507ce64f1d5c2bd8ed3ea4711546a54155d04d47b53d11d019204",
+    "canvas_version": "1.2.1",
+    "node": "v26.3.0",
+    "action_count": 35,
+    "archive_sha256": "sha256:27c9f7a6afbf7a7975f5e157c1bebe9a91a3400f80c00d291da98d1fa0f13c31",
+    "renderer_sha256": "sha256:785d3b697e410a01f9684f6c0df1ed7b868ecba5e0874d10a80561763b54f18b",
+    "game_engine_sha256": "sha256:0f1e461ddf900f46e12a4bf7ff75d8cf5c7def28d8778763cae0c90889314c56",
+    "hash_scope": "Full offline benchmark adapter only. Unmodified upstream play is limited to prefix.",
+    "firstDelta": {
+      "tick": 853,
+      "upstream": [
+        "betweenWaves",
+        20,
+        12,
+        3,
+        0,
+        0
+      ],
+      "adapter": [
+        "betweenWaves",
+        45,
+        12,
+        3,
+        0,
+        0
+      ]
+    },
+    "firstFailed": {
+      "action": {
+        "tick": 1010,
+        "type": "placeTower",
+        "towerType": "archer",
+        "x": 9,
+        "y": 2
+      },
+      "after": {
+        "tick": 1010,
+        "upstream": [
+          "playing",
+          35,
+          12,
+          3,
+          5,
+          0
+        ],
+        "adapter": [
+          "playing",
+          10,
+          12,
+          4,
+          5,
+          0
+        ]
+      }
+    },
+    "firstGeometryDifference": 1010,
+    "samples": [
+      {
+        "n": 70,
+        "sha256": "sha256:fa6298286c6386cf7431096e0b830f5de55d34e67a795e146026213d243039dd",
+        "state_sha256": "sha256:a95259f663da0b497f83f1572a243a0754afd8d88ffdcc6c77d44adecaa67078",
+        "towers": 3,
+        "enemies": 2,
+        "projectiles": 0,
+        "particles": 0,
+        "lives": 20,
+        "gold": 0,
+        "damageNumbers": 0
+      },
+      {
+        "n": 250,
+        "sha256": "sha256:fd95be72daac34581c9d1fd2acbe62fa6246e82459cfd753e6a07e77da18c474",
+        "state_sha256": "sha256:2e8614e035ed777e6b8956a8e4670d73cf7b110c8dcf030761ac8f090f6cf4d0",
+        "towers": 3,
+        "enemies": 6,
+        "projectiles": 0,
+        "particles": 10,
+        "lives": 20,
+        "gold": 0,
+        "damageNumbers": 3
+      },
+      {
+        "n": 480,
+        "sha256": "sha256:ac9f6f4d0a98da2a04ac664d2bd007dc086d9c0d0a332e99dee15b7575a5ee7e",
+        "state_sha256": "sha256:c43cc804a99ed261a7ab6d630bbe8de333cbd7ed86147b8a9e724360d48f86bc",
+        "towers": 3,
+        "enemies": 9,
+        "projectiles": 1,
+        "particles": 10,
+        "lives": 20,
+        "gold": 10,
+        "damageNumbers": 3
+      },
+      {
+        "n": 580,
+        "sha256": "sha256:ec32e1f9214a0bd8d79f7c470dabdd4298cb9cc199412936c29071907f3667ee",
+        "state_sha256": "sha256:90167d412c518b5851af5b9531ac3e315c7b2dc42ab9a700515c2e0d6ae11722",
+        "towers": 3,
+        "enemies": 8,
+        "projectiles": 1,
+        "particles": 0,
+        "lives": 19,
+        "gold": 10,
+        "damageNumbers": 3
+      },
+      {
+        "n": 740,
+        "sha256": "sha256:f02ba26b040f0ba868c87b837a9cadd9a66f3a6c9abc26f19ce684a7b2bd06bd",
+        "state_sha256": "sha256:f17bcd45a92163f7cfa4e92f7ba91dacf3cea786091b177882764c5c8625d0ba",
+        "towers": 3,
+        "enemies": 3,
+        "projectiles": 0,
+        "particles": 25,
+        "lives": 15,
+        "gold": 20,
+        "damageNumbers": 4
+      },
+      {
+        "n": 820,
+        "sha256": "sha256:16cfc5321514e944bd38cb7143d76756cb67417d7222276b6f0669c3ca3fd38d",
+        "state_sha256": "sha256:40152238f8a22fe23edb85667603c8e57d0aeb3cef73d354c08df7f96871c5d7",
+        "towers": 3,
+        "enemies": 1,
+        "projectiles": 0,
+        "particles": 0,
+        "lives": 13,
+        "gold": 20,
+        "damageNumbers": 0
+      }
+    ]
+  }
+}

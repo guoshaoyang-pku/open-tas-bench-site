@@ -1,0 +1,190 @@
+{
+  "schema": "otb-garage-film-receipt-v1",
+  "id": "garage-w77-auto-254",
+  "status": "independent_unranked",
+  "leaderboard": false,
+  "mode": "automatic",
+  "existing_receipt_path": "gallery/garage-w77-auto-254/receipt.json",
+  "existing_receipt_sha256": "sha256:47c78dcd6c0a2ff747e0bc1e23a89af2a26d7e2e51ab90fdc30641296f713da7",
+  "source": {
+    "repository": "https://github.com/NewKrok/nape-js",
+    "commit": "b6b0e867a670ed8678446a91bc281c66500d8a9d",
+    "license": "MIT plus original Nape notice (upstream/LICENSE)",
+    "files": {
+      "LICENSE": "90bf8f7d5ccbe1ca761e8a8746a31f9097647dd2fcc7dd94e6b0b6d8915fd179",
+      "docs/demo-page.js": "21d6005a9afc5f9b30bd65976dad824290addcb9aadf2b5b23709c3eb64610b7",
+      "docs/demo-runner.js": "ab5bf3cca832a223d83c1c90753fbc142a1f50ac7197bfdc636c103e817c204a",
+      "docs/demos/contraption-garage.js": "f1ff81fcc5546824d2f1aabc54c362bfdbb7e8d1a6dd1c898ef821a47233ee31",
+      "docs/renderer.js": "102412702be6c0adae379519c3fdbf693415b9c92f36d89d2ee88dc35f0ffd4c",
+      "docs/renderers/canvas2d-adapter.js": "ef4449ed9fb8678a48d4efa11efaa5122ce0bcb02ba4379ce7d6967544d33cf7",
+      "docs/renderers/shared-colors.js": "2d0377a48b594cc1a5d82cb133a1e27184367be36d44ba16e4c01034fb5ec4e8",
+      "docs/style.css": "c43ed69607cdf2d77751cb5459dfc5ebc5d2c906c0739cf7fc4bbba7ea6a3542",
+      "docs/walls.js": "ba51dafa71947ee8b51014ed72259ef72a4592ea4bed2de3182adc4c1783848f",
+      "docs/worker-bridge.js": "09b86732b5169eb9e851a6b68c3c48a8387b9426f91a601c1e6eff6a2ae8f4bf",
+      "packages/nape-js/package.json": "3a9fd6e74cc80abbb17034c9a088ec110f99f1771510bc9cf96d8ec9323970ec"
+    }
+  },
+  "runtime": {
+    "client": "DemoRunner + Canvas2DAdapter",
+    "engine": "3.43.5",
+    "canvas_version": "1.2.1",
+    "node_version": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "backdrop_hex": "#0a0e14",
+    "backdrop_source": "upstream/docs/style.css (.canvas-wrap background: #0a0e14)",
+    "note": "Unmodified Canvas2DAdapter RGBA output verified bit-for-bit against garagefast gallery PNGs before Porter-Duff source-over compositing onto upstream .canvas-wrap #0a0e14 for opaque H.264 yuv420p encoding."
+  },
+  "input_binding": {
+    "actions_sha256": "sha256:1dbbe1697ef24b0e80a0e4eb793bd25706caec4a6f24a60549f7f5514141a2bc",
+    "trace_sha256": "sha256:3e0291f93d48038c96f849068bc02140b15872d027431664b866b92c79ff0305",
+    "hold_sha256": "sha256:7eef9cc0cbaf55e9bcb095065bbdc00b72247b3bd845b6fba90cefe688d4ec8b",
+    "verified_gallery_anchors": 12
+  },
+  "video": {
+    "path": "gallery/garage-w77-auto-254/garage-w77-auto-254.mp4",
+    "sha256": "sha256:53f945a4b12de88fcb9e68cbb3787b17ce73d9905287d4744e25531c901c89dd",
+    "bytes": 2478507,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "faststart": true,
+    "stream_count": 1,
+    "audio_streams": 0,
+    "width": 900,
+    "height": 500,
+    "fps": 60,
+    "frames": 376,
+    "duration_s": 6.266667,
+    "text": "原版无声录像（60 fps，376 帧，6.267 秒，起始至胜利确认后 2.000 秒）。第 254 步（4.233 秒）货球首次入圈（距中心 36.46 px，球心屏幕 x=863.03，终点圈右半部出界），第 255 步亮起胜利提示。球以高右速冲过终点，第 261 步首次出圈并撞右墙（峰值屏幕 x=926.41），第 277 步弹回圈内、第 339 步再次滚出，胜利状态全程保持。"
+  },
+  "win_trigger": {
+    "goal_center_world": [
+      3194.0,
+      326.0
+    ],
+    "goal_trigger_radius_px": 48.0,
+    "pre_trigger_frame": 253,
+    "pre_trigger_pts_s": 4.216667,
+    "pre_trigger_dist_px": 48.723,
+    "first_trigger_frame": 254,
+    "first_trigger_pts_s": 4.233333,
+    "first_trigger_dist_px": 36.4569,
+    "first_trigger_cargo_world": [
+      3158.207,
+      319.0742,
+      743.1897,
+      19.8837
+    ],
+    "first_trigger_cargo_screen": [
+      863.0319,
+      319.0742
+    ],
+    "first_trigger_camera_x": 2295.1751,
+    "first_trigger_goal_screen_x": 898.8249,
+    "first_trigger_cargo_center_on_screen": true,
+    "first_trigger_cargo_body_on_screen": true,
+    "first_trigger_goal_circle_fully_on_screen": false,
+    "first_trigger_offscreen_clipping_note": "Cargo center (863.03, 319.07) and full 24px body [839.03, 887.03] are on-screen, but goal center is at screen x=898.82 so the right half of the 48px goal circle (up to x=946.82, max pulse 950.66) extends off the 900px right edge.",
+    "win_confirm_frame": 255,
+    "win_confirm_pts_s": 4.25,
+    "win_time_s": 4.233333,
+    "hud_displayed_seconds": "4.2",
+    "prior_route_comparison": {
+      "prior_id": "garage-w77-automatic-stills",
+      "prior_tick": 272,
+      "prior_entry_screen_x": 841.3662,
+      "prior_triggered_offscreen": false
+    }
+  },
+  "post_win_stability": {
+    "video_post_win_frames": 120,
+    "video_post_win_seconds": 2.0,
+    "video_last_frame": 375,
+    "win_phase_held_all_frames": true,
+    "cargo_stays_inside_goal_circle_2s": false,
+    "cargo_bounces_out_of_goal_circle": true,
+    "cargo_stays_inside_goal_circle_10s": false,
+    "goal_circle_exit_frames_in_video": [
+      261,
+      339
+    ],
+    "goal_circle_reentry_frames_in_video": [
+      277
+    ],
+    "first_exit_frame": 261,
+    "first_exit_pts_s": 4.35,
+    "frames_outside_goal_circle_in_video": 53,
+    "min_goal_dist_px_in_2s": 2.3039,
+    "max_goal_dist_px_in_2s": 113.2791,
+    "final_2s_frame": 375,
+    "final_2s_cargo_world": [
+      3080.7422,
+      328.2,
+      -105.8577,
+      0
+    ],
+    "final_2s_cargo_screen": [
+      726.7447,
+      328.2
+    ],
+    "final_2s_goal_dist_px": 113.2791,
+    "final_2s_speed_px_s": 105.8577,
+    "final_2s_in_goal_circle": false,
+    "offscreen_post_win_center_frames": 17,
+    "offscreen_post_win_body_frames": 30,
+    "peak_cargo_screen_x_post_win": 926.4092,
+    "min_cargo_screen_x_post_win": 726.7447,
+    "offscreen_post_win_detail": {
+      "first_center_offscreen_frame": 259,
+      "last_center_offscreen_frame": 275,
+      "peak_frame": 262,
+      "peak_cargo_screen": [
+        926.4092,
+        326.8192
+      ],
+      "peak_cargo_world": [
+        3250.2192,
+        326.8192
+      ],
+      "note": "Post-win rightward overshoot past right edge (x=900) before rebounding off the backstop wall at x=3274."
+    }
+  },
+  "dual_run_verification": {
+    "fresh_processes": 2,
+    "pids": [
+      31199,
+      31358
+    ],
+    "states_identical": true,
+    "raw_rgba_identical": true,
+    "composited_rgba_identical": true,
+    "mp4_bytes_identical": true,
+    "raw_rgba_stream_sha256": "sha256:fe99be7ca6b10b7bc1df07e747b241ca8ef4e4785b28f33b8f8ba85e9a10a9aa",
+    "composited_rgba_stream_sha256": "sha256:b6c5a5135d9994191d28ed20346772f194208be5f60bb1a78b092dc96323c231",
+    "trace_sha256": "sha256:3e0291f93d48038c96f849068bc02140b15872d027431664b866b92c79ff0305",
+    "hold_sha256": "sha256:7eef9cc0cbaf55e9bcb095065bbdc00b72247b3bd845b6fba90cefe688d4ec8b"
+  },
+  "decode_verification": {
+    "strict_decode_frames": 376,
+    "keyframes": 8,
+    "largest_gop": 60,
+    "decoded_framehash_sha256": "sha256:3434df4823d425b61b2fec922b738582ac7ce53af918a38148b310bf7b3e2646",
+    "decoded_yuv_list_sha256": "sha256:4a97108d5a96f65188ebbd710620e3fe42fb4fecf15ec7e8531346665a855a53",
+    "gallery_anchors_compared": 12,
+    "max_gallery_rgb_mae": 2.92335
+  },
+  "files": {
+    "garage-w77-auto-254.mp4": {
+      "path": "gallery/garage-w77-auto-254/garage-w77-auto-254.mp4",
+      "sha256": "sha256:53f945a4b12de88fcb9e68cbb3787b17ce73d9905287d4744e25531c901c89dd"
+    },
+    "timeline.json": {
+      "path": "gallery/garage-w77-auto-254/timeline.json",
+      "sha256": "sha256:439eeddecbd6a2c9fb59b13488c427e02e9d48121f35ebea113f91212605d10e"
+    },
+    "timeline.csv": {
+      "path": "gallery/garage-w77-auto-254/timeline.csv",
+      "sha256": "sha256:34d774320bd4ea567894d38cb2493deb8de47e8fcac13d1aa37d92ec17f4c1f8"
+    }
+  }
+}

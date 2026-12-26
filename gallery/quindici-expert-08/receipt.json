@@ -1,0 +1,1058 @@
+{
+  "id": "quindici-expert-08",
+  "run_file": "submissions/runs/ext_js_quindici_p08_expert_d38_upstream_idastar.json",
+  "game_id": "ext_js_quindici",
+  "source": "af927ecf7f66680360bdc66ca766e6e61e38c6d2",
+  "run_sha256": "sha256:1dde5b7b86b6caf71ac26bd1dba0ffb760754f34f6606adc7285814c5723ebd1",
+  "determinism_hash": "sha256:c9b3184881bb9b00d437f1f891d751e9fd212f1eb6b492e74a85e62a2ea48e79",
+  "coverage": "game",
+  "pixel": false,
+  "unit": "步",
+  "observed_hash": "sha256:c9b3184881bb9b00d437f1f891d751e9fd212f1eb6b492e74a85e62a2ea48e79",
+  "upstream": "justinpobrien/quindici",
+  "source_full": "af927ecf7f66680360bdc66ca766e6e61e38c6d2",
+  "version_blobs_sha256": {
+    "js/puzzle.js": "sha256:2e8da3e3c82ba4abb68045cbf969dc00517deb7524e56eb8dbcaae45996e49a1",
+    "js/scoring.js": "sha256:4be34ceaf730012763dd049af0944950fef9e653561a81620b0b9efbcec160fd",
+    "solver/solverWorker.js": "sha256:85e4f00ea4fac01ca889bbc38de6713f906924e58b0e3445a9f72327f5b0f9b8",
+    "index.html": "sha256:e64621e2e79ad112049663bfcf3324cbf55886ea674b8a46d19c1bd415cbfeb0",
+    "tokens.css": "sha256:a65e021eed8c9c0dbaf262f476cc1b4fea2a06d017072cc62222b8167506ec00",
+    "style.css": "sha256:2200493cfba75af2b9db15f79769f6acb8334084fea7a7331222ba46305eb1cc"
+  },
+  "adapter": "harness/adapters/ext_js_quindici/solver.mjs",
+  "adapter_sha256": "sha256:0600c7a7d35f73a3847b4f5147073060ad74af89d099c7867e35388e33914f9d",
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 460,
+    "height": 460,
+    "top": 0,
+    "right": 460,
+    "bottom": 460,
+    "left": 0
+  },
+  "capture": {
+    "area": {
+      "x": 0,
+      "y": 0,
+      "width": 460,
+      "height": 460
+    },
+    "deviceScaleFactor": 2,
+    "viewport": [
+      1024,
+      760
+    ],
+    "selector": ".board"
+  },
+  "external_requests": 0,
+  "level_id": "p08_expert_d38",
+  "seed": 0,
+  "actions": [
+    10,
+    5,
+    13,
+    10,
+    11,
+    2,
+    5,
+    13,
+    7,
+    14,
+    13,
+    11,
+    2,
+    6,
+    1,
+    2,
+    10,
+    3,
+    8,
+    4,
+    3,
+    7,
+    11,
+    10,
+    6,
+    5,
+    9,
+    13,
+    14,
+    15
+  ],
+  "actions_sha256": "sha256:f44fced97a3e2f72232b6f4b66031eb06212067823fce6607930f00fc83632e4",
+  "steps": [
+    {
+      "n": 0,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          11,
+          0,
+          13,
+          3,
+          2,
+          10,
+          5,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "6148b0d32a5c9e7f",
+        "won": false
+      },
+      "hash": "sha256:dc3be8f286bac95df62a51262a9068f884d0a4f6f2f183ef282a52de5476cabc",
+      "won": false
+    },
+    {
+      "n": 1,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          11,
+          10,
+          13,
+          3,
+          2,
+          0,
+          5,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "6148bad3205c9e7f",
+        "won": false
+      },
+      "hash": "sha256:5998d460ab2981534f15b4a7ba87431280ab12b62f689ec3813dcab1b088bf4f",
+      "won": false
+    },
+    {
+      "n": 2,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          11,
+          10,
+          13,
+          3,
+          2,
+          5,
+          0,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "6148bad3250c9e7f",
+        "won": false
+      },
+      "hash": "sha256:91fc18e33e2f7786d57a4ff0ca1659596fe9152f85c3abaf7e6cf0e3b6efb152",
+      "won": false
+    },
+    {
+      "n": 3,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          11,
+          10,
+          0,
+          3,
+          2,
+          5,
+          13,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "6148ba0325dc9e7f",
+        "won": false
+      },
+      "hash": "sha256:f3935f6fa261b50543d4350b9c57531c6b3c2a87cd38916309b89e4bc9514005",
+      "won": false
+    },
+    {
+      "n": 4,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          11,
+          0,
+          10,
+          3,
+          2,
+          5,
+          13,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "6148b0a325dc9e7f",
+        "won": false
+      },
+      "hash": "sha256:991f6ea100df72d9c8b1108e9ab497b398ab0a86914e3f5cf7735083680f1f94",
+      "won": false
+    },
+    {
+      "n": 5,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          0,
+          11,
+          10,
+          3,
+          2,
+          5,
+          13,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "61480ba325dc9e7f",
+        "won": false
+      },
+      "hash": "sha256:b63c3b87fa5ff3615f99f156286554f7debba7663133a40ab1a0904f62cc81cc",
+      "won": false
+    },
+    {
+      "n": 6,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          11,
+          10,
+          3,
+          0,
+          5,
+          13,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "61482ba305dc9e7f",
+        "won": false
+      },
+      "hash": "sha256:d828f14894cf814ca2f9b1c7acd3b6875042a99787e4891be2d794733718f959",
+      "won": false
+    },
+    {
+      "n": 7,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          11,
+          10,
+          3,
+          5,
+          0,
+          13,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "61482ba350dc9e7f",
+        "won": false
+      },
+      "hash": "sha256:6f132f9a79c4a1accf13eb624f3e713cb2788b94fc2c3aa47bb32ab14f19f96f",
+      "won": false
+    },
+    {
+      "n": 8,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          11,
+          10,
+          3,
+          5,
+          13,
+          0,
+          12,
+          9,
+          14,
+          7,
+          15
+        ],
+        "hex": "61482ba35d0c9e7f",
+        "won": false
+      },
+      "hash": "sha256:e73779f3766162cc6e1bea71536c38dc447c4cb4c8bf6299f39efa0ffe24ef3d",
+      "won": false
+    },
+    {
+      "n": 9,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          11,
+          10,
+          3,
+          5,
+          13,
+          7,
+          12,
+          9,
+          14,
+          0,
+          15
+        ],
+        "hex": "61482ba35d7c9e0f",
+        "won": false
+      },
+      "hash": "sha256:2df49cff6a8f2fcc133c9c14db247b2a2bb31a6430db953ec4edc307dcb850d2",
+      "won": false
+    },
+    {
+      "n": 10,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          11,
+          10,
+          3,
+          5,
+          13,
+          7,
+          12,
+          9,
+          0,
+          14,
+          15
+        ],
+        "hex": "61482ba35d7c90ef",
+        "won": false
+      },
+      "hash": "sha256:d60e944cd7ef1ab7bc27651d2291d40e8e4d3e17a319449cd800374ecc75c46d",
+      "won": false
+    },
+    {
+      "n": 11,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          11,
+          10,
+          3,
+          5,
+          0,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "61482ba3507c9def",
+        "won": false
+      },
+      "hash": "sha256:c28f36e8b0c9e62bc447cf283b908845630af9c5404f3511522959aa1426d657",
+      "won": false
+    },
+    {
+      "n": 12,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          2,
+          0,
+          10,
+          3,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "614820a35b7c9def",
+        "won": false
+      },
+      "hash": "sha256:d888486ef01daf1a8acfa159eacc1b4b1ae1a9641697511a405a48848c5b5be4",
+      "won": false
+    },
+    {
+      "n": 13,
+      "state": {
+        "board": [
+          6,
+          1,
+          4,
+          8,
+          0,
+          2,
+          10,
+          3,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "614802a35b7c9def",
+        "won": false
+      },
+      "hash": "sha256:f126596c5c390822b96849cb9e3c50e4647ccddf7565ee9c351efb35db4dea19",
+      "won": false
+    },
+    {
+      "n": 14,
+      "state": {
+        "board": [
+          0,
+          1,
+          4,
+          8,
+          6,
+          2,
+          10,
+          3,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "014862a35b7c9def",
+        "won": false
+      },
+      "hash": "sha256:240f1197cfc92cad99e9bcba17929fe70c1355bdf95cacaa0a94749143fef3d5",
+      "won": false
+    },
+    {
+      "n": 15,
+      "state": {
+        "board": [
+          1,
+          0,
+          4,
+          8,
+          6,
+          2,
+          10,
+          3,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "104862a35b7c9def",
+        "won": false
+      },
+      "hash": "sha256:836604a16d5e219877f085a6503cb0c83ab14d9bbc3818a0ba4af5b1b67c83d2",
+      "won": false
+    },
+    {
+      "n": 16,
+      "state": {
+        "board": [
+          1,
+          2,
+          4,
+          8,
+          6,
+          0,
+          10,
+          3,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "124860a35b7c9def",
+        "won": false
+      },
+      "hash": "sha256:4238e2cdbcca169759057723a992fb3da7c63d9656d2dc74249c5df533832e28",
+      "won": false
+    },
+    {
+      "n": 17,
+      "state": {
+        "board": [
+          1,
+          2,
+          4,
+          8,
+          6,
+          10,
+          0,
+          3,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12486a035b7c9def",
+        "won": false
+      },
+      "hash": "sha256:9d376801c002c4cf241393192a37c735c9cf79dcf8cc5fe28ce351c198a58de3",
+      "won": false
+    },
+    {
+      "n": 18,
+      "state": {
+        "board": [
+          1,
+          2,
+          4,
+          8,
+          6,
+          10,
+          3,
+          0,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12486a305b7c9def",
+        "won": false
+      },
+      "hash": "sha256:62656f2b1d5d2fab59ce4907fb81ac506dc8ea6748c9972b82ae47d23240eaf5",
+      "won": false
+    },
+    {
+      "n": 19,
+      "state": {
+        "board": [
+          1,
+          2,
+          4,
+          0,
+          6,
+          10,
+          3,
+          8,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12406a385b7c9def",
+        "won": false
+      },
+      "hash": "sha256:502182b96ec0edeaef555819d8831fe0d29f1f41497b4799f3d518f6077371cf",
+      "won": false
+    },
+    {
+      "n": 20,
+      "state": {
+        "board": [
+          1,
+          2,
+          0,
+          4,
+          6,
+          10,
+          3,
+          8,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12046a385b7c9def",
+        "won": false
+      },
+      "hash": "sha256:a16497c74d3933f8dbda674ad699185a82f2247772d5a62f9dc248bbb9d9a5b7",
+      "won": false
+    },
+    {
+      "n": 21,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          10,
+          0,
+          8,
+          5,
+          11,
+          7,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12346a085b7c9def",
+        "won": false
+      },
+      "hash": "sha256:b83bffaa942d083f2e9146a309e9782d0a6cd8ee9f902e013c5c96780d5917d7",
+      "won": false
+    },
+    {
+      "n": 22,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          10,
+          7,
+          8,
+          5,
+          11,
+          0,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12346a785b0c9def",
+        "won": false
+      },
+      "hash": "sha256:0a154f594778961da4d651ce089285c9efb37e67489528804b3ea0489304a8e3",
+      "won": false
+    },
+    {
+      "n": 23,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          10,
+          7,
+          8,
+          5,
+          0,
+          11,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "12346a7850bc9def",
+        "won": false
+      },
+      "hash": "sha256:c396739d49995e19f9bc1ddc09d31393c43f6a31aee2eaed9b5fd681b573d45f",
+      "won": false
+    },
+    {
+      "n": 24,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          0,
+          7,
+          8,
+          5,
+          10,
+          11,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "123460785abc9def",
+        "won": false
+      },
+      "hash": "sha256:fed402fb2b8346c7d8d16ddc0e285dd029593597f4ec0d8b1b3a8c747bd1ecf8",
+      "won": false
+    },
+    {
+      "n": 25,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          0,
+          6,
+          7,
+          8,
+          5,
+          10,
+          11,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "123406785abc9def",
+        "won": false
+      },
+      "hash": "sha256:632a07ffaf069acce7c371beef8d27601af4198c19af78fd7dd7dafa541b023d",
+      "won": false
+    },
+    {
+      "n": 26,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          0,
+          10,
+          11,
+          12,
+          9,
+          13,
+          14,
+          15
+        ],
+        "hex": "123456780abc9def",
+        "won": false
+      },
+      "hash": "sha256:1fbb6f6bfb64be3b9d996af8fde18d2e5dcb13b6fa882b70eaa45864eac10ff4",
+      "won": false
+    },
+    {
+      "n": 27,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          0,
+          13,
+          14,
+          15
+        ],
+        "hex": "123456789abc0def",
+        "won": false
+      },
+      "hash": "sha256:a6af2606a834d1d313ed025e6bf4bd4fe4cc47e4a52db54cef03b0c0416c0835",
+      "won": false
+    },
+    {
+      "n": 28,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          0,
+          14,
+          15
+        ],
+        "hex": "123456789abcd0ef",
+        "won": false
+      },
+      "hash": "sha256:195113580211ec5bf22aca086b4c098c0c0ad0dea9dccaf4456d9336b0dd3ac6",
+      "won": false
+    },
+    {
+      "n": 29,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          0,
+          15
+        ],
+        "hex": "123456789abcde0f",
+        "won": false
+      },
+      "hash": "sha256:9a4cabcb758b7c8ef24fc2ba8d45a7e97b4114fa4864aadbb8faf2911a9820d8",
+      "won": false
+    },
+    {
+      "n": 30,
+      "state": {
+        "board": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          0
+        ],
+        "hex": "123456789abcdef0",
+        "won": true
+      },
+      "hash": "sha256:5bec22904c468f908c74e000db5e6f0f581b94653ede7cc5561a1b0c034bc1d6",
+      "won": true
+    }
+  ],
+  "payload": {
+    "game_id": "ext_js_quindici",
+    "commit_sha": "af927ecf7f66680360bdc66ca766e6e61e38c6d2",
+    "level_id": "p08_expert_d38",
+    "agent_id": "upstream_idastar",
+    "rng_seed": 0,
+    "actions_sha256": "sha256:f44fced97a3e2f72232b6f4b66031eb06212067823fce6607930f00fc83632e4",
+    "state_sha256": "sha256:629360a5007c64d89df7150907b72a9ce6ed7d4bbe85f193311364390dbc5bad"
+  },
+  "images": [
+    {
+      "n": 0,
+      "text": "10、12、14 已经在正确位置。",
+      "path": "gallery/quindici-expert-08/000.png",
+      "sha256": "sha256:845ded3516505921cf83a384bea3be4f5918b0667100e1495fcc7c905609da05",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:dc3be8f286bac95df62a51262a9068f884d0a4f6f2f183ef282a52de5476cabc"
+    },
+    {
+      "n": 4,
+      "text": "先移开 10，让 5 和 13 换到下方。",
+      "path": "gallery/quindici-expert-08/004.png",
+      "sha256": "sha256:ad13a60bb35c666c771ad6d1db0bdbd2a13f6fd6777f06f28c9f72727923b4aa",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:991f6ea100df72d9c8b1108e9ab497b398ab0a86914e3f5cf7735083680f1f94"
+    },
+    {
+      "n": 10,
+      "text": "再移开 14，现在只剩 12 归位。",
+      "path": "gallery/quindici-expert-08/010.png",
+      "sha256": "sha256:b4aabdfacd14b33d04fc33230e6e6538b5a5e2c2dd0554c9bebb8053192b3ce8",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:d60e944cd7ef1ab7bc27651d2291d40e8e4d3e17a319449cd800374ecc75c46d"
+    },
+    {
+      "n": 14,
+      "text": "移下 6，空格来到左上角。",
+      "path": "gallery/quindici-expert-08/014.png",
+      "sha256": "sha256:0984668f8dfe852c83c36c5706731be17b10a21b005e6c0aa6db62ebe3fad9d7",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:240f1197cfc92cad99e9bcba17929fe70c1355bdf95cacaa0a94749143fef3d5"
+    },
+    {
+      "n": 16,
+      "text": "1 和 2 依次归位。",
+      "path": "gallery/quindici-expert-08/016.png",
+      "sha256": "sha256:ef46e89a46833bdf48dd60a4afde95afe896bdb4a17aa22de0d233e4e4601782",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:4238e2cdbcca169759057723a992fb3da7c63d9656d2dc74249c5df533832e28"
+    },
+    {
+      "n": 19,
+      "text": "把 8 送回第二行最右侧。",
+      "path": "gallery/quindici-expert-08/019.png",
+      "sha256": "sha256:f8dc9896fd02007354f0688155e4a3922e22463451e4847af19b4045a8c5c049",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:502182b96ec0edeaef555819d8831fe0d29f1f41497b4799f3d518f6077371cf"
+    },
+    {
+      "n": 21,
+      "text": "4 向右、3 向上，第一行完整了。",
+      "path": "gallery/quindici-expert-08/021.png",
+      "sha256": "sha256:ded94770e44602ea7a4ea2d8df55dd3d41065809f50a685a2103c9c8c34a9bdb",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:b83bffaa942d083f2e9146a309e9782d0a6cd8ee9f902e013c5c96780d5917d7"
+    },
+    {
+      "n": 24,
+      "text": "7、11、10 接连归位，空格来到第二行。",
+      "path": "gallery/quindici-expert-08/024.png",
+      "sha256": "sha256:3dcd57e1ee5fe5e1e3bab1782d0e9a7c6b645adb0ec000cbf9d6e4923e52f9b9",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:fed402fb2b8346c7d8d16ddc0e285dd029593597f4ec0d8b1b3a8c747bd1ecf8"
+    },
+    {
+      "n": 26,
+      "text": "移入 6 和 5，上半盘全部变绿。",
+      "path": "gallery/quindici-expert-08/026.png",
+      "sha256": "sha256:33325987197e1097c7caa2426e9ce6b5f17153a3abab39339c9a96261cf9fab1",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:1fbb6f6bfb64be3b9d996af8fde18d2e5dcb13b6fa882b70eaa45864eac10ff4"
+    },
+    {
+      "n": 27,
+      "text": "9 向上滑入，第三行也排好了。",
+      "path": "gallery/quindici-expert-08/027.png",
+      "sha256": "sha256:62148dd094ce1695a5ada0ed8dedb490a00c412ff87c5364d1118dabc7174d99",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:a6af2606a834d1d313ed025e6bf4bd4fe4cc47e4a52db54cef03b0c0416c0835"
+    },
+    {
+      "n": 30,
+      "text": "13、14、15 依次左移，空格回到右下角。",
+      "path": "gallery/quindici-expert-08/030.png",
+      "sha256": "sha256:f3af02846ed75750f45fa643a2a1e45013e542015cc07d88c826bd8d5c050c50",
+      "width": 920,
+      "height": 920,
+      "state_hash": "sha256:5bec22904c468f908c74e000db5e6f0f581b94653ede7cc5561a1b0c034bc1d6"
+    }
+  ],
+  "matched_all_states": true,
+  "won": true,
+  "renderer": "js/puzzle.js Puzzle.applyMove + Puzzle.renderCells, upstream board DOM / tokens.css / style.css. No external fonts.",
+  "final": {
+    "level_id": "p08_expert_d38",
+    "initial_hex": "6148b0d32a5c9e7f",
+    "final_hex": "123456789abcdef0",
+    "solved": true,
+    "status": "solved",
+    "moves": 30,
+    "initial_h": 24,
+    "final_h": 0,
+    "bounds_visited": [
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  "final_state_hash": "sha256:629360a5007c64d89df7150907b72a9ce6ed7d4bbe85f193311364390dbc5bad"
+}

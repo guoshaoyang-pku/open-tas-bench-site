@@ -1,0 +1,212 @@
+{
+  "rng_seed": 99,
+  "level_id": "round_s99",
+  "agent_id": "tas_ballistic_opt",
+  "final_score": 1250,
+  "metric_label": "score (direct hits + ammo bonus)",
+  "frames_or_moves": 635,
+  "tick_rate_hz": 60,
+  "game_id": "ext_js_quintus2_artillery",
+  "source": "0334c785",
+  "run_file": "submissions/runs/ext_js_quintus2_artillery_tas_s99.json",
+  "run_sha256": "sha256:a3f6737981a1a0ef2d5eaf6ff12547d44afcc4fbc8d38efb27889f5a5fb1f54b",
+  "determinism_hash": "sha256:75d375d35ee143590480bb0b4dd1b7c4a462e129a90da49b7b40b903d6928452",
+  "observed_hash": "sha256:75d375d35ee143590480bb0b4dd1b7c4a462e129a90da49b7b40b903d6928452",
+  "version": "0334c785e0feaad4dc8af48e49adeb1cbdaf68b0",
+  "actions_sha256": "sha256:f0efbe4db5a296978d8751db19d0b8efe1751893c29a03fb3da4a14eae31e1b4",
+  "action_digest_in_run": true,
+  "receipt_sha256": "sha256:6b3c7d62c3d65ff957ea3f00eac8b41884cbf93037f800f70a5fc771081dd7eb",
+  "capture_script_sha256": "sha256:ca88f604651b34b206d2163ba4ac5b3ee38d1c911d3cefac3fb9332720440ab4",
+  "capture": "Quintus Canvas2DRenderer 与原场景 onDraw，使用适配器默认黑色背景。本地字体栅格化可能有差异。",
+  "frame_indexing": "帧号从 1 开始，截取本帧输入生效后的画面。对照数据的发射与命中索引从 0 开始。",
+  "limitations": "原版离屏画布，角度显示取整。对照只算到第三发爆炸，未入榜。截图均取自原运行。总分含 5 发余弹奖励的 250 分。",
+  "frames": [
+    {
+      "n": 98,
+      "text": "蓄力满 70 帧，下一帧开炮",
+      "path": "gallery/quintus2-artillery/000098.png",
+      "sha256": "sha256:6c29d54089de7e77a36c6371d27c66550f525ce8cc43bb0c973208d13b2179a3"
+    },
+    {
+      "n": 188,
+      "text": "炮弹落向两箱之间，距爆炸还有 3 帧",
+      "path": "gallery/quintus2-artillery/000188.png",
+      "sha256": "sha256:e82797bbf771fb03ed5d1c0dd7d686ae5fd8c1395d55e8d208be0a307273cb40"
+    },
+    {
+      "n": 198,
+      "text": "首发爆炸尚未消散，第二发已蓄力 4 帧",
+      "path": "gallery/quintus2-artillery/000198.png",
+      "sha256": "sha256:21f92c7d7138ddaf11857428196d24fb62c709bab7b26e5c766ea5fdc690c95a"
+    },
+    {
+      "n": 459,
+      "text": "第四发刚爆炸，只剩最右侧一箱",
+      "path": "gallery/quintus2-artillery/000459.png",
+      "sha256": "sha256:1d52a53a3976dd7166a254a8b45e4e7cbf903ef1f956837a522782de3bb1acc5"
+    },
+    {
+      "n": 635,
+      "text": "第五发直击，余弹再奖 250 分",
+      "path": "gallery/quintus2-artillery/000635.png",
+      "sha256": "sha256:0b09adf464626b34269e2803b4c222599b1f3fec6f81b8ea9ff4134c71c30e8d"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_quintus2_artillery_tas_s99.json",
+    "run_sha256": "sha256:a3f6737981a1a0ef2d5eaf6ff12547d44afcc4fbc8d38efb27889f5a5fb1f54b",
+    "observed_hash": "sha256:75d375d35ee143590480bb0b4dd1b7c4a462e129a90da49b7b40b903d6928452",
+    "actions_sha256": "sha256:f0efbe4db5a296978d8751db19d0b8efe1751893c29a03fb3da4a14eae31e1b4",
+    "score": 1250,
+    "steps": 635,
+    "report": "shot_probes.json",
+    "report_sha256": "sha256:7e97e1a57d82c268cc43607baca9d8007ea68253a6990e0a010f614c503984e0",
+    "protocol": "Original actions replayed twice. Probes are offline, unranked, one change at a time. Indices start at zero.",
+    "original": [
+      {
+        "release_tick": 98,
+        "angle_rad": 0.3653981633974479,
+        "power": 418.99999999999955,
+        "wind": -63,
+        "resolved_tick": 190,
+        "hits": 2,
+        "direct": 0,
+        "splash": 2,
+        "score_after": 200,
+        "bonus": 0
+      },
+      {
+        "release_tick": 198,
+        "angle_rad": 0.32039816339744787,
+        "power": 133,
+        "wind": -76,
+        "resolved_tick": 241,
+        "hits": 1,
+        "direct": 1,
+        "splash": 0,
+        "score_after": 400,
+        "bonus": 0
+      },
+      {
+        "release_tick": 280,
+        "angle_rad": 0.32039816339744787,
+        "power": 280.3333333333335,
+        "wind": -97,
+        "resolved_tick": 335,
+        "hits": 1,
+        "direct": 1,
+        "splash": 0,
+        "score_after": 600,
+        "bonus": 0
+      },
+      {
+        "release_tick": 376,
+        "angle_rad": 0.32039816339744787,
+        "power": 289.0000000000001,
+        "wind": -15,
+        "resolved_tick": 453,
+        "hits": 1,
+        "direct": 1,
+        "splash": 0,
+        "score_after": 800,
+        "bonus": 0
+      },
+      {
+        "release_tick": 554,
+        "angle_rad": 0.29039816339744784,
+        "power": 540.3333333333327,
+        "wind": -78,
+        "resolved_tick": 634,
+        "hits": 1,
+        "direct": 1,
+        "splash": 0,
+        "score_after": 1250,
+        "bonus": 250
+      }
+    ],
+    "unranked_comparison": {
+      "protocol": "Only the affected shell, through detonation/miss, including any victory bonus. Subsequent inputs do not retarget it.",
+      "changes": [
+        {
+          "shot_index": 2,
+          "release_offset_ticks": -1,
+          "observed": {
+            "release_tick": 279,
+            "angle_rad": 0.32039816339744787,
+            "power": 276.00000000000017,
+            "wind": -97,
+            "resolved_tick": 332,
+            "hits": 1,
+            "direct": 0,
+            "splash": 1,
+            "score_after": 500,
+            "bonus": 0
+          }
+        },
+        {
+          "shot_index": 2,
+          "release_offset_ticks": 1,
+          "observed": {
+            "release_tick": 281,
+            "angle_rad": 0.32039816339744787,
+            "power": 284.6666666666668,
+            "wind": -97,
+            "resolved_tick": 341,
+            "hits": 1,
+            "direct": 0,
+            "splash": 1,
+            "score_after": 500,
+            "bonus": 0
+          }
+        }
+      ]
+    }
+  },
+  "original_pngs": {
+    "frame-0098.png": "sha256:6c29d54089de7e77a36c6371d27c66550f525ce8cc43bb0c973208d13b2179a3",
+    "frame-0188.png": "sha256:e82797bbf771fb03ed5d1c0dd7d686ae5fd8c1395d55e8d208be0a307273cb40",
+    "frame-0198.png": "sha256:21f92c7d7138ddaf11857428196d24fb62c709bab7b26e5c766ea5fdc690c95a",
+    "frame-0459.png": "sha256:1d52a53a3976dd7166a254a8b45e4e7cbf903ef1f956837a522782de3bb1acc5",
+    "frame-0635.png": "sha256:0b09adf464626b34269e2803b4c222599b1f3fec6f81b8ea9ff4134c71c30e8d"
+  },
+  "original_trace_hashes": {},
+  "capture_recheck_sha256": "sha256:2db0c7d846f10b89f662197404abc497b1a9f95dcfb7ec65ea1894809e2fdcd7",
+  "scope": "本包核对既有回放收据、原运行和图像字节。轨迹摘要与原图摘要分别校验。未重新运行游戏或渲染画面。",
+  "key_inputs": [
+    {
+      "frame": 99,
+      "input": "F1–28 按方向键 → 降低仰角（2），F29–98 按住 Space（4）共 70 帧，F99 松开（0）。",
+      "charge_frames": 70,
+      "impact_frame": 191,
+      "result": "20.936°，初速 419 px/s，风加速度 -63 px/s²。F191 落在 (628.574, 376.536)，溅射摧毁 (586, 374)、溅射摧毁 (663, 334)，命中得 200 分，总分 200。"
+    },
+    {
+      "frame": 199,
+      "input": "F192–194 按方向键 → 降低仰角（2），F195–198 按住 Space（4）共 4 帧，F199 松开（0）。",
+      "charge_frames": 4,
+      "impact_frame": 242,
+      "result": "18.357°，初速 133 px/s，风加速度 -76 px/s²。F242 落在 (173.94, 301.074)，直击 (183, 295)，命中得 200 分，总分 400。"
+    },
+    {
+      "frame": 281,
+      "input": "维持上发角度，F243–280 按住 Space（4）共 38 帧，F281 松开（0）。",
+      "charge_frames": 38,
+      "impact_frame": 336,
+      "result": "18.357°，初速 280.333 px/s，风加速度 -97 px/s²。F336 落在 (306.133, 298.291)，直击 (316, 294)，命中得 200 分，总分 600。"
+    },
+    {
+      "frame": 377,
+      "input": "维持上发角度，F337–376 按住 Space（4）共 40 帧，F377 松开（0）。",
+      "charge_frames": 40,
+      "impact_frame": 454,
+      "result": "18.357°，初速 289 px/s，风加速度 -15 px/s²。F454 落在 (444.597, 386.056)，直击 (450, 381)，命中得 200 分，总分 800。"
+    },
+    {
+      "frame": 555,
+      "input": "F455–456 按方向键 → 降低仰角（2），F457–554 按住 Space（4）共 98 帧，F555 松开（0）。",
+      "charge_frames": 98,
+      "impact_frame": 635,
+      "result": "16.639°，初速 540.333 px/s，风加速度 -78 px/s²。F635 落在 (729.529, 318.149)，直击 (735, 308)，命中得 200 分，余弹 5 发奖励 250 分，总分 1250。"
+    }
+  ]
+}

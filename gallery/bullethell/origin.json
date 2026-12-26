@@ -1,0 +1,469 @@
+{
+  "game_id": "ext_js_bullethell",
+  "agent_id": "scripted_dodge_fire",
+  "level_id": "level1_clear_0death",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "final_score": 3650,
+  "metric_label": "score",
+  "frames_or_moves": 5406,
+  "determinism_hash": "sha256:9e8b6af188092b12ad39fb418d792e14fbb4620b80a6683f721afab968ec7cd0",
+  "run_file": "submissions/runs/ext_js_bullethell_scripted_dodge_fire_seed42.json",
+  "run_sha256": "sha256:786289d9f384b52c874af83b92c73d64e839d66800f2a3cd3d9f0ef7ec9a272b",
+  "source": "75173f8c37868ac7f30b886da6d28560e8e4418b",
+  "version": "75173f8c37868ac7f30b886da6d28560e8e4418b",
+  "actions_sha256": "sha256:01311bd2d6ff89d0134f39086bee482c0fb6d8d5b71bf426d835d222ac71e605",
+  "actions_encoding": "One ASCII decimal mask followed by a comma per step, including the last.",
+  "receipt_sha256": "sha256:da617b18a06c9aa963937be3679d8e3bd10260f14e7ab778b6eea8c5f82cbd09",
+  "capture": "Pinned p5.js 0.6.0 plus all 22 original game scripts, in index.html order. Original 600 x 750 Canvas at DPR 1. The second bomb flash at step 1591 comes from a separate full p5 replay and matches a third capture with observers enabled.",
+  "frame_indexing": "60 Hz. Canvas after draw() for actions[n-1]. X and C rising edges before draw().",
+  "frames": [
+    {
+      "n": 707,
+      "path": "gallery/bullethell/000707.png",
+      "text": "右下角的爆炸还没散，下一步第一颗炸弹清掉 26 发敌弹",
+      "sha256": "sha256:36e763cc534de4a597104893e64e80984c1449022812f6a3ecf50ec27a6ef6c8"
+    },
+    {
+      "n": 1590,
+      "path": "gallery/bullethell/001590.png",
+      "text": "机头前方有一发白弹。场上共 26 发子弹，其中 14 发来自敌机。",
+      "sha256": "sha256:5063d46197b38fe81cd45d40505c7dd490551209fa3bbdc53cd70e9d68754db2"
+    },
+    {
+      "n": 1591,
+      "path": "gallery/bullethell/001591.png",
+      "text": "最后一枚炸弹触发白闪，场上子弹清零。左下角的绿色方块消失。",
+      "sha256": "sha256:46da3d698baf4b7de61e664da718c97aa760fa9cd954d3fcaec8eddd111a1da0"
+    },
+    {
+      "n": 1930,
+      "path": "gallery/bullethell/001930.png",
+      "text": "炸弹已用完，贴着底边向左平移，继续开火",
+      "sha256": "sha256:e5f3174183520f9f0622f191c2290b7692ce336bbbc2619a9708b0da2f24a2ff"
+    },
+    {
+      "n": 2496,
+      "path": "gallery/bullethell/002496.png",
+      "text": "左下角向左上折返，白弹从右翼下方穿过",
+      "sha256": "sha256:23ed154b0222c7af46343e6b196029c1821cc7f34dd007f5340f43ee2b2ad684"
+    },
+    {
+      "n": 4153,
+      "path": "gallery/bullethell/004153.png",
+      "text": "右上方两架分裂机接连爆炸，左侧还有两架逼近",
+      "sha256": "sha256:88f6de971b9df7107381193f5aa20768dc7a6303c28ba41d68beedbfe75982ba"
+    },
+    {
+      "n": 4283,
+      "path": "gallery/bullethell/004283.png",
+      "text": "右侧白弹与战机的碰撞边界相距 0.58 像素。",
+      "sha256": "sha256:7993feac506b7871e10dc3d443c0b53ae24a3860bbeca72cf5b17e5d418f3188"
+    },
+    {
+      "n": 4284,
+      "path": "gallery/bullethell/004284.png",
+      "text": "同一发白弹命中。最右一格变黑，生命值从 7 降至 6。",
+      "sha256": "sha256:43972c54be26c427a6bd31de9b3234b625bda4a54e409c73f88b9f5a95d6f5f5"
+    },
+    {
+      "n": 5280,
+      "path": "gallery/bullethell/005280.png",
+      "text": "分裂机炸开，六发白弹围成一圈，战机从左侧穿过",
+      "sha256": "sha256:04c49278c591d90b7d5763a20e159c7cd1bceae584c9ca509b79d7f397e19698"
+    },
+    {
+      "n": 5406,
+      "path": "gallery/bullethell/005406.png",
+      "text": "第一关结束，进入第二关时补回一颗炸弹",
+      "sha256": "sha256:fb8626ff32d45e6507fe7ac183bb9781a90e179187536b430b491669ed6ac85f"
+    }
+  ],
+  "limitations": "原版 p5.js 画布用 Skia 离屏渲染，未含网页侧栏。星光噪声固定为种子 42，抗锯齿可能与浏览器有差异。原版比内部生命值多画一格，碰撞在玩家移动前判定。",
+  "adapter_replay": {
+    "observed_hash": "sha256:9e8b6af188092b12ad39fb418d792e14fbb4620b80a6683f721afab968ec7cd0",
+    "exact": true,
+    "stable": true,
+    "passes": 2,
+    "adapter": "harness/adapters/ext_js_bullethell/adapter.mjs",
+    "adapter_sha256": "sha256:8d3784fd02278888457a59a44186c5ade7703e3eaa31111c1d3d75d155e8339f",
+    "steps": 5406,
+    "score": 3650,
+    "trace_sha256": "sha256:d51361e6e1bdd9b80f54a5ea00e09cd315fa99a7019511cac2c6c602ce324730",
+    "projection": "adapter.step snapshot",
+    "upstream_tree": "e2e0204a718f2c4a223e069a1f3a99b239f6086f",
+    "checked_blobs": 28
+  },
+  "capture_alignment": {
+    "steps": 5406,
+    "comparison": "Each mask and each adapter.step field. Independent p5 replay without entity observers, comparing the complete benchmark trajectory plus PNG bytes and RGBA.",
+    "log_sha256": "sha256:f20ee100fec12d491f24b09db1ba3a8a1f88907087a9eb96ce33937a64b549b0",
+    "unobserved_script": "sha256:49a8af6c2adab171fd73fcfdf334abe5eaf99166613eb85c6d87257af1dfb0bd",
+    "native_check": "sha256:aafddc6c977ebfc145ce78002f09c559898da37ad4a2c56de2f6f36866e7c7b3",
+    "identical_candidates": 19,
+    "extra_tick": 1591,
+    "extra_check": "sha256:27a68c1e7e06b9bee9c19d2f5242d55409b717bfe7b544214ee04b09813cd603",
+    "hud": {
+      "707": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 2
+      },
+      "1590": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 1
+      },
+      "1591": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 0
+      },
+      "1930": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 0
+      },
+      "2496": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 0
+      },
+      "4153": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 0
+      },
+      "4283": {
+        "health_squares": 8,
+        "hp": 7,
+        "bombs": 0
+      },
+      "4284": {
+        "health_squares": 7,
+        "hp": 6,
+        "bombs": 0
+      },
+      "5280": {
+        "health_squares": 7,
+        "hp": 6,
+        "bombs": 0
+      },
+      "5406": {
+        "health_squares": 7,
+        "hp": 6,
+        "bombs": 1
+      }
+    },
+    "bombs": [
+      {
+        "n": 708,
+        "before": 2,
+        "after": 1,
+        "count": 36,
+        "threats": 26,
+        "afterClear": 0
+      },
+      {
+        "n": 1591,
+        "before": 1,
+        "after": 0,
+        "count": 26,
+        "threats": 14,
+        "afterClear": 0
+      }
+    ],
+    "runtime": {
+      "node": "v26.3.0",
+      "platform": "darwin",
+      "arch": "arm64",
+      "nice": 18,
+      "jsdom": "29.1.1",
+      "canvas": "@napi-rs/canvas 0.1.100",
+      "p5": "p5.js v0.6.0 January 19, 2018",
+      "logical": [
+        600,
+        750
+      ],
+      "dpr": 1,
+      "noiseSeed": 42
+    },
+    "contact_before": {
+      "id": 518,
+      "type": "bullet",
+      "entity": [
+        57.85380488739943,
+        602.8648433706409,
+        5
+      ],
+      "gap": 0.5803150087145017
+    },
+    "contact": {
+      "id": 518,
+      "type": "bullet",
+      "entity": [
+        56.975695533774015,
+        606.7672687655812,
+        5
+      ],
+      "player": [
+        46.42640687119263,
+        604.7405486460643,
+        6
+      ],
+      "distance": 10.742210467558463,
+      "gap": -0.2577895324415369,
+      "invulnerable": 0
+    },
+    "entity_values_compared": 247864,
+    "max_abs_error": 0,
+    "observer_script": "sha256:24b56a692f182c70779401b32c4bfe284b594c03af40393a92f3aa17ed7550d6",
+    "exporter_sha256": "sha256:d657e4bc88ebec2ebff894b7f587f31209ad4ea81a2ac658a5c37d2d6db94509"
+  },
+  "checks": [
+    {
+      "n": 707,
+      "input": 21,
+      "projection": {
+        "tick": 707,
+        "level": 0,
+        "score": 264,
+        "scoreToAdd": 186,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 511.68,
+        "py": 605.36,
+        "enemyCount": 5,
+        "bulletCount": 36
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:7035ca665ebd7b756bb5711e82bd12eea9d4dc03a40ffe6c57bdd9a1feb3bc20",
+      "bytes": 55980
+    },
+    {
+      "n": 1590,
+      "input": 26,
+      "projection": {
+        "tick": 1590,
+        "level": 0,
+        "score": 808,
+        "scoreToAdd": 42,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 306.11,
+        "py": 607.05,
+        "enemyCount": 7,
+        "bulletCount": 26
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:b26f5aa7f381ad41759ca26684501d2f35c6a03b4a0344fac8747a633c01a12d",
+      "bytes": 38149
+    },
+    {
+      "n": 1591,
+      "input": 86,
+      "projection": {
+        "tick": 1591,
+        "level": 0,
+        "score": 812,
+        "scoreToAdd": 38,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 308.94,
+        "py": 604.22,
+        "enemyCount": 7,
+        "bulletCount": 0
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:73eba25866796e2755ecfe8485494b9c48d82d048dba567c6d1baa0f1340fd8d",
+      "bytes": 28911
+    },
+    {
+      "n": 1930,
+      "input": 17,
+      "projection": {
+        "tick": 1930,
+        "level": 0,
+        "score": 1150,
+        "scoreToAdd": 0,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 478.48,
+        "py": 608.34,
+        "enemyCount": 7,
+        "bulletCount": 20
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:08dd7b86d52d9e860fabcbf52a36f2f14e7bc840fe062be1f5964eb99917134f",
+      "bytes": 36691
+    },
+    {
+      "n": 2496,
+      "input": 21,
+      "projection": {
+        "tick": 2496,
+        "level": 0,
+        "score": 1450,
+        "scoreToAdd": 0,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 46.43,
+        "py": 603.94,
+        "enemyCount": 5,
+        "bulletCount": 24
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:a1e8ff1605c38b5377cab0a254f4b006e5811d8875b05412dab173145bae0376",
+      "bytes": 33140
+    },
+    {
+      "n": 4153,
+      "input": 21,
+      "projection": {
+        "tick": 4153,
+        "level": 0,
+        "score": 2368,
+        "scoreToAdd": 232,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 224.74,
+        "py": 520.66,
+        "enemyCount": 3,
+        "bulletCount": 37
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:6a8f4ca549739f1b8bbea42349d042bd1ea2239d970c8130df8da3fbeec918b2",
+      "bytes": 51997
+    },
+    {
+      "n": 4283,
+      "input": 20,
+      "projection": {
+        "tick": 4283,
+        "level": 0,
+        "score": 2754,
+        "scoreToAdd": 96,
+        "hp": 7,
+        "deaths": 0,
+        "hits": 0,
+        "px": 46.43,
+        "py": 604.74,
+        "enemyCount": 3,
+        "bulletCount": 26
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:216214ff3d697c3a5bb6b085e19fded2f1c228f288ce0ae90cd9e7db9c829759",
+      "bytes": 52952
+    },
+    {
+      "n": 4284,
+      "input": 21,
+      "projection": {
+        "tick": 4284,
+        "level": 0,
+        "score": 2758,
+        "scoreToAdd": 92,
+        "hp": 6,
+        "deaths": 0,
+        "hits": 1,
+        "px": 43.6,
+        "py": 601.91,
+        "enemyCount": 3,
+        "bulletCount": 24
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:de79b76fdbff87422ec76c149439ff1b8c4d66212173a9a1e77100d284b7a208",
+      "bytes": 52202
+    },
+    {
+      "n": 5280,
+      "input": 21,
+      "projection": {
+        "tick": 5280,
+        "level": 0,
+        "score": 3552,
+        "scoreToAdd": 98,
+        "hp": 6,
+        "deaths": 0,
+        "hits": 1,
+        "px": 300.65,
+        "py": 578.63,
+        "enemyCount": 1,
+        "bulletCount": 19
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:b1260793294e9d3c25dd58ed63215138a34cfabbd01c965c635b41a6a42ecd15",
+      "bytes": 35568
+    },
+    {
+      "n": 5406,
+      "input": 16,
+      "projection": {
+        "tick": 5406,
+        "level": 1,
+        "score": 3650,
+        "scoreToAdd": 0,
+        "hp": 6,
+        "deaths": 0,
+        "hits": 1,
+        "px": 293.14,
+        "py": 522.83,
+        "enemyCount": 0,
+        "bulletCount": 16
+      },
+      "size": [
+        600,
+        750
+      ],
+      "mode": "RGBA",
+      "rgba_sha256": "sha256:7bb74fc429edc16e24883b31ea376db9fe2eb3af23d561e4d521ddc9718f18ea",
+      "bytes": 20913
+    }
+  ],
+  "scope": "The leaderboard hash binds its simulation. Separate file and RGBA hashes identify the stills.",
+  "exported_frames_source": "Step 1591 is from p5-check.cjs and independently matched by bomb-check.cjs. All other bytes match the leaf export.",
+  "license": "MIT License\n\nCopyright (c) 2020 Amelia Clarke\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "upstream_repo": "https://github.com/selenebun/bullethell"
+}

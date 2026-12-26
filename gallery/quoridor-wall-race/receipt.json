@@ -1,0 +1,2012 @@
+{
+  "run_file": "submissions/runs/ext_ts_quoridor_ai_opening_p0_standard_tas_alphabeta_wall_v1_seed101.json",
+  "run_sha256": "sha256:03a59e18d9cf3972fc35c4549f184e7212eea8dcb73ebb8f169d1a37a457df7b",
+  "game_id": "ext_ts_quoridor_ai",
+  "source": "d3301f34f04f09b9c5e492f8fffeb75c575773c0",
+  "determinism_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+  "observed_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+  "ranked_units": 22,
+  "agent_id": "tas_alphabeta_wall_v1",
+  "level_id": "opening_p0_standard",
+  "rng_seed": 101,
+  "score": 1065,
+  "inputs": [
+    "P0:M:14,8",
+    "P1:M:2,8",
+    "P0:M:12,8",
+    "P1:M:4,8",
+    "P0:M:10,8",
+    "P1:M:6,8",
+    "P0:H:11,6",
+    "P1:M:8,8",
+    "P0:M:6,8",
+    "P1:H:5,8",
+    "P0:V:8,9",
+    "P1:M:10,8",
+    "P0:V:8,5",
+    "P1:M:8,8",
+    "P0:H:7,8",
+    "P1:M:8,6",
+    "P0:V:4,5",
+    "P1:M:6,6",
+    "P0:V:4,11",
+    "P1:M:4,6",
+    "P0:V:0,5",
+    "P1:H:3,6",
+    "P0:H:3,12",
+    "P1:M:4,8",
+    "P0:V:2,15",
+    "P1:M:4,10",
+    "P0:H:7,14",
+    "P1:M:2,10",
+    "P0:M:6,6",
+    "P1:M:0,10",
+    "P0:M:4,6",
+    "P1:M:0,12",
+    "P0:M:4,8",
+    "P1:H:1,8",
+    "P0:M:4,10",
+    "P1:V:0,11",
+    "P0:M:2,10",
+    "P1:M:0,14",
+    "P0:M:2,8",
+    "P1:M:0,16",
+    "P0:M:2,6",
+    "P1:M:2,16",
+    "P0:M:0,6"
+  ],
+  "upstream": {
+    "repo": "ir5/quoridor-AI",
+    "commit": "d3301f34f04f09b9c5e492f8fffeb75c575773c0",
+    "files": {
+      "LICENSE": "sha256:7522025e279ea36da7db1e17768188ac68ead0a2869f5b08e18a89ee92e13bcf",
+      "README.md": "sha256:e73c97f7d66eb3d17afdbd84cd7934676a906ef9181af07cd1f930323a6b2560",
+      "dist/index.html": "sha256:97392c3d2e8faf2c3c325ca5046627042c4ac619b744889fec6e54883b06d3d3",
+      "dist/qf_board_viewer.css": "sha256:81913daa6a0510f9399109b9731e26a07ece159251c4a3b919dd93fa11afe62c",
+      "package.json": "sha256:8abd14328ce0df9efa5575e664c2464e2f152e1adb0b90449ebea4cee096f1c6",
+      "src/agent.worker.ts": "sha256:c55a761c90bfb369cd16c577a94705b0a15cdaf29ba9a2c189347d6df70d1b14",
+      "src/agents/agent_list.ts": "sha256:15fa5c012463e2c635c8ee0cdfd59faf591d3dc0908579129106681f690d1443",
+      "src/agents/alphabeta/alphabeta.ts": "sha256:eb6049b885a34c6da3c1e5c2f08a9bc0d6feca0841c786384caa0df3a3c65815",
+      "src/agents/common.ts": "sha256:08c3ea05a52f1930a648ce923d96ffcbc068ca7078aa7c68ffae1cc9c9828c49",
+      "src/agents/naive/naive.ts": "sha256:3db28c69a1523d6d4fe4f05c21e28370c7ac131fe06543ff9a7896c031ada4d6",
+      "src/main.ts": "sha256:f38413b0c6d3414bcf2cc8852f89e4040b8d34b8388fa5ae98b5b7d784d952d0",
+      "src/quoridor_core.ts": "sha256:246d6e62af9d719fc1cd3cc734749b4e095a3e45ae5b5786fdd48a02bda2a33d"
+    },
+    "adapter": {
+      "UPSTREAM.md": "sha256:eb067b5f04560c2076245bfe1832f12c11d13b53e96c906b9de1c574f311f70d",
+      "adapter.mjs": "sha256:7c43b947012b522b9000c0171bd078304e4f0105a7fc315705784a83fad3d0da",
+      "run_and_verify.mjs": "sha256:26f7aea5b89916d44ede3e1fc8728ab057b90b8f413bdcda4f106d2d02c57940",
+      "scenarios.mjs": "sha256:126902330b4c726e4aaa0ef641d8190f91e1042eb724ad50c252cc60923ec6b8"
+    }
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2019 Mitsuru Kusumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "method": "Upstream dist/index.html, qf_board_viewer.css and compiled src/main.ts. Use original isValid and updateBoard for both players without invoking the page’s unrelated CPU policy.",
+  "scripts": {
+    "agents.mjs": "sha256:0200563844183b42ae0fe9e3d15ef2241277d57d598958134850dd97d4d2eff9",
+    "replay.py": "sha256:f5dd8a1d6dc2abc1e0c49dfa82b75697edc8005440701ee15e86be379364ab2a",
+    "build.sh": "sha256:7033735b39335d6ffba7318d54e6f1e7b35bdcafb9e0c8f501050b9da370608d",
+    "package.py": "sha256:d0eb65f6806efc8941e9b7b3e6a3a68d2f6001615b65bec0fca119ff0be4b0e3",
+    "captions.py": "sha256:1831c9f87cc9b9f2a6220da9af26a6fedf0e358efe4f1ea88a51034fcc34cabe"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "actions_sha256": "sha256:ab30e53da9d2a5b63c7d370d549b439b9009b934ddc46e08279f608c531e9a07",
+    "state_sha256": "sha256:4cf839a3017d044d97ba14c735b25b19408b17092da3d1375ad8548a62690e7c",
+    "observed_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+    "final": ".....#B....#...../. . .#. ####. . ./.....#.....#...#W/. . . ### . ####./.....#.....#...#./. . .#. ####. . ./.....#.....#...../. . . . ### . ###/.....#...#......./. . .#. .#. . . ./.....#...#......./. . . ### . . . ./................./. . . . . . . . ./................./. . . . . . . . ./.................|B:0,W:6",
+    "nodes": 483
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "poses": [
+          280,
+          8
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 0,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 1,
+        "move": "P0:M:14,8",
+        "poses": [
+          246,
+          8
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 1,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 2,
+        "move": "P1:M:2,8",
+        "poses": [
+          246,
+          42
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 0,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 3,
+        "move": "P0:M:12,8",
+        "poses": [
+          212,
+          42
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 1,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 4,
+        "move": "P1:M:4,8",
+        "poses": [
+          212,
+          76
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 0,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 5,
+        "move": "P0:M:10,8",
+        "poses": [
+          178,
+          76
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 1,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 6,
+        "move": "P1:M:6,8",
+        "poses": [
+          178,
+          110
+        ],
+        "walls": [
+          10,
+          10
+        ],
+        "turn": 0,
+        "blocked": [],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 7,
+        "move": "P0:H:11,6",
+        "poses": [
+          178,
+          110
+        ],
+        "walls": [
+          9,
+          10
+        ],
+        "turn": 1,
+        "blocked": [
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 8,
+        "move": "P1:M:8,8",
+        "poses": [
+          178,
+          144
+        ],
+        "walls": [
+          9,
+          10
+        ],
+        "turn": 0,
+        "blocked": [
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 9,
+        "move": "P0:M:6,8",
+        "poses": [
+          110,
+          144
+        ],
+        "walls": [
+          9,
+          10
+        ],
+        "turn": 1,
+        "blocked": [
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 10,
+        "move": "P1:H:5,8",
+        "poses": [
+          110,
+          144
+        ],
+        "walls": [
+          9,
+          9
+        ],
+        "turn": 0,
+        "blocked": [
+          93,
+          94,
+          95,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 11,
+        "move": "P0:V:8,9",
+        "poses": [
+          110,
+          144
+        ],
+        "walls": [
+          8,
+          9
+        ],
+        "turn": 1,
+        "blocked": [
+          93,
+          94,
+          95,
+          145,
+          162,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 12,
+        "move": "P1:M:10,8",
+        "poses": [
+          110,
+          178
+        ],
+        "walls": [
+          8,
+          9
+        ],
+        "turn": 0,
+        "blocked": [
+          93,
+          94,
+          95,
+          145,
+          162,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 13,
+        "move": "P0:V:8,5",
+        "poses": [
+          110,
+          178
+        ],
+        "walls": [
+          7,
+          9
+        ],
+        "turn": 1,
+        "blocked": [
+          93,
+          94,
+          95,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 14,
+        "move": "P1:M:8,8",
+        "poses": [
+          110,
+          144
+        ],
+        "walls": [
+          7,
+          9
+        ],
+        "turn": 0,
+        "blocked": [
+          93,
+          94,
+          95,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 15,
+        "move": "P0:H:7,8",
+        "poses": [
+          110,
+          144
+        ],
+        "walls": [
+          6,
+          9
+        ],
+        "turn": 1,
+        "blocked": [
+          93,
+          94,
+          95,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 16,
+        "move": "P1:M:8,6",
+        "poses": [
+          110,
+          142
+        ],
+        "walls": [
+          6,
+          9
+        ],
+        "turn": 0,
+        "blocked": [
+          93,
+          94,
+          95,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 17,
+        "move": "P0:V:4,5",
+        "poses": [
+          110,
+          142
+        ],
+        "walls": [
+          5,
+          9
+        ],
+        "turn": 1,
+        "blocked": [
+          73,
+          90,
+          93,
+          94,
+          95,
+          107,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 18,
+        "move": "P1:M:6,6",
+        "poses": [
+          110,
+          108
+        ],
+        "walls": [
+          5,
+          9
+        ],
+        "turn": 0,
+        "blocked": [
+          73,
+          90,
+          93,
+          94,
+          95,
+          107,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 19,
+        "move": "P0:V:4,11",
+        "poses": [
+          110,
+          108
+        ],
+        "walls": [
+          4,
+          9
+        ],
+        "turn": 1,
+        "blocked": [
+          73,
+          79,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 20,
+        "move": "P1:M:4,6",
+        "poses": [
+          110,
+          74
+        ],
+        "walls": [
+          4,
+          9
+        ],
+        "turn": 0,
+        "blocked": [
+          73,
+          79,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 21,
+        "move": "P0:V:0,5",
+        "poses": [
+          110,
+          74
+        ],
+        "walls": [
+          3,
+          9
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          73,
+          79,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 22,
+        "move": "P1:H:3,6",
+        "poses": [
+          110,
+          74
+        ],
+        "walls": [
+          3,
+          8
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          39,
+          57,
+          58,
+          59,
+          73,
+          79,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 23,
+        "move": "P0:H:3,12",
+        "poses": [
+          110,
+          74
+        ],
+        "walls": [
+          2,
+          8
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          73,
+          79,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 24,
+        "move": "P1:M:4,8",
+        "poses": [
+          110,
+          76
+        ],
+        "walls": [
+          2,
+          8
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          39,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          73,
+          79,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 25,
+        "move": "P0:V:2,15",
+        "poses": [
+          110,
+          76
+        ],
+        "walls": [
+          1,
+          8
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 26,
+        "move": "P1:M:4,10",
+        "poses": [
+          110,
+          78
+        ],
+        "walls": [
+          1,
+          8
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 27,
+        "move": "P0:H:7,14",
+        "poses": [
+          110,
+          78
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 28,
+        "move": "P1:M:2,10",
+        "poses": [
+          110,
+          44
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 29,
+        "move": "P0:M:6,6",
+        "poses": [
+          108,
+          44
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 30,
+        "move": "P1:M:0,10",
+        "poses": [
+          108,
+          10
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 31,
+        "move": "P0:M:4,6",
+        "poses": [
+          74,
+          10
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 32,
+        "move": "P1:M:0,12",
+        "poses": [
+          74,
+          12
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 33,
+        "move": "P0:M:4,8",
+        "poses": [
+          76,
+          12
+        ],
+        "walls": [
+          0,
+          8
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 34,
+        "move": "P1:H:1,8",
+        "poses": [
+          76,
+          12
+        ],
+        "walls": [
+          0,
+          7
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          22,
+          25,
+          26,
+          27,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 35,
+        "move": "P0:M:4,10",
+        "poses": [
+          78,
+          12
+        ],
+        "walls": [
+          0,
+          7
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          22,
+          25,
+          26,
+          27,
+          39,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 36,
+        "move": "P1:V:0,11",
+        "poses": [
+          78,
+          12
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 37,
+        "move": "P0:M:2,10",
+        "poses": [
+          44,
+          12
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 38,
+        "move": "P1:M:0,14",
+        "poses": [
+          44,
+          14
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 39,
+        "move": "P0:M:2,8",
+        "poses": [
+          42,
+          14
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 40,
+        "move": "P1:M:0,16",
+        "poses": [
+          42,
+          16
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 41,
+        "move": "P0:M:2,6",
+        "poses": [
+          40,
+          16
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 42,
+        "move": "P1:M:2,16",
+        "poses": [
+          40,
+          50
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 0,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": -1,
+        "finished": false
+      },
+      {
+        "n": 43,
+        "move": "P0:M:0,6",
+        "poses": [
+          6,
+          50
+        ],
+        "walls": [
+          0,
+          6
+        ],
+        "turn": 1,
+        "blocked": [
+          5,
+          11,
+          22,
+          25,
+          26,
+          27,
+          28,
+          39,
+          45,
+          49,
+          57,
+          58,
+          59,
+          63,
+          64,
+          65,
+          66,
+          73,
+          79,
+          83,
+          90,
+          93,
+          94,
+          95,
+          96,
+          107,
+          113,
+          127,
+          128,
+          129,
+          133,
+          134,
+          135,
+          141,
+          145,
+          158,
+          162,
+          175,
+          179,
+          193,
+          194,
+          195
+        ],
+        "winner": 0,
+        "finished": true
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:00aea4b2fba3ff55ebe054c4488ed21b3aa40ebd3c4b90c1b707658efe60924c",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 6,
+        "name": "ply-006.png",
+        "sha256": "sha256:926e0c6c09fe608f17657b9f4568efd70660f66a66531aa9b9ea13a33ec9b6bc",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 8,
+        "name": "ply-008.png",
+        "sha256": "sha256:9cf173aaabfd6f02dab0783b0927b40aea03dfcfd584aed38cbd796a8e3a4962",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 9,
+        "name": "ply-009.png",
+        "sha256": "sha256:f3909358e4ac7d8fd3a11d2f3106055a6e7fecfb3efbff1c36caa8b1488ce3bf",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 15,
+        "name": "ply-015.png",
+        "sha256": "sha256:1e28310ef4111ad6ec62a91769369384b2d84d924e25f813aeaf92d9069ee9be",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 21,
+        "name": "ply-021.png",
+        "sha256": "sha256:795313c15a707abe2503a1116b94f9dbb49f88b721da146718358ba03ecb01e6",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 27,
+        "name": "ply-027.png",
+        "sha256": "sha256:8dda8c077938e4d28b84a0a7fdb0f79ffd30fb4da64029eb1f88f98aa9e34fc6",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 32,
+        "name": "ply-032.png",
+        "sha256": "sha256:58955c6033ef4cba3e1051202923ce3de000e9b9a00674ef259662e4c0d49972",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 36,
+        "name": "ply-036.png",
+        "sha256": "sha256:e047efd6db47ce3cb3e137c0f7d857216ae7642c98ecb979ed2e5e4999f50361",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 40,
+        "name": "ply-040.png",
+        "sha256": "sha256:b4e28c2b5e64149da8e1f212f58ee8762cc3f2b471bba9500d8d3d139e3634b9",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 42,
+        "name": "ply-042.png",
+        "sha256": "sha256:03be6d1891c41e05c1763590839f34849ec828e8c73197282d7563654bc7ef4a",
+        "size": [
+          480,
+          580
+        ]
+      },
+      {
+        "n": 43,
+        "name": "ply-043.png",
+        "sha256": "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac",
+        "size": [
+          480,
+          580
+        ]
+      }
+    ],
+    "routed_files": {
+      "index.html": "sha256:97392c3d2e8faf2c3c325ca5046627042c4ac619b744889fec6e54883b06d3d3",
+      "main.js": "sha256:be322e215981dbfcd2030bc04983a7402583ef454734e1d3da2e554e37865bc8",
+      "qf_board_viewer.css": "sha256:81913daa6a0510f9399109b9731e26a07ece159251c4a3b919dd93fa11afe62c"
+    },
+    "selector": ".qf_gameboard",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:9527db037c7698fd95947f6283000919074b5d3ab868947bcde370c953484bf9",
+      "state_trace_sha256": "sha256:83a45c3d38c66d54ded981c56bc96d10a9834b5e5ebdb00fc9f7311ab9d2b133",
+      "observed_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+      "png_sha256": [
+        "sha256:00aea4b2fba3ff55ebe054c4488ed21b3aa40ebd3c4b90c1b707658efe60924c",
+        "sha256:926e0c6c09fe608f17657b9f4568efd70660f66a66531aa9b9ea13a33ec9b6bc",
+        "sha256:9cf173aaabfd6f02dab0783b0927b40aea03dfcfd584aed38cbd796a8e3a4962",
+        "sha256:f3909358e4ac7d8fd3a11d2f3106055a6e7fecfb3efbff1c36caa8b1488ce3bf",
+        "sha256:1e28310ef4111ad6ec62a91769369384b2d84d924e25f813aeaf92d9069ee9be",
+        "sha256:795313c15a707abe2503a1116b94f9dbb49f88b721da146718358ba03ecb01e6",
+        "sha256:8dda8c077938e4d28b84a0a7fdb0f79ffd30fb4da64029eb1f88f98aa9e34fc6",
+        "sha256:58955c6033ef4cba3e1051202923ce3de000e9b9a00674ef259662e4c0d49972",
+        "sha256:e047efd6db47ce3cb3e137c0f7d857216ae7642c98ecb979ed2e5e4999f50361",
+        "sha256:b4e28c2b5e64149da8e1f212f58ee8762cc3f2b471bba9500d8d3d139e3634b9",
+        "sha256:03be6d1891c41e05c1763590839f34849ec828e8c73197282d7563654bc7ef4a",
+        "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:9527db037c7698fd95947f6283000919074b5d3ab868947bcde370c953484bf9",
+      "state_trace_sha256": "sha256:83a45c3d38c66d54ded981c56bc96d10a9834b5e5ebdb00fc9f7311ab9d2b133",
+      "observed_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+      "png_sha256": [
+        "sha256:00aea4b2fba3ff55ebe054c4488ed21b3aa40ebd3c4b90c1b707658efe60924c",
+        "sha256:926e0c6c09fe608f17657b9f4568efd70660f66a66531aa9b9ea13a33ec9b6bc",
+        "sha256:9cf173aaabfd6f02dab0783b0927b40aea03dfcfd584aed38cbd796a8e3a4962",
+        "sha256:f3909358e4ac7d8fd3a11d2f3106055a6e7fecfb3efbff1c36caa8b1488ce3bf",
+        "sha256:1e28310ef4111ad6ec62a91769369384b2d84d924e25f813aeaf92d9069ee9be",
+        "sha256:795313c15a707abe2503a1116b94f9dbb49f88b721da146718358ba03ecb01e6",
+        "sha256:8dda8c077938e4d28b84a0a7fdb0f79ffd30fb4da64029eb1f88f98aa9e34fc6",
+        "sha256:58955c6033ef4cba3e1051202923ce3de000e9b9a00674ef259662e4c0d49972",
+        "sha256:e047efd6db47ce3cb3e137c0f7d857216ae7642c98ecb979ed2e5e4999f50361",
+        "sha256:b4e28c2b5e64149da8e1f212f58ee8762cc3f2b471bba9500d8d3d139e3634b9",
+        "sha256:03be6d1891c41e05c1763590839f34849ec828e8c73197282d7563654bc7ef4a",
+        "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac"
+      ]
+    }
+  ]
+}

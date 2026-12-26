@@ -1,0 +1,763 @@
+{
+  "game_id": "ext_underrun",
+  "run_file": "submissions/runs/ext_underrun_l1_bfs_cpu_reboot_solver_seed42.json",
+  "frames": [
+    172,
+    202,
+    219,
+    254,
+    292,
+    326,
+    383,
+    404,
+    444,
+    524,
+    551,
+    588,
+    625,
+    690,
+    718,
+    819,
+    854,
+    3600
+  ],
+  "frames_or_moves": 3600,
+  "source": "Native phoboslab/underrun WebGL 1 via offline headless Chromium, source/renderer.js, m/q2.png and m/l1.png",
+  "matched": true,
+  "checks": {
+    "leaderboard_identity": true,
+    "upstream_commit": true,
+    "frame_count": true,
+    "all_frame_hashes": true,
+    "final_hash": true,
+    "score": true,
+    "extras": true,
+    "native_notice": true,
+    "unique_captures": true
+  },
+  "limitations": [
+    "Direct level 1 start with deterministic adapter timing, seeded randomness and silent audio stubs. No intro or audio code.",
+    "frame-*.png are raw 320x180 WebGL canvas exports. screen-*.png additionally include the original HTML terminal at 1280x720. CSS blink uses browser time.",
+    "Canonical hashes compare adapter-defined simulation fields, not pixel identity across GPU drivers.",
+    "One CPU reboot only. No level completion. Spider count stabilizes after frame 840."
+  ],
+  "upstream": {
+    "path": "/private/tmp/open-tas-ext-batch3/underrun",
+    "commit_sha": "f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62",
+    "files": {
+      "source/game.js": "sha256:d5456619e43caeffe18baa3f0e5ed11c94f0d4c363f9097500b7f4b83fd0bed2",
+      "source/random.js": "sha256:64c846fc9a8b8cfe104f5c65afaae73495788b52bc7890a58bf3e58860935522",
+      "source/renderer.js": "sha256:1a93d63418c4d28c9d2b2b35fd4db17a41697664ba5cd792fdd3e92b6421957f",
+      "source/entity.js": "sha256:cc72336602e02853249b12931ac1394a59808526cb75b95d3b5437752435df10",
+      "source/entity-cpu.js": "sha256:2c7a56af6389a2cd832b0a478b4431b247e5749deb9dc18187e2f9b0d09e24dc",
+      "source/entity-player.js": "sha256:a5094e0a32ba91e5c722a3f78f4e8468dbaae941b799946ec6d739a3ad62065e",
+      "source/entity-plasma.js": "sha256:6efb759dd163b725e1576815edcb0db1f4870a5f39a223d89b599b511fe96e00",
+      "source/entity-spider.js": "sha256:4db7fcd0cedb8fa41aa3abb8a1a8265e7a7ab3aa48440ea844d562bbdba51e0a",
+      "source/entity-sentry.js": "sha256:a7c4d07bceccdaff7fba24b4519cd68ea8750621aa1bd5e0f43de9e8184a05e8",
+      "source/entity-particle.js": "sha256:8a1608c6ace85b011c392ae5255061705ac5fcb1282d83d331eba6d29437f83d",
+      "source/entity-health.js": "sha256:e1c686971069fb138e7df56ef0c5c92954054de6fbfcabd7f200caa86dd566b0",
+      "source/entity-explosion.js": "sha256:a4a1ebf32df0d9af441b137bbb460e87f197aa46f688532811dd094b37c2e567",
+      "source/terminal.js": "sha256:c62bd1e425d44674529f33936349f12ef181a738514966ef6693744bd3685f74",
+      "index-debug.html": "sha256:b5288725fdc7bfc68a20338e8123cd2cdd899ca0556b1dbf75a05bf82574f7ed",
+      "m/l1.png": "sha256:8aa31d9586c6d39da26b30b67b14ef7f3287640d44adaa8491e629677bf7e71f",
+      "m/q2.png": "sha256:e63f949abc2e67ff1dd301ca0241723491e6d42c2f6f2ad1f6054abf355928cc"
+    }
+  },
+  "leaderboard": {
+    "file": "data/leaderboard.json",
+    "generated_at": "2026-12-26T03:06:35+00:00",
+    "sha256": "sha256:a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1",
+    "row": {
+      "run_file": "submissions/runs/ext_underrun_l1_bfs_cpu_reboot_solver_seed42.json",
+      "game_id": "ext_underrun",
+      "level_id": "l1",
+      "agent_id": "bfs_cpu_reboot_solver",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 1,
+      "frames_or_moves": 3600,
+      "metric_label": "cpus_rebooted",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d43e8d1f6ad86cb6e8d3764b8898d37e0fb8c11e589425be64cd12d0abfa7baa",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T08:53:05.149Z",
+      "notes": "BFS pathfinder + nearest-enemy plasma shooter on phoboslab/underrun level 1 (l1.png) at 60 Hz.",
+      "extra": {
+        "cpus_total": 9,
+        "player_hp": 5,
+        "player_dead": false,
+        "spiders_alive": 35,
+        "sentries_alive": 1,
+        "math_random_calls": 37918,
+        "seed99_hash": "sha256:838199c86d9851fd1f0ca6d7751067c10f241f7a71fb1c591c5d73dc0da9451f",
+        "seed_sensitive": true
+      },
+      "action_count": 3600
+    },
+    "same_level_entries": 2,
+    "run_sha256": "sha256:ac0e180d23bf995312e610b26fe86e7e694a7d15ecf0099d742aaf311159a95b",
+    "actions_sha256": "sha256:9df9d3a69f3a7f78d5a2761cedca1f70744e763711ae84f6dfc42bff9558bbba"
+  },
+  "adapter": {
+    "path": "harness/adapters/ext_underrun/adapter.js",
+    "sha256": "sha256:c6b1abfa243c46f9cbca72b7a81a9127a7613122ce7a75394691ec13eed18f8e",
+    "node": "v26.3.0"
+  },
+  "browser": {
+    "api": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "shader_linked": true,
+    "canvas": [
+      320,
+      180
+    ],
+    "initial_level": 1,
+    "vertices": 15180,
+    "chromium": "161.0.8219.4",
+    "nice": 16,
+    "network_requests": 0,
+    "page_errors": []
+  },
+  "level_id": "l1",
+  "agent_id": "bfs_cpu_reboot_solver",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "metric_label": "cpus_rebooted",
+  "final_score": 1,
+  "extra": {
+    "cpus_total": 9,
+    "player_hp": 5,
+    "player_dead": false,
+    "spiders_alive": 35,
+    "sentries_alive": 1,
+    "math_random_calls": 37918
+  },
+  "determinism_hash": "sha256:d43e8d1f6ad86cb6e8d3764b8898d37e0fb8c11e589425be64cd12d0abfa7baa",
+  "reference_hash": "sha256:d43e8d1f6ad86cb6e8d3764b8898d37e0fb8c11e589425be64cd12d0abfa7baa",
+  "frame_hash_csv": "hashes.csv",
+  "frame_hash_csv_sha256": "sha256:48b6fb8c53a6bae97e0facf3b5351081ec9f93a226122f67d2dfcaed1af990b6",
+  "mismatched_frames": [],
+  "events": [
+    {
+      "frame": 212,
+      "spiders_alive": 45,
+      "cpus_rebooted": 0,
+      "changed_cpus": []
+    },
+    {
+      "frame": 247,
+      "spiders_alive": 44,
+      "cpus_rebooted": 0,
+      "changed_cpus": []
+    },
+    {
+      "frame": 292,
+      "spiders_alive": 44,
+      "cpus_rebooted": 1,
+      "changed_cpus": [
+        {
+          "x": 64,
+          "z": 368,
+          "h": 10
+        }
+      ]
+    },
+    {
+      "frame": 396,
+      "spiders_alive": 43,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 540,
+      "spiders_alive": 42,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 543,
+      "spiders_alive": 41,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 561,
+      "spiders_alive": 40,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 609,
+      "spiders_alive": 39,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 677,
+      "spiders_alive": 38,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 707,
+      "spiders_alive": 37,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 837,
+      "spiders_alive": 36,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    },
+    {
+      "frame": 840,
+      "spiders_alive": 35,
+      "cpus_rebooted": 1,
+      "changed_cpus": []
+    }
+  ],
+  "frame_indexing": "1-based, after applying actions[frame-1] and calling game_tick once",
+  "captures": [
+    {
+      "frame": 172,
+      "seconds": 2.8666666666666667,
+      "action": "LDF@106,93",
+      "canonical_hash": "sha256:25d0810a4704791d904e75bd168cead87d84a574d89f49489fedcfb5b7c00f5f",
+      "adapter_match": true,
+      "file": "frame-0172.png",
+      "sha256": "sha256:ace1f8c0b4fb505c069a405fe19c5ed789eb52db277e31aa537db4d9b5f95833",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 0,
+      "spiders_alive": 46,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 0,
+      "explosions": 0,
+      "terminal": "> SCANNING FOR OFFLINE SYSTEMS...█"
+    },
+    {
+      "frame": 202,
+      "seconds": 3.3666666666666667,
+      "action": "LF@204,68",
+      "canonical_hash": "sha256:dde7d7cc04e5d185234fdb063f56533a57f950a350ef59b2ec16f1f1cd0e21ad",
+      "adapter_match": true,
+      "file": "frame-0202.png",
+      "sha256": "sha256:463eb4cd1ab1b398529ba9ba75f49e2aa410edd1cc4ca81b6dfa868b8ecaa26a",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 0,
+      "spiders_alive": 46,
+      "player_hp": 5,
+      "player_plasma": 0,
+      "particles": 25,
+      "explosions": 0,
+      "terminal": "> SCANNING FOR OFFLINE SYSTEMS... \n> 9 SYSTEMS FOUND█"
+    },
+    {
+      "frame": 219,
+      "seconds": 3.65,
+      "action": "LF@139,54",
+      "canonical_hash": "sha256:6d8fa23c06f8016eb55e2f3b4d8bea0e722398bd71b409a9fe52567f5bfc6110",
+      "adapter_match": true,
+      "file": "frame-0219.png",
+      "sha256": "sha256:2d7430e37fccb213a1a46756190e8baa7ce076e64edcab4fd7b39866d5fe820e",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 0,
+      "spiders_alive": 45,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 35,
+      "explosions": 1,
+      "terminal": "> SCANNING FOR OFFLINE SYSTEMS... \n> 9 SYSTEMS FOUND█"
+    },
+    {
+      "frame": 254,
+      "seconds": 4.233333333333333,
+      "action": "UF@226,112",
+      "canonical_hash": "sha256:5ffc5d34eda0cdfba75823937f54b5b6dc17619a3d8caaab81aac400174f2819",
+      "adapter_match": true,
+      "file": "frame-0254.png",
+      "sha256": "sha256:ccf07c5498422267682ccb2aeeb7b69d1251182bf607dd7c3f93767645de2107",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 0,
+      "spiders_alive": 44,
+      "player_hp": 5,
+      "player_plasma": 2,
+      "particles": 55,
+      "explosions": 2,
+      "terminal": "> SCANNING FOR OFFLINE SYSTEMS... \n> 9 SYSTEMS FOUND█"
+    },
+    {
+      "frame": 292,
+      "seconds": 4.866666666666666,
+      "action": "LUF@205,153",
+      "canonical_hash": "sha256:30d1c1184a60a192b15adec4d478962bbbf8d301f3f1fd26819f6f31883f31d4",
+      "adapter_match": true,
+      "file": "frame-0292.png",
+      "sha256": "sha256:cc22111b8cb8082b1e4872662a1493fa696c46ac714da7de02aeaefdac847c28",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 44,
+      "player_hp": 5,
+      "player_plasma": 0,
+      "particles": 60,
+      "explosions": 1,
+      "terminal": ""
+    },
+    {
+      "frame": 326,
+      "seconds": 5.433333333333334,
+      "action": "UF@229,113",
+      "canonical_hash": "sha256:d5198aeec59f023b1d5819771f0c70ee7e8f8e0bb449b05eba48f500d6c021da",
+      "adapter_match": true,
+      "file": "frame-0326.png",
+      "sha256": "sha256:c29a19579c97daf00914138565a6dac181fc6f250bca80259aea096b557c441b",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 44,
+      "player_hp": 5,
+      "player_plasma": 0,
+      "particles": 70,
+      "explosions": 0,
+      "terminal": "> REBOOTING...█",
+      "game_screen": {
+        "file": "screen-0326.png",
+        "sha256": "sha256:27fc57ecac65c6d0505830366316be4fc671ed3d316ae50aae9fd5dfd8b71874",
+        "size": [
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "frame": 383,
+      "seconds": 6.383333333333334,
+      "action": "RF@230,118",
+      "canonical_hash": "sha256:87aa270614413fe7edb795c532e5167f7b1f1250274a0f9de3603ab7a0eb93ef",
+      "adapter_match": true,
+      "file": "frame-0383.png",
+      "sha256": "sha256:e5e9f5e952846cbfc8d1123039a5c58913eb508e7a151895b0aba97dfcff8e67",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 44,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 55,
+      "explosions": 0,
+      "terminal": "> REBOOTING... \n> SUCCESS \n> 8 SYSTEM(S) STILL OFFLINE█"
+    },
+    {
+      "frame": 404,
+      "seconds": 6.733333333333333,
+      "action": "RF@115,133",
+      "canonical_hash": "sha256:32865c38c7889af0c98e1d082f28e0f408739e07888bf754c2d1c4df82948d7f",
+      "adapter_match": true,
+      "file": "frame-0404.png",
+      "sha256": "sha256:7eefac19d5bb20c1f64ddfae5c907438e54d6d499aee26b0bc4657617022e7c6",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 43,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 55,
+      "explosions": 1,
+      "terminal": "> REBOOTING... \n> SUCCESS \n> 8 SYSTEM(S) STILL OFFLINE█",
+      "game_screen": {
+        "file": "screen-0404.png",
+        "sha256": "sha256:0b8b80885d4d8593f372cd339c60ea0da9cc002a0ef4ae7c57c9249e0d66f0df",
+        "size": [
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "frame": 444,
+      "seconds": 7.4,
+      "action": "RF@139,161",
+      "canonical_hash": "sha256:50e0d5b8010c2bcd781017d4f8188c4e57f5f935dce49c1145a34ced216b0403",
+      "adapter_match": true,
+      "file": "frame-0444.png",
+      "sha256": "sha256:d9185f329968e8e3971ccb03e7b30ecb71a8c8a0cbc67473a0a90eb9c6371759",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 43,
+      "player_hp": 5,
+      "player_plasma": 2,
+      "particles": 45,
+      "explosions": 1,
+      "terminal": "> REBOOTING... \n> SUCCESS \n> 8 SYSTEM(S) STILL OFFLINE█",
+      "game_screen": {
+        "file": "screen-0444.png",
+        "sha256": "sha256:fff6554f1601c0ebd727733b18b3055645f489f2d016c77be3e6ec17f5c58dfd",
+        "size": [
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "frame": 524,
+      "seconds": 8.733333333333333,
+      "action": "RF@111,111",
+      "canonical_hash": "sha256:0e5ac334f9cffbf3eb822df5aa81084dbb66f758100b04d8bd638e9a00e00765",
+      "adapter_match": true,
+      "file": "frame-0524.png",
+      "sha256": "sha256:28114ecfde7cc0293da213083975293952aec66960e1a51992a7d968910516c5",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 43,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 70,
+      "explosions": 0,
+      "terminal": "> REBOOTING... \n> SUCCESS \n> 8 SYSTEM(S) STILL OFFLINE█"
+    },
+    {
+      "frame": 551,
+      "seconds": 9.183333333333334,
+      "action": "RF@231,113",
+      "canonical_hash": "sha256:f8f880c284e955a56fb43b05766cd68143ba89a9ca0bbd844266bbca852f5cf4",
+      "adapter_match": true,
+      "file": "frame-0551.png",
+      "sha256": "sha256:8968662fdab8962b86853aae460607ae8c14c2c8025fa58d25a5f8bbdaf923c5",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 41,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 90,
+      "explosions": 2,
+      "terminal": "> REBOOTING... \n> SUCCESS \n> 8 SYSTEM(S) STILL OFFLINE█"
+    },
+    {
+      "frame": 588,
+      "seconds": 9.8,
+      "action": "RF@231,113",
+      "canonical_hash": "sha256:bc8ecfa50cf7fff5c8d0824f3869b02dde5de0d104fd6ec8fbd78585f8e2fa96",
+      "adapter_match": true,
+      "file": "frame-0588.png",
+      "sha256": "sha256:6c406682e742af9521c7b5af7782c22efcef3d4a6ade5ce7899c0fa56a6d8c4d",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 40,
+      "player_hp": 5,
+      "player_plasma": 2,
+      "particles": 95,
+      "explosions": 3,
+      "terminal": ""
+    },
+    {
+      "frame": 625,
+      "seconds": 10.416666666666666,
+      "action": "RF@183,169",
+      "canonical_hash": "sha256:d9ce9789baed8d746f789c361b0107063c8e4690f6486f0a1526f04056f4223f",
+      "adapter_match": true,
+      "file": "frame-0625.png",
+      "sha256": "sha256:160bbde55302fd75bc3f4949218e1b12fbb9e728db3f4396a0ffd9b7daaae83f",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 39,
+      "player_hp": 5,
+      "player_plasma": 3,
+      "particles": 95,
+      "explosions": 1,
+      "terminal": ""
+    },
+    {
+      "frame": 690,
+      "seconds": 11.5,
+      "action": "RF@231,106",
+      "canonical_hash": "sha256:b6fb7a2b8f02d033b72631c0a9bcf55c890f537a4348d3da5ded77d4b0577e64",
+      "adapter_match": true,
+      "file": "frame-0690.png",
+      "sha256": "sha256:cb2e084b4c9d646f9181be28f9a8518769a007500232da5941df9f9bcd9086d0",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 38,
+      "player_hp": 5,
+      "player_plasma": 3,
+      "particles": 110,
+      "explosions": 1,
+      "terminal": ""
+    },
+    {
+      "frame": 718,
+      "seconds": 11.966666666666667,
+      "action": "LF@197,57",
+      "canonical_hash": "sha256:7964b423857c6a771867125af8bc59895107a5c100dc0766ef4fa1eaa5d214ab",
+      "adapter_match": true,
+      "file": "frame-0718.png",
+      "sha256": "sha256:8022a992871326fbf477607d6e04705a1c124e72779caaa743141af692321e8c",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 37,
+      "player_hp": 5,
+      "player_plasma": 2,
+      "particles": 110,
+      "explosions": 2,
+      "terminal": ""
+    },
+    {
+      "frame": 819,
+      "seconds": 13.65,
+      "action": "LF@219,81",
+      "canonical_hash": "sha256:1d357e15bbd9e9b4c34613e2a18abc092e44828ad5f2309d2d706c7db91c354c",
+      "adapter_match": true,
+      "file": "frame-0819.png",
+      "sha256": "sha256:b85ff145bb65180ac95c5f151ff39c8645b2a576e66f6ddda6edb798a6a24075",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 37,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 65,
+      "explosions": 0,
+      "terminal": ""
+    },
+    {
+      "frame": 854,
+      "seconds": 14.233333333333333,
+      "action": "RF@197,161",
+      "canonical_hash": "sha256:8730620eedea81f7a1df5a0e1483cc8e6351ad8e49ae2b40286138dd733fc25b",
+      "adapter_match": true,
+      "file": "frame-0854.png",
+      "sha256": "sha256:74cef3f07f9d79e3d3603127304d8071a3ab854d7ec5e95d924b10a024105136",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 35,
+      "player_hp": 5,
+      "player_plasma": 1,
+      "particles": 65,
+      "explosions": 2,
+      "terminal": ""
+    },
+    {
+      "frame": 3600,
+      "seconds": 60.0,
+      "action": "RF@198,161",
+      "canonical_hash": "sha256:d43e8d1f6ad86cb6e8d3764b8898d37e0fb8c11e589425be64cd12d0abfa7baa",
+      "adapter_match": true,
+      "file": "frame-3600.png",
+      "sha256": "sha256:9d9567590f19ac7ab32fbe1362e80c1a28f61affe7bd625225d4b6321004af71",
+      "size": [
+        320,
+        180
+      ],
+      "cpus_rebooted": 1,
+      "spiders_alive": 35,
+      "player_hp": 5,
+      "player_plasma": 2,
+      "particles": 0,
+      "explosions": 0,
+      "terminal": ""
+    }
+  ],
+  "final_state": {
+    "current_level": 1,
+    "cpus_total": 9,
+    "cpus_rebooted": 1,
+    "num_verts": 15582,
+    "level_num_verts": 15180,
+    "num_lights": 12,
+    "rand_high": 473755372,
+    "rand_low": 1027371693,
+    "camera_x": -225.70234534696027,
+    "camera_y": 0.1319274457378608,
+    "camera_z": -368.0684414526324,
+    "camera_shake": 4.608595187402371e-127,
+    "entity_count": 54,
+    "player": {
+      "x": 225.73007780471622,
+      "y": -0.04185618867920892,
+      "z": 368.06844145263267,
+      "vx": 3.138289115614172,
+      "vy": 0,
+      "vz": 0,
+      "h": 5,
+      "s": 21,
+      "dead": false
+    },
+    "spiders_alive": 35,
+    "sentries_alive": 1,
+    "cpus": [
+      {
+        "x": 104,
+        "z": 176,
+        "h": 5
+      },
+      {
+        "x": 296,
+        "z": 208,
+        "h": 5
+      },
+      {
+        "x": 400,
+        "z": 208,
+        "h": 5
+      },
+      {
+        "x": 208,
+        "z": 280,
+        "h": 5
+      },
+      {
+        "x": 360,
+        "z": 280,
+        "h": 5
+      },
+      {
+        "x": 64,
+        "z": 368,
+        "h": 10
+      },
+      {
+        "x": 360,
+        "z": 376,
+        "h": 5
+      },
+      {
+        "x": 296,
+        "z": 424,
+        "h": 5
+      },
+      {
+        "x": 296,
+        "z": 464,
+        "h": 5
+      }
+    ],
+    "player_plasma": 2,
+    "sentry_plasma": 0
+  },
+  "reference_final_state": {
+    "current_level": 1,
+    "cpus_total": 9,
+    "cpus_rebooted": 1,
+    "num_verts": 15582,
+    "level_num_verts": 15180,
+    "num_lights": 12,
+    "rand_high": 473755372,
+    "rand_low": 1027371693,
+    "camera_x": -225.70234534696027,
+    "camera_y": 0.1319274457378608,
+    "camera_z": -368.0684414526324,
+    "camera_shake": 4.608595187402371e-127,
+    "entity_count": 54,
+    "player": {
+      "x": 225.73007780471622,
+      "y": -0.04185618867920892,
+      "z": 368.06844145263267,
+      "vx": 3.138289115614172,
+      "vy": 0,
+      "vz": 0,
+      "h": 5,
+      "s": 21,
+      "dead": false
+    },
+    "spiders_alive": 35,
+    "sentries_alive": 1,
+    "cpus": [
+      {
+        "x": 104,
+        "z": 176,
+        "h": 5
+      },
+      {
+        "x": 296,
+        "z": 208,
+        "h": 5
+      },
+      {
+        "x": 400,
+        "z": 208,
+        "h": 5
+      },
+      {
+        "x": 208,
+        "z": 280,
+        "h": 5
+      },
+      {
+        "x": 360,
+        "z": 280,
+        "h": 5
+      },
+      {
+        "x": 64,
+        "z": 368,
+        "h": 10
+      },
+      {
+        "x": 360,
+        "z": 376,
+        "h": 5
+      },
+      {
+        "x": 296,
+        "z": 424,
+        "h": 5
+      },
+      {
+        "x": 296,
+        "z": 464,
+        "h": 5
+      }
+    ],
+    "player_plasma": 2,
+    "sentry_plasma": 0
+  },
+  "reproduce": "nice -n 16 python3 -B \"/private/tmp/otb-wave77.cI55kf00/underrun/replay.py\" \"/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771\""
+}

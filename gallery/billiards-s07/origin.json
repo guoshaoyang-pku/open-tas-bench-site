@@ -1,0 +1,265 @@
+{
+  "rng_seed": 42,
+  "level_id": "s07_double_baffle_gauntlet",
+  "agent_id": "tas_coarse_to_fine",
+  "final_score": 1100.0,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "frames_or_moves": 1,
+  "tick_rate_hz": 40,
+  "game_id": "ext_py_billiards",
+  "source": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "run_file": "submissions/runs/ext_py_billiards_s07_double_baffle_gauntlet_tas_coarse_to_fine_seed42.json",
+  "run_sha256": "sha256:6bd97feb6fb15bc0ef2835fb2f74425470c14c103c7cb5c719876ea4ecae8ce5",
+  "determinism_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
+  "observed_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
+  "version": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "actions_sha256": "sha256:6146f7a5523328253d5d66c6e150ec509980125fd96e8d38d8d0998947ef02a0",
+  "action_digest_in_run": true,
+  "receipt_sha256": "sha256:53e31b813c58905a2f137f7aed505f435c0844b2df30f8e7327ad688ca558f71",
+  "capture_script_sha256": "sha256:63f37e26dd45a23f84a25db977f39bb27beaaca97a537339d87d1a71d89c06a9",
+  "capture": "上游 billiards.visualize_matplotlib.plot，Agg 后端。蓝色为母球，红色为目标球，箭头按速度的 0.10 倍绘制。",
+  "frame_indexing": "仅一杆。第 0 步为赋速后、演化前，随后每步 0.025 秒。碰库时刻取引擎回调，进袋在步末判定。",
+  "limitations": "上游 Matplotlib 物理示意图，橙色箭头表示速度。袋口由适配器判定，图中不画。末图截于红球移除前。实际碰撞共 7 次，榜单事件字段按每步加 2 累计。",
+  "frames": [
+    {
+      "n": 0,
+      "text": "蓝球先向右下方出发",
+      "path": "gallery/billiards-s07/000000.png",
+      "sha256": "sha256:0c0bf7bd16cd52e3320055fc37b60cce48f0754b277024fd24dce16b9b1e8901"
+    },
+    {
+      "n": 23,
+      "text": "越过第一块挡板，第二次碰库",
+      "path": "gallery/billiards-s07/000023.png",
+      "sha256": "sha256:80a0b9bd740988b080bb6978934f4dd54cec63ca61fc8a4d113fc2ee8e9f8e63"
+    },
+    {
+      "n": 41,
+      "text": "第三次碰库，准备从第二块挡板下方穿过",
+      "path": "gallery/billiards-s07/000041.png",
+      "sha256": "sha256:534082bc6a92d5ebdc8f085cfcbb24168e2edce1244398e21f2a0b738feecb52"
+    },
+    {
+      "n": 63,
+      "text": "第四次碰库后击中红球，蓝球几乎停住",
+      "path": "gallery/billiards-s07/000063.png",
+      "sha256": "sha256:62b42b2d1d31e313f305f28f9558ceb5c6d50b914abb93f49b00e138a8f092dd"
+    },
+    {
+      "n": 77,
+      "text": "红球连碰右库和下库，进入右下袋判定区",
+      "path": "gallery/billiards-s07/000077.png",
+      "sha256": "sha256:502daa2275d968b3a7aebc5cebd299cd5e6cf90ca1fece4cd75278c861d88a4b"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_py_billiards_s07_double_baffle_gauntlet_tas_coarse_to_fine_seed42.json",
+    "run_sha256": "sha256:6bd97feb6fb15bc0ef2835fb2f74425470c14c103c7cb5c719876ea4ecae8ce5",
+    "observed_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
+    "actions_sha256": "sha256:6146f7a5523328253d5d66c6e150ec509980125fd96e8d38d8d0998947ef02a0",
+    "score": 1100.0,
+    "steps": 1,
+    "report": "physics.json",
+    "report_sha256": "sha256:a09dbf08867275e5a56562751133eae1039fe16d34e1c966585dd5b53c473878",
+    "protocol": "Pinned files + leaderboard identity + per-game checks. Billiards replayed twice with numpy_shim. Billiards variants keep all other actions fixed through episode end. See shot_probes.json for golf and artillery engine replays.",
+    "state": {
+      "potted_ids": [
+        1
+      ],
+      "potted_count": 1,
+      "target_count": 1,
+      "scratched": false,
+      "cue_final": [
+        1.664148,
+        0.835081
+      ],
+      "solved": true,
+      "remaining": [],
+      "events": 154,
+      "final_score": 1100.0
+    },
+    "state_sha256": "sha256:85b851e7a3d41b9bf5eba4a88473e3887f43617e41404cd320c80372f9a3d455",
+    "replay_matched": true
+  },
+  "original_pngs": {
+    "frame_000.png": "sha256:0c0bf7bd16cd52e3320055fc37b60cce48f0754b277024fd24dce16b9b1e8901",
+    "frame_023.png": "sha256:80a0b9bd740988b080bb6978934f4dd54cec63ca61fc8a4d113fc2ee8e9f8e63",
+    "frame_041.png": "sha256:534082bc6a92d5ebdc8f085cfcbb24168e2edce1244398e21f2a0b738feecb52",
+    "frame_063.png": "sha256:62b42b2d1d31e313f305f28f9558ceb5c6d50b914abb93f49b00e138a8f092dd",
+    "frame_077.png": "sha256:502daa2275d968b3a7aebc5cebd299cd5e6cf90ca1fece4cd75278c861d88a4b"
+  },
+  "original_trace_hashes": {},
+  "capture_recheck_sha256": "sha256:2db0c7d846f10b89f662197404abc497b1a9f95dcfb7ec65ea1894809e2fdcd7",
+  "scope": "本包核对既有回放收据、原运行和图像字节。轨迹摘要与原图摘要分别校验。未重新运行游戏或渲染画面。",
+  "key_inputs": [
+    {
+      "step": 0,
+      "input": "击球 angle_rad=-1.178097, speed=2.2",
+      "result": "母球从 (0.35, 0.22) 出发，目标球 1 位于 (1.68, 0.78)。"
+    },
+    {
+      "step": 23,
+      "input": "沿用第 0 步击球，无新输入",
+      "result": "第 4 步碰下库，越过第一道挡板上端，第 23 步碰上库后向右下方运动。"
+    },
+    {
+      "step": 41,
+      "input": "沿用第 0 步击球，无新输入",
+      "result": "母球第三次碰库，随后从第二道挡板下方通过。"
+    },
+    {
+      "step": 63,
+      "input": "沿用第 0 步击球，无新输入",
+      "result": "第 60 步第四次碰库，1.554305 s 时击中球 1，球 1 速度增至 2.199940。"
+    },
+    {
+      "step": 77,
+      "input": "沿用第 0 步击球，无新输入",
+      "result": "球 1 先碰右库再碰下库，球心距右下袋 0.054440 ≤ 0.078，进袋。母球未落袋，得分 1100.0。"
+    }
+  ],
+  "contacts": [
+    {
+      "step": 4,
+      "time_s": 0.09421733063605572,
+      "ball": 0,
+      "hit": "bottom",
+      "position": [
+        0.42932195218330055,
+        0.0285
+      ],
+      "before": [
+        0.8419040493697143,
+        -2.032534765177432
+      ],
+      "after": [
+        0.8419040493697143,
+        2.032534765177432
+      ]
+    },
+    {
+      "step": 23,
+      "time_s": 0.558170034499244,
+      "ball": 0,
+      "hit": "top",
+      "position": [
+        0.8199256122817467,
+        0.9715
+      ],
+      "before": [
+        0.8419040493697143,
+        2.032534765177432
+      ],
+      "after": [
+        0.8419040493697143,
+        -2.032534765177432
+      ]
+    },
+    {
+      "step": 41,
+      "time_s": 1.0221227383624323,
+      "ball": 0,
+      "hit": "bottom",
+      "position": [
+        1.2105292723801928,
+        0.0285
+      ],
+      "before": [
+        0.8419040493697143,
+        -2.032534765177432
+      ],
+      "after": [
+        0.8419040493697143,
+        2.032534765177432
+      ]
+    },
+    {
+      "step": 60,
+      "time_s": 1.4860754422256206,
+      "ball": 0,
+      "hit": "top",
+      "position": [
+        1.601132932478639,
+        0.9715
+      ],
+      "before": [
+        0.8419040493697143,
+        2.032534765177432
+      ],
+      "after": [
+        0.8419040493697143,
+        -2.032534765177432
+      ]
+    },
+    {
+      "step": 63,
+      "time_s": 1.5543052603019807,
+      "ball": 0,
+      "hit": "ball 1",
+      "position": [
+        1.6585758926048855,
+        0.8328205227380665
+      ],
+      "before": [
+        0.8419040493697143,
+        -2.032534765177432
+      ],
+      "after": [
+        0.015031151755235284,
+        0.006096664568681742
+      ]
+    },
+    {
+      "step": 77,
+      "time_s": 1.9068382806016844,
+      "ball": 1,
+      "hit": "right",
+      "position": [
+        1.9715,
+        0.061315104793699136
+      ],
+      "before": [
+        0.826872897614479,
+        -2.038631429746114
+      ],
+      "after": [
+        -0.826872897614479,
+        -2.038631429746114
+      ]
+    },
+    {
+      "step": 77,
+      "time_s": 1.9229349149981168,
+      "ball": 1,
+      "hit": "bottom",
+      "position": [
+        1.9581901292747812,
+        0.0285
+      ],
+      "before": [
+        -0.826872897614479,
+        -2.038631429746114
+      ],
+      "after": [
+        -0.826872897614479,
+        2.038631429746114
+      ]
+    }
+  ],
+  "pots": [
+    {
+      "step": 77,
+      "ball": 1,
+      "center": [
+        1.9564825664554537,
+        0.03270994718993691
+      ],
+      "pocket": [
+        2.0,
+        0.0
+      ],
+      "distance": 0.05443994551312909,
+      "radius": 0.078
+    }
+  ]
+}

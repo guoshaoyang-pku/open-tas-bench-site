@@ -1,0 +1,625 @@
+{
+  "run_file": "submissions/runs/ext_js_grimsheet_dungeon_all_6_tas_beam_formula_v2_seed42.json",
+  "run_sha256": "sha256:160dbb09ee2580adaaf1cea61660c454f1862443c81b82db88c3584e39014366",
+  "game_id": "ext_js_grimsheet",
+  "source": "dd81217eade5",
+  "actions_sha256": "sha256:be0827149c0759523b367ff957fa83959d9a270b15ede7c033a4687063c62649",
+  "determinism_hash": "sha256:13de1385512473eada6bff49299abbb22ac056b681e21959ec840c1dae1258f9",
+  "observed_hash": "sha256:13de1385512473eada6bff49299abbb22ac056b681e21959ec840c1dae1258f9",
+  "terminal": {
+    "game_id": "ext_js_grimsheet",
+    "commit_sha": "dd81217eade5",
+    "level_id": "dungeon_all_6",
+    "rng_seed": 42,
+    "final_score": 7035,
+    "clears": 6,
+    "total_turns": 65,
+    "total_damage": 0,
+    "total_hp_remaining": 26,
+    "total_ink_remaining": 2,
+    "total_edits": 6,
+    "refused_count": 0,
+    "actions_sha256": "sha256:be0827149c0759523b367ff957fa83959d9a270b15ede7c033a4687063c62649",
+    "per_level": [
+      {
+        "level_id": "01-the-corridor",
+        "status": "won",
+        "cleared": true,
+        "turns": 9,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 0,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 42,
+        "sheet_hash": "sha256:8564f8872ef593989434acc76fe5717a00bf6a4e7bba0ff52c21194076c7aca9"
+      },
+      {
+        "level_id": "02-the-chaser",
+        "status": "won",
+        "cleared": true,
+        "turns": 10,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 1,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "G4"
+          }
+        ],
+        "rng_state": 42,
+        "sheet_hash": "sha256:526cc5bf0191ea8a93f40c6e03403176e010f54c28360c47f7b041488baacbbb"
+      },
+      {
+        "level_id": "03-the-locked-crypt",
+        "status": "won",
+        "cleared": true,
+        "turns": 10,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 1,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 42,
+        "sheet_hash": "sha256:c3731416cc2eb9ad30e39de1ebdf8f3670647b43ba44e91ee9ca041097f5a914"
+      },
+      {
+        "level_id": "04-the-trap-row",
+        "status": "won",
+        "cleared": true,
+        "turns": 10,
+        "damage_taken": 0,
+        "hp_remaining": 5,
+        "ink_remaining": 0,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 42,
+        "sheet_hash": "sha256:d10255d94636945b7d24f3aa5b852ad4484540be60e4da32534831c288c0c9bb"
+      },
+      {
+        "level_id": "05-the-lich",
+        "status": "won",
+        "cleared": true,
+        "turns": 13,
+        "damage_taken": 0,
+        "hp_remaining": 6,
+        "ink_remaining": 0,
+        "edits_used": 2,
+        "refused_actions": 0,
+        "hero": "K4",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J4"
+          }
+        ],
+        "rng_state": 42,
+        "sheet_hash": "sha256:4eba961197e634b78ddad22f0f24a376d3640a365fbf5e42b32563f28cba5005"
+      },
+      {
+        "level_id": "06-the-audit",
+        "status": "won",
+        "cleared": true,
+        "turns": 13,
+        "damage_taken": 0,
+        "hp_remaining": 6,
+        "ink_remaining": 0,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "J4",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J6"
+          }
+        ],
+        "rng_state": 42,
+        "sheet_hash": "sha256:de8942be7a51f7273006fc5ff282a1ed2f3b007b78f6eb6b984235ca36eded92"
+      }
+    ],
+    "determinism_hash": "sha256:13de1385512473eada6bff49299abbb22ac056b681e21959ec840c1dae1258f9",
+    "solved": true
+  },
+  "trace_sha256": "sha256:6686f4555cc15709c329b01639c4448ec6f09f93803a62dd39cfca764e8bcbda",
+  "repository": "https://github.com/UBayouski/Grimsheet",
+  "upstream_commit": "dd81217eade50c451d3276232257aa1d0830c8ca",
+  "tree_sha256": "sha256:68b69f1b005c42039a5a58605497ca4bf2af1f2c06b9ee45d5a89d30e0dc0223",
+  "verified_blob_count": 145,
+  "source_files": {
+    "public/fonts/vt323-regular.ttf": "sha256:cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d",
+    "src/engine/address.ts": "sha256:0551ecba64e4d5fc8215f930c979e490b52fa9a600bde7c1260cd48f19f74063",
+    "src/engine/ast.ts": "sha256:d99770e58056987bf15c41a58c3d78bd5feb49e0bf2d5254e2d907b679eb1764",
+    "src/engine/context.ts": "sha256:e958ab4393785b0ac856e88b76a148d7dc718fde6994972cd4f208f1af046b5c",
+    "src/engine/errors.ts": "sha256:1247165a4f28cac65f0b417dc38ace5d976970108ea23f76a14058edb3cb41e0",
+    "src/engine/evaluate-cell.ts": "sha256:e3025b5f3df95d78411b3b7acfc68744ce06982c57c1681fc366f608739a0357",
+    "src/engine/evaluator.ts": "sha256:758ed1a6b61d0d6ec951b9110d16318fcc2c1f3b39ed41274be8584183bad9b9",
+    "src/engine/functions.ts": "sha256:3c4e5174dd948c78850a776ba86b87d958117a3dc1c078ccc0a0af64242452de",
+    "src/engine/graph.ts": "sha256:c2165108ac961de6b059c2aa98cc0cd12cb3bd5c365905a91f675ea0848f0c4d",
+    "src/engine/index.ts": "sha256:f39869b6e6f8a664c0df42a12658187e4df9c1465e31ac1515adfa0b3bea5ea0",
+    "src/engine/names.ts": "sha256:2e26787af63eef024bcd5d2c44eba639f76a0490a822b4f6fbbe81472874920f",
+    "src/engine/parser.ts": "sha256:fc3f1ddd29fc5f48dd3c211309efc3f116a98f4c803dfca414d56c3f8820bc64",
+    "src/engine/printer.ts": "sha256:8d3d9f0552f4916714cb589c3fa7629bc9e6b4d92d6108c8802db26b7afd3c21",
+    "src/engine/recalculator.ts": "sha256:8655fa8fa251312ce9f56e56d4d70ec9582ceb6ffd1ba5376a6ca4b56fa72f69",
+    "src/engine/sheet.ts": "sha256:f0f863380750a313f3a27c274fcda0f7bbfb2c74a7ff0ad83a5ae0e7b259f2b9",
+    "src/engine/tokenizer.ts": "sha256:a3294c36e5dbba0f10e47cc91dffb7a97376d53cf9f9de16804802337255aeb6",
+    "src/engine/values.ts": "sha256:371dd8ebad19c4ca2a0d01b82f3bb55d4cfa631ebc324f16b12d081742de735e",
+    "src/game/index.ts": "sha256:72f995a68765601303d4c2f4aab4cdb352ee0b7c0182495c42d7a1b91065d581",
+    "src/game/monsters.ts": "sha256:b40cf2524b754f604a3c9cdb709273247a8a3b79d2b4c02e7eec28b42cc0b7e1",
+    "src/game/random.ts": "sha256:69318dfa57694ed3c15a9f3634eafbaddc011cd08b7f49cd5f6ce86fa6acca13",
+    "src/game/run.ts": "sha256:1686dc74fc7a0ac39e631a18ca8ba12cee39e96d3815c168808dbe3322e20202",
+    "src/game/state.ts": "sha256:304def5831cad62a2ead1d17a4b5d5aabff8bc40e9590a57755f1e2b14a845f3",
+    "src/game/turn.ts": "sha256:8255e1ea4e7a87e56f6338379a1c039b77ede484242374cadb8abad9a93fe7fd",
+    "src/game/types.ts": "sha256:c8dc73f77c4edb1ea227432e63055897ae9e2b58363cafc329feaf80156dc5c4",
+    "src/levels/01-the-corridor.json": "sha256:4f68e8a253f8daa673a8d7ad91bbacf5b369b7e931751512a9bca457233d0269",
+    "src/levels/02-the-chaser.json": "sha256:cb8654f0c1102667ec0bd943b2c634216ff13ea17355d35078246c7fffc65e9f",
+    "src/levels/03-the-locked-crypt.json": "sha256:e821bffa97e9664c6d92aa07f9356bd1b9ce64f57d5368afa701c5a77e33d359",
+    "src/levels/04-the-trap-row.json": "sha256:944bb979e1c4168f3be82f7fcaf02c0cd2116bdaba0b4a28e9a16fdfb11557b1",
+    "src/levels/05-the-lich.json": "sha256:be80569cdfe12a0719913f9e1c0e461a316a5ce2e891c106622c7acc387ef5e9",
+    "src/levels/06-the-audit.json": "sha256:f9c650e6d25eb541dc9076474f22d85636394ab2bbc6925f0e95c64aefb8a0d9",
+    "src/levels/index.ts": "sha256:cfa47d0531b592c5671af3e186dc0048f6dbae89e94737a9973ac693c6710be2",
+    "src/model/index.ts": "sha256:f42d0c498ce021afdd8a6c45624bed62131963def610bddc3fe11488ea2f593b",
+    "src/model/loader.ts": "sha256:64115216267fc82bb9c6e8fb06ae89526eb5cd1ac73df55a4f4927fb65235aad",
+    "src/model/serializer.ts": "sha256:186158c05d856abba45d0f5679cae8684889785b5e48e5a50e16882c33b63b8e",
+    "src/model/types.ts": "sha256:a75166f8467c4c1a408d43635832cf6406c6e7f5f98eadf6caabc02eb505b5c8",
+    "src/play/headless.ts": "sha256:1aa87b1217794b980ae14412ea615ed24467db7ad82dbaa274eb5fab51e5a6ab",
+    "src/styles/chrome.css": "sha256:20578878c53f4def4313166a6ff4b484d9f7a12255d873c7c22d3a24dedca749",
+    "src/styles/error-monsters.css": "sha256:a77ff2f498927287ddfc503376e08f1b2dd8c14f8aa60ad23552f7355da019b3",
+    "src/styles/fonts.css": "sha256:e2a7a31020ddb686efe5eb17a2148cb61c53884c3ed59e39944f4cc1842accd4",
+    "src/styles/grid-ui.css": "sha256:73f9126385aefd4216b053b0c12dfc000f642313168dd89a1efe5bf7e1bd5a8a",
+    "src/styles/motion.css": "sha256:589e18777f595682336d373f7526881bcd703ada5ac3be7bce867f09765e19d4",
+    "src/ui/app.ts": "sha256:1f9bd8d6271206bdbc7e8ac2c5c7c9173e03280c002a99aa86fd70a6c3153bdd",
+    "src/ui/audio.ts": "sha256:b6cd5e0176e673dd2866fd6982886565cd1fcb7ecbf0d3e8c927ffdefc34a96e",
+    "src/ui/confirmation.ts": "sha256:c0e42a89cdb0c7942c0b20ce8422de3bba663a820a38485010699251aea4c3eb",
+    "src/ui/controller.ts": "sha256:f9cc8eb4137faa32a82de0917ca9174f0326281235de4bcbd99206b47ac09204",
+    "src/ui/error-look.ts": "sha256:200f506eb5740d4483676a4f7e56a46bd35451638a544235ab755885ae38798e",
+    "src/ui/key-map.ts": "sha256:cd2f1ecb9789b9572ab9be1a3627d41006e75a510ce157467341412a8124e7ef",
+    "src/ui/messages.ts": "sha256:ca17d44c6c18e1370adf8e109930da3a0506ccd6a661e03cff6ed4260a555b0c",
+    "src/ui/progress.ts": "sha256:4939ce3e58c1813c632843b5cd9b68b0c959c3ed690e837f7464e839c08cc02d",
+    "src/ui/render.ts": "sha256:abac83a981f2eda115aefa98ff4cd331a62e2114709d1dd7481ee65807aa1646",
+    "src/ui/sound-events.ts": "sha256:a4942708e15e668eb0c3821e55af97e199072d9699a5c6f2f6d8c60ab90dd8f6",
+    "src/ui/strings.ts": "sha256:1cdce59370d4ea06f680f5839ef9d8f601b58290e491c0be822f7260650f463a",
+    "src/ui/view-model.ts": "sha256:2c77fadc7bdeaf75847b21f57865beffacd5969754ff3b87450dd92938400a15"
+  },
+  "adapter_files": {
+    "adapter.mjs": "sha256:3a431f5e2e73d13505cd4d284d7ee30e20cf45dacc82a55ccff613ea8adf2fca",
+    "core.mjs": "sha256:9ddc8ee8125f4eeef52d9e79c5fb84370de0d104a3b77f9c7593a7ea45e418ed",
+    "run_and_verify.mjs": "sha256:1d7f4caece84c301188a89b19ff66817bedbef7cbe00ad4c2880a1488fa6d9f3",
+    "run_and_verify_v2.mjs": "sha256:2c598537268a52c2c3a2fc4d304b039736dbb9862dce2dfae576e5db32bdc13c",
+    "solver.mjs": "sha256:af65a2b7620dbc6f2d0dbacfe07bdee1f1508f21738c7339731136d9c4820327"
+  },
+  "dependencies": {},
+  "build_files": {
+    "grim.js": "sha256:c9ba5030db49a959e6dc6d9c9873caea9ee6a63461c8ce2c38eb1acede844643",
+    "grim.css": "sha256:f978d7c4f1659ffc195b851c229f0e51554a6eeda00bf76e6c220f4843a7ffb5",
+    "grim.html": "sha256:2c3439365f99cbbb00047828d07b577cf1c2bb626bbb8eafb3d147124af5beff"
+  },
+  "license": "MIT License\n\nCopyright (c) 2026 Uladzislau Bayouski\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "renderer": "mountApp / controller.step / createView / VT323",
+  "method": "榜单 decodeAction 拆出每步移动、编辑或等待。原版 mountApp 接收按键、工作表点击和公式栏事件，通过原版胜利按钮换关。旁路读取 controller 的返回值，逐步比对 dumpSheet、人物、追兵、随机数、回合、生命、墨水和状态。独立 replayCampaign 重算关卡及总分摘要。",
+  "frames": [
+    {
+      "n": 0,
+      "sha256": "sha256:4c1118f0bdaa697e19f08aaeaccb89664c795baa516286300316833b2417735d",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:1cf753b5dae1955a0a91291e17a192a4ba6dedcc222a771cacab44055fedc383",
+      "state": {
+        "n": 0,
+        "level": "01-the-corridor",
+        "turn": 0,
+        "status": "playing",
+        "hp": 3,
+        "ink": 0,
+        "hero": "B6",
+        "rngState": 42,
+        "monsters": [],
+        "hash": "sha256:fe3aee2c42c8bebfc85ad692442a1601fb7d525070ad0e1c05c813af79ca4d75",
+        "action": null
+      },
+      "display_text_sha256": "sha256:f9fb1af4b98b89deaf099b0237f780f73af7e6718acd11faf52efeb31ebb3a10"
+    },
+    {
+      "n": 7,
+      "sha256": "sha256:5bfcad198557cb4e4b602227fe37bb94335419cd12c1e674f6ac3f0ba98fd375",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:8b8b9d622f3b329c1cef4158a035470266097863fafedd6f448c69c77addbd24",
+      "state": {
+        "n": 7,
+        "level": "01-the-corridor",
+        "turn": 7,
+        "status": "playing",
+        "hp": 3,
+        "ink": 0,
+        "hero": "I6",
+        "rngState": 42,
+        "monsters": [],
+        "hash": "sha256:9bd72363873050701c9e103c5da6d1a303d0bd7a82094c17dfe2fdf4cfd6a730",
+        "action": {
+          "kind": "move",
+          "dir": "E"
+        }
+      },
+      "display_text_sha256": "sha256:c3f144505fac878683f3a4f4e14b9dd0d02a3a9f8448181039f8081fccb4ab20"
+    },
+    {
+      "n": 12,
+      "sha256": "sha256:7419a32ccddaa4623b18c5dbfa61570320bd16af811005cebc8563c0136243b6",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:54a52e7a60bfdec0df9b940cc9dec292294a67589916be3959956a2fa8e209f1",
+      "state": {
+        "n": 12,
+        "level": "02-the-chaser",
+        "turn": 3,
+        "status": "playing",
+        "hp": 3,
+        "ink": 2,
+        "hero": "E6",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "G6"
+          }
+        ],
+        "hash": "sha256:3876b783786121fe640b754d25425e8ad81b83ce0e77e1f27710b121a5de1158",
+        "action": {
+          "kind": "move",
+          "dir": "E"
+        }
+      },
+      "display_text_sha256": "sha256:ba8a0da423b86bbd98eef21324d898a4570697635e3ac70d68d181bc0ce4bbe6"
+    },
+    {
+      "n": 13,
+      "sha256": "sha256:f485d49ef2fd19be4f57b70200e3bf2dabc5ebd721b217c1386b987db5b18da9",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:e441cbdc49d1d1408dc0439de97762bc67944f6a7937bd61ae0c8ee41538fe3b",
+      "state": {
+        "n": 13,
+        "level": "02-the-chaser",
+        "turn": 4,
+        "status": "playing",
+        "hp": 3,
+        "ink": 1,
+        "hero": "E6",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "G5"
+          }
+        ],
+        "hash": "sha256:526cc5bf0191ea8a93f40c6e03403176e010f54c28360c47f7b041488baacbbb",
+        "action": {
+          "kind": "edit",
+          "address": "B14",
+          "raw": "N"
+        },
+        "change": {
+          "before": "=IF(DIST(HERO,SELF)<4,TOWARD(HERO),\"-\")",
+          "after": "N"
+        }
+      },
+      "display_text_sha256": "sha256:4c546d43d3ec0b5498acced0d60be7b85f6ead82424738f03eb13e1c9f496061"
+    },
+    {
+      "n": 20,
+      "sha256": "sha256:09cecc53d4b0775d711b9c2800a2f556270d1e74545e08a0e3a395f941c5a631",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:18dd120b7738f0cffd02f93f473e4a1208bd0f050d6e87ca4fc9eb0561baa9c8",
+      "state": {
+        "n": 20,
+        "level": "03-the-locked-crypt",
+        "turn": 1,
+        "status": "playing",
+        "hp": 3,
+        "ink": 1,
+        "hero": "B6",
+        "rngState": 42,
+        "monsters": [],
+        "hash": "sha256:c3731416cc2eb9ad30e39de1ebdf8f3670647b43ba44e91ee9ca041097f5a914",
+        "action": {
+          "kind": "edit",
+          "address": "B14",
+          "raw": "=1337/RUNE_SALT"
+        },
+        "change": {
+          "before": "8",
+          "after": "=1337/RUNE_SALT"
+        }
+      },
+      "display_text_sha256": "sha256:0dbc53b87a546cc22cfd4954e61fbcc10cc526aafecd82a99bba84b4f7046c7a"
+    },
+    {
+      "n": 32,
+      "sha256": "sha256:d3dd10c3a06ad5890a149ddafb805879e460da8d3410c217048728dd1054d31f",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:57e3a075c0f53039aa70af9179fd93a81ca8788e8fa426fd092aa38672fa1cfc",
+      "state": {
+        "n": 32,
+        "level": "04-the-trap-row",
+        "turn": 3,
+        "status": "playing",
+        "hp": 5,
+        "ink": 1,
+        "hero": "E6",
+        "rngState": 42,
+        "monsters": [],
+        "hash": "sha256:96783f12027e81f655f803eedc4c79dc2c3f8cbdd6f8e47245f26b26fa0f87b8",
+        "action": {
+          "kind": "move",
+          "dir": "E"
+        }
+      },
+      "display_text_sha256": "sha256:fdd34d102287b43458b6ceb6826c4380091ba7674bea51cd6e402163bc8b8ae0"
+    },
+    {
+      "n": 33,
+      "sha256": "sha256:80f6c3cc3642559e63b3b4bcbbf46ff8fb1573c8640e3f15896fd5e1c33b2ca9",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:8d8e185fa18adff7a8b7f0f21d0e1be710f83ce485efea89806e9fbdfe5a4571",
+      "state": {
+        "n": 33,
+        "level": "04-the-trap-row",
+        "turn": 4,
+        "status": "playing",
+        "hp": 5,
+        "ink": 0,
+        "hero": "E6",
+        "rngState": 42,
+        "monsters": [],
+        "hash": "sha256:d10255d94636945b7d24f3aa5b852ad4484540be60e4da32534831c288c0c9bb",
+        "action": {
+          "kind": "edit",
+          "address": "B17",
+          "raw": "1"
+        },
+        "change": {
+          "before": "0",
+          "after": "1"
+        }
+      },
+      "display_text_sha256": "sha256:2f2f0c5f2d257a2934fcde01e138c2b7cbb8adaac0d2e330baa0457af84d1df9"
+    },
+    {
+      "n": 40,
+      "sha256": "sha256:2ec3eeb61d9bc0ea2d19c2e2844b39ae996236f2df649f0c211b267346d765e6",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:5bdc4cf188cb09d7f9cffe75654c26fd60458558ba690ef042c63fb480bfe6d0",
+      "state": {
+        "n": 40,
+        "level": "05-the-lich",
+        "turn": 1,
+        "status": "playing",
+        "hp": 6,
+        "ink": 1,
+        "hero": "B6",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "I6"
+          }
+        ],
+        "hash": "sha256:7e138bff092ddc20ea126d1a51bb1a472d84e00418c2cf18b897e9af1c3674d1",
+        "action": {
+          "kind": "edit",
+          "address": "B18",
+          "raw": "0"
+        },
+        "change": {
+          "before": "=HEX_B+1",
+          "after": "0"
+        }
+      },
+      "display_text_sha256": "sha256:b1a7208e18f32aeafe954e02ae1c07601a0b790c924bac518ef9e26d1032cb53"
+    },
+    {
+      "n": 41,
+      "sha256": "sha256:370c82611f0362d67b8d9ebed93ef1d6681cf060611185ca78fc3a4ce21c0332",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:15fbf4142a2e8f0206a2f9924b776f19dcbfd05d7a573e65c2dd0ff81bd33ba6",
+      "state": {
+        "n": 41,
+        "level": "05-the-lich",
+        "turn": 2,
+        "status": "playing",
+        "hp": 6,
+        "ink": 0,
+        "hero": "B6",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "I6"
+          }
+        ],
+        "hash": "sha256:4eba961197e634b78ddad22f0f24a376d3640a365fbf5e42b32563f28cba5005",
+        "action": {
+          "kind": "edit",
+          "address": "B16",
+          "raw": "0"
+        },
+        "change": {
+          "before": "=MAX(1,PHYLACTERY)",
+          "after": "0"
+        }
+      },
+      "display_text_sha256": "sha256:9c0f1d48fe006203a315cca0532d01e7d7e6f6c24cce4af5df0536fc88cf98a6"
+    },
+    {
+      "n": 53,
+      "sha256": "sha256:6919fb4d5e97d929a0b370ceb7438c5689d6c8022bbe66aafece9f716e140a57",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:4b252f5d8a11d750498e35a629e2d8bc3db298a971cb9e6668171e9dbe3c2cfc",
+      "state": {
+        "n": 53,
+        "level": "06-the-audit",
+        "turn": 1,
+        "status": "playing",
+        "hp": 6,
+        "ink": 0,
+        "hero": "B8",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J7"
+          }
+        ],
+        "hash": "sha256:de8942be7a51f7273006fc5ff282a1ed2f3b007b78f6eb6b984235ca36eded92",
+        "action": {
+          "kind": "edit",
+          "address": "B17",
+          "raw": "-1"
+        },
+        "change": {
+          "before": "2",
+          "after": "-1"
+        }
+      },
+      "display_text_sha256": "sha256:94b55b8f50e8e5ffb319e1fefff63bafa81d4df0ab05246168108e0e5960b410"
+    },
+    {
+      "n": 61,
+      "sha256": "sha256:241f69fceee02bc24ae6b8ac875204a5476694aa2475ab3698a2658dcd4ee40f",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:99d21b19ed26a73fcc14139598740955befacb9c2d18c2a09876d9441d82a17f",
+      "state": {
+        "n": 61,
+        "level": "06-the-audit",
+        "turn": 9,
+        "status": "playing",
+        "hp": 6,
+        "ink": 0,
+        "hero": "F4",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J7"
+          }
+        ],
+        "hash": "sha256:de8942be7a51f7273006fc5ff282a1ed2f3b007b78f6eb6b984235ca36eded92",
+        "action": {
+          "kind": "move",
+          "dir": "E"
+        }
+      },
+      "display_text_sha256": "sha256:f267687c8e2c2d464b8c33d498eb41438b7eddfae49e2d8619b552d7ef542adf"
+    },
+    {
+      "n": 65,
+      "sha256": "sha256:4133a8c5f7c72d090b49b17d190387764128eb538a14421bdb5290c30107aa55",
+      "size": [
+        896,
+        1060
+      ],
+      "rgb_sha256": "sha256:ccbbd3f910049d06ad6f3539be89c1867d8468b6bad0399dd46a279ae2d8ed00",
+      "state": {
+        "n": 65,
+        "level": "06-the-audit",
+        "turn": 13,
+        "status": "won",
+        "hp": 6,
+        "ink": 0,
+        "hero": "J4",
+        "rngState": 42,
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J6"
+          }
+        ],
+        "hash": "sha256:de8942be7a51f7273006fc5ff282a1ed2f3b007b78f6eb6b984235ca36eded92",
+        "action": {
+          "kind": "move",
+          "dir": "E"
+        }
+      },
+      "display_text_sha256": "sha256:3bb041440463e8879160a1b215b48c816c2e2db917eb6ba5f435f13e01536231"
+    }
+  ],
+  "frame_index": "completed input count",
+  "coverage": "game",
+  "capture": "selected stills",
+  "score": 7035,
+  "actions": 65,
+  "seed": 42,
+  "steps": 65,
+  "runs": [
+    {
+      "browser": "161.0.8219.4",
+      "viewport": [
+        896,
+        1060
+      ],
+      "steps": 66,
+      "state_sha256": "sha256:f2f83960122219382a63bf5c61761d797e4275f981497f945c20dc9d1d82ff71",
+      "screens_sha256": "sha256:73ae964023f49eafb9e5d883529e72cb08c344dfcc550b486a2dcbaece9e6da3",
+      "errors": [],
+      "external": []
+    },
+    {
+      "browser": "161.0.8219.4",
+      "viewport": [
+        896,
+        1060
+      ],
+      "steps": 66,
+      "state_sha256": "sha256:f2f83960122219382a63bf5c61761d797e4275f981497f945c20dc9d1d82ff71",
+      "screens_sha256": "sha256:73ae964023f49eafb9e5d883529e72cb08c344dfcc550b486a2dcbaece9e6da3",
+      "errors": [],
+      "external": []
+    }
+  ],
+  "verification": {
+    "all_states_equal": true,
+    "all_selected_png_equal": true,
+    "matching_leaderboard_digest": true,
+    "unique_rgb": true,
+    "hash_basis": "replayCampaign digest including per-level terminal RNG, sheet_hash, damage, ink and actions"
+  }
+}

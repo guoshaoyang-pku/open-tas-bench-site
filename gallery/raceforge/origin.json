@@ -1,0 +1,830 @@
+{
+  "game_id": "ext_js_raceforge",
+  "track_id": "harborline",
+  "car_id": "balanced",
+  "level_id": "harborline_3lap_0crash",
+  "agent_id": "tas_mpc_beam",
+  "run_file": "submissions/runs/ext_js_raceforge_harborline_tas_mpc_beam_seed42.json",
+  "run_file_sha256": "48953b42145bb3f57303ee047edb355cd3c8ba9250a5fd5612989f1f52052886",
+  "version": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+  "commit_sha": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+  "upstream": {
+    "repo": "https://github.com/fazal305/raceforge",
+    "commit_sha": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+    "license": "MIT",
+    "git_ls_remote": [
+      "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605\tHEAD",
+      "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605\trefs/heads/main"
+    ],
+    "archive_url": "https://codeload.github.com/fazal305/raceforge/tar.gz/6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+    "archive_sha256": "db45fec955653208c44b5f21900035838a4efdd118bb39963bb8048decd2d6ea",
+    "pax_commit": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+    "verified_archive_files": 77,
+    "byte_identical_vendored_files": {
+      "LICENSE": "a9a98611f4db410e19a39809239be8c97d097b5b303aa09c2bd78e0851073907",
+      "src/utils/random.js": "49d12eb1d492a0e87b5909001e71a7e74547c453fe77b2ccb714a14f9f16882a",
+      "src/utils/math.js": "6782de3b205d8ed9e6ec30030d50f2dae6a5abe1fab4051a917ca02ac525657e",
+      "src/game/tracks/trackGenerator.js": "d9eed607c063f1913a68f7263d62b514f7b586470b171dada07f156f5512a45a",
+      "src/game/ai/opponentAI.js": "e7ffc1b224e9c256fa743e3a05db0cab14df425cf7cf17e451fd74ec1bc7fe4b",
+      "src/game/physics/physics.js": "d2e9d1f12d02ca3284f7259c8ffb1c3390543119ee944dc48d49d61436acbd7e",
+      "src/game/engine/raceProgress.js": "640c73198bc85b746b4aa2afdc7c15dad104e7b59319a0f3f7bd4bd88f18a232",
+      "src/game/collision/collision.js": "f17e3f769f5cbc06c97c91b4a8e4a52e68f6264d15b06ee6d45fbbd60659ccf7",
+      "src/data/tracks.js": "3c0bec74b8332b1a336e06d23c56fba8f35d0c22e4346fd63f1463a7efe7285b",
+      "src/data/cars.js": "d57d8e36881ebd5241411ab01f68f04b7e39d393cf628fd1920802e6b5581bc1",
+      "src/data/opponents.js": "0223936433dcf2f258b4e7ff29084e81865f5a118b448e199a753bc0464cd0c9"
+    },
+    "dependencies": {
+      "react": {
+        "version": "19.2.8",
+        "integrity": "sha512-PWaYA1L/q9u2u7xYQi+Y3L3Yfnie7XyLeaJICV1MGD6LprsBxcAqGjYyr0eY3p+QdsA+x/Irkt4Qif8D63+Sbw=="
+      },
+      "react-dom": {
+        "version": "19.2.8",
+        "integrity": "sha512-rVprimfGBG3DR+Tq0IQG2DT5PxKth1WIGDmj5yPmlzr4YBe7uyE+Du4oVqTDXZSHGGGXRtTJEGSSePyQCMBglQ=="
+      },
+      "scheduler": {
+        "version": "0.27.0",
+        "integrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q=="
+      },
+      "zustand": {
+        "version": "5.0.15",
+        "integrity": "sha512-MpSEjRiBkA9crSYeOUH32rJC7SVqAbm0Fqcqge/bUi2PPoLcBWKOsG+C8mevmpr8TwXHBVkChbbJiyvkE+i/3A=="
+      }
+    },
+    "esbuild": "0.28.1",
+    "hashes_sha256": {
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/main.jsx": "26ef0ac188568363bdc4a343b410f75cc631330a454c67ca2b5cd63e4cc92d09",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/game/engine/GameEngine.js": "93b00b017763a02db9db25c5117b21dded238a14cb865b3233d17cffde2c2aea",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/game/rendering/renderer.js": "438b60392fed77bd93a6146d2a09c6f38a2b8568a2a89fc58b450b0ca65ad401",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/components/hud/HUD.jsx": "0182ae4cee26f6377f6eb783ccb03ba6ac13f227f4739839c44e56f0f56f2c90",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/components/racing/RaceScreen.jsx": "fcc86a7f6478036c9477f3a96aa2ca89251d7a9af3f13589adb06496a2fb67e1",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/components/results/ResultsScreen.jsx": "ff97de30874acdff202a14408c8f7ede246a11e32bad5acdfec9a0e8c9a07543",
+      "build/main.js": "e9973ad17568adb5a1bc6150acb424918fe5ee0ca478e3f9a692e4f309e7f0ac",
+      "build/main.css": "aa1c250d786040e4decce56538cd2321156879ac63941a6210a7a209a3b637a2",
+      "build/index.html": "3ade787fd7ad75fc955c92bfc746494986cb95ae2a8b352fd7e8f00f4dc44bba",
+      "replay.py": "90d23da15e626d22ff94dfc2aca538bff25e37af7a6f1fc08085f768b611b508",
+      "capture.mjs": "6681de9a70369d4c59149328c3a374f47bde7f2d4ba4e5df4473a9d03aa6aeb1",
+      "clock.js": "726e2f2826bd6b00ee8321bfa5701c5b1e047507376995ddf4f9ffe59ed62af0",
+      "fonts/Z9XUDmZRWg6M1LvRYsHOz8mJvLuL9A.woff2": "53c9adb058b01d0143a6f23ada52a6719800bf0253edb1439285010eaaca5284",
+      "fonts/cIf6MapbsEk7TDLdtEz1BwkWn6pgar3I1A.woff2": "e592818029a919d578974df32686d415d6acd8401bc5420695de41a46eeae426",
+      "fonts/cIflMapbsEk7TDLdtEz1BwkeJI91R5_F_gUk0w.woff2": "3c2433eb167176cddcdb3eb2ea306d68c2a4ed4c6e78a0dc07b3853d8f6ae8e3",
+      "fonts/cIflMapbsEk7TDLdtEz1BwkeQI51R5_F_gUk0w.woff2": "4d6d5f0b31b3a471a843779c4ecada040e5bc291f96bca9805a94293fe8003fa",
+      "fonts/cIflMapbsEk7TDLdtEz1BwkebIl1R5_F_gUk0w.woff2": "adf007cd277ef6dac0c8cecacfb60cc5e24e7c8bcce4db98aa233bd3a88ef5a3",
+      "fonts/chakrapetch-OFL.txt": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56",
+      "fonts/russoone-OFL.txt": "3ac1301549523d9861fedca12871f24e575fbd26d520632fc00ba849b471d275"
+    }
+  },
+  "verification_level": "Full native React app, stock GameEngine including three AI racers, input replay through InputController, exact per-tick player state/progress and leaderboard hash, native FINISH and ResultsScreen",
+  "verified": true,
+  "finished": true,
+  "actual_score": 30.3,
+  "metric_label": "race_time_sec",
+  "expected_score": 30.3,
+  "ticks": 1818,
+  "tick_rate_hz": 60,
+  "track_seed": 1337,
+  "rng_seed": 42,
+  "laps_completed": 3,
+  "lap_times_sec": [
+    9.866667,
+    10.266667,
+    10.166667
+  ],
+  "lap_end_ticks": [
+    592,
+    1208,
+    1818
+  ],
+  "checkpoint_ticks": [
+    1,
+    125,
+    208,
+    284,
+    359,
+    439,
+    516,
+    592,
+    666,
+    752,
+    823,
+    901,
+    974,
+    1051,
+    1127,
+    1208,
+    1277,
+    1367,
+    1441,
+    1515,
+    1591,
+    1669,
+    1746,
+    1818
+  ],
+  "collisions": 0,
+  "off_road_ticks": 0,
+  "position": 1,
+  "racers": 4,
+  "native_results": {
+    "standings": [
+      {
+        "id": "player",
+        "name": "You",
+        "position": 1,
+        "finished": true
+      },
+      {
+        "id": "blaze",
+        "name": "Blaze",
+        "position": 2,
+        "finished": false
+      },
+      {
+        "id": "rook",
+        "name": "Rook",
+        "position": 3,
+        "finished": false
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "position": 4,
+        "finished": false
+      }
+    ],
+    "playerPosition": 1,
+    "raceTime": 30.29999999999956,
+    "lapTimes": [
+      9.866666666666736,
+      10.266666666666735,
+      10.166666666666089
+    ],
+    "bestLapTime": 9.866666666666736,
+    "collisions": 0,
+    "creditsEarned": 300,
+    "isPersonalBest": true
+  },
+  "native_config": {
+    "car": "balanced",
+    "track": "harborline",
+    "stats": {
+      "acceleration": 0.6,
+      "topSpeed": 0.6,
+      "handling": 0.6,
+      "braking": 0.6,
+      "weight": 0.5
+    },
+    "opponents": [
+      {
+        "id": "rook",
+        "name": "Rook",
+        "color": "#6fb7ff",
+        "speedFactor": 0.7585,
+        "aggressiveness": 0.3
+      },
+      {
+        "id": "blaze",
+        "name": "Blaze",
+        "color": "#e5484d",
+        "speedFactor": 0.86025,
+        "aggressiveness": 0.65
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "color": "#3ecf8e",
+        "speedFactor": 0.814,
+        "aggressiveness": 0.45
+      }
+    ],
+    "start": {
+      "x": 372.1241748492158,
+      "y": -10.875753899339193,
+      "heading": 1.4855826958974485,
+      "speed": 0,
+      "maxSpeed": 260
+    }
+  },
+  "actions_sha256": "sha256:c60e4bfd54eef7004a3b8b224bbacb5a40ec2fb86aa769e9ee1ff9210a01bf16",
+  "determinism_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+  "verification": {
+    "leaderboard_row_match": true,
+    "leaderboard_entry": {
+      "run_file": "submissions/runs/ext_js_raceforge_harborline_tas_mpc_beam_seed42.json",
+      "game_id": "ext_js_raceforge",
+      "level_id": "harborline_3lap_0crash",
+      "agent_id": "tas_mpc_beam",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 30.3,
+      "frames_or_moves": 1818,
+      "metric_label": "race_time_sec",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T17:38:00Z",
+      "notes": "Pure TRUE-TAS receding-horizon beam solver (chunk=4, beam=96) driving src/game/ directly on harborline (3 laps, 0 collisions).",
+      "extra": {
+        "track_id": "harborline",
+        "track_seed": 1337,
+        "car_id": "balanced",
+        "laps": 3,
+        "lap_times_sec": [
+          9.866667,
+          10.266667,
+          10.166667
+        ],
+        "best_lap_sec": 9.866667,
+        "ticks": 1818,
+        "race_time_sec": 30.3,
+        "collisions": 0,
+        "off_road_ticks": 0,
+        "max_speed": 222.162,
+        "avg_speed": 215.0426,
+        "track_length": 2625.972,
+        "obstacles": 0,
+        "rng_calls": 0,
+        "actions_sha256": "sha256:c60e4bfd54eef7004a3b8b224bbacb5a40ec2fb86aa769e9ee1ff9210a01bf16",
+        "baseline_agent_id": "baseline_ai_vector",
+        "baseline_race_time_sec": 34.666667,
+        "baseline_ticks": 2080,
+        "time_delta_vs_baseline_sec": -4.366667,
+        "tick_delta_vs_baseline": -262,
+        "speedup_pct": 12.6,
+        "search_elapsed_sec": 0.585,
+        "nodes_expanded": 284956,
+        "beam_width": 96,
+        "chunk_ticks": 4,
+        "upstream_repo": "https://github.com/fazal305/raceforge",
+        "upstream_license": "MIT"
+      },
+      "action_count": 1818
+    },
+    "adapter_sha256": "af95c5582c10654075fac16bead17b1316650aa7731d78d8cb660b98b875077a",
+    "adapter_fresh_reset_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+    "exact_native_state_and_progress_ticks": 1818,
+    "input_readbacks_matching": 1818,
+    "keyboard_transitions": 392,
+    "native_hash_matches": 1818,
+    "finish_callback_and_results_match": true,
+    "repeat": {
+      "previous_trace_identical": true,
+      "previous_pngs_identical": true,
+      "previous_pngs_matched": 24,
+      "previous_shell_exit_code": 0,
+      "same_browser": true,
+      "previous_receipt_sha256": "e73c0b926ef6dbeeb6ad99f671a1f629a0ea1cd865f8321dbd934888fe24b5ba"
+    }
+  },
+  "trace": {
+    "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/ticks.jsonl",
+    "sha256": "b637d0f63d77c413b2e2a007b1b66ada695bba8271d02c5e5de06b3d43a95e90"
+  },
+  "runtime": {
+    "shell": "/Users/guoshaoyang/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "node": "v26.3.0",
+    "nice": 15,
+    "shell_nice": 15,
+    "offline": true,
+    "network_attempts": [],
+    "arguments": [
+      "--headless",
+      "--single-process",
+      "--no-zygote",
+      "--in-process-gpu",
+      "--disable-gpu",
+      "--disable-dev-shm-usage",
+      "--disable-background-networking",
+      "--disable-extensions",
+      "--disable-sync",
+      "--disable-breakpad",
+      "--disable-crash-reporter",
+      "--no-default-browser-check",
+      "--no-first-run",
+      "--no-pings",
+      "--disable-component-update",
+      "--disable-default-apps",
+      "--disable-domain-reliability",
+      "--disable-client-side-phishing-detection",
+      "--disable-features=MediaRouter,OptimizationHints,Translate",
+      "--disable-audio-output",
+      "--mute-audio",
+      "--host-resolver-rules=MAP * ~NOTFOUND",
+      "--no-proxy-server",
+      "--remote-debugging-pipe",
+      "--user-data-dir=<temporary profile>",
+      "--disk-cache-dir=<temporary profile>/cache",
+      "about:blank"
+    ],
+    "replay": "Stock main.jsx production build. Menu selections via DOM click. External deterministic RAF and timer clock. Unmodified player physics, opponents, HUD and renderer. Observer via CDP Runtime.queryObjects. Screenshots via Page.captureScreenshot, unaltered PNG.",
+    "fonts": "Original Google Fonts Latin files for Chakra Petch and Russo One embedded from local OFL copies; no external requests.",
+    "shell_exit_code": 0
+  },
+  "frame_count": 24,
+  "race_frame_count": 23,
+  "finish_frame": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1818-finish.png",
+  "results_frame": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1818-results.png",
+  "frames": [
+    {
+      "tick": 5,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0005-race.png",
+      "sha256": "166adc0228517575c1167975d170b0ed0fb049d0095724de22ed1841b3d46825",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:00.08",
+        "lap": "LAP 1/3",
+        "speed": "11",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:cde60ded7236b75e4cffc78cdc40729127990691fea5dea5c98317ccb4f8183e",
+      "action": "WR",
+      "laps_completed": 0,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 23,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0023-race.png",
+      "sha256": "1c817a15de2a723851a8e324d9803c483d7207261554711f3a38045a70cc4e2f",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:00.38",
+        "lap": "LAP 1/3",
+        "speed": "43",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:0459bc5a645fe8fbd9fc84e30415bb5ecba7a7c67dabce0c2979cae1c2792445",
+      "action": "W",
+      "laps_completed": 0,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 48,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0048-race.png",
+      "sha256": "88773de35dd2b05dea97e02604967cf06d34b857f8017002fa5f13143a45cace",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:00.80",
+        "lap": "LAP 1/3",
+        "speed": "74",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:8f23d645b8a714bbf6c0ce771c862be2da3d198e6526e305bb4ac9f77c8b3088",
+      "action": "W",
+      "laps_completed": 0,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 83,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0083-race.png",
+      "sha256": "c0afce7c6c8c8eb219a6f9fef522073f802305f6de96451ea3b5ce806d13bb72",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:01.38",
+        "lap": "LAP 1/3",
+        "speed": "101",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:e65d5fdf770537d8cdbb5b4bfa65577b963cdc424646d148d781aa790664b1f0",
+      "action": "W",
+      "laps_completed": 0,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 123,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0123-race.png",
+      "sha256": "ad2c88e7f8e9609f462ec911e07cd7bddd0cf0823b33367e15d8748f1f1ecf32",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:02.05",
+        "lap": "LAP 1/3",
+        "speed": "117",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:e1f53c19335fdb0a8450a4816f048b584bdeef0585344eeb7d9b1ad3b327b205",
+      "action": "WR",
+      "laps_completed": 0,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 178,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0178-race.png",
+      "sha256": "3dd4e614fd89153b3283e85dc96009808e5323141109825eedcaacc9fd821ced",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:02.97",
+        "lap": "LAP 1/3",
+        "speed": "127",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:a7f92e6884f512ef3d1d6be53011e849cf7048c0054fca59bef2f4e5faaf0986",
+      "action": "WR",
+      "laps_completed": 0,
+      "next_checkpoint": 2
+    },
+    {
+      "tick": 243,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0243-race.png",
+      "sha256": "d2360b179279db0e071d5107812421da5c60d79ce4b62b4ffff4b7f05c23bbd3",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:04.05",
+        "lap": "LAP 1/3",
+        "speed": "131",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:31bc483ba9b96754c6e6adbcb84c314817989a674fa036ece52b45bcfcc5e24f",
+      "action": "WL",
+      "laps_completed": 0,
+      "next_checkpoint": 3
+    },
+    {
+      "tick": 328,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0328-race.png",
+      "sha256": "0afb1f8bf04148ff06024c60db9b3df4876206124e47703b0b5f503648ad869d",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:05.47",
+        "lap": "LAP 1/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:9ffc296a23a1b44ac44f1d931f263e207a08ad39646462e0979c8763b889c8ed",
+      "action": "WL",
+      "laps_completed": 0,
+      "next_checkpoint": 4
+    },
+    {
+      "tick": 423,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0423-race.png",
+      "sha256": "4469b1108f5c3e2ea71ab23448157fe6d17d1614563d38eaaa38789a5b6a8549",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:07.05",
+        "lap": "LAP 1/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:8d0e21ad17939bfbcde770ee3a954dd7171abebad3994dd2ae95d8f8ce7c664d",
+      "action": "WR",
+      "laps_completed": 0,
+      "next_checkpoint": 5
+    },
+    {
+      "tick": 513,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0513-race.png",
+      "sha256": "9f33adda9d76bfd583f63245330012751a17d3ef9515783654ebda6bed780fe9",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:08.55",
+        "lap": "LAP 1/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:f02e3170310d0a67c3d2e4bcdf24ebdeda25bee59826999fa12dd2d6aaf358a0",
+      "action": "WR",
+      "laps_completed": 0,
+      "next_checkpoint": 6
+    },
+    {
+      "tick": 593,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0593-race.png",
+      "sha256": "7664c959bd961d0209df26975e1c61e2c2422f899fccfa42d400c4f3032b39fc",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:09.88",
+        "lap": "LAP 2/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:f7897b1b807bf9cf24370c83031b28913901cb9cf3bece99e6c9f7ef31e87888",
+      "action": "WL",
+      "laps_completed": 1,
+      "next_checkpoint": 0
+    },
+    {
+      "tick": 698,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0698-race.png",
+      "sha256": "ccacec2b179374ebb73ffc63f856f7b5337c4fe7d7f88905f288eb9a63ebd42b",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:11.63",
+        "lap": "LAP 2/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:9373e17bb027c4511dcb73d491561e00a6104ea1f8114e171a339cf72cab3b88",
+      "action": "W",
+      "laps_completed": 1,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 838,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0838-race.png",
+      "sha256": "3b3bc017c3aa3bb660b9a1bc701af013610b7877792bebf562a9a5c605589a79",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:13.97",
+        "lap": "LAP 2/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:8acd875805bd1ad32913b4b2f126c14a958af8de33712fb4cf5203f9be6b2f55",
+      "action": "W",
+      "laps_completed": 1,
+      "next_checkpoint": 3
+    },
+    {
+      "tick": 1003,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1003-race.png",
+      "sha256": "3c2563f62aa9856b9eadca22adfb2de995e6fc5a6d8a11581e8f1242e7afe60e",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:16.72",
+        "lap": "LAP 2/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:f6641acbe3f2ca63bff20d0cd12d8338c1e5df285668b5158343b7fe401cdaee",
+      "action": "WL",
+      "laps_completed": 1,
+      "next_checkpoint": 5
+    },
+    {
+      "tick": 1148,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1148-race.png",
+      "sha256": "2226d042f481c5c093a4554875e850c32702922afde63d15c9996fd9783cff7a",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:19.13",
+        "lap": "LAP 2/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:d943eadd10db7490b5a004a67e9f16e1728b7b54c70e2ab64efb8e41f4a54cec",
+      "action": "WL",
+      "laps_completed": 1,
+      "next_checkpoint": 7
+    },
+    {
+      "tick": 1213,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1213-race.png",
+      "sha256": "8eefd2e3da1d15fcb0949e2b46bc66803b477016d3e3c0139de3f5f6eedb57e8",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:20.22",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:6b385e17c9745d6f745812245f428425a9ec096015a9f5a4b5aec94b772ac2f6",
+      "action": "WR",
+      "laps_completed": 2,
+      "next_checkpoint": 0
+    },
+    {
+      "tick": 1318,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1318-race.png",
+      "sha256": "29d345f8a93e0866a7ff0b273626fd67cb58f0e844e101ae6a4b018926e86db0",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:21.97",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:0293532594408ebed947d28087d103762e2df8f06051d1e7f78d256c05d04c1a",
+      "action": "WR",
+      "laps_completed": 2,
+      "next_checkpoint": 1
+    },
+    {
+      "tick": 1443,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1443-race.png",
+      "sha256": "41af9aface4d79552359661896293818a29a3d94945a765394ccca6276b18ac5",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:24.05",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:92c36d328da931878474bb5dececfe5a8da87354246395ddad514886a2509cc2",
+      "action": "W",
+      "laps_completed": 2,
+      "next_checkpoint": 3
+    },
+    {
+      "tick": 1558,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1558-race.png",
+      "sha256": "4b3e1c639080324329f73447b6b92a807060a0a462919de629b89aace86254f6",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:25.97",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:ffc9224b6c0db542037aa5cbdaa4fba29dff003a91d312cbbf1e347ebeb532c3",
+      "action": "W",
+      "laps_completed": 2,
+      "next_checkpoint": 4
+    },
+    {
+      "tick": 1673,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1673-race.png",
+      "sha256": "e3be567f35ab9213818659e183e7b4859790b1a7e36093253cad8af9224547cc",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:27.88",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:431b11f9acfa57243f3ba338a4ce879433c153e3f9b7be721580f79b7e04fd39",
+      "action": "WR",
+      "laps_completed": 2,
+      "next_checkpoint": 6
+    },
+    {
+      "tick": 1783,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1783-race.png",
+      "sha256": "439a86dbcac6cffa984471c42b58ed00c16ad602914f60ada0f9e28b0eb7ae72",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:29.72",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:fbc06697684bc06f1cecf53c8dfba265253b01842c64429fadb5ded87096cbcc",
+      "action": "W",
+      "laps_completed": 2,
+      "next_checkpoint": 7
+    },
+    {
+      "tick": 1813,
+      "kind": "race",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1813-race.png",
+      "sha256": "3ff72f5b4e357edc877a6c69bd916c027e217d844485971887d617403c6db0cd",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:30.22",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": null
+      },
+      "state_hash": "sha256:2b49517f70ab1d51df124ed54217b77a4e17385098529191dd38ffc6106abddc",
+      "action": "WR",
+      "laps_completed": 2,
+      "next_checkpoint": 7
+    },
+    {
+      "tick": 1818,
+      "kind": "finish",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1818-finish.png",
+      "sha256": "14aa427169b76a976ae38b0f2a74b262de7acd6d7ce7802d45327ec94a5fc0af",
+      "width": 1664,
+      "height": 936,
+      "hud": {
+        "timer": "0:30.30",
+        "lap": "LAP 3/3",
+        "speed": "133",
+        "position": "1/4",
+        "minimap": true,
+        "finish": "FINISH"
+      },
+      "state_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+      "action": "WL",
+      "laps_completed": 3,
+      "next_checkpoint": 0
+    },
+    {
+      "tick": 1818,
+      "kind": "results",
+      "path": "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1818-results.png",
+      "sha256": "1ea7cccac07c7750851bf3c235d2041e3163a7c1af9b1febdc291a429211e482",
+      "width": 1920,
+      "height": 1728,
+      "text": "HARBORLINE CIRCUIT\n\n1st\n\nNew personal best\n\nRACE TIME\n0:30.30\nBEST LAP\n0:09.87\nLAPS\n3\nCOLLISIONS\n0\nCREDITS EARNED\n+300\n1\nYou\n2\nBlaze\n3\nRook\n4\nEcho\nMenu\nRetry\nNext Race",
+      "state_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465"
+    }
+  ],
+  "screenshots": [
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0005-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0023-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0048-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0083-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0123-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0178-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0243-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0328-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0423-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0513-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0593-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0698-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-0838-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1003-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1148-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1213-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1318-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1443-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1558-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1673-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1783-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1813-race.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1818-finish.png",
+    "/private/tmp/otb-wave77.cI55kf00/raceforge/frames/harborline-1818-results.png"
+  ],
+  "script": "/private/tmp/otb-wave77.cI55kf00/raceforge/replay.py",
+  "command": "python3 -B /private/tmp/otb-wave77.cI55kf00/raceforge/replay.py /Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771"
+}

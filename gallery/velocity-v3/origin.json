@@ -1,0 +1,434 @@
+{
+  "game_id": "ext_js_velocity_rush",
+  "run_file": "submissions/runs/ext_js_velocity_rush_tas_circuit_1lap_terzo_v3.json",
+  "run_sha256": "sha256:27b10659a122593e968dd9a5a73962272fd3594572806ef9fad85d05a847850a",
+  "source": "d6aea3098be3",
+  "coverage": "prefix",
+  "ticks": [
+    1,
+    1440
+  ],
+  "movie_proof": {
+    "path": "gallery/velocity-v3/movie-receipt.json",
+    "sha256": "sha256:ebefe5a719c6365d7c178febf03eef3fe3a730ed1685caea73894747709a7acd"
+  },
+  "note": "Original PNGs from the same stock capture, selected only at emitted video steps. Video frame numbers start at 0. The full-run score belongs to the adapter, not this clip.",
+  "recording": {
+    "recording": "v3-prefix",
+    "scope": "v3 原版前缀，未完赛，独立片段",
+    "file": "velocity-v3-prefix.mp4",
+    "sha256": "sha256:8e65eb5e07a5a3891e8e9259383aa5432357e8f5980d21c045b0dd53b100ffba",
+    "agent": "tas_apex_action_v3",
+    "level": "circuit_1lap_terzo",
+    "model": "Vector Zero",
+    "seed": 20260917,
+    "game_id": "ext_js_velocity_rush",
+    "upstream_commit": "d6aea3098be3807882261930c7f2002991d296f8",
+    "sources_verified": 56,
+    "run_file": "submissions/runs/ext_js_velocity_rush_tas_circuit_1lap_terzo_v3.json",
+    "run_sha256": "sha256:27b10659a122593e968dd9a5a73962272fd3594572806ef9fad85d05a847850a",
+    "submitted_ticks": 6804,
+    "submitted_actions_sha256": "sha256:4d859d850900978a3ef2efde2480676913279e4ae2af51eac8810ac67de5b4aa",
+    "submitted_full_state_hash": "sha256:9cf4d564c80f3e4adac170c03cedca4cb825e06da686eb1015ecf01b14e8cc91",
+    "recorded_actions_sha256": "sha256:7a4f472ba1ef286a81b3d20ed863f34c91f8dcc8dae20f8bcd6299bcd76aa801",
+    "recorded_sample_hash": "sha256:8d32f7f56b047dd28bdd0cf036e1bc8cbf4d1e1a434c98ad7e8cfbec4cd633c2",
+    "input_polls_equal_submitted_actions": 1440,
+    "distinct_camera_positions": 720,
+    "distinct_vehicle_XZ_positions": 1440,
+    "stock_trace_exact_ticks": 1440,
+    "stock_reference_sha256": "sha256:9bed48786e9fbec16e60d2d8bce597c1be3ee4e01271d1c60b041bca2475c401",
+    "native_trace_sha256": "sha256:0e8f22263e8e8d34cf5d77bb3a87cb21b16a9cf85324a7b90b057050c8300494",
+    "historical_evidence_sha256": "sha256:4f3ee4265d1a920e080af634206248b36b68920ec1b0e910a348538a2c5f9723",
+    "stock_trace_fields": [
+      "tick",
+      "x",
+      "y",
+      "z",
+      "yaw",
+      "vy",
+      "speed",
+      "slip",
+      "s",
+      "lat",
+      "nitroVal",
+      "nitro",
+      "air",
+      "drift",
+      "spur",
+      "cp",
+      "laps"
+    ],
+    "adapter_verification": {
+      "scope_ticks": 1440,
+      "identical_replays": 2,
+      "observed": {
+        "result": {
+          "finished": false,
+          "finishTicks": 1440,
+          "finishTimeS": 12,
+          "lapTimesS": [],
+          "impacts": 0,
+          "wallHits": 0,
+          "maxImpact": 0,
+          "respawns": 0,
+          "airborneTicks": 55,
+          "driftTicks": 120,
+          "nitroTicks": 311,
+          "shortcutEntered": 0,
+          "maxSpeed": 61.917,
+          "avgSpeed": 42.639,
+          "laps": 0,
+          "cpsPassed": 4,
+          "determinismHash": "sha256:8d32f7f56b047dd28bdd0cf036e1bc8cbf4d1e1a434c98ad7e8cfbec4cd633c2",
+          "actionsSha256": "sha256:7a4f472ba1ef286a81b3d20ed863f34c91f8dcc8dae20f8bcd6299bcd76aa801"
+        },
+        "allActions": "sha256:4d859d850900978a3ef2efde2480676913279e4ae2af51eac8810ac67de5b4aa",
+        "subset": "sha256:7a4f472ba1ef286a81b3d20ed863f34c91f8dcc8dae20f8bcd6299bcd76aa801",
+        "generated": null
+      },
+      "third_instrumented_replay_matched": true,
+      "trace_exact_against_prior_node": true,
+      "trace_fields": [
+        "tick",
+        "x",
+        "y",
+        "z",
+        "yaw",
+        "vy",
+        "speed",
+        "slip",
+        "s",
+        "lat",
+        "nitroVal",
+        "nitro",
+        "air",
+        "drift",
+        "spur"
+      ],
+      "native_vs_node_differences": {
+        "x": {
+          "first": 603,
+          "ticks": 695,
+          "max_abs": 5.684341886080802e-14
+        },
+        "y": {
+          "first": 520,
+          "ticks": 460,
+          "max_abs": 6.217248937900877e-15
+        },
+        "z": {
+          "first": 519,
+          "ticks": 897,
+          "max_abs": 1.4210854715202004e-14
+        },
+        "vy": {
+          "first": 800,
+          "ticks": 55,
+          "max_abs": 8.881784197001252e-16
+        },
+        "speed": {
+          "first": 396,
+          "ticks": 519,
+          "max_abs": 8.526512829121202e-14
+        },
+        "slip": {
+          "first": 797,
+          "ticks": 283,
+          "max_abs": 7.494005416219807e-16
+        },
+        "lat": {
+          "first": 269,
+          "ticks": 917,
+          "max_abs": 4.463096558993129e-14
+        }
+      },
+      "node_trace_sha256": "sha256:cd72df5f0cc159160e771c55a7dbbdec6170a07a8cdfbfbd6234fd925fd94df2"
+    },
+    "events_inclusive": {
+      "air": [
+        [
+          800,
+          854
+        ]
+      ],
+      "drift": [
+        [
+          855,
+          974
+        ]
+      ],
+      "nitro": [
+        [
+          1,
+          128
+        ],
+        [
+          686,
+          692
+        ],
+        [
+          1038,
+          1087
+        ],
+        [
+          1124,
+          1131
+        ],
+        [
+          1168,
+          1168
+        ],
+        [
+          1205,
+          1321
+        ]
+      ],
+      "spur": []
+    },
+    "airborne_ticks": 55,
+    "drift_ticks": 120,
+    "nitro_ticks": 311,
+    "max_abs_slip_rad": 0.2582891293487467,
+    "bench": false,
+    "extra_nitro_calls": 0,
+    "finished": false,
+    "standing": {
+      "id": 0,
+      "position": 1,
+      "laps": 0,
+      "progress": 511.90557664488006,
+      "fraction": 0.16369899245729416,
+      "checkpoints": 4,
+      "finished": false,
+      "finishTime": 0
+    },
+    "checkpoints": [
+      {
+        "tick": 389,
+        "cp": 1,
+        "s": 65.22807222307478,
+        "lat": -1.342513764496259
+      },
+      {
+        "tick": 718,
+        "cp": 2,
+        "s": 195.52568783038697,
+        "lat": -0.377760673791074
+      },
+      {
+        "tick": 1080,
+        "cp": 3,
+        "s": 325.9625152236265,
+        "lat": -5.03265073314179
+      },
+      {
+        "tick": 1360,
+        "cp": 4,
+        "s": 456.6820891123391,
+        "lat": 0.8730524335874724
+      }
+    ],
+    "impacts": 0,
+    "respawns": 0,
+    "network_requests": [],
+    "audio_unlocked": false,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+    "tick_range_inclusive": [
+      1,
+      1440
+    ],
+    "tick_hz": 120,
+    "ticks_per_frame": 2,
+    "last_frame_ticks": 2,
+    "frames": 720,
+    "fps": 60,
+    "size": [
+      1440,
+      810
+    ],
+    "duration_ticks_s": 12.0,
+    "video_duration_s": 12.0,
+    "tail_quantization_ms": 0.0,
+    "first_hud": {
+      "speed": "1",
+      "clock": "0:00.00",
+      "progress": "0%",
+      "position": "1/6",
+      "visible": "1\n/6\nPOSITION\n0:00.00\nBEST —\n0%\nLAP 1/1\n1\nKM/H\nNITRO\nD1"
+    },
+    "last_hud": {
+      "speed": "223",
+      "clock": "0:11.99",
+      "progress": "16%",
+      "position": "1/6",
+      "visible": "1\n/6\nPOSITION\n0:11.99\nBEST —\n16%\nLAP 1/1\n223\nKM/H\nNITRO\nD6"
+    },
+    "video_check": {
+      "sha256": "sha256:8e65eb5e07a5a3891e8e9259383aa5432357e8f5980d21c045b0dd53b100ffba",
+      "atom_offsets": {
+        "ftyp": 0,
+        "moov": 32,
+        "free": 9860,
+        "mdat": 9868
+      },
+      "faststart": true,
+      "streams": 1,
+      "audio_streams": 0,
+      "continuous_pts_verified": 720,
+      "decoded_frames": 720,
+      "distinct_decoded_frames": 720,
+      "bytes": 30438209,
+      "first_pts_ms": 0,
+      "last_pts_ms": 11983.333333,
+      "duration_s": 12.0,
+      "ssim_against_native_bt709": {
+        "first": 0.981508,
+        "last": 0.963515,
+        "min": 0.952074,
+        "min_index": 394,
+        "mean": 0.9681036652777778,
+        "frames": 720
+      },
+      "first_png": "sha256:90d2b4cdfe7f3a58250a9437e48a536ca70162563ba9d913f2b5582da0b4204e",
+      "last_png": "sha256:d5ee08320531803f07444a10fc59040d47b5c3a3e30cb6d439abe3acc46a7b06"
+    },
+    "context": {
+      "prior_comparison_file": "/private/tmp/otb-wave77.cI55kf00/velocity/tas/comparison.json",
+      "first_stock_vs_adapter_divergence_tick": 6504,
+      "adapter_extra_nitro_at_divergence": 26,
+      "full_stock_finished": false,
+      "first_6503_identical_in_prior_browser_traces": true,
+      "prior_full_run_hash_is_not_prefix_hash": true
+    },
+    "original_keyframes": [
+      {
+        "tick": 54,
+        "frame0": 26,
+        "reference": "velocity-0054.png",
+        "reference_sha256": "sha256:555fdb975d6e92072a28a444f05c2dad8c4d3cc6818edec57d98b12bf25ad582",
+        "recaptured": "keys/tick-0054.png",
+        "recaptured_sha256": "sha256:1b0e56b2aae468e5361d20148ce61269fb53877fb324c2cfdffe76b379f6da74",
+        "action_zone_standing_height_quality_clock_speed_position_progress_match": true,
+        "full_hud_text_match": true,
+        "camera_max_abs_delta": 0.0,
+        "rgb_mae_0_255": 9.00003,
+        "covering_frame0": 26,
+        "covering_frame_pts_ms": 433.333333,
+        "covering_frame_rendered_tick": 54
+      },
+      {
+        "tick": 830,
+        "frame0": 414,
+        "reference": "velocity-0830.png",
+        "reference_sha256": "sha256:8f42d98d48117a4716169226a14e39abfb45ec357ddf074327ca7c2eb6219735",
+        "recaptured": "keys/tick-0830.png",
+        "recaptured_sha256": "sha256:0e0e6d1ec0f69547dc2b1f718c7a29a0a201bc39c687458d51b827c28d301d24",
+        "action_zone_standing_height_quality_clock_speed_position_progress_match": true,
+        "full_hud_text_match": true,
+        "camera_max_abs_delta": 0.0,
+        "rgb_mae_0_255": 12.05669,
+        "covering_frame0": 414,
+        "covering_frame_pts_ms": 6900.0,
+        "covering_frame_rendered_tick": 830
+      }
+    ],
+    "reference_scope": "prior adapter screenshots before divergence",
+    "evidence_files": {
+      "stock-trace.json": "sha256:0e8f22263e8e8d34cf5d77bb3a87cb21b16a9cf85324a7b90b057050c8300494",
+      "sources.json": "sha256:9fb82f034e3e3e25e0698b4ff23ab5924107133d65eee57bfaaef0872fe4b2e2",
+      "decoded.sha256": "sha256:b96975a72f724501b1e926f4886cab7513bbb3c1e90572b4591db29964c72f37",
+      "encoder.json": "sha256:44cb091b6a7bdfbc59fb9ea61fbc080efaec67187518782950d3487b6dcd25c0",
+      "ffprobe.json": "sha256:e00aa49e73b398b34922eb6bc2f775e1897836a217c1d7026dbee242bba4fd14",
+      "velocity-v3-prefix.mp4": "sha256:8e65eb5e07a5a3891e8e9259383aa5432357e8f5980d21c045b0dd53b100ffba",
+      "clip.json": "sha256:7d4bc99a6f9a2721ee032739f4c5db6ecf2e4cf89bcde33f9c429d7e9072710f",
+      "capture.json": "sha256:de287cd768edc932718b00980ffa46d04393a575a3ad5ceea105fc50d5a390fd",
+      "inputs.csv": "sha256:4d941764f5b89b18e5da31306f2bbc7381415b9e6dc31dd2aea08d2b4cd4a333",
+      "keys.json": "sha256:ec25c9ce81409a72f69cb085651401a64d59c8b207adc086d9f831f4ab87d5d3",
+      "frames.jsonl": "sha256:fe4f384795eb62dd720b79fb12f1081aeedd01a7ffa80b885f37abb3c44717df",
+      "ssim.txt": "sha256:b034ee9c1d6f880621d3ed88e95541f40d09a3ec7dfec8a0f022716957bd10ce",
+      "last.png": "sha256:d5ee08320531803f07444a10fc59040d47b5c3a3e30cb6d439abe3acc46a7b06",
+      "video-check.json": "sha256:c252cfeed4451bf9584fbdbcd4452ead708dcd97ec5c22af04fd425bf6ebbb7f",
+      "samples.txt": "sha256:8d32f7f56b047dd28bdd0cf036e1bc8cbf4d1e1a434c98ad7e8cfbec4cd633c2",
+      "first.png": "sha256:90d2b4cdfe7f3a58250a9437e48a536ca70162563ba9d913f2b5582da0b4204e"
+    }
+  },
+  "frames": [
+    {
+      "n": 2,
+      "text": "起步",
+      "path": "gallery/velocity-v3/tick-0002.png",
+      "sha256": "sha256:1a232c6f2cbcca2ba701ba7571a691d9ae94f92dcca554b6dc6b8e4ae50cb3c4",
+      "frame0": 0
+    },
+    {
+      "n": 54,
+      "text": "发车后与车群并行",
+      "path": "gallery/velocity-v3/tick-0054.png",
+      "sha256": "sha256:1b0e56b2aae468e5361d20148ce61269fb53877fb324c2cfdffe76b379f6da74",
+      "frame0": 26
+    },
+    {
+      "n": 798,
+      "text": "驶上跳台",
+      "path": "gallery/velocity-v3/tick-0798.png",
+      "sha256": "sha256:006965d596286ce7a90a26e8fc1496dff22f2978a0e15ca6ced1221c61ff5674",
+      "frame0": 398
+    },
+    {
+      "n": 800,
+      "text": "开始腾空",
+      "path": "gallery/velocity-v3/tick-0800.png",
+      "sha256": "sha256:f52b0f8d502e38f4c626f568563fde9d75c370552eae197738187fc07a0762e2",
+      "frame0": 399
+    },
+    {
+      "n": 830,
+      "text": "空中 · 149 km/h",
+      "path": "gallery/velocity-v3/tick-0830.png",
+      "sha256": "sha256:0e0e6d1ec0f69547dc2b1f718c7a29a0a201bc39c687458d51b827c28d301d24",
+      "frame0": 414
+    },
+    {
+      "n": 854,
+      "text": "落地前一刻",
+      "path": "gallery/velocity-v3/tick-0854.png",
+      "sha256": "sha256:1289301998b9de9ef17f4ecbc2e6050e9c877db08745e453977a79d1e3871dab",
+      "frame0": 426
+    },
+    {
+      "n": 856,
+      "text": "落地后进入漂移",
+      "path": "gallery/velocity-v3/tick-0856.png",
+      "sha256": "sha256:8a5d57f99ed340c943b5f03064b98d6070951c73ad97d088957f00f328d88151",
+      "frame0": 427
+    },
+    {
+      "n": 940,
+      "text": "DRIFT 28 ×1 · 155 km/h",
+      "path": "gallery/velocity-v3/tick-0940.png",
+      "sha256": "sha256:d2ffa0c183d1628cc23bf6df20865a4931e4b1304b5aa9327984fa87b55fb13a",
+      "frame0": 469
+    },
+    {
+      "n": 974,
+      "text": "侧滑角仍超过 0.2 弧度",
+      "path": "gallery/velocity-v3/tick-0974.png",
+      "sha256": "sha256:8a591c270f2b2eece87a2e6aacf7ebfa00ef67807d9b1d852f4cccb8a18ba860",
+      "frame0": 486
+    },
+    {
+      "n": 1050,
+      "text": "出弯加速",
+      "path": "gallery/velocity-v3/tick-1050.png",
+      "sha256": "sha256:be1c9ee17259b79d3e8fa25d44b8940d54b97861547f2632092c5e9572b7da09",
+      "frame0": 524
+    },
+    {
+      "n": 1440,
+      "text": "片段结束 · 通过四个检查点",
+      "path": "gallery/velocity-v3/tick-1440.png",
+      "sha256": "sha256:ba73b31eefbf1905b1b2246718cb4a7a79bae0532d2d8ea259d13a90c6e21d37",
+      "frame0": 719
+    }
+  ]
+}

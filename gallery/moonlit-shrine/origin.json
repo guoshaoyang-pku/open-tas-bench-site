@@ -1,0 +1,530 @@
+{
+  "game_id": "ext_js_ludra_moonlit_shrine",
+  "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_tas_s7.json",
+  "run_sha256": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+  "source": "2787bb9a",
+  "determinism_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+  "observed_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+  "limitations": "通关帧月门闪光，胜利文字尚未显现。离屏复验须使用相同抽帧列表。原版锁定的 Three.js 0.186.1 将软阴影回退为 PCF，离线字体使用本机回退。",
+  "frames": [
+    {
+      "n": 337,
+      "text": "离开踏石后，趁起跳宽限时间跃向露台",
+      "path": "gallery/moonlit-shrine/000337.png",
+      "sha256": "sha256:4a91af8b0a07835de52f837ab47cfb64c96f513f2a92222864c6754cac7bda1f"
+    },
+    {
+      "n": 535,
+      "text": "在第一根升降柱上拿到第 4 枚碎片",
+      "path": "gallery/moonlit-shrine/000535.png",
+      "sha256": "sha256:5f2579f05cb170ba89481b6f1b0ba09f5e4e2578ba8491dfbd68fd85d420b4c9"
+    },
+    {
+      "n": 660,
+      "text": "踏上石桥，前方有巡逻的幽火",
+      "path": "gallery/moonlit-shrine/000660.png",
+      "sha256": "sha256:d656c2b6b9adb672af59720d1f2d7dc1dbc61ab8b05ba2bccd8e874dd91f508d"
+    },
+    {
+      "n": 773,
+      "text": "跃过幽火，在空中拿到第 5 枚碎片",
+      "path": "gallery/moonlit-shrine/000773.png",
+      "sha256": "sha256:ffc6e0a41b77937f71b0e15fd2d3d0dc6c2ec6f39bc108bc4680ecf570d59690"
+    },
+    {
+      "n": 792,
+      "text": "弹簧触发，旅人从下落转为上升",
+      "path": "gallery/moonlit-shrine/000792.png",
+      "sha256": "sha256:8ecc44c141e3ceaf2adf3c57692913964b213fc13f40bae1902ac1cc31b02dd3"
+    },
+    {
+      "n": 843,
+      "text": "弹向月门高台，最后一枚碎片在右侧",
+      "path": "gallery/moonlit-shrine/000843.png",
+      "sha256": "sha256:de661f4929557ccacd3ec0a4c94ecd6ff2b59326abc7771112a62785e3582224"
+    },
+    {
+      "n": 927,
+      "text": "集齐 6 枚碎片，月门开始开启",
+      "path": "gallery/moonlit-shrine/000927.png",
+      "sha256": "sha256:e0259214823197220d9723481fdc168a1f30f94d106430ad0518553c5bb47e2a"
+    },
+    {
+      "n": 956,
+      "text": "触及月门，首次判定通关",
+      "path": "gallery/moonlit-shrine/000956.png",
+      "sha256": "sha256:0035c82b0ba7d31334ac251085fbc4305cf744c31e78dc761d15e803a5730e9c"
+    }
+  ],
+  "actions_sha256": "sha256:d8e5c911d420b1f5fe7c188f32c2d48ca58cc2179cc7233844441755f1b49665",
+  "rng_seed": 7,
+  "level_id": "main",
+  "agent_id": "ext_js_ludra_tas",
+  "final_score": 956,
+  "metric_label": "clear_frames",
+  "frames_or_moves": 956,
+  "tick_rate_hz": 60,
+  "version": "2787bb9ab458e0b82291f348563fce2b6a643604",
+  "receipt_sha256": "sha256:dc0338e7d7055668c3e657fe0b9608646cf39e054e813868f2e1f507754c6c92",
+  "capture": "Ludra captureFrames → ThreeRenderer → 原版场景脚本与 HUD → 原始 PNG。960 × 540，原版跟随镜头。",
+  "frame_indexing": "60 Hz。Fn 为执行 actions[n−1] 后的 World.frame，F956 首次触发 win，后续未补帧。",
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_tas_s7.json",
+    "run_sha256": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+    "rng_seed": 7,
+    "steps": 956,
+    "score": 956,
+    "game_score": 6,
+    "deaths": 0,
+    "lives": 3,
+    "won": true,
+    "first_win": 956,
+    "actions_sha256": "sha256:d8e5c911d420b1f5fe7c188f32c2d48ca58cc2179cc7233844441755f1b49665",
+    "observed_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+    "world_snapshot_sha256": "sha256:c811bc905a83cb216c00ccc39e44ad437cbfb11abb767bd7214585503ddee240",
+    "events_sha256": "sha256:e86e20a51c52283306feca9df65b1d0faf9ec77c6310f62fe519f9d2e867db45",
+    "trace_sha256": "sha256:2c58a6a99f673ef17cb3130ac1ad06589207cae9ede0fcd521cfbc0818889c0f",
+    "step_hashes_sha256": "sha256:de66d8b53569a222f5d96cb331086325262b85e09fe7f5c98fbc2d7e83d0c8d0",
+    "exact": true
+  },
+  "sources": {
+    "version": "2787bb9ab458e0b82291f348563fce2b6a643604",
+    "archive_sha256": "sha256:3fc93265928962cef6a3004e46b5e231b29512e7edd3888a6f352a002d08964c",
+    "renderer_sha256": "sha256:7a5a2420db12d6df675da7c57bb0710256befb35918b4c12605a3a3bdb1e547b",
+    "scene_sha256": "sha256:588f6eaefe44720b9aa3e1a4284bbd2b3f69cb838da95d0e1b2a893b5821b3c1",
+    "scripts": {
+      "fireflies.ts": "sha256:f2085d85263cedc8b12c9496126fcd58e11df274e06499c0131ebbfa9e7fd460",
+      "gate.ts": "sha256:a929da6d59e3382bfd85b11c8e9f0ff4c70767f14a5a58f7333cfbee43a2e05f",
+      "hud.ts": "sha256:6d7dafaa2764199e694ca5f523b0bcb3413cfaa649c665feab91684019ce15c4",
+      "lake.ts": "sha256:f087adcbdc5835cd262e14160f860fb6a1ea92feee57a8c2874af5e59178582b",
+      "lantern.ts": "sha256:7037ba1dd42bebed7875b26285187b8e7e3c5993f75d9b46f16559ded34cff4e",
+      "pillar.ts": "sha256:5a4a1107830726cdf25a555dddf01af7a433c912770b32c8a180b893754e58f9",
+      "shard.ts": "sha256:3b053bf98046948dcc91bf5ddccc1527ead6c691757c2b08071e7a2cc2feb878",
+      "shrine.ts": "sha256:2b85eefbaaf11af18b50d91b6786746035ebc33e7fbb80e41a108aa42e4b10b8",
+      "sky.ts": "sha256:b87a97edbd7de7c5994484eb885f12a877f20d5a3e3a05026fc07a4b9f7983ce",
+      "spring.ts": "sha256:fd49ac8f14eed90032c70be39db9a290f45d83a7557f7bde536c6f06304d2265",
+      "stone.ts": "sha256:732a7d6c9ced4a0c9ad423a4d13eafa92b230b51e08d855a52c09db99de8e349",
+      "wanderer.ts": "sha256:6e0cf170ab06fa6ffa7d6d0576cea1573d88ce708fe2a8a858a3a06df8e3c69d",
+      "wisp.ts": "sha256:8ca29c1aedd06ad695344095ab9ca13fbb37117a833409a03fd6560127116dc8"
+    },
+    "rapier": "0.21.0",
+    "rapier_integrity_matched": true,
+    "three_lock": "0.186.1",
+    "three_used": "0.186.1",
+    "three_archive_sha256": "sha256:8cd068708ea44f2c73c944b1cead2ba2f0d5c15c8fc194e5700f4e4f4a033fe7",
+    "three_archive": "three-0.186.1.tgz",
+    "three_integrity": "sha512-blFeqb49wRCSGUGj7gtpfnSGHy2lwDk94RhUmS1c/hTby70kvChbWpkJ4Pm1390LqzzvTmzgXKHPEafJwCb8jA==",
+    "three_integrity_matched": true,
+    "upstream_lock_sha256": "sha256:ae848dc0f540a900216601eec31acb5f0cbe2db17e963582f7461679e8807440",
+    "adapter_sha256": "sha256:03b43ce2d529f16c2e1b8037326cc94cec34763aa701a31dd9630e9953b61194",
+    "jump_receipt_sha256": "sha256:dc0338e7d7055668c3e657fe0b9608646cf39e054e813868f2e1f507754c6c92"
+  },
+  "client": {
+    "chromium": "161.0.8219.4",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+    "three_modules": [
+      "build/three.core.js",
+      "build/three.module.js",
+      "examples/jsm/geometries/ConvexGeometry.js",
+      "examples/jsm/libs/meshopt_decoder.module.js",
+      "examples/jsm/loaders/DRACOLoader.js",
+      "examples/jsm/loaders/GLTFLoader.js",
+      "examples/jsm/math/ConvexHull.js",
+      "examples/jsm/postprocessing/EffectComposer.js",
+      "examples/jsm/postprocessing/MaskPass.js",
+      "examples/jsm/postprocessing/OutputPass.js",
+      "examples/jsm/postprocessing/Pass.js",
+      "examples/jsm/postprocessing/RenderPass.js",
+      "examples/jsm/postprocessing/ShaderPass.js",
+      "examples/jsm/postprocessing/UnrealBloomPass.js",
+      "examples/jsm/shaders/CopyShader.js",
+      "examples/jsm/shaders/LuminosityHighPassShader.js",
+      "examples/jsm/shaders/OutputShader.js",
+      "examples/jsm/utils/BufferGeometryUtils.js",
+      "examples/jsm/utils/SkeletonUtils.js"
+    ],
+    "bundle_sha256": "sha256:83c86540db9f01744f18fd81d468354271ee074476752b753fe6a62fc104931d",
+    "client_replays": 2,
+    "http_requests": 0,
+    "webgl_errors": 0,
+    "postprocessing": [
+      "RenderPass",
+      "UnrealBloomPass",
+      "OutputPass"
+    ],
+    "fonts_unavailable": [
+      "Cinzel",
+      "Nunito"
+    ],
+    "input_and_world_snapshots_matched": 956,
+    "events_sha256": "sha256:e86e20a51c52283306feca9df65b1d0faf9ec77c6310f62fe519f9d2e867db45",
+    "png_bytes_matched": 8,
+    "verification": "第一次观察原版 World.step 后的输入和 World.snapshot()，逐步与 Node 复放比对。第二次在新无头进程中移除观察器，比较每张 PNG 的完整字节。"
+  },
+  "sampling": {
+    "frames": [
+      337,
+      535,
+      660,
+      773,
+      792,
+      843,
+      927,
+      956
+    ],
+    "alternate_frames": [
+      40,
+      185,
+      337,
+      414,
+      535,
+      608,
+      660,
+      708,
+      751,
+      773,
+      792,
+      843,
+      909,
+      927,
+      956
+    ],
+    "comparison": "与 15 帧候选列表相比，固定 8 帧列表中前 6 幅的像素有差异，F927、F956 相同。两次使用固定 8 帧列表的独立回放全部逐字节一致。未认定不同抽帧列表或设备上的输出相同。"
+  },
+  "frame_checks": [
+    {
+      "n": 337,
+      "action": "jump+up",
+      "score": 2,
+      "lives": 3,
+      "won": false,
+      "standing_on": null,
+      "position": [
+        0,
+        1.8368032634236777,
+        -26.053468573838472
+      ],
+      "vy": 6.8365,
+      "events": [
+        {
+          "type": "jump",
+          "entity": "player",
+          "x": 0,
+          "y": 0.8228615939595664,
+          "z": -25.970135238021612,
+          "frame": 337,
+          "time": 5.616666666666666
+        }
+      ],
+      "snapshot_sha256": "sha256:52275734384ac23b0327dbbe3a76aacb187c601ee2fab78f701bd9e1acaca884",
+      "rgba_sha256": "sha256:c78408f9f38cbba0b99c5f6a39c802abc809950eba9c38071a1b4515bc2b2591",
+      "unique_colors": 75851,
+      "render_hooks": 26,
+      "visual_check": "两枚金色月牙，旅人下方是圆形踏石，前方露台右侧有碎片。"
+    },
+    {
+      "n": 535,
+      "action": "up",
+      "score": 4,
+      "lives": 3,
+      "won": false,
+      "standing_on": "pillar-1",
+      "position": [
+        -0.0838777027092874,
+        3.3941596061790715,
+        -36.96181590577565
+      ],
+      "vy": 0,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "shard-4",
+          "score": 1,
+          "x": 0,
+          "y": 3.690016196352039,
+          "z": -37.5,
+          "frame": 535,
+          "time": 8.916666666666666
+        }
+      ],
+      "snapshot_sha256": "sha256:044b2594bc8b00547ab2d398895b724f3fee2787fc9039083ac20ef9d7d436b4",
+      "rgba_sha256": "sha256:1bbb150bb365954882567030836f90a948179cb0b74a348bebc0cabe20914d1b",
+      "unique_colors": 54863,
+      "render_hooks": 24,
+      "visual_check": "旅人站在圆柱上，第四枚月牙放大，前方可见桥与月门。"
+    },
+    {
+      "n": 660,
+      "action": "jump+up",
+      "score": 4,
+      "lives": 3,
+      "won": false,
+      "standing_on": "bridge",
+      "position": [
+        -0.08387770869786682,
+        3.332793483274642,
+        -45.29507831951581
+      ],
+      "vy": 0,
+      "events": [],
+      "snapshot_sha256": "sha256:49ce18cf1f53ca04280a865c2042d1ee08243d48375339495469141c6041b523",
+      "rgba_sha256": "sha256:8dcc72c2d0a702c3fc2c769f6941a23a35a5ccdaebee3daff0c464816ca9fc77",
+      "unique_colors": 63291,
+      "render_hooks": 24,
+      "visual_check": "旅人位于红色门架前，紫色幽火在桥面，背后是圆柱。"
+    },
+    {
+      "n": 773,
+      "action": "up",
+      "score": 5,
+      "lives": 3,
+      "won": false,
+      "standing_on": null,
+      "position": [
+        -0.08387770960624985,
+        5.087024917238038,
+        -54.65770331492625
+      ],
+      "vy": -3.790999999999999,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "shard-5",
+          "score": 1,
+          "x": 0,
+          "y": 3.770689666965,
+          "z": -55,
+          "frame": 773,
+          "time": 12.883333333333333
+        }
+      ],
+      "snapshot_sha256": "sha256:9d2b99da36c074ecaea164a8cc877ebcb7ce1d3774540817971c487df44bf5cb",
+      "rgba_sha256": "sha256:b6812a1adae97458d80a325e90e0bc0fb9b8ba2ef038d369b1dd1411cc614b52",
+      "unique_colors": 68195,
+      "render_hooks": 23,
+      "visual_check": "第五枚月牙放大，紫色幽火在身后，前方是蓝色弹簧。"
+    },
+    {
+      "n": 792,
+      "action": "up",
+      "score": 5,
+      "lives": 3,
+      "won": false,
+      "standing_on": null,
+      "position": [
+        -0.08387770960624985,
+        3.6893582543065957,
+        -56.241036695446596
+      ],
+      "vy": 12.3365,
+      "events": [
+        {
+          "type": "custom",
+          "name": "spring",
+          "entity": "spring",
+          "x": 0,
+          "y": 2.65,
+          "z": -56.5,
+          "frame": 792,
+          "time": 13.2
+        }
+      ],
+      "snapshot_sha256": "sha256:b35fff67fe58e9f1198ab0bb202dd287656bcef14c16b69122db7d0d98df84ff",
+      "rgba_sha256": "sha256:43dcec82d61984aee295e9da596e1c27b7db6e7a0b09e6d645637650f8915411",
+      "unique_colors": 79169,
+      "render_hooks": 23,
+      "visual_check": "蓝色圆盘发光，亮点环绕旅人，桥上的幽火仍在。"
+    },
+    {
+      "n": 843,
+      "action": "up",
+      "score": 5,
+      "lives": 3,
+      "won": false,
+      "standing_on": null,
+      "position": [
+        -0.08387770960624985,
+        10.562033255927842,
+        -60.491036822106466
+      ],
+      "vy": 3.997999999999977,
+      "events": [],
+      "snapshot_sha256": "sha256:556d87a86516fdadcfecf4ad791806466ad1d7c4b76f1496a64b97e880ea2bde",
+      "rgba_sha256": "sha256:ee75523e50326722d28f4c39cdf3b1203e9bbf1cfa3911c9c47c20cebdcd70f1",
+      "unique_colors": 53051,
+      "render_hooks": 23,
+      "visual_check": "旅人在空中，月门呈紫色，高台右侧的碎片发出强光。"
+    },
+    {
+      "n": 927,
+      "action": "left",
+      "score": 6,
+      "lives": 3,
+      "won": false,
+      "standing_on": "sanctum",
+      "position": [
+        2.082789021632115,
+        8.91200028984119,
+        -65.15770362785064
+      ],
+      "vy": 0,
+      "events": [
+        {
+          "type": "collect",
+          "entity": "player",
+          "item": "shard-6",
+          "score": 1,
+          "x": 3,
+          "y": 9.299056831483988,
+          "z": -65,
+          "frame": 927,
+          "time": 15.45
+        }
+      ],
+      "snapshot_sha256": "sha256:6f7fb0390c3d4e59896e78e810a56bf767546f4c42daa330fa7c4e771ef8f8d5",
+      "rgba_sha256": "sha256:0d393e37c6084b6162964e79ff1332cf5e3459821165c8365fd29172bccdb16a",
+      "unique_colors": 60805,
+      "render_hooks": 22,
+      "visual_check": "第六枚月牙放大，顶部出现 The moon gate opens，门内仍是紫色旋涡。"
+    },
+    {
+      "n": 956,
+      "action": "up",
+      "score": 6,
+      "lives": 3,
+      "won": true,
+      "standing_on": "sanctum",
+      "position": [
+        1.582789006730954,
+        8.911999715729234,
+        -67.07437035163842
+      ],
+      "vy": 0,
+      "events": [
+        {
+          "type": "win",
+          "entity": "player",
+          "goal": "gate",
+          "x": 0,
+          "y": 9.8,
+          "z": -67.5,
+          "frame": 956,
+          "time": 15.933333333333334
+        }
+      ],
+      "snapshot_sha256": "sha256:c811bc905a83cb216c00ccc39e44ad437cbfb11abb767bd7214585503ddee240",
+      "rgba_sha256": "sha256:6471b96c695b1cf939f6a3cbbd6b19ea93f8964fc3c3f1aa709efcd957a9a636",
+      "unique_colors": 54306,
+      "render_hooks": 22,
+      "visual_check": "六枚月牙和三团生命火焰仍在，月门迸出白光，胜利文字此帧透明。"
+    }
+  ],
+  "all_leaderboard_runs": [
+    {
+      "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_tas_s7.json",
+      "run_sha256": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+      "rng_seed": 7,
+      "steps": 956,
+      "score": 956,
+      "game_score": 6,
+      "deaths": 0,
+      "lives": 3,
+      "won": true,
+      "first_win": 956,
+      "actions_sha256": "sha256:d8e5c911d420b1f5fe7c188f32c2d48ca58cc2179cc7233844441755f1b49665",
+      "observed_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+      "world_snapshot_sha256": "sha256:c811bc905a83cb216c00ccc39e44ad437cbfb11abb767bd7214585503ddee240",
+      "events_sha256": "sha256:e86e20a51c52283306feca9df65b1d0faf9ec77c6310f62fe519f9d2e867db45",
+      "trace_sha256": "sha256:2c58a6a99f673ef17cb3130ac1ad06589207cae9ede0fcd521cfbc0818889c0f",
+      "step_hashes_sha256": "sha256:de66d8b53569a222f5d96cb331086325262b85e09fe7f5c98fbc2d7e83d0c8d0",
+      "exact": true
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_baseline_s7.json",
+      "run_sha256": "sha256:f43da89c142c28be71b5948b6cc3121c2e3354dd39e4ef98854ec5339b4adccb",
+      "rng_seed": 7,
+      "steps": 1075,
+      "score": 1075,
+      "game_score": 6,
+      "deaths": 0,
+      "lives": 3,
+      "won": true,
+      "first_win": 1075,
+      "actions_sha256": "sha256:df9de30dc80f7131c6ba43a12dc61b500bba1b8f4b2a0cb3a0436fbde291636f",
+      "observed_hash": "sha256:b4b87350e6a32d245490dc271f5b6bc82957bfdbcdd97b4e5c25407fa61eb18f",
+      "world_snapshot_sha256": "sha256:fe91004e3a3cd8fd01d1f6d341196d8ef8d4f73475c59e007e4b176840615ef7",
+      "events_sha256": "sha256:ccd4320055f2f69e3957f4c488b974a9c44e4fad548ff682cb0aa0a9d2bce87e",
+      "trace_sha256": "sha256:eff189248105f6c82d46f777453fb8bb8b3917ff86e7247215735de64b36b560",
+      "step_hashes_sha256": "sha256:0b28ba48ff0870e77893f785eaa8bba98de41365db09ba59a6ce2af815305256",
+      "exact": true
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_tas_s42.json",
+      "run_sha256": "sha256:fd7236db42f1208180fda5afd56f1ca1b97c9e477f7a2d6822c7c5bc78f86398",
+      "rng_seed": 42,
+      "steps": 956,
+      "score": 956,
+      "game_score": 6,
+      "deaths": 0,
+      "lives": 3,
+      "won": true,
+      "first_win": 956,
+      "actions_sha256": "sha256:d8e5c911d420b1f5fe7c188f32c2d48ca58cc2179cc7233844441755f1b49665",
+      "observed_hash": "sha256:04ce72dc2ded134b0715bd06f423e93a9f49d6d3771dde44015d4c87d22ce1a8",
+      "world_snapshot_sha256": "sha256:c811bc905a83cb216c00ccc39e44ad437cbfb11abb767bd7214585503ddee240",
+      "events_sha256": "sha256:e86e20a51c52283306feca9df65b1d0faf9ec77c6310f62fe519f9d2e867db45",
+      "trace_sha256": "sha256:2c58a6a99f673ef17cb3130ac1ad06589207cae9ede0fcd521cfbc0818889c0f",
+      "step_hashes_sha256": "sha256:de66d8b53569a222f5d96cb331086325262b85e09fe7f5c98fbc2d7e83d0c8d0",
+      "exact": true
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ludra_moonlit_shrine_baseline_s42.json",
+      "run_sha256": "sha256:8619250ccdf183385881b0307f9b825e8620be475474ef67cf62b1a45d187292",
+      "rng_seed": 42,
+      "steps": 1075,
+      "score": 1075,
+      "game_score": 6,
+      "deaths": 0,
+      "lives": 3,
+      "won": true,
+      "first_win": 1075,
+      "actions_sha256": "sha256:df9de30dc80f7131c6ba43a12dc61b500bba1b8f4b2a0cb3a0436fbde291636f",
+      "observed_hash": "sha256:b4b87350e6a32d245490dc271f5b6bc82957bfdbcdd97b4e5c25407fa61eb18f",
+      "world_snapshot_sha256": "sha256:fe91004e3a3cd8fd01d1f6d341196d8ef8d4f73475c59e007e4b176840615ef7",
+      "events_sha256": "sha256:ccd4320055f2f69e3957f4c488b974a9c44e4fad548ff682cb0aa0a9d2bce87e",
+      "trace_sha256": "sha256:eff189248105f6c82d46f777453fb8bb8b3917ff86e7247215735de64b36b560",
+      "step_hashes_sha256": "sha256:0b28ba48ff0870e77893f785eaa8bba98de41365db09ba59a6ce2af815305256",
+      "exact": true
+    }
+  ],
+  "scope": "仅使用榜单提交。两个种子的同策略动作与逐步快照相同，只收录种子 7 的 TAS。逐步快照与事件由本机复放比对，榜单摘要核对终态。像素由本机两次离屏回放交叉验证，榜单未提供历史像素。",
+  "three_lock_check": {
+    "version": "0.186.1",
+    "archive_sha256": "sha256:8cd068708ea44f2c73c944b1cead2ba2f0d5c15c8fc194e5700f4e4f4a033fe7",
+    "lock_integrity": "sha512-blFeqb49wRCSGUGj7gtpfnSGHy2lwDk94RhUmS1c/hTby70kvChbWpkJ4Pm1390LqzzvTmzgXKHPEafJwCb8jA==",
+    "matched_modules": {
+      "build/three.core.js": "sha256:9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+      "build/three.module.js": "sha256:9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
+      "examples/jsm/geometries/ConvexGeometry.js": "sha256:f52f4c5f0cc42eaef25d7330e912693ae1d7a9b0df0a599cd35f5854e9ecb34e",
+      "examples/jsm/libs/meshopt_decoder.module.js": "sha256:d428e73a000057c6c94bfcedc3412d0c2dc14ca8800e88553aab05113ad2bf19",
+      "examples/jsm/loaders/DRACOLoader.js": "sha256:fdafdf4aa11bbc65d89adb338efd844bedf94073702f9049240ff1f1ea48ad5f",
+      "examples/jsm/loaders/GLTFLoader.js": "sha256:131c0f78c01d19368ae495caa65b3adaa10487810a36a05bb5901b769a35ac16",
+      "examples/jsm/math/ConvexHull.js": "sha256:7b7d53ed4533556f555440676d2cbc3680ffab32b1a910c79c9a522019bd3a06",
+      "examples/jsm/postprocessing/EffectComposer.js": "sha256:4e079a5886152d7e529a59aef644e968ab4d32c6a33ce016b36bf29b2eac26f7",
+      "examples/jsm/postprocessing/MaskPass.js": "sha256:7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+      "examples/jsm/postprocessing/OutputPass.js": "sha256:02e4a261af34de71338185e9e87f0cbe5cba9115608d984363e1269dec1d2272",
+      "examples/jsm/postprocessing/Pass.js": "sha256:444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+      "examples/jsm/postprocessing/RenderPass.js": "sha256:817f6c3cdcd0fd41515d112359ea0532568eefb5aabd3b33903957ebca1b8a6a",
+      "examples/jsm/postprocessing/ShaderPass.js": "sha256:e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+      "examples/jsm/postprocessing/UnrealBloomPass.js": "sha256:ba8f2fcadfa6588384c9473498f974d81d120f02f0e63a0e59c265202a006b5a",
+      "examples/jsm/shaders/CopyShader.js": "sha256:a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+      "examples/jsm/shaders/LuminosityHighPassShader.js": "sha256:5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e",
+      "examples/jsm/shaders/OutputShader.js": "sha256:353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2",
+      "examples/jsm/utils/BufferGeometryUtils.js": "sha256:9fb63427ce6641fa14fd0baff9cc4d1b5f9c3d85fd084bf2e90e803c44ec1797",
+      "examples/jsm/utils/SkeletonUtils.js": "sha256:b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
+    }
+  },
+  "source_origin_sha256": "sha256:0eb89cbf2a9bd62e3066568d1d6bb8ee6337fdcecfda09f4d71d2fb92fd50a48"
+}

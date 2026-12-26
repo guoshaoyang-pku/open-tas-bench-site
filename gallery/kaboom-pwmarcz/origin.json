@@ -1,0 +1,558 @@
+{
+  "run_file": "submissions/runs/ext_js_kaboom_pwmarcz_s08_classic_9x9_m10_tas_upstream_sat.json",
+  "run_sha256": "sha256:7767e9966280a11418f19f262e0d679de46de5e865b2777ff0d780e868a9286d",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "source": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s08_classic_9x9_m10",
+  "rng_seed": 20261226,
+  "agent_id": "tas_upstream_sat",
+  "steps": 17,
+  "score": 71,
+  "actions_sha256": "sha256:7a8347189cd6f00f122e299aea7419528983d96bcbf2aa395c99b59fb07567e8",
+  "state_sha256": "sha256:890fccc4fa5badae19a4440e23c04341be2273d7d291143f29b0817200da4a7e",
+  "observed_hash": "sha256:52121049d3914aeea269f8b7fe77d25260e37839c2de2d739913ab683be39fa4",
+  "adapter_hash": "sha256:52121049d3914aeea269f8b7fe77d25260e37839c2de2d739913ab683be39fa4",
+  "adapter_sha256": "sha256:bfc8d343d86268fc0a90662be7fa9bc72c1453457e431328dc5b8ada934dea19",
+  "terminal": {
+    "level_id": "s08_classic_9x9_m10",
+    "state": "WIN",
+    "solved": true,
+    "moves": 17,
+    "revealed": 71,
+    "totalSafe": 71,
+    "guesses": 0,
+    "safeDeductions": 16,
+    "death": null,
+    "finalLabels": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        null,
+        null,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        null,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        null,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        null,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        null,
+        2,
+        1,
+        null,
+        null,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        null,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        null,
+        1
+      ]
+    ]
+  },
+  "trace_sha256": "sha256:a740bec0be4edffb953135d50d32cc269a9a758a5330f35f764b6bd320fd3465",
+  "sc": {
+    "id": "s08_classic_9x9_m10",
+    "name": "Classic 9x9 Beginner (10 mines)",
+    "category": "beginner",
+    "width": 9,
+    "height": 9,
+    "numMines": 10,
+    "startX": 4,
+    "startY": 4,
+    "allowOutside": false
+  },
+  "seed": 1134386929,
+  "actions": [
+    "R(4,4)",
+    "R(6,1)",
+    "R(7,2)",
+    "R(7,1)",
+    "R(8,0)",
+    "R(8,1)",
+    "R(8,2)",
+    "R(8,3)",
+    "R(1,7)",
+    "R(2,7)",
+    "R(1,8)",
+    "R(2,8)",
+    "R(3,8)",
+    "R(4,8)",
+    "R(5,8)",
+    "R(6,8)",
+    "R(8,8)"
+  ],
+  "upstream": {
+    "repository": "pwmarcz/kaboom",
+    "commit": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+    "tree": "7854e2552be719f0d1a84071458636b0fc292a85",
+    "license": "MIT",
+    "notice": "Copyright (c) 2019 Paweł Marczewski <pwmarcz@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "files_sha256": {
+      "LICENSE": "sha256:5d6b8a89f5e7ba4a64cae09aca9ad6b781e6f3a1279ac92cb5365e3682608b84",
+      "index.html": "sha256:1f1e1f7033f5dc6ca3f4949944953ca766065b3290fa2d765a2ab9dee508e580",
+      "index.js": "sha256:2030aff6f8d533ee18f85efea5b9009066e618b6a76da5c3a91dbf786368acbf",
+      "lib/bootstrap.min.css": "sha256:60b19e5da6a9234ff9220668a5ec1125c157a268513256188ee80f2d2c8d8d36",
+      "lib/long-press-event.min.js": "sha256:65d22bf48c5ace9f1d2c3d188204463aac96e71898f1904e56c9b3a283aceda0",
+      "lib/minisat.js": "sha256:aef3eccc3325da57068889d8acc344f0b7844eb1c9b0b15cf807cebceaf8e99d",
+      "sat.js": "sha256:aef8266f370b46fb5ecde5407ea96eae261221b8e1d38e2ddb4d35947c5199d1",
+      "sprites.svg": "sha256:75c1f031f504008a61e4560d33b34b68794d4932dfcd1682fdbf83ec6990e581",
+      "style.css": "sha256:2f5719e311842409e14c41c73e8874d34096592f6f759b1bda33d29bea40c776"
+    }
+  },
+  "renderer": "Original index.html, style.css, sprites.svg and Game.mount / cellClick / refresh. Native .card at 2x device scale. Hover indicates the next input. No flags, debug, safe or countdown mode.",
+  "tick_rate_hz": 0,
+  "trace_format": "JSON.stringify(row) + LF. Move number, x/y, pre-click solver reason, revealed, added, state, labels and hints matrices.",
+  "captures": {
+    "engine": "161.0.8219.4",
+    "pass_steps": 17,
+    "trace_sha256": "sha256:a740bec0be4edffb953135d50d32cc269a9a758a5330f35f764b6bd320fd3465",
+    "frames": [
+      {
+        "n": 0,
+        "file": "000000.png",
+        "sha256": "sha256:b1cf146c821d0336b1d3ba77353b5a899c1a5caed8b135a26d1cc7545baa080f",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 0,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 0,
+          "bombs": 0,
+          "next_hover_xy": [
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "n": 1,
+        "file": "000001.png",
+        "sha256": "sha256:04d38f8c29936a91f872734e2bc2c3bb9c241eccff1a2ffaecbb855d42952be8",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 55,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 55,
+          "bombs": 0,
+          "next_hover_xy": [
+            6,
+            1
+          ]
+        }
+      },
+      {
+        "n": 3,
+        "file": "000003.png",
+        "sha256": "sha256:d1938b111f4c9a88658fa2f8a0b169b2d603757dd83fb779e544284360a88644",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 57,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 57,
+          "bombs": 0,
+          "next_hover_xy": [
+            7,
+            1
+          ]
+        }
+      },
+      {
+        "n": 5,
+        "file": "000005.png",
+        "sha256": "sha256:daf8c0e17c7bc37484daaac5243b06495b8bc5a6049f40c6998907ac1db93166",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 59,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 59,
+          "bombs": 0,
+          "next_hover_xy": [
+            8,
+            1
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "file": "000008.png",
+        "sha256": "sha256:71ccb4142c76ac8352de24ccd7c81d2bb19607366aa46bfd6edbdeec1d6d3ea2",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 62,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 62,
+          "bombs": 0,
+          "next_hover_xy": [
+            1,
+            7
+          ]
+        }
+      },
+      {
+        "n": 10,
+        "file": "000010.png",
+        "sha256": "sha256:5244178045d9d5948b211c233f082ceddb27acf649c851a2b0371d2b18744e8b",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 64,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 64,
+          "bombs": 0,
+          "next_hover_xy": [
+            1,
+            8
+          ]
+        }
+      },
+      {
+        "n": 13,
+        "file": "000013.png",
+        "sha256": "sha256:ee1587c28276ca9b87dd34449894e28e0c48b72e7e161f6f4e530c8c358dad34",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 67,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 67,
+          "bombs": 0,
+          "next_hover_xy": [
+            4,
+            8
+          ]
+        }
+      },
+      {
+        "n": 16,
+        "file": "000016.png",
+        "sha256": "sha256:b7269c6dd35fcf2ba9ffa045b999d81f654514df481ba3c26f4838b485dfe3e4",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 70,
+          "state": "PLAYING",
+          "message": "Mines: 0/10",
+          "known": 70,
+          "bombs": 0,
+          "next_hover_xy": [
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "n": 17,
+        "file": "000017.png",
+        "sha256": "sha256:0dc936830900358f2909a11cfe8e532d9b241df452e42995d7857ed30d4e692b",
+        "size": [
+          624,
+          672
+        ],
+        "state": {
+          "revealed": 71,
+          "state": "WIN",
+          "message": "You win!",
+          "known": 71,
+          "bombs": 10,
+          "next_hover_xy": null
+        }
+      }
+    ],
+    "resources": [
+      "src/kaboom/index.html",
+      "src/kaboom/index.js",
+      "src/kaboom/lib/bootstrap.min.css",
+      "src/kaboom/lib/long-press-event.min.js",
+      "src/kaboom/lib/minisat.js",
+      "src/kaboom/sat.js",
+      "src/kaboom/sprites.svg",
+      "src/kaboom/style.css"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "visual_rng_seed": 1134386929,
+    "init_sha256": "sha256:5ad7d3c495526e09e76c6d29fdf83fe5d4ebbdf064ae7cb634afe7b23709a373"
+  },
+  "repeated_trace_sha256": {
+    "node_a": "sha256:a740bec0be4edffb953135d50d32cc269a9a758a5330f35f764b6bd320fd3465",
+    "node_b": "sha256:a740bec0be4edffb953135d50d32cc269a9a758a5330f35f764b6bd320fd3465",
+    "browser_a": "sha256:a740bec0be4edffb953135d50d32cc269a9a758a5330f35f764b6bd320fd3465",
+    "browser_b": "sha256:a740bec0be4edffb953135d50d32cc269a9a758a5330f35f764b6bd320fd3465"
+  },
+  "node_receipts_sha256": [
+    "sha256:d858b7cae5388117b0b4ccf47b506815621d24bdc108bb1b8946c3ebd6cb3ba5",
+    "sha256:d858b7cae5388117b0b4ccf47b506815621d24bdc108bb1b8946c3ebd6cb3ba5"
+  ],
+  "image_receipts_sha256": [
+    "sha256:be4bfd1d0b9aa9745aae8569b14a8ab2cfc3f8efb1acb1fc94535cc276e5b951",
+    "sha256:be4bfd1d0b9aa9745aae8569b14a8ab2cfc3f8efb1acb1fc94535cc276e5b951"
+  ],
+  "frames_manifest_sha256": "sha256:e47148f1d9b37c0a3b0984de56f400491cb3ea678cf0ffeae43c844911082c31",
+  "replay_code_sha256": {
+    "check.mjs": "sha256:1964953df37c9730ae95be41201db96a988ac1bde6f0206197f023484739cf51",
+    "capture.py": "sha256:aa22849ea8d9a99b6d02a0bd78818dd6e52e9e0f63e2aa4a33d25b18a7b05012",
+    "board.mjs": "sha256:105dead2887ba2a730b8de4d2b23f292417f424b2fed87081d1271c74234742e",
+    "field.mjs": "sha256:3207def2cd0c1001975fd2d679d87e6fde723eb759359af1f6e12da419584e6b",
+    "capture.mjs": "sha256:62a26c9cbfe3efe1811a6ca886651a9df239d337912e4da4d7ec6f60df1cd04a"
+  },
+  "rng_helper_sha256": "sha256:bfc8d343d86268fc0a90662be7fa9bc72c1453457e431328dc5b8ada934dea19",
+  "scenario_file_sha256": "sha256:61b362a0bbabdd3d0e65a5d87c2e2262e32574895c8ec7f64aeb378905f4aaa1",
+  "moves": [
+    {
+      "f": 1,
+      "x": 4,
+      "y": 4,
+      "reason": "opening",
+      "revealed": 55,
+      "added": 55,
+      "state": "PLAYING"
+    },
+    {
+      "f": 2,
+      "x": 6,
+      "y": 1,
+      "reason": "safe_boundary",
+      "revealed": 56,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 3,
+      "x": 7,
+      "y": 2,
+      "reason": "safe_boundary",
+      "revealed": 57,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 4,
+      "x": 7,
+      "y": 1,
+      "reason": "safe_boundary",
+      "revealed": 58,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 5,
+      "x": 8,
+      "y": 0,
+      "reason": "safe_boundary",
+      "revealed": 59,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 6,
+      "x": 8,
+      "y": 1,
+      "reason": "safe_boundary",
+      "revealed": 60,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 7,
+      "x": 8,
+      "y": 2,
+      "reason": "safe_boundary",
+      "revealed": 61,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 8,
+      "x": 8,
+      "y": 3,
+      "reason": "safe_boundary",
+      "revealed": 62,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 9,
+      "x": 1,
+      "y": 7,
+      "reason": "safe_boundary",
+      "revealed": 63,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 10,
+      "x": 2,
+      "y": 7,
+      "reason": "safe_boundary",
+      "revealed": 64,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 11,
+      "x": 1,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 65,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 12,
+      "x": 2,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 66,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 13,
+      "x": 3,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 67,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 14,
+      "x": 4,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 68,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 15,
+      "x": 5,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 69,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 16,
+      "x": 6,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 70,
+      "added": 1,
+      "state": "PLAYING"
+    },
+    {
+      "f": 17,
+      "x": 8,
+      "y": 8,
+      "reason": "safe_boundary",
+      "revealed": 71,
+      "added": 1,
+      "state": "WIN"
+    }
+  ]
+}

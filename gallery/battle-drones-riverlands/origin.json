@@ -1,0 +1,1298 @@
+{
+  "game_id": "ext_js_battledrones",
+  "run_file": "submissions/runs/ext_js_battledrones_riverlands_s42_tas.json",
+  "run_sha256": "sha256:53e1dc8a5379f289bc0b1b1eb5242592287250f9bbea9eca81bdf73c9f0decd4",
+  "source": "ca4f13b3",
+  "determinism_hash": "sha256:dc47e10d4866991e9b21beb9beafb603c2878e31d40d37bfa45dc156e26f6d49",
+  "observed_hash": "sha256:dc47e10d4866991e9b21beb9beafb603c2878e31d40d37bfa45dc156e26f6d49",
+  "limitations": "原版观战视角，双方可见。镜头随战线切换，保留原版血条与生产进度，省略操作面板和战报。结尾停在总部爆炸的胜利步。",
+  "upstream": "https://github.com/simonw/battledrones",
+  "commit": "ca4f13b36013e1980289046e731a295d2bf02a3e",
+  "git_tree": "f2b2ae46940c63e7683ce5baf159bfc2508cd67f",
+  "renderer": "Stage / Terrain3D / EntityRenderer / Fx / CombatJuice · Three.js 0.185.1",
+  "renderer_sources": {
+    "public/assets/maps/riverlands/t_0_0.webp": "sha256:e25d998cef4c04afd9d292609b0b4f72eac5ac9152554e61a63966171daa420e",
+    "public/assets/maps/riverlands/t_0_1.webp": "sha256:0d6da00acc6ec3772ba9080a259a88148bfc2835dddb97131c271dec82595d11",
+    "public/assets/maps/riverlands/t_0_2.webp": "sha256:a4e951b2f734b5989c5a4d6c314b86f40a3591e1f9a306b31c48f52c37d1adf4",
+    "public/assets/maps/riverlands/t_1_0.webp": "sha256:e648ab4daf3563b4f6571bf9aa84e65c3206d49cab3a213759fdd4d7285a3ba4",
+    "public/assets/maps/riverlands/t_1_1.webp": "sha256:73364c8b660a30e730e98a086b8b138d1d6e07b38430acaf52d0396acd49e1de",
+    "public/assets/maps/riverlands/t_1_2.webp": "sha256:21ccf8cc09ea3282dbf17ff6f986649f645d7b6e14c73f1a8fb31947ff914803",
+    "public/assets/maps/riverlands/t_2_0.webp": "sha256:a138d4fc44f20215fa9f6a3dd816f46d53e35a604158710c19f812df5e1c3776",
+    "public/assets/maps/riverlands/t_2_1.webp": "sha256:8bc73701adadc3ec91f0407dc4ae6a4b8e4de976b1d10a1cefe694e8a50a4cf5",
+    "public/assets/maps/riverlands/t_2_2.webp": "sha256:13be4c7945755d9e2653c13303b7f6206029da4d580b8246d43c7245bd6730c7",
+    "public/assets/textures/rock-temperate.webp": "sha256:0aa31177bd103f4c5f00aa58797d9a8ad98118fa3e7a45406dc4b3a91d7912cb",
+    "src/game/GameScene.ts": "sha256:3488c7718f69b10b0a0746e2545b4023d808a67e44f751efa8c0ac8cfa84d77c",
+    "src/game/render/entities.ts": "sha256:b4f7ad2b458f7b02793ebbebb32cbb78c65cde2f3c6c8c92905cdee68ad278a9",
+    "src/game/render/fx.ts": "sha256:24f8976c613abf6b9c2bac7ad8f8c1a45cd00ca2c475bb6d363c4a28a540df4e",
+    "src/game/render/goliath.ts": "sha256:c23a56c02037733a54c3d58a9c85e7ba9952194a55b9802465b88525ed7175f5",
+    "src/game/render/juice-view.ts": "sha256:23c56abaf2041de23189f307c8aafb097a48e120280b10c781938ea5ec57d4c3",
+    "src/game/render/objectives.ts": "sha256:967277baac186971de42656539179e3529e66bdb1c5dbf1039723effbf2d4582",
+    "src/game/render/powers.ts": "sha256:cdf820f3960c218e549f6b2e5abb92a4752bd5ed743d08b7fbb3f8f28acb4f11",
+    "src/game/render/wrecks.ts": "sha256:9a363667015b6bf6400f746f0df224d9fac8457cf4c2b6cd5132b1b52b369890",
+    "src/game/three/builder.ts": "sha256:09af87e63e70b7202922ff6eb19c7af728feb35368eab7b6fe50372095cf2b07",
+    "src/game/three/camera.ts": "sha256:89c66b3864a2a8480cdeef7c504ce8e4c53933c9162df3b2aaa95c1e9b8e37fe",
+    "src/game/three/canopy.ts": "sha256:c4cb7de9cc63e2455402763d6e9254abd04c75fba85ea643d51501e0a1d605d1",
+    "src/game/three/goliath.ts": "sha256:417ce14501e4839e4efd1acf642796a70a61c49383eb4c286833ca2c02e9c7d2",
+    "src/game/three/ground-gfx.ts": "sha256:2b4daa7a3d47c86c4c288d06062057a249aafeffa32006be8585db284691c8a2",
+    "src/game/three/infantry.ts": "sha256:8d626d03af18999fc94d15791553beaa550fd34112b7bc80effe4146818879c6",
+    "src/game/three/materials.ts": "sha256:653f541e527b17cdfd0eeeb9b2fccfc08f00c46cc9fed03760933bb1ee42a73f",
+    "src/game/three/models.ts": "sha256:8d06386929a65b16479ae2afed30131c94615c8780ac9f46331c6d058ab8a8c4",
+    "src/game/three/particles.ts": "sha256:99fee3bf86b8bae09b1dcd885661049a1e5209f11106f571b7ea69a2641fb1f0",
+    "src/game/three/screen.ts": "sha256:d7d247b3a669e8249918af435b0b68cfa29422c0dfc7c6825cef57f05e341f01",
+    "src/game/three/stage.ts": "sha256:89ceb4544b9860fbee4b47fe88fb05729cd67596ab6733d4f17c85a3e261d5f2",
+    "src/game/three/terrain-bridges.ts": "sha256:f3bd046626c7e4249e308fe0ecd7e032322ed87ab5ab1d2c27b67aefa04eff1a",
+    "src/game/three/terrain-glsl.ts": "sha256:6d37f933e7dbd4028bf0e422a9d98beb9b4952c92233610f42964f5e959b40db",
+    "src/game/three/terrain-props.ts": "sha256:25047e8da219275dbec9230a40a553639aacdfd9a6e076143b3a275385c46f6c",
+    "src/game/three/terrain-tex.ts": "sha256:1d381d0bc9556278e741d39638d55afe9e16fc24bd80b87c6b402d2df6049aeb",
+    "src/game/three/terrain.ts": "sha256:f4861b798c34c3b3571c9a963dc48c73e5804b1cb2ecca5c843f67935cc46da1",
+    "src/game/three/textures.ts": "sha256:ae75159aa6460e0116f1254db782cfc68b6575871ad04439a0e5099593eba012",
+    "src/game/three/tween.ts": "sha256:e12dd2b27b611c0ee59f95d4b1b45148c9d59ac4d02285fe695f228b24dad4cc",
+    "src/game/three/view.ts": "sha256:92b76fcb4d79d52d369bce1508c43dfd6c7c7a7153487bcf9b395f07b2d8d33c"
+  },
+  "upstream_manifest_sha256": "sha256:d79f750f72aa9afc5b759209ea1e312bd213d20b266bc6ffb300a5843ba467e9",
+  "upstream_licenses": {
+    "LICENSE": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n"
+  },
+  "benchmark_driver": "harness/adapters/ext_js_battledrones/adapter.mjs",
+  "benchmark_driver_sha256": "sha256:48a292d02643a39a767564c2e95e233d2b2a1be97172d49eda85d68cf4423bee",
+  "bundle_sha256": "sha256:08e02dcfe89c94d2cee58c2123a6781fac60aa0e209d65a990a0b7b339a51dd3",
+  "harness_sha256": "sha256:afd222e9cb6b7bc05ef2595736eab4167c97c329f1db22d11a7ab74c6ec7367e",
+  "chromium": "161.0.8219.4",
+  "headless": true,
+  "offline": true,
+  "silent": true,
+  "artifacts": "selected PNGs only",
+  "actions_sha256": "sha256:aace05c68375eefdb9ac6ba3b0ed205e6692877e169a39f91c639dbce0ebee1d",
+  "actions_consumed": 120,
+  "terminal": {
+    "game_id": "ext_js_battledrones",
+    "seed": 42,
+    "map": "riverlands",
+    "winner": "blue",
+    "tick": 1026,
+    "units_built": 21,
+    "units_lost": 3,
+    "units_killed": 15,
+    "buildings_lost": 0,
+    "buildings_killed": 2,
+    "scrap_harvested": 2400,
+    "enemy_hq_hp": 0,
+    "blue_hq_hp": 3200,
+    "world_hash": "18b37fc3",
+    "actions_sha256": "sha256:aace05c68375eefdb9ac6ba3b0ed205e6692877e169a39f91c639dbce0ebee1d"
+  },
+  "score": 1026,
+  "level_id": "riverlands_seed42_tas",
+  "seed": 42,
+  "tick_rate_hz": 10,
+  "leaderboard_frames_or_moves": 1026,
+  "updates": 1026,
+  "passes": [
+    {
+      "trace_sha256": "sha256:ade3c6dbd026c3ba17d219e23e9f3d05634829347841bce29adfb05c780d538a",
+      "observed_hash": "sha256:dc47e10d4866991e9b21beb9beafb603c2878e31d40d37bfa45dc156e26f6d49",
+      "png_sha256": [
+        "sha256:9d1fb0a7a1c4382da51ff184b5a65299111d1a66132dac4727d7fa5376b90345",
+        "sha256:98d7b25d8cf12d3ed63a70b108586e57ac041197125c9bd3eb6e9cba4c9517de",
+        "sha256:9e1fea20ea3ffabe492ea12769186fa8ffb7176a01454763b6a5a5db17bad5ee",
+        "sha256:74c5d598c5874c32378b5e4b53c08ef5a463143c1b9496d31cde44ec4f7a5ef2",
+        "sha256:144c9c9e351626278b36b8f933e7bf57ce1c41396234b198be923a295ea2881a",
+        "sha256:dc88184b68b001f1c2ab4bfd3d28caa725517b4fa26395fdd76a1e1745e48cb0",
+        "sha256:1a751c431e6adbe999e1bb089d1940f0c7933da17252b48ed94b5883e949070b",
+        "sha256:a728d1f208c2898b0ca271c0a7d7962622d12774aa23555dcb1a79382f2cc98a",
+        "sha256:699bb500b794251a1060f209d2744fee5968fe5717a1d4b933bc04e045b38843",
+        "sha256:44e07e5f2c8cc61b25cabc4547791efaf339be3e74f079f9777befd5342c52f4",
+        "sha256:2d2c32baff1a483da775d7e7c8ebf8d573745aa53885078dee89bc94ebadcde8",
+        "sha256:0037c819a9b6e0cdac3e8234fcc1072f107e009ffe637ce7d6e6b821cd9492d4"
+      ],
+      "requests_blocked": []
+    },
+    {
+      "trace_sha256": "sha256:ade3c6dbd026c3ba17d219e23e9f3d05634829347841bce29adfb05c780d538a",
+      "observed_hash": "sha256:dc47e10d4866991e9b21beb9beafb603c2878e31d40d37bfa45dc156e26f6d49",
+      "png_sha256": [
+        "sha256:9d1fb0a7a1c4382da51ff184b5a65299111d1a66132dac4727d7fa5376b90345",
+        "sha256:98d7b25d8cf12d3ed63a70b108586e57ac041197125c9bd3eb6e9cba4c9517de",
+        "sha256:9e1fea20ea3ffabe492ea12769186fa8ffb7176a01454763b6a5a5db17bad5ee",
+        "sha256:74c5d598c5874c32378b5e4b53c08ef5a463143c1b9496d31cde44ec4f7a5ef2",
+        "sha256:144c9c9e351626278b36b8f933e7bf57ce1c41396234b198be923a295ea2881a",
+        "sha256:dc88184b68b001f1c2ab4bfd3d28caa725517b4fa26395fdd76a1e1745e48cb0",
+        "sha256:1a751c431e6adbe999e1bb089d1940f0c7933da17252b48ed94b5883e949070b",
+        "sha256:a728d1f208c2898b0ca271c0a7d7962622d12774aa23555dcb1a79382f2cc98a",
+        "sha256:699bb500b794251a1060f209d2744fee5968fe5717a1d4b933bc04e045b38843",
+        "sha256:44e07e5f2c8cc61b25cabc4547791efaf339be3e74f079f9777befd5342c52f4",
+        "sha256:2d2c32baff1a483da775d7e7c8ebf8d573745aa53885078dee89bc94ebadcde8",
+        "sha256:0037c819a9b6e0cdac3e8234fcc1072f107e009ffe637ce7d6e6b821cd9492d4"
+      ],
+      "requests_blocked": []
+    }
+  ],
+  "stills": [
+    {
+      "n": 10,
+      "facts": {
+        "n": 10,
+        "cam": [
+          7.2,
+          47.6,
+          64
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 0,
+          "unitsLost": 0,
+          "unitsKilled": 0,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 0,
+          "scrapSalvaged": 0
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            3.4,
+            48.1
+          ]
+        ],
+        "worldHash": "b4e84d50"
+      },
+      "sha256": "sha256:9d1fb0a7a1c4382da51ff184b5a65299111d1a66132dac4727d7fa5376b90345",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 211,
+      "facts": {
+        "n": 211,
+        "cam": [
+          10.1,
+          44.8,
+          68
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 4,
+          "unitsLost": 0,
+          "unitsKilled": 0,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 342,
+          "scrapSalvaged": 0
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            13.1,
+            41
+          ],
+          [
+            "stinger",
+            13.3,
+            41.7
+          ],
+          [
+            "stinger",
+            13.1,
+            42.4
+          ],
+          [
+            "stinger",
+            12.4,
+            42.7
+          ],
+          [
+            "stinger",
+            6.5,
+            46.5
+          ]
+        ],
+        "worldHash": "df85466f"
+      },
+      "sha256": "sha256:98d7b25d8cf12d3ed63a70b108586e57ac041197125c9bd3eb6e9cba4c9517de",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 327,
+      "facts": {
+        "n": 327,
+        "cam": [
+          12.8,
+          30.8,
+          48
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 7,
+          "unitsLost": 0,
+          "unitsKilled": 0,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 700,
+          "scrapSalvaged": 0
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            11.5,
+            37
+          ],
+          [
+            "stinger",
+            8.8,
+            28
+          ],
+          [
+            "stinger",
+            8.7,
+            28.8
+          ],
+          [
+            "stinger",
+            8.6,
+            26.5
+          ],
+          [
+            "stinger",
+            8.7,
+            27.3
+          ],
+          [
+            "stinger",
+            10.5,
+            30.9
+          ],
+          [
+            "stinger",
+            5.5,
+            39.9
+          ],
+          [
+            "stinger",
+            10.3,
+            45.9
+          ]
+        ],
+        "worldHash": "9e8ca2fa"
+      },
+      "sha256": "sha256:9e1fea20ea3ffabe492ea12769186fa8ffb7176a01454763b6a5a5db17bad5ee",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 427,
+      "facts": {
+        "n": 427,
+        "cam": [
+          26,
+          26,
+          46
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 9,
+          "unitsLost": 0,
+          "unitsKilled": 0,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 900,
+          "scrapSalvaged": 0
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            17.7,
+            29.5
+          ],
+          [
+            "stinger",
+            23.1,
+            29.1
+          ],
+          [
+            "stinger",
+            23.9,
+            29.3
+          ],
+          [
+            "stinger",
+            22,
+            28
+          ],
+          [
+            "stinger",
+            22.8,
+            28.5
+          ],
+          [
+            "stinger",
+            22.1,
+            28.9
+          ],
+          [
+            "stinger",
+            22.1,
+            32.9
+          ],
+          [
+            "stinger",
+            27.3,
+            27.7
+          ],
+          [
+            "stinger",
+            12.8,
+            43.9
+          ],
+          [
+            "stinger",
+            11.5,
+            45.4
+          ]
+        ],
+        "worldHash": "246199a2"
+      },
+      "sha256": "sha256:74c5d598c5874c32378b5e4b53c08ef5a463143c1b9496d31cde44ec4f7a5ef2",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 513,
+      "facts": {
+        "n": 513,
+        "cam": [
+          37,
+          18.3,
+          82
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 9,
+          "unitsLost": 0,
+          "unitsKilled": 1,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 1200,
+          "scrapSalvaged": 0
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            28.2,
+            28.2
+          ],
+          [
+            "stinger",
+            36.4,
+            17.3
+          ],
+          [
+            "stinger",
+            37.5,
+            17.9
+          ],
+          [
+            "stinger",
+            36.9,
+            18.2
+          ],
+          [
+            "stinger",
+            36.9,
+            18.9
+          ],
+          [
+            "stinger",
+            36.1,
+            18.1
+          ],
+          [
+            "stinger",
+            37.6,
+            18.7
+          ],
+          [
+            "stinger",
+            37.6,
+            17.2
+          ],
+          [
+            "stinger",
+            31.1,
+            25.9
+          ],
+          [
+            "stinger",
+            29,
+            28
+          ]
+        ],
+        "worldHash": "f8377558"
+      },
+      "sha256": "sha256:144c9c9e351626278b36b8f933e7bf57ce1c41396234b198be923a295ea2881a",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 586,
+      "facts": {
+        "n": 586,
+        "cam": [
+          37.5,
+          16,
+          84
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 11,
+          "unitsLost": 0,
+          "unitsKilled": 6,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 1300,
+          "scrapSalvaged": 135
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            36.5,
+            19.2
+          ],
+          [
+            "stinger",
+            36.9,
+            16.8
+          ],
+          [
+            "stinger",
+            36.6,
+            17.5
+          ],
+          [
+            "stinger",
+            37.6,
+            16.5
+          ],
+          [
+            "stinger",
+            38.8,
+            18.3
+          ],
+          [
+            "stinger",
+            38.1,
+            18.1
+          ],
+          [
+            "stinger",
+            38.6,
+            17.5
+          ],
+          [
+            "stinger",
+            24.9,
+            30.1
+          ],
+          [
+            "stinger",
+            37.5,
+            18.6
+          ],
+          [
+            "stinger",
+            37.6,
+            19.3
+          ],
+          [
+            "stinger",
+            20.1,
+            36.9
+          ],
+          [
+            "stinger",
+            16.9,
+            40.1
+          ]
+        ],
+        "worldHash": "5c009bb8"
+      },
+      "sha256": "sha256:dc88184b68b001f1c2ab4bfd3d28caa725517b4fa26395fdd76a1e1745e48cb0",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 663,
+      "facts": {
+        "n": 663,
+        "cam": [
+          43,
+          12.6,
+          68
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3200,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 13,
+          "unitsLost": 0,
+          "unitsKilled": 8,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 1500,
+          "scrapSalvaged": 135
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            38.5,
+            16.5
+          ],
+          [
+            "stinger",
+            43.3,
+            11.9
+          ],
+          [
+            "stinger",
+            43.2,
+            12.7
+          ],
+          [
+            "stinger",
+            43,
+            11.3
+          ],
+          [
+            "stinger",
+            44.5,
+            13.1
+          ],
+          [
+            "stinger",
+            44.1,
+            11.8
+          ],
+          [
+            "stinger",
+            44.8,
+            12.4
+          ],
+          [
+            "stinger",
+            11.6,
+            45.1
+          ],
+          [
+            "stinger",
+            43.9,
+            12.5
+          ],
+          [
+            "stinger",
+            43.7,
+            13.2
+          ],
+          [
+            "stinger",
+            37,
+            20
+          ],
+          [
+            "stinger",
+            33.9,
+            23.1
+          ],
+          [
+            "stinger",
+            21.2,
+            35.8
+          ],
+          [
+            "stinger",
+            10.6,
+            46.1
+          ]
+        ],
+        "worldHash": "468f9406"
+      },
+      "sha256": "sha256:1a751c431e6adbe999e1bb089d1940f0c7933da17252b48ed94b5883e949070b",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 738,
+      "facts": {
+        "n": 738,
+        "cam": [
+          46.2,
+          10,
+          60
+        ],
+        "blueHQ": 3200,
+        "redHQ": 2971,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 15,
+          "unitsLost": 0,
+          "unitsKilled": 13,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 1800,
+          "scrapSalvaged": 180
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            40.5,
+            15
+          ],
+          [
+            "stinger",
+            47.3,
+            9.5
+          ],
+          [
+            "stinger",
+            46,
+            9.1
+          ],
+          [
+            "stinger",
+            45.8,
+            7.6
+          ],
+          [
+            "stinger",
+            47,
+            10.3
+          ],
+          [
+            "stinger",
+            46.9,
+            8.9
+          ],
+          [
+            "stinger",
+            47.7,
+            10.5
+          ],
+          [
+            "stinger",
+            12.8,
+            44.4
+          ],
+          [
+            "stinger",
+            46,
+            8.3
+          ],
+          [
+            "stinger",
+            46.5,
+            9.7
+          ],
+          [
+            "stinger",
+            44.9,
+            9.7
+          ],
+          [
+            "stinger",
+            45.3,
+            12.6
+          ],
+          [
+            "stinger",
+            37.7,
+            19.3
+          ],
+          [
+            "stinger",
+            24.4,
+            32.6
+          ],
+          [
+            "stinger",
+            19.4,
+            37.6
+          ],
+          [
+            "stinger",
+            12.1,
+            44.6
+          ]
+        ],
+        "worldHash": "23eed720"
+      },
+      "sha256": "sha256:a728d1f208c2898b0ca271c0a7d7962622d12774aa23555dcb1a79382f2cc98a",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 810,
+      "facts": {
+        "n": 810,
+        "cam": [
+          48,
+          7.7,
+          92
+        ],
+        "blueHQ": 3200,
+        "redHQ": 2312,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 17,
+          "unitsLost": 2,
+          "unitsKilled": 14,
+          "buildingsLost": 0,
+          "buildingsKilled": 0,
+          "scrapHarvested": 1800,
+          "scrapSalvaged": 225
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            40.5,
+            15
+          ],
+          [
+            "stinger",
+            46.5,
+            6.1
+          ],
+          [
+            "stinger",
+            45.8,
+            5.8
+          ],
+          [
+            "stinger",
+            46.9,
+            5.5
+          ],
+          [
+            "stinger",
+            46.1,
+            7.2
+          ],
+          [
+            "stinger",
+            47,
+            6.7
+          ],
+          [
+            "stinger",
+            46.3,
+            7.9
+          ],
+          [
+            "stinger",
+            13.1,
+            43.9
+          ],
+          [
+            "stinger",
+            45.9,
+            5
+          ],
+          [
+            "stinger",
+            47,
+            7.7
+          ],
+          [
+            "stinger",
+            43.5,
+            13.7
+          ],
+          [
+            "stinger",
+            40.2,
+            16.8
+          ],
+          [
+            "stinger",
+            35.2,
+            21.8
+          ],
+          [
+            "stinger",
+            26.8,
+            30.2
+          ],
+          [
+            "stinger",
+            12.2,
+            45
+          ],
+          [
+            "stinger",
+            12.8,
+            44.4
+          ]
+        ],
+        "worldHash": "ccfc4f43"
+      },
+      "sha256": "sha256:699bb500b794251a1060f209d2744fee5968fe5717a1d4b933bc04e045b38843",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 920,
+      "facts": {
+        "n": 920,
+        "cam": [
+          46.8,
+          9.8,
+          68
+        ],
+        "blueHQ": 3200,
+        "redHQ": 1109,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 19,
+          "unitsLost": 3,
+          "unitsKilled": 14,
+          "buildingsLost": 0,
+          "buildingsKilled": 1,
+          "scrapHarvested": 2100,
+          "scrapSalvaged": 338
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            41.3,
+            13.8
+          ],
+          [
+            "stinger",
+            46.5,
+            6.1
+          ],
+          [
+            "stinger",
+            45.8,
+            5.8
+          ],
+          [
+            "stinger",
+            46.9,
+            5.5
+          ],
+          [
+            "stinger",
+            46.1,
+            7.2
+          ],
+          [
+            "stinger",
+            47,
+            6.7
+          ],
+          [
+            "stinger",
+            12.7,
+            44.4
+          ],
+          [
+            "stinger",
+            45.9,
+            5
+          ],
+          [
+            "stinger",
+            47,
+            7.7
+          ],
+          [
+            "stinger",
+            35.6,
+            21.4
+          ],
+          [
+            "stinger",
+            45.7,
+            13.1
+          ],
+          [
+            "stinger",
+            44.9,
+            12.6
+          ],
+          [
+            "stinger",
+            45,
+            13.4
+          ],
+          [
+            "stinger",
+            34.6,
+            22.4
+          ],
+          [
+            "stinger",
+            35.2,
+            21.8
+          ],
+          [
+            "stinger",
+            10.4,
+            46.2
+          ],
+          [
+            "stinger",
+            11.1,
+            45.8
+          ]
+        ],
+        "worldHash": "e79f60a5"
+      },
+      "sha256": "sha256:44e07e5f2c8cc61b25cabc4547791efaf339be3e74f079f9777befd5342c52f4",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 1025,
+      "facts": {
+        "n": 1025,
+        "cam": [
+          48.8,
+          7.4,
+          89
+        ],
+        "blueHQ": 3200,
+        "redHQ": 3,
+        "winner": null,
+        "stats": {
+          "unitsBuilt": 21,
+          "unitsLost": 3,
+          "unitsKilled": 15,
+          "buildingsLost": 0,
+          "buildingsKilled": 1,
+          "scrapHarvested": 2400,
+          "scrapSalvaged": 443
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            45.2,
+            10.5
+          ],
+          [
+            "stinger",
+            46.5,
+            6.1
+          ],
+          [
+            "stinger",
+            45.8,
+            5.8
+          ],
+          [
+            "stinger",
+            46.9,
+            5.5
+          ],
+          [
+            "stinger",
+            46.1,
+            7.2
+          ],
+          [
+            "stinger",
+            47,
+            6.7
+          ],
+          [
+            "stinger",
+            11.7,
+            45.3
+          ],
+          [
+            "stinger",
+            45.9,
+            5
+          ],
+          [
+            "stinger",
+            47,
+            7.7
+          ],
+          [
+            "stinger",
+            14.7,
+            42
+          ],
+          [
+            "stinger",
+            45.9,
+            13.1
+          ],
+          [
+            "stinger",
+            45.5,
+            12.5
+          ],
+          [
+            "stinger",
+            45.1,
+            13.2
+          ],
+          [
+            "stinger",
+            44.8,
+            12.1
+          ],
+          [
+            "stinger",
+            45.1,
+            11.4
+          ],
+          [
+            "stinger",
+            31.2,
+            24.8
+          ],
+          [
+            "stinger",
+            31,
+            26
+          ],
+          [
+            "stinger",
+            15.5,
+            41.9
+          ],
+          [
+            "stinger",
+            8.8,
+            46.5
+          ]
+        ],
+        "worldHash": "e2673f13"
+      },
+      "sha256": "sha256:2d2c32baff1a483da775d7e7c8ebf8d573745aa53885078dee89bc94ebadcde8",
+      "size": [
+        1152,
+        720
+      ]
+    },
+    {
+      "n": 1026,
+      "facts": {
+        "n": 1026,
+        "cam": [
+          48.8,
+          7.4,
+          89
+        ],
+        "blueHQ": 3200,
+        "redHQ": 0,
+        "winner": "blue",
+        "stats": {
+          "unitsBuilt": 21,
+          "unitsLost": 3,
+          "unitsKilled": 15,
+          "buildingsLost": 0,
+          "buildingsKilled": 2,
+          "scrapHarvested": 2400,
+          "scrapSalvaged": 443
+        },
+        "blueBuildings": [
+          "hq",
+          "fab-plant",
+          "fab-plant"
+        ],
+        "units": [
+          [
+            "trooper",
+            45.2,
+            10.5
+          ],
+          [
+            "stinger",
+            46.5,
+            6.1
+          ],
+          [
+            "stinger",
+            45.8,
+            5.8
+          ],
+          [
+            "stinger",
+            46.9,
+            5.5
+          ],
+          [
+            "stinger",
+            46.1,
+            7.2
+          ],
+          [
+            "stinger",
+            47,
+            6.7
+          ],
+          [
+            "stinger",
+            11.9,
+            45.1
+          ],
+          [
+            "stinger",
+            45.9,
+            5
+          ],
+          [
+            "stinger",
+            47,
+            7.7
+          ],
+          [
+            "stinger",
+            14.5,
+            42.2
+          ],
+          [
+            "stinger",
+            45.9,
+            13.1
+          ],
+          [
+            "stinger",
+            45.5,
+            12.5
+          ],
+          [
+            "stinger",
+            45.1,
+            13.2
+          ],
+          [
+            "stinger",
+            44.8,
+            12.1
+          ],
+          [
+            "stinger",
+            45.1,
+            11.4
+          ],
+          [
+            "stinger",
+            31.4,
+            24.6
+          ],
+          [
+            "stinger",
+            31.2,
+            25.8
+          ],
+          [
+            "stinger",
+            15.7,
+            41.7
+          ],
+          [
+            "stinger",
+            9.1,
+            46.5
+          ]
+        ],
+        "worldHash": "18b37fc3"
+      },
+      "sha256": "sha256:0037c819a9b6e0cdac3e8234fcc1072f107e009ffe637ce7d6e6b821cd9492d4",
+      "size": [
+        1152,
+        720
+      ]
+    }
+  ]
+}

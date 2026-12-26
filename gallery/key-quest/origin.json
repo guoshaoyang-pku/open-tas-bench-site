@@ -1,0 +1,499 @@
+{
+  "run_file": "submissions/runs/ext_js_ludra_key_quest_tas_s1.json",
+  "game_id": "ext_js_ludra_key_quest",
+  "run_sha256": "sha256:1ade8ddb3195a0f84e1ad22d790695e2bf5ccaee72ffa1dca2118284a87fbd3e",
+  "source": "2787bb9a",
+  "commit": "2787bb9ab458e0b82291f348563fce2b6a643604",
+  "repo": "ersingvn/ludra",
+  "adapter": "harness/adapters/ext_js_ludra/adapter.mjs",
+  "adapter_sha256": "sha256:03b43ce2d529f16c2e1b8037326cc94cec34763aa701a31dd9630e9953b61194",
+  "actions_sha256": "sha256:018e8766d1bfb6f79a534f5d8267cce20ffd058ef601eba09c4cee4b4bf37525",
+  "rng_seed": 1,
+  "steps": 207,
+  "tick_rate_hz": 60,
+  "score": 207,
+  "observed_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:08cae87419db4c5ee97cfe2cbeb27ff0620e2ad6ae8c3a9a2ae452d54656a909",
+      "observed_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f"
+    },
+    {
+      "trace_sha256": "sha256:08cae87419db4c5ee97cfe2cbeb27ff0620e2ad6ae8c3a9a2ae452d54656a909",
+      "observed_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f"
+    }
+  ],
+  "summary": {
+    "won": true,
+    "deaths": 0,
+    "score": 1
+  },
+  "events": [
+    {
+      "type": "land",
+      "entity": "player",
+      "x": 84,
+      "y": 500,
+      "frame": 1,
+      "time": 0.016666666666666666
+    },
+    {
+      "type": "custom",
+      "name": "boing",
+      "entity": "jump-pad",
+      "x": 255,
+      "y": 493,
+      "frame": 35,
+      "time": 0.5833333333333334
+    },
+    {
+      "type": "custom",
+      "name": "key",
+      "entity": "key",
+      "x": 410,
+      "y": 272,
+      "frame": 79,
+      "time": 1.3166666666666667
+    },
+    {
+      "type": "land",
+      "entity": "player",
+      "x": 408,
+      "y": 290,
+      "frame": 84,
+      "time": 1.4
+    },
+    {
+      "type": "land",
+      "entity": "player",
+      "x": 588,
+      "y": 500,
+      "frame": 129,
+      "time": 2.15
+    },
+    {
+      "type": "custom",
+      "name": "door-open",
+      "entity": "door",
+      "x": 620,
+      "y": 440,
+      "frame": 131,
+      "time": 2.183333333333333
+    },
+    {
+      "type": "jump",
+      "entity": "player",
+      "x": 724,
+      "y": 500,
+      "frame": 164,
+      "time": 2.7333333333333334
+    },
+    {
+      "type": "stomp",
+      "entity": "player",
+      "enemy": "chaser",
+      "score": 1,
+      "x": 774.5000000000015,
+      "y": 487,
+      "frame": 180,
+      "time": 3
+    },
+    {
+      "type": "win",
+      "entity": "player",
+      "goal": "flag",
+      "x": 920,
+      "y": 460,
+      "frame": 207,
+      "time": 3.4499999999999997
+    }
+  ],
+  "render_method": "Ludra captureFrames + 原版主场景、全部七个脚本和八张 SVG。离线副本不含声音引用、音效与曲谱。每帧比较完整 World.snapshot() 摘要及输入，保留原版 HUD 和字体回退。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "ersingvn/ludra",
+    "commit": "2787bb9ab458e0b82291f348563fce2b6a643604",
+    "archive_sha256": "sha256:3fc93265928962cef6a3004e46b5e231b29512e7edd3888a6f352a002d08964c",
+    "files": {
+      "LICENSE": "sha256:e786954dd711607a004553da24a1684e6d186384a0d92f02066358f910b467f4",
+      "examples/key-quest/assets/door.svg": "sha256:15386825a2760dd88c04c57018875e4c74f52cc16dab9589f355c3f335c766e2",
+      "examples/key-quest/assets/flag.svg": "sha256:218b2d9beb0c44a88b010bf3588d7d74ba8eaf5946f8019fd125925460797b9b",
+      "examples/key-quest/assets/ground.svg": "sha256:7a84952eb6264a24c0b8af2b63be95bfe0f275ae167f5e651d28d6ac9f3decd7",
+      "examples/key-quest/assets/jump-pad.svg": "sha256:adc188fbea959bf17a15c1c08bad91ae89bfd6979a45b98feaad8322728698c6",
+      "examples/key-quest/assets/key.svg": "sha256:6416c6b60b0fc23ece92cfcadcf581df07f5895f8790795421731abb9a23bd35",
+      "examples/key-quest/assets/platform.svg": "sha256:63a27c389f584dfe03a9a2d552674f3322987339b0a2e8a70d573e3139f812ef",
+      "examples/key-quest/assets/player.svg": "sha256:c6ddccfb46723c1ca388ea9fbf2bebd280cca2ce1cd9d6cb4b8e65d6ec47d663",
+      "examples/key-quest/assets/slime.svg": "sha256:b8c69e00ee37e6c6a88570acb5c4385919d2190c8da479feaf14ad6f47501c84",
+      "examples/key-quest/ludra.json": "sha256:d9833af62e757c7c92fc62e517253d164f2df5104a3128bd098df2bef06b5b07",
+      "examples/key-quest/package.json": "sha256:d22ad1e71cd1aaa0ef2acafc25ce9606aa5bb4fc85b66834fdf41c3917349bc5",
+      "examples/key-quest/scenes/main.scene.json": "sha256:49334ff0c2c48d643a45f28c899ba1d5d24aad2305b72fc41c5817dd1b56aff6",
+      "examples/key-quest/scripts/chaser.ts": "sha256:e0c3a3bbf59f8cad8389b77e7888e32823fdc78c5393d3e22bbb4df20517585f",
+      "examples/key-quest/scripts/courtyard.ts": "sha256:1096e18ccfc1292a868514d0a80fbcc10ac0f639cd6a6b99a1487980884e4a05",
+      "examples/key-quest/scripts/hud.ts": "sha256:e5aba2a8b6165def87776a81baeed2be847346a7d2ce5218e32eae910fd6f712",
+      "examples/key-quest/scripts/jump-pad.ts": "sha256:1c023139f9950ca32d4126c933a74e41024ede03a6af7a2e3ba667ed0fdb9279",
+      "examples/key-quest/scripts/key.ts": "sha256:672ad03e5ad7f671242476ac3ed951eb57f016fa47d1cc8f8ce74f50f8c3719c",
+      "examples/key-quest/scripts/locked-door.ts": "sha256:3245d4318aa3d654bde8be1bacc7ce274d4e805a3e5bc7a3c6a57e469b2b6186",
+      "examples/key-quest/scripts/time-limit.ts": "sha256:0a5c447648c987580cf6009af4f1cd9d2e1623ca60459934cc5c21086b736e58",
+      "examples/key-quest/tests/gameplay.test.json": "sha256:d4dba27d30d43e64894b302b42379dc07e8fdaa7d38d83d1b572344118562ede",
+      "package.json": "sha256:8b605fd76008b7933de010c3b0bbe7e4abf7407ff9c0697eeedd891e0a68faee",
+      "packages/cli/package.json": "sha256:a6219ded3692213740b1bab3cd8f70182068d067e0fd30b070f0a131cc6cc8c4",
+      "packages/cli/src/blocks.ts": "sha256:9a84ba6b50bc050405c351456550396b3573ba5f7e77373a39d471239914a040",
+      "packages/cli/src/colliders.ts": "sha256:2e08a0bc1a7c742e21624b0e10e0a6f0685ed7b114f73cd486e2abaf7bd10aa7",
+      "packages/cli/src/commands/blocks.ts": "sha256:bc4314e723f476538aa225dedcc43a12e4c9a97764817062b300381bffb6d009",
+      "packages/cli/src/commands/build.ts": "sha256:6c6b54499caa0fdfd7a90ea064d3fadab0637da182b0ae0231bc9dce30265312",
+      "packages/cli/src/commands/check.ts": "sha256:35dbfb216cbc341e445cce7fdbad4ebf41ffa71cfd68ec65d89044011162fdc7",
+      "packages/cli/src/commands/components.ts": "sha256:5afe24ac6c17ca10b79ab53df49282e537642b7e7fa9d02018cadd4e074dd2ed",
+      "packages/cli/src/commands/dev.ts": "sha256:047e7acb8342a73cad265af258020aebd8e3692b52328256bd42dbecb0189e97",
+      "packages/cli/src/commands/diff.ts": "sha256:48c1ee9b6f6e64b3f03fb2b9cee37674df4492b1f60ba5dd8aad7167f891e35c",
+      "packages/cli/src/commands/feedback.ts": "sha256:a8090d0702a36025eed1fc633e27ba109b74f470d678a4adc9edbce85f1d2aa5",
+      "packages/cli/src/commands/fuzz.ts": "sha256:b13454b8eb640b9a655ce87c2f06cf904bea2cf8d34d2f6db4e7c86abfe5af8b",
+      "packages/cli/src/commands/inspect.ts": "sha256:4edbbd23ab91df95bf78441955acd6124bd8db6f34871d5e05ecdabd73ff9311",
+      "packages/cli/src/commands/new.ts": "sha256:d99bdc10e22015687639887aace6717ab29cf18253936afd79c8507affd0e215",
+      "packages/cli/src/commands/play.ts": "sha256:da7d626003a84b8d42969d4560b6fc0b286674bd40d3231150fd0b7a3bd03c12",
+      "packages/cli/src/commands/replay.ts": "sha256:3be36a6f59b54eb97cb77f658bd30d6985e6bbac39dec14ab5911ed14b1e0772",
+      "packages/cli/src/commands/review.ts": "sha256:5b22ced16ea26555d1b823c11482cd2c6d9e21d6260b670d7cdf6002f8f132b1",
+      "packages/cli/src/commands/solve.ts": "sha256:6a524891db350cdf0df03f33d4d3d94787b41bbd8e8fffd8c6b11dacea3b1fef",
+      "packages/cli/src/commands/studio.ts": "sha256:97d1d50d6de85bae9cbf1e77191047e4a76559f0214ae9cd9b6163e686b162d5",
+      "packages/cli/src/commands/test.ts": "sha256:7f899c052851b163946b90e1de9c1451ff932f95e2db94b92517f11ac8d457d7",
+      "packages/cli/src/direction.ts": "sha256:d77886712fd89d69e4090e3422805c5241c4003646ae551735d83dd6107fa54d",
+      "packages/cli/src/docs.ts": "sha256:2bdb282e07488ee4832e6e5900cb6860047bbe585b9bb31617b3a8ab7a1f2ae7",
+      "packages/cli/src/format.ts": "sha256:00c335b78e296f2a49c8f0fc5a03147344468060a949aa8b15fda959497fafe8",
+      "packages/cli/src/game.ts": "sha256:92df0ebe2cfaa4aa142050a0591531e7323984c58d2c5f59a5ff93c0da240d2a",
+      "packages/cli/src/gltf.ts": "sha256:42fa02adc4ae72753c1cb37efb3570b9dc47d459f98f2234cafc39dc6a59800c",
+      "packages/cli/src/headless.ts": "sha256:778c39846225c8d2dbb9dfa1a2d1f173a8065854f6311c2b76c76f250e1d7302",
+      "packages/cli/src/help.ts": "sha256:37c4d2374fd8791ab80c10723a7b22220070e87a8b8e06df6aed71cca757ed83",
+      "packages/cli/src/index.ts": "sha256:b78cfd6dad58f3c3d28b2c6b29e6250db225b35b443b2eac89bcabd897bccbb8",
+      "packages/cli/src/motion-review.ts": "sha256:a25fe5c2c017bba0de4640f6fcfbd903a3d895a87291258d247b7d1dafd77659",
+      "packages/cli/src/pack.ts": "sha256:89b85a42ce21ab3fca6cdd539c61a7140f15ef224492a305112110ea5c52caee",
+      "packages/cli/src/png.ts": "sha256:64606a8b0f1c43a8ab567aa6d8bf420c5a6517eb333fd3039bd7492f8d226fec",
+      "packages/cli/src/project.ts": "sha256:0b4eb38e459cff22bfc8fd8a09b49e99e3c4c2a0c27ceca03c080685756ad115",
+      "packages/cli/src/readability.ts": "sha256:8f3fbb3a59053f0922d276e1987a32ce94b2f208e6c16b118983b19d177f4b46",
+      "packages/cli/src/recordings.ts": "sha256:1f7285849a915f63ae3d40dd66bce93c2be756bc841eed4d23cb9a3758923bb8",
+      "packages/cli/src/scene-edit.ts": "sha256:4b918a7d250d4718865c8d6816a20e677b9318f2e014e8841388bc3bc68c1ac6",
+      "packages/cli/src/server.ts": "sha256:030fceddf29cac59225bfcda2969129cf8e4f84290bcf2a6ff5fdb36d4251028",
+      "packages/cli/src/shipping.ts": "sha256:41533e6c9cfda15bc1036e2d4ecdb2e8de524921a4824e7084b4abb2518a386d",
+      "packages/cli/src/studio-api.ts": "sha256:f2c292d6f38b16ce268b787043db6c9cbdc8e6b9c9e7cbefefe1bc48230a7b86",
+      "packages/cli/src/variety.ts": "sha256:8f67a02ac7042bc496abd9bf0a55613117fba8c17f0aa3cf2c5d3610c3e13d8c",
+      "packages/core/package.json": "sha256:4aa08967a67538897f64ba260125bef7add45991bfc62b308999eb5c88613c4a",
+      "packages/core/src/arcade.ts": "sha256:7360adfff95508c0adaa097e0affe803f30552a660bfd923be2b9ce72f73f2d8",
+      "packages/core/src/ascii.ts": "sha256:9e955cded853c454ddffbaa41ea16a36aba02638b3500109ae95d42d26ae0793",
+      "packages/core/src/assertions.ts": "sha256:1e32722cc72c3196975726920b907423309d42d410e3f733a146954d0f1a9b10",
+      "packages/core/src/audio.ts": "sha256:f4d74cdbd49822fa0e8d086075ea26a691523f35875686687245a948a63dcfda",
+      "packages/core/src/beat.ts": "sha256:7251be22c129e7879b346d7c271e79df75e4501a9d9c93364ca6606ab4a83d91",
+      "packages/core/src/browser.ts": "sha256:6aed2afa045b6781c6a783e342a1c43af3fef455129011f61eff6b4ba5dba02a",
+      "packages/core/src/camera.ts": "sha256:d90be2184b70715cfdbbc31b70438a168f8238731b77f004a67deb95c3b386d7",
+      "packages/core/src/combat-ui.ts": "sha256:a92c8d98ef3615b5012b86e7ecdac25ac502d79a8ffe1ee516c37aaf63ae392b",
+      "packages/core/src/combat.ts": "sha256:6c6f5ade7890d5dddae7de5c5b091839fd7b9cc4bcdd047d6a69d0aae8bc3a8d",
+      "packages/core/src/components.ts": "sha256:75b4f502ed920430c8eb25c90a7d0fcb9895ba279397355acb8997b17287028f",
+      "packages/core/src/controls.ts": "sha256:11e29ebac159c9833029e07dbab58effd5cf24b549c130d3c2a5c7377d72e61d",
+      "packages/core/src/dialogue-ui.ts": "sha256:3256e89f2acb91253ecfb2259ac469213aad406152db0c2726cf2794cfdb540a",
+      "packages/core/src/dmath.ts": "sha256:3b0b8cd4b35528dda91298cc6e5dd476c4b8c7872e5ec63391db719dd994b9cf",
+      "packages/core/src/drawcheck.ts": "sha256:86ec338886bdf82bc393d762bb7bfa9abf9058dda16dcd9a4a954f85cdd163dc",
+      "packages/core/src/effects.ts": "sha256:7fcf66ad773273264e12aa547b756fce914329cc413f52bb813b59728ae006c2",
+      "packages/core/src/engines.ts": "sha256:44d760add4e0273e40428d15b69174149434caddf1e335d938be451a062f70dc",
+      "packages/core/src/fuzz.ts": "sha256:9700d8118391552c13223d963271b997fade4b5dd38f30665cd714027015562b",
+      "packages/core/src/grid.ts": "sha256:1c8f5cc0cff13ea1192e5074e3d87b8a8c312c25eed081acf7eec280ef53ad6f",
+      "packages/core/src/index.ts": "sha256:2321d6e2373d147867e191d6776e0e8fe762e0ad087a1e4a1247a1268e668c6a",
+      "packages/core/src/input.ts": "sha256:997734daf496059b61a9ef7d379c60fba518f93daedee70af248cc1dcb767322",
+      "packages/core/src/labels.ts": "sha256:6e8703488115d4564f17b205d6d6e49b8717829836962632d4c65080a732846b",
+      "packages/core/src/motion-components.ts": "sha256:d77001992cb1ed49f237b372c6f3e9e67b2bdb566ecbf13093c110c162f43d67",
+      "packages/core/src/motion-validate.ts": "sha256:c6b3655d1be00b93b54ddf01f47accfb2f4620109586c893afb62ed3cd37eea4",
+      "packages/core/src/motion3d.ts": "sha256:012ee17a9bc4a14ead2a6f639390c4aa074b52a05e6fa6ce04e08c6b3ac23789",
+      "packages/core/src/nav.ts": "sha256:62e57a1a510866614d68c1521faeb8096384af1dc4ef5abfa7506b9e9f0219b6",
+      "packages/core/src/particles.ts": "sha256:4a8a224439af3689a8e68a60603877fe2082b025d7672cd4b1e599fb20a0b75e",
+      "packages/core/src/physics.ts": "sha256:e933f9562b343fff60e66b8662d8c06ac10058ea6fa2b52f2c9a47b276c7c801",
+      "packages/core/src/pixelfont.ts": "sha256:6f2c75491d211c53bee4a33c2a8b9093c9c251c096cc01cfb8e90441e5cda3a0",
+      "packages/core/src/postfx.ts": "sha256:875429688f97b49954b7016baba9793ae6fef47c1fad8d4fdb5031b150fdd28b",
+      "packages/core/src/progress.ts": "sha256:b5797def512fa3f9ce392735f5224dd93ba1b042ff2fa226aa43d335af1330df",
+      "packages/core/src/race.ts": "sha256:a346b6d9ac7813f8f0bcb8183b0537ea077fb13fc347386158be4bb05e64a4ac",
+      "packages/core/src/recording.ts": "sha256:33fdc4faf2fa36d577e6fae366e5d1df96571044bbeb053b9b29c791001fd684",
+      "packages/core/src/scene-reference.ts": "sha256:e6654a72a7eb8a3ca992648a74d7de1f06a4d2e1b7c61f6c65d92afea719b8b8",
+      "packages/core/src/script.ts": "sha256:0f1451ba596c7352f09a4fd71b27145df754055f8c3a07cb271c1c766a162f60",
+      "packages/core/src/simulate.ts": "sha256:5521e755e8da40338d7d81d21e94a6cf22c169c399d9452883b441553d311ad3",
+      "packages/core/src/solve.ts": "sha256:064c9a0963ca32048db7d8579ddaa3aee072268184b1791a798baa25d136b43a",
+      "packages/core/src/sound.ts": "sha256:2585886ec272d71350d57de07ba281d6896727da03ee6faa8d61be726b91f5f1",
+      "packages/core/src/spawn.ts": "sha256:6f7bca587b0d0237052c3b1eb563852169cbd3abc4fa8cc2375991bc08f3f6b8",
+      "packages/core/src/story.ts": "sha256:b57395d06797117c24ee6ee3a17160f6b0863154ba946e251dcbef465263e244",
+      "packages/core/src/studio-draw.ts": "sha256:6dc30a50eb97eaf3c901270c990f53deee39c2d1322ce8f3a7bac5515e173c33",
+      "packages/core/src/studio-link.ts": "sha256:4d7f6a0f57f641a6fdd9aae226ad6693a3fe2700fc613c78dca1af769b37de14",
+      "packages/core/src/tilemap.ts": "sha256:35d5c22e191c5038a774c84a2654873eb650246891879ddc80b1acfd6ea4253f",
+      "packages/core/src/time.ts": "sha256:d18b078a56db0089576de2d01151547eda444632df210e9f76d3f5317b61665f",
+      "packages/core/src/track.ts": "sha256:0d2b8b22e9d023ff5bb4699af0767cb699434c95dfed1e63ec30d74e21028b0d",
+      "packages/core/src/tween.ts": "sha256:c35b16018e3d0452541282c90ce169c268202edf38546daddbfb6aa6c1ed2ab0",
+      "packages/core/src/types.ts": "sha256:b590b44c36c852d3ec6c8b185c520d41bbeba714824ff8ffc6a3cbd46140a76f",
+      "packages/core/src/ui.ts": "sha256:3d5beea5d5a28019974ff62c2a23253dd8163e38ba26d00607ebb8e0bd02dcba",
+      "packages/core/src/validate.ts": "sha256:d4512a57e3f64f72adf3ac607d31d2f445b75178dc0b81a4a95aa1d900eaecab",
+      "packages/core/src/vehicle.ts": "sha256:244a72c5d0a6cb797f0dc76cf63c7d3d55aae29221fd20202de63122bb0b1ffe",
+      "packages/core/src/world.ts": "sha256:9fcc7c692b5bfff93d69f5192b5201e709ac9f2febeff44531b524d93349e9b4"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 207,
+        "client_snapshots_sha256": "sha256:f132e4b639bc1b1f9d6bf3e26774d5d8a82e847a1f2d87b97b27a748a5b14bc4",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:08cae87419db4c5ee97cfe2cbeb27ff0620e2ad6ae8c3a9a2ae452d54656a909",
+        "warnings": [
+          "[ludra] could not load font \"MedievalSharp\": Error: offline"
+        ],
+        "requests": [],
+        "images": [
+          {
+            "n": 18,
+            "sha256": "sha256:dcf4e455efb72688c49470080d6a8345701b031ac32b29be7ad14f9eadd1f36c",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:55ba92260fd9b48ee1f424b2970d45a049c04ad512670d1146f07b0e0ab60faf"
+          },
+          {
+            "n": 39,
+            "sha256": "sha256:87ba0ec71c7163e4d7aa3dd77f5e3dc6c67cd961cdc8f00a1824b6091a0b5b96",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:9870bee2a6c41ae3ced23cc09494fbde044b86b83ba8a08014a70a10da42563c"
+          },
+          {
+            "n": 54,
+            "sha256": "sha256:aa747f495123b03463f04f6d15ff05fe1f351f9b94e7fd9cb390dd52d4dd96e7",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:0e34678d7cc27dc1e5f673d0fa43f615652300ba3f075d20f840cc2c10ba0042"
+          },
+          {
+            "n": 112,
+            "sha256": "sha256:112ca6108f379be8407aec178ae73a0448560720629f4c8f373f740b933288c7",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:5dad8ca253bcd84073e69f5694f6dafd6ee48916e03f4191d101aad5c9177f5b"
+          },
+          {
+            "n": 136,
+            "sha256": "sha256:8ef0774a2d595c675fd9114b215c9c0452d017c75400428702f4a707497ba3ff",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:0652d5d2d92eb4071ba4c7e99b88e35ed490d8d377a9e6a18d728f253e9091f8"
+          },
+          {
+            "n": 169,
+            "sha256": "sha256:0a8178418f086715022372b303725ef9fdfb21d25aa9029169b750fac587fe07",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:26b0a3ee9119a0c58868a3a0ca6e8ef3692314261fad8a954b25c74314d17ed1"
+          },
+          {
+            "n": 183,
+            "sha256": "sha256:9b5971d9e1f73457d05d356589c022050a0a926fd0503b76105ea4a4d929dc50",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:8930f87b0af96531738b0dd0f129d0cd947072287ebbd4a5caa08469455880fb"
+          },
+          {
+            "n": 207,
+            "sha256": "sha256:6af56b4df91f6c9e31a1bd69b2df49f38fc659495a3db69a301fc1ae7f41c8ca",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:2e177ed2fd9c84167d69c4689b96e1f73d3606a6bcc63d0e130b7b8739cea76f"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 207,
+        "client_snapshots_sha256": "sha256:f132e4b639bc1b1f9d6bf3e26774d5d8a82e847a1f2d87b97b27a748a5b14bc4",
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:08cae87419db4c5ee97cfe2cbeb27ff0620e2ad6ae8c3a9a2ae452d54656a909",
+        "warnings": [
+          "[ludra] could not load font \"MedievalSharp\": Error: offline"
+        ],
+        "requests": [],
+        "images": [
+          {
+            "n": 18,
+            "sha256": "sha256:dcf4e455efb72688c49470080d6a8345701b031ac32b29be7ad14f9eadd1f36c",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:55ba92260fd9b48ee1f424b2970d45a049c04ad512670d1146f07b0e0ab60faf"
+          },
+          {
+            "n": 39,
+            "sha256": "sha256:87ba0ec71c7163e4d7aa3dd77f5e3dc6c67cd961cdc8f00a1824b6091a0b5b96",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:9870bee2a6c41ae3ced23cc09494fbde044b86b83ba8a08014a70a10da42563c"
+          },
+          {
+            "n": 54,
+            "sha256": "sha256:aa747f495123b03463f04f6d15ff05fe1f351f9b94e7fd9cb390dd52d4dd96e7",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:0e34678d7cc27dc1e5f673d0fa43f615652300ba3f075d20f840cc2c10ba0042"
+          },
+          {
+            "n": 112,
+            "sha256": "sha256:112ca6108f379be8407aec178ae73a0448560720629f4c8f373f740b933288c7",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:5dad8ca253bcd84073e69f5694f6dafd6ee48916e03f4191d101aad5c9177f5b"
+          },
+          {
+            "n": 136,
+            "sha256": "sha256:8ef0774a2d595c675fd9114b215c9c0452d017c75400428702f4a707497ba3ff",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:0652d5d2d92eb4071ba4c7e99b88e35ed490d8d377a9e6a18d728f253e9091f8"
+          },
+          {
+            "n": 169,
+            "sha256": "sha256:0a8178418f086715022372b303725ef9fdfb21d25aa9029169b750fac587fe07",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:26b0a3ee9119a0c58868a3a0ca6e8ef3692314261fad8a954b25c74314d17ed1"
+          },
+          {
+            "n": 183,
+            "sha256": "sha256:9b5971d9e1f73457d05d356589c022050a0a926fd0503b76105ea4a4d929dc50",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:8930f87b0af96531738b0dd0f129d0cd947072287ebbd4a5caa08469455880fb"
+          },
+          {
+            "n": 207,
+            "sha256": "sha256:6af56b4df91f6c9e31a1bd69b2df49f38fc659495a3db69a301fc1ae7f41c8ca",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:2e177ed2fd9c84167d69c4689b96e1f73d3606a6bcc63d0e130b7b8739cea76f"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:5f59fc6f90b36546232108db64e2bf096276518bd4f33e06db921a2c5dffaee5",
+    "driver_sha256": "sha256:3ece59de7746a0d51c6a51e9fdcadf56cecf5f703b0a96658ac3cc48866271a5"
+  },
+  "samples": {
+    "18": {
+      "n": 18,
+      "x": 152,
+      "y": 482,
+      "vy": 0,
+      "ground": true,
+      "hasKey": false,
+      "won": false,
+      "score": 0,
+      "snapshot": "sha256:c04bd246778b20847ea463fe26811a31238d37adc1e46f121944008e65e9d5cf"
+    },
+    "39": {
+      "n": 39,
+      "x": 236,
+      "y": 420.33333333333326,
+      "vy": -880,
+      "ground": false,
+      "hasKey": false,
+      "won": false,
+      "score": 0,
+      "snapshot": "sha256:417338392bfc69495c8d8b36522bb34f0693a00868bfac5defd37c918120fa97"
+    },
+    "54": {
+      "n": 54,
+      "x": 288,
+      "y": 260.333333333333,
+      "vy": -430,
+      "ground": false,
+      "hasKey": false,
+      "won": false,
+      "score": 0,
+      "snapshot": "sha256:030e4cd97b62cee821ef22eb638262836563a8d968cbcf80fd03a4583e422c67"
+    },
+    "112": {
+      "n": 112,
+      "x": 520,
+      "y": 311,
+      "vy": 360,
+      "ground": false,
+      "hasKey": true,
+      "won": false,
+      "score": 0,
+      "snapshot": "sha256:d2f57d2bd0b4e8a97a92d209e2c4e3dc93660012aa380dcbd1d2e37763e3b179"
+    },
+    "136": {
+      "n": 136,
+      "x": 616,
+      "y": 482,
+      "vy": 0,
+      "ground": true,
+      "hasKey": true,
+      "won": false,
+      "score": 0,
+      "snapshot": "sha256:68e86d6779ff7ddf016c274a7544406ebb918e29da6e9cb42f983978457ff810"
+    },
+    "169": {
+      "n": 169,
+      "x": 744,
+      "y": 453.1666666666666,
+      "vy": -156,
+      "ground": false,
+      "hasKey": true,
+      "won": false,
+      "score": 0,
+      "snapshot": "sha256:0061102c786b231fc933fd768fe9a6012f720a430face73589988744d091d6f2"
+    },
+    "183": {
+      "n": 183,
+      "x": 800,
+      "y": 440.1666666666663,
+      "vy": -318,
+      "ground": false,
+      "hasKey": true,
+      "won": false,
+      "score": 1,
+      "snapshot": "sha256:6ecca90ba2d0dc56af1a013cbdc8d45fa8516a5aa073f1cdd2d5875c7fe689e2"
+    },
+    "207": {
+      "n": 207,
+      "x": 896,
+      "y": 462.966666666666,
+      "vy": 402,
+      "ground": false,
+      "hasKey": true,
+      "won": true,
+      "score": 1,
+      "snapshot": "sha256:dad4b64ff925334eaf0955a27350342da5a36eee6643863ee21aa9f25d5e000e"
+    }
+  },
+  "verifier_sha256": "sha256:6348eeca83e6b421cd016ffb9933c6498f44143f815c17a36929ae31939cc6e2",
+  "render_entry_sha256": "sha256:1ef9d3eef61fa8eb10dd73c8bc56c8d05f02c2fb5e72d8b3314bc0a78bc8738c",
+  "license_text": "MIT License\n\nCopyright (c) 2026 Ludra contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

@@ -1,0 +1,280 @@
+{
+  "game_id": "tatham-tracks",
+  "run_file": "submissions/runs/ext_tatham_hard_v2_tracks_solver.json",
+  "run_sha256": "sha256:0a2af13979e3d3c1d2914ca5a1a15bfeea9c52db9af14fe50f478313f2d503d1",
+  "source": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "determinism_hash": "sha256:993b4052b8e816db8416be15472b0486c5022ba19816230abb1570239552ff84",
+  "observed_hash": "sha256:993b4052b8e816db8416be15472b0486c5022ba19816230abb1570239552ff84",
+  "limitations": "按榜单求解串的前缀离屏截取原版棋盘，序号表示已读的解答项数，不代表鼠标操作或搜索顺序。669 项包括轨段、格子和排除标记，双向边会重复标注。第 659 项首次通过判定，最后 10 项补齐标记。",
+  "frames": [
+    {
+      "n": 0,
+      "text": "从左侧 A 到底部 B，先看 11 段固定轨道的位置",
+      "path": "gallery/tatham-tracks/000000.png",
+      "sha256": "sha256:2f8fdb8db1a560877d403700982bf8e2c598165c5002bedf976efcac4784a617"
+    },
+    {
+      "n": 89,
+      "text": "上方长直道向下转弯，已有 17 格标为轨道",
+      "path": "gallery/tatham-tracks/000089.png",
+      "sha256": "sha256:fbd7ce091da3074514746c9c6886950a471d308e2fa859d5588d69ce61b820b9"
+    },
+    {
+      "n": 145,
+      "text": "第 3 行左侧出现发卡弯，已排除 18 格",
+      "path": "gallery/tatham-tracks/000145.png",
+      "sha256": "sha256:70da8c2484e8aa23ee3e39af02a2aa0e2fa53bd101cea70622cfee297bbbff82"
+    },
+    {
+      "n": 204,
+      "text": "上方线路向中部折回，已有 29 格接上两条轨边",
+      "path": "gallery/tatham-tracks/000204.png",
+      "sha256": "sha256:f96ac8ecb05d6382d7a9e385e4fcb4898fdf2d35af2d55c1da6183629424cf7e"
+    },
+    {
+      "n": 275,
+      "text": "第 5 行右侧补上一段弯轨，轨道格和排除格各有 33 个",
+      "path": "gallery/tatham-tracks/000275.png",
+      "sha256": "sha256:b596217cbbd214bf5925cb8d08421c951797a9743326e895ffe525bfd5cac423"
+    },
+    {
+      "n": 331,
+      "text": "经过入口 A 所在行，已有 39 格接上两条轨边",
+      "path": "gallery/tatham-tracks/000331.png",
+      "sha256": "sha256:51453bf54aafc5844822c47c42b49780252ac0629d9dddcddba5947e6a10c6a2"
+    },
+    {
+      "n": 377,
+      "text": "右侧弯道折回，接上两条轨边的格子增至 43 个",
+      "path": "gallery/tatham-tracks/000377.png",
+      "sha256": "sha256:a1c128f207a05447906bb73ab86b94a46af9b6fa734aa0a8d8a0e1373925f88a"
+    },
+    {
+      "n": 490,
+      "text": "向下的线路开始逼近出口，已有 61 格被排除",
+      "path": "gallery/tatham-tracks/000490.png",
+      "sha256": "sha256:75b34b5786f1bbe446e6920e6964015c4650e6d46c2a7658ba75b252fa55a15a"
+    },
+    {
+      "n": 608,
+      "text": "下方剩余空间缩小，50 格已标为轨道",
+      "path": "gallery/tatham-tracks/000608.png",
+      "sha256": "sha256:b31c272b292759027c8441b11d2054b2e1edd4a9cd721228f175b0bd7a20d105"
+    },
+    {
+      "n": 669,
+      "text": "A 到 B 一线贯通，52 格铺轨，92 格排除",
+      "path": "gallery/tatham-tracks/000669.png",
+      "sha256": "sha256:0ff871b19e795d3c6e1fdc025e6ff35447ba5d608d1d1dc8f637f1c33ebe776d"
+    }
+  ],
+  "level_id": "12x12dt-seed42",
+  "agent_id": "tatham_native_c_solver:tracks",
+  "rng_seed": 42,
+  "frames_or_moves": 669,
+  "final_score": 1.0,
+  "metric_label": "solved (1=verified)",
+  "tick_rate_hz": 0.0,
+  "version": "wave77-logic-1",
+  "scope": "game",
+  "actions_sha256": "sha256:aec8f17170586bab365b60cfd72683313994c3b57719f9e1de23036036a816f5",
+  "capture": {
+    "upstream": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game": "tracks.c",
+    "tile_size": 68,
+    "renderer": "thegame.redraw -> drawing.c -> osx.m osx_drawing -> NSBitmapImageRep PNG",
+    "host": "macOS offline bitmap context, native board only, no window/status bar, no animation, no overlays or transforms",
+    "checks": "Render two separate processes, compare native states and original PNG bytes, decode and check unique fully opaque images.",
+    "sources": {
+      "LICENCE": "sha256:324cba4984cf02666dec301689f11806c75cee0bdef56bc81a5bdc75667dd68b",
+      "osx.m": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+      "puzzles.h": "sha256:cbab21a296ac9cf315a1029adaf2d8d659a4f6b49a533d7b9188a542699b8bc4",
+      "tree234.h": "sha256:5e10292e64c441eb445212b162c15d8f03e5ab5839b70891837783103c36a5fb",
+      "tree234.c": "sha256:25059d70746e8eb819494b551c6b76120eea86f7a62ac5770084490f09b77c49",
+      "net.c": "sha256:545823dba8e64b7068a1a841f086be367bccb5b7517964a0212b05da74a5a47e",
+      "tracks.c": "sha256:dbac4b0284ec8bda67513ae26df3a051dbf1d55867761ff3183f64753ae99773",
+      "untangle.c": "sha256:a6184d7ba3a432189b9a9cfd69d8d83e6647fb4e86f44001483729bce7d0f232",
+      "dsf.c": "sha256:59b093fd40d4cf15989a9b5d40b61dcff752064b2c8e7d702538abc329ed50d7",
+      "drawing.c": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+      "malloc.c": "sha256:9c4679518839e14b21e1dbc8c59481231f19f7b289f6a9617ff383930fd93169",
+      "misc.c": "sha256:f072026914a0ddda8ef9d2f5ce67cd8ef823757f2176664b2bbf15f6d22de0f4",
+      "random.c": "sha256:98b88773a03fdf5b02fa27ecfe96cd3383cc7d275bf58640890bfe628025e1ab",
+      "nullfe.c": "sha256:0931d3f1bdfc90ac3dde3beed1d02be894ebf5dbcfc34eca6699b7f4d431c107"
+    },
+    "adapter_files": {
+      "harness/adapters/ext_tatham_hard_v2/run_and_verify.py": "sha256:4d944221cb5358a4106ca0b8d9491bee9985de7b6d1202d4e30ddf6b5c9171d3",
+      "harness/adapters/ext_tatham_b4_api/headless_solve.c": "sha256:413f368d0c619ccc65297e71ccf9b780ba6921b9b6f1c67a02dbbc3c385153b2"
+    },
+    "scripts": {
+      "run.sh": "sha256:de58fd0ab1130c2ef3f2d3f43566129ddf248e8c8432744367943ce9ab4e9cd4",
+      "reproduce.py": "sha256:28dab19e53ffd7ae12c21b71cd2e071aee95854d8b85bf729edb760e59739c6f",
+      "capture.m": "sha256:0ea2d28eb56ec7ef7e864bda88c816a44e6abad0e4e3a40d3e4686566650531b",
+      "inspect.c": "sha256:dc549c45be10624b7eaa504be4202746629a1d7fae6ebd41b62aa40d9fce8dcc",
+      "judge.py": "sha256:61128785175bfdb6289c79b7ff0a250908953fa6c86799bfa9aaace81e8b60e4",
+      "editorial.py": "sha256:e0b0727bbf168d5a7091ddb68a013c796fe4ba9e3dc178b42c373c3ca3f147f5"
+    },
+    "osx_extracted_sections_sha256": "sha256:e7f1b669f086ea11c4a9cdbfd2df4e7f70f3eb12f1d08993b8c1d4c75ea1c8e2",
+    "licence": "This software is copyright (c) 2004-2014 Simon Tatham.\n\nPortions copyright Richard Boulton, James Harvey, Mike Pinna, Jonas\nKölker, Dariusz Olszewski, Michael Schierl, Lambros Lambrou, Bernd\nSchmidt, Steffen Bauer, Lennard Sprong and Rogier Goossens.\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation files\n(the \"Software\"), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge,\npublish, distribute, sublicense, and/or sell copies of the Software,\nand to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS\nBE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\nACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "frame_indexing": "0 = original puzzle. n = first n submitted tokens joined by semicolons, with the adapter-stripped S; restored only for nonempty Tracks and Untangle prefixes.",
+  "hash_scope": "SHA-256 of complete canonical native solver stdout, including generated game ID, solution and status. Image hashes are separate.",
+  "adapter_replay": {
+    "observed_hash": "sha256:993b4052b8e816db8416be15472b0486c5022ba19816230abb1570239552ff84",
+    "alt_seed_99_sha256": "sha256:aed9ddc23cf6e96a990ec7cec45f2508ecf0b8a03b554a3c4e1778467b343c00",
+    "reference_binary_sha256": "sha256:3d694ca981ac3048cc5f876e675a05783f4deebde731b183728afa766ae1b743",
+    "solution_sha256": "sha256:a8b99b6b7677c20a6b86741bcb57f10d87623fee4bcdbebdb63ac086458e0bde",
+    "prefix_input_sha256": "sha256:5e9df040d924a45001a468096dc824af83c2f9b2ddb8349cae36013788d254c9",
+    "prefix_state_jsonl_sha256": "sha256:504d998ead2ea7f2860fe95f1d775146522b7fe8f3963b250baf4914fcd71a06",
+    "full_solution_bytes": 4235,
+    "restored_prefix": "S;",
+    "game_id_str": "12x12:cCv3x6a5d9a6i6h5a9zt3nC,4,3,4,5,5,4,5,1,5,6,6,S4,2,5,6,5,9,S7,7,2,3,1,2,3",
+    "params": "12x12dt",
+    "seed": 42,
+    "independently_checked": {
+      "method": "Decode clues and edges, check all 24 line counts and walk A to B",
+      "rail_cells": 52,
+      "excluded": 92,
+      "path_is_simple": true
+    },
+    "program": "ext_tatham_b4_api/headless_solve.c",
+    "generator_runs": 2,
+    "reference_binary_match": true,
+    "all_actions_match": true,
+    "status_orig": 0,
+    "status_solved": 1,
+    "prefix_count_including_initial": 670,
+    "first_solved": 659,
+    "final": {
+      "n": 669,
+      "status": 1,
+      "rail_cells": 52,
+      "excluded": 92,
+      "two_edges": 52
+    },
+    "render_runs": 2,
+    "render_png_bytes_identical": true
+  },
+  "frame_checks": [
+    {
+      "n": 0,
+      "status": 0,
+      "rail_cells": 11,
+      "excluded": 0,
+      "two_edges": 11,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:b84268afa5d88fa99febd3c3ae69a714c5af5f2bb19fce791e5e31253b29aa6f",
+      "last_action": null
+    },
+    {
+      "n": 89,
+      "status": 0,
+      "rail_cells": 17,
+      "excluded": 12,
+      "two_edges": 17,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:7ce9738c312d8603b55a48d3257da14a054cba82b03153fb97183485340c13c1",
+      "last_action": "TS6,1"
+    },
+    {
+      "n": 145,
+      "status": 0,
+      "rail_cells": 22,
+      "excluded": 18,
+      "two_edges": 22,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:4b57dd124cc9b71616c273376344fb2e9d2b212b246f1c643357ad2fb4b51121",
+      "last_action": "TS6,2"
+    },
+    {
+      "n": 204,
+      "status": 0,
+      "rail_cells": 27,
+      "excluded": 25,
+      "two_edges": 29,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:1720e889110ddf03e0014ecd64fe3e7d3dcdeacbf38ec1f1de47efec9f9090a1",
+      "last_action": "TS6,3"
+    },
+    {
+      "n": 275,
+      "status": 0,
+      "rail_cells": 33,
+      "excluded": 33,
+      "two_edges": 33,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:e24f410258310dd55ff6604e2d0fdd20004d816532b883717f8a35b5ee52e03e",
+      "last_action": "TS11,4"
+    },
+    {
+      "n": 331,
+      "status": 0,
+      "rail_cells": 38,
+      "excluded": 38,
+      "two_edges": 39,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:44d09da846cc0acbcb3ecbd7d2b57115b4631fab055930f06161659df3dfe6d8",
+      "last_action": "NL0,6"
+    },
+    {
+      "n": 377,
+      "status": 0,
+      "rail_cells": 42,
+      "excluded": 43,
+      "two_edges": 43,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:30be9cfdfe23c784987dd823ed6af81f15cd1d079b1efb7ce46ee82328d0df90",
+      "last_action": "TL11,6"
+    },
+    {
+      "n": 490,
+      "status": 0,
+      "rail_cells": 47,
+      "excluded": 61,
+      "two_edges": 49,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:b8b6c0a160267b423a8c9f12088b3e60924f2bfd36cceef877c6acc7ff79a068",
+      "last_action": "TU10,8"
+    },
+    {
+      "n": 608,
+      "status": 0,
+      "rail_cells": 50,
+      "excluded": 82,
+      "two_edges": 50,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:389d9dde54b3ff5c4de2a7d3a20a47ef6d7575205321d256ffb148da411a7b77",
+      "last_action": "NS10,10"
+    },
+    {
+      "n": 669,
+      "status": 1,
+      "rail_cells": 52,
+      "excluded": 92,
+      "two_edges": 52,
+      "width": 940,
+      "height": 940,
+      "mode": "RGBA",
+      "pixels_sha256": "sha256:aac0832b4a0a24425d50b7f1118ad9fb75b0821ff796247fc1f9e69229219f62",
+      "last_action": "NU11,11"
+    }
+  ]
+}

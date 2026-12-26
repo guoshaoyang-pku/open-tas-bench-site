@@ -1,0 +1,3053 @@
+{
+  "scope": "upstream_scene_on_read_only_adapter_states",
+  "native_gameplay_verified": false,
+  "observed_hash": null,
+  "renderer": "Meadow / MeadowWorld + 原版单位、粒子、HealthBar、CameraRig、HUD 三个读数。每步同步存活实体与塔，原版动画按实际距离和血量更新。只选没有在途弹体的状态。命中点按模拟器落点投影，特效高度及时间属于显示层。未运行 LevelRules、关卡结算或音频。",
+  "limitations": "榜单 TdSim 驱动，原版场景选帧。位置、生命和资源取自模拟器，镜头按战况平移缩放。原版寻路有横向偏移，炮塔需瞄准。选帧均无在途弹体，保留原版命中特效。胜局以榜单终态为准，未显示原版结算。",
+  "upstream_commit": "b3e893a7687a77308e328b6ab616201576b7a67d",
+  "upstream_tree": "7e49a2b30ebeedcdd3b02ab5794905722389f6b5",
+  "source": "b3e893a7",
+  "url": "https://github.com/RomaRogov/scenoco-three/commit/b3e893a7687a77308e328b6ab616201576b7a67d",
+  "license": "MIT License\n\nCopyright (c) 2026 SceNoCo contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "bad_adapter_doc_id": "b3e893a7687a77308e328b6ab6162015699a46e05f37c",
+  "batch36_smoke_sha256": "sha256:3d8bc9002cbfc2f7ee3a2b526d3dd71d68f71dcbbf8d853db5e2c000f1be4a9f",
+  "game_id": "ext_js_scenoco_three_td",
+  "run_file": "submissions/runs/ext_js_scenoco_three_td_tas_s42.json",
+  "run_sha256": "sha256:cac2b8d6df6e7757927939068a0f332a51c198c9944174de30947e3c5ff940df",
+  "actions_sha256": "sha256:251de7659a3ab4594d7eb701a18619acc0b12573bfe82ac22f179f2be594289e",
+  "rng_seed": 42,
+  "rate": 30,
+  "determinism_hash": "sha256:4894b83c84601c62ffc244ffaa92c342d45875e675ea1b7f6674ac2cad463235",
+  "adapter_passes": [
+    {
+      "initial": {
+        "seed": 42,
+        "frame": 0,
+        "time": 0,
+        "gold": 260,
+        "lives": 20,
+        "phase": "ready",
+        "wave": 0,
+        "countdown": 0,
+        "spawns": [],
+        "waveGatePaid": [],
+        "enemies": [],
+        "nextEnemyId": 1,
+        "towers": [],
+        "projectiles": [],
+        "kills": 0,
+        "damageDealt": 0,
+        "goldEarnedTotal": 260,
+        "endReason": null,
+        "towersByPad": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "initial_state_sha256": "sha256:d75328d324743000d32460b3db08c402f29dac6cf4d3af8d308743ea9736216f",
+      "terminal": {
+        "frame": 6541,
+        "phase": "won",
+        "endReason": "victory",
+        "lives": 16,
+        "gold": 154,
+        "kills": 113,
+        "wave": 8,
+        "score": 10284,
+        "towers": 5
+      },
+      "final_state_sha256": "sha256:e7f3af44c33546d32cc1bab0330955f13e78c6d5a45cb14d8517bccce29a451c",
+      "observed_hash": "sha256:4894b83c84601c62ffc244ffaa92c342d45875e675ea1b7f6674ac2cad463235",
+      "steps": 6541,
+      "consumed": 11,
+      "changes": [
+        [
+          0,
+          "ready_0"
+        ],
+        [
+          1,
+          "spawning_1"
+        ],
+        [
+          254,
+          "between_1"
+        ],
+        [
+          674,
+          "spawning_2"
+        ],
+        [
+          971,
+          "between_2"
+        ],
+        [
+          1391,
+          "spawning_3"
+        ],
+        [
+          1662,
+          "between_3"
+        ],
+        [
+          2082,
+          "spawning_4"
+        ],
+        [
+          2359,
+          "between_4"
+        ],
+        [
+          2779,
+          "spawning_5"
+        ],
+        [
+          3014,
+          "between_5"
+        ],
+        [
+          3434,
+          "spawning_6"
+        ],
+        [
+          3756,
+          "between_6"
+        ],
+        [
+          4176,
+          "spawning_7"
+        ],
+        [
+          4537,
+          "between_7"
+        ],
+        [
+          4957,
+          "spawning_8"
+        ],
+        [
+          6541,
+          "won_8"
+        ]
+      ],
+      "states": 6542,
+      "trace_sha256": "sha256:2c16659f970f53bbab12607793539105e586e4ede5bc4b80346d17798e434821",
+      "excluding_seed_rng_and_queued_lane_sha256": "sha256:07853616745bd09d9e34d7b85fd0054d228a9121b69f58e2b63af7e397eb1d8e",
+      "commands": 13,
+      "enemy_count": 116
+    },
+    {
+      "initial": {
+        "seed": 42,
+        "frame": 0,
+        "time": 0,
+        "gold": 260,
+        "lives": 20,
+        "phase": "ready",
+        "wave": 0,
+        "countdown": 0,
+        "spawns": [],
+        "waveGatePaid": [],
+        "enemies": [],
+        "nextEnemyId": 1,
+        "towers": [],
+        "projectiles": [],
+        "kills": 0,
+        "damageDealt": 0,
+        "goldEarnedTotal": 260,
+        "endReason": null,
+        "towersByPad": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "initial_state_sha256": "sha256:d75328d324743000d32460b3db08c402f29dac6cf4d3af8d308743ea9736216f",
+      "terminal": {
+        "frame": 6541,
+        "phase": "won",
+        "endReason": "victory",
+        "lives": 16,
+        "gold": 154,
+        "kills": 113,
+        "wave": 8,
+        "score": 10284,
+        "towers": 5
+      },
+      "final_state_sha256": "sha256:e7f3af44c33546d32cc1bab0330955f13e78c6d5a45cb14d8517bccce29a451c",
+      "observed_hash": "sha256:4894b83c84601c62ffc244ffaa92c342d45875e675ea1b7f6674ac2cad463235",
+      "steps": 6541,
+      "consumed": 11,
+      "changes": [
+        [
+          0,
+          "ready_0"
+        ],
+        [
+          1,
+          "spawning_1"
+        ],
+        [
+          254,
+          "between_1"
+        ],
+        [
+          674,
+          "spawning_2"
+        ],
+        [
+          971,
+          "between_2"
+        ],
+        [
+          1391,
+          "spawning_3"
+        ],
+        [
+          1662,
+          "between_3"
+        ],
+        [
+          2082,
+          "spawning_4"
+        ],
+        [
+          2359,
+          "between_4"
+        ],
+        [
+          2779,
+          "spawning_5"
+        ],
+        [
+          3014,
+          "between_5"
+        ],
+        [
+          3434,
+          "spawning_6"
+        ],
+        [
+          3756,
+          "between_6"
+        ],
+        [
+          4176,
+          "spawning_7"
+        ],
+        [
+          4537,
+          "between_7"
+        ],
+        [
+          4957,
+          "spawning_8"
+        ],
+        [
+          6541,
+          "won_8"
+        ]
+      ],
+      "states": 6542,
+      "trace_sha256": "sha256:2c16659f970f53bbab12607793539105e586e4ede5bc4b80346d17798e434821",
+      "excluding_seed_rng_and_queued_lane_sha256": "sha256:07853616745bd09d9e34d7b85fd0054d228a9121b69f58e2b63af7e397eb1d8e",
+      "commands": 13,
+      "enemy_count": 116
+    }
+  ],
+  "adapter_files": {
+    "harness/adapters/ext_js_scenoco_three/core/race.mjs": "sha256:34a2991ae9787a7fdd4e2286548d95f02c38b950b8827fce9a921bc8a7464963",
+    "harness/adapters/ext_js_scenoco_three/core/td.mjs": "sha256:699ac576f1083227acc574d699449bc7a39259da47a7b17b16af3846f77de522",
+    "harness/adapters/ext_js_scenoco_three/core/rng.mjs": "sha256:de0687942e032c48d0905675ce954f5353a2bf3a45edff3621ede5983dfa41f2",
+    "harness/adapters/ext_js_scenoco_three/run_and_verify.mjs": "sha256:a1aef8ffaa43afd0e07d97dd2d25e754a68af024e4cd5891bffb9bca2de98408",
+    "harness/adapters/ext_js_scenoco_three/UPSTREAM.md": "sha256:cc7453f55ea4d2fcc47b581973bdee83381c68271ce040172efdaec7b1fb0bf2"
+  },
+  "adapter_hash_basis": "sha256(JSON.stringify({game,snap})) on the unmodified leaderboard adapter only",
+  "state_hash_basis": "JSON.stringify enumerable own data, rng represented by seed and draw count, trace includes initial state and LF per state",
+  "comparison": {
+    "ready": {
+      "gold": 260,
+      "lives": 20
+    },
+    "pad_coordinates_verified": 21,
+    "adapter_length": 91.09015594092979,
+    "upstream_length": 91.46552977053435,
+    "max_centerline_difference_at_same_distance": 0.44726324495431563,
+    "sample": [
+      5035,
+      89,
+      77.61133333333284,
+      -6.507339183163722,
+      17.996733222533315,
+      -6.061331760879507,
+      18.030226349506677
+    ],
+    "sample_format": "step, id, distance, spline XZ, TdSim XZ",
+    "sources": [
+      "src/examples/td/src/scenes/worlds.tsx:39",
+      "src/examples/td/src/Enemy.ts:73",
+      "src/examples/td/src/Tower.ts:67",
+      "harness/adapters/ext_js_scenoco_three/core/td.mjs:182",
+      "harness/adapters/ext_js_scenoco_three/core/td.mjs:299"
+    ],
+    "details": "原版按样条位置并排布怪，炮塔需转入容差。榜单生成 lane 后未用于移动，炮塔没有瞄准等待。两种种子下同策略的有效状态序列相同。firstNative 和 firstLane 仅记录观察器中原预制件的采样，不代表原客户端启动或逐帧结果。"
+  },
+  "upstream_files": {
+    "LICENSE": "sha256:11c2a9cd311243b9e7e96d2d00b74712ec3512241e0bb11d23c2a22b4b7c9757",
+    "examples/td/index.html": "sha256:5ae2f26ed0681f81dbbafdb746c84c8803f6841172dc1eb6334b2e424de03d8b",
+    "examples/td/package.json": "sha256:2176fbdada8b724af6f0ff67b56d4187af80c23669d3522acf51029e988be4ae",
+    "examples/td/public/ui/coin.png": "sha256:67b926e0d5b3964decaa37282758020f38e00209cc290b0a07dbdcadb8be2657",
+    "examples/td/public/ui/drawn/chip-shadow.png": "sha256:49dae9efeedda37bab128fb60089a9e9652b45b78c0d24171f85fc36173f4c56",
+    "examples/td/public/ui/heart.png": "sha256:faaa10da0359412aef8d0196e9ba5e50a0e14b1e9f5265596a238c2c903460b3",
+    "examples/td/public/ui/star.png": "sha256:726d3b4d79cdfab45ed8fbb9c1c7b2746cd5b2c1d666a731c6a816cf29607d9b",
+    "examples/td/public/ui/swords.png": "sha256:d2c61c469bb0d16070e7744e999d291b9bd185b2e9a48b5a9bebef49364aecea",
+    "examples/td/public/ui/wood.jpg": "sha256:4c0ab5943fcacec79bb7745eebf514e1f303372b3e410fd063b607045a16d3ca",
+    "examples/td/src/AutoDestroy.ts": "sha256:209b7f5da6dd7c111161c8ddbca80716b142f61b81b8cf8ab461c6cf06cf1360",
+    "examples/td/src/BuildController.ts": "sha256:022ba68e78288452aa2a17a07060d0406bbdd5abd8073d7da8507ca3e89aa689",
+    "examples/td/src/BuildPad.ts": "sha256:80606a1d46c797e13997ab38b249cc0609d757ea9f4eedbb992b3bb9e6991f49",
+    "examples/td/src/CameraRig.ts": "sha256:4e2a21e9be27929319d89e113a311821777062e46dfc207fcfb5b51f11cdf3b2",
+    "examples/td/src/Castle.ts": "sha256:4f13b792512aecf1402811eeb39fe9415ca14ace3b8fbf3d88cfe295508e1a10",
+    "examples/td/src/Enemy.ts": "sha256:8824942300a5b60bb232488938053c66951a123e147bd7b3335aea10b8c36c1d",
+    "examples/td/src/Game.ts": "sha256:627df3d4341011554e440b2e87c8f6adf98715203d9bed2085f2118f055a1e05",
+    "examples/td/src/HealthBar.ts": "sha256:3bc0db3c5906e3153082538eaf9b13f3edb77aab45ba429e2a7c44c981088ba1",
+    "examples/td/src/HudController.ts": "sha256:89e479cab89dfc9fc51adbd47dd176a7ccabe9ca0468a04a2e604705638e876b",
+    "examples/td/src/MenuCamera.ts": "sha256:a48991bb30f19620edee3c685732c16704876b7883a5a86582440eddf991079a",
+    "examples/td/src/MenuController.ts": "sha256:f3a62f3011501047a577e5aa7bdb54dfaf4a20f9997cd9e45b7d81a322c3d8c0",
+    "examples/td/src/PlaceOnPath.ts": "sha256:5fccb3f47e7b9d24a58de71a97138f8bae8c26b69d223aa2642ffa452a63313a",
+    "examples/td/src/Projectile.ts": "sha256:7a4cce121f7cb195f43df79f9ca5c41d80265bb9522dc8958c013a01988a3000",
+    "examples/td/src/River.ts": "sha256:9b18a8640948c8ccb4ac7f0842fc42511fbee3f7157d762e78a59714498485b3",
+    "examples/td/src/Scatter.ts": "sha256:4c37d636927e7c0bf192850b25c11114ed876701febeb5459a93933907e78c7a",
+    "examples/td/src/SelectionMarker.ts": "sha256:aabb63a07f656954d38e258d6576dae826ada7bdff0ae0a32c111689a5f64404",
+    "examples/td/src/SnapToGround.ts": "sha256:8e9c6ea029534a3d8932d46ba7fa0c4ed37259b288415cbbb07469bd2eeba5e3",
+    "examples/td/src/Spin.ts": "sha256:23e53938f4be007dd04be55a79bb25e77ffbf8ae9f032a7f919f18e94542a4e5",
+    "examples/td/src/TimeControls.ts": "sha256:16a0b6bd96167cde6320e271c2df0fae336f95102478bc2df28cfad89e84fb7c",
+    "examples/td/src/Tower.ts": "sha256:9720bd53f39d022a916cf8f820de2c78afc9c9af494a4d48b4652fb76435a23b",
+    "examples/td/src/WaveSpawner.ts": "sha256:afd3464b191d85cfef4a2bebc68c28fb6147689e79d97a5f37df54e384606529",
+    "examples/td/src/assets.ts": "sha256:cc807e4e1f18347af741cfabc54d9d6ef75c90e93215d1981c78c9961372e982",
+    "examples/td/src/data.ts": "sha256:63a823dab3d3ec704ea3feb21f40128c856750560136758a1a2f60bf81c8bc15",
+    "examples/td/src/ground.ts": "sha256:5ca06f73f39bcbde809f8a2231d0484692047199f7ca49024dbdba7757a946f7",
+    "examples/td/src/hud.ts": "sha256:e6acbce145bfea52de725fa848f70dff35fba54e4329132eae0965d5b65a6b13",
+    "examples/td/src/levels.ts": "sha256:706f086dd90aeb27381569c896afb627caf99d1c542cc2df3cf6134baa2caf5e",
+    "examples/td/src/levels/meadow/layers/dirt.jpg": "sha256:34db3c20b2be007a254406152310261167249fc7b9696cbe3260580d0a388f33",
+    "examples/td/src/levels/meadow/layers/dirt.normal.jpg": "sha256:4d67c1fb4869a174f91416ec0932227a2cc99ba2e88be0d6b1fee46abf7dc8e1",
+    "examples/td/src/levels/meadow/layers/grass.jpg": "sha256:70a357550cd2c165e430927a7d20d8f36b2211fe3f4550ae5f3700eb652a7db4",
+    "examples/td/src/levels/meadow/layers/grass.normal.jpg": "sha256:c38ffa29baf6cc8a3aa1ebe584dd2dcc509e0ceac6e0996291cbc44810ea079d",
+    "examples/td/src/levels/meadow/layers/rock.jpg": "sha256:edfcb8f8d24d596adf3172e301cc209c7be35f9f6aa574961b012a93cef8f9ab",
+    "examples/td/src/levels/meadow/layers/rock.normal.jpg": "sha256:621a55e8abe2e8e30d9749ac7a98fd7698d4105cbc1acff27dc8c95a971336a8",
+    "examples/td/src/levels/meadow/layers/sand.jpg": "sha256:8adb9be3ebea99064570a65b131bb9d40f7d47f54db4ab650800f817d1612c29",
+    "examples/td/src/levels/meadow/layers/sand.normal.jpg": "sha256:33488990f7edcbb7a327ae334052573726127f330d5dee2d623c4e4a211de23f",
+    "examples/td/src/levels/meadow/layers/snow.jpg": "sha256:e28704b65024e74bf059845db3c9da576bcd2c94630b1137b8315a512b80e7f9",
+    "examples/td/src/levels/meadow/layers/snow.normal.jpg": "sha256:5da206a78efbc5d1beb8169830c92793e23382b0af0e9262fc1aa0b86ed5faba",
+    "examples/td/src/levels/meadow/meadow.terrain": "sha256:5bd502476ff8da2ad3b353b1f8353df7d11b751af84fd3e49671dc8fef796bca",
+    "examples/td/src/main.ts": "sha256:0e0b84accd6bf009ba81e69a59155041b00af77e9a540b967079f8b0394838c4",
+    "examples/td/src/models/archer.glb": "sha256:26169fe6096a65b344766b408f4e36eeac3f1bdaf28eafd7712addb0bc1ee12a",
+    "examples/td/src/models/arrow.glb": "sha256:c6ba381d38549104fc91f01416ea0a1c1a5777134cb4e5ff8e8a7ffbb53e05c8",
+    "examples/td/src/models/bridge.glb": "sha256:d0c1db1426bee2d54acc637460be263a8fc358a403d1fc51b93f6d775ab75eef",
+    "examples/td/src/models/cannon.glb": "sha256:1e090722b00813a38e915d712367342f33568aaa89f0c872b650e0a1908ca9ff",
+    "examples/td/src/models/cannonball.glb": "sha256:3c96c8cb84eb55ae247446575c6951e4f1533803c8c33f93f441ac9186fc7019",
+    "examples/td/src/models/castle.glb": "sha256:90b2852686810603248d7b0a4b744d61818d6d1e42e869f82026f470f1d973a5",
+    "examples/td/src/models/cave.glb": "sha256:ac5f97a6ae6ccf5842e635990e664d0e6d22fe95a13fda45dd1609499363f955",
+    "examples/td/src/models/frost.glb": "sha256:c429de134114b4a0fd9ad2ae6b83499a3296301c9d096c5eb2b77b6384a4d457",
+    "examples/td/src/models/goblin.glb": "sha256:1cbd6c2262eb439985a678e2955050ece19b4946ee3f5fedf85c05fb542eee89",
+    "examples/td/src/models/lantern.glb": "sha256:ee0b01226ea08f52d006a14c1ea9fa65c0596bae5866deef0883a29fe7498ac8",
+    "examples/td/src/models/mage.glb": "sha256:57da9009261f7074103e0b56a180eabadebf0799e749d25a2bfc669c1e0f990f",
+    "examples/td/src/models/orc.glb": "sha256:5e9594482b3a09d38706a21e7adee457c9cf3ac8f28cbe00452a5d9184190115",
+    "examples/td/src/models/pad.glb": "sha256:1738e0f904f489006b23d4d10a499186352e2d1ddd9459d91a2e5ba0b0f08baf",
+    "examples/td/src/models/pine.glb": "sha256:13ba99f586f2c81e25b37337833aa0783e5c6e217c23cf766b5cd14181fdc156",
+    "examples/td/src/models/pine_snow.glb": "sha256:704b3286b2c78a30516787be5e63e380ec9225be66002109b08107ffe701611a",
+    "examples/td/src/models/rock.glb": "sha256:cffd7f278dfcfcc064fefcee2f75fe0e323907ec35b14d5da5d0dbca8ac7a6ef",
+    "examples/td/src/models/shard.glb": "sha256:1daef31336bb8a594cfe15907eae85a412e14b33a0429a1b5de1d88b0dfa6e8a",
+    "examples/td/src/models/tree.glb": "sha256:46bf720696e9da4e4fb643bb78207571ae37cb3d172ab21acebdcf4edff508ed",
+    "examples/td/src/models/troll.glb": "sha256:68db0d7f7ececd0f75a95fd54c7d327636287a25b99c74d3de2f1f7bfcfd73e7",
+    "examples/td/src/models/wolf.glb": "sha256:b58c4e1084bffda7380fa4f62d794961124e5949bdcc536eb14bf1d5f9c4c0b6",
+    "examples/td/src/progress.ts": "sha256:19c4548c50a3a55bf9d9eaa751ce4fadad9ce69b33fa3c4f948bf3332d9c05e1",
+    "examples/td/src/routes.ts": "sha256:555d75b6cca2599b8a0563c278c856ea2ee9da2d2251e17fffb841cb750ca7d5",
+    "examples/td/src/scenes/Canyon.tsx": "sha256:6969dfd538315002266b77807bfab230914e0a1bc58a1ae347641e090c7654c7",
+    "examples/td/src/scenes/Frost.tsx": "sha256:bd36f2425364cbcd0a3c5cb59c8eacfe4e4d405fbeea801f4bebb825616859ff",
+    "examples/td/src/scenes/Level.tsx": "sha256:47f4ef9109734eaaf4bc803a9c61bf295ba995d04dc66705b50cfe4d0b0284dd",
+    "examples/td/src/scenes/Look.tsx": "sha256:5d2b55d88ae8781415e83b8b98b3d3e76d14603a07ca80f9534418f2f80b7c22",
+    "examples/td/src/scenes/Meadow.tsx": "sha256:3680c47b7deb7bc828f53bb888ba96f75309a1da2f47fc53aa6d1d48152ad22d",
+    "examples/td/src/scenes/Menu.tsx": "sha256:3d8659eecf784ffec963d4ff29fa275802f64ea054430abb1224bba1bc017eb4",
+    "examples/td/src/scenes/prefabs.tsx": "sha256:b7e87d9c63ccd64366a0a0d69c0700145f3915314ffc224c6e004014c7119b0e",
+    "examples/td/src/scenes/worlds.tsx": "sha256:9665579f902ff857f7cb71d093892980497d0beefb240559b795c5b45cacc95e",
+    "examples/td/src/vfx.ts": "sha256:c64bb224ff776290c68fc53191394ef0b0d01436388c6e25aa510e96cdac6f5d",
+    "examples/td/tsconfig.json": "sha256:f9658e1cd99665a96bd96bd476bcea282a3471ee071e56a78e2665d91c42c73a",
+    "package-lock.json": "sha256:7ac6515f98afa7fd3eb186938d75e1b3d3173eef8d8936582e97f76b742e9677",
+    "package.json": "sha256:5c3e55450a518b8ebaf8e64e6ca300e5d0b9e9989b440fb454bcd455f9dc9b60",
+    "packages/core/package.json": "sha256:e7e8341c5d044d62a0f97950932cb7eeb3d24999ce31fa5b210a2e5a99fac447",
+    "packages/core/src/animation/Animator.ts": "sha256:b9729d88a3279c01d1265f4d8f225fd2da2554a4c0415e65a73339f386764e57",
+    "packages/core/src/assets/Model.ts": "sha256:5a8cce36944bc00f212c55d584470d460ac4f803ce0328cf762ecebd30f0db57",
+    "packages/core/src/assets/textures.ts": "sha256:5773f81b59ec002eaabcdfbcdca42bde633e68dc59af2f00412a31d630805267",
+    "packages/core/src/augment.ts": "sha256:1ea4494017ae66a594fed7a9e26131f9f69bf6b11c58143ae8da835f449119e7",
+    "packages/core/src/dispose.ts": "sha256:21ff4283725eb613bb647c3ddf0efc0192dbbedebd65e2668dc040304c796c38",
+    "packages/core/src/env.d.ts": "sha256:b6bedab8620f601f180f2de46278db56513241df1f471a77467fe1b6a637d590",
+    "packages/core/src/index.ts": "sha256:562dc21465d01d9dd0b7334e098c71916a30a0e3616b54a8c00c2166911ae7c7",
+    "packages/core/src/jsx-dev-runtime.ts": "sha256:32c93a91223648b8c5d2cdd542df03c0b20b595010663f18ca1c14c2f7c1680a",
+    "packages/core/src/jsx-runtime.ts": "sha256:e3328921a13c859d7e4ce180e1524c54def18838baf7790484d946e604021662",
+    "packages/core/src/jsx.ts": "sha256:b8536d6ecdb9608a2a6627a02daa4aea2af9b93bb6b56b32f573f4e25c26b425",
+    "packages/core/src/port.ts": "sha256:d1341b8cc2dc32cd8d587f66b7f5ca74cf76a4dde198098f79f724828a921e3d",
+    "packages/core/src/renderer.ts": "sha256:cc58e92e88820b33cb2343e380d500adf2f9f73109d80907f32ae832b6f108ab",
+    "packages/core/src/snapshot.ts": "sha256:8321c94e1562a2486e804cbb718cd0d1cb7ce9b345bdf968234bbd6ab305597b",
+    "packages/core/src/tween/shortcuts.ts": "sha256:f43b23c4754da2559540cabd21bb0d2a24e76bdd1b85c2e5e0275b70ef4a7328",
+    "packages/particles/package.json": "sha256:a9e557d0c37f7f3922c0f278e4f3aa2dc920eebcb9c3b23fbfa69c04fcd3d621",
+    "packages/particles/src/ParticleRenderer.ts": "sha256:98f3b8a8cd4a21e16d366f75acf79508ad51d6b727c762571fb5c5f5f144d719",
+    "packages/particles/src/ParticleSystem.ts": "sha256:a4d0944ac6572484017bac9a33d2190edd814cdbfd018b8acbdac9dae7e445cd",
+    "packages/particles/src/batch.ts": "sha256:03b39fad766d5179cb7b99c69b96a0e9517ecb936a7b8ceb420b6ec3139a92d7",
+    "packages/particles/src/config.ts": "sha256:2c8d2b0614902a93e8e030bfd3920dc5b2cfde0abd5c614bea234e205a2c70a0",
+    "packages/particles/src/index.ts": "sha256:262ef0158d20f369526f07d2635f4e2e81cf5cff23d243d83a93682e8d3409d5",
+    "packages/particles/src/particleTexture.ts": "sha256:288b77004b104ab1b14c00f00e77dc3ed36103169feb05172856aa5ed6ec72a9",
+    "packages/postprocessing/package.json": "sha256:b575520837bb1afa2be0b8b113b52fe1404d4e549123b2929a2c98f33113484c",
+    "packages/postprocessing/src/Effects.ts": "sha256:90c6fcfa0204a3e504885d0dc6d79f107b625f09bc856baf6b6acfcd17d978f3",
+    "packages/postprocessing/src/Volume.ts": "sha256:15455945a16889130774d60fe64ce04b45a749668895c448e8084379ec8a3d67",
+    "packages/postprocessing/src/index.ts": "sha256:11c235c366cdc8583d2881b0dadb94875e266904c48850aac0bebc08128d0dbb",
+    "packages/rapier/package.json": "sha256:9807838c1ee417e268df9dfa8ec24c334fb50bf66536fa096d784113718f5b1d",
+    "packages/rapier/src/CharacterController.ts": "sha256:87fbe74a72eb652ff5a14496151d605f013975f12ae1e276991714769814d5d9",
+    "packages/rapier/src/Physics.ts": "sha256:b6c9567495fd98bb4e00d22b742f21aa5758d0b842ecb3b3607acbf8f05a3c4c",
+    "packages/rapier/src/PhysicsMaterial.ts": "sha256:626a53c112466df8c6b10147d904907c6e10d8c95d4f86c8fe8113c974bf7c44",
+    "packages/rapier/src/Rigidbody.ts": "sha256:4650e4af78f53dcdd21da5a5ab260cb050faf93ec5833dfb21ee94db1f32936e",
+    "packages/rapier/src/colliders.ts": "sha256:6797a5b643f378adbf53882d35ab4bf76fb932aa87fbd46f2fd0d4ce6f3dcd13",
+    "packages/rapier/src/index.ts": "sha256:0b6865768c6ea194dd3fae126e5e5c7a9dc180c090a566858a3c8c6cbec9594d",
+    "packages/rapier/src/joints.ts": "sha256:e9e6e9df70cac592f42e38f9ebf87610926729ee93627ce806d9b972ee5ba408",
+    "packages/splines/package.json": "sha256:8ee095e686d23199bcdf654f13c494ca7230194fb88e8b7e2c5fabfcbce17687",
+    "packages/splines/src/Spline.ts": "sha256:5d3fc39504eb9e268de13c6f60716700ccad9dd7e38d3b4547486fc3e6943bf3",
+    "packages/splines/src/SplineAnimate.ts": "sha256:9f04570aa7910292c3f9ec89e7660bd851f9ca7a0a15056a3d9ad8002576ddde",
+    "packages/splines/src/SplineContainer.ts": "sha256:d3acf2792cdadd11701ccaee0d6ec5b64f15af47b2885855a5704e775f60172f",
+    "packages/splines/src/SplineExtrude.ts": "sha256:ce35694eeb4633141f1a11246cfa9cdec71c013779aa6a96fa58157408c44e75",
+    "packages/splines/src/SplineInstantiate.ts": "sha256:d214e4b0d2e389c433601951bdace80f4a99de2b1a34eea48575db1cbe01a034",
+    "packages/splines/src/SplineMesh.ts": "sha256:7d9248f9f0acb03b07ba9f0651d4033359494af2f83c6198835e60298b8e96ae",
+    "packages/splines/src/frames.ts": "sha256:6f3faa9a347d4c827f84f0c297de7d600ee614f75cd3448a66c3a9c0d2fb20e3",
+    "packages/splines/src/index.ts": "sha256:6c46cee62ee1701deeafb136b01207f75e7c736f9bfbbb1fb5c1361ac5379ce2",
+    "packages/terrain/package.json": "sha256:1af2b715088c4916f09f65d2a10b20d8d6b1b6769a5b9471e415dad4cdb379b9",
+    "packages/terrain/src/Terrain.ts": "sha256:13663d24b6322ea925076cb199d991c64c4c0b7515e474f790e3878876a260c7",
+    "packages/terrain/src/TerrainData.ts": "sha256:c69ac11c39fcfbdc2ef21ce1ae18ca3b4bbd7e649e8e4f3bb0acd8b4c4ce3dd3",
+    "packages/terrain/src/TerrainMaterial.ts": "sha256:65c7151ec01e1502ed7d8d6ea29641355b5234647629a84db445454d5f509ced",
+    "packages/terrain/src/index.ts": "sha256:ffe8a44b1f12bffd55e3a6750b916257f3f0de15ccb8e51f140a61eb5093c2fa",
+    "packages/terrain/src/martini.d.ts": "sha256:82b9012740c3caa566c591ea1eeffc10f44ebe527bd74f3099fcc517b740731c",
+    "tsconfig.base.json": "sha256:88437f708961b9cb3a543b62e04a28e20c4d4d7f7802c1c2cdd88b3bec53b52e"
+  },
+  "dependencies": {
+    "@scenoco/kernel": {
+      "version": "1.8.0",
+      "integrity": "sha512-m16xT6M/tFEsenPEAPRLsDWh8B9A3VFgGlJqY5QjJK/AmXta3D5kAVYUBtmts9ax3D+iu+2XDj+hH9t4gsyY4A==",
+      "integrity_source": "lock"
+    },
+    "@mapbox/martini": {
+      "version": "0.2.0",
+      "integrity": "sha512-7hFhtkb0KTLEls+TRw/rWayq5EeHtTaErgm/NskVoXmtgAQu/9D299aeyj6mzAR/6XUnYRp2lU+4IcrYRFjVsQ==",
+      "integrity_source": "lock"
+    },
+    "three": {
+      "version": "0.184.0",
+      "integrity": "sha512-wtTRjG92pM5eUg/KuUnHsqSAlPM296brTOcLgMRqEeylYTh/CdtvKUvCyyCQTzFuStieWxvZb8mVTMvdPyUpxg==",
+      "integrity_source": "npm"
+    },
+    "three.quarks": {
+      "version": "0.17.1",
+      "integrity": "sha512-HiyORXkPZTfy7OBA/IRJqTcNxpo53yctgV3N8dSUG/jdisiVciDFGyf6hVnOLQDrIEmzU0yOtNFvzo+JHCjc7A==",
+      "integrity_source": "npm"
+    },
+    "quarks.core": {
+      "version": "0.17.1",
+      "integrity": "sha512-WkY2Ipw/2uapCXRqA0UQm3U3SOh4TRIKYCVq2I8XolxF3wTLyC0c7XxIzZOYSpjkCDxqFTaM2+DZoRZom8NCdA==",
+      "integrity_source": "npm"
+    }
+  },
+  "bundle": "sha256:4362944176f27a525b072a4c6a033b8fdd9887847d668fdd2286b7961ebb9f66",
+  "capture_implementation": {
+    "audit.mjs": "sha256:8fb23b11db46f5994f029e8ce22fd6f87e1baeb4080f37862336b22ec27fb1a9",
+    "build.py": "sha256:68652e00248cc21e3b29732a47959d114bfb1a6a2142d1a3c86d460da5dbe745",
+    "capture.py": "sha256:d56fc72f66a7a7657cf1ad9dc4d40d84ef17eed1a3d0042e64ed0f398ba2f40e",
+    "selection.json": "sha256:f8f8edc04e8f44adae88b571687f72483f8792fd92463a68a716a50992fd9556",
+    "common.ts": "sha256:9e9cc6f93c86e0105ea9d5a414c2d6d8c394efd61052cf932a460aaec6ba01d0",
+    "td.ts": "sha256:048d32d3d0956003e366e8bbeb0bf3ca6c1e564b0a80f334bf1538c46833036f"
+  },
+  "browser_passes": [
+    "sha256:b86eddda2dff3dcb137f0a97f24c8e27ccf20a045991295947f64495acda7a37",
+    "sha256:b86eddda2dff3dcb137f0a97f24c8e27ccf20a045991295947f64495acda7a37"
+  ],
+  "identical_png_pairs": 12,
+  "capture": {
+    "frames": [
+      {
+        "n": 254,
+        "sha256": "sha256:19fd4a630f3488c7a47e8e9f63a75fc726052fcc38d9864738abc69a2a6c390e",
+        "rgb_sha256": "sha256:49c05b8df70dfcaa52cdc480eb3447c07805e228b6b3a08ffefc17c05cf3a6d8",
+        "info": {
+          "counts": {
+            "wave": 1,
+            "phase": "between",
+            "gold": 60,
+            "lives": 20,
+            "kills": 0,
+            "mobs": 8,
+            "towers": 2,
+            "projectiles": 0
+          },
+          "poses": 1019,
+          "shots": 0,
+          "deaths": 0,
+          "escaped": 0,
+          "lifeCost": 0,
+          "builds": 2,
+          "upgrades": 0,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.08586647499061789,
+          "maxDelta": [
+            245,
+            1,
+            17.15000000000005,
+            -9.778440756401618,
+            -18.66007373853621,
+            -9.70335844828476,
+            -18.618412023075134
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -2.798,
+            0,
+            -2.072
+          ],
+          "zoom": 1,
+          "world": [
+            [
+              1,
+              "goblin",
+              46,
+              -9.833122675238922,
+              1,
+              -18.002130540945167
+            ],
+            [
+              2,
+              "goblin",
+              46,
+              -9.11425774269053,
+              1.0049999952316284,
+              -20.412555183763892
+            ],
+            [
+              3,
+              "goblin",
+              46,
+              -8.056538801176986,
+              1.002500057220459,
+              -22.69875612377346
+            ],
+            [
+              4,
+              "goblin",
+              46,
+              -6.7522316385156635,
+              0.9925000071525574,
+              -24.93327114471532
+            ],
+            [
+              5,
+              "goblin",
+              46,
+              -5.1954172639596585,
+              0.9850000143051147,
+              -26.913712902208015
+            ],
+            [
+              6,
+              "goblin",
+              46,
+              -3.514440040556732,
+              0.9850000143051147,
+              -28.7908829196582
+            ],
+            [
+              7,
+              "goblin",
+              46,
+              -1.77720515846473,
+              0.9923545406039116,
+              -30.616324352087332
+            ],
+            [
+              8,
+              "goblin",
+              46,
+              -0.04619280462156471,
+              1.0019740960593106,
+              -32.44740508768717
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              1,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              1,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ]
+          ],
+          "frame": 254,
+          "observed_state_sha256": "sha256:9f7f5dee148900a12ee183c14246e6ffad154fe677192b2865f4d631f6fbe29e",
+          "cam": [
+            -37.685517530635664,
+            45.65398613132646,
+            -2.072
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 483,
+        "sha256": "sha256:3169834030bd7ea7ec3a40e99660ecb5e78ddecd593c9bf3ac738c80270403da",
+        "rgb_sha256": "sha256:7ba802f1a8f075237c17d7be2c36097171152726ddceaf59a2c32633dc61f26b",
+        "info": {
+          "counts": {
+            "wave": 1,
+            "phase": "between",
+            "gold": 60,
+            "lives": 20,
+            "kills": 0,
+            "mobs": 8,
+            "towers": 2,
+            "projectiles": 0
+          },
+          "poses": 2851,
+          "shots": 1,
+          "deaths": 0,
+          "escaped": 0,
+          "lifeCost": 0,
+          "builds": 2,
+          "upgrades": 0,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.2787400095703968,
+          "maxDelta": [
+            357,
+            1,
+            24.99000000000008,
+            -6.429246443415056,
+            -12.426931600830734,
+            -6.214813345027954,
+            -12.605017083819698
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -2,
+            0,
+            -11
+          ],
+          "zoom": 2.35,
+          "world": [
+            [
+              1,
+              "goblin",
+              16,
+              1.8709246162696869,
+              0.9175000190734863,
+              -9.098229226968865
+            ],
+            [
+              2,
+              "goblin",
+              46,
+              -0.39201618158102314,
+              0.9200000166893005,
+              -10.205088976388607
+            ],
+            [
+              3,
+              "goblin",
+              46,
+              -2.703761884252508,
+              0.9270376288202293,
+              -11.205905722944978
+            ],
+            [
+              4,
+              "goblin",
+              46,
+              -5.118298190209942,
+              0.9375,
+              -12.142910047286625
+            ],
+            [
+              5,
+              "goblin",
+              46,
+              -7.408160567118483,
+              0.9559939559521232,
+              -13.191236791816598
+            ],
+            [
+              6,
+              "goblin",
+              46,
+              -9.349629626913558,
+              0.9775494540393752,
+              -14.762404098654455
+            ],
+            [
+              7,
+              "goblin",
+              46,
+              -9.92956600825859,
+              0.9950000047683716,
+              -17.1682472042497
+            ],
+            [
+              8,
+              "goblin",
+              46,
+              -9.406283152839436,
+              1.0049999952316284,
+              -19.62508173877153
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              1,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              1,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ]
+          ],
+          "frame": 483,
+          "observed_state_sha256": "sha256:c113007ea5616c169e87486588a652fac2bf8ccec556c9504af6750e60a3522e",
+          "cam": [
+            -16.845752140696025,
+            20.001696226096364,
+            -11
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 1662,
+        "sha256": "sha256:a9539c3bf0f1f28bd0e75b15cb27b4b4a135cd6cffd4502d2d10e6d5e229a256",
+        "rgb_sha256": "sha256:3db585ef048691fd41053d765ea96b42a6667ecc0a12dd462ab9e81677d38fec",
+        "info": {
+          "counts": {
+            "wave": 3,
+            "phase": "between",
+            "gold": 124,
+            "lives": 20,
+            "kills": 16,
+            "mobs": 18,
+            "towers": 3,
+            "projectiles": 0
+          },
+          "poses": 15168,
+          "shots": 36,
+          "deaths": 16,
+          "escaped": 0,
+          "lifeCost": 0,
+          "builds": 3,
+          "upgrades": 0,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.3077803116437213,
+          "maxDelta": [
+            1662,
+            17,
+            54.1100000000002,
+            5.306465444387959,
+            5.017528769762194,
+            5.0132503679873,
+            4.923967884736119
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -2,
+            0,
+            -8.89958620689655
+          ],
+          "zoom": 1.45,
+          "world": [
+            [
+              17,
+              "goblin",
+              20,
+              5.0132503679873,
+              0.8298674797571919,
+              4.923967884736119
+            ],
+            [
+              18,
+              "goblin",
+              20,
+              6.773781494475009,
+              0.8224999904632568,
+              4.247849094592407
+            ],
+            [
+              19,
+              "goblin",
+              20,
+              8.168258253783089,
+              0.8341981404272172,
+              2.9984421417634772
+            ],
+            [
+              20,
+              "goblin",
+              50,
+              9.032628371397742,
+              0.8567426140878258,
+              1.3257403323790853
+            ],
+            [
+              21,
+              "wolf",
+              39,
+              -0.10242313980084986,
+              0.9200000166893005,
+              -10.053971875430856
+            ],
+            [
+              22,
+              "wolf",
+              39,
+              -2.6603543786699637,
+              0.9266035541783701,
+              -11.188771948203934
+            ],
+            [
+              23,
+              "wolf",
+              39,
+              -5.2699158736837735,
+              0.9376991585469051,
+              -12.203654230842048
+            ],
+            [
+              24,
+              "wolf",
+              39,
+              -7.792335776023613,
+              0.9592718423082629,
+              -13.41234203531451
+            ],
+            [
+              25,
+              "wolf",
+              39,
+              -9.683222175554148,
+              0.9822378324277945,
+              -15.401844469432648
+            ],
+            [
+              26,
+              "wolf",
+              39,
+              -9.804472633998246,
+              1,
+              -18.162904342165138
+            ],
+            [
+              27,
+              "goblin",
+              53,
+              -6.98964186293485,
+              0.994131566342547,
+              -24.586843925403286
+            ],
+            [
+              28,
+              "wolf",
+              39,
+              -8.945420623321969,
+              1.0049999952316284,
+              -20.822460540684915
+            ],
+            [
+              29,
+              "goblin",
+              53,
+              -5.733012514286376,
+              0.9874875768013677,
+              -26.268300429548557
+            ],
+            [
+              30,
+              "wolf",
+              39,
+              -7.720877683618051,
+              1,
+              -23.339483600275756
+            ],
+            [
+              31,
+              "goblin",
+              53,
+              -4.364607358442215,
+              0.9825000166893005,
+              -27.860954520038312
+            ],
+            [
+              32,
+              "goblin",
+              53,
+              -2.9392153058091997,
+              0.9853720653921343,
+              -29.403020199734627
+            ],
+            [
+              33,
+              "goblin",
+              53,
+              -1.4855093434963544,
+              0.9925976773731588,
+              -30.918505674194996
+            ],
+            [
+              34,
+              "goblin",
+              53,
+              -0.04619280462156471,
+              1.0019740960593106,
+              -32.44740508768717
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              1,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              1,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              1,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ]
+          ],
+          "frame": 1662,
+          "observed_state_sha256": "sha256:b19334ecb1bc701a7950e4b07f6f5bbbe1f792c8c69a750f1af168c98d7c7319",
+          "cam": [
+            -26.06035691767977,
+            31.79585250436308,
+            -8.89958620689655
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 3035,
+        "sha256": "sha256:c6793a6cb916151467463c2231408be352b2f3c2d87d56d470019f5d023cb8cf",
+        "rgb_sha256": "sha256:defbcc448d674314a6d6621483c52c673593cd53dd059d8e548153b0347c9c9c",
+        "info": {
+          "counts": {
+            "wave": 5,
+            "phase": "between",
+            "gold": 52,
+            "lives": 20,
+            "kills": 42,
+            "mobs": 19,
+            "towers": 4,
+            "projectiles": 0
+          },
+          "poses": 31462,
+          "shots": 85,
+          "deaths": 42,
+          "escaped": 0,
+          "lifeCost": 0,
+          "builds": 4,
+          "upgrades": 2,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.3333903823244242,
+          "maxDelta": [
+            1681,
+            17,
+            55.440000000000204,
+            4.025807504857973,
+            5.373250574647219,
+            3.721110407026834,
+            5.237940465639403
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -4,
+            0,
+            -12
+          ],
+          "zoom": 2.15,
+          "world": [
+            [
+              35,
+              "orc",
+              217,
+              9.119872771317496,
+              0.9100000262260437,
+              -4.135811083515405
+            ],
+            [
+              37,
+              "orc",
+              217,
+              7.13951763229633,
+              0.9175000190734863,
+              -6.609217818088568
+            ],
+            [
+              41,
+              "orc",
+              217,
+              4.259094632286201,
+              0.9175000190734863,
+              -8.083068025610654
+            ],
+            [
+              46,
+              "goblin",
+              5,
+              8.7995567363769,
+              0.8488873224210212,
+              1.9108269845761525
+            ],
+            [
+              47,
+              "goblin",
+              5,
+              9.31327157568422,
+              0.8704686593417659,
+              0.3148240282977103
+            ],
+            [
+              48,
+              "wolf",
+              17,
+              -1.687029118552016,
+              0.9228365365428699,
+              -10.794982642448064
+            ],
+            [
+              49,
+              "wolf",
+              45,
+              -3.639799543801912,
+              0.9300000071525574,
+              -11.567162870204813
+            ],
+            [
+              50,
+              "wolf",
+              45,
+              -5.593441287340311,
+              0.9409344095980918,
+              -12.3371859768883
+            ],
+            [
+              51,
+              "wolf",
+              45,
+              -7.489968578624444,
+              0.9572613187737282,
+              -13.236165183336398
+            ],
+            [
+              52,
+              "wolf",
+              45,
+              -9.14999454684094,
+              0.9740424828983651,
+              -14.504251267491487
+            ],
+            [
+              53,
+              "wolf",
+              45,
+              -9.914490537214057,
+              0.9900000095367432,
+              -16.422508993539005
+            ],
+            [
+              54,
+              "wolf",
+              45,
+              -9.731286486582412,
+              1.0002346691345623,
+              -18.505137419619857
+            ],
+            [
+              55,
+              "wolf",
+              45,
+              -9.079893359267137,
+              1.0049999952316284,
+              -20.4993319102696
+            ],
+            [
+              56,
+              "wolf",
+              45,
+              -8.204523111200325,
+              1.002500057220459,
+              -22.40753458081157
+            ],
+            [
+              57,
+              "wolf",
+              45,
+              -7.204583454300437,
+              0.9950000047683716,
+              -24.253499075907907
+            ],
+            [
+              58,
+              "wolf",
+              45,
+              -5.981420661079458,
+              0.9878789680368629,
+              -25.959061944213687
+            ],
+            [
+              59,
+              "wolf",
+              45,
+              -4.628601874442209,
+              0.9834521842306997,
+              -27.564899966740857
+            ],
+            [
+              60,
+              "wolf",
+              45,
+              -3.211505093149704,
+              0.9850000143051147,
+              -29.11457225294949
+            ],
+            [
+              61,
+              "wolf",
+              45,
+              -1.7609995746208968,
+              0.9924485784491681,
+              -30.633111951579963
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              2,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              2,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              1,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              1,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ]
+          ],
+          "frame": 3035,
+          "observed_state_sha256": "sha256:9b09b8e38597a3f80d60a41c7b89db189148b2dfcc36fca374b43b5ebfa04bd7",
+          "cam": [
+            -20.22675233983054,
+            21.769295875035564,
+            -12
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 3763,
+        "sha256": "sha256:10ce2a734932c340450d8610ada6884d44619ab241fb983dcb902900fde60d25",
+        "rgb_sha256": "sha256:6e47d2d6a4fb85aca92000f2cf42021a136724af4106c32bee6853a9530f15d9",
+        "info": {
+          "counts": {
+            "wave": 6,
+            "phase": "between",
+            "gold": 142,
+            "lives": 20,
+            "kills": 59,
+            "mobs": 20,
+            "towers": 4,
+            "projectiles": 0
+          },
+          "poses": 40367,
+          "shots": 127,
+          "deaths": 59,
+          "escaped": 0,
+          "lifeCost": 0,
+          "builds": 4,
+          "upgrades": 3,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.3333903823244242,
+          "maxDelta": [
+            1681,
+            17,
+            55.440000000000204,
+            4.025807504857973,
+            5.373250574647219,
+            3.721110407026834,
+            5.237940465639403
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -7,
+            0,
+            10
+          ],
+          "zoom": 2.55,
+          "world": [
+            [
+              37,
+              "orc",
+              7,
+              -7.64541070394115,
+              0.9779838934291112,
+              10.333190648931106
+            ],
+            [
+              41,
+              "orc",
+              156,
+              -8.029514214323909,
+              0.9825000166893005,
+              10.990325181628215
+            ],
+            [
+              62,
+              "orc",
+              245,
+              -8.940912847766807,
+              1.0049999952316284,
+              -20.83322116662657
+            ],
+            [
+              63,
+              "orc",
+              245,
+              -8.01288113378989,
+              1.002168746254446,
+              -22.783130338308037
+            ],
+            [
+              64,
+              "goblin",
+              64,
+              -9.595294601138873,
+              1.002500057220459,
+              -19.02421412142554
+            ],
+            [
+              65,
+              "orc",
+              245,
+              -6.943158806695813,
+              0.9934199262773977,
+              -24.658007999785553
+            ],
+            [
+              66,
+              "goblin",
+              64,
+              -9.11425774269053,
+              1.0049999952316284,
+              -20.412555183763892
+            ],
+            [
+              67,
+              "goblin",
+              64,
+              -8.522668314151057,
+              1.0049277113390451,
+              -21.75794936313821
+            ],
+            [
+              68,
+              "orc",
+              245,
+              -5.641160279222478,
+              0.9869318803089393,
+              -26.380497430015474
+            ],
+            [
+              69,
+              "goblin",
+              64,
+              -7.86270167771399,
+              1,
+              -23.07134815803582
+            ],
+            [
+              70,
+              "goblin",
+              64,
+              -7.142762518781022,
+              0.9950000047683716,
+              -24.352421092144155
+            ],
+            [
+              71,
+              "orc",
+              245,
+              -4.2276755948190585,
+              0.9825000166893005,
+              -28.013514973993647
+            ],
+            [
+              72,
+              "goblin",
+              64,
+              -6.296529449494499,
+              0.9900000095367432,
+              -25.553850782876538
+            ],
+            [
+              73,
+              "goblin",
+              64,
+              -5.375839902219852,
+              0.9850000143051147,
+              -26.6995931710368
+            ],
+            [
+              74,
+              "goblin",
+              64,
+              -4.411364546020851,
+              0.9825000166893005,
+              -27.80886070649259
+            ],
+            [
+              75,
+              "orc",
+              245,
+              -2.756831330438542,
+              0.9874577320722893,
+              -29.595272127657744
+            ],
+            [
+              76,
+              "goblin",
+              64,
+              -3.4187913127176373,
+              0.9850000143051147,
+              -28.893114504635403
+            ],
+            [
+              77,
+              "goblin",
+              64,
+              -2.40810321566308,
+              0.9882738918444753,
+              -29.96052985345473
+            ],
+            [
+              78,
+              "goblin",
+              64,
+              -1.388281051590912,
+              0.9937235961090856,
+              -31.019236301380328
+            ],
+            [
+              79,
+              "goblin",
+              64,
+              -0.3743407719202884,
+              1,
+              -32.083544186754
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              2,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              2,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              1,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ]
+          ],
+          "frame": 3763,
+          "observed_state_sha256": "sha256:1e2ea3ad2ec4b767f34602110c99979ff73f2b40cbd91e967ab203bb2e2d3ebc",
+          "cam": [
+            -20.681379423778694,
+            18.511367110324105,
+            10
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 4336,
+        "sha256": "sha256:c96d738b03c0bd42b97663c617a96623cb59d095e0087a76815e7cfa0638bcad",
+        "rgb_sha256": "sha256:a56d7758676fb6aa241e7737133bfa30ca63d0c0d9ef496def2020fe0e4d7cc3",
+        "info": {
+          "counts": {
+            "wave": 7,
+            "phase": "spawning",
+            "gold": 77,
+            "lives": 18,
+            "kills": 71,
+            "mobs": 18,
+            "towers": 4,
+            "projectiles": 0
+          },
+          "poses": 50139,
+          "shots": 149,
+          "deaths": 71,
+          "escaped": 1,
+          "lifeCost": 2,
+          "builds": 4,
+          "upgrades": 4,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726204987027585,
+          "maxDelta": [
+            4036,
+            41,
+            77.61240000000323,
+            -6.506429243500551,
+            17.997286097473328,
+            -6.060423504307252,
+            18.030785677482637
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -2.448485436893204,
+            0,
+            -1.4312233009708741
+          ],
+          "zoom": 1.03,
+          "world": [
+            [
+              62,
+              "orc",
+              226.8,
+              7.890718255596625,
+              0.9175000190734863,
+              -6.037395563921474
+            ],
+            [
+              63,
+              "orc",
+              226.8,
+              6.092278485584659,
+              0.9175000190734863,
+              -7.224021059022617
+            ],
+            [
+              65,
+              "orc",
+              226.8,
+              4.135172285638599,
+              0.9175000190734863,
+              -8.136622793683596
+            ],
+            [
+              68,
+              "orc",
+              245,
+              2.146102213283379,
+              0.9175000190734863,
+              -8.978741612120727
+            ],
+            [
+              71,
+              "orc",
+              226.8,
+              0.1921010139984039,
+              0.9200000166893005,
+              -9.897874795390395
+            ],
+            [
+              75,
+              "orc",
+              245,
+              -1.7577265102158497,
+              0.9233006263421377,
+              -10.82464164765126
+            ],
+            [
+              79,
+              "goblin",
+              36,
+              7.949880982930963,
+              0.9173684658163106,
+              -5.983546035657606
+            ],
+            [
+              80,
+              "wolf",
+              50,
+              -9.93215089593934,
+              0.9950000047683716,
+              -17.121666400074414
+            ],
+            [
+              81,
+              "wolf",
+              50,
+              -9.645911066435835,
+              1.002500057220459,
+              -18.844541035279406
+            ],
+            [
+              82,
+              "wolf",
+              50,
+              -9.079893359267137,
+              1.0049999952316284,
+              -20.4993319102696
+            ],
+            [
+              83,
+              "wolf",
+              50,
+              -8.360255799675278,
+              1.002500057220459,
+              -22.0940959248938
+            ],
+            [
+              84,
+              "wolf",
+              50,
+              -7.555254956147937,
+              0.9985218471455153,
+              -23.64781542641625
+            ],
+            [
+              85,
+              "wolf",
+              50,
+              -6.616703957249596,
+              0.9918431850466807,
+              -25.123188715643558
+            ],
+            [
+              86,
+              "wolf",
+              50,
+              -5.540861861623983,
+              0.9854037104864242,
+              -26.50301139604255
+            ],
+            [
+              87,
+              "wolf",
+              50,
+              -4.395778816827963,
+              0.9825000166893005,
+              -27.826225311007843
+            ],
+            [
+              88,
+              "wolf",
+              50,
+              -3.211505093149704,
+              0.9850000143051147,
+              -29.11457225294949
+            ],
+            [
+              89,
+              "wolf",
+              50,
+              -2.003931673965751,
+              0.9900000095367432,
+              -30.381151720974348
+            ],
+            [
+              90,
+              "orc",
+              259,
+              -0.29980850457985836,
+              1,
+              -32.164442384697274
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              2,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              1,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ]
+          ],
+          "frame": 4336,
+          "observed_state_sha256": "sha256:d3404c00427cd1d2baf94b51fedc033a561a1963d804f3962e7772f797ad7f29",
+          "cam": [
+            -36.3198616802288,
+            44.353384593520836,
+            -1.4312233009708741
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 4563,
+        "sha256": "sha256:745467d3ea3cd707e99149a98e1a20a44e4eb0be7679dbdf1d6127eb986d8ce7",
+        "rgb_sha256": "sha256:6a6e82e8396c20d568371e5335c1b9a02d8134a81a760ac523858bccccbc26eb",
+        "info": {
+          "counts": {
+            "wave": 7,
+            "phase": "between",
+            "gold": 22,
+            "lives": 18,
+            "kills": 74,
+            "mobs": 20,
+            "towers": 4,
+            "projectiles": 0
+          },
+          "poses": 54443,
+          "shots": 165,
+          "deaths": 74,
+          "escaped": 1,
+          "lifeCost": 2,
+          "builds": 4,
+          "upgrades": 5,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726204987027585,
+          "maxDelta": [
+            4036,
+            41,
+            77.61240000000323,
+            -6.506429243500551,
+            17.997286097473328,
+            -6.060423504307252,
+            18.030785677482637
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            3.8,
+            0,
+            -6
+          ],
+          "zoom": 2.35,
+          "world": [
+            [
+              65,
+              "orc",
+              58.80000000000001,
+              9.455990371014867,
+              0.8807839290455178,
+              -0.5783934561507713
+            ],
+            [
+              68,
+              "orc",
+              245,
+              9.436534080974837,
+              0.9023341643991583,
+              -2.7334190467073656
+            ],
+            [
+              71,
+              "orc",
+              226.8,
+              8.849262130604497,
+              0.9125000238418579,
+              -4.802333889477619
+            ],
+            [
+              75,
+              "orc",
+              226.8,
+              7.434622999437042,
+              0.9175000190734863,
+              -6.403180299280497
+            ],
+            [
+              80,
+              "wolf",
+              22,
+              9.502650893745333,
+              0.8941139363785187,
+              -1.911395460700621
+            ],
+            [
+              81,
+              "wolf",
+              22,
+              9.264077059182359,
+              0.9075000286102295,
+              -3.641643643320861
+            ],
+            [
+              82,
+              "wolf",
+              22,
+              8.594826938219851,
+              0.9149973009827437,
+              -5.249282778297488
+            ],
+            [
+              83,
+              "wolf",
+              50,
+              7.349803880784652,
+              0.9175000190734863,
+              -6.4650730865112696
+            ],
+            [
+              84,
+              "wolf",
+              50,
+              5.843235673471182,
+              0.9175000190734863,
+              -7.351959048369173
+            ],
+            [
+              85,
+              "wolf",
+              22,
+              4.254507817622841,
+              0.9175000190734863,
+              -8.085058284701944
+            ],
+            [
+              86,
+              "wolf",
+              22,
+              2.642717505380537,
+              0.9175000190734863,
+              -8.76667754864852
+            ],
+            [
+              87,
+              "wolf",
+              50,
+              1.042058965033708,
+              0.9175000190734863,
+              -9.473765294446862
+            ],
+            [
+              88,
+              "wolf",
+              50,
+              -0.5176967760175948,
+              0.9200000166893005,
+              -10.26676869900534
+            ],
+            [
+              89,
+              "wolf",
+              50,
+              -2.1184640285769785,
+              0.925000011920929,
+              -10.972840912244907
+            ],
+            [
+              90,
+              "orc",
+              259,
+              -7.041593514025495,
+              0.9949390867188366,
+              -24.507307606976113
+            ],
+            [
+              91,
+              "orc",
+              259,
+              -5.9244748958760285,
+              0.987500011920929,
+              -26.03089478909104
+            ],
+            [
+              92,
+              "orc",
+              259,
+              -4.706830361905907,
+              0.9846095655950918,
+              -27.476113247424735
+            ],
+            [
+              93,
+              "orc",
+              259,
+              -3.435875341802902,
+              0.9850000143051147,
+              -28.874862492411715
+            ],
+            [
+              94,
+              "orc",
+              259,
+              -2.13458369909092,
+              0.9900000095367432,
+              -30.245506990980385
+            ],
+            [
+              95,
+              "orc",
+              259,
+              -0.8235739948864291,
+              0.9975000023841858,
+              -31.606883315584824
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              3,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              1,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ]
+          ],
+          "frame": 4563,
+          "observed_state_sha256": "sha256:9c7999082e73ba023ede0a73c065e91f51373f81efe2c5d15e94bd3084c485d3",
+          "cam": [
+            -11.045752140696024,
+            20.001696226096364,
+            -6
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 5342,
+        "sha256": "sha256:a8ff01c90b4702ff756ddce9bbd01e6c59749b4ead67ce38610b04e96e1a5e1f",
+        "rgb_sha256": "sha256:739b93544fc25cc96d61fa1b4f2f6cdf214a11941ef683a60599793e8c7d023e",
+        "info": {
+          "counts": {
+            "wave": 8,
+            "phase": "spawning",
+            "gold": 135,
+            "lives": 16,
+            "kills": 89,
+            "mobs": 24,
+            "towers": 4,
+            "projectiles": 0
+          },
+          "poses": 65838,
+          "shots": 213,
+          "deaths": 89,
+          "escaped": 3,
+          "lifeCost": 4,
+          "builds": 4,
+          "upgrades": 6,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726324495431563,
+          "maxDelta": [
+            5035,
+            89,
+            77.61133333333284,
+            -6.507339183163722,
+            17.996733222533315,
+            -6.061331760879507,
+            18.030226349506677
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -6,
+            0,
+            -13.34029268292683
+          ],
+          "zoom": 2.05,
+          "world": [
+            [
+              93,
+              "orc",
+              61.099999999999994,
+              7.470974050287801,
+              0.9175000190734863,
+              -6.376654819038932
+            ],
+            [
+              94,
+              "orc",
+              199.2,
+              5.852167247069506,
+              0.9175000190734863,
+              -7.34746160542102
+            ],
+            [
+              95,
+              "orc",
+              229.1,
+              4.135172285638599,
+              0.9175000190734863,
+              -8.136622793683596
+            ],
+            [
+              96,
+              "troll",
+              1482,
+              -7.802790730009795,
+              1,
+              -23.184838786678284
+            ],
+            [
+              97,
+              "goblin",
+              26,
+              -8.185332732396962,
+              0.9634915341085128,
+              -13.663823157202527
+            ],
+            [
+              98,
+              "goblin",
+              26,
+              -9.134565467939305,
+              0.9737743455988728,
+              -14.486747325972713
+            ],
+            [
+              99,
+              "goblin",
+              72,
+              -9.74517055904918,
+              0.9832793366220381,
+              -15.577932067595572
+            ],
+            [
+              100,
+              "goblin",
+              72,
+              -9.937223721669772,
+              0.9931837763486477,
+              -16.81837698481841
+            ],
+            [
+              101,
+              "goblin",
+              72,
+              -9.821621571798575,
+              1,
+              -18.071179252878515
+            ],
+            [
+              102,
+              "goblin",
+              72,
+              -9.514845810309076,
+              1.00292381148736,
+              -19.29237647743742
+            ],
+            [
+              103,
+              "goblin",
+              72,
+              -9.088484455122993,
+              1.0049999952316284,
+              -20.477637728643156
+            ],
+            [
+              104,
+              "goblin",
+              72,
+              -8.582846299673589,
+              1.0049999952316284,
+              -21.63154283617678
+            ],
+            [
+              105,
+              "goblin",
+              72,
+              -8.024369993628616,
+              1.0023907887431491,
+              -22.76092659764101
+            ],
+            [
+              106,
+              "goblin",
+              72,
+              -7.430656130737113,
+              0.9975000023841858,
+              -23.872209968426542
+            ],
+            [
+              107,
+              "goblin",
+              72,
+              -6.7522316385156635,
+              0.9925000071525574,
+              -24.93327114471532
+            ],
+            [
+              108,
+              "orc",
+              273,
+              -4.468141130937757,
+              0.9825000166893005,
+              -27.74560393290137
+            ],
+            [
+              109,
+              "goblin",
+              72,
+              -5.99591594676762,
+              0.9880825644052991,
+              -25.940777220063065
+            ],
+            [
+              110,
+              "goblin",
+              72,
+              -5.1954172639596585,
+              0.9850000143051147,
+              -26.913712902208015
+            ],
+            [
+              111,
+              "orc",
+              273,
+              -3.004479311544136,
+              0.9850000143051147,
+              -29.33398680524015
+            ],
+            [
+              112,
+              "goblin",
+              72,
+              -4.364607358442215,
+              0.9825000166893005,
+              -27.860954520038312
+            ],
+            [
+              113,
+              "goblin",
+              72,
+              -3.514440040556732,
+              0.9850000143051147,
+              -28.7908829196582
+            ],
+            [
+              114,
+              "goblin",
+              72,
+              -2.6498926186844103,
+              0.987500011920929,
+              -29.70747333945319
+            ],
+            [
+              115,
+              "orc",
+              273,
+              -1.5098164164727137,
+              0.9925000071525574,
+              -30.893323017398668
+            ],
+            [
+              116,
+              "orc",
+              273,
+              -0.029695374399577316,
+              1.0021619393311494,
+              -32.46618898494175
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              3,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              2,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ]
+          ],
+          "frame": 5342,
+          "observed_state_sha256": "sha256:7f61053beb1418e18ac9fe3a504782dfb202df4c5595ac6dcb8daa786cc57c96",
+          "cam": [
+            -23.01830123445642,
+            22.78243225918364,
+            -13.34029268292683
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 5808,
+        "sha256": "sha256:1a423e2d002b76645a3b837022c7b1c4eeee40f7edbd7bffdc3f45fea942466f",
+        "rgb_sha256": "sha256:089590baf73a20f6631892f3cbe214fa775e921a8c43c5909b7303e060cf4de6",
+        "info": {
+          "counts": {
+            "wave": 8,
+            "phase": "spawning",
+            "gold": 6,
+            "lives": 16,
+            "kills": 106,
+            "mobs": 7,
+            "towers": 5,
+            "projectiles": 0
+          },
+          "poses": 73076,
+          "shots": 240,
+          "deaths": 106,
+          "escaped": 3,
+          "lifeCost": 4,
+          "builds": 5,
+          "upgrades": 7,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726324495431563,
+          "maxDelta": [
+            5035,
+            89,
+            77.61133333333284,
+            -6.507339183163722,
+            17.996733222533315,
+            -6.061331760879507,
+            18.030226349506677
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            -3.8,
+            0,
+            -12
+          ],
+          "zoom": 2.5,
+          "world": [
+            [
+              96,
+              "troll",
+              1443.5,
+              -4.403580420447564,
+              0.9340358075081903,
+              -11.860944089746283
+            ],
+            [
+              108,
+              "orc",
+              227.5,
+              -3.8934660477986784,
+              0.9314346662623453,
+              -11.664405260794759
+            ],
+            [
+              111,
+              "orc",
+              227.5,
+              -5.898755497496818,
+              0.9437895737923743,
+              -12.466728089429514
+            ],
+            [
+              113,
+              "goblin",
+              2,
+              5.4663352306056785,
+              0.9175000190734863,
+              -7.537241677986396
+            ],
+            [
+              114,
+              "goblin",
+              2,
+              4.3187232229015855,
+              0.9175000190734863,
+              -8.057194657427473
+            ],
+            [
+              115,
+              "orc",
+              273,
+              -7.828092909628997,
+              0.9595443026870383,
+              -13.433732185090074
+            ],
+            [
+              116,
+              "orc",
+              273,
+              -9.41928450225116,
+              0.9782855540583077,
+              -14.866007865358695
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              3,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              3,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ],
+            [
+              2,
+              "mage",
+              1,
+              -5.34,
+              1.2931600055694579,
+              -20.65
+            ]
+          ],
+          "frame": 5808,
+          "observed_state_sha256": "sha256:dcadd593aa087b12581a9e3fb85ad0f51e2b4b45f4d83a8384add926a25fc523",
+          "cam": [
+            -17.755007012254264,
+            18.861594452530586,
+            -12
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 6320,
+        "sha256": "sha256:c19e0aeffecb04d4f1602ae61292a8ffd2cf90f481465512eafca5d0b755a9de",
+        "rgb_sha256": "sha256:4ddcd67c597e46afe37e0a184bb9c536f845f38b123f75ebf4bd28456bb71012",
+        "info": {
+          "counts": {
+            "wave": 8,
+            "phase": "spawning",
+            "gold": 74,
+            "lives": 16,
+            "kills": 112,
+            "mobs": 1,
+            "towers": 5,
+            "projectiles": 0
+          },
+          "poses": 74845,
+          "shots": 261,
+          "deaths": 112,
+          "escaped": 3,
+          "lifeCost": 4,
+          "builds": 5,
+          "upgrades": 7,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726324495431563,
+          "maxDelta": [
+            5035,
+            89,
+            77.61133333333284,
+            -6.507339183163722,
+            17.996733222533315,
+            -6.061331760879507,
+            18.030226349506677
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            4,
+            0,
+            -4
+          ],
+          "zoom": 2.45,
+          "world": [
+            [
+              96,
+              "troll",
+              869.5,
+              9.201717121751132,
+              0.908716100827915,
+              -3.8716073377423394
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              3,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              3,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ],
+            [
+              2,
+              "mage",
+              1,
+              -5.34,
+              1.2931600055694579,
+              -20.65
+            ]
+          ],
+          "frame": 6320,
+          "observed_state_sha256": "sha256:8dceae75327011f084b858337f196dfb04077772f1b442f4d37fad7f291afdc5",
+          "cam": [
+            -10.239803073728842,
+            19.226116788296515,
+            -4
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 6531,
+        "sha256": "sha256:f3a7f347eed46d2ba7787eeaa6c10e5cbe5b4a05666884bc88a45f76b1db849a",
+        "rgb_sha256": "sha256:7714e69837be4cc822f16883171f1a89c6911e621b44311fe8cfc61c8d3e69e9",
+        "info": {
+          "counts": {
+            "wave": 8,
+            "phase": "spawning",
+            "gold": 74,
+            "lives": 16,
+            "kills": 112,
+            "mobs": 1,
+            "towers": 5,
+            "projectiles": 0
+          },
+          "poses": 75056,
+          "shots": 271,
+          "deaths": 112,
+          "escaped": 3,
+          "lifeCost": 4,
+          "builds": 5,
+          "upgrades": 7,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726324495431563,
+          "maxDelta": [
+            5035,
+            89,
+            77.61133333333284,
+            -6.507339183163722,
+            17.996733222533315,
+            -6.061331760879507,
+            18.030226349506677
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            4,
+            0,
+            2
+          ],
+          "zoom": 2.45,
+          "world": [
+            [
+              96,
+              "troll",
+              29.5,
+              8.439861392780472,
+              0.8402293600231707,
+              2.5948723556572455
+            ]
+          ],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              3,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              3,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ],
+            [
+              2,
+              "mage",
+              1,
+              -5.34,
+              1.2931600055694579,
+              -20.65
+            ]
+          ],
+          "frame": 6531,
+          "observed_state_sha256": "sha256:4c2c965411b1c437af364833218d6c1a7ec587e3276609faf94166501cf4da10",
+          "cam": [
+            -10.239803073728842,
+            19.226116788296515,
+            2
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 6541,
+        "sha256": "sha256:4d3b40adf9e201fc09f25625920f4c8da6a06ce04ef503d78cbd312128669ef9",
+        "rgb_sha256": "sha256:e8d33ba3939a3f1d6a81640f549fbb604db0aea7a71fa4727535226672fa8931",
+        "info": {
+          "counts": {
+            "wave": 8,
+            "phase": "won",
+            "gold": 154,
+            "lives": 16,
+            "kills": 113,
+            "mobs": 0,
+            "towers": 5,
+            "projectiles": 0
+          },
+          "poses": 75065,
+          "shots": 272,
+          "deaths": 113,
+          "escaped": 3,
+          "lifeCost": 4,
+          "builds": 5,
+          "upgrades": 7,
+          "firstNative": {
+            "id": 1,
+            "frame": 1,
+            "centre": [
+              -0.04559713668677182,
+              0,
+              -32.4469393340888
+            ],
+            "with_lane": [
+              -0.38593809351865943,
+              1.00730309963325,
+              -32.74015234966668
+            ],
+            "adapter": [
+              -0.04619280462156471,
+              -32.44740508768717
+            ]
+          },
+          "firstLane": {
+            "frame": 1,
+            "draw": 0.44922804832458496,
+            "xyz": [
+              -0.3410793616581177,
+              1.0087706532993421,
+              -32.7923537385641
+            ]
+          },
+          "worst": 0.44726324495431563,
+          "maxDelta": [
+            5035,
+            89,
+            77.61133333333284,
+            -6.507339183163722,
+            17.996733222533315,
+            -6.061331760879507,
+            18.030226349506677
+          ],
+          "pathLength": 91.46552977053435,
+          "focus": [
+            4,
+            0,
+            2
+          ],
+          "zoom": 2.45,
+          "world": [],
+          "buildings": [
+            [
+              12,
+              "mage",
+              3,
+              5.332,
+              1.1835509638337844,
+              1.985
+            ],
+            [
+              8,
+              "mage",
+              3,
+              4.23,
+              1.212678197311315,
+              -4.59
+            ],
+            [
+              15,
+              "frost",
+              2,
+              -3.42,
+              1.261499976158142,
+              10.55
+            ],
+            [
+              5,
+              "cannon",
+              3,
+              -3.45,
+              1.2539999833106994,
+              -14.9
+            ],
+            [
+              2,
+              "mage",
+              1,
+              -5.34,
+              1.2931600055694579,
+              -20.65
+            ]
+          ],
+          "frame": 6541,
+          "observed_state_sha256": "sha256:e7f3af44c33546d32cc1bab0330955f13e78c6d5a45cb14d8517bccce29a451c",
+          "cam": [
+            -10.239803073728842,
+            19.226116788296515,
+            2
+          ],
+          "fov": 40,
+          "drawCalls": 1
+        }
+      }
+    ],
+    "browser": "161.0.8219.4",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b",
+    "resources": {
+      "src/examples/td/public/ui/wood.jpg": "sha256:4c0ab5943fcacec79bb7745eebf514e1f303372b3e410fd063b607045a16d3ca",
+      "src/examples/td/public/ui/drawn/chip-shadow.png": "sha256:49dae9efeedda37bab128fb60089a9e9652b45b78c0d24171f85fc36173f4c56",
+      "src/examples/td/public/ui/heart.png": "sha256:faaa10da0359412aef8d0196e9ba5e50a0e14b1e9f5265596a238c2c903460b3",
+      "src/examples/td/public/ui/coin.png": "sha256:67b926e0d5b3964decaa37282758020f38e00209cc290b0a07dbdcadb8be2657",
+      "src/examples/td/public/ui/swords.png": "sha256:d2c61c469bb0d16070e7744e999d291b9bd185b2e9a48b5a9bebef49364aecea",
+      "src/examples/td/public/ui/star.png": "sha256:726d3b4d79cdfab45ed8fbb9c1c7b2746cd5b2c1d666a731c6a816cf29607d9b",
+      "src/examples/td/src/levels/meadow/meadow.terrain": "sha256:5bd502476ff8da2ad3b353b1f8353df7d11b751af84fd3e49671dc8fef796bca",
+      "src/examples/td/src/models/goblin.glb": "sha256:1cbd6c2262eb439985a678e2955050ece19b4946ee3f5fedf85c05fb542eee89",
+      "src/examples/td/src/models/orc.glb": "sha256:5e9594482b3a09d38706a21e7adee457c9cf3ac8f28cbe00452a5d9184190115",
+      "src/examples/td/src/models/wolf.glb": "sha256:b58c4e1084bffda7380fa4f62d794961124e5949bdcc536eb14bf1d5f9c4c0b6",
+      "src/examples/td/src/models/troll.glb": "sha256:68db0d7f7ececd0f75a95fd54c7d327636287a25b99c74d3de2f1f7bfcfd73e7",
+      "src/examples/td/src/models/archer.glb": "sha256:26169fe6096a65b344766b408f4e36eeac3f1bdaf28eafd7712addb0bc1ee12a",
+      "src/examples/td/src/models/cannon.glb": "sha256:1e090722b00813a38e915d712367342f33568aaa89f0c872b650e0a1908ca9ff",
+      "src/examples/td/src/models/mage.glb": "sha256:57da9009261f7074103e0b56a180eabadebf0799e749d25a2bfc669c1e0f990f",
+      "src/examples/td/src/models/frost.glb": "sha256:c429de134114b4a0fd9ad2ae6b83499a3296301c9d096c5eb2b77b6384a4d457",
+      "src/examples/td/src/models/castle.glb": "sha256:90b2852686810603248d7b0a4b744d61818d6d1e42e869f82026f470f1d973a5",
+      "src/examples/td/src/models/cave.glb": "sha256:ac5f97a6ae6ccf5842e635990e664d0e6d22fe95a13fda45dd1609499363f955",
+      "src/examples/td/src/models/pad.glb": "sha256:1738e0f904f489006b23d4d10a499186352e2d1ddd9459d91a2e5ba0b0f08baf",
+      "src/examples/td/src/models/arrow.glb": "sha256:c6ba381d38549104fc91f01416ea0a1c1a5777134cb4e5ff8e8a7ffbb53e05c8",
+      "src/examples/td/src/models/cannonball.glb": "sha256:3c96c8cb84eb55ae247446575c6951e4f1533803c8c33f93f441ac9186fc7019",
+      "src/examples/td/src/models/shard.glb": "sha256:1daef31336bb8a594cfe15907eae85a412e14b33a0429a1b5de1d88b0dfa6e8a",
+      "src/examples/td/src/models/pine.glb": "sha256:13ba99f586f2c81e25b37337833aa0783e5c6e217c23cf766b5cd14181fdc156",
+      "src/examples/td/src/models/tree.glb": "sha256:46bf720696e9da4e4fb643bb78207571ae37cb3d172ab21acebdcf4edff508ed",
+      "src/examples/td/src/models/rock.glb": "sha256:cffd7f278dfcfcc064fefcee2f75fe0e323907ec35b14d5da5d0dbca8ac7a6ef",
+      "src/examples/td/src/models/lantern.glb": "sha256:ee0b01226ea08f52d006a14c1ea9fa65c0596bae5866deef0883a29fe7498ac8",
+      "src/examples/td/src/models/bridge.glb": "sha256:d0c1db1426bee2d54acc637460be263a8fc358a403d1fc51b93f6d775ab75eef",
+      "src/examples/td/src/levels/meadow/layers/grass.jpg": "sha256:70a357550cd2c165e430927a7d20d8f36b2211fe3f4550ae5f3700eb652a7db4",
+      "src/examples/td/src/levels/meadow/layers/rock.jpg": "sha256:edfcb8f8d24d596adf3172e301cc209c7be35f9f6aa574961b012a93cef8f9ab",
+      "src/examples/td/src/levels/meadow/layers/dirt.jpg": "sha256:34db3c20b2be007a254406152310261167249fc7b9696cbe3260580d0a388f33",
+      "src/examples/td/src/levels/meadow/layers/sand.jpg": "sha256:8adb9be3ebea99064570a65b131bb9d40f7d47f54db4ab650800f817d1612c29",
+      "src/examples/td/src/levels/meadow/layers/snow.jpg": "sha256:e28704b65024e74bf059845db3c9da576bcd2c94630b1137b8315a512b80e7f9",
+      "src/examples/td/src/levels/meadow/layers/grass.normal.jpg": "sha256:c38ffa29baf6cc8a3aa1ebe584dd2dcc509e0ceac6e0996291cbc44810ea079d",
+      "src/examples/td/src/levels/meadow/layers/rock.normal.jpg": "sha256:621a55e8abe2e8e30d9749ac7a98fd7698d4105cbc1acff27dc8c95a971336a8",
+      "src/examples/td/src/levels/meadow/layers/dirt.normal.jpg": "sha256:4d67c1fb4869a174f91416ec0932227a2cc99ba2e88be0d6b1fee46abf7dc8e1",
+      "src/examples/td/src/levels/meadow/layers/sand.normal.jpg": "sha256:33488990f7edcbb7a327ae334052573726127f330d5dee2d623c4e4a211de23f",
+      "src/examples/td/src/levels/meadow/layers/snow.normal.jpg": "sha256:5da206a78efbc5d1beb8169830c92793e23382b0af0e9262fc1aa0b86ed5faba"
+    },
+    "errors": [],
+    "states": 6542
+  },
+  "frame_basis": "n completed steps from the recorded initial state. Action f is consumed before step f+1.",
+  "audio": false
+}

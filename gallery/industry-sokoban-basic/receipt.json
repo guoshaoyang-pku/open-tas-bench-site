@@ -1,0 +1,954 @@
+{
+  "run_file": "submissions/runs/ext_puzzlescript_sokoban_basic_bfs_optimal.json",
+  "run_sha256": "sha256:c701bc6811236f1b95bdf199e2f4fe02601416edb61a2ca475877b10b989fa72",
+  "game_id": "ext-puzzlescript-sokoban-basic",
+  "seed": 42,
+  "level_index": 0,
+  "source": "8abf7da0ba8a5d183751933387fb23f2be890999",
+  "source_files": {
+    "src/js/storagewrapper.js": "sha256:3b6b3dfee738beefa33ed0d38a3c26b16557c45a59378cf382f62b270bf41014",
+    "src/js/bitvec.js": "sha256:51e1fdd82fc4f82e509d09da47659867152cf1d406629b1384269f7d4dfbab3f",
+    "src/js/level.js": "sha256:7db48c669bdb1e9a0d40eb737388e95ca3e2c2e022e23d71eb4e5a13dd882271",
+    "src/js/languageConstants.js": "sha256:f27bdd46e37efb3d2f37150f3438c4e635a0d2186b256229f5a940e05d8e72c6",
+    "src/js/globalVariables.js": "sha256:465639a043101949663de0d15ee41b360969a65d5c575b6da2de064c55113643",
+    "src/js/debug.js": "sha256:7242fc2e5ce4c63a2d62981edafbe82ef80c20719e1ffbcc0a05608b28f091de",
+    "src/js/font.js": "sha256:da17f798ddf0b4a1d6a778396c96d0d2f3eaf7511d0e3bf8fdfa83fda9f436eb",
+    "src/js/rng.js": "sha256:9570e7354eb86fe13f22c1e74c258c5e0e39fd8b69e117096463be8d8612b723",
+    "src/js/riffwave.js": "sha256:960e4337169f9db67af4131c8d696c1c7282b41ed9796798301553a4ea3b6924",
+    "src/js/sfxr.js": "sha256:b4707692c61d42ceebf8063fffda92933b1e032d9fe75251e51b27a6f4401b87",
+    "src/js/codemirror/stringstream.js": "sha256:78947b75195ee9b03d09c0bc9e6008e9821a76ed3414c9355f6ab2b056f89b2b",
+    "src/js/colorhelpers.js": "sha256:cfefd6f524866fe1c07cf2e2b448e66b858bd5ceadcef948fe03e2a69ed9e53e",
+    "src/js/colors.js": "sha256:b842cef3c8252d430aaa500269a0c6f19d57ea5697de88f679b553b2e084a798",
+    "src/js/engine.js": "sha256:ec86cc467b953e259c923a1cd1a9aa443d4fe2506d3bf2f2bf7c05a4c17b2fd9",
+    "src/js/parser.js": "sha256:921cb6336e64fda731f7564456821364f13c2ad4564e45b4b297d7a578aec135",
+    "src/js/compiler.js": "sha256:b256942cf44f87c0bfece7316c6cc7f16935eb0bda33b18e45226f5225fb3da4",
+    "src/js/soundbar.js": "sha256:8dc24f1d4f2d14b44fcbb0a2bddd5c572252e478e6d26af8350364ab59457b86",
+    "src/demo/sokoban_basic.txt": "sha256:c389821b95fadf1d764e63c7592c1888cff9d214951db08bd9b7f52661c3faa8",
+    "src/js/graphics.js": "sha256:9db8f8191ffa5af16b3e082d1c4bacf10a91ab2d76652863a165221510541ec7"
+  },
+  "game_file": "src/demo/sokoban_basic.txt",
+  "author": "David Skinner",
+  "renderer": "increpare/PuzzleScript src/js/graphics.js canvasResize + redraw, unmodified offscreen Canvas2D",
+  "canvas_version": "0.1.100",
+  "node": "v26.3.0",
+  "adapter_sha256": "sha256:2b1078d5c1b30e3f85c8efd0235cc71a00b35ca4478f6c390d9becf9e8341a17",
+  "capture_sha256": "sha256:638ed8681ffaf15688e8a3b3a2dd3581bd3fb190d9a83818d7d999d7b50cf593",
+  "width": 960,
+  "height": 1120,
+  "cell_size": 160,
+  "adapter_hash": "sha256:ba323c81fbc953f34ba847b37e97a4a49e621b609b76215c76dfc8ee7729dafd",
+  "observed_hash": "sha256:ba323c81fbc953f34ba847b37e97a4a49e621b609b76215c76dfc8ee7729dafd",
+  "final_state_hash": "sha256:19e50c9353edfc1fef852a8ebf6ec8f5bcc39a487f1aba876835eb7054bf2caa",
+  "moves": 33,
+  "solved": true,
+  "frames": [
+    {
+      "n": 0,
+      "filename": "move-000.png",
+      "sha256": "sha256:8335838604d4defa0b4e712c2e2fd06a6ab66b522c90d8f93a911155006e75ff",
+      "rgba_sha256": "sha256:eff8615f421cd14427e0bb72f55078d4adc08a45185c567f5f36c2f1cfbfeee0"
+    },
+    {
+      "n": 3,
+      "filename": "move-003.png",
+      "sha256": "sha256:ad61260bd90bf11342add43b31781c111524623d50478d3f6ba61867f1562bec",
+      "rgba_sha256": "sha256:04c032eb42c275f537864a26ddc4ef3e33cc55e32ff16e6921d4c4232bd63971"
+    },
+    {
+      "n": 8,
+      "filename": "move-008.png",
+      "sha256": "sha256:bf9596b6c5969f238c51238bd6222e05debdf1364bd19f7c4d06a36934f55f91",
+      "rgba_sha256": "sha256:bc92dbdc1beebe43c8a514076b82cd9906631d963eafb3336a4b4709b2f3cf86"
+    },
+    {
+      "n": 15,
+      "filename": "move-015.png",
+      "sha256": "sha256:332bf512009c496390c1ece9524f7b2ffbd6f8adaafce99ab999a0966b439399",
+      "rgba_sha256": "sha256:d3ee1a4bc2ca1843fbc2c4059f53f4b087bec73aa6b4cfd6ca69d0548e37e008"
+    },
+    {
+      "n": 18,
+      "filename": "move-018.png",
+      "sha256": "sha256:1ae2aa28d27ab78d156a6e02f93ab5ad68e1284c87574d15813fe78684a37ab8",
+      "rgba_sha256": "sha256:1949ca56b13fe4672cf6db255bcaf89238135ab0645637225119bd63972b86ec"
+    },
+    {
+      "n": 22,
+      "filename": "move-022.png",
+      "sha256": "sha256:f0b9cbec28a3e3a27bd5aebc1f97f8c69f12d4f6e2a4543ae5f2d32bf9d4e0ea",
+      "rgba_sha256": "sha256:8868889f15fecbcc7c516393a430ca6a8f3fc1030bf66130af1356505b1b5a27"
+    },
+    {
+      "n": 29,
+      "filename": "move-029.png",
+      "sha256": "sha256:a5c1d87040a583c73fac64de23585ba8095a344c5c4e9d94d534795257bc9351",
+      "rgba_sha256": "sha256:517ce43bab85cbc4d40d8640ae6d3a87fe4db9147e851069aace3c9060fa29af"
+    },
+    {
+      "n": 32,
+      "filename": "move-032.png",
+      "sha256": "sha256:dd47529ea773b86da2f5cd7358c37008b93354a1e5bbd2cb8986da68c1135428",
+      "rgba_sha256": "sha256:e42c7051b917f68caa3ba7c82bd738749adef4793308a0613cf36f7324318e20"
+    },
+    {
+      "n": 33,
+      "filename": "move-033.png",
+      "sha256": "sha256:bfc998809e01bebec6adff4cce71ab809fd4bae81310ac6a7517ebeda6564553",
+      "rgba_sha256": "sha256:9b47b605ff40e7b3c0cf860765a8adfa2fb95a7cd0137bfaa7c05ef313e0422c"
+    }
+  ],
+  "coordinates": "1-based x,y from top left. changed lists all positions of each changed object type.",
+  "steps": [
+    {
+      "n": 0,
+      "action": null,
+      "won": false,
+      "state": "sha256:2cf659a0043d3278eee2c244dc2eac63f2b77acbe444485067b5bc4c0e0dac6f",
+      "changed": {
+        "background": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "wall": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "target": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "crate": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "player": [
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 1,
+      "action": "down",
+      "won": false,
+      "state": "sha256:ea46bb2ae87de9e6617ba45ed10e21c08c913276dc570f84091a39ea9a624478",
+      "changed": {
+        "player": [
+          [
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "action": "left",
+      "won": false,
+      "state": "sha256:3aeb312426a7c1eaccfcd9e4f9aa7fe82a321dbe0bc7adb5612029baf4f76e62",
+      "changed": {
+        "player": [
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "action": "up",
+      "won": false,
+      "state": "sha256:4f7092f7a3c5240f672c4537c988a62334afad4477f87d5049da4f279b2db592",
+      "changed": {
+        "crate": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "player": [
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "action": "right",
+      "won": false,
+      "state": "sha256:d629b4dd896a9fe4cba651f83d35a13a91a221d3d6d6f07d427872f186c44825",
+      "changed": {
+        "player": [
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "action": "right",
+      "won": false,
+      "state": "sha256:82179630e33a34e203b6e778d59bfd7ec7abb2abaec6eef0f70a283d5139dbc5",
+      "changed": {
+        "player": [
+          [
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "action": "right",
+      "won": false,
+      "state": "sha256:4cd986c68c0f3729443d6d76c1ad3ebd81723cb0f8d31c02e03d69f3fe81f67d",
+      "changed": {
+        "player": [
+          [
+            5,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "action": "down",
+      "won": false,
+      "state": "sha256:89c5377dae96009006fd961fcfadba2bd47f7e2f8096835d616a4030a068759d",
+      "changed": {
+        "player": [
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "action": "left",
+      "won": false,
+      "state": "sha256:928b6ec4495a232b5e92c4868fdedcea4b8ca8a94c6ab90fcdceea859f1fe0d1",
+      "changed": {
+        "crate": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "player": [
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "action": "up",
+      "won": false,
+      "state": "sha256:9b3b4071986b9e52d8bbd1072ada281bee2f4dcdc24d196562197ab2ad2f8c66",
+      "changed": {
+        "player": [
+          [
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "action": "left",
+      "won": false,
+      "state": "sha256:2895f688009072a87e6ea9f91dcb975c822f9ebfb21e60afea8e39822385fcd0",
+      "changed": {
+        "player": [
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 11,
+      "action": "left",
+      "won": false,
+      "state": "sha256:f1565ef4c1864f24c6a912712b78de36408996b96a3eea79febe35153ac784bb",
+      "changed": {
+        "player": [
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "action": "down",
+      "won": false,
+      "state": "sha256:05192cf0286b3e38f707a099a202bb13df3147f43ba5af47c87f568ff81d59d1",
+      "changed": {
+        "player": [
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "action": "down",
+      "won": false,
+      "state": "sha256:19691ae0024bf69303ce85c5aa266cae3f896477dd25b209840ec8726eeb607d",
+      "changed": {
+        "player": [
+          [
+            2,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "action": "right",
+      "won": false,
+      "state": "sha256:3704742543ccac5bc87ab7a7506f00492dedfc8c13da45a796789a8b9cd37efa",
+      "changed": {
+        "player": [
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "n": 15,
+      "action": "up",
+      "won": false,
+      "state": "sha256:314be8582895dae0e7fd15fd0b4421fa963ff7d42890a3ca622518a8c2a8d736",
+      "changed": {
+        "crate": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "player": [
+          [
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "action": "left",
+      "won": false,
+      "state": "sha256:d6422b7fbf02716376cf25620a5ba88ace1fab9fe506794b750f7834d2df28d6",
+      "changed": {
+        "player": [
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 17,
+      "action": "up",
+      "won": false,
+      "state": "sha256:0a686996f32b79853b4221aa746157e625ea67c28ac3c6d46f57654f8c835297",
+      "changed": {
+        "player": [
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "action": "right",
+      "won": false,
+      "state": "sha256:5c7de8ba31d36d1e6c962758d847926e8a0528d8e1d290b60fa8deb222fbec8a",
+      "changed": {
+        "crate": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "player": [
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 19,
+      "action": "up",
+      "won": false,
+      "state": "sha256:348c5dcbcedaa2f0f2e37b44d1beb8e94e3b894086a2361051420a41c05370c7",
+      "changed": {
+        "player": [
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "n": 20,
+      "action": "up",
+      "won": false,
+      "state": "sha256:d5bfe5379a85e2ee0223bc89674dba7ef0d7951c1c2dd25d119c0e972665109d",
+      "changed": {
+        "player": [
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "n": 21,
+      "action": "left",
+      "won": false,
+      "state": "sha256:84fc5d1ce85828113988f66a91e7c52966bfcf1bc2f325329d7c380b590f4659",
+      "changed": {
+        "player": [
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "n": 22,
+      "action": "down",
+      "won": false,
+      "state": "sha256:018d8f75ec9e855f4d4a051a0f957c3440004b50a4768ed07d2e1f84fca45163",
+      "changed": {
+        "player": [
+          [
+            2,
+            3
+          ]
+        ],
+        "crate": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 23,
+      "action": "right",
+      "won": false,
+      "state": "sha256:41cd110376b383d6f83b1bccaa64482a6c40dc50f2d2d75134677e7cdb27b0c1",
+      "changed": {
+        "player": [
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "action": "down",
+      "won": false,
+      "state": "sha256:6155320824a6a8afbf5b6b4296150f0d48c52a18c25befa02357ba7bcd054425",
+      "changed": {
+        "player": [
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 25,
+      "action": "down",
+      "won": false,
+      "state": "sha256:17ffef9f636c421689f2cedaa5a35a012af8245d86ae6e94bd86784daaa566d8",
+      "changed": {
+        "player": [
+          [
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 26,
+      "action": "right",
+      "won": false,
+      "state": "sha256:8cf8898955be1c83bc7e74ae3fc8ae5d400aaa2a458e6d3a456cff013cbd2d2a",
+      "changed": {
+        "player": [
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 27,
+      "action": "right",
+      "won": false,
+      "state": "sha256:115c47c94e336b125802e9b2d1a18dcbfc2c1bef094bda8be5ec064beb8d965f",
+      "changed": {
+        "player": [
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 28,
+      "action": "up",
+      "won": false,
+      "state": "sha256:5a1be49999e8ba28e12dc01077b05a65a1e5728c75cd5ff13568c6e31926eda3",
+      "changed": {
+        "player": [
+          [
+            5,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 29,
+      "action": "left",
+      "won": false,
+      "state": "sha256:04dda4f57186f881b237bd63448fb9a1eb9af5fc69ce170b9d71937aef717762",
+      "changed": {
+        "crate": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "player": [
+          [
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 30,
+      "action": "down",
+      "won": false,
+      "state": "sha256:a4d25bfeab47a44c1372b3a6bc68ecb7d8f054493a8f8e6d3d12c187bd733277",
+      "changed": {
+        "player": [
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 31,
+      "action": "left",
+      "won": false,
+      "state": "sha256:6195cdb294c6f9a790e58d37df2e91e6f8a6c640eda14d24a979cd3fd8c3712f",
+      "changed": {
+        "player": [
+          [
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "n": 32,
+      "action": "up",
+      "won": false,
+      "state": "sha256:d04715bcad916971420aeeeffe540fb4fa525224f91b941bdd1123f783b3d4df",
+      "changed": {
+        "crate": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "player": [
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 33,
+      "action": "up",
+      "won": true,
+      "state": "sha256:19e50c9353edfc1fef852a8ebf6ec8f5bcc39a487f1aba876835eb7054bf2caa",
+      "changed": {
+        "crate": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "player": [
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "independent_captures": 2,
+  "matching_rgba_frames": 9,
+  "selection": {
+    "0": "左箱占着目标格",
+    "3": "把左箱向上推出目标",
+    "8": "右箱向左移一格",
+    "15": "再从下方把它推到第四行",
+    "18": "向右移开，腾出回程空间",
+    "22": "左箱回到原来的位置",
+    "29": "右箱向左对齐上方目标",
+    "32": "距离目标只差一格",
+    "33": "两箱到位"
+  },
+  "build_sha256": "sha256:f8e505f1845e9824d2686cbfcb6d2e2d3d03740a063efffe81438738a1fab8d1",
+  "caption_script_sha256": "sha256:3a8e12d620ed8fa40747039312c289807923bde7e58ce17a28be0c507beb8627"
+}

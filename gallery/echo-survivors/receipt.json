@@ -1,0 +1,706 @@
+{
+  "game_id": "ext_js_ecsia",
+  "run_file": "submissions/runs/ext_js_ecsia_echo_survivors_s42_tas_v2.json",
+  "run_sha256": "sha256:1cbde391de24781c9ab36d7d71af7075da3b27a9115d8e8777af5b47fd2cdd50",
+  "source": "66c01811",
+  "determinism_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+  "observed_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+  "upstream_repo": "https://github.com/andymai/ecsia",
+  "upstream_commit": "66c01811b812ff1d9b94601aae6ccf67c8b3c0b5",
+  "batch_source": "harness/adapters/external_smoke_batch37.json",
+  "category": "射击、弹幕与生存",
+  "source_tree_sha256": "sha256:6f134ea76307ab6ce4331b5335d0666d0de6583a92709fdf8e916b31b70f5004",
+  "source_blobs_verified": 134,
+  "license": "MIT License\n\nCopyright (c) 2026 Andy Aragon\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "key_sources": {
+    "demo/src/main.ts": "sha256:428ca5e2fd9fc646dbe34b43dee09913662d97ad6fc7ba00175b5dc43447aeef",
+    "demo/src/render/gl.ts": "sha256:c20ac2a40831d5d101da2afe75405a4910677bfac1457e69b978e69fbd36fdf7",
+    "demo/src/sim/world.ts": "sha256:9d61a6dabbb772accc6f2ce0853dab0f7b37f53a3e83c0879fa5fea86417d76e",
+    "packages/ecsia/src/index.ts": "sha256:d0ac2a07c7e732de93464f8fca204127dd81fce90c13c3117d73f2bda4e40556"
+  },
+  "adapters": {
+    "harness/adapters/ext_js_ecsia/adapter.ts": "sha256:7216d279baa86e25b12a85ba370f556dad854eaefa5313fca8087c96af04cc53"
+  },
+  "actions_sha256": "sha256:b07d577c331b6deee1e46335e0835a15d3fa6aaa4aa0667c01334b8152839975",
+  "actions_basis": "SHA-256 of expanded direction bytes, before replay padding",
+  "action_count": 1761,
+  "seed": 42,
+  "tick_rate_hz": 60,
+  "summary": {
+    "seed": 42,
+    "overdrive": 1,
+    "ticks": 5400,
+    "survived": true,
+    "dead": false,
+    "bossDown": true,
+    "bossHpRemaining": 0,
+    "kills": 11565,
+    "playerHp": 100,
+    "playerPow": 309,
+    "finalEnemies": 501,
+    "fnvHash": 2626515268,
+    "fnvHashHex": "0x9c8d7144",
+    "actionsSha256": "sha256:b07d577c331b6deee1e46335e0835a15d3fa6aaa4aa0667c01334b8152839975",
+    "determinismHash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+    "trace": "sha256:5bfd766dc273dabc816ff88b67a6282fdba3a5d9a420d890c53325b942d95a3e"
+  },
+  "trace_basis": "Step, unsigned life.hash(), kills, bossDown separated by commas and LF.",
+  "renderer": "demo/src/main.ts startReplay, pump, afterTick, frame, hudTick, syncOverlay and demo/src/render/gl.ts. WebGL2, serial, overdrive=1, padded input stream, effect RNG seed 9001. Only selected frames presented.",
+  "offline": true,
+  "browser": "161.0.8219.4",
+  "external_requests": 0,
+  "repeated_runs": [
+    {
+      "node_trace": "sha256:5bfd766dc273dabc816ff88b67a6282fdba3a5d9a420d890c53325b942d95a3e",
+      "browser_trace": "sha256:5bfd766dc273dabc816ff88b67a6282fdba3a5d9a420d890c53325b942d95a3e",
+      "observed_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222"
+    },
+    {
+      "node_trace": "sha256:5bfd766dc273dabc816ff88b67a6282fdba3a5d9a420d890c53325b942d95a3e",
+      "browser_trace": "sha256:5bfd766dc273dabc816ff88b67a6282fdba3a5d9a420d890c53325b942d95a3e",
+      "observed_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222"
+    }
+  ],
+  "pngs": [
+    {
+      "n": 380,
+      "png_pass1": "sha256:a5ba1e5de6bb938e8195485a1412b0ed97e87ffe9260409d1c435cdfae07cae5",
+      "sha256": "sha256:eb6e96376a7b27e98fa0139ec04e01ac51171777fa20253d1e0b339b913335d1",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 1135,
+      "png_pass1": "sha256:97f44333bc382aa5509b7f38698667cf6fb3da70879054dd0bbe938cd2128554",
+      "sha256": "sha256:8a67d69ee4bd2f342796db110f08139136389e5a7f4f555851f77432fdc69b9d",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 1264,
+      "png_pass1": "sha256:6ff3bfa2e6ef3e6c0f5cecab7f7cf9a31711553a999b45d664f54702588385ff",
+      "sha256": "sha256:3494958db6bee790def276968deebafb9e43797420743b08434c11a29d4c0614",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 1590,
+      "png_pass1": "sha256:c60ca77059a3e929ee732bdf8af38d7c5b8882e8ce52f879c6c410974a938c11",
+      "sha256": "sha256:2a0add333b2319920d71fe721dbf580283f95c34f78d9abf59adcfde0c3ee68a",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 1842,
+      "png_pass1": "sha256:54d8996b6536f75939455136a1c5f3d39c38dc0fe71bc878a0631dcb2b308f4a",
+      "sha256": "sha256:36222e6f1abb4f56478cc872ae489328fe430e4091dec54ba9d2260bf4201513",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 1853,
+      "png_pass1": "sha256:d5ffda6af368678a4352a6bb9bbf64664d9eb985b6240f8e3dbf25484e256c8d",
+      "sha256": "sha256:0698f800aaa933bd8584696ed158168d940dbc25eeb42599edf4ea1d00e748f6",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 3278,
+      "png_pass1": "sha256:93f9d49a166ba95664523c332a114c020ad4c7c20fde898f694fa205848c77cf",
+      "sha256": "sha256:1e7192f6559f9f1ceb91b4f30f1a4b2e4284131f0f6ac0c6ba6744524a1b4742",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 4160,
+      "png_pass1": "sha256:000b28afa87ed31af7e668d4eb1da7b986ae317b1ab3ddca5d56fef832906d07",
+      "sha256": "sha256:5880cdbe1c19821c5841290dbcbcf8a4a4ef5b789eb607649bfa9d6c70be85ab",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 4650,
+      "png_pass1": "sha256:5c76f1516864948e04f326b9fa0f23d12795a9b2a187feb52786622d8d61e821",
+      "sha256": "sha256:ad64687c1ea823f4cb095c433144475286cdfeecdf7e267c52525509a30e13f5",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 4697,
+      "png_pass1": "sha256:f2add06d887be9e9701be33f0215136c76642c3536fa4a9fe706b6c4f9e4c1f7",
+      "sha256": "sha256:831ec0a2c99c220c27b2f740af88c70a426bb9b101de36323cf4e5b6a7d35190",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 5399,
+      "png_pass1": "sha256:3d332042aa75479213c20283453a501cde7b57dcbfee622c20abe9edf2256681",
+      "sha256": "sha256:070b3f5317a70eb829fe76c1af67db3387054d11ed07c9bcfa7e09e6fb080cb2",
+      "width": 1056,
+      "height": 594
+    },
+    {
+      "n": 5400,
+      "png_pass1": "sha256:6d93954420efb2099c0562a626c4de25fc01ad894a21eaaf7d67b04f4537cd28",
+      "sha256": "sha256:6d93954420efb2099c0562a626c4de25fc01ad894a21eaaf7d67b04f4537cd28",
+      "width": 1056,
+      "height": 594
+    }
+  ],
+  "pixel_difference_bounds": {
+    "380": [
+      222,
+      8,
+      241,
+      30
+    ],
+    "1135": [
+      222,
+      7,
+      242,
+      29
+    ],
+    "1264": [
+      213,
+      7,
+      242,
+      30
+    ],
+    "1590": [
+      213,
+      7,
+      242,
+      29
+    ],
+    "1842": [
+      222,
+      7,
+      242,
+      30
+    ],
+    "1853": [
+      222,
+      7,
+      242,
+      30
+    ],
+    "3278": [
+      222,
+      7,
+      241,
+      30
+    ],
+    "4160": [
+      222,
+      8,
+      242,
+      30
+    ],
+    "4650": [
+      222,
+      7,
+      241,
+      29
+    ],
+    "4697": [
+      222,
+      7,
+      241,
+      30
+    ],
+    "5399": [
+      222,
+      8,
+      242,
+      29
+    ]
+  },
+  "observations": {
+    "samples": [
+      {
+        "tick": 380,
+        "kills": 8,
+        "dir": 1,
+        "enemies": 36,
+        "bullets": 2,
+        "gems": 0,
+        "entities": 39,
+        "player": {
+          "x": 357.56915283203125,
+          "y": 146.7539520263672,
+          "hp": 100,
+          "pow": 1,
+          "cd": 0.13377581536769867,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 1135,
+        "kills": 61,
+        "dir": 8,
+        "enemies": 297,
+        "bullets": 0,
+        "gems": 4,
+        "entities": 302,
+        "player": {
+          "x": 51.6182861328125,
+          "y": 172.04481506347656,
+          "hp": 22.933441162109375,
+          "pow": 2,
+          "cd": 0.051587313413619995,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 1255,
+        "kills": 68,
+        "dir": 7,
+        "enemies": 372,
+        "bullets": 0,
+        "gems": 5,
+        "entities": 378,
+        "player": {
+          "x": 147.92860412597656,
+          "y": 266.79998779296875,
+          "hp": 22.933441162109375,
+          "pow": 3,
+          "cd": 0.12230215966701508,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 1256,
+        "kills": 173,
+        "dir": 8,
+        "enemies": 268,
+        "bullets": 0,
+        "gems": 19,
+        "entities": 288,
+        "player": {
+          "x": 149.01283264160156,
+          "y": 266.79998779296875,
+          "hp": 22.933441162109375,
+          "pow": 3,
+          "cd": 0.10563549399375916,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": [
+          {
+            "x": 152.97764587402344,
+            "y": 262.7047424316406,
+            "kind": 3
+          },
+          {
+            "x": 152.97764587402344,
+            "y": 262.7047424316406,
+            "kind": 2
+          }
+        ]
+      },
+      {
+        "tick": 1264,
+        "kills": 173,
+        "dir": 1,
+        "enemies": 274,
+        "bullets": 2,
+        "gems": 18,
+        "entities": 295,
+        "player": {
+          "x": 158.5848846435547,
+          "y": 260.29461669921875,
+          "hp": 22.933441162109375,
+          "pow": 4,
+          "cd": 0.09517543762922287,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 1590,
+        "kills": 353,
+        "dir": 8,
+        "enemies": 387,
+        "bullets": 4,
+        "gems": 27,
+        "entities": 419,
+        "player": {
+          "x": 429.5276184082031,
+          "y": 155.03387451171875,
+          "hp": 100,
+          "pow": 8,
+          "cd": 4.594524760648255e-09,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 1842,
+        "kills": 478,
+        "dir": 6,
+        "enemies": 557,
+        "bullets": 3,
+        "gems": 36,
+        "entities": 597,
+        "player": {
+          "x": 402.39227294921875,
+          "y": 266.79998779296875,
+          "hp": 85.83335876464844,
+          "pow": 10,
+          "cd": 0.07391304522752762,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 1843,
+        "kills": 746,
+        "dir": 6,
+        "enemies": 290,
+        "bullets": 3,
+        "gems": 79,
+        "entities": 373,
+        "player": {
+          "x": 401.30804443359375,
+          "y": 266.79998779296875,
+          "hp": 85.83335876464844,
+          "pow": 10,
+          "cd": 0.0572463795542717,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": [
+          {
+            "x": 395.630859375,
+            "y": 266.8550720214844,
+            "kind": 3
+          },
+          {
+            "x": 395.630859375,
+            "y": 266.8550720214844,
+            "kind": 2
+          }
+        ]
+      },
+      {
+        "tick": 1853,
+        "kills": 746,
+        "dir": 3,
+        "enemies": 303,
+        "bullets": 11,
+        "gems": 78,
+        "entities": 393,
+        "player": {
+          "x": 402.39227294921875,
+          "y": 251.91580200195312,
+          "hp": 100,
+          "pow": 10,
+          "cd": 0.0572463795542717,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 3278,
+        "kills": 2955,
+        "dir": 8,
+        "enemies": 962,
+        "bullets": 2,
+        "gems": 308,
+        "entities": 1273,
+        "player": {
+          "x": 476.79998779296875,
+          "y": 6.452691078186035,
+          "hp": 97.73333740234375,
+          "pow": 41,
+          "cd": 0.010189573280513287,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": []
+      },
+      {
+        "tick": 3279,
+        "kills": 3188,
+        "dir": 8,
+        "enemies": 732,
+        "bullets": 0,
+        "gems": 341,
+        "entities": 1074,
+        "player": {
+          "x": 476.79998779296875,
+          "y": 7.536921501159668,
+          "hp": 100,
+          "pow": 41,
+          "cd": 0.02685623988509178,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": [
+          {
+            "x": 475.6509704589844,
+            "y": 15.512540817260742,
+            "kind": 3
+          },
+          {
+            "x": 475.6509704589844,
+            "y": 15.512540817260742,
+            "kind": 2
+          },
+          {
+            "x": 471.1844177246094,
+            "y": 14.399991035461426,
+            "kind": 2
+          },
+          {
+            "x": 472.8133544921875,
+            "y": 14.994909286499023,
+            "kind": 3
+          },
+          {
+            "x": 472.8133544921875,
+            "y": 14.994909286499023,
+            "kind": 2
+          },
+          {
+            "x": 474.4036865234375,
+            "y": 15.457415580749512,
+            "kind": 3
+          },
+          {
+            "x": 474.4036865234375,
+            "y": 15.457415580749512,
+            "kind": 2
+          }
+        ]
+      },
+      {
+        "tick": 4160,
+        "kills": 6300,
+        "dir": 4,
+        "enemies": 618,
+        "bullets": 99,
+        "gems": 619,
+        "entities": 1337,
+        "player": {
+          "x": 260.78131103515625,
+          "y": 206.7803192138672,
+          "hp": 100,
+          "pow": 171,
+          "cd": 0.007318123243749142,
+          "inv": 0
+        },
+        "boss": null,
+        "fx": [
+          {
+            "x": 252.60841369628906,
+            "y": 207.6074981689453,
+            "kind": 3
+          },
+          {
+            "x": 252.60841369628906,
+            "y": 207.6074981689453,
+            "kind": 2
+          }
+        ]
+      },
+      {
+        "tick": 4320,
+        "kills": 6920,
+        "dir": 6,
+        "enemies": 649,
+        "bullets": 118,
+        "gems": 688,
+        "entities": 1457,
+        "player": {
+          "x": 210.48956298828125,
+          "y": 142.4253387451172,
+          "hp": 100,
+          "pow": 198,
+          "cd": 0.006357516627758741,
+          "inv": 0
+        },
+        "boss": {
+          "x": 240,
+          "y": -16,
+          "vx": 0,
+          "vy": 0,
+          "hp": 5200,
+          "active": true
+        },
+        "fx": [
+          {
+            "x": 240,
+            "y": 8,
+            "kind": 6
+          }
+        ]
+      },
+      {
+        "tick": 4650,
+        "kills": 8329,
+        "dir": 1,
+        "enemies": 615,
+        "bullets": 120,
+        "gems": 882,
+        "entities": 1619,
+        "player": {
+          "x": 178.6881561279297,
+          "y": 142.90628051757812,
+          "hp": 100,
+          "pow": 238,
+          "cd": 0.005322479642927647,
+          "inv": 0
+        },
+        "boss": {
+          "x": 215.69366455078125,
+          "y": 95.17403411865234,
+          "vx": -20.058237075805664,
+          "vy": 15.424572944641113,
+          "hp": 255.39999389648438,
+          "active": true
+        },
+        "fx": []
+      },
+      {
+        "tick": 4693,
+        "kills": 8494,
+        "dir": 8,
+        "enemies": 630,
+        "bullets": 95,
+        "gems": 904,
+        "entities": 1631,
+        "player": {
+          "x": 225.3099822998047,
+          "y": 165.67507934570312,
+          "hp": 100,
+          "pow": 238,
+          "cd": 0.005322479642927647,
+          "inv": 0
+        },
+        "boss": {
+          "x": 205.5121612548828,
+          "y": 108.53829956054688,
+          "vx": -7.249413013458252,
+          "vy": 21.96556282043457,
+          "hp": -139.16000366210938,
+          "active": false
+        },
+        "fx": [
+          {
+            "x": 205.5121612548828,
+            "y": 108.53829956054688,
+            "kind": 4
+          }
+        ]
+      },
+      {
+        "tick": 4697,
+        "kills": 8500,
+        "dir": 2,
+        "enemies": 641,
+        "bullets": 93,
+        "gems": 904,
+        "entities": 1640,
+        "player": {
+          "x": 229.6468963623047,
+          "y": 161.33816528320312,
+          "hp": 100,
+          "pow": 238,
+          "cd": 0.005322479642927647,
+          "inv": 0
+        },
+        "boss": {
+          "x": 205.5121612548828,
+          "y": 108.53829956054688,
+          "vx": -7.249413013458252,
+          "vy": 21.96556282043457,
+          "hp": -139.16000366210938,
+          "active": false
+        },
+        "fx": []
+      },
+      {
+        "tick": 5399,
+        "kills": 11560,
+        "dir": 6,
+        "enemies": 506,
+        "bullets": 116,
+        "gems": 1323,
+        "entities": 1947,
+        "player": {
+          "x": 275.04852294921875,
+          "y": 111.20048522949219,
+          "hp": 100,
+          "pow": 309,
+          "cd": 0.004129220265895128,
+          "inv": 0
+        },
+        "boss": {
+          "x": 205.5121612548828,
+          "y": 108.53829956054688,
+          "vx": -7.249413013458252,
+          "vy": 21.96556282043457,
+          "hp": -139.16000366210938,
+          "active": false
+        },
+        "fx": []
+      },
+      {
+        "tick": 5400,
+        "kills": 11565,
+        "dir": 6,
+        "enemies": 501,
+        "bullets": 115,
+        "gems": 1323,
+        "entities": 1941,
+        "player": {
+          "x": 273.96429443359375,
+          "y": 112.28471374511719,
+          "hp": 100,
+          "pow": 309,
+          "cd": 0.004129220265895128,
+          "inv": 0
+        },
+        "boss": {
+          "x": 205.5121612548828,
+          "y": 108.53829956054688,
+          "vx": -7.249413013458252,
+          "vy": 21.96556282043457,
+          "hp": -139.16000366210938,
+          "active": false
+        },
+        "fx": [
+          {
+            "x": 275.8157653808594,
+            "y": 120.96735382080078,
+            "kind": 2
+          }
+        ]
+      }
+    ],
+    "verification": {
+      "kills": 11565,
+      "ticks": 5400,
+      "hash": 2626515268,
+      "outcome": 2
+    },
+    "overlay": "REPLAY VERIFIED\n\n✓ byte-identical — state hash 9c8d7144 = recorded 9c8d7144\n\nthis machine just re-simulated the entire run — 1 lives, 11565 kills — from nothing but a seed and the recorded inputs, and arrived at exactly the same universe, bit for bit. that determinism is the guarantee ecsia property-tests, serial and threaded alike.\n\nWATCH AGAIN\nPLAY THIS SEED YOURSELF",
+    "effects": {
+      "2": "pickup",
+      "3": "nova",
+      "4": "boss death",
+      "6": "boss spawn"
+    }
+  }
+}

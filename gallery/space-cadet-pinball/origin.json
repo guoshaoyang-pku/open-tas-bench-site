@@ -1,0 +1,411 @@
+{
+  "run_file": "submissions/runs/ext_js_space_pinball_tas_beam_flipper_plunger_seed99.json",
+  "run_sha256": "sha256:e3555cd5c6290368d428f99158319fdd9c1d926c22c87d8e904c2e451e30a121",
+  "game_id": "ext_js_space_pinball",
+  "source": "cd39a2fd9e1f",
+  "actions_json_sha256": "sha256:5a8d35d5e871797e7cc5c788711f0a76c2840905c981adaaea3d843881b6e2ae",
+  "adapter_sha256": "sha256:f62a8f3f117b112cb4e666cc6f615a8eefa30a6615eed90d1113195ec68169ce",
+  "runtime": "v22.24.0 x64",
+  "runs": [
+    {
+      "summary": {
+        "score": 92900,
+        "balls_remaining": 4,
+        "current_ball": 1,
+        "balls_lost": 0,
+        "drains": 0,
+        "extra_ball_earned": true,
+        "ticks": 10800,
+        "end_reason": "horizon_reached",
+        "bumper_hits": 31,
+        "sling_hits": 26,
+        "target_hits": 52,
+        "drop_target_hits": 15,
+        "drop_target_bank_completes": 2,
+        "hyperspace_uses": 7,
+        "flipper_hits": 410,
+        "kickback_uses": 8,
+        "max_ball_speed": 2189,
+        "min_ball_y_in_play": 33.98,
+        "final_ball": {
+          "x": 141.8298,
+          "y": 271.6513,
+          "vx": 75.9444,
+          "vy": 579.6548
+        }
+      },
+      "determinism_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
+      "actions_sha256": "sha256:5a8d35d5e871797e7cc5c788711f0a76c2840905c981adaaea3d843881b6e2ae"
+    },
+    {
+      "summary": {
+        "score": 92900,
+        "balls_remaining": 4,
+        "current_ball": 1,
+        "balls_lost": 0,
+        "drains": 0,
+        "extra_ball_earned": true,
+        "ticks": 10800,
+        "end_reason": "horizon_reached",
+        "bumper_hits": 31,
+        "sling_hits": 26,
+        "target_hits": 52,
+        "drop_target_hits": 15,
+        "drop_target_bank_completes": 2,
+        "hyperspace_uses": 7,
+        "flipper_hits": 410,
+        "kickback_uses": 8,
+        "max_ball_speed": 2189,
+        "min_ball_y_in_play": 33.98,
+        "final_ball": {
+          "x": 141.8298,
+          "y": 271.6513,
+          "vx": 75.9444,
+          "vy": 579.6548
+        }
+      },
+      "determinism_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
+      "actions_sha256": "sha256:5a8d35d5e871797e7cc5c788711f0a76c2840905c981adaaea3d843881b6e2ae"
+    }
+  ],
+  "upstream": {
+    "upstream": "JotJunior/space-pinball",
+    "commit": "cd39a2fd9e1f8798d249798cd547eb87f296c061",
+    "files": {
+      "LICENSE": "sha256:6072a803e8437d20364d9b29bca9a2eea18ec40a1aa39652330453278b982b71",
+      "assets/sprites/ball.png": "sha256:c2aa6b312a1bd684979e1eeb0352f89c3859b06a3d74c7f760032fa1ece81f32",
+      "assets/sprites/blackhole.png": "sha256:f75416b13d4913c3e10656f2fbc8e181500f3b8e2641e17f48c6cc1d16ebf531",
+      "assets/sprites/bumper.png": "sha256:a15c5d824651ef3c142539dc73fea78c35f1b69c17299b9233fed5d39f50f147",
+      "assets/sprites/flipper.png": "sha256:a62635745554d7cfac3105b33bc1a7d54fb8072ece23ef41b671b9dc428e7fec",
+      "assets/sprites/portal-sheet.png": "sha256:3a7591abad8e8f3977b097924543053d68b2ba3c096429146ce404872c7374e8",
+      "assets/sprites/slingshot.png": "sha256:6d0c1b85a2d531e445e33fdf4f517b583ec27557269e8f4044667e01c862e6f8",
+      "assets/sprites/target.png": "sha256:6d167b2f880bd5d90a5dd3619dddb86431e4ba9e48cc79c2483f8f29ee9b0462",
+      "assets/table-bg.jpg": "sha256:a6f6ac37aff48ffb6df99593fb1dbae7b72fdfa303148a4c58f04e5d5daa6098",
+      "index.html": "sha256:f4fb2a44f782c72862625624398736fd64e45253c5f3c52233efd5bd00df3246",
+      "package.json": "sha256:4a6ba27bf8510b05a4f5a19467333557b3f25000ec4d975e97e67c7adf59121d",
+      "src/config/missions.ts": "sha256:3776725741110c5d4fb9f1ae747ddacb63fbc1ad603321eb9a9a45253981f924",
+      "src/config/physics.ts": "sha256:ee4e1c582136476719efdaaba4fd8fe43d23dcc2051c115d476b53d0e9392ab7",
+      "src/config/scoring.ts": "sha256:f934fa6a9daced86d1ffc3055949a27084780dbd1c4ed7bee9942cb10c2e5c53",
+      "src/config/table.ts": "sha256:cc5e3f61dc78f9da43894a9f7905f9bb701a5d34a343d1b94b0f5565bb080d0c",
+      "src/game/GameState.ts": "sha256:ab7be381cab8309645f01b3ef5175ed3d8f86b85a00f278f7ed99a6ca61f5ddc",
+      "src/game/InputHandler.ts": "sha256:f5f205d19078f0f18b480e8945688dc8000b0d8a490a5c87a94fed8785e87b8d",
+      "src/game/MissionManager.ts": "sha256:b095fc4f975d5ae566707b1d42548882cad16b66134fe525abc9570abe7f3fba",
+      "src/main.ts": "sha256:cf7818c0a8b11d34c61ac823bfff9f5ca5dea4c61c34fbb3f60f6c55bc94d736",
+      "src/physics/Ball.ts": "sha256:12a2b9b53e40211639c8d90182c94a56eac592ea1c740b2871310a5ec1c6ca11",
+      "src/physics/Flipper.ts": "sha256:e5963034e849cd115682e06255b412070eab03a7d49451f1c6118368224ce36e",
+      "src/physics/PhysicsEngine.ts": "sha256:036a5bef1b8a1da9b1b978f5bf6663ce4a8484466d93f9d615936a2ed148f202",
+      "src/physics/collision.ts": "sha256:ebe79d1c7794aab86cedf45a8815ed8a3891c137c5d2444b73123f1a5167857e",
+      "src/physics/shapes.ts": "sha256:c77f7dfecf616d5f59e8f6990592dc42b072258b22391b46f1dce45507dfc1d1",
+      "src/renderer/AssetLoader.ts": "sha256:2b68ae7613805ccef57dd117fcb67d53080afea603f16379389d149aca64ea77",
+      "src/renderer/HUDRenderer.ts": "sha256:3f35c94ecb7a0c0b84ea920248d9502d9822e9af1f7849a2982f05942b97ea5d",
+      "src/renderer/ScreenRenderer.ts": "sha256:8a102bc12be171a26582d4f1a7759afeaa91ce7644fd6d44f974b296546968b8",
+      "src/renderer/TableRenderer.ts": "sha256:9521e203943fea4e7b9752d3ea72136317532b4f19dc8b1f37216a08d7b57df4"
+    }
+  },
+  "renderer": "src/renderer/TableRenderer.ts + HUDRenderer.ts + AssetLoader.ts · native canvas with all eight assets",
+  "tick_rate_hz": 120,
+  "rng_seed": 99,
+  "agent_id": "tas_beam_flipper_plunger",
+  "level_id": "arcade_120hz_90s",
+  "steps": 10800,
+  "score": 92900,
+  "trace": {
+    "count": 10800,
+    "trace_sha256": "sha256:2d3ec1899463e0e2a710a32b06180ba97f441e91f2f3c2c5b082335fef1cd7ce",
+    "samples": [
+      [
+        188,
+        0,
+        540,
+        863.5,
+        0,
+        -1.9527054713278267,
+        3,
+        [],
+        0,
+        0,
+        1,
+        0.8533333333333349
+      ],
+      [
+        372,
+        100,
+        239.44827179879334,
+        204.74407624219546,
+        218.92810613231416,
+        -816.9232196757038,
+        3,
+        [
+          "BumperHit:bumper-left"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        514,
+        5200,
+        150,
+        400,
+        265.6862394257007,
+        -447.0020382278243,
+        3,
+        [
+          "HyperspaceUsed:hyperspace"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1154,
+        12300,
+        124.1465001736484,
+        819.7833952315607,
+        260,
+        -680,
+        3,
+        [
+          "KickbackUsed:kicker-left"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        7755,
+        66900,
+        132.018390206225,
+        150.92478112364458,
+        546.7436806648379,
+        209.30647684781067,
+        3,
+        [
+          "DropTargetHit:drop-2",
+          "DropTargetHit:drop-3",
+          "DropTargetBankComplete:top-left-arc"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        9187,
+        82150,
+        113.51977227867637,
+        220.34956507253816,
+        429.0765617151564,
+        -1087.9849938025343,
+        4,
+        [
+          "DropTargetHit:drop-1",
+          "DropTargetBankComplete:top-left-arc"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        9248,
+        87650,
+        300,
+        500,
+        201.69953721969122,
+        -479.28832312644795,
+        4,
+        [
+          "HyperspaceUsed:hyperspace"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        9963,
+        89250,
+        267.2701501092765,
+        788.2686341254002,
+        211.4737124941956,
+        -2175.444419116702,
+        4,
+        [
+          "FlipperHit:left",
+          "FlipperHit:left",
+          "FlipperHit:left",
+          "FlipperHit:left",
+          "FlipperHit:left",
+          "FlipperHit:left"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        10488,
+        90400,
+        339.79521417286765,
+        264.4603710934313,
+        -657.3589092771252,
+        535.4560533822041,
+        4,
+        [
+          "BumperHit:bumper-right"
+        ],
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        10800,
+        92900,
+        141.82976169989686,
+        271.6512523181447,
+        75.94436137201538,
+        579.6547573594888,
+        4,
+        [],
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "observed_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
+    "columns": "step score x y vx vy ballsRemaining events rankIndex fuelLights multiplier plungerCharge",
+    "format": "SHA256 over JSON.stringify(row) + LF, one per completed physics step. Separate from the ranked digest.",
+    "repeat_sha256": "sha256:2d3ec1899463e0e2a710a32b06180ba97f441e91f2f3c2c5b082335fef1cd7ce"
+  },
+  "selected_frames": {
+    "browser": "161.0.8219.4",
+    "resources": [
+      "src/space/assets/sprites/ball.png",
+      "src/space/assets/sprites/blackhole.png",
+      "src/space/assets/sprites/bumper.png",
+      "src/space/assets/sprites/flipper.png",
+      "src/space/assets/sprites/portal-sheet.png",
+      "src/space/assets/sprites/slingshot.png",
+      "src/space/assets/sprites/target.png",
+      "src/space/assets/table-bg.jpg",
+      "work/space/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "size": [
+      900,
+      900
+    ],
+    "view_data_sha256": null,
+    "client_trace_sha256": "sha256:2d3ec1899463e0e2a710a32b06180ba97f441e91f2f3c2c5b082335fef1cd7ce",
+    "frames": [
+      {
+        "n": 188,
+        "sha256": "sha256:60bbef3c1ce8527bd2ca460bdc1d43f9244ccfd061d3393f2898f62f9b9c6adc",
+        "state": {
+          "step": 188,
+          "score": 0,
+          "assets": 8
+        }
+      },
+      {
+        "n": 372,
+        "sha256": "sha256:c0104cfb8054cc06d93e76b5b925d96fcad786bac3b273b0cfe2ba5f063ab719",
+        "state": {
+          "step": 372,
+          "score": 100,
+          "assets": 8
+        }
+      },
+      {
+        "n": 514,
+        "sha256": "sha256:b83fdfdc603ec278621823cc7b9af9e4c65f8f32653262a738d9829be4f878fd",
+        "state": {
+          "step": 514,
+          "score": 5200,
+          "assets": 8
+        }
+      },
+      {
+        "n": 1154,
+        "sha256": "sha256:4abfc53b1384fc35a750eff8a3e68db20182fe76cc096a9ad8c476a3057be6ee",
+        "state": {
+          "step": 1154,
+          "score": 12300,
+          "assets": 8
+        }
+      },
+      {
+        "n": 7755,
+        "sha256": "sha256:24e387dc299d012e5c3e148ce3566eec1d6ced03f28976ac81a9f79364154263",
+        "state": {
+          "step": 7755,
+          "score": 66900,
+          "assets": 8
+        }
+      },
+      {
+        "n": 9187,
+        "sha256": "sha256:d66c60945c0695b6a1c01dc9734a3297c0328ed0b731d29c5fca05151cd5b070",
+        "state": {
+          "step": 9187,
+          "score": 82150,
+          "assets": 8
+        }
+      },
+      {
+        "n": 9248,
+        "sha256": "sha256:80a8d750bbbc20887e669d0f40c5e9756e25d7043d2db338a562ab04b54728d3",
+        "state": {
+          "step": 9248,
+          "score": 87650,
+          "assets": 8
+        }
+      },
+      {
+        "n": 9963,
+        "sha256": "sha256:433041d4efdb509da5a0c1d0ec72065929a403cc58c4d0a0d4a3fb228e0fca0d",
+        "state": {
+          "step": 9963,
+          "score": 89250,
+          "assets": 8
+        }
+      },
+      {
+        "n": 10488,
+        "sha256": "sha256:4b335823a2a8d1ed6e288a3311bc1e903b92d3d60bf2e2b4b31b63f39461f1b7",
+        "state": {
+          "step": 10488,
+          "score": 90400,
+          "assets": 8
+        }
+      },
+      {
+        "n": 10800,
+        "sha256": "sha256:3bbe29c19ccec686dc15e2476abe1746046e919df62b9f850d57da7bb8a5e1ff",
+        "state": {
+          "step": 10800,
+          "score": 92900,
+          "assets": 8
+        }
+      }
+    ]
+  },
+  "second_capture_sha256": "sha256:8f9b384ae6b1430e64790bb6a4a57e1a3dfb741f220f09d364186b6813a686d3",
+  "first_capture_sha256": "sha256:8f9b384ae6b1430e64790bb6a4a57e1a3dfb741f220f09d364186b6813a686d3",
+  "capture_detail": "Browser replay independently checked against the Node x64 trace at every step. Native visual modules only. No sound.",
+  "event_counts": {},
+  "frames_manifest_sha256": "sha256:f4f149bddebe05dd5e5c1bab9d9c20b4490441ee885d3e101ac21e235f0a71e8",
+  "capture_inputs": {
+    "bundle.js": "sha256:c670fa3657a4836d4bd5edc7483d8c231cb6d4d258eec9ebb7bf8e9ca901b65d",
+    "inputs.json": "sha256:e6ea16d3d8a5326a3840e00e00649a2147747d5919754978add299ea07365079",
+    "game.html": "sha256:c93496259d407cae1a5cb58c162f1d2a569854221e345484e3d9243eff4732f9",
+    "entry.ts": "sha256:edd4096b54400bf88f03714679ad1e457eeb25bd2c612f70e172340372565294"
+  }
+}

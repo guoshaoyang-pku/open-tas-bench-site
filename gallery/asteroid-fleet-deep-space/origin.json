@@ -1,0 +1,2406 @@
+{
+  "game_id": "ext_js_asteroid_fleet",
+  "run_file": "submissions/runs/ext_js_asteroid_fleet_tas_deep_space_12m_seed1337.json",
+  "run_sha256": "sha256:694ccb373ebf4e4ec884d2e96aa83ee8eb526bdbf22b46263c956d11a4c58bc5",
+  "source": "f3716470",
+  "determinism_hash": "sha256:560ca67a6ab33a6d19d67323cf1e48333a7adc67e6177f1de95082b309e83bb3",
+  "observed_hash": "sha256:560ca67a6ab33a6d19d67323cf1e48333a7adc67e6177f1de95082b309e83bb3",
+  "limitations": "浏览器直接模拟在第 4,730 步拒绝扩仓。选帧来自同提交的 Node 原版模拟，每步核对榜单核心，再由原版浏览器场景读取完整状态。摄像机单独控制，关闭泛光与外围菜单。",
+  "upstream": "https://github.com/deadronos/asteroid-fleet",
+  "commit": "f371647015211a5c6e5d7be735f7f05b785d7592",
+  "git_tree": "e73f97ad9ade87ed9b32dac14e57d1d00bd12df3",
+  "renderer": "Scene / CameraRig / Fleet / Tactical · React Three Fiber 9.8.2 · Three.js 0.186.1",
+  "renderer_sources": {
+    "public/models/README.md": "sha256:51193adc972a46fe76fd382329ac06a8649bebee1282bdc75f503d9fe3df65d1",
+    "public/models/foundry_barge.glb": "sha256:876a523e7e9abea5a0e03e54e75837f2147be41453459938e7ae0940c59003ee",
+    "public/models/foundry_carrier.glb": "sha256:0676950d398a2709ad11389e897fc11b4c88684e72eb8a64e704f978230f84f1",
+    "public/models/foundry_drone.glb": "sha256:8967d5a4fc243811c03370eb4c63a1b56a0146e2b9f621869547529fba76c317",
+    "public/models/foundry_fighter.glb": "sha256:b7ec276b71e11c7db1140700d929d1e421579b14e2ca5040b7c56ac9c7cc5e6b",
+    "public/models/foundry_harvester.glb": "sha256:ebacd8d6e2a807e8129c7cb7e9aa594569754a3f8466249b7dff32515a4e5ddd",
+    "public/models/foundry_hauler.glb": "sha256:2626eae43ba4b0b9fafbde97c2e07f507e209086b20e2b4747e07502fcf91ecf",
+    "public/models/foundry_pirate.glb": "sha256:4f0c3e36a16d46fe2ff85bd86f4088dc48956167d1c04f5df652da1ba4c7353b",
+    "public/models/foundry_repair.glb": "sha256:407b97e0be0fb98e6f67dd93cdadc9008d247c40490a8b66c0357deaf9ab1d58",
+    "public/models/foundry_scout.glb": "sha256:142394737682a177b76f602a2ea5b7cd0abce02bbeec72ff7a4ddd7aa5413a54",
+    "public/models/kenney-space-kit-LICENSE.txt": "sha256:bd4e050e69d41351282c4d53f943cd4d80a80b968593e60653ba5292637941b7",
+    "public/models/meteor.glb": "sha256:83c75071d3a48955ff3f719992f7d69dc13e915da988878bff441fd3dbb472f8",
+    "src/render/AsteroidField.tsx": "sha256:658a7f6b3b0408bc2668931ec4ff3c55b167075ac3ae252e299b3cc94f4324d8",
+    "src/render/CameraRig.tsx": "sha256:b283c4ae4ff650253ff08a5501d3089cc353298115eb47122d55ff60005ed7ec",
+    "src/render/Containers.tsx": "sha256:b6ba17820e4486380106296c9fc3c7767c72d58bd242475afbc6ed1b13d00d98",
+    "src/render/Effects.tsx": "sha256:0db11fc01db5ef7fe422ca19729b3ebfef076c137337e545e8c3dc1d61b414ef",
+    "src/render/Environment.tsx": "sha256:901650803c13d416f541d22beb7455b7f631f5ab607727a390a6b2fbad2438ed",
+    "src/render/Fleet.tsx": "sha256:a2ac43f7bf418e7a71509c27d414de6e293d447bb681fef7920dfe2bfe310cb9",
+    "src/render/Fx.tsx": "sha256:a1615eb1dcaa5067b93cdf2248051f41821a3a1c661d313e35ef8dab610f3527",
+    "src/render/RenderLoop.tsx": "sha256:32a19615335c024445689e93f578233e3874042710804ef27b076f1b9cdc346f",
+    "src/render/Scene.tsx": "sha256:19469b1940674569c4edfc78d38da6d32ea2196253d3eba3f8536ba9ca11dbde",
+    "src/render/Tactical.tsx": "sha256:175a434d7d99b492e2a580016d1498caaff101f0608c96163616ab33cb0f106d",
+    "src/render/constants.ts": "sha256:2d2ff3f3bc8caca9152a2b770427ac4b978bfa7c4d51fd7076ac2b79d47e50e5",
+    "src/render/focus.ts": "sha256:4e97577bf6b5afcd87d90a792187af854fb633999ab7538376f6b6ec178b4355",
+    "src/render/frameState.ts": "sha256:c1c4ac32c436d24baa447d0f151cc32652fc24b5b57f51dd8ba69e77fe7a08e2",
+    "src/render/geometry.ts": "sha256:8ea87b42148d06cecea4d24e942e613d8be35f47fc81cd04c0ffeed6952179fe",
+    "src/render/heading.ts": "sha256:1b4f5e5624035e7633e059f423cb5c4759083c022f7bc8ef54fead2e597a8fa2",
+    "src/render/models.ts": "sha256:22bd8a0dcac7fd11fe462650a1af150ef89383efb7248d0682d19e16c6f6b6c1",
+    "src/render/viewOffset.ts": "sha256:e7d2842ca668e92bf9896a314fb5732e1760ae6aa2c31509b95a31fa08fdd9c6",
+    "src/ui/carriers.ts": "sha256:817380cab4b5bc5b2bc25962ff1db7fc3077e34c18cdc9b2801e40dc444f2c44",
+    "src/ui/hotkeys.ts": "sha256:5fb5003840772d772404f1552d29f48a4fe0c69d964fd723d067f898b1562c39",
+    "src/ui/palette.ts": "sha256:223414347f0bf36ee6840d5813fa1d8d6d76cabec17f8b539ea5b8fe509b65e3"
+  },
+  "upstream_manifest_sha256": "sha256:d26f46a26322276d882aee5cc1a119bdcaadb3c95f91d2958e15e4b0e9d2d30c",
+  "upstream_licenses": {
+    "LICENSE.md": "MIT License\nCopyright (c) 2026 deadronos\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "public/models/kenney-space-kit-LICENSE.txt": "\t\n\n\tSpace Kit (2.0)\n\n\tCreated/distributed by Kenney (www.kenney.nl)\n\tCreation date: 27-08-2020 14:20\n\n\t\t\t------------------------------\n\n\tLicense: (Creative Commons Zero, CC0)\n\thttp://creativecommons.org/publicdomain/zero/1.0/\n\n\tThis content is free to use in personal, educational and commercial projects.\n\n\tSupport us by crediting Kenney or www.kenney.nl (this is not mandatory)\n\n\t\t\t------------------------------\n\n\tDonate:   http://support.kenney.nl\n\tRequest:  http://request.kenney.nl\n\tPatreon:  http://patreon.com/kenney/\n\n\tFollow on Twitter for updates:\n\thttp://twitter.com/KenneyNL"
+  },
+  "benchmark_driver": "harness/adapters/ext_js_asteroid_fleet/adapter.mjs",
+  "benchmark_driver_sha256": "sha256:524767c9bfd51ba51328ac51b7ebe5bb660d0094662ea5bbdafd163dddc5f3c8",
+  "bundle_sha256": "sha256:afc428fcf8f2c13f92c303bfe135eafc5b290f83c35a0eb70056d2448c13b5d4",
+  "harness_sha256": "sha256:4c935c9a6e36c057d35862d002e6ce1e2af48658303930cfe5f0df811b9fc666",
+  "chromium": "161.0.8219.4",
+  "headless": true,
+  "offline": true,
+  "silent": true,
+  "artifacts": "selected PNGs only",
+  "actions_sha256": "sha256:0b1d41a6daf8198dc3b904abfbfa1bebf62c24972376273f9e655c8ca06e2f92",
+  "actions_consumed": 240,
+  "terminal": {
+    "tick": 7200,
+    "system_id": 8,
+    "tier": 3,
+    "furthest_tier": 3,
+    "credits": 84060.4,
+    "credits_earned": 1314428.4,
+    "ore_value_delivered": 1615255,
+    "income_avg": 2675.97,
+    "rp_500k": 3,
+    "ships_total": 68,
+    "ship_counts": {
+      "drone": 49,
+      "barge": 4,
+      "hauler": 4,
+      "fighter": 9,
+      "scout": 1,
+      "repair": 1,
+      "harvester": 0
+    },
+    "ships_lost": 78,
+    "hangars": 5,
+    "slots": 95,
+    "refinery": 5,
+    "energy": 149.9,
+    "ore_buffered": 4458.33,
+    "hull": 2000,
+    "jumps_count": 6,
+    "tiers_reached": {
+      "1": 0,
+      "2": 99.1,
+      "3": 178.1
+    },
+    "actions_sha256": "sha256:0b1d41a6daf8198dc3b904abfbfa1bebf62c24972376273f9e655c8ca06e2f92"
+  },
+  "score": 1615255,
+  "level_id": "deep_space_12m_seed1337",
+  "seed": 1337,
+  "tick_rate_hz": 10,
+  "leaderboard_frames_or_moves": 7200,
+  "updates": 7200,
+  "passes": [
+    {
+      "trace_sha256": "sha256:a9bbcf379b87482abdf3c53a12d16e4af00938607187302b73518ca2bdc191af",
+      "observed_hash": "sha256:560ca67a6ab33a6d19d67323cf1e48333a7adc67e6177f1de95082b309e83bb3",
+      "png_sha256": [
+        "sha256:7a08f4ee4fe8867727af4e2801084d984fa89bd3eb5f30dbd48030220bbfab34",
+        "sha256:b8dbef67c5096ff63c5d6b6f0918898404d6bd384f32e22ef834fd0293e19f75",
+        "sha256:6ca685b2ebc3eb000b00b3250c759b121bfe82623a66b573cb74622462dfc208",
+        "sha256:5bbf155e89089f446f4a00ee6ed13725511f1b505fdea9f6f2a31b6b7eee5761",
+        "sha256:4d54bb8dbe74736ca24c17a1d4bce6398bfaa750c3a8cb01e527044a140c683b",
+        "sha256:893538180f26e76ae0668d03e0d37a8185209010557be2211943ad44f095fb27",
+        "sha256:af86b85b0766bd02277d56c17b165958beb76ed9f75d8529e5d4b757ad95d412",
+        "sha256:cc417bf384819d61ceeda1edb5232bdd2cb07b1bf5a518048ac6424e2e6cbb5c",
+        "sha256:4a8740285ccac5194df6cb42b66725c15d42f34213cb2e155adbd46502156c02",
+        "sha256:971bfae6fb3f2d7bf3cd12954ed611774c2c9173395258f2faf80052f5512d51",
+        "sha256:a904dea9fe47814d6657460722283e8da4e4abb16fa1a29e8f481f4e4e92476e",
+        "sha256:ae7397fdc3757fb9f6449e06eeeb3bf1f480be10437a966a032f4e41661cfc04"
+      ],
+      "requests_blocked": []
+    },
+    {
+      "trace_sha256": "sha256:a9bbcf379b87482abdf3c53a12d16e4af00938607187302b73518ca2bdc191af",
+      "observed_hash": "sha256:560ca67a6ab33a6d19d67323cf1e48333a7adc67e6177f1de95082b309e83bb3",
+      "png_sha256": [
+        "sha256:7a08f4ee4fe8867727af4e2801084d984fa89bd3eb5f30dbd48030220bbfab34",
+        "sha256:b8dbef67c5096ff63c5d6b6f0918898404d6bd384f32e22ef834fd0293e19f75",
+        "sha256:6ca685b2ebc3eb000b00b3250c759b121bfe82623a66b573cb74622462dfc208",
+        "sha256:5bbf155e89089f446f4a00ee6ed13725511f1b505fdea9f6f2a31b6b7eee5761",
+        "sha256:4d54bb8dbe74736ca24c17a1d4bce6398bfaa750c3a8cb01e527044a140c683b",
+        "sha256:893538180f26e76ae0668d03e0d37a8185209010557be2211943ad44f095fb27",
+        "sha256:af86b85b0766bd02277d56c17b165958beb76ed9f75d8529e5d4b757ad95d412",
+        "sha256:cc417bf384819d61ceeda1edb5232bdd2cb07b1bf5a518048ac6424e2e6cbb5c",
+        "sha256:4a8740285ccac5194df6cb42b66725c15d42f34213cb2e155adbd46502156c02",
+        "sha256:971bfae6fb3f2d7bf3cd12954ed611774c2c9173395258f2faf80052f5512d51",
+        "sha256:a904dea9fe47814d6657460722283e8da4e4abb16fa1a29e8f481f4e4e92476e",
+        "sha256:ae7397fdc3757fb9f6449e06eeeb3bf1f480be10437a966a032f4e41661cfc04"
+      ],
+      "requests_blocked": []
+    }
+  ],
+  "stills": [
+    {
+      "n": 210,
+      "facts": {
+        "n": 210,
+        "system": 0,
+        "name": "Kestrel III",
+        "tier": 1,
+        "ships": 6,
+        "ore": 466.86,
+        "pirates": 0,
+        "fx": [],
+        "lost": 0,
+        "warp": null,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [
+          [
+            71,
+            "drone",
+            "mining"
+          ],
+          [
+            72,
+            "drone",
+            "mining"
+          ],
+          [
+            73,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            74,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            75,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            76,
+            "drone",
+            "mining"
+          ]
+        ],
+        "state_sha256": "sha256:51c0480ace668fa32169d13198463a75a42c919108e3306c6ab289f027ac9416"
+      },
+      "sha256": "sha256:7a08f4ee4fe8867727af4e2801084d984fa89bd3eb5f30dbd48030220bbfab34",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 520,
+      "facts": {
+        "n": 520,
+        "system": 0,
+        "name": "Kestrel III",
+        "tier": 1,
+        "ships": 9,
+        "ore": 1597.95,
+        "pirates": 0,
+        "fx": [],
+        "lost": 0,
+        "warp": 3.655409308578328e-14,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [],
+        "state_sha256": "sha256:e5fabf58e1e86a4f14a1f782dafff15f7f13670aec1e1c887973f4a538c63ea2"
+      },
+      "sha256": "sha256:b8dbef67c5096ff63c5d6b6f0918898404d6bd384f32e22ef834fd0293e19f75",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 756,
+      "facts": {
+        "n": 756,
+        "system": 1,
+        "name": "Lumen II",
+        "tier": 1,
+        "ships": 13,
+        "ore": 2869.53,
+        "pirates": 0,
+        "fx": [],
+        "lost": 0,
+        "warp": null,
+        "hull": 2000,
+        "focus": 71,
+        "shipsInFlight": [
+          [
+            71,
+            "drone",
+            "mining"
+          ],
+          [
+            72,
+            "drone",
+            "mining"
+          ],
+          [
+            73,
+            "drone",
+            "mining"
+          ],
+          [
+            74,
+            "drone",
+            "mining"
+          ],
+          [
+            75,
+            "drone",
+            "mining"
+          ],
+          [
+            76,
+            "drone",
+            "mining"
+          ],
+          [
+            77,
+            "barge",
+            "station"
+          ],
+          [
+            79,
+            "scout",
+            "toAsteroid"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            162,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            163,
+            "drone",
+            "mining"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ]
+        ],
+        "state_sha256": "sha256:b7fef68a0ae4a705c4aa03edc746d1c1ff2b0b974d0924551c00244fd2f8a31b"
+      },
+      "sha256": "sha256:6ca685b2ebc3eb000b00b3250c759b121bfe82623a66b573cb74622462dfc208",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 1260,
+      "facts": {
+        "n": 1260,
+        "system": 2,
+        "name": "Harrow III",
+        "tier": 2,
+        "ships": 18,
+        "ore": 9744.5,
+        "pirates": 0,
+        "fx": [],
+        "lost": 1,
+        "warp": null,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [
+          [
+            71,
+            "drone",
+            "mining"
+          ],
+          [
+            72,
+            "drone",
+            "mining"
+          ],
+          [
+            73,
+            "drone",
+            "mining"
+          ],
+          [
+            74,
+            "drone",
+            "mining"
+          ],
+          [
+            75,
+            "drone",
+            "mining"
+          ],
+          [
+            76,
+            "drone",
+            "mining"
+          ],
+          [
+            79,
+            "scout",
+            "patrol"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            162,
+            "drone",
+            "mining"
+          ],
+          [
+            163,
+            "drone",
+            "mining"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            165,
+            "drone",
+            "mining"
+          ],
+          [
+            230,
+            "barge",
+            "station"
+          ],
+          [
+            231,
+            "fighter",
+            "patrol"
+          ],
+          [
+            232,
+            "fighter",
+            "patrol"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ]
+        ],
+        "state_sha256": "sha256:346f112d543783fde318beb4ee8786709b9a65eca97ae72d21b6b9a039745da0"
+      },
+      "sha256": "sha256:5bbf155e89089f446f4a00ee6ed13725511f1b505fdea9f6f2a31b6b7eee5761",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 1830,
+      "facts": {
+        "n": 1830,
+        "system": 6,
+        "name": "Orrery III",
+        "tier": 3,
+        "ships": 22,
+        "ore": 14487.78,
+        "pirates": 0,
+        "fx": [],
+        "lost": 1,
+        "warp": 12.00000000000001,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [],
+        "state_sha256": "sha256:d3ffdf92bcb3d7c0faccd91bf2956232fe7d05d5beb374f8622fb372ff78b0b5"
+      },
+      "sha256": "sha256:4d54bb8dbe74736ca24c17a1d4bce6398bfaa750c3a8cb01e527044a140c683b",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 2130,
+      "facts": {
+        "n": 2130,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 34,
+        "ore": 30519.88,
+        "pirates": 0,
+        "fx": [],
+        "lost": 1,
+        "warp": null,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [
+          [
+            71,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            72,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            73,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            74,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            75,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            76,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            79,
+            "scout",
+            "patrol"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            162,
+            "drone",
+            "mining"
+          ],
+          [
+            163,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            165,
+            "drone",
+            "mining"
+          ],
+          [
+            230,
+            "barge",
+            "idle"
+          ],
+          [
+            231,
+            "fighter",
+            "patrol"
+          ],
+          [
+            232,
+            "fighter",
+            "patrol"
+          ],
+          [
+            233,
+            "repair",
+            "repairing"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ],
+          [
+            464,
+            "drone",
+            "mining"
+          ],
+          [
+            465,
+            "barge",
+            "station"
+          ],
+          [
+            467,
+            "drone",
+            "mining"
+          ],
+          [
+            544,
+            "drone",
+            "mining"
+          ],
+          [
+            545,
+            "fighter",
+            "patrol"
+          ],
+          [
+            546,
+            "drone",
+            "mining"
+          ],
+          [
+            547,
+            "drone",
+            "mining"
+          ],
+          [
+            548,
+            "drone",
+            "mining"
+          ],
+          [
+            549,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            551,
+            "fighter",
+            "patrol"
+          ]
+        ],
+        "state_sha256": "sha256:3ad8ec1bc2935c53dac7c3c0f233721e2a53f202953d5ac136894995e9eeb5fc"
+      },
+      "sha256": "sha256:893538180f26e76ae0668d03e0d37a8185209010557be2211943ad44f095fb27",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 2652,
+      "facts": {
+        "n": 2652,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 50,
+        "ore": 168693.89,
+        "pirates": 17,
+        "fx": [
+          "explosion",
+          "explosion",
+          "laser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "explosion"
+        ],
+        "lost": 9,
+        "warp": null,
+        "hull": 2000,
+        "focus": 231,
+        "shipsInFlight": [
+          [
+            71,
+            "drone",
+            "mining"
+          ],
+          [
+            72,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            75,
+            "drone",
+            "mining"
+          ],
+          [
+            76,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            78,
+            "hauler",
+            "toDropoff"
+          ],
+          [
+            79,
+            "scout",
+            "toAsteroid"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            163,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            165,
+            "drone",
+            "mining"
+          ],
+          [
+            231,
+            "fighter",
+            "attack"
+          ],
+          [
+            232,
+            "fighter",
+            "attack"
+          ],
+          [
+            233,
+            "repair",
+            "repairing"
+          ],
+          [
+            234,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            464,
+            "drone",
+            "mining"
+          ],
+          [
+            466,
+            "hauler",
+            "toDropoff"
+          ],
+          [
+            467,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            544,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            545,
+            "fighter",
+            "attack"
+          ],
+          [
+            546,
+            "drone",
+            "mining"
+          ],
+          [
+            547,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            548,
+            "drone",
+            "mining"
+          ],
+          [
+            549,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            550,
+            "drone",
+            "mining"
+          ],
+          [
+            552,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            553,
+            "drone",
+            "mining"
+          ],
+          [
+            554,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            555,
+            "drone",
+            "mining"
+          ],
+          [
+            556,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            557,
+            "barge",
+            "station"
+          ],
+          [
+            560,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            561,
+            "drone",
+            "mining"
+          ],
+          [
+            562,
+            "drone",
+            "mining"
+          ],
+          [
+            563,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            565,
+            "fighter",
+            "attack"
+          ],
+          [
+            566,
+            "drone",
+            "mining"
+          ],
+          [
+            567,
+            "drone",
+            "mining"
+          ],
+          [
+            568,
+            "drone",
+            "mining"
+          ],
+          [
+            569,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            570,
+            "drone",
+            "mining"
+          ],
+          [
+            571,
+            "fighter",
+            "attack"
+          ],
+          [
+            572,
+            "drone",
+            "mining"
+          ],
+          [
+            573,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            594,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            595,
+            "drone",
+            "mining"
+          ],
+          [
+            596,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            597,
+            "drone",
+            "mining"
+          ]
+        ],
+        "state_sha256": "sha256:d250c4f612ee54dac7c706ca858b21c08cd9fd60e24c0aacd2b8dba0ce565090"
+      },
+      "sha256": "sha256:af86b85b0766bd02277d56c17b165958beb76ed9f75d8529e5d4b757ad95d412",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 3058,
+      "facts": {
+        "n": 3058,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 57,
+        "ore": 247432.3,
+        "pirates": 5,
+        "fx": [
+          "explosion",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "laser",
+          "laser",
+          "laser",
+          "laser",
+          "laser",
+          "laser"
+        ],
+        "lost": 40,
+        "warp": null,
+        "hull": 2000,
+        "focus": 545,
+        "shipsInFlight": [
+          [
+            79,
+            "scout",
+            "patrol"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ],
+          [
+            545,
+            "fighter",
+            "attack"
+          ],
+          [
+            554,
+            "drone",
+            "mining"
+          ],
+          [
+            607,
+            "fighter",
+            "attack"
+          ],
+          [
+            608,
+            "fighter",
+            "attack"
+          ],
+          [
+            611,
+            "fighter",
+            "attack"
+          ],
+          [
+            622,
+            "fighter",
+            "attack"
+          ],
+          [
+            623,
+            "fighter",
+            "attack"
+          ],
+          [
+            627,
+            "hauler",
+            "retreat"
+          ],
+          [
+            628,
+            "hauler",
+            "toDropoff"
+          ],
+          [
+            629,
+            "drone",
+            "mining"
+          ],
+          [
+            630,
+            "drone",
+            "mining"
+          ],
+          [
+            631,
+            "drone",
+            "mining"
+          ],
+          [
+            633,
+            "hauler",
+            "toDropoff"
+          ]
+        ],
+        "state_sha256": "sha256:43e508e21672031c8e4e5cb9623377959a4938629c0efed6c97c9be0d80c0900"
+      },
+      "sha256": "sha256:cc417bf384819d61ceeda1edb5232bdd2cb07b1bf5a518048ac6424e2e6cbb5c",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 3924,
+      "facts": {
+        "n": 3924,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 63,
+        "ore": 496413.65,
+        "pirates": 15,
+        "fx": [
+          "explosion",
+          "explosion",
+          "laser",
+          "laser",
+          "laser",
+          "laser",
+          "turretLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser"
+        ],
+        "lost": 51,
+        "warp": null,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [
+          [
+            72,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            76,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            79,
+            "scout",
+            "patrol"
+          ],
+          [
+            161,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            163,
+            "drone",
+            "mining"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            233,
+            "repair",
+            "retreat"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ],
+          [
+            544,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            545,
+            "fighter",
+            "attack"
+          ],
+          [
+            546,
+            "drone",
+            "mining"
+          ],
+          [
+            549,
+            "drone",
+            "mining"
+          ],
+          [
+            553,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            554,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            555,
+            "drone",
+            "mining"
+          ],
+          [
+            560,
+            "drone",
+            "mining"
+          ],
+          [
+            561,
+            "drone",
+            "mining"
+          ],
+          [
+            562,
+            "drone",
+            "mining"
+          ],
+          [
+            566,
+            "drone",
+            "mining"
+          ],
+          [
+            568,
+            "drone",
+            "mining"
+          ],
+          [
+            570,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            594,
+            "drone",
+            "mining"
+          ],
+          [
+            596,
+            "drone",
+            "mining"
+          ],
+          [
+            597,
+            "drone",
+            "mining"
+          ],
+          [
+            599,
+            "barge",
+            "station"
+          ],
+          [
+            607,
+            "fighter",
+            "attack"
+          ],
+          [
+            612,
+            "drone",
+            "mining"
+          ],
+          [
+            613,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            614,
+            "drone",
+            "mining"
+          ],
+          [
+            618,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            620,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            621,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            624,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            625,
+            "drone",
+            "mining"
+          ],
+          [
+            626,
+            "drone",
+            "mining"
+          ],
+          [
+            629,
+            "drone",
+            "mining"
+          ],
+          [
+            630,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            631,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            633,
+            "hauler",
+            "toDropoff"
+          ],
+          [
+            634,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            635,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            636,
+            "drone",
+            "mining"
+          ],
+          [
+            637,
+            "drone",
+            "mining"
+          ],
+          [
+            638,
+            "drone",
+            "mining"
+          ],
+          [
+            658,
+            "fighter",
+            "attack"
+          ],
+          [
+            660,
+            "barge",
+            "station"
+          ],
+          [
+            661,
+            "drone",
+            "mining"
+          ],
+          [
+            662,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            663,
+            "drone",
+            "mining"
+          ],
+          [
+            665,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            667,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            669,
+            "barge",
+            "station"
+          ],
+          [
+            670,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            689,
+            "fighter",
+            "attack"
+          ],
+          [
+            690,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            691,
+            "fighter",
+            "attack"
+          ],
+          [
+            692,
+            "fighter",
+            "attack"
+          ],
+          [
+            695,
+            "fighter",
+            "attack"
+          ]
+        ],
+        "state_sha256": "sha256:ca7ed68834979c1e30219352249822860194e50ea9ee126c78fb2e88f86b1f20"
+      },
+      "sha256": "sha256:4a8740285ccac5194df6cb42b66725c15d42f34213cb2e155adbd46502156c02",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 4638,
+      "facts": {
+        "n": 4638,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 63,
+        "ore": 594451.78,
+        "pirates": 15,
+        "fx": [
+          "explosion",
+          "laser",
+          "laser",
+          "pirateLaser",
+          "pirateLaser",
+          "repair",
+          "laser",
+          "laser",
+          "laser",
+          "laser",
+          "turretLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser"
+        ],
+        "lost": 56,
+        "warp": null,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [
+          [
+            72,
+            "drone",
+            "mining"
+          ],
+          [
+            76,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            79,
+            "scout",
+            "patrol"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            163,
+            "drone",
+            "mining"
+          ],
+          [
+            164,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            233,
+            "repair",
+            "repairing"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ],
+          [
+            544,
+            "drone",
+            "mining"
+          ],
+          [
+            545,
+            "fighter",
+            "attack"
+          ],
+          [
+            546,
+            "drone",
+            "mining"
+          ],
+          [
+            549,
+            "drone",
+            "mining"
+          ],
+          [
+            553,
+            "drone",
+            "mining"
+          ],
+          [
+            554,
+            "drone",
+            "mining"
+          ],
+          [
+            555,
+            "drone",
+            "mining"
+          ],
+          [
+            560,
+            "drone",
+            "mining"
+          ],
+          [
+            561,
+            "drone",
+            "idle"
+          ],
+          [
+            562,
+            "drone",
+            "mining"
+          ],
+          [
+            566,
+            "drone",
+            "mining"
+          ],
+          [
+            568,
+            "drone",
+            "mining"
+          ],
+          [
+            570,
+            "drone",
+            "mining"
+          ],
+          [
+            594,
+            "drone",
+            "mining"
+          ],
+          [
+            596,
+            "drone",
+            "mining"
+          ],
+          [
+            597,
+            "drone",
+            "mining"
+          ],
+          [
+            607,
+            "fighter",
+            "attack"
+          ],
+          [
+            612,
+            "drone",
+            "mining"
+          ],
+          [
+            613,
+            "drone",
+            "mining"
+          ],
+          [
+            614,
+            "drone",
+            "mining"
+          ],
+          [
+            618,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            620,
+            "drone",
+            "mining"
+          ],
+          [
+            621,
+            "drone",
+            "mining"
+          ],
+          [
+            622,
+            "fighter",
+            "attack"
+          ],
+          [
+            624,
+            "drone",
+            "mining"
+          ],
+          [
+            626,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            629,
+            "drone",
+            "mining"
+          ],
+          [
+            630,
+            "drone",
+            "mining"
+          ],
+          [
+            633,
+            "hauler",
+            "toBarge"
+          ],
+          [
+            634,
+            "drone",
+            "mining"
+          ],
+          [
+            635,
+            "drone",
+            "mining"
+          ],
+          [
+            636,
+            "drone",
+            "mining"
+          ],
+          [
+            637,
+            "drone",
+            "mining"
+          ],
+          [
+            638,
+            "drone",
+            "mining"
+          ],
+          [
+            658,
+            "fighter",
+            "attack"
+          ],
+          [
+            661,
+            "drone",
+            "mining"
+          ],
+          [
+            662,
+            "drone",
+            "mining"
+          ],
+          [
+            663,
+            "drone",
+            "mining"
+          ],
+          [
+            665,
+            "drone",
+            "mining"
+          ],
+          [
+            667,
+            "drone",
+            "mining"
+          ],
+          [
+            670,
+            "drone",
+            "mining"
+          ],
+          [
+            689,
+            "fighter",
+            "attack"
+          ],
+          [
+            690,
+            "drone",
+            "mining"
+          ],
+          [
+            691,
+            "fighter",
+            "attack"
+          ],
+          [
+            694,
+            "barge",
+            "station"
+          ],
+          [
+            695,
+            "fighter",
+            "attack"
+          ],
+          [
+            698,
+            "barge",
+            "station"
+          ],
+          [
+            701,
+            "barge",
+            "station"
+          ],
+          [
+            703,
+            "barge",
+            "station"
+          ]
+        ],
+        "state_sha256": "sha256:f0921f82ade8ea3d69cf15549d95c49fc74d8f27a0e300f38b7eb929f7e212c6"
+      },
+      "sha256": "sha256:971bfae6fb3f2d7bf3cd12954ed611774c2c9173395258f2faf80052f5512d51",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 6044,
+      "facts": {
+        "n": 6044,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 68,
+        "ore": 1077972.57,
+        "pirates": 12,
+        "fx": [
+          "explosion",
+          "explosion",
+          "laser",
+          "laser",
+          "laser",
+          "laser",
+          "turretLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "pirateLaser",
+          "explosion",
+          "laser",
+          "laser",
+          "laser",
+          "pirateLaser",
+          "pirateLaser"
+        ],
+        "lost": 71,
+        "warp": null,
+        "hull": 2000,
+        "focus": 607,
+        "shipsInFlight": [
+          [
+            72,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            76,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            163,
+            "drone",
+            "mining"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            233,
+            "repair",
+            "repairing"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ],
+          [
+            544,
+            "drone",
+            "mining"
+          ],
+          [
+            545,
+            "fighter",
+            "attack"
+          ],
+          [
+            546,
+            "drone",
+            "mining"
+          ],
+          [
+            549,
+            "drone",
+            "mining"
+          ],
+          [
+            553,
+            "drone",
+            "mining"
+          ],
+          [
+            554,
+            "drone",
+            "mining"
+          ],
+          [
+            555,
+            "drone",
+            "toDropoff"
+          ],
+          [
+            560,
+            "drone",
+            "mining"
+          ],
+          [
+            562,
+            "drone",
+            "mining"
+          ],
+          [
+            566,
+            "drone",
+            "toDropoff"
+          ],
+          [
+            568,
+            "drone",
+            "mining"
+          ],
+          [
+            570,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            594,
+            "drone",
+            "mining"
+          ],
+          [
+            596,
+            "drone",
+            "mining"
+          ],
+          [
+            597,
+            "drone",
+            "mining"
+          ],
+          [
+            607,
+            "fighter",
+            "attack"
+          ],
+          [
+            612,
+            "drone",
+            "mining"
+          ],
+          [
+            613,
+            "drone",
+            "mining"
+          ],
+          [
+            614,
+            "drone",
+            "mining"
+          ],
+          [
+            618,
+            "drone",
+            "mining"
+          ],
+          [
+            620,
+            "drone",
+            "mining"
+          ],
+          [
+            621,
+            "drone",
+            "mining"
+          ],
+          [
+            625,
+            "drone",
+            "mining"
+          ],
+          [
+            626,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            629,
+            "drone",
+            "mining"
+          ],
+          [
+            630,
+            "drone",
+            "mining"
+          ],
+          [
+            631,
+            "drone",
+            "mining"
+          ],
+          [
+            633,
+            "hauler",
+            "toBarge"
+          ],
+          [
+            634,
+            "drone",
+            "mining"
+          ],
+          [
+            635,
+            "drone",
+            "mining"
+          ],
+          [
+            636,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            637,
+            "drone",
+            "mining"
+          ],
+          [
+            638,
+            "drone",
+            "mining"
+          ],
+          [
+            658,
+            "fighter",
+            "attack"
+          ],
+          [
+            661,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            662,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            663,
+            "drone",
+            "mining"
+          ],
+          [
+            665,
+            "drone",
+            "mining"
+          ],
+          [
+            667,
+            "drone",
+            "mining"
+          ],
+          [
+            670,
+            "drone",
+            "mining"
+          ],
+          [
+            689,
+            "fighter",
+            "attack"
+          ],
+          [
+            690,
+            "drone",
+            "mining"
+          ],
+          [
+            695,
+            "fighter",
+            "attack"
+          ],
+          [
+            705,
+            "hauler",
+            "toBarge"
+          ],
+          [
+            776,
+            "barge",
+            "station"
+          ],
+          [
+            780,
+            "drone",
+            "mining"
+          ],
+          [
+            783,
+            "barge",
+            "retreat"
+          ],
+          [
+            787,
+            "barge",
+            "station"
+          ],
+          [
+            788,
+            "drone",
+            "mining"
+          ],
+          [
+            790,
+            "barge",
+            "station"
+          ],
+          [
+            828,
+            "fighter",
+            "attack"
+          ],
+          [
+            829,
+            "fighter",
+            "attack"
+          ],
+          [
+            830,
+            "fighter",
+            "attack"
+          ],
+          [
+            831,
+            "drone",
+            "mining"
+          ],
+          [
+            832,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            833,
+            "fighter",
+            "attack"
+          ]
+        ],
+        "state_sha256": "sha256:3bf80dd10b72d1c4f1c05c126b5215a3f8236def5f2c46aa2afc80b71113360c"
+      },
+      "sha256": "sha256:a904dea9fe47814d6657460722283e8da4e4abb16fa1a29e8f481f4e4e92476e",
+      "size": [
+        1280,
+        800
+      ]
+    },
+    {
+      "n": 7200,
+      "facts": {
+        "n": 7200,
+        "system": 8,
+        "name": "Nadir III",
+        "tier": 3,
+        "ships": 68,
+        "ore": 1615255,
+        "pirates": 0,
+        "fx": [],
+        "lost": 78,
+        "warp": null,
+        "hull": 2000,
+        "focus": null,
+        "shipsInFlight": [
+          [
+            72,
+            "drone",
+            "mining"
+          ],
+          [
+            76,
+            "drone",
+            "mining"
+          ],
+          [
+            79,
+            "scout",
+            "patrol"
+          ],
+          [
+            161,
+            "drone",
+            "mining"
+          ],
+          [
+            163,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            164,
+            "drone",
+            "mining"
+          ],
+          [
+            234,
+            "drone",
+            "mining"
+          ],
+          [
+            544,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            545,
+            "fighter",
+            "patrol"
+          ],
+          [
+            546,
+            "drone",
+            "mining"
+          ],
+          [
+            549,
+            "drone",
+            "mining"
+          ],
+          [
+            553,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            554,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            555,
+            "drone",
+            "mining"
+          ],
+          [
+            560,
+            "drone",
+            "mining"
+          ],
+          [
+            562,
+            "drone",
+            "mining"
+          ],
+          [
+            566,
+            "drone",
+            "mining"
+          ],
+          [
+            568,
+            "drone",
+            "mining"
+          ],
+          [
+            570,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            594,
+            "drone",
+            "mining"
+          ],
+          [
+            596,
+            "drone",
+            "mining"
+          ],
+          [
+            597,
+            "drone",
+            "toCarrier"
+          ],
+          [
+            607,
+            "fighter",
+            "patrol"
+          ],
+          [
+            612,
+            "drone",
+            "mining"
+          ],
+          [
+            613,
+            "drone",
+            "mining"
+          ],
+          [
+            614,
+            "drone",
+            "mining"
+          ],
+          [
+            618,
+            "drone",
+            "mining"
+          ],
+          [
+            620,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            621,
+            "drone",
+            "mining"
+          ],
+          [
+            625,
+            "drone",
+            "mining"
+          ],
+          [
+            626,
+            "drone",
+            "mining"
+          ],
+          [
+            629,
+            "drone",
+            "mining"
+          ],
+          [
+            630,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            631,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            634,
+            "drone",
+            "mining"
+          ],
+          [
+            635,
+            "drone",
+            "mining"
+          ],
+          [
+            636,
+            "drone",
+            "mining"
+          ],
+          [
+            637,
+            "drone",
+            "mining"
+          ],
+          [
+            638,
+            "drone",
+            "mining"
+          ],
+          [
+            658,
+            "fighter",
+            "patrol"
+          ],
+          [
+            661,
+            "drone",
+            "mining"
+          ],
+          [
+            662,
+            "drone",
+            "mining"
+          ],
+          [
+            663,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            665,
+            "drone",
+            "mining"
+          ],
+          [
+            667,
+            "drone",
+            "mining"
+          ],
+          [
+            670,
+            "drone",
+            "toDropoff"
+          ],
+          [
+            689,
+            "fighter",
+            "patrol"
+          ],
+          [
+            690,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            695,
+            "fighter",
+            "patrol"
+          ],
+          [
+            780,
+            "drone",
+            "mining"
+          ],
+          [
+            788,
+            "drone",
+            "mining"
+          ],
+          [
+            828,
+            "fighter",
+            "patrol"
+          ],
+          [
+            829,
+            "fighter",
+            "patrol"
+          ],
+          [
+            830,
+            "fighter",
+            "patrol"
+          ],
+          [
+            831,
+            "drone",
+            "toDropoff"
+          ],
+          [
+            832,
+            "drone",
+            "mining"
+          ],
+          [
+            833,
+            "fighter",
+            "patrol"
+          ],
+          [
+            834,
+            "drone",
+            "toAsteroid"
+          ],
+          [
+            835,
+            "drone",
+            "mining"
+          ],
+          [
+            897,
+            "barge",
+            "idle"
+          ],
+          [
+            904,
+            "barge",
+            "idle"
+          ],
+          [
+            907,
+            "barge",
+            "station"
+          ],
+          [
+            911,
+            "barge",
+            "station"
+          ]
+        ],
+        "state_sha256": "sha256:ec9737b602a6022cd562d94515b10d45651c5e751180cca274c15603f4e128a0"
+      },
+      "sha256": "sha256:ae7397fdc3757fb9f6449e06eeeb3bf1f480be10437a966a032f4e41661cfc04",
+      "size": [
+        1280,
+        800
+      ]
+    }
+  ],
+  "models": [
+    "/models/foundry_barge.glb",
+    "/models/foundry_carrier.glb",
+    "/models/foundry_drone.glb",
+    "/models/foundry_fighter.glb",
+    "/models/foundry_harvester.glb",
+    "/models/foundry_hauler.glb",
+    "/models/foundry_pirate.glb",
+    "/models/foundry_repair.glb",
+    "/models/foundry_scout.glb",
+    "/models/meteor.glb"
+  ],
+  "jumps": [
+    {
+      "t": 52.1,
+      "to": 1,
+      "kind": "warp"
+    },
+    {
+      "t": 99.1,
+      "to": 2,
+      "kind": "warp"
+    },
+    {
+      "t": 146.1,
+      "to": 4,
+      "kind": "warp"
+    },
+    {
+      "t": 162.1,
+      "to": 5,
+      "kind": "warp"
+    },
+    {
+      "t": 178.1,
+      "to": 6,
+      "kind": "warp"
+    },
+    {
+      "t": 195.1,
+      "to": 8,
+      "kind": "warp"
+    }
+  ],
+  "node": "v26.3.0",
+  "core_sha256": "sha256:29fd6edafdcc9b88e52d9f8981ad35358b345ce230271595ab8b9533c1462973",
+  "snapshots": "Fixed upstream Node simulation plus leaderboard core, identical per-tick trace. Original Scene reads complete snapshots. Lossless serialization, verified before and after each draw.",
+  "browser_simulation_excluded": "Insufficient credits for buySlot at step 4730 in a separate browser-only test."
+}

@@ -1,0 +1,1201 @@
+{
+  "id": "ps-modality-1",
+  "run_file": "submissions/runs/ext_ps_b4_modality_bfs_optimal.json",
+  "game_id": "ext-puzzlescript-modality",
+  "source": "8abf7da0ba8a5d183751933387fb23f2be890999",
+  "run_sha256": "sha256:02021cd3077ec39a80bcbdb13fd0a52b67ee404b966cf886c45c448414750324",
+  "determinism_hash": "sha256:bc48113ee4e0471164841955b513dec6725274ad0a313823b12d2de530cd743f",
+  "coverage": "game",
+  "pixel": true,
+  "unit": "步",
+  "upstream": "increpare/PuzzleScript",
+  "demo": "src/demo/modality.txt",
+  "game": {
+    "title": "Modality",
+    "author": "Sean Barrett",
+    "homepage": "www.silverspaceship.com",
+    "background_color": "#603060",
+    "noaction": "true"
+  },
+  "version_blobs_sha256": {
+    "src/play.html": "sha256:dab07e9b6b500c4c9115e987fb76a72f6040e1a6f243e93b9b3f7c573dd0c683",
+    "src/js/storagewrapper.js": "sha256:3b6b3dfee738beefa33ed0d38a3c26b16557c45a59378cf382f62b270bf41014",
+    "src/js/bitvec.js": "sha256:51e1fdd82fc4f82e509d09da47659867152cf1d406629b1384269f7d4dfbab3f",
+    "src/js/level.js": "sha256:7db48c669bdb1e9a0d40eb737388e95ca3e2c2e022e23d71eb4e5a13dd882271",
+    "src/js/languageConstants.js": "sha256:f27bdd46e37efb3d2f37150f3438c4e635a0d2186b256229f5a940e05d8e72c6",
+    "src/js/globalVariables.js": "sha256:465639a043101949663de0d15ee41b360969a65d5c575b6da2de064c55113643",
+    "src/js/debug_off.js": "sha256:c266567e963d3039c3633cb03651a01e27a5fa46ccebfcb62cd17a1f6d6b603f",
+    "src/js/font.js": "sha256:da17f798ddf0b4a1d6a778396c96d0d2f3eaf7511d0e3bf8fdfa83fda9f436eb",
+    "src/js/rng.js": "sha256:9570e7354eb86fe13f22c1e74c258c5e0e39fd8b69e117096463be8d8612b723",
+    "src/js/riffwave.js": "sha256:960e4337169f9db67af4131c8d696c1c7282b41ed9796798301553a4ea3b6924",
+    "src/js/sfxr.js": "sha256:b4707692c61d42ceebf8063fffda92933b1e032d9fe75251e51b27a6f4401b87",
+    "src/js/codemirror/stringstream.js": "sha256:78947b75195ee9b03d09c0bc9e6008e9821a76ed3414c9355f6ab2b056f89b2b",
+    "src/js/colors.js": "sha256:b842cef3c8252d430aaa500269a0c6f19d57ea5697de88f679b553b2e084a798",
+    "src/js/graphics.js": "sha256:9db8f8191ffa5af16b3e082d1c4bacf10a91ab2d76652863a165221510541ec7",
+    "src/js/engine.js": "sha256:ec86cc467b953e259c923a1cd1a9aa443d4fe2506d3bf2f2bf7c05a4c17b2fd9",
+    "src/js/parser.js": "sha256:921cb6336e64fda731f7564456821364f13c2ad4564e45b4b297d7a578aec135",
+    "src/js/compiler.js": "sha256:b256942cf44f87c0bfece7316c6cc7f16935eb0bda33b18e45226f5225fb3da4",
+    "src/js/debug.js": "sha256:7242fc2e5ce4c63a2d62981edafbe82ef80c20719e1ffbcc0a05608b28f091de",
+    "src/js/colorhelpers.js": "sha256:cfefd6f524866fe1c07cf2e2b448e66b858bd5ceadcef948fe03e2a69ed9e53e",
+    "src/js/soundbar.js": "sha256:8dc24f1d4f2d14b44fcbb0a2bddd5c572252e478e6d26af8350364ab59457b86",
+    "src/demo/modality.txt": "sha256:0de82d74bf75a817991f2047c98956459e0c5fd50dd7fc22e87ccc628a4f8292"
+  },
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "renderer": "src/js/graphics.js canvasResize / redraw -> gameCanvas.toDataURL(image/png), no overlays, crop or postprocessing",
+  "script_order": [
+    "js/storagewrapper.js",
+    "js/bitvec.js",
+    "js/level.js",
+    "js/languageConstants.js",
+    "js/globalVariables.js",
+    "js/debug_off.js",
+    "js/font.js",
+    "js/rng.js",
+    "js/riffwave.js",
+    "js/sfxr.js",
+    "js/codemirror/stringstream.js",
+    "js/colors.js",
+    "js/graphics.js",
+    "js/engine.js",
+    "js/parser.js",
+    "js/compiler.js"
+  ],
+  "adapter": "harness/adapters/ext_puzzlescript/adapter.mjs",
+  "adapter_sha256": "sha256:2b1078d5c1b30e3f85c8efd0235cc71a00b35ca4478f6c390d9becf9e8341a17",
+  "level_index": 1,
+  "seed": 42,
+  "actions": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    1,
+    1,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "board": [
+    5,
+    5
+  ],
+  "viewport": [
+    5,
+    5
+  ],
+  "state_encoding": "base64 of level.objects bytes; digest UTF8 init:<base64> LF, then <zero-based index>:<action>:<base64> LF. objects in images use 1-based x,y.",
+  "object_names": [
+    "background",
+    "white",
+    "black",
+    "grey",
+    "target",
+    "player",
+    "crate"
+  ],
+  "adapter_hash": "sha256:bc48113ee4e0471164841955b513dec6725274ad0a313823b12d2de530cd743f",
+  "observed_hash": "sha256:bc48113ee4e0471164841955b513dec6725274ad0a313823b12d2de530cd743f",
+  "final_state_hash": "sha256:40b0f6a539cb1afdc13182fab0a4427998c62501ced3a84d05b983fa52506fc9",
+  "won": true,
+  "matched_all_states": true,
+  "steps": [
+    {
+      "n": 0,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAAjAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:c6d8f7339efc5efbe30b65ac88514ddc5b8419711bf6c1b71e9a1ff42ee16467"
+    },
+    {
+      "n": 1,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAIwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:acc4215be65890da6053e540165d05e2e114d5eb3a535677848d0a9159b785a9"
+    },
+    {
+      "n": 2,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAACMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:2e89ec34514ba44c348545b9d5736484d66aa10f5cc95423acc6b67a709bc61d"
+    },
+    {
+      "n": 3,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAAjAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:01c01e2ef726b009a012e63f1a09914437e070d27d10f3d81901f24e28b92ded"
+    },
+    {
+      "n": 4,
+      "again": 0,
+      "won": false,
+      "key": "IwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:df5b82cfca52b05f08cc02a9c6c198aa40952f8ca37c1f3905cd127b50c60d59"
+    },
+    {
+      "n": 5,
+      "again": 0,
+      "won": false,
+      "key": "AwAAACMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:1dca9c6a8c939a38917c2c7935a597010049feb395c67e4bbbc5db315c78c259"
+    },
+    {
+      "n": 6,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAAzAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:3d2ff5c83df00b1cd73dacc45a38c7e5571a61955e3e7e906631d9da5ff07921"
+    },
+    {
+      "n": 7,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAIwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:1d22329f1de4f49d92b1353584120e1c7f6118a27dc1220df7f608edfa248734"
+    },
+    {
+      "n": 8,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAApAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:16a4cba0100d8adb81e87e290f5bfb61ba39e6d9438a974845909d4b897ac99f"
+    },
+    {
+      "n": 9,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAACUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:490d80b7721e9c6e133cdac1c85c43af5729569119dc27933f6103adc21ba666"
+    },
+    {
+      "n": 10,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAAJQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:8f0f4551e990242836f9bde68bf88f1f97aab327fd981e8aecdc74f3a1903585"
+    },
+    {
+      "n": 11,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAlAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:850ab4fd70c2622188b479882275de9ac6e3a539d646b79dd4d9e5686be2a6a7"
+    },
+    {
+      "n": 12,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAABFAAAAAwAAAAUAAAADAAAAAwAAACUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:8a0c07699ec197f671d81b9a67d88c73cc01d24291f2b8fc8fbf2bf277109049"
+    },
+    {
+      "n": 13,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAAMAAAATAAAAAwAAAAMAAAADAAAARQAAAAMAAAAJAAAAAwAAAAMAAAAlAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:666bce261aa994b1f0963d6905b809da7b5fee829c7f83f8527636b22c4816fd"
+    },
+    {
+      "n": 14,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAAJQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:a8e023ebbb28b0d41b4186e3ee4563986f80096d6a4ee67824baf10d800bac4c"
+    },
+    {
+      "n": 15,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAlAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:a403d3fd9d8f8a33627d3bb05f244f6f3b8e518fc72931a1bbb07dc1ae63ed17"
+    },
+    {
+      "n": 16,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAACUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:a2193c612abcea245f6e7addbca47af4657a2b5877a3c32358a1dbc70b92a6b0"
+    },
+    {
+      "n": 17,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAlAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:2ff6ca4ca4b3ba839378b1191b7810bb990bea99db6ede1e98a51fc1574c34f9"
+    },
+    {
+      "n": 18,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAAJQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:750744d8761b1e94e86cd563c79f423fe708ee9ac97b8493a34af578db99d43f"
+    },
+    {
+      "n": 19,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAACUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:80648b8e282b2d0b06ed3cae2c08fea593352763140ac70df3453055cceee274"
+    },
+    {
+      "n": 20,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAApAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:409aa43eaf43317ee6db6081c760f9eaa47519b95882f9016cc9631ebb69fd53"
+    },
+    {
+      "n": 21,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAIwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:12999bcb0a9c098b9c2ce60fef47e79128ce7a62c4b505c57d3391f4483c73c2"
+    },
+    {
+      "n": 22,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAAjAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:d26cf1c7f2f19f269b341bc40cdd1e34c516d0169b8776fb48577cc05662539e"
+    },
+    {
+      "n": 23,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAACMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:c31f2d0e69d3b3057a441f696afdb69548fe1c987b153c6942b9cee6e0183bf7"
+    },
+    {
+      "n": 24,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAIwAAAA==",
+      "hash": "sha256:0ad33b0cbebdcd11c79ec16926f67ce7497eef99509661ff94279842cb15ef7d"
+    },
+    {
+      "n": 25,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAAjAAAAAwAAAA==",
+      "hash": "sha256:def9402e17444836db5c77eb1d027d93b29714e189c254bd5e42b3e1cd1a653b"
+    },
+    {
+      "n": 26,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAACMAAAADAAAAAwAAAA==",
+      "hash": "sha256:8c51ddbabece2055e34e9b0692e710e58e76d42fe073792ec4d6875f39b4a4a6"
+    },
+    {
+      "n": 27,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAIwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:6e5b84e9fe9be0fbf1df0045063e65e422fe8b3e8db3bf3a4ac587fc3b3a6ba5"
+    },
+    {
+      "n": 28,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAAjAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:d6e7c5b2a26b358a9f5d58df633b2feebc300e3438c9912be5770766d7003562"
+    },
+    {
+      "n": 29,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAIwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:20da3cc824eb5045797c9d8cf279ee9a8d01e6561b961ee89389c4b42f5fe134"
+    },
+    {
+      "n": 30,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAACMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:aed7559c623764e6c866948eced8260d33cf77f7be1febd14aad36c2be93bee8"
+    },
+    {
+      "n": 31,
+      "again": 0,
+      "won": false,
+      "key": "AwAAAEMAAAATAAAAAwAAAAMAAAAjAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:2893a941832a8043869ece9c196b16986a1d59c7cef81a186ef778741aecf26f"
+    },
+    {
+      "n": 32,
+      "again": 0,
+      "won": false,
+      "key": "IwAAAEMAAAATAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:7bb4a9f7ace536c47ef057359760de7312b71c2905ee59bc286bb883e9f919dd"
+    },
+    {
+      "n": 33,
+      "again": 0,
+      "won": true,
+      "key": "AwAAACMAAABTAAAAAwAAAAMAAAADAAAABQAAAAMAAAAJAAAAAwAAAAMAAAAFAAAAAwAAAAUAAAADAAAAAwAAAAUAAAAFAAAABQAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAA==",
+      "hash": "sha256:40b0f6a539cb1afdc13182fab0a4427998c62501ced3a84d05b983fa52506fc9"
+    }
+  ],
+  "images": [
+    {
+      "n": 0,
+      "text": "箱子在黑区，目标在白区",
+      "path": "gallery/ps-modality-1/000.png",
+      "sha256": "sha256:fa8ea540f6f3cc4f117a3076af3df7a47038cb3295f9516e24040f22faa29b42",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:c6d8f7339efc5efbe30b65ac88514ddc5b8419711bf6c1b71e9a1ff42ee16467",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "crate": [
+          "3,2"
+        ],
+        "player": [
+          "5,1"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "text": "先沿白色外圈经过目标",
+      "path": "gallery/ps-modality-1/006.png",
+      "sha256": "sha256:f16cfb0bec68f7c82d2109d9d6f5b7db153f5f36dd8891e4fa94e076b6650428",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 8,
+      "state_hash": "sha256:3d2ff5c83df00b1cd73dacc45a38c7e5571a61955e3e7e906631d9da5ff07921",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "player": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "crate": [
+          "3,2"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "text": "从灰格切入内圈",
+      "path": "gallery/ps-modality-1/008.png",
+      "sha256": "sha256:032139c11f55c11f5c644b7f9f792a2a5e3b97763e3966c1a250c7c63235dcb5",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:16a4cba0100d8adb81e87e290f5bfb61ba39e6d9438a974845909d4b897ac99f",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "player": [
+          "2,4"
+        ],
+        "crate": [
+          "3,2"
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "text": "抵达箱子的右侧",
+      "path": "gallery/ps-modality-1/012.png",
+      "sha256": "sha256:8a62f51c07c2a07a127d86530ab5633708a89f81c162bb24cf5bd50cf0b8968a",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:8a0c07699ec197f671d81b9a67d88c73cc01d24291f2b8fc8fbf2bf277109049",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "crate": [
+          "3,2"
+        ],
+        "player": [
+          "4,2"
+        ]
+      }
+    },
+    {
+      "n": 13,
+      "text": "向左推动一格",
+      "path": "gallery/ps-modality-1/013.png",
+      "sha256": "sha256:caa53bc37c4a04c921a6887a90f674a8dff380c6032ac6eab78b180258270a58",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:666bce261aa994b1f0963d6905b809da7b5fee829c7f83f8527636b22c4816fd",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "crate": [
+          "2,2"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "player": [
+          "3,2"
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "text": "箱子进入白区，角色仍在黑区",
+      "path": "gallery/ps-modality-1/014.png",
+      "sha256": "sha256:f3cddd64c4e87b51450b6372c7243a013579809021296cbe09c11e0668164296",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:a8e023ebbb28b0d41b4186e3ee4563986f80096d6a4ee67824baf10d800bac4c",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "crate": [
+          "1,2"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "player": [
+          "2,2"
+        ],
+        "grey": [
+          "2,4"
+        ]
+      }
+    },
+    {
+      "n": 20,
+      "text": "原路返回灰格",
+      "path": "gallery/ps-modality-1/020.png",
+      "sha256": "sha256:7854234a8a84a33803ead9090f3fdb7a552063848d169f4117cd230900757c45",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:409aa43eaf43317ee6db6081c760f9eaa47519b95882f9016cc9631ebb69fd53",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "crate": [
+          "1,2"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "player": [
+          "2,4"
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "text": "从底边绕到右下角",
+      "path": "gallery/ps-modality-1/024.png",
+      "sha256": "sha256:2f67369680176c6f2fd8331ec682109f259fa4a84bf3d396fc90fd96e2d3857e",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:0ad33b0cbebdcd11c79ec16926f67ce7497eef99509661ff94279842cb15ef7d",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "crate": [
+          "1,2"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ],
+        "player": [
+          "5,5"
+        ]
+      }
+    },
+    {
+      "n": 32,
+      "text": "沿外圈走到箱子上方",
+      "path": "gallery/ps-modality-1/032.png",
+      "sha256": "sha256:14a29012d7f2c8fe6711da597bbee64aca3d3258770562a1be03f72e8a3aad9d",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:7bb4a9f7ace536c47ef057359760de7312b71c2905ee59bc286bb883e9f919dd",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "player": [
+          "1,1"
+        ],
+        "crate": [
+          "1,2"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ]
+      }
+    },
+    {
+      "n": 33,
+      "text": "最后一推落在目标上",
+      "path": "gallery/ps-modality-1/033.png",
+      "sha256": "sha256:6e0dc7a695708f013293766534289572469bdb7bc4a57c67d78a9a0ac1242a1e",
+      "width": 750,
+      "height": 750,
+      "cellwidth": 150,
+      "cellheight": 150,
+      "xoffset": 0,
+      "yoffset": 0,
+      "colors": 9,
+      "state_hash": "sha256:40b0f6a539cb1afdc13182fab0a4427998c62501ced3a84d05b983fa52506fc9",
+      "objects": {
+        "background": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,2",
+          "2,3",
+          "2,4",
+          "2,5",
+          "3,1",
+          "3,2",
+          "3,3",
+          "3,4",
+          "3,5",
+          "4,1",
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "white": [
+          "1,1",
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5",
+          "2,1",
+          "2,3",
+          "2,5",
+          "3,1",
+          "3,3",
+          "3,5",
+          "4,1",
+          "4,5",
+          "5,1",
+          "5,2",
+          "5,3",
+          "5,4",
+          "5,5"
+        ],
+        "player": [
+          "1,2"
+        ],
+        "target": [
+          "1,3"
+        ],
+        "crate": [
+          "1,3"
+        ],
+        "black": [
+          "2,2",
+          "3,2",
+          "3,4",
+          "4,2",
+          "4,3",
+          "4,4"
+        ],
+        "grey": [
+          "2,4"
+        ]
+      }
+    }
+  ]
+}

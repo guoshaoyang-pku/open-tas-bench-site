@@ -1,0 +1,900 @@
+{
+  "run_file": "submissions/runs/ext_js_wobble_rush_3d_tas_dive_chain_s42.json",
+  "game_id": "ext_js_wobble_rush_3d",
+  "run_sha256": "sha256:be0b8d6d59b7c76b539fdf636db08d2dd398e4f54ca84542bb6494d9104e1a5e",
+  "source": "b395e4a91ebd",
+  "commit": "b395e4a91ebdfb829533b1ae6beda244371658a3",
+  "repo": "code-yeongyu/wobble-rush-3d",
+  "adapter": "harness/adapters/ext_js_wobble_rush_3d/adapter.mjs",
+  "adapter_sha256": "sha256:325a432f491fcc102b26e1fd84c78f12f1f490c17874e6ea3424223938f81502",
+  "actions_sha256": "sha256:29dc515ad07bb3258ad7fe7410ce9fad60964e583466f8d247fe7690902afd52",
+  "rng_seed": 42,
+  "steps": 246,
+  "tick_rate_hz": 60,
+  "score": 246,
+  "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:efcb0637dae0917c841410c14eb506200af5befbcf9a5b6e4fb8d2498fc9965f",
+      "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112"
+    },
+    {
+      "trace_sha256": "sha256:efcb0637dae0917c841410c14eb506200af5befbcf9a5b6e4fb8d2498fc9965f",
+      "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112"
+    }
+  ],
+  "summary": {
+    "finished": true,
+    "ticks": 246,
+    "time_sec": 4.1,
+    "falls": 0,
+    "deaths": 0,
+    "hits": 0,
+    "bounces": 0,
+    "dives": 6,
+    "jumps": 7,
+    "max_speed_mps": 66.032,
+    "max_checkpoint": 5,
+    "max_z": 141.211,
+    "final_position": {
+      "x": 9.167,
+      "y": 1.895,
+      "z": 141.211
+    },
+    "determinism_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+    "actions_sha256": "sha256:29dc515ad07bb3258ad7fe7410ce9fad60964e583466f8d247fe7690902afd52"
+  },
+  "events": [
+    [
+      1,
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      11,
+      [
+        "land"
+      ]
+    ],
+    [
+      13,
+      [
+        "jump"
+      ]
+    ],
+    [
+      15,
+      [
+        "dive"
+      ]
+    ],
+    [
+      59,
+      [
+        "land"
+      ]
+    ],
+    [
+      60,
+      [
+        "jump"
+      ]
+    ],
+    [
+      61,
+      [
+        "dive"
+      ]
+    ],
+    [
+      80,
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      106,
+      [
+        "land"
+      ]
+    ],
+    [
+      107,
+      [
+        "jump",
+        "dive"
+      ]
+    ],
+    [
+      116,
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      153,
+      [
+        "dive"
+      ]
+    ],
+    [
+      154,
+      [
+        "land"
+      ]
+    ],
+    [
+      155,
+      [
+        "jump"
+      ]
+    ],
+    [
+      163,
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      190,
+      [
+        "land"
+      ]
+    ],
+    [
+      191,
+      [
+        "jump"
+      ]
+    ],
+    [
+      199,
+      [
+        "dive"
+      ]
+    ],
+    [
+      201,
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      230,
+      [
+        "checkpoint"
+      ]
+    ],
+    [
+      236,
+      [
+        "land"
+      ]
+    ],
+    [
+      237,
+      [
+        "jump"
+      ]
+    ],
+    [
+      240,
+      [
+        "land"
+      ]
+    ],
+    [
+      241,
+      [
+        "jump"
+      ]
+    ],
+    [
+      245,
+      [
+        "dive"
+      ]
+    ],
+    [
+      246,
+      [
+        "finish"
+      ]
+    ]
+  ],
+  "render_method": "Three.js 0.185.1，锁文件 SHA-512 校验。上游 LocalRunner、CourseView、CameraRig、Effects、applyEvents 及 Game.render。单人原始控制，禁用联机、音频、对手和网页 UI。逐步比较完整模拟状态和事件，并由浏览器数据重算榜单摘要。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "code-yeongyu/wobble-rush-3d",
+    "commit": "b395e4a91ebdfb829533b1ae6beda244371658a3",
+    "files": {
+      "LICENSE": "sha256:19babb6998ada3557aead8efacbd399f8badb57925d910e11069bc997516af61",
+      "README.md": "sha256:3df567fb81b6ba517ed32c4ba4cd8174c0fc1268d65fc853b4ebda4ddf695446",
+      "bun.lock": "sha256:5b7e1e10880c57c26e34062e9f649064b72c0e2eb4affd2a04b34fa7e665763e",
+      "package.json": "sha256:9d0610cdcbfcdcbf01619e7c2a77102075a383f33ef2855705b5afc20200d9f4",
+      "src/client/backdrop.ts": "sha256:23b79a945b7fe46fdfc28c8b96616b1201ce32fba2c784d057ad5a37d6e3ca0a",
+      "src/client/camera-math.ts": "sha256:6c1ade8da9b08b97d13fdd6fdeaaea864f00e5dc5bd10aa13a0ae252a842f07f",
+      "src/client/camera-rig.ts": "sha256:add2d48400c9d2a2078b6387963fb4c97bad0767f39c39cb9185f7780280d057",
+      "src/client/course-furniture.ts": "sha256:a82f12f33abab1fca3208e4b00c98879049020d5854a0adbb9f486c831b53c25",
+      "src/client/course-view.ts": "sha256:ae5c73d1791b560bb416aaafd188fd99835dad08a24aa45bd97b2fa30346fb4a",
+      "src/client/crowd-pass.ts": "sha256:b13563ab02089aa45f82627e4fd16c8eb5a7b5168b2859a337481b36f8a3e7af",
+      "src/client/debug-api.ts": "sha256:0885e07c504387bbf75b8244a58b3bde916fc97d767aa20e2712300b54338148",
+      "src/client/effects.ts": "sha256:8ca363dcfbcf8eb5413f68eb23c80516e09fa9c5098a1f0816f33058387e8755",
+      "src/client/frame-loop.ts": "sha256:540f15f13baaabdf9351a0d7bbb03951a785db12a9424b609ada0b71e89f25a4",
+      "src/client/game.ts": "sha256:648d16081efcc894287ee61ef6e548a5f39f62afd7a62a16a22910dd1a57fd55",
+      "src/client/impact-guard.ts": "sha256:f294e33f478b3d8fbcfaa14da5c64eb9b2025139fd29d753130fc619fbebfcef",
+      "src/client/input.ts": "sha256:23b88625d895ecc6303e89dbd7b883f201098bba48082708d36e88cfc9b18f08",
+      "src/client/local-runner.ts": "sha256:a36619007a267950d9f7696a3593638ce90a9406560623c8e83c0891dcb832b4",
+      "src/client/main.ts": "sha256:271b6f4d26213e8fccbf05324ab8f75ec1e1e0a624603b93459cc5411b871013",
+      "src/client/name-label.ts": "sha256:b93d25914507eb9c77bf99fcd2478fbcb2de03416fb7e8df55ae4f9e60b6c4f0",
+      "src/client/net.ts": "sha256:ff2afb56cc994cac13109b81dec3b46dde16c3d49b3b0f8493642c17d3490255",
+      "src/client/npc-pack.ts": "sha256:6db1ef520e12b273a763ab81c8672c0243c9a72b5fc5c1c3158e85dab2073aeb",
+      "src/client/obstacle-meshes.ts": "sha256:850f993afa523e3c12f0e2eee2e175068b5452136f860b65afab9f46028a371c",
+      "src/client/particles.ts": "sha256:6ef990c8bd431646905699ee124c03d65168c81aa1367eabf07d173219236093",
+      "src/client/party-link.ts": "sha256:453e0c840af235027a4d16cd6bf111783076f750763c320a3515e516ba6473fd",
+      "src/client/party-wiring.ts": "sha256:7a4a174a8c61bc75bab47004e33baad01826c11bc0a7e12253ea9f57e07596bd",
+      "src/client/race-clock.ts": "sha256:03bb7326d0f67f81ac0f636830fc4895623ed401ab8c0d1e5dafeae40007d72e",
+      "src/client/race-director.ts": "sha256:8fa3fae7053c1451018f8cdd668fed72e2eac91b4ee169ea7a0144190ec04c4a",
+      "src/client/race-feedback.ts": "sha256:63bd90f2ccbd539a3bfa3937023ca561fad39e0b78f4ac1c1126ba245c0c9d2d",
+      "src/client/race-results.ts": "sha256:69fff9f31b5006776880faadefe7aed65eb7297cbc59f79b4dbd2f468e5c8963",
+      "src/client/remote-runners.ts": "sha256:098206e06b8d990b07565e7d269eef9c5f4fc0028dbfd93aebe73d7129e53b80",
+      "src/client/render-cache.ts": "sha256:3f5f04099e15e7a64ee7962d40c7846b56efca345aac1f733c5b544d3d91050e",
+      "src/client/runner-view.ts": "sha256:c3d4d8196c42f7e2d3dfd971711b4b855f49b6de695203747eaf0f6be2b6a775",
+      "src/client/scene-kit.ts": "sha256:90f1d1e4af9d56233386b360a35e7a0e084ec836a58ba2b4c63f8a908a4a56d8",
+      "src/client/ui-template.ts": "sha256:2999bd00040e440d87ee5fd04cebc3e97f69bec0cb3e73206d819df083270d80",
+      "src/client/ui.ts": "sha256:48debf56bd0183989394c0176c840a23270827968cc869708b9a96689d8f3412",
+      "src/shared/collision.ts": "sha256:128239a68d868b75ec143376684b2b3dbb47d94b0ba2b72ab61e01c8a4a62e99",
+      "src/shared/constants.ts": "sha256:183f408b5e2c967ab2a4bd36b1227a97d67eba562f35be0866732acd02227d39",
+      "src/shared/contact-response.ts": "sha256:3ce1ed137f27f56056402b4eb3e2eeade32dda67b64d1dcfdd5052d7c41e7630",
+      "src/shared/course-builders.ts": "sha256:cf3acce538ff6043a50bb02103ddc7bee001cc3efc1e73c8944199c46edc582c",
+      "src/shared/course-catalog.ts": "sha256:aeb40ca46e2d98df39d13aca801ffacbcf1c8378acc43f709704127818dd835d",
+      "src/shared/course-palette.ts": "sha256:d4f64879aaf50c72dc4443aa1910901ef620b424baf5972e971480f6c18da403",
+      "src/shared/course.ts": "sha256:a158c4d1d30085262cf2016dc08b30fc0ed5c37d29b99661b318682ae722f5f3",
+      "src/shared/crowd.ts": "sha256:998216cf95da893c88701e19a53e00ba3e7bebb3dd2be7b13a9204ffc7aba926",
+      "src/shared/npc.ts": "sha256:6c1d04a67f712846882f917cbb3c7858953471484568bb5c5c071bc7238cb11a",
+      "src/shared/obstacles.ts": "sha256:a1166c26f3fa724ee8f5918512c97660637106c9e619f6acf46c23e14c37a337",
+      "src/shared/player.ts": "sha256:842037b8dcd5f895f65c4a0fa27a927471f663f6dc93442533922d8152a334ee",
+      "src/shared/protocol.ts": "sha256:dcbca74ebf828ea18513283070cb399ecd1feaa14e45fca9fe5b4e991853c597",
+      "src/shared/rng.ts": "sha256:b57867c90f5c68599dacc643dd3fa1bb0635113f5651b3e025029ec2da0c768e",
+      "src/shared/room-code.ts": "sha256:2e2b88357612ad01f2c8f94da4c9ae4c21b2ab5b336950dc347fc790c8391a84",
+      "src/shared/room-completion.ts": "sha256:a817b97dc0bf83cfd01817bb236e04c33c9cb645e6fb9119e5998d5a70a9ed38",
+      "src/shared/room-lobby-reducers.ts": "sha256:73cdf2dc306495a2a442ef7eaafc01990eb6104aa8c384cc834df39dc9c97dc3",
+      "src/shared/room-messages.ts": "sha256:9ea39d9f88a6476c60c4ff84ab76e1478dde5127a070b71f478cdb7b7f5689e4",
+      "src/shared/room-race-reducers.ts": "sha256:1aa4752556148077b94ba1fded2f6258f421a83cb862b755f0775ac902384f6f",
+      "src/shared/room-reducers.ts": "sha256:dfee36c620fb6e9984897d44430e34c6fa889e21588b95f5130999af3aa095c5",
+      "src/shared/room-types.ts": "sha256:acd62b103eaf71b599fd93ba3f77f29785feb92960f696be950e30c4be1b9d3b",
+      "src/shared/room.ts": "sha256:18f3361d1106f4e69fc2b194d90d66b41638ed510cbaf2a6895488aeba19bb0f",
+      "src/shared/sunrise-scramble.ts": "sha256:973c8085e7cfcd8ca6bd06d922ebaf6c56b51f86d3c9bc05f3b077fc6f44963b",
+      "src/shared/types.ts": "sha256:eaad95c1f7955dc5a93b7fa6202ca72015e442a72780ee5320e83122eec0c89d",
+      "src/shared/world.ts": "sha256:7d7e5429556508ec8736eba46f40a3d817956e932afd69d33ba5f55deac3aa14"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 246,
+        "differences": {
+          "state.sim.yaw": 2.7755575615628914e-17
+        },
+        "browser_state_sha256": "sha256:705a474619dbc408f133e080792712eebb0ec1cda691c2769a14384480cc758c",
+        "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 10,
+            "sha256": "sha256:0e4d8baf3a43043e1ac74d03ddc0ce0524855788b88884e18549f95dfc684dcc",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:ca1d8ee903cbf9b8095070dba6f0094b4bbd7a9144df6906545816bb338d3644"
+          },
+          {
+            "n": 35,
+            "sha256": "sha256:2db32ee2dcd45701b63266acd4d13fecab02b4ebe4c77b49dae770b9b8e4bff7",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:13648d1fa7876189dfd5459307f9f03aadaef7cbca9b2e1a616ffffe26851484"
+          },
+          {
+            "n": 59,
+            "sha256": "sha256:6c990517cd55ba46fe001b3335e37b176d35ee9b3a9dfee5bf208e4cf523bf0f",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:64a2c572ba6c5ad1aa9dd3b5aade342ecd27a46b2959678f7c91893ee4e8dc11"
+          },
+          {
+            "n": 80,
+            "sha256": "sha256:fc8e911afe190a1384d7df59f30d51def3dbf6816dcec638ffa3dc8fa3d1903f",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:dec8cfa1553cbbc9729d05f03597b094a2a4f7d9a0ec66a2728da84229900a05"
+          },
+          {
+            "n": 112,
+            "sha256": "sha256:f1da4794eb0fff6a3c4fe71657dcf3558fbff90832e8ae2db66abe4166dcf38a",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:592d87b77bb2321d94b006610c61201b7e84593088c70870e641813831a51602"
+          },
+          {
+            "n": 136,
+            "sha256": "sha256:f6901e5ae31fb09b31334bdc6b4e3087f9ec6449e49678e66fc7eecac91a33cc",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:a5bd85792c4d3ddee233c6fce3c8023849fd34b7f32cea11ec1cf3a31929306e"
+          },
+          {
+            "n": 155,
+            "sha256": "sha256:ce1a0981ba9492273f30820d97b13748424e8bcb5c9789d4793902cecc4a8da0",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:14cae99f4516e6d61a7c9922907e5d1bddcf79469af62d8daa7680e418c90a2a"
+          },
+          {
+            "n": 178,
+            "sha256": "sha256:4395aa34ace70df787bdd5bcffa6bb2a8eb8bd2e83e13b314093b22daf83db2f",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:61f813282d4a2786ae089035c4a7999d84cecf472bbaf110c06810afd99ef9db"
+          },
+          {
+            "n": 206,
+            "sha256": "sha256:90079c118fd67c76c68ddb65d047c5dde8b08c90fc8ec96fcbf1d78dac871c17",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:0c4c4cd61dc769eaa40dbd533ab1c8e3bf00ff4d77ea58d1d504e428e0bb27d3"
+          },
+          {
+            "n": 232,
+            "sha256": "sha256:532e0320f01e6afd7b05b96c12667b79eeb20be6a1d30cff7a78805a47e2dfba",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:7efaba48cfbc8341a26c864a40fd69b6d089d7c4ee54dee30f03f1a915b1cbe7"
+          },
+          {
+            "n": 246,
+            "sha256": "sha256:1d6a7bc27b569abc82b1651b575ea3606a496adbf046b94b051efdd62b16b302",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:1c8917d72be1aa2275ca542e8281e65e48eb6ce833b1c42a3e0ca069492ce4e1"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 246,
+        "differences": {
+          "state.sim.yaw": 2.7755575615628914e-17
+        },
+        "browser_state_sha256": "sha256:705a474619dbc408f133e080792712eebb0ec1cda691c2769a14384480cc758c",
+        "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 10,
+            "sha256": "sha256:0e4d8baf3a43043e1ac74d03ddc0ce0524855788b88884e18549f95dfc684dcc",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:ca1d8ee903cbf9b8095070dba6f0094b4bbd7a9144df6906545816bb338d3644"
+          },
+          {
+            "n": 35,
+            "sha256": "sha256:2db32ee2dcd45701b63266acd4d13fecab02b4ebe4c77b49dae770b9b8e4bff7",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:13648d1fa7876189dfd5459307f9f03aadaef7cbca9b2e1a616ffffe26851484"
+          },
+          {
+            "n": 59,
+            "sha256": "sha256:6c990517cd55ba46fe001b3335e37b176d35ee9b3a9dfee5bf208e4cf523bf0f",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:64a2c572ba6c5ad1aa9dd3b5aade342ecd27a46b2959678f7c91893ee4e8dc11"
+          },
+          {
+            "n": 80,
+            "sha256": "sha256:fc8e911afe190a1384d7df59f30d51def3dbf6816dcec638ffa3dc8fa3d1903f",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:dec8cfa1553cbbc9729d05f03597b094a2a4f7d9a0ec66a2728da84229900a05"
+          },
+          {
+            "n": 112,
+            "sha256": "sha256:f1da4794eb0fff6a3c4fe71657dcf3558fbff90832e8ae2db66abe4166dcf38a",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:592d87b77bb2321d94b006610c61201b7e84593088c70870e641813831a51602"
+          },
+          {
+            "n": 136,
+            "sha256": "sha256:f6901e5ae31fb09b31334bdc6b4e3087f9ec6449e49678e66fc7eecac91a33cc",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:a5bd85792c4d3ddee233c6fce3c8023849fd34b7f32cea11ec1cf3a31929306e"
+          },
+          {
+            "n": 155,
+            "sha256": "sha256:ce1a0981ba9492273f30820d97b13748424e8bcb5c9789d4793902cecc4a8da0",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:14cae99f4516e6d61a7c9922907e5d1bddcf79469af62d8daa7680e418c90a2a"
+          },
+          {
+            "n": 178,
+            "sha256": "sha256:4395aa34ace70df787bdd5bcffa6bb2a8eb8bd2e83e13b314093b22daf83db2f",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:61f813282d4a2786ae089035c4a7999d84cecf472bbaf110c06810afd99ef9db"
+          },
+          {
+            "n": 206,
+            "sha256": "sha256:90079c118fd67c76c68ddb65d047c5dde8b08c90fc8ec96fcbf1d78dac871c17",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:0c4c4cd61dc769eaa40dbd533ab1c8e3bf00ff4d77ea58d1d504e428e0bb27d3"
+          },
+          {
+            "n": 232,
+            "sha256": "sha256:532e0320f01e6afd7b05b96c12667b79eeb20be6a1d30cff7a78805a47e2dfba",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:7efaba48cfbc8341a26c864a40fd69b6d089d7c4ee54dee30f03f1a915b1cbe7"
+          },
+          {
+            "n": 246,
+            "sha256": "sha256:1d6a7bc27b569abc82b1651b575ea3606a496adbf046b94b051efdd62b16b302",
+            "size": [
+              960,
+              540
+            ],
+            "rgba_sha256": "sha256:1c8917d72be1aa2275ca542e8281e65e48eb6ce833b1c42a3e0ca069492ce4e1"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:a57c499963a5723fa00f25ff775b7bf57f134800a1ddae8d10cb502d4e8265bb",
+    "driver_sha256": "sha256:3ece59de7746a0d51c6a51e9fdcadf56cecf5f703b0a96658ac3cc48866271a5"
+  },
+  "samples": {
+    "10": {
+      "sim": {
+        "position": {
+          "x": 0.0327254417964464,
+          "y": 0.45833333333333326,
+          "z": -3.481587445827722
+        },
+        "velocity": {
+          "x": 0.3570048195975971,
+          "y": -7.000000000000001,
+          "z": 5.655409681879394
+        },
+        "yaw": 0.0630426013192028,
+        "grounded": false,
+        "timeSinceGrounded": 0.16666666666666666,
+        "jumpBuffer": 0,
+        "diveTimer": 0,
+        "diveCooldown": 0,
+        "stumbleTimer": 0,
+        "jumpRising": false,
+        "state": "air",
+        "checkpoint": 0,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "35": {
+      "sim": {
+        "position": {
+          "x": 0.5179008960169809,
+          "y": 3.0966666666666662,
+          "z": 4.204207844840428
+        },
+        "velocity": {
+          "x": 1.2344418146737601,
+          "y": 2.0666666666666647,
+          "z": 19.55512588959385
+        },
+        "yaw": 0.0630426013192028,
+        "grounded": false,
+        "timeSinceGrounded": 0.3833333333333333,
+        "jumpBuffer": 0,
+        "diveTimer": 0.08666666666666673,
+        "diveCooldown": 0.41666666666666596,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 0,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "59": {
+      "sim": {
+        "position": {
+          "x": 0.9801470983753918,
+          "y": 0.45,
+          "z": 11.52677466950224
+        },
+        "velocity": {
+          "x": 1.083157726050123,
+          "y": 0,
+          "z": 17.158593819016225
+        },
+        "yaw": 0.06304260131920283,
+        "grounded": true,
+        "timeSinceGrounded": 0,
+        "jumpBuffer": 0,
+        "diveTimer": 0,
+        "diveCooldown": 0.01666666666666605,
+        "stumbleTimer": 0,
+        "jumpRising": false,
+        "state": "run",
+        "checkpoint": 0,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": [
+        {
+          "kind": "land",
+          "position": {
+            "x": 0.9801470983753918,
+            "y": 0.45,
+            "z": 11.52677466950224
+          },
+          "impactSpeed": 14.93333333333333
+        }
+      ]
+    },
+    "80": {
+      "sim": {
+        "position": {
+          "x": 1.6184119242057176,
+          "y": 3.076666666666666,
+          "z": 21.637700005671526
+        },
+        "velocity": {
+          "x": 1.8008649548407127,
+          "y": 2.9999999999999982,
+          "z": 28.527987697317958
+        },
+        "yaw": 0.06304260131920279,
+        "grounded": false,
+        "timeSinceGrounded": 0.35,
+        "jumpBuffer": 0,
+        "diveTimer": 0.10333333333333339,
+        "diveCooldown": 0.4333333333333326,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 1,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": [
+        {
+          "kind": "checkpoint",
+          "position": {
+            "x": 1.6184119242057176,
+            "y": 3.076666666666666,
+            "z": 21.637700005671526
+          },
+          "index": 1
+        }
+      ]
+    },
+    "112": {
+      "sim": {
+        "position": {
+          "x": 2.6084010953825145,
+          "y": 1.5666666666666667,
+          "z": 37.32038560621826
+        },
+        "velocity": {
+          "x": 2.4494299447353676,
+          "y": 10,
+          "z": 38.802080711839636
+        },
+        "yaw": 0.06304260131920279,
+        "grounded": false,
+        "timeSinceGrounded": 0.09999999999999999,
+        "jumpBuffer": 0,
+        "diveTimer": 0.33666666666666667,
+        "diveCooldown": 0.6666666666666664,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 1,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "136": {
+      "sim": {
+        "position": {
+          "x": 3.556516210660908,
+          "y": 3.1249999999999996,
+          "z": 52.33973298792996
+        },
+        "velocity": {
+          "x": 2.2975844970913784,
+          "y": -3.033333333333335,
+          "z": 36.39665600154278
+        },
+        "yaw": 0.0630426013192028,
+        "grounded": false,
+        "timeSinceGrounded": 0.49999999999999994,
+        "jumpBuffer": 0,
+        "diveTimer": 0,
+        "diveCooldown": 0.266666666666666,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "air",
+        "checkpoint": 2,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "155": {
+      "sim": {
+        "position": {
+          "x": 4.306655839845229,
+          "y": 0.5988888888888889,
+          "z": 64.22289727246886
+        },
+        "velocity": {
+          "x": 3.028271458797923,
+          "y": 8.933333333333334,
+          "z": 47.97166533143376
+        },
+        "yaw": 0.0630426013192028,
+        "grounded": false,
+        "timeSinceGrounded": 0.016666666666666666,
+        "jumpBuffer": 0,
+        "diveTimer": 0.38666666666666666,
+        "diveCooldown": 0.7166666666666666,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 2,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": [
+        {
+          "kind": "jump",
+          "position": {
+            "x": 4.256184648865264,
+            "y": 0.45,
+            "z": 63.423369516944966
+          }
+        }
+      ]
+    },
+    "178": {
+      "sim": {
+        "position": {
+          "x": 5.438328062909923,
+          "y": 1.8533333333333328,
+          "z": 82.15002232990639
+        },
+        "velocity": {
+          "x": 2.882452829544957,
+          "y": -2.5000000000000018,
+          "z": 45.66171307755344
+        },
+        "yaw": 0.0630426013192028,
+        "grounded": false,
+        "timeSinceGrounded": 0.39999999999999997,
+        "jumpBuffer": 0,
+        "diveTimer": 0.0033333333333334034,
+        "diveCooldown": 0.33333333333333265,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 3,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "206": {
+      "sim": {
+        "position": {
+          "x": 6.854214626537293,
+          "y": 2.3522222222222218,
+          "z": 104.57946344895588
+        },
+        "velocity": {
+          "x": 3.556175455659432,
+          "y": 5.333333333333332,
+          "z": 56.3343349960018
+        },
+        "yaw": 0.06304260131920279,
+        "grounded": false,
+        "timeSinceGrounded": 0.26666666666666666,
+        "jumpBuffer": 0,
+        "diveTimer": 0.30333333333333334,
+        "diveCooldown": 0.633333333333333,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 4,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "232": {
+      "sim": {
+        "position": {
+          "x": 8.358120026075339,
+          "y": 1.1549999999999987,
+          "z": 128.40323469878075
+        },
+        "velocity": {
+          "x": 3.3915237297332763,
+          "y": -11.433333333333334,
+          "z": 53.726042575774756
+        },
+        "yaw": 0.0630426013192028,
+        "grounded": false,
+        "timeSinceGrounded": 0.7000000000000005,
+        "jumpBuffer": 0,
+        "diveTimer": 0,
+        "diveCooldown": 0.19999999999999934,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "air",
+        "checkpoint": 5,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": []
+    },
+    "246": {
+      "sim": {
+        "position": {
+          "x": 9.16679799022603,
+          "y": 1.8950067472961003,
+          "z": 141.21075778933397
+        },
+        "velocity": {
+          "x": 4.153721782422533,
+          "y": 10,
+          "z": 65.80022760091569
+        },
+        "yaw": 0.06304260131920279,
+        "grounded": false,
+        "timeSinceGrounded": 0.09999999999999999,
+        "jumpBuffer": 0,
+        "diveTimer": 0.4033333333333333,
+        "diveCooldown": 0.7333333333333333,
+        "stumbleTimer": 0,
+        "jumpRising": true,
+        "state": "dive",
+        "checkpoint": 5,
+        "carry": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "lastContactId": null,
+        "contactLockout": 0
+      },
+      "events": [
+        {
+          "kind": "finish",
+          "position": {
+            "x": 9.16679799022603,
+            "y": 1.8950067472961003,
+            "z": 141.21075778933397
+          }
+        }
+      ]
+    }
+  },
+  "verifier_sha256": "sha256:6348eeca83e6b421cd016ffb9933c6498f44143f815c17a36929ae31939cc6e2",
+  "render_entry_sha256": "sha256:50f6bc5be823268c9294923777b3c03d48fca6ee47054914e3345f70498237bf",
+  "three_archive_sha256": "sha256:a2143f5bf978bd3470a51024b2b6bdd581913ba8f36ff1538d433f3a95adf2df",
+  "adapter_core_sha256": "sha256:d2f1adf4df19ab593202bd7d0f88bbc7552ac7624baaad8bc9ef0f94fbd55e5a",
+  "license_text": "MIT License\n\nCopyright (c) 2026 YeonGyu Kim\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

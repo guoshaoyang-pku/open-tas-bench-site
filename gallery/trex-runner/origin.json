@@ -1,0 +1,857 @@
+{
+  "game_id": "ext_trex",
+  "run_file": "submissions/runs/ext_trex_reactive_jump_seed42.json",
+  "run_sha256": "sha256:598d54f9f6fc4d5c329458cacc87fefca7a24fc8f30eb43654f27bc32c7f367a",
+  "source": "5455bfa408ec6b707c7300ff194b7390733a766d",
+  "upstream_commit": "5455bfa408ec6b707c7300ff194b7390733a766d",
+  "repo": "wayou/t-rex-runner",
+  "adapter": "harness/adapters/ext_trex/run_trex.mjs",
+  "adapter_sha256": "sha256:e222cc71db87b2c06d9cb56bb1620ced0af57b2a1284e799063621fc3244fd2c",
+  "category": "平台跳跃与跑酷",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": 3600,
+  "steps": 3600,
+  "expected_hash": "sha256:e119d60f9a337ca12e2a708b19c4fab7df71bcff5962f2f28e2d3ab8fc8e1669",
+  "source_proof": {
+    "checked_against": "git HEAD and git show",
+    "license_file": "LICENSE"
+  },
+  "source_files": {
+    "LICENSE": "sha256:c6ba363b8d8d89eab0a8f4775e4fc5dc2dc1c3b649cbf2a0af4049699ee29533",
+    "assets/default_100_percent/100-error-offline.png": "sha256:0d26708e4a360173db7a6a5e82ec2b5b95631feb886a76b343dbae951ece8565",
+    "assets/default_100_percent/100-offline-sprite.png": "sha256:e306705c996676db01f4072ed3d6f33d89089a848ab0b2a0ba07a2d866ec309f",
+    "assets/default_200_percent/200-offline-sprite.png": "sha256:b3011fd16e43cd860b9782c4eafe77c1cc40da2e0f6e2e5ea547d98d6efac879",
+    "index.css": "sha256:850e209b45b9624d588ddf56e3496de39a4532dcc6bbb72373ed44aa619e5c85",
+    "index.html": "sha256:5d4e912992e8b7d594996b083ddeafa2b034b8d481367d403b20fb1b0ee4a0d3",
+    "index.js": "sha256:e7a50d337bdbe4299068de034e4564cfe5fd45ca9257ded37b6ada9330cedf0f"
+  },
+  "method": "index.js Runner with original DOM, CSS and local 1x atlas. Virtual RAF, 400ms intro event, no audio template. Canvas region only.",
+  "browser": {
+    "allowed": [
+      "assets/default_100_percent/100-error-offline.png",
+      "assets/default_100_percent/100-offline-sprite.png",
+      "assets/default_200_percent/200-offline-sprite.png",
+      "index.css"
+    ],
+    "blocked": [],
+    "chromium": "161.0.8219.4"
+  },
+  "capture_runs": [
+    {
+      "pass_id": "A",
+      "client_trace_sha256": "sha256:ac994f35c8e725360e538fc2ac8778051cceaf2704e513144ab640c8123a6054",
+      "adapter_output_sha256": "sha256:c77636a6da771880d1dfbd87d1e8c529873dc8b8c1f1d7ab9b90265faac1bdc2",
+      "png_sha256": [
+        "sha256:0b65287e36ee81b72b09998ce5cbb4ae3efb0cea524213255f2deacb9b3ba125",
+        "sha256:972530fbc32baa2ec294b3431ca64277c2204f282f9ce71bd6d91f7f3272aee9",
+        "sha256:673f99833701bcfe78a9f97a889cec79666ddfdda1059e4fea582c038cbea56b",
+        "sha256:1cc6805c48bb9a5348b681d60b91c283c58a1cd4dfd30f66a1a98bd79f020355",
+        "sha256:f3ecd9463405419c961a9a993faa46345e057e44d9d231aceb6039d0e506a74c",
+        "sha256:94fb84fa9d75da9d672e887a668df729377d6d73555041d5ea3bcc5acee49de9",
+        "sha256:d11995c4e78749d96e3db41e1d2bc14dca81cf5808c066876becd730fbce73c1",
+        "sha256:abfef73d848d7c157a8f390132cee70a7a964c26e6a1261fc50eff176f2120e6",
+        "sha256:49b307076b240cec2e15b6bf08ec51fd48e26d1042f799210adb15d8debee1dd",
+        "sha256:7633b24fbabe89f496d17fdfa64e9b34c2e1819ee52c4fe2c979be4b92b7bdf4",
+        "sha256:82bce7ad0e80112782cf1c30bc6875dbae5e85ec84ab235475023a10e66b9397",
+        "sha256:a77043f43639ccb5105b745a316c6fe6a9beaf4bba34e7c0649bedb77a2758bc"
+      ]
+    },
+    {
+      "pass_id": "B",
+      "client_trace_sha256": "sha256:ac994f35c8e725360e538fc2ac8778051cceaf2704e513144ab640c8123a6054",
+      "adapter_output_sha256": "sha256:c77636a6da771880d1dfbd87d1e8c529873dc8b8c1f1d7ab9b90265faac1bdc2",
+      "png_sha256": [
+        "sha256:0b65287e36ee81b72b09998ce5cbb4ae3efb0cea524213255f2deacb9b3ba125",
+        "sha256:972530fbc32baa2ec294b3431ca64277c2204f282f9ce71bd6d91f7f3272aee9",
+        "sha256:673f99833701bcfe78a9f97a889cec79666ddfdda1059e4fea582c038cbea56b",
+        "sha256:1cc6805c48bb9a5348b681d60b91c283c58a1cd4dfd30f66a1a98bd79f020355",
+        "sha256:f3ecd9463405419c961a9a993faa46345e057e44d9d231aceb6039d0e506a74c",
+        "sha256:94fb84fa9d75da9d672e887a668df729377d6d73555041d5ea3bcc5acee49de9",
+        "sha256:d11995c4e78749d96e3db41e1d2bc14dca81cf5808c066876becd730fbce73c1",
+        "sha256:abfef73d848d7c157a8f390132cee70a7a964c26e6a1261fc50eff176f2120e6",
+        "sha256:49b307076b240cec2e15b6bf08ec51fd48e26d1042f799210adb15d8debee1dd",
+        "sha256:7633b24fbabe89f496d17fdfa64e9b34c2e1819ee52c4fe2c979be4b92b7bdf4",
+        "sha256:82bce7ad0e80112782cf1c30bc6875dbae5e85ec84ab235475023a10e66b9397",
+        "sha256:a77043f43639ccb5105b745a316c6fe6a9beaf4bba34e7c0649bedb77a2758bc"
+      ]
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "observed_hash": "sha256:e119d60f9a337ca12e2a708b19c4fab7df71bcff5962f2f28e2d3ab8fc8e1669",
+    "basis": "browser trace and canonical payload",
+    "trace_digest": "sha256:9b8bc9d9e2b59e2fbdb4ace9969d114a2476f9ba5f167236427a1cfb78316098",
+    "jump_presses": 46,
+    "night_start": 3099
+  },
+  "adapter_result": {
+    "final_score": 858,
+    "steps": 3600
+  },
+  "client_final": {
+    "x": 25,
+    "y": 63,
+    "duck": false,
+    "jumping": true,
+    "crashed": false,
+    "active": true,
+    "intro": false,
+    "inverted": true,
+    "distance": 34338.874999996166,
+    "speed": 13.000999999997896,
+    "ms": 58999.999999996995,
+    "score": 858,
+    "obs": [
+      {
+        "type": "CACTUS_SMALL",
+        "size": 1,
+        "x": 474,
+        "y": 105,
+        "w": 17,
+        "h": 35,
+        "boxes": [
+          {
+            "x": 0,
+            "y": 7,
+            "width": 5,
+            "height": 27
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "width": 6,
+            "height": 34
+          },
+          {
+            "x": 10,
+            "y": 4,
+            "width": 7,
+            "height": 14
+          }
+        ]
+      }
+    ]
+  },
+  "frames": [
+    {
+      "n": 120,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:dc0b7f948d80c132b339a37d256b05244efc49f884321ded6806521c06171271",
+      "sha256": "sha256:0b65287e36ee81b72b09998ce5cbb4ae3efb0cea524213255f2deacb9b3ba125",
+      "text": "开场跳跃结束，跑道上还没有障碍。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 523.1750000000056,
+        "speed": 6.2410000000000805,
+        "ms": 1000.0000000000043,
+        "score": 13,
+        "obs": []
+      },
+      "input": 0
+    },
+    {
+      "n": 303,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:be02d11b88345a1bfbaddc8909940baca21076f56a6fecc35d59f232442a7f7e",
+      "sha256": "sha256:972530fbc32baa2ec294b3431ca64277c2204f282f9ce71bd6d91f7f3272aee9",
+      "text": "第一排三株矮仙人掌从右向左逼近。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 1698.5840000000312,
+        "speed": 6.607000000000203,
+        "ms": 4050.0000000000036,
+        "score": 42,
+        "obs": [
+          {
+            "type": "CACTUS_SMALL",
+            "size": 3,
+            "x": 245,
+            "y": 105,
+            "w": 51,
+            "h": 35,
+            "boxes": [
+              {
+                "x": 0,
+                "y": 7,
+                "width": 5,
+                "height": 27
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "width": 39,
+                "height": 34
+              },
+              {
+                "x": 44,
+                "y": 4,
+                "width": 7,
+                "height": 14
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 337,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:c94bcec10c4aa67faafe259002ade90ee7b0cce4183b761f0b6e2941abddfea0",
+      "sha256": "sha256:673f99833701bcfe78a9f97a889cec79666ddfdda1059e4fea582c038cbea56b",
+      "text": "从三株上方越过，下一组障碍已露头。",
+      "state": {
+        "x": 25,
+        "y": 6,
+        "duck": false,
+        "jumping": true,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 1924.3440000000428,
+        "speed": 6.675000000000225,
+        "ms": 4616.666666666681,
+        "score": 48,
+        "obs": [
+          {
+            "type": "CACTUS_SMALL",
+            "size": 3,
+            "x": 41,
+            "y": 105,
+            "w": 51,
+            "h": 35,
+            "boxes": [
+              {
+                "x": 0,
+                "y": 7,
+                "width": 5,
+                "height": 27
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "width": 39,
+                "height": 34
+              },
+              {
+                "x": 44,
+                "y": 4,
+                "width": 7,
+                "height": 14
+              }
+            ]
+          },
+          {
+            "type": "CACTUS_LARGE",
+            "size": 1,
+            "x": 583,
+            "y": 90,
+            "w": 25,
+            "h": 50,
+            "boxes": [
+              {
+                "x": 0,
+                "y": 12,
+                "width": 7,
+                "height": 38
+              },
+              {
+                "x": 8,
+                "y": 0,
+                "width": 7,
+                "height": 49
+              },
+              {
+                "x": 13,
+                "y": 10,
+                "width": 10,
+                "height": 38
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 1539,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:bfb72a7ae53ceaf8011e55c606c86a92dfb2b019b4c15207b14c5950677e5003",
+      "sha256": "sha256:1cc6805c48bb9a5348b681d60b91c283c58a1cd4dfd30f66a1a98bd79f020355",
+      "text": "高飞的翼龙迎面而来，保持直跑。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 11391.29600000077,
+        "speed": 9.07900000000007,
+        "ms": 24650.00000000044,
+        "score": 285,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": 110,
+            "y": 50,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 1549,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:be3fe1d3a03cc0165a1ea24b5e085e0c380fc95d5d44ac287a3edc89c89a4bf6",
+      "sha256": "sha256:f3ecd9463405419c961a9a993faa46345e057e44d9d231aceb6039d0e506a74c",
+      "text": "翼龙掠过头顶，两组碰撞框最近相距 16 像素。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 11482.176000000778,
+        "speed": 9.099000000000059,
+        "ms": 24816.66666666712,
+        "score": 287,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": 30,
+            "y": 50,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 1556,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:a7bf093d48b2837680098b7db00fab66754acc58a5d62b09f6da6a9475504427",
+      "sha256": "sha256:94fb84fa9d75da9d672e887a668df729377d6d73555041d5ea3bcc5acee49de9",
+      "text": "翼龙飞到身后，这一段没有跳，也没有蹲。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 11545.911000000782,
+        "speed": 9.113000000000051,
+        "ms": 24933.333333333794,
+        "score": 289,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": -26,
+            "y": 50,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 1804,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:1c05b117b9de9567efb9316e7d04f60ce8b99f8b9fba5e4327093ee10d0c19bc",
+      "sha256": "sha256:d11995c4e78749d96e3db41e1d2bc14dca81cf5808c066876becd730fbce73c1",
+      "text": "三株高仙人掌挤在一起，一跳跨过整排。",
+      "state": {
+        "x": 25,
+        "y": 6,
+        "duck": false,
+        "jumping": true,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": false,
+        "distance": 13867.191000000932,
+        "speed": 9.608999999999776,
+        "ms": 29066.66666666743,
+        "score": 347,
+        "obs": [
+          {
+            "type": "CACTUS_LARGE",
+            "size": 3,
+            "x": 22,
+            "y": 90,
+            "w": 75,
+            "h": 50,
+            "boxes": [
+              {
+                "x": 0,
+                "y": 12,
+                "width": 7,
+                "height": 38
+              },
+              {
+                "x": 8,
+                "y": 0,
+                "width": 58,
+                "height": 49
+              },
+              {
+                "x": 65,
+                "y": 10,
+                "width": 10,
+                "height": 38
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 3099,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:c989bd35a00398baa63bcabb0afe7347afeb5c2ca1a8bdc9ac2112583c50750a",
+      "sha256": "sha256:abfef73d848d7c157a8f390132cee70a7a964c26e6a1261fc50eff176f2120e6",
+      "text": "分数到 700，下一只翼龙比先前低了 25 像素。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": true,
+        "distance": 27986.575999998,
+        "speed": 12.19899999999834,
+        "ms": 50649.99999999821,
+        "score": 700,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": 178,
+            "y": 75,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 3112,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:4390083304d28ffae842493189ad6facb99bdedff2e76130c1e3c5cc0f8ebd2d",
+      "sha256": "sha256:49b307076b240cec2e15b6bf08ec51fd48e26d1042f799210adb15d8debee1dd",
+      "text": "这次从翼龙上方跃过。",
+      "state": {
+        "x": 25,
+        "y": 6,
+        "duck": false,
+        "jumping": true,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": true,
+        "distance": 28145.31899999796,
+        "speed": 12.224999999998326,
+        "ms": 50866.666666664845,
+        "score": 704,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": 10,
+            "y": 75,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 3570,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:0d45cc9fe39957136673d75b169d9c6ca5beef579a8488424ef00cc13ed4f33e",
+      "sha256": "sha256:7633b24fbabe89f496d17fdfa64e9b34c2e1819ee52c4fe2c979be4b92b7bdf4",
+      "text": "最后一只翼龙更低，已贴近地面。",
+      "state": {
+        "x": 25,
+        "y": 93,
+        "duck": false,
+        "jumping": false,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": true,
+        "distance": 33948.84499999627,
+        "speed": 13.000999999997896,
+        "ms": 58499.99999999707,
+        "score": 849,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": 191,
+            "y": 100,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 3583,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:75d8209bffeb3a9191f13efd9ad438ae29ac3e1eb06ac59ec58cbb925e23f375",
+      "sha256": "sha256:82bce7ad0e80112782cf1c30bc6875dbae5e85ec84ab235475023a10e66b9397",
+      "text": "最后一跳，翼龙从脚下穿过。",
+      "state": {
+        "x": 25,
+        "y": 5,
+        "duck": false,
+        "jumping": true,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": true,
+        "distance": 34117.857999996224,
+        "speed": 13.000999999997896,
+        "ms": 58716.6666666637,
+        "score": 853,
+        "obs": [
+          {
+            "type": "PTERODACTYL",
+            "size": 1,
+            "x": 22,
+            "y": 100,
+            "w": 46,
+            "h": 40,
+            "boxes": [
+              {
+                "x": 15,
+                "y": 15,
+                "width": 16,
+                "height": 5
+              },
+              {
+                "x": 18,
+                "y": 21,
+                "width": 24,
+                "height": 6
+              },
+              {
+                "x": 2,
+                "y": 14,
+                "width": 4,
+                "height": 3
+              },
+              {
+                "x": 6,
+                "y": 10,
+                "width": 4,
+                "height": 7
+              },
+              {
+                "x": 10,
+                "y": 8,
+                "width": 6,
+                "height": 9
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    },
+    {
+      "n": 3600,
+      "width": 600,
+      "height": 150,
+      "pixel_sha256": "sha256:b46fad32b061a62b2ee761b1e758cbd8aff4674a836a14232fd8d291bdf18ce4",
+      "sha256": "sha256:a77043f43639ccb5105b745a316c6fe6a9beaf4bba34e7c0649bedb77a2758bc",
+      "text": "858 分，仍在下落，右侧又来了一株仙人掌。",
+      "state": {
+        "x": 25,
+        "y": 63,
+        "duck": false,
+        "jumping": true,
+        "crashed": false,
+        "active": true,
+        "intro": false,
+        "inverted": true,
+        "distance": 34338.874999996166,
+        "speed": 13.000999999997896,
+        "ms": 58999.999999996995,
+        "score": 858,
+        "obs": [
+          {
+            "type": "CACTUS_SMALL",
+            "size": 1,
+            "x": 474,
+            "y": 105,
+            "w": 17,
+            "h": 35,
+            "boxes": [
+              {
+                "x": 0,
+                "y": 7,
+                "width": 5,
+                "height": 27
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "width": 6,
+                "height": 34
+              },
+              {
+                "x": 10,
+                "y": 4,
+                "width": 7,
+                "height": 14
+              }
+            ]
+          }
+        ]
+      },
+      "input": 0
+    }
+  ]
+}

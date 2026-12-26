@@ -1,0 +1,2185 @@
+{
+  "game_id": "ext_js_table_games",
+  "run_file": "submissions/runs/ext_js_table_games_mahjong_deal_08_south_r4_tas_shanten_safe_v1_seed808.json",
+  "source": "c6185a5621759fcf7ee2b9b04c076dee4c8bfeac",
+  "run_sha256": "sha256:67e4fb1b05f9683faf89465851770d50d7a62dfce4a3d6da51fafd564e84bd95",
+  "determinism_hash": "sha256:194f55ff86feddb5baad6084d007eb83b8a7c8f180887abaea92467bff41448e",
+  "observed_hash": "sha256:194f55ff86feddb5baad6084d007eb83b8a7c8f180887abaea92467bff41448e",
+  "provenance": {
+    "repo": "https://github.com/gddickinson/table_games",
+    "commit": "c6185a5621759fcf7ee2b9b04c076dee4c8bfeac",
+    "tree": "41aa9b3d14571b36aa290b6bd63f528a23e8ddc4",
+    "licenses": {
+      "LICENSE": "MIT License\n\nCopyright (c) 2026 George Dickinson\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "files": {
+      "LICENSE": {
+        "git_blob": "d80e47949db2cf9dcc86ab5ecd0732b4f775fbdc",
+        "sha256": "sha256:50b4bc3525c5a857c0841021a7a286ade12c279a398be58e2afebf12680805fb"
+      },
+      "css/animations.css": {
+        "git_blob": "1b44cfdf09030ac10b5c612bbdcfbc11638b8f89",
+        "sha256": "sha256:a5babfa3f3cb19b295067317532631621c16bc26b64606fad707af5b9946aa1b"
+      },
+      "css/main.css": {
+        "git_blob": "1c83ba826bbf47e757a96c8931d9a98e69d4570e",
+        "sha256": "sha256:576200ea1c106f901a8bbad84fa2b552b5f7b1139947a6c3f5f9d5bb6a93cc71"
+      },
+      "css/mobile.css": {
+        "git_blob": "d430b8a024801f8ef1377ae4cdb00bcc9547a0f0",
+        "sha256": "sha256:65ce56fa327952c1e571ad4aa1ba5778b66605c6147c635832d755e39ef54952"
+      },
+      "css/tiles.css": {
+        "git_blob": "0d97bb7be861bb28291e7bbf9d553ea676ab9da4",
+        "sha256": "sha256:6ede3f76a8ff26c0f32549cd5617c62eba870866f9a69c57ac51c856f748e127"
+      },
+      "css/tutor.css": {
+        "git_blob": "fbe2348ada52b63ccc02e0f9549a9e00a424baa3",
+        "sha256": "sha256:cc15a5b627651197833a33b9ee72f65b87d9cf541cdc023ee42cebb6322fccf4"
+      },
+      "css/tutorial.css": {
+        "git_blob": "197570e5561e7f5a52986d7a900f5a69c662e68d",
+        "sha256": "sha256:f3f9c170f52fad70187e29737ac9c2db6fd26ed35065e26dd4d18491b84e9a63"
+      },
+      "index.html": {
+        "git_blob": "13e1f3bd3558323880fa72f7cc9cfe6fa700f64d",
+        "sha256": "sha256:62d69d89ae289a6e05ccd2d87313202e3a890e84a5e57957fe12aad719ad102e"
+      },
+      "js/ai-engine.js": {
+        "git_blob": "a05eedd3b3360034800aa6aa8861caa8fde4721a",
+        "sha256": "sha256:1cc10ae171e02898b15749e265dc787aff39d381be925acd9f372809c2d6fecf"
+      },
+      "js/ai-learning.js": {
+        "git_blob": "8390c7c8b07825abd938fce1777370a3601c955e",
+        "sha256": "sha256:a08f857e7445128100666e2460d467ac049429f91416021e4d9632b7fa5172dc"
+      },
+      "js/ai.js": {
+        "git_blob": "03439b17ab9c78c000db2dc9e61483e2972bda3d",
+        "sha256": "sha256:d375ef8b287e52e3611512c842b551865adc85371351acc4d8b04a621f0c703b"
+      },
+      "js/constants.js": {
+        "git_blob": "d01954b278f8a829d0c6171c081ce03eae4cf120",
+        "sha256": "sha256:3ed8d66611cdf01cf2a456066a1bd1c1270c265f06261e096e24b0f7def056b2"
+      },
+      "js/difficulty.js": {
+        "git_blob": "7dea9c7a9b913ad174443724a52a50914baf2c52",
+        "sha256": "sha256:66dbbc20fa550959aad0aa56918753ab8c00d8dc4704851ccca724fcaa98e201"
+      },
+      "js/dora.js": {
+        "git_blob": "4373a5aba0a335da5a4b44060177771fd347027a",
+        "sha256": "sha256:378502f6c1d520cc5402c6fa76b54e545637ff404d48b3e4c5117e65c66a2d1d"
+      },
+      "js/exploitative-ai.js": {
+        "git_blob": "e1d1adc38b5fe7d10c89fcd901d0649bc96842da",
+        "sha256": "sha256:02c7ee0f7d625886622353a74b71591f3d6a9656a23357e7c336f47d1f5353e2"
+      },
+      "js/furiten.js": {
+        "git_blob": "d82e0ca0e402a1b2196349a9328ffd87260efbff",
+        "sha256": "sha256:a09d83cffbcf57af60e566394bd08fe5e2268aaee77c223b90a519429dab6c30"
+      },
+      "js/game-state.js": {
+        "git_blob": "c59f98b563e79cb678c87a949c2de5451c12227f",
+        "sha256": "sha256:ce882f17b23584831ce22bc6b00c6455c2b1e21c2fc5415958bd6dd9d275fdbb"
+      },
+      "js/hand-path.js": {
+        "git_blob": "e284c1a96a636999b440475bbb422b7a580f360d",
+        "sha256": "sha256:ce84a7823ca93ef4465f477e1461c84ef1e3808fc9ffd2d5acbabd2aab4855da"
+      },
+      "js/hand.js": {
+        "git_blob": "a0874e84a368a5bd592a8514de9f91c8137922a7",
+        "sha256": "sha256:5e9c72916951b941352aebd2be45a5d13e4ca95aa19f90908cf4f2f1e94a6f46"
+      },
+      "js/headless.js": {
+        "git_blob": "2da31da025ccd53ec7c540321c9b78a6c5904464",
+        "sha256": "sha256:6865bcd19915c366b63d8f1f6b2b3ab0425ebdbb1dfe0d438fece204f34d1ea2"
+      },
+      "js/hint-engine.js": {
+        "git_blob": "0bd991a0214fb011fa4e4a18fe2edf56a391c95f",
+        "sha256": "sha256:8b7e25515f651a63511ed28131b4a24ba3cb02bdbc5afb815b031b416c61ad57"
+      },
+      "js/interfaces.js": {
+        "git_blob": "d15ed0ad0bf47647a4fce9fa428114f1a3b8bebc",
+        "sha256": "sha256:a9be4170a77ec896b0ab1a0ae3a2bb12d5133dc6d3edf1ef0b794b6e5fb6a9b5"
+      },
+      "js/player.js": {
+        "git_blob": "7a36d692291c8325bb398e015a72aa0ab59ee612",
+        "sha256": "sha256:4dcb45bb90f9d59d5df2bc91a34e37b66970c168d3d0b1f4dc74de0835c903c1"
+      },
+      "js/renderer.js": {
+        "git_blob": "e419ed4b5ea09a017c207adf06e4ce02bf3b3cd5",
+        "sha256": "sha256:ad1d362a1d214f2f18b059936dbf3dff3ae987b73f385a9938828a019f337f76"
+      },
+      "js/scoring-preview.js": {
+        "git_blob": "09abc73b8f774a05fc24352d2e8ff0cb6f7d32bc",
+        "sha256": "sha256:2f488dca1cc14f039240548a80426f3a292c04b98030e3e90e9b04da0c8b4313"
+      },
+      "js/scoring.js": {
+        "git_blob": "549fcee3c77ec99a3a1982e560175fd3b60e42a8",
+        "sha256": "sha256:9456b20acf39036ee3ac4cebb2562d964813b0bc29a7006e9ee34dc141ceb31c"
+      },
+      "js/shanten-table.js": {
+        "git_blob": "6ffa7f8a6a8c84f8ca7413819cb2e03223637cc9",
+        "sha256": "sha256:648c7c0679010f09dadd207fa71071c75606f823b4d9b4e01d55bb7f0ef7df39"
+      },
+      "js/stats.js": {
+        "git_blob": "fac20212348ca09c51f5b5bf33a082d01f616beb",
+        "sha256": "sha256:a4787655eca75f18883a4fea52f60961771e85e784de5f6f0736e4bb3c877bcf"
+      },
+      "js/tile-renderer.js": {
+        "git_blob": "3c7878345251283e306c56ff19d2190b2cf74b73",
+        "sha256": "sha256:2dfb812aa4e855b2cd0bc52db4b77f337e37fa175a4d65e2e7ed6d937f43837f"
+      },
+      "js/tile.js": {
+        "git_blob": "af651dfa256002a17ec088ef8fd0efc343df42b0",
+        "sha256": "sha256:d256753f5062888cf1ac2a95d51ab4fcfbfdc0dfc2d63d83843bd6f1fb58a16b"
+      },
+      "js/wall.js": {
+        "git_blob": "5ada2ea0ea34c8171d616d3b0ad586181b63cb43",
+        "sha256": "sha256:7c7ad74bca8d731ec64b8d364c2d4751ca61e14f62a4ff60fd787e0dc78a4f36"
+      }
+    },
+    "generated_by_upstream": {},
+    "matching_vendored_subset": {
+      "js/ai-engine.js": "sha256:1cc10ae171e02898b15749e265dc787aff39d381be925acd9f372809c2d6fecf",
+      "js/ai-learning.js": "sha256:a08f857e7445128100666e2460d467ac049429f91416021e4d9632b7fa5172dc",
+      "js/ai.js": "sha256:d375ef8b287e52e3611512c842b551865adc85371351acc4d8b04a621f0c703b",
+      "js/constants.js": "sha256:3ed8d66611cdf01cf2a456066a1bd1c1270c265f06261e096e24b0f7def056b2",
+      "js/difficulty.js": "sha256:66dbbc20fa550959aad0aa56918753ab8c00d8dc4704851ccca724fcaa98e201",
+      "js/dora.js": "sha256:378502f6c1d520cc5402c6fa76b54e545637ff404d48b3e4c5117e65c66a2d1d",
+      "js/exploitative-ai.js": "sha256:02c7ee0f7d625886622353a74b71591f3d6a9656a23357e7c336f47d1f5353e2",
+      "js/furiten.js": "sha256:a09d83cffbcf57af60e566394bd08fe5e2268aaee77c223b90a519429dab6c30",
+      "js/hand-path.js": "sha256:ce84a7823ca93ef4465f477e1461c84ef1e3808fc9ffd2d5acbabd2aab4855da",
+      "js/hand.js": "sha256:5e9c72916951b941352aebd2be45a5d13e4ca95aa19f90908cf4f2f1e94a6f46",
+      "js/headless.js": "sha256:6865bcd19915c366b63d8f1f6b2b3ab0425ebdbb1dfe0d438fece204f34d1ea2",
+      "js/hint-engine.js": "sha256:8b7e25515f651a63511ed28131b4a24ba3cb02bdbc5afb815b031b416c61ad57",
+      "js/player.js": "sha256:4dcb45bb90f9d59d5df2bc91a34e37b66970c168d3d0b1f4dc74de0835c903c1",
+      "js/scoring-preview.js": "sha256:2f488dca1cc14f039240548a80426f3a292c04b98030e3e90e9b04da0c8b4313",
+      "js/scoring.js": "sha256:9456b20acf39036ee3ac4cebb2562d964813b0bc29a7006e9ee34dc141ceb31c",
+      "js/shanten-table.js": "sha256:648c7c0679010f09dadd207fa71071c75606f823b4d9b4e01d55bb7f0ef7df39",
+      "js/stats.js": "sha256:a4787655eca75f18883a4fea52f60961771e85e784de5f6f0736e4bb3c877bcf",
+      "js/tile.js": "sha256:d256753f5062888cf1ac2a95d51ab4fcfbfdc0dfc2d63d83843bd6f1fb58a16b",
+      "js/wall.js": "sha256:7c7ad74bca8d731ec64b8d364c2d4751ca61e14f62a4ff60fd787e0dc78a4f36"
+    },
+    "dependencies": {},
+    "adapter_files": {
+      "UPSTREAM.md": "sha256:37a08341a75928ffc6d96f6bde0a6f106ca74ccc6c723c04bf626b59edde59fe",
+      "run_and_verify.js": "sha256:66a43b7ca70875156025f7f960c947e201e08212518791b8e2784309fc31c4ed"
+    }
+  },
+  "level_id": "mahjong_deal_08_south_r4",
+  "agent_id": "tas_shanten_safe_v1",
+  "rng_seed": 808,
+  "inputs": [
+    "t0:claim_chow:1 of Bamboo:no",
+    "t1:discard:West Wind",
+    "t5:discard:North Wind",
+    "t9:discard:South Wind",
+    "t13:discard:9 of Characters",
+    "t17:discard:2 of Characters",
+    "t20:claim_chow:4 of Bamboo:no",
+    "t21:discard:5 of Circles",
+    "t25:discard:6 of Characters",
+    "t26:claim_chow:4 of Characters:no",
+    "t27:discard:3 of Bamboo",
+    "t31:discard:4 of Characters",
+    "t35:discard:9 of Bamboo",
+    "t38:claim_chow:8 of Characters:no",
+    "t39:discard:7 of Circles",
+    "t43:discard:9 of Circles",
+    "t46:discard:6 of Bamboo",
+    "t50:discard:South Wind"
+  ],
+  "frames_or_moves": 14,
+  "input_count": 18,
+  "final_score": 1017,
+  "method": "图号是座位 0 已完成的决策数，含 4 次过牌。由上游 HeadlessGame 驱动，原版 Renderer 显示决策前的手牌与结算。座位 3 先摸，原引擎仍给座位 0 加庄家 5 分。",
+  "independent_recomputation": {
+    "actions": "sha256:0c4f1bf155efb1d0d6c5c7ee62897a76f3ef6aa502fefbb9efddf6d26d9164c3",
+    "state": "sha256:c8215b73159d77705484295dbf9fdbba5a36445ca86120dcce1b6ada69681751",
+    "determinism": "sha256:194f55ff86feddb5baad6084d007eb83b8a7c8f180887abaea92467bff41448e"
+  },
+  "pass_log_hashes": [
+    "sha256:5f1e808a2feae1b5f26870f689448e8931d759acbafcdeb822df97c04e9581ea",
+    "sha256:5f1e808a2feae1b5f26870f689448e8931d759acbafcdeb822df97c04e9581ea"
+  ],
+  "identical_png_bytes_both_passes": true,
+  "frames": [
+    {
+      "n": 0,
+      "text": "第一张一条就能吃。手中已有一二三条，选择过牌，保留门清。",
+      "path": "gallery/table-games-mahjong/step-000.png",
+      "sha256": "sha256:eb3e971429b5d88e5c5f990c7c4fdcdf5020ec0a6f20de10d726b4f3470ec296"
+    },
+    {
+      "n": 1,
+      "text": "首轮摸到南风。先打西风，暂留北风和南风。",
+      "path": "gallery/table-games-mahjong/step-001.png",
+      "sha256": "sha256:a568638afc6d99ed3938e54801b698932454ddd0724c97d018cdbaf84370a545"
+    },
+    {
+      "n": 4,
+      "text": "西、北、南三张风牌已经打掉，下一张弃九万。",
+      "path": "gallery/table-games-mahjong/step-004.png",
+      "sha256": "sha256:35e4469c916991c885a5580f605191be3bc6bb41ca5dd34b25eabf543a2cb4b9"
+    },
+    {
+      "n": 6,
+      "text": "上家打出四条，能和手里的五条、六条组成顺子。第二次选择过牌。",
+      "path": "gallery/table-games-mahjong/step-006.png",
+      "sha256": "sha256:d36111b810b281565d5bf3730f840fba58101b8601446677924bd3b821694505"
+    },
+    {
+      "n": 9,
+      "text": "四万可以吃成四五六万。手中已有一张四万，这次也不吃。",
+      "path": "gallery/table-games-mahjong/step-009.png",
+      "sha256": "sha256:69d8a1fd8642d300569dae31be54a5dfdfdf795d8667379bbcd1e70be1235e94"
+    },
+    {
+      "n": 11,
+      "text": "摸到七万，五六七万已经成顺，打掉四万。",
+      "path": "gallery/table-games-mahjong/step-011.png",
+      "sha256": "sha256:416c9ef4cf17d2a3d2425b32860076e24b53a3b4dcf911cd147680d88fb7beeb"
+    },
+    {
+      "n": 13,
+      "text": "上家又打出八万。吃牌会拆开五六七万，第四次选择过牌。",
+      "path": "gallery/table-games-mahjong/step-013.png",
+      "sha256": "sha256:f79f2d06f4dcf87d118a32e2b21a70a3d7544a2e01f8a2cd9a7923655beedf41"
+    },
+    {
+      "n": 14,
+      "text": "摸进七筒，下一手把它打出。手中仍有四筒、五筒。",
+      "path": "gallery/table-games-mahjong/step-014.png",
+      "sha256": "sha256:22c3abc32c0e130c202b5626347d6ffd106c0b453137ba4765e27051408545cb"
+    },
+    {
+      "n": 16,
+      "text": "六条有两张，打掉其中一张，留下五六条和一对八条。",
+      "path": "gallery/table-games-mahjong/step-016.png",
+      "sha256": "sha256:11cca8d48be967a6ae4cf2459a6ee0daef461312f8412908f58086cb4de3438f"
+    },
+    {
+      "n": 17,
+      "text": "七条补齐五六七条。打掉南风后，等三筒或六筒。",
+      "path": "gallery/table-games-mahjong/step-017.png",
+      "sha256": "sha256:95b532c341f740b1649ac661cba4d3959360d0d2035884dc6892883eac4e1318"
+    },
+    {
+      "n": 18,
+      "text": "座位 3 打出六筒。平和 5 分、门清 5 分、庄家奖励 5 分和花牌 2 分，共 17 分。",
+      "path": "gallery/table-games-mahjong/step-018.png",
+      "sha256": "sha256:d93e1dc2b3762dd42cab33f82e94f848e0bb7aaab434d20f63add44f36b3908e"
+    }
+  ],
+  "decoded": [
+    {
+      "n": 0,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:04231293af3a9bfa35468af944d1609b6340d8e54816344003faca93e29e5dcb"
+    },
+    {
+      "n": 1,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:9e172877c3f9ad765836bdb0cad9efb0ee3266663c2705f3a4434bba8a5df78b"
+    },
+    {
+      "n": 4,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:987c13a01714ae516d3767d88ded80b248856a362c5633aa2837cc795de8527f"
+    },
+    {
+      "n": 6,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:0f8fa4b82f0fd684d067ccefd23553e52321c950e41b0e0cd1f1cdf7ee9baf6f"
+    },
+    {
+      "n": 9,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:3dba27733409142fcf59b4182a94109cccfecd8f5eda5ad98ef3684ee4afd314"
+    },
+    {
+      "n": 11,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:07a34fe9a4a491f98c2ada09cabbfdb476348c1d0e3a6d1cd6c16899db6a5f9f"
+    },
+    {
+      "n": 13,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:21e253a51ec39d74cc1651611ddbe58392262c8c90c9586a78ecf70e8bdd8255"
+    },
+    {
+      "n": 14,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:d8b6ac0c7745f9151d3861a1bdb228f11b0d9b6e1838a06ddf0581019c909091"
+    },
+    {
+      "n": 16,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:29c52953cc2cdd8ee83604f9082e848acf78a64a391ae91808fe7af0769f8ce6"
+    },
+    {
+      "n": 17,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:c123b18f4fd22fb4641532966bc6f287227ba735ff3805c104dc3e95ca59035c"
+    },
+    {
+      "n": 18,
+      "width": 1230,
+      "height": 1110,
+      "rgb_sha256": "sha256:75ca062b88ac4849ea5519ee6e854db94eba24d75797ad2264c55d9e2fabd3cc"
+    }
+  ],
+  "replay": {
+    "trace": [
+      {
+        "n": 0,
+        "kind": "claim_chow",
+        "turn": 0,
+        "remaining": 75,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "9 of Characters",
+          "2 of Characters",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "West Wind",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "North Wind",
+          "5 of Characters"
+        ],
+        "out": [],
+        "others": [
+          [],
+          [],
+          [
+            "1 of Bamboo"
+          ]
+        ],
+        "last": "1 of Bamboo",
+        "hash": "sha256:913810778b599151e343b0a01b9924d10484e576c6d84572a32a942ce4788c6e",
+        "hud": "Round 8 — South Wind\nTiles: 75\nChecking Claims...\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n南S (Mei)\n0\n1 竹\nN's turn\nDora:\n3 竹\n5 筒\n3 竹\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n6\n6\n萬\n萬\n6 萬\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n西\n西\nW\n6 竹\n2 竹\n北\n北\nN\n5\n5\n萬\n萬\n5 萬\n東E (You)\n0\n4 away\n1 竹\n1 of Bamboo\nClaim this tile?\nChow: 1 of Bamboo-2 of Bamboo-3 of Bamboo\nPass\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 304,
+            "y": 1007,
+            "width": 622,
+            "height": 60,
+            "top": 1007,
+            "right": 926,
+            "bottom": 1067,
+            "left": 304
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1064,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 285.46875,
+            "y": 860,
+            "width": 659.0625,
+            "height": 130,
+            "top": 860,
+            "right": 944.53125,
+            "bottom": 990,
+            "left": 285.46875
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 1003,
+            "width": 926,
+            "height": 99,
+            "top": 1003,
+            "right": 1078,
+            "bottom": 1102,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 1,
+        "kind": "discard",
+        "turn": 1,
+        "remaining": 74,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "9 of Characters",
+          "2 of Characters",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "West Wind",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "North Wind",
+          "5 of Characters",
+          "South Wind"
+        ],
+        "out": [],
+        "others": [
+          [],
+          [],
+          [
+            "1 of Bamboo"
+          ]
+        ],
+        "last": "1 of Bamboo",
+        "hash": "sha256:ceb9a85e4f87503f7afd7a3d060330d7c8f7ba4b78b3ff25d26ef132e78d703b",
+        "hud": "Round 8 — South Wind\nTiles: 74\nDiscard Phase\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n南S (Mei)\n0\n1 竹\nYour turn\nDora:\n3 竹\n5 筒\n3 竹\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n6\n6\n萬\n萬\n6 萬\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n西\n西\nW\n6 竹\n2 竹\n北\n北\nN\n5\n5\n萬\n萬\n5 萬\n南\n南\nS\n東E (You)\n0\n4 away\nBy Suit\nBy Value\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 959,
+            "width": 669,
+            "height": 60,
+            "top": 959,
+            "right": 949.5,
+            "bottom": 1019,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 1062,
+            "width": 1230,
+            "height": 48,
+            "top": 1062,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1016,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1062,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 955,
+            "width": 926,
+            "height": 99,
+            "top": 955,
+            "right": 1078,
+            "bottom": 1054,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 2,
+        "kind": "discard",
+        "turn": 5,
+        "remaining": 70,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "9 of Characters",
+          "2 of Characters",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "North Wind",
+          "5 of Characters",
+          "South Wind",
+          "8 of Bamboo"
+        ],
+        "out": [
+          "West Wind"
+        ],
+        "others": [
+          [
+            "2 of Bamboo"
+          ],
+          [
+            "1 of Characters"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon"
+          ]
+        ],
+        "last": "Green Dragon",
+        "hash": "sha256:a90cc6ede9e5bcd791b488bfc8db5f768aa668f4b0fc7aa5f16493f402c0a70f"
+      },
+      {
+        "n": 3,
+        "kind": "discard",
+        "turn": 9,
+        "remaining": 66,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "9 of Characters",
+          "2 of Characters",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "South Wind",
+          "8 of Bamboo",
+          "5 of Circles"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon"
+          ]
+        ],
+        "last": "White Dragon",
+        "hash": "sha256:4b96f5583e60c8a0bcb8b27cbc59dedf7dfb653e1cdd560061c9edf1d8b0c830"
+      },
+      {
+        "n": 4,
+        "kind": "discard",
+        "turn": 13,
+        "remaining": 62,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "9 of Characters",
+          "2 of Characters",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo"
+          ]
+        ],
+        "last": "8 of Bamboo",
+        "hash": "sha256:ad302bd454fd7e6c615d20de4502b530a42c2242af39ef3f8c33b71e9637b14e",
+        "hud": "Round 8 — South Wind\nTiles: 62\nDiscard Phase\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1 竹\n發\n發\n發\n白\n8 竹\nYour turn\nDora:\n3 竹\n5 筒\n3 竹\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n6\n6\n萬\n萬\n6 萬\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n東E (You)\n0\n3 away\nBy Suit\nBy Value\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 959,
+            "width": 669,
+            "height": 60,
+            "top": 959,
+            "right": 949.5,
+            "bottom": 1019,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 1062,
+            "width": 1230,
+            "height": 48,
+            "top": 1062,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1016,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1062,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 955,
+            "width": 926,
+            "height": 99,
+            "top": 955,
+            "right": 1078,
+            "bottom": 1054,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 5,
+        "kind": "discard",
+        "turn": 17,
+        "remaining": 58,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "2 of Characters",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles"
+          ]
+        ],
+        "last": "9 of Circles",
+        "hash": "sha256:548e03da2dc94ecd5e7a6a5d95300606b8620b96b190d27fa7f8ba1ac88f1d37"
+      },
+      {
+        "n": 6,
+        "kind": "claim_chow",
+        "turn": 20,
+        "remaining": 55,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo"
+          ]
+        ],
+        "last": "4 of Bamboo",
+        "hash": "sha256:5460cdde5c0458c1fd46434d8530aee204451df8b44b617b57599fcec6d216b3",
+        "hud": "Round 8 — South Wind\nTiles: 55\nChecking Claims...\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\nN's turn\nDora:\n3 竹\n5 筒\n3 竹\n6\n6\n萬\n萬\n6 萬\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n東E (You)\n0\n2 away\n4 竹\n4 of Bamboo\nClaim this tile?\nChow: 4 of Bamboo-5 of Bamboo-6 of Bamboo\nPass\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 304,
+            "y": 1007,
+            "width": 622,
+            "height": 60,
+            "top": 1007,
+            "right": 926,
+            "bottom": 1067,
+            "left": 304
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1064,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 285.46875,
+            "y": 860,
+            "width": 659.0625,
+            "height": 130,
+            "top": 860,
+            "right": 944.53125,
+            "bottom": 990,
+            "left": 285.46875
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 1003,
+            "width": 926,
+            "height": 99,
+            "top": 1003,
+            "right": 1078,
+            "bottom": 1102,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 7,
+        "kind": "discard",
+        "turn": 21,
+        "remaining": 54,
+        "hand": [
+          "5 of Circles",
+          "3 of Bamboo",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo"
+          ]
+        ],
+        "last": "4 of Bamboo",
+        "hash": "sha256:71034e63579278b9ecad2335c28677947cf6abffa88ee0769d4fc2ee0038f243"
+      },
+      {
+        "n": 8,
+        "kind": "discard",
+        "turn": 25,
+        "remaining": 49,
+        "hand": [
+          "3 of Bamboo",
+          "6 of Characters",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "4 of Characters"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind"
+          ]
+        ],
+        "last": "East Wind",
+        "hash": "sha256:a1fff6af7d381acd86af3f88d35064dcc6501a4a5721c5219e0c5b24f1e5d38d"
+      },
+      {
+        "n": 9,
+        "kind": "claim_chow",
+        "turn": 26,
+        "remaining": 48,
+        "hand": [
+          "3 of Bamboo",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "4 of Characters"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters"
+          ]
+        ],
+        "last": "4 of Characters",
+        "hash": "sha256:7c00ebda5e002dbdbbb273b408c7a60dde18c485094b2e0e65b811898d016c07",
+        "hud": "Round 8 — South Wind\nTiles: 48\nChecking Claims...\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\nN's turn\nDora:\n3 竹\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n南\n南\nS\n4\n4\n萬\n萬\n4 萬\n東E (You)\n0\n1 away\n4\n4\n萬\n萬\n4 萬\n4 of Characters\nClaim this tile?\nChow: 4 of Characters-5 of Characters-6 of Characters\nPass\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 304,
+            "y": 1007,
+            "width": 622,
+            "height": 60,
+            "top": 1007,
+            "right": 926,
+            "bottom": 1067,
+            "left": 304
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1064,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 252.6484375,
+            "y": 860,
+            "width": 724.703125,
+            "height": 130,
+            "top": 860,
+            "right": 977.3515625,
+            "bottom": 990,
+            "left": 252.6484375
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 1003,
+            "width": 926,
+            "height": 99,
+            "top": 1003,
+            "right": 1078,
+            "bottom": 1102,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 10,
+        "kind": "discard",
+        "turn": 27,
+        "remaining": 47,
+        "hand": [
+          "3 of Bamboo",
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "4 of Characters",
+          "3 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters"
+          ]
+        ],
+        "last": "4 of Characters",
+        "hash": "sha256:8ddcd2cc568907f64be12f2ce1dc7cb632968e24d832abe2e4547dbeca4eec73"
+      },
+      {
+        "n": 11,
+        "kind": "discard",
+        "turn": 31,
+        "remaining": 42,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "4 of Characters",
+          "3 of Bamboo",
+          "7 of Characters"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon"
+          ]
+        ],
+        "last": "Green Dragon",
+        "hash": "sha256:be95e11ac5847502bcac4059bf1bfb7f5c6a5d38f26b53a51a6dc764b51d635e",
+        "hud": "Round 8 — South Wind\nTiles: 42\nDiscard Phase\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n3 竹\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n4 竹\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n中\n中\n中\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\nYour turn\nDora:\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n南\n南\nS\n4\n4\n萬\n萬\n4 萬\n3 竹\n7\n7\n萬\n萬\n7 萬\n東E (You)\n0\n1 away\nBy Suit\nBy Value\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 959,
+            "width": 669,
+            "height": 60,
+            "top": 959,
+            "right": 949.5,
+            "bottom": 1019,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 1062,
+            "width": 1230,
+            "height": 48,
+            "top": 1062,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1016,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1062,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 955,
+            "width": 926,
+            "height": 99,
+            "top": 955,
+            "right": 1078,
+            "bottom": 1054,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 12,
+        "kind": "discard",
+        "turn": 35,
+        "remaining": 38,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "3 of Bamboo",
+          "7 of Characters",
+          "9 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind"
+          ]
+        ],
+        "last": "East Wind",
+        "hash": "sha256:8fb0867c9d77624536ab8423aba644ef276d76e40f12491cddb0afe5979f2797"
+      },
+      {
+        "n": 13,
+        "kind": "claim_chow",
+        "turn": 38,
+        "remaining": 35,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "3 of Bamboo",
+          "7 of Characters"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters",
+          "9 of Bamboo"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo",
+            "Red Dragon"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo",
+            "4 of Circles"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind",
+            "8 of Characters"
+          ]
+        ],
+        "last": "8 of Characters",
+        "hash": "sha256:6d2de42c54180b5f5ac8deaa5d01cdfe4e67a938622322bedb3dd37d055c66e8",
+        "hud": "Round 8 — South Wind\nTiles: 35\nChecking Claims...\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n3 竹\n4\n4\n萬\n萬\n4 萬\n9 竹\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n4 竹\n9 竹\n中\n中\n中\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n中\n中\n中\n4 竹\n4 筒\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n東\n東\nE\n8\n8\n萬\n萬\n8 萬\nN's turn\nDora:\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n南\n南\nS\n3 竹\n7\n7\n萬\n萬\n7 萬\n東E (You)\n0\n1 away\n8\n8\n萬\n萬\n8 萬\n8 of Characters\nClaim this tile?\nChow: 6 of Characters-7 of Characters-8 of Characters\nPass\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 311,
+            "y": 1007,
+            "width": 608,
+            "height": 60,
+            "top": 1007,
+            "right": 919,
+            "bottom": 1067,
+            "left": 311
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1064,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 252.6484375,
+            "y": 860,
+            "width": 724.703125,
+            "height": 130,
+            "top": 860,
+            "right": 977.3515625,
+            "bottom": 990,
+            "left": 252.6484375
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 1003,
+            "width": 926,
+            "height": 99,
+            "top": 1003,
+            "right": 1078,
+            "bottom": 1102,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 14,
+        "kind": "discard",
+        "turn": 39,
+        "remaining": 34,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "3 of Bamboo",
+          "7 of Characters",
+          "7 of Circles"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters",
+          "9 of Bamboo"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo",
+            "Red Dragon"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo",
+            "4 of Circles"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind",
+            "8 of Characters"
+          ]
+        ],
+        "last": "8 of Characters",
+        "hash": "sha256:375d18b7d88f208404ceba51966e800018147779a4c1ac87c1edb678be4404a8",
+        "hud": "Round 8 — South Wind\nTiles: 34\nDiscard Phase\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n3 竹\n4\n4\n萬\n萬\n4 萬\n9 竹\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n4 竹\n9 竹\n中\n中\n中\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n中\n中\n中\n4 竹\n4 筒\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n東\n東\nE\n8\n8\n萬\n萬\n8 萬\nYour turn\nDora:\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n南\n南\nS\n3 竹\n7\n7\n萬\n萬\n7 萬\n7 筒\n東E (You)\n0\n1 away\nBy Suit\nBy Value\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 959,
+            "width": 669,
+            "height": 60,
+            "top": 959,
+            "right": 949.5,
+            "bottom": 1019,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 1062,
+            "width": 1230,
+            "height": 48,
+            "top": 1062,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1016,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1062,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 955,
+            "width": 926,
+            "height": 99,
+            "top": 955,
+            "right": 1078,
+            "bottom": 1054,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 15,
+        "kind": "discard",
+        "turn": 43,
+        "remaining": 30,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "3 of Bamboo",
+          "7 of Characters",
+          "9 of Circles"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters",
+          "9 of Bamboo",
+          "7 of Circles"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo",
+            "Red Dragon",
+            "West Wind"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo",
+            "4 of Circles",
+            "2 of Characters"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind",
+            "8 of Characters",
+            "Red Dragon"
+          ]
+        ],
+        "last": "Red Dragon",
+        "hash": "sha256:af3e328e050f1b8220b905cf5d6301e247f51691349aa73c00e7fde2b3cfe82e"
+      },
+      {
+        "n": 16,
+        "kind": "discard",
+        "turn": 46,
+        "remaining": 27,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "6 of Bamboo",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "3 of Bamboo",
+          "7 of Characters",
+          "6 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters",
+          "9 of Bamboo",
+          "7 of Circles"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo",
+            "Red Dragon",
+            "West Wind"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo",
+            "4 of Circles",
+            "2 of Characters",
+            "4 of Characters",
+            "Green Dragon"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind",
+            "8 of Characters",
+            "Red Dragon",
+            "North Wind"
+          ]
+        ],
+        "last": "North Wind",
+        "hash": "sha256:6c666d6899144d6c4a56203e02c6268f9befbb8f3ebe7026eeb1cbfbd4dc8189",
+        "hud": "Round 8 — South Wind\nTiles: 27\nDiscard Phase\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n9 筒\n9 筒\n9 筒\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n3 竹\n4\n4\n萬\n萬\n4 萬\n9 竹\n7 筒\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n4 竹\n9 竹\n中\n中\n中\n西\n西\nW\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n中\n中\n中\n4 竹\n4 筒\n2\n2\n萬\n萬\n2 萬\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n東\n東\nE\n8\n8\n萬\n萬\n8 萬\n中\n中\n中\n北\n北\nN\nYour turn\nDora:\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n6 竹\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n南\n南\nS\n3 竹\n7\n7\n萬\n萬\n7 萬\n6 竹\n東E (You)\n0\n1 away\nBy Suit\nBy Value\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 959,
+            "width": 669,
+            "height": 60,
+            "top": 959,
+            "right": 949.5,
+            "bottom": 1019,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 1062,
+            "width": 1230,
+            "height": 48,
+            "top": 1062,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1016,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1062,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 955,
+            "width": 926,
+            "height": 99,
+            "top": 955,
+            "right": 1078,
+            "bottom": 1054,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 17,
+        "kind": "discard",
+        "turn": 50,
+        "remaining": 21,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "South Wind",
+          "3 of Bamboo",
+          "7 of Characters",
+          "6 of Bamboo",
+          "7 of Bamboo"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters",
+          "9 of Bamboo",
+          "7 of Circles",
+          "6 of Bamboo"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo",
+            "Red Dragon",
+            "West Wind",
+            "7 of Circles"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo",
+            "4 of Circles",
+            "2 of Characters",
+            "4 of Characters",
+            "Green Dragon",
+            "West Wind"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind",
+            "8 of Characters",
+            "Red Dragon",
+            "North Wind",
+            "1 of Circles"
+          ]
+        ],
+        "last": "1 of Circles",
+        "hash": "sha256:5af6c0dabf4441cd9af2e1b21b55f6fbe248af5dd57fe23dfa0408cd946658f3",
+        "hud": "Round 8 — South Wind\nTiles: 21\nDiscard Phase\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n9 筒\n9 筒\n9 筒\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n3 竹\n4\n4\n萬\n萬\n4 萬\n9 竹\n7 筒\n6 竹\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n4 竹\n9 竹\n中\n中\n中\n西\n西\nW\n7 筒\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n中\n中\n中\n4 竹\n4 筒\n2\n2\n萬\n萬\n2 萬\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n西\n西\nW\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n東\n東\nE\n8\n8\n萬\n萬\n8 萬\n中\n中\n中\n北\n北\nN\n1 筒\nYour turn\nDora:\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n南\n南\nS\n3 竹\n7\n7\n萬\n萬\n7 萬\n6 竹\n7 竹\n東E (You)\n0\n♦ Tenpai (ready!)\nBy Suit\nBy Value\nGame Log ▼",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 959,
+            "width": 669,
+            "height": 60,
+            "top": 959,
+            "right": 949.5,
+            "bottom": 1019,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 1062,
+            "width": 1230,
+            "height": 48,
+            "top": 1062,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1016,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1062,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 955,
+            "width": 926,
+            "height": 99,
+            "top": 955,
+            "right": 1078,
+            "bottom": 1054,
+            "left": 152
+          }
+        }
+      },
+      {
+        "n": 18,
+        "kind": "win",
+        "turn": 54,
+        "remaining": 18,
+        "hand": [
+          "1 of Bamboo",
+          "6 of Characters",
+          "4 of Circles",
+          "2 of Bamboo",
+          "5 of Characters",
+          "8 of Bamboo",
+          "5 of Circles",
+          "5 of Bamboo",
+          "8 of Bamboo",
+          "3 of Bamboo",
+          "7 of Characters",
+          "6 of Bamboo",
+          "7 of Bamboo",
+          "6 of Circles"
+        ],
+        "out": [
+          "West Wind",
+          "North Wind",
+          "South Wind",
+          "9 of Characters",
+          "2 of Characters",
+          "5 of Circles",
+          "3 of Bamboo",
+          "4 of Characters",
+          "9 of Bamboo",
+          "7 of Circles",
+          "6 of Bamboo",
+          "South Wind"
+        ],
+        "others": [
+          [
+            "2 of Bamboo",
+            "3 of Characters",
+            "North Wind",
+            "Red Dragon",
+            "East Wind",
+            "9 of Characters",
+            "4 of Bamboo",
+            "9 of Bamboo",
+            "Red Dragon",
+            "West Wind",
+            "7 of Circles",
+            "9 of Bamboo"
+          ],
+          [
+            "1 of Characters",
+            "White Dragon",
+            "1 of Bamboo",
+            "1 of Characters",
+            "East Wind",
+            "North Wind",
+            "Red Dragon",
+            "4 of Bamboo",
+            "4 of Circles",
+            "2 of Characters",
+            "4 of Characters",
+            "Green Dragon",
+            "West Wind",
+            "Green Dragon"
+          ],
+          [
+            "1 of Bamboo",
+            "Green Dragon",
+            "White Dragon",
+            "8 of Bamboo",
+            "9 of Circles",
+            "4 of Bamboo",
+            "East Wind",
+            "West Wind",
+            "4 of Characters",
+            "Green Dragon",
+            "East Wind",
+            "8 of Characters",
+            "Red Dragon",
+            "North Wind",
+            "1 of Circles"
+          ]
+        ],
+        "last": "6 of Circles",
+        "hash": "sha256:1f9a14d676c1bd5dfcf4a7737d0c59d8d51b46208ff893f0dde009e454e218f2",
+        "hud": "Round 8 — South Wind\nTiles: 18\nRound Over\nNew Game\nAuto Play\nSort\nTutorial\n?\n🔊\n西W (Kenji)\n0\n9 筒\n9 筒\n9 筒\n北N (Yuki)\n0\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n6\n6\n萬\n萬\n6 萬\n南S (Mei)\n0\n西\n西\nW\n北\n北\nN\n南\n南\nS\n9\n9\n萬\n萬\n9 萬\n2\n2\n萬\n萬\n2 萬\n5 筒\n3 竹\n4\n4\n萬\n萬\n4 萬\n9 竹\n7 筒\n6 竹\n南\n南\nS\n2 竹\n3\n3\n萬\n萬\n3 萬\n北\n北\nN\n中\n中\n中\n東\n東\nE\n9\n9\n萬\n萬\n9 萬\n4 竹\n9 竹\n中\n中\n中\n西\n西\nW\n7 筒\n9 竹\n1\n1\n萬\n萬\n1 萬\n白\n1 竹\n1\n1\n萬\n萬\n1 萬\n東\n東\nE\n北\n北\nN\n中\n中\n中\n4 竹\n4 筒\n2\n2\n萬\n萬\n2 萬\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n西\n西\nW\n發\n發\n發\n1 竹\n發\n發\n發\n白\n8 竹\n9 筒\n4 竹\n東\n東\nE\n西\n西\nW\n4\n4\n萬\n萬\n4 萬\n發\n發\n發\n東\n東\nE\n8\n8\n萬\n萬\n8 萬\n中\n中\n中\n北\n北\nN\n1 筒\nN's turn\nDora:\n3 竹\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n3 竹\n7\n7\n萬\n萬\n7 萬\n6 竹\n7 竹\n6 筒\n東E (You)\n0\n✓ WINNING HAND!\nGame Log ▼\n🎉 You Win!\n17 Points\nAll Sequences (Ping Hu)\n5 pts\nFully Concealed\n5 pts\nDealer Bonus\n5 pts\nFlower Bonus\n2 pts\n1 竹\n6\n6\n萬\n萬\n6 萬\n4 筒\n2 竹\n5\n5\n萬\n萬\n5 萬\n8 竹\n5 筒\n5 竹\n8 竹\n3 竹\n7\n7\n萬\n萬\n7 萬\n6 竹\n7 竹\n6 筒\nRound Summary\nTurns played: 54\nBest play: Winning hand with 17 pts\nTop scoring element: Dealer Bonus (5 pts)\nNext Round",
+        "bounds": {
+          "hand-bottom": {
+            "x": 280.5,
+            "y": 1007,
+            "width": 669,
+            "height": 60,
+            "top": 1007,
+            "right": 949.5,
+            "bottom": 1067,
+            "left": 280.5
+          },
+          "action-bar": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "play-area": {
+            "x": 0,
+            "y": 46,
+            "width": 1230,
+            "height": 1064,
+            "top": 46,
+            "right": 1230,
+            "bottom": 1110,
+            "left": 0
+          },
+          "claim-dialog": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "player-bottom": {
+            "x": 152,
+            "y": 1003,
+            "width": 926,
+            "height": 99,
+            "top": 1003,
+            "right": 1078,
+            "bottom": 1102,
+            "left": 152
+          }
+        }
+      }
+    ],
+    "final": {
+      "level_id": "mahjong_deal_08_south_r4",
+      "seed": 808,
+      "round_num": 8,
+      "wind": "south",
+      "dealer_seat": 3,
+      "outcome": "win",
+      "winner": 0,
+      "score": 17,
+      "net_score": 1017,
+      "turns": 54,
+      "wall_remaining": 18,
+      "deal_in_by": 3,
+      "flowers": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "breakdown": [
+        {
+          "name": "All Sequences (Ping Hu)",
+          "points": 5
+        },
+        {
+          "name": "Fully Concealed",
+          "points": 5
+        },
+        {
+          "name": "Dealer Bonus",
+          "points": 5
+        },
+        {
+          "name": "Flower Bonus",
+          "points": 2
+        }
+      ],
+      "seat0_discards": 14,
+      "seat0_claims_offered": 4,
+      "seat0_claims_accepted": 0
+    },
+    "actionsSha": "sha256:0c4f1bf155efb1d0d6c5c7ee62897a76f3ef6aa502fefbb9efddf6d26d9164c3",
+    "stateSha": "sha256:c8215b73159d77705484295dbf9fdbba5a36445ca86120dcce1b6ada69681751",
+    "observed_hash": "sha256:194f55ff86feddb5baad6084d007eb83b8a7c8f180887abaea92467bff41448e",
+    "round": {
+      "round": 8,
+      "turns": 54,
+      "winner": 0,
+      "score": 17,
+      "breakdown": [
+        {
+          "name": "All Sequences (Ping Hu)",
+          "points": 5,
+          "description": "Hand made entirely of chows and a non-scoring pair"
+        },
+        {
+          "name": "Fully Concealed",
+          "points": 5,
+          "description": "No open melds when winning"
+        },
+        {
+          "name": "Dealer Bonus",
+          "points": 5,
+          "description": "Winning as dealer (East seat)"
+        },
+        {
+          "name": "Flower Bonus",
+          "points": 2,
+          "description": "Bonus for each flower tile drawn"
+        }
+      ],
+      "draw": false,
+      "wallRemaining": 18,
+      "dealInBy": 3,
+      "flowers": [
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    "run_file": "submissions/runs/ext_js_table_games_mahjong_deal_08_south_r4_tas_shanten_safe_v1_seed808.json",
+    "capture": {
+      "requests": {
+        "/": "sha256:c80527a914c0eca5c4878676bc44792af05b6bc99efb641800f7fc86d783ac7b",
+        "/css/animations.css": "sha256:a5babfa3f3cb19b295067317532631621c16bc26b64606fad707af5b9946aa1b",
+        "/css/main.css": "sha256:576200ea1c106f901a8bbad84fa2b552b5f7b1139947a6c3f5f9d5bb6a93cc71",
+        "/css/mobile.css": "sha256:65ce56fa327952c1e571ad4aa1ba5778b66605c6147c635832d755e39ef54952",
+        "/css/tiles.css": "sha256:6ede3f76a8ff26c0f32549cd5617c62eba870866f9a69c57ac51c856f748e127",
+        "/css/tutor.css": "sha256:cc15a5b627651197833a33b9ee72f65b87d9cf541cdc023ee42cebb6322fccf4",
+        "/css/tutorial.css": "sha256:f3f9c170f52fad70187e29737ac9c2db6fd26ed35065e26dd4d18491b84e9a63",
+        "/js/ai-engine.js": "sha256:1cc10ae171e02898b15749e265dc787aff39d381be925acd9f372809c2d6fecf",
+        "/js/ai-learning.js": "sha256:a08f857e7445128100666e2460d467ac049429f91416021e4d9632b7fa5172dc",
+        "/js/ai.js": "sha256:d375ef8b287e52e3611512c842b551865adc85371351acc4d8b04a621f0c703b",
+        "/js/constants.js": "sha256:3ed8d66611cdf01cf2a456066a1bd1c1270c265f06261e096e24b0f7def056b2",
+        "/js/difficulty.js": "sha256:66dbbc20fa550959aad0aa56918753ab8c00d8dc4704851ccca724fcaa98e201",
+        "/js/dora.js": "sha256:378502f6c1d520cc5402c6fa76b54e545637ff404d48b3e4c5117e65c66a2d1d",
+        "/js/exploitative-ai.js": "sha256:02c7ee0f7d625886622353a74b71591f3d6a9656a23357e7c336f47d1f5353e2",
+        "/js/furiten.js": "sha256:a09d83cffbcf57af60e566394bd08fe5e2268aaee77c223b90a519429dab6c30",
+        "/js/game-state.js": "sha256:ce882f17b23584831ce22bc6b00c6455c2b1e21c2fc5415958bd6dd9d275fdbb",
+        "/js/hand.js": "sha256:5e9c72916951b941352aebd2be45a5d13e4ca95aa19f90908cf4f2f1e94a6f46",
+        "/js/headless.js": "sha256:6865bcd19915c366b63d8f1f6b2b3ab0425ebdbb1dfe0d438fece204f34d1ea2",
+        "/js/hint-engine.js": "sha256:8b7e25515f651a63511ed28131b4a24ba3cb02bdbc5afb815b031b416c61ad57",
+        "/js/player.js": "sha256:4dcb45bb90f9d59d5df2bc91a34e37b66970c168d3d0b1f4dc74de0835c903c1",
+        "/js/renderer.js": "sha256:ad1d362a1d214f2f18b059936dbf3dff3ae987b73f385a9938828a019f337f76",
+        "/js/scoring-preview.js": "sha256:2f488dca1cc14f039240548a80426f3a292c04b98030e3e90e9b04da0c8b4313",
+        "/js/scoring.js": "sha256:9456b20acf39036ee3ac4cebb2562d964813b0bc29a7006e9ee34dc141ceb31c",
+        "/js/shanten-table.js": "sha256:648c7c0679010f09dadd207fa71071c75606f823b4d9b4e01d55bb7f0ef7df39",
+        "/js/stats.js": "sha256:a4787655eca75f18883a4fea52f60961771e85e784de5f6f0736e4bb3c877bcf",
+        "/js/tile-renderer.js": "sha256:2dfb812aa4e855b2cd0bc52db4b77f337e37fa175a4d65e2e7ed6d937f43837f",
+        "/js/tile.js": "sha256:d256753f5062888cf1ac2a95d51ab4fcfbfdc0dfc2d63d83843bd6f1fb58a16b",
+        "/js/wall.js": "sha256:7c7ad74bca8d731ec64b8d364c2d4751ca61e14f62a4ff60fd787e0dc78a4f36"
+      },
+      "denied": [],
+      "errors": [],
+      "browser": "161.0.8219.4"
+    }
+  }
+}

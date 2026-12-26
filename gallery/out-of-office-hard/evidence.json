@@ -1,0 +1,2094 @@
+{
+  "game_id": "ext_out_of_office_hard",
+  "run_file": "submissions/runs/ext_out_of_office_hard_scripted_kite_aim_seed42.json",
+  "run_sha256": "sha256:5a74a73129fe1cb0d5c29fb691dffe8ded1a379fd9dcd90feca73405eace1820",
+  "source": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+  "expected_hash": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+  "observed_hash": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+  "observed_score": 2536,
+  "observed_steps": 9648,
+  "observed_metrics": {
+    "st": "over",
+    "t": 9648,
+    "tm": 9622,
+    "dead": 1,
+    "wave": 6,
+    "kills": 2536,
+    "lvl": 11,
+    "xp": 11428,
+    "bosses": 1,
+    "best_combo": 2288,
+    "enemies_alive": 341,
+    "wells_alive": 4,
+    "ash_pct": 7,
+    "player_hp": 0,
+    "player_mhp": 100,
+    "player_x": 886.54,
+    "player_y": 1222.07,
+    "prng_state": 298133640,
+    "actions_taken": 9658
+  },
+  "death_tick": 9557,
+  "solved": false,
+  "end_reason": "game_over",
+  "score_progression_after_death": [
+    {
+      "input_index": 9567,
+      "tick": 9557,
+      "kills": 2526,
+      "best_combo": 2278
+    },
+    {
+      "input_index": 9569,
+      "tick": 9559,
+      "kills": 2527,
+      "best_combo": 2279
+    },
+    {
+      "input_index": 9574,
+      "tick": 9564,
+      "kills": 2528,
+      "best_combo": 2280
+    },
+    {
+      "input_index": 9578,
+      "tick": 9568,
+      "kills": 2529,
+      "best_combo": 2281
+    },
+    {
+      "input_index": 9580,
+      "tick": 9570,
+      "kills": 2530,
+      "best_combo": 2282
+    },
+    {
+      "input_index": 9582,
+      "tick": 9572,
+      "kills": 2532,
+      "best_combo": 2284
+    },
+    {
+      "input_index": 9583,
+      "tick": 9573,
+      "kills": 2533,
+      "best_combo": 2285
+    },
+    {
+      "input_index": 9585,
+      "tick": 9575,
+      "kills": 2534,
+      "best_combo": 2286
+    },
+    {
+      "input_index": 9590,
+      "tick": 9580,
+      "kills": 2535,
+      "best_combo": 2287
+    },
+    {
+      "input_index": 9594,
+      "tick": 9584,
+      "kills": 2536,
+      "best_combo": 2288
+    },
+    {
+      "input_index": 9658,
+      "tick": 9648,
+      "kills": 2536,
+      "best_combo": 2288
+    }
+  ],
+  "expected_binding": {
+    "upstream": "https://github.com/js13kGames/out-of-office",
+    "commit_sha": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+    "license": "Apache-2.0",
+    "files": [
+      {
+        "path": "src/00_boot.js",
+        "bytes": 1903,
+        "git_blob": "35fd9066e3529da2f05db982699a6c5d158f628a",
+        "sha256": "sha256:cef5a266a0e224a1bb8181f09fbd75c9ccdc19ba6732c580b53fd8225aa02a91"
+      },
+      {
+        "path": "src/10_core.js",
+        "bytes": 683,
+        "git_blob": "f7cd8ac4fa3cb1fba83a5555b0f0bc1fa58c4e0d",
+        "sha256": "sha256:3cfb11bb409f549b98b34b353d572c2148cc080c0524be45a218d6d079fbb3e3"
+      },
+      {
+        "path": "src/12_font.js",
+        "bytes": 1036,
+        "git_blob": "608b35cb07673161018cab4432b6acbdc59b3534",
+        "sha256": "sha256:27b7285d443b3a44c45e6d8b911fc4f3af52e225bd9efa750abed6dfbf45d74f"
+      },
+      {
+        "path": "src/14_audio.js",
+        "bytes": 1136,
+        "git_blob": "7f9430126b6e11ff7e965cd0823080d3919d8bfc",
+        "sha256": "sha256:ff8d7b289501ca120dd8087695b21130243cab4e949bcc8b42ae67d62e8fb8cf"
+      },
+      {
+        "path": "src/16_music.js",
+        "bytes": 6106,
+        "git_blob": "07eeed6ce4f32ca750f1d45893fddbb04576be22",
+        "sha256": "sha256:b49de3b3b5887db987265aa3475258809fb72335a452b9895af3d7622d7d81c0"
+      },
+      {
+        "path": "src/20_data.js",
+        "bytes": 6710,
+        "git_blob": "ec9e90d4fb82505b59a5d4f8e21c572d41de6d12",
+        "sha256": "sha256:63f5e6617128321b2e26772de5ecee1612f427b12c5da0a182ca7ae0d8271e7d"
+      },
+      {
+        "path": "src/30_state.js",
+        "bytes": 2187,
+        "git_blob": "e8d05f991453739f47ba72cdce6bc315cc70dbac",
+        "sha256": "sha256:dab45549e8d300fc5efbff8ffd03efbe75e492ff3aac9ddb9495b074159bcd69"
+      },
+      {
+        "path": "src/40_sprites.js",
+        "bytes": 3877,
+        "git_blob": "b1e85d2ebc8a354c38f11cdc95d6536ff989bc92",
+        "sha256": "sha256:0be3754b864a99e5634777ce206898372c4cb91e6640b44dce83ac3676296547"
+      },
+      {
+        "path": "src/50_meadow.js",
+        "bytes": 5313,
+        "git_blob": "76bc1520a30e618d3e50e052357d69dfeba54670",
+        "sha256": "sha256:18569ae5b3294b93fdc902c7630eeefdabf79d7cde9daf230e84d834f0e82ca9"
+      },
+      {
+        "path": "src/60_input.js",
+        "bytes": 2450,
+        "git_blob": "ac6907aba6a24fec17bfced9b55e390794e4d0e0",
+        "sha256": "sha256:4409e4f78bc7961dd06059515198db54d05616a427acaa54d882db7794144c83"
+      },
+      {
+        "path": "src/70_player.js",
+        "bytes": 3711,
+        "git_blob": "0990ca4ea24d3dd1f62114afda99bb174625693e",
+        "sha256": "sha256:40babbfbf02513c4f48390a9c7b5db3efc4b8abba7eb735d867b0f60e4c688e4"
+      },
+      {
+        "path": "src/72_bullets.js",
+        "bytes": 4982,
+        "git_blob": "ca05584788fd4507fc9d16bc0bf6d9aa29a8036a",
+        "sha256": "sha256:aa115c9ddff3d089d7ba03c9a37ebb02c854f61d82135377272d3631b550c037"
+      },
+      {
+        "path": "src/74_enemies.js",
+        "bytes": 12178,
+        "git_blob": "a329b712cb2af9c44720d5b5279d79de450a1330",
+        "sha256": "sha256:ffce59d76432d176195699d56d3c29ff9eb18ee41942034561c61a51fe300acc"
+      },
+      {
+        "path": "src/76_wells.js",
+        "bytes": 2755,
+        "git_blob": "18a6bdd5b17f279f91a1aeede6704e7978ae02fa",
+        "sha256": "sha256:ee85fdc7da2fae2fe6c92cb8b6736b91af51ee0876f4520b25e392d2ab084b45"
+      },
+      {
+        "path": "src/80_draw.js",
+        "bytes": 13341,
+        "git_blob": "78b4980321533a62f31e32e9f56104fa0fcf98aa",
+        "sha256": "sha256:b384818066b35a07fe329949f7db5c701d54df4a210802cc4bc8c6ecc55c1710"
+      },
+      {
+        "path": "src/82_screens.js",
+        "bytes": 2520,
+        "git_blob": "691381519aaafd63f676929226624d9fd75f5e6d",
+        "sha256": "sha256:a57b8c24cb0d1a3864d56a17519012d76b8e73cefa8637bfd2d1866e996c5261"
+      },
+      {
+        "path": "src/90_loop.js",
+        "bytes": 2357,
+        "git_blob": "3622cb039ec4b50d4866f0616a3dfdcd88dfb785",
+        "sha256": "sha256:76af3d7adf861494f440d99a339149bd1fa81629c6aa52ac6a990b515795875f"
+      }
+    ],
+    "body_sha256": "sha256:f6d7d69181d503a5af2b90ef443da76032d77ce9e36ce9c1d407d346006f46b9",
+    "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+    "benchmark_files": [
+      {
+        "path": "submissions/runs/ext_out_of_office_hard_scripted_kite_aim_seed42.json",
+        "bytes": 177184,
+        "git_blob": "51a74ae3446ac1c4d91d47e21b07c21d151b6c80",
+        "sha256": "sha256:5a74a73129fe1cb0d5c29fb691dffe8ded1a379fd9dcd90feca73405eace1820"
+      },
+      {
+        "path": "data/leaderboard.json",
+        "bytes": 10903283,
+        "git_blob": "a50fe35ccc7de736f6c51aeb6702670c49f12055",
+        "sha256": "sha256:a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1"
+      },
+      {
+        "path": "harness/adapters/ext_out_of_office/adapter.js",
+        "bytes": 6931,
+        "git_blob": "7a0eb381822e052dcf7ddb819c610efc7318ffd3",
+        "sha256": "sha256:cc39f9b21ed90bd0795f05748d7089f360add4bc5876b0cf212f466f6f17615e"
+      },
+      {
+        "path": "harness/adapters/ext_out_of_office_hard/run_and_verify.js",
+        "bytes": 12955,
+        "git_blob": "a72e299d9dffff86233e3de00b0d7bfca2f550de",
+        "sha256": "sha256:cd9f6af6a38cde92c586924f211d113410dd395da2efe7ae5cdd725eea54ca16"
+      }
+    ],
+    "run_file": "submissions/runs/ext_out_of_office_hard_scripted_kite_aim_seed42.json",
+    "run_sha256": "sha256:5a74a73129fe1cb0d5c29fb691dffe8ded1a379fd9dcd90feca73405eace1820",
+    "actions_sha256": "sha256:9bf88e72c401bc5cc4d46892c41c4ebdfe7b2cbe7594988a0880ef69ad3ccd45",
+    "leaderboard_row": {
+      "run_file": "submissions/runs/ext_out_of_office_hard_scripted_kite_aim_seed42.json",
+      "game_id": "ext_out_of_office_hard",
+      "level_id": "meadow_hard_gauntlet_w40",
+      "agent_id": "scripted_kite_aim_agent",
+      "agent_tier": "scripted",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 2536,
+      "frames_or_moves": 9648,
+      "metric_label": "kills",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:39:37.613Z",
+      "notes": "Scripted kite/sidestep/blink/aim/perk-priority agent on HARD difficulty (dif=2, 1.4x enemy HP/spawns) targeting Wave 40 PHOTOCOPIER clear; reusing ext_out_of_office/adapter.js read-only over unmodified js13kGames/out-of-office (85075a69).",
+      "extra": {
+        "solved": false,
+        "win_condition": "Reach wave 40 on HARD (dif=2, 1.4x HP/spawns) and defeat PHOTOCOPIER (k=12) while alive",
+        "end_reason": "game_over",
+        "death_tick": 9557,
+        "kills": 2536,
+        "wave": 6,
+        "max_wave_reached": 6,
+        "target_wave": 40,
+        "level": 11,
+        "xp": 11428,
+        "bosses_killed": 1,
+        "photocopier_seen": false,
+        "photocopier_defeated": false,
+        "best_combo": 2288,
+        "ash_pct": 7,
+        "survival_ticks": 9622,
+        "actions_taken": 9658,
+        "difficulty": 2,
+        "difficulty_name": "HARD",
+        "difficulty_multiplier": 1.4,
+        "final_player_hp": 0,
+        "final_player_mhp": 100,
+        "enemies_alive": 341,
+        "wells_alive": 4,
+        "policy": "kite_sidestep_blink_aim_perk_priority",
+        "max_ticks_budget": 80000,
+        "upstream_repo": "https://github.com/js13kGames/out-of-office",
+        "upstream_license": "Apache-2.0",
+        "rng_algo": "lehmer_48271_mod_2147483647",
+        "elapsed_sec": 0.4687,
+        "throughput_ticks_per_sec": 20584.56,
+        "verified_double_run_hashes": [
+          "f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+          "f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0"
+        ]
+      },
+      "action_count": 9658
+    }
+  },
+  "runs": [
+    {
+      "mode": "reference",
+      "runtime": {
+        "node": "v26.3.0",
+        "arch": "arm64",
+        "platform": "darwin",
+        "nice": 15,
+        "script_sha256": "sha256:5b38a179754a7c7a00dd61cee50e5347d02e3a4f8e1ff5cbba8fa4edb4a9420e"
+      },
+      "initial": {
+        "st": "play",
+        "t": 0,
+        "tm": 0,
+        "dead": 0,
+        "wave": 1,
+        "kills": 0,
+        "lvl": 1,
+        "xp": 0,
+        "bosses": 0,
+        "best_combo": 0,
+        "enemies_alive": 0,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1280,
+        "player_y": 720,
+        "prng_state": 235201801,
+        "actions_taken": 0
+      },
+      "metrics": {
+        "st": "over",
+        "t": 9648,
+        "tm": 9622,
+        "dead": 1,
+        "wave": 6,
+        "kills": 2536,
+        "lvl": 11,
+        "xp": 11428,
+        "bosses": 1,
+        "best_combo": 2288,
+        "enemies_alive": 341,
+        "wells_alive": 4,
+        "ash_pct": 7,
+        "player_hp": 0,
+        "player_mhp": 100,
+        "player_x": 886.54,
+        "player_y": 1222.07,
+        "prng_state": 298133640,
+        "actions_taken": 9658
+      },
+      "death_tick": 9557,
+      "photocopier_seen": false,
+      "solved": false,
+      "observed_hash": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+      "trace_sha256": "sha256:8b260b152091e6ed4da7aeeda2261b84aa1321a7a8272371e1d2932c8315946c",
+      "rendered_ticks": 0,
+      "render_rng_restores": 0,
+      "all_rgba_sha256": null,
+      "candidate_count": 0
+    },
+    {
+      "mode": "first",
+      "runtime": {
+        "node": "v26.3.0",
+        "arch": "arm64",
+        "platform": "darwin",
+        "nice": 15,
+        "script_sha256": "sha256:5b38a179754a7c7a00dd61cee50e5347d02e3a4f8e1ff5cbba8fa4edb4a9420e",
+        "canvas": {
+          "version": "0.1.100",
+          "files": [
+            {
+              "path": "node_modules/@napi-rs/canvas-darwin-arm64/skia.darwin-arm64.node",
+              "sha256": "sha256:a9c429727b4a133e34e60c5ffa7f701541ffe941afa9574abe6273a1648c342d"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/geometry.js",
+              "sha256": "sha256:2e0ae365059fdb0424ddd2da8401e240a250c52b7efca68680996a99e804c1a1"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/index.js",
+              "sha256": "sha256:bbdad32cab670261983ea56d4625fc7d07b1382f8bb7d6d31232bb2834861597"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/js-binding.js",
+              "sha256": "sha256:be59c8d4888630cf88656f65b63dd150e60bdb1d5eab0ba5b47c0a6cb389533e"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/load-image.js",
+              "sha256": "sha256:b4527335ec1d0505daf51be5ef919a8f951fc8296d88f4c5016e6ce772971570"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/package.json",
+              "sha256": "sha256:8379e15beeaecdedc863f8ff0e2548935eed4fb7505b93a207600a212d7bc2c5"
+            }
+          ]
+        },
+        "instrumented_adapter_sha256": "sha256:b6b6956a3887045071de83be5125d3db93184e2fdf0fd40898fb6fb89541ae25"
+      },
+      "initial": {
+        "st": "play",
+        "t": 0,
+        "tm": 0,
+        "dead": 0,
+        "wave": 1,
+        "kills": 0,
+        "lvl": 1,
+        "xp": 0,
+        "bosses": 0,
+        "best_combo": 0,
+        "enemies_alive": 0,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1280,
+        "player_y": 720,
+        "prng_state": 235201801,
+        "actions_taken": 0
+      },
+      "metrics": {
+        "st": "over",
+        "t": 9648,
+        "tm": 9622,
+        "dead": 1,
+        "wave": 6,
+        "kills": 2536,
+        "lvl": 11,
+        "xp": 11428,
+        "bosses": 1,
+        "best_combo": 2288,
+        "enemies_alive": 341,
+        "wells_alive": 4,
+        "ash_pct": 7,
+        "player_hp": 0,
+        "player_mhp": 100,
+        "player_x": 886.54,
+        "player_y": 1222.07,
+        "prng_state": 298133640,
+        "actions_taken": 9658
+      },
+      "death_tick": 9557,
+      "photocopier_seen": false,
+      "solved": false,
+      "observed_hash": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+      "trace_sha256": "sha256:8b260b152091e6ed4da7aeeda2261b84aa1321a7a8272371e1d2932c8315946c",
+      "rendered_ticks": 9648,
+      "render_rng_restores": 1298,
+      "all_rgba_sha256": "sha256:5d880131c4edf05b77662b95181a7c30e6fcc66b535dc6c4adf7e73a90bf084b",
+      "candidate_count": 365
+    },
+    {
+      "mode": "second",
+      "runtime": {
+        "node": "v26.3.0",
+        "arch": "arm64",
+        "platform": "darwin",
+        "nice": 15,
+        "script_sha256": "sha256:5b38a179754a7c7a00dd61cee50e5347d02e3a4f8e1ff5cbba8fa4edb4a9420e",
+        "canvas": {
+          "version": "0.1.100",
+          "files": [
+            {
+              "path": "node_modules/@napi-rs/canvas-darwin-arm64/skia.darwin-arm64.node",
+              "sha256": "sha256:a9c429727b4a133e34e60c5ffa7f701541ffe941afa9574abe6273a1648c342d"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/geometry.js",
+              "sha256": "sha256:2e0ae365059fdb0424ddd2da8401e240a250c52b7efca68680996a99e804c1a1"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/index.js",
+              "sha256": "sha256:bbdad32cab670261983ea56d4625fc7d07b1382f8bb7d6d31232bb2834861597"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/js-binding.js",
+              "sha256": "sha256:be59c8d4888630cf88656f65b63dd150e60bdb1d5eab0ba5b47c0a6cb389533e"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/load-image.js",
+              "sha256": "sha256:b4527335ec1d0505daf51be5ef919a8f951fc8296d88f4c5016e6ce772971570"
+            },
+            {
+              "path": "node_modules/@napi-rs/canvas/package.json",
+              "sha256": "sha256:8379e15beeaecdedc863f8ff0e2548935eed4fb7505b93a207600a212d7bc2c5"
+            }
+          ]
+        },
+        "instrumented_adapter_sha256": "sha256:b6b6956a3887045071de83be5125d3db93184e2fdf0fd40898fb6fb89541ae25"
+      },
+      "initial": {
+        "st": "play",
+        "t": 0,
+        "tm": 0,
+        "dead": 0,
+        "wave": 1,
+        "kills": 0,
+        "lvl": 1,
+        "xp": 0,
+        "bosses": 0,
+        "best_combo": 0,
+        "enemies_alive": 0,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1280,
+        "player_y": 720,
+        "prng_state": 235201801,
+        "actions_taken": 0
+      },
+      "metrics": {
+        "st": "over",
+        "t": 9648,
+        "tm": 9622,
+        "dead": 1,
+        "wave": 6,
+        "kills": 2536,
+        "lvl": 11,
+        "xp": 11428,
+        "bosses": 1,
+        "best_combo": 2288,
+        "enemies_alive": 341,
+        "wells_alive": 4,
+        "ash_pct": 7,
+        "player_hp": 0,
+        "player_mhp": 100,
+        "player_x": 886.54,
+        "player_y": 1222.07,
+        "prng_state": 298133640,
+        "actions_taken": 9658
+      },
+      "death_tick": 9557,
+      "photocopier_seen": false,
+      "solved": false,
+      "observed_hash": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+      "trace_sha256": "sha256:8b260b152091e6ed4da7aeeda2261b84aa1321a7a8272371e1d2932c8315946c",
+      "rendered_ticks": 9648,
+      "render_rng_restores": 1298,
+      "all_rgba_sha256": "sha256:5d880131c4edf05b77662b95181a7c30e6fcc66b535dc6c4adf7e73a90bf084b",
+      "candidate_count": 365
+    }
+  ],
+  "events": [
+    {
+      "i": 454,
+      "action": "W,F@173,165",
+      "t": 454,
+      "tm": 454,
+      "st": "perk",
+      "wave": 1,
+      "kills": 40,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 455,
+      "t": 454,
+      "action": "P:2",
+      "opts": [
+        "GALLOP",
+        "STEADY HOOVES",
+        "HARD LIGHT"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 455,
+      "action": "P:2",
+      "t": 454,
+      "tm": 454,
+      "st": "play",
+      "wave": 1,
+      "kills": 40,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 719,
+      "action": "F@169,167",
+      "t": 718,
+      "tm": 718,
+      "st": "perk",
+      "wave": 1,
+      "kills": 72,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 720,
+      "t": 718,
+      "action": "P:1",
+      "opts": [
+        "COMET TAIL",
+        "MEADOW REGEN",
+        "A SNACK"
+      ],
+      "chosen": "MEADOW REGEN"
+    },
+    {
+      "i": 720,
+      "action": "P:1",
+      "t": 718,
+      "tm": 718,
+      "st": "play",
+      "wave": 1,
+      "kills": 72,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1030,
+      "action": "W,F@164,172",
+      "t": 1028,
+      "tm": 1028,
+      "st": "perk",
+      "wave": 1,
+      "kills": 109,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1031,
+      "t": 1028,
+      "action": "P:1",
+      "opts": [
+        "HOARDER",
+        "HARD LIGHT",
+        "A SNACK"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 1031,
+      "action": "P:1",
+      "t": 1028,
+      "tm": 1028,
+      "st": "play",
+      "wave": 1,
+      "kills": 109,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1387,
+      "action": "W,F@183,159",
+      "t": 1384,
+      "tm": 1384,
+      "st": "perk",
+      "wave": 1,
+      "kills": 165,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1388,
+      "t": 1384,
+      "action": "P:2",
+      "opts": [
+        "SURE FOOTED",
+        "LUCKY HORSESHOE",
+        "PIERCING LIGHT"
+      ],
+      "chosen": "PIERCING LIGHT"
+    },
+    {
+      "i": 1388,
+      "action": "P:2",
+      "t": 1384,
+      "tm": 1384,
+      "st": "play",
+      "wave": 1,
+      "kills": 165,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1805,
+      "action": "S,F@198,209",
+      "t": 1801,
+      "tm": 1797,
+      "st": "perk",
+      "wave": 1,
+      "kills": 245,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1806,
+      "t": 1801,
+      "action": "P:0",
+      "opts": [
+        "HARD LIGHT",
+        "THICK HIDE",
+        "SUPERNUMERARY"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 1806,
+      "action": "P:0",
+      "t": 1801,
+      "tm": 1797,
+      "st": "play",
+      "wave": 1,
+      "kills": 245,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 1810,
+      "action": "S,F@191,213",
+      "t": 1805,
+      "tm": 1801,
+      "st": "play",
+      "wave": 2,
+      "kills": 245,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 2711,
+      "action": "F@348,81",
+      "t": 2706,
+      "tm": 2702,
+      "st": "perk",
+      "wave": 2,
+      "kills": 411,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 2712,
+      "t": 2706,
+      "action": "P:0",
+      "opts": [
+        "A FOAL",
+        "GLITTER HOOVES",
+        "LUCKY HORSESHOE"
+      ],
+      "chosen": "A FOAL"
+    },
+    {
+      "i": 2712,
+      "action": "P:0",
+      "t": 2706,
+      "tm": 2702,
+      "st": "play",
+      "wave": 2,
+      "kills": 411,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 3616,
+      "action": "F@161,259",
+      "t": 3610,
+      "tm": 3602,
+      "st": "play",
+      "wave": 3,
+      "kills": 585,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 3728,
+      "action": "S,F@166,201",
+      "t": 3722,
+      "tm": 3714,
+      "st": "perk",
+      "wave": 3,
+      "kills": 620,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 3729,
+      "t": 3722,
+      "action": "P:2",
+      "opts": [
+        "POT OF GOLD",
+        "LUCKY HORSESHOE",
+        "SURE FOOTED"
+      ],
+      "chosen": "SURE FOOTED"
+    },
+    {
+      "i": 3729,
+      "action": "P:2",
+      "t": 3722,
+      "tm": 3714,
+      "st": "play",
+      "wave": 3,
+      "kills": 620,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100
+    },
+    {
+      "i": 4621,
+      "action": "F@94,48",
+      "t": 4614,
+      "tm": 4602,
+      "st": "perk",
+      "wave": 3,
+      "kills": 885,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 97.64
+    },
+    {
+      "i": 4622,
+      "t": 4614,
+      "action": "P:2",
+      "opts": [
+        "STEADY HOOVES",
+        "A FOAL",
+        "GALLOP"
+      ],
+      "chosen": "GALLOP"
+    },
+    {
+      "i": 4622,
+      "action": "P:2",
+      "t": 4614,
+      "tm": 4602,
+      "st": "play",
+      "wave": 3,
+      "kills": 885,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 97.64
+    },
+    {
+      "i": 5427,
+      "action": "F@297,197",
+      "t": 5419,
+      "tm": 5403,
+      "st": "play",
+      "wave": 4,
+      "kills": 1071,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 100.64
+    },
+    {
+      "i": 6533,
+      "action": "A,F@243,102",
+      "t": 6525,
+      "tm": 6509,
+      "st": "perk",
+      "wave": 4,
+      "kills": 1322,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 93.32
+    },
+    {
+      "i": 6534,
+      "t": 6525,
+      "action": "P:0",
+      "opts": [
+        "HARD LIGHT",
+        "GLITTER HOOVES",
+        "COLOURFAST"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 6534,
+      "action": "P:0",
+      "t": 6525,
+      "tm": 6509,
+      "st": "play",
+      "wave": 4,
+      "kills": 1322,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 93.32
+    },
+    {
+      "i": 7229,
+      "action": "F@234,65",
+      "t": 7220,
+      "tm": 7204,
+      "st": "play",
+      "wave": 5,
+      "kills": 1576,
+      "dead": 0,
+      "bosses": 0,
+      "hp": 66.92
+    },
+    {
+      "i": 7663,
+      "action": "A,S,F@191,64",
+      "t": 7654,
+      "tm": 7638,
+      "st": "play",
+      "wave": 5,
+      "kills": 1697,
+      "dead": 0,
+      "bosses": 1,
+      "hp": 64.92
+    },
+    {
+      "i": 8426,
+      "action": "A,S,F@237,120",
+      "t": 8417,
+      "tm": 8391,
+      "st": "perk",
+      "wave": 5,
+      "kills": 1978,
+      "dead": 0,
+      "bosses": 1,
+      "hp": 45.92
+    },
+    {
+      "i": 8427,
+      "t": 8417,
+      "action": "P:1",
+      "opts": [
+        "SUPERNUMERARY",
+        "HARD LIGHT",
+        "AMMO BELT"
+      ],
+      "chosen": "HARD LIGHT"
+    },
+    {
+      "i": 8427,
+      "action": "P:1",
+      "t": 8417,
+      "tm": 8391,
+      "st": "play",
+      "wave": 5,
+      "kills": 1978,
+      "dead": 0,
+      "bosses": 1,
+      "hp": 45.92
+    },
+    {
+      "i": 9041,
+      "action": "D,F@249,89",
+      "t": 9031,
+      "tm": 9005,
+      "st": "play",
+      "wave": 6,
+      "kills": 2260,
+      "dead": 0,
+      "bosses": 1,
+      "hp": 31.92
+    },
+    {
+      "i": 9567,
+      "action": "W,F@223,111",
+      "t": 9557,
+      "tm": 9531,
+      "st": "play",
+      "wave": 6,
+      "kills": 2526,
+      "dead": 1,
+      "bosses": 1,
+      "hp": 0
+    },
+    {
+      "i": 9658,
+      "action": "W,A,F,B@161,90",
+      "t": 9648,
+      "tm": 9622,
+      "st": "over",
+      "wave": 6,
+      "kills": 2536,
+      "dead": 1,
+      "bosses": 1,
+      "hp": 0
+    }
+  ],
+  "frames": [
+    {
+      "n": 75,
+      "input_index": 75,
+      "action": "F@211,156",
+      "metrics": {
+        "st": "play",
+        "t": 75,
+        "tm": 75,
+        "dead": 0,
+        "wave": 1,
+        "kills": 3,
+        "lvl": 1,
+        "xp": 3,
+        "bosses": 0,
+        "best_combo": 3,
+        "enemies_alive": 5,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1280,
+        "player_y": 720,
+        "prng_state": 624767241,
+        "actions_taken": 75
+      },
+      "adapter_state_sha256": "sha256:693f21a196808916da574265e090f1cb59acd9d8c24cb58acad0afb8b3a539cf",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 3,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "banner": "THE GREY IS COMING",
+        "banner_t": 46,
+        "player_bullets": 16,
+        "enemy_bullets": 0,
+        "sparks": 21,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 5,
+        "bosses": [],
+        "player": [
+          160,
+          90
+        ],
+        "aim": [
+          211,
+          156
+        ],
+        "ash_display": 0,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 624767241,
+      "raw_rgba_sha256": "sha256:b2eb81368350418ba375a3cfd05114afbe1d6957fda5708b8d3dd9e684d4ad6e",
+      "sha256": "sha256:fd4adb79512f0b6bf83c0a3345c13213aeaefd1fe9bf9f99609669c4b99b1f9a",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:b2eb81368350418ba375a3cfd05114afbe1d6957fda5708b8d3dd9e684d4ad6e",
+        "distinct_rgba": 4371,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "3 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 1  0:01",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-0075.png",
+      "text": "第一波来袭，独角兽向右下方的墨井开火"
+    },
+    {
+      "n": 2370,
+      "input_index": 2375,
+      "action": "F@333,77",
+      "metrics": {
+        "st": "play",
+        "t": 2370,
+        "tm": 2366,
+        "dead": 0,
+        "wave": 2,
+        "kills": 305,
+        "lvl": 6,
+        "xp": 879,
+        "bosses": 0,
+        "best_combo": 248,
+        "enemies_alive": 64,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1351.77,
+        "player_y": 787.75,
+        "prng_state": 1019032300,
+        "actions_taken": 2375
+      },
+      "adapter_state_sha256": "sha256:1f0b1e9211bcaea55f4a53363228298a98487060ac1d8cd7618e90417b2ab93f",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 57,
+        "shake": 0,
+        "frz": 0,
+        "rush": 57,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 49,
+        "enemy_bullets": 0,
+        "sparks": 35,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 0,
+        "bosses": [],
+        "player": [
+          160.0000000000009,
+          90.00000000000045
+        ],
+        "aim": [
+          333,
+          77
+        ],
+        "ash_display": 0,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 483874836,
+      "raw_rgba_sha256": "sha256:10ef6b01501e9883c174dfe3f3d73aa9acc69c963b48c918b02a122cd3e130c3",
+      "sha256": "sha256:e2c53671df614243c087f37d614fb7fa05573cf9f0b39db3ecc2ef583a7c8389",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:10ef6b01501e9883c174dfe3f3d73aa9acc69c963b48c918b02a122cd3e130c3",
+        "distinct_rgba": 7774,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "305 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 2  0:39",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-2370.png",
+      "text": "第 305 次击杀后，七彩弹幕在草地上扇形展开"
+    },
+    {
+      "n": 2706,
+      "input_index": 2711,
+      "action": "F@348,81",
+      "metrics": {
+        "st": "perk",
+        "t": 2706,
+        "tm": 2702,
+        "dead": 0,
+        "wave": 2,
+        "kills": 411,
+        "lvl": 7,
+        "xp": 1259,
+        "bosses": 0,
+        "best_combo": 248,
+        "enemies_alive": 24,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1558.33,
+        "player_y": 793.8,
+        "prng_state": 1791753127,
+        "actions_taken": 2711
+      },
+      "adapter_state_sha256": "sha256:5b9e767c5a4db6e5211b1f3c28ad6776693b4bbb6ad3a0694d4a54feb3b56b1d",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 163,
+        "shake": 0,
+        "frz": 223,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 0,
+        "inv": 0,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 35,
+        "enemy_bullets": 0,
+        "sparks": 35,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 0,
+        "bosses": [],
+        "player": [
+          160.00000061842366,
+          90.00000164645087
+        ],
+        "aim": [
+          348,
+          81
+        ],
+        "ash_display": 0,
+        "choices": [
+          "A FOAL",
+          "GLITTER HOOVES",
+          "LUCKY HORSESHOE"
+        ],
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 1791753127,
+      "raw_rgba_sha256": "sha256:46c604cfac84f481002c412a8417230f5aab6ebc29fad642390596f6561d2fee",
+      "sha256": "sha256:f995bb6adbada321dc516e7c35fa37b6f2bbe6288c819bc741b6837fea927f65",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:46c604cfac84f481002c412a8417230f5aab6ebc29fad642390596f6561d2fee",
+        "distinct_rgba": 758,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "411 KILLS",
+            "color": "615e66ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 2  0:45",
+            "color": "66656eff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-2706.png",
+      "text": "升到 7 级，下一条指令选中左侧的小马伙伴"
+    },
+    {
+      "n": 4200,
+      "input_index": 4207,
+      "action": "D,F@74,64",
+      "metrics": {
+        "st": "play",
+        "t": 4200,
+        "tm": 4192,
+        "dead": 0,
+        "wave": 3,
+        "kills": 767,
+        "lvl": 8,
+        "xp": 2676,
+        "bosses": 0,
+        "best_combo": 519,
+        "enemies_alive": 9,
+        "wells_alive": 2,
+        "ash_pct": 0,
+        "player_hp": 100,
+        "player_mhp": 100,
+        "player_x": 1674.11,
+        "player_y": 1086.28,
+        "prng_state": 310705081,
+        "actions_taken": 4207
+      },
+      "adapter_state_sha256": "sha256:d2fa63c829574df752ba78e1a9e34d7c2a61bbb65e1771cad79db78afa56c083",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 519,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 1,
+        "inv": 0,
+        "banner": "PAINT BOMB",
+        "banner_t": 77,
+        "player_bullets": 30,
+        "enemy_bullets": 1,
+        "sparks": 67,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 9,
+        "bosses": [],
+        "player": [
+          169.2262191395987,
+          93.22062488867891
+        ],
+        "aim": [
+          74,
+          64
+        ],
+        "ash_display": 0,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 310705081,
+      "raw_rgba_sha256": "sha256:c3e467e1cad1da1be2602a796dc6d445568f7218df54180cfeaa503720367eef",
+      "sha256": "sha256:43472c7a1645a89a149a8c9ec721805e834fa4f2a30ee62b2f898a3131519027",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:c3e467e1cad1da1be2602a796dc6d445568f7218df54180cfeaa503720367eef",
+        "distinct_rgba": 9923,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "767 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 3  1:09",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-4200.png",
+      "text": "两座墨井夹击，颜料炸弹的提示还在屏幕上"
+    },
+    {
+      "n": 5178,
+      "input_index": 5186,
+      "action": "F@241,169",
+      "metrics": {
+        "st": "play",
+        "t": 5178,
+        "tm": 5162,
+        "dead": 0,
+        "wave": 3,
+        "kills": 1000,
+        "lvl": 9,
+        "xp": 3874,
+        "bosses": 0,
+        "best_combo": 752,
+        "enemies_alive": 42,
+        "wells_alive": 1,
+        "ash_pct": 0,
+        "player_hp": 100.64,
+        "player_mhp": 100,
+        "player_x": 1528.63,
+        "player_y": 959.95,
+        "prng_state": 414937244,
+        "actions_taken": 5186
+      },
+      "adapter_state_sha256": "sha256:ae2751edfb86034d144e86211c027665e44eed657c077dffdc426d4b6e1b61c5",
+      "display": {
+        "weapon": "RAINBOW RAIL",
+        "ammo": 10,
+        "combo": 752,
+        "shake": 2,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 0,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 4,
+        "enemy_bullets": 0,
+        "sparks": 66,
+        "rails": 1,
+        "bolts": 0,
+        "visible": 1,
+        "bosses": [],
+        "player": [
+          159.99966153696187,
+          89.99999999999955
+        ],
+        "aim": [
+          241,
+          169
+        ],
+        "ash_display": 0,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 210816626,
+      "raw_rgba_sha256": "sha256:0566e64070a5d850f68762f4bd69fcd3833e1d3e36eb6fed78797f0ed3d2d138",
+      "sha256": "sha256:ab0dc927fbb4325a840c9cefd774ec8572dc2922d779fa4b1525647e425f1f66",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:0566e64070a5d850f68762f4bd69fcd3833e1d3e36eb6fed78797f0ed3d2d138",
+        "distinct_rgba": 4040,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "1000 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 3  1:26",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-5178.png",
+      "text": "彩虹光束斜穿草地，击杀数恰好跳到 1,000"
+    },
+    {
+      "n": 6675,
+      "input_index": 6684,
+      "action": "A,F@233,69",
+      "metrics": {
+        "st": "play",
+        "t": 6675,
+        "tm": 6659,
+        "dead": 0,
+        "wave": 4,
+        "kills": 1377,
+        "lvl": 10,
+        "xp": 5597,
+        "bosses": 0,
+        "best_combo": 1129,
+        "enemies_alive": 160,
+        "wells_alive": 2,
+        "ash_pct": 1,
+        "player_hp": 88.64,
+        "player_mhp": 100,
+        "player_x": 1501.01,
+        "player_y": 1113.77,
+        "prng_state": 729433120,
+        "actions_taken": 6684
+      },
+      "adapter_state_sha256": "sha256:be6fb65c8287eae31a4b38243998fa564ff3f82b085a82fa0004950a19a4fcb8",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1129,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 0,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 28,
+        "enemy_bullets": 29,
+        "sparks": 51,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 56,
+        "bosses": [],
+        "player": [
+          154.48317284906648,
+          85.50682382007994
+        ],
+        "aim": [
+          233,
+          69
+        ],
+        "ash_display": 1,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 729433120,
+      "raw_rgba_sha256": "sha256:cb18530933db461215dfd707b37f4925ff0152bf53c268d1195ebe9c470fb730",
+      "sha256": "sha256:e8212d24b6858a23ea8da4cb7b76d73fbfb3b18c813529341274c17f73d6c754",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:cb18530933db461215dfd707b37f4925ff0152bf53c268d1195ebe9c470fb730",
+        "distinct_rgba": 10731,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "1377 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 4  1:50",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-6675.png",
+      "text": "第四波，右侧敌群挤成一片，连击突破 1,100"
+    },
+    {
+      "n": 7650,
+      "input_index": 7659,
+      "action": "W,A,F@198,62",
+      "metrics": {
+        "st": "play",
+        "t": 7650,
+        "tm": 7634,
+        "dead": 0,
+        "wave": 5,
+        "kills": 1694,
+        "lvl": 10,
+        "xp": 7165,
+        "bosses": 0,
+        "best_combo": 1446,
+        "enemies_alive": 243,
+        "wells_alive": 3,
+        "ash_pct": 3,
+        "player_hp": 64.92,
+        "player_mhp": 100,
+        "player_x": 1262.57,
+        "player_y": 1165.67,
+        "prng_state": 409914213,
+        "actions_taken": 7659
+      },
+      "adapter_state_sha256": "sha256:7d474a52b438ecfbf063dffbb458096e5347c6609b6b1e5e4656571862efdc34",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1446,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 0,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 30,
+        "enemy_bullets": 29,
+        "sparks": 23,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 17,
+        "bosses": [
+          {
+            "name": "CENSOR",
+            "hp": 2.9765624999999716,
+            "hp_max": 251.99999999999997,
+            "sx": 239.7905990620152,
+            "sy": 76.83687066842958
+          }
+        ],
+        "player": [
+          159.73824675907485,
+          93.18786009904511
+        ],
+        "aim": [
+          198,
+          62
+        ],
+        "ash_display": 2,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 409914213,
+      "raw_rgba_sha256": "sha256:4f632d9891029dd44ab3c395a83be7b23c5591722ccf77ea9306002df6678726",
+      "sha256": "sha256:5224b3b842f17f1555f0da7d370fd2632e4e7ed260001e138ba45cd08522e233",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:4f632d9891029dd44ab3c395a83be7b23c5591722ccf77ea9306002df6678726",
+        "distinct_rgba": 11746,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "1694 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 5  2:07",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-7650.png",
+      "text": "第五波首领 CENSOR 只剩不到 3 点生命"
+    },
+    {
+      "n": 7680,
+      "input_index": 7689,
+      "action": "S,D,F@227,56",
+      "metrics": {
+        "st": "play",
+        "t": 7680,
+        "tm": 7654,
+        "dead": 0,
+        "wave": 5,
+        "kills": 1700,
+        "lvl": 10,
+        "xp": 7322,
+        "bosses": 1,
+        "best_combo": 1452,
+        "enemies_alive": 256,
+        "wells_alive": 3,
+        "ash_pct": 3,
+        "player_hp": 65.92,
+        "player_mhp": 100,
+        "player_x": 1272.93,
+        "player_y": 1171.82,
+        "prng_state": 951578797,
+        "actions_taken": 7689
+      },
+      "adapter_state_sha256": "sha256:7c6c469dab12d0d3cc2a1d2791ec79eddf1df3e275fe78d64af61777f90a03e2",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1452,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 0,
+        "banner": "UNLOCKED: OFFICE CLOSED",
+        "banner_t": 180,
+        "player_bullets": 38,
+        "enemy_bullets": 23,
+        "sparks": 54,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 20,
+        "bosses": [],
+        "player": [
+          166.06694149530858,
+          93.96821182496524
+        ],
+        "aim": [
+          227,
+          56
+        ],
+        "ash_display": 2,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 951578797,
+      "raw_rgba_sha256": "sha256:cd7924e4ba3acaf5d95ec99f400a29142adc7cd42ce8f0b5dd9145deb5c83612",
+      "sha256": "sha256:42dc808801204b91d0b22a2e73c7fea8eff3d88b7598f290232b97c2a380787e",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:cd7924e4ba3acaf5d95ec99f400a29142adc7cd42ce8f0b5dd9145deb5c83612",
+        "distinct_rgba": 14359,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "1700 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 5  2:07",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-7680.png",
+      "text": "击败首领后，屏幕上方亮起 OFFICE CLOSED 成就"
+    },
+    {
+      "n": 8465,
+      "input_index": 8475,
+      "action": "F@246,97",
+      "metrics": {
+        "st": "play",
+        "t": 8465,
+        "tm": 8439,
+        "dead": 0,
+        "wave": 5,
+        "kills": 2000,
+        "lvl": 11,
+        "xp": 8743,
+        "bosses": 1,
+        "best_combo": 1752,
+        "enemies_alive": 303,
+        "wells_alive": 3,
+        "ash_pct": 4,
+        "player_hp": 46.92,
+        "player_mhp": 100,
+        "player_x": 1096.48,
+        "player_y": 1054.01,
+        "prng_state": 684073775,
+        "actions_taken": 8475
+      },
+      "adapter_state_sha256": "sha256:6c57edba1f64541cf651838c7d3930996f06b1f62c43123739dd1a731b458379",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 1752,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 0,
+        "banner": "HARD LIGHT",
+        "banner_t": 73,
+        "player_bullets": 26,
+        "enemy_bullets": 18,
+        "sparks": 93,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 45,
+        "bosses": [],
+        "player": [
+          164.39557699122236,
+          96.67075800559144
+        ],
+        "aim": [
+          246,
+          97
+        ],
+        "ash_display": 4,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 684073775,
+      "raw_rgba_sha256": "sha256:cd6da9b0b4893115e76069de51fa00f2708c7a94950f72382697c28d9ffa7080",
+      "sha256": "sha256:8e98f3e1cc37628f031ea6965f1acde63f60d25925ac006076af6968b18d69a0",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:cd6da9b0b4893115e76069de51fa00f2708c7a94950f72382697c28d9ffa7080",
+        "distinct_rgba": 12166,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "2000 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 5  2:20",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-8465.png",
+      "text": "刚选完第五次伤害强化，击杀数达到 2,000"
+    },
+    {
+      "n": 9510,
+      "input_index": 9520,
+      "action": "A,F@217,75",
+      "metrics": {
+        "st": "play",
+        "t": 9510,
+        "tm": 9484,
+        "dead": 0,
+        "wave": 6,
+        "kills": 2503,
+        "lvl": 11,
+        "xp": 11263,
+        "bosses": 1,
+        "best_combo": 2255,
+        "enemies_alive": 352,
+        "wells_alive": 4,
+        "ash_pct": 7,
+        "player_hp": 6.64,
+        "player_mhp": 100,
+        "player_x": 894.52,
+        "player_y": 1236.41,
+        "prng_state": 197607654,
+        "actions_taken": 9520
+      },
+      "adapter_state_sha256": "sha256:82f3af71b34f5714f6b037fe4c6a131dc825a8710c947ec629965d6f8d9bea76",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 2255,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 2,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 18,
+        "enemy_bullets": 51,
+        "sparks": 95,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 64,
+        "bosses": [],
+        "player": [
+          156.14968127701866,
+          86.17527957961556
+        ],
+        "aim": [
+          217,
+          75
+        ],
+        "ash_display": 6,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 197607654,
+      "raw_rgba_sha256": "sha256:78db2e0d28bc18c20a322026320896d0668de501b11ce4c8ab1146b8f0925959",
+      "sha256": "sha256:55d8abee388e13510e66ad4d005c9e80e122da4821b6db30f10cacb7ee8a0bfa",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:78db2e0d28bc18c20a322026320896d0668de501b11ce4c8ab1146b8f0925959",
+        "distinct_rgba": 12623,
+        "readback": [
+          {
+            "x": 4,
+            "y": 173,
+            "text": "2503 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 137,
+            "y": 3,
+            "text": "WAVE 6  2:38",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-9510.png",
+      "text": "第六波，剩下 6.64 点生命，敌群从右侧逼近"
+    },
+    {
+      "n": 9557,
+      "input_index": 9567,
+      "action": "W,F@223,111",
+      "metrics": {
+        "st": "play",
+        "t": 9557,
+        "tm": 9531,
+        "dead": 1,
+        "wave": 6,
+        "kills": 2526,
+        "lvl": 11,
+        "xp": 11365,
+        "bosses": 1,
+        "best_combo": 2278,
+        "enemies_alive": 351,
+        "wells_alive": 4,
+        "ash_pct": 7,
+        "player_hp": 0,
+        "player_mhp": 100,
+        "player_x": 886.54,
+        "player_y": 1222.07,
+        "prng_state": 1880746080,
+        "actions_taken": 9567
+      },
+      "adapter_state_sha256": "sha256:7f0ecd52357ee51d6c0f3ce0851524c73fc8e996147b7d24bcfb751f37b4c784",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 2278,
+        "shake": 5,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 20,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 18,
+        "enemy_bullets": 34,
+        "sparks": 135,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 63,
+        "bosses": [],
+        "player": [
+          161.54071996882112,
+          83.97526679084945
+        ],
+        "aim": [
+          223,
+          111
+        ],
+        "ash_display": 6,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 857736605,
+      "raw_rgba_sha256": "sha256:8605abfadc7563a2b8d7ef4747fe9495983fa1700f91e8525d109998bf8eeaa9",
+      "sha256": "sha256:54b11444a83632c62954aa82221c911d91873c05f52320801b175638501978aa",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:8605abfadc7563a2b8d7ef4747fe9495983fa1700f91e8525d109998bf8eeaa9",
+        "distinct_rgba": 12149,
+        "readback": [
+          {
+            "x": 3,
+            "y": 173,
+            "text": "2526 KILLS",
+            "color": "d8d8d8ff"
+          },
+          {
+            "x": 136,
+            "y": 3,
+            "text": "WAVE 6  2:38",
+            "color": "eaeaeaff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-9557.png",
+      "text": "生命归零时已击杀 2,526 个敌人，场上还有 18 发己方子弹"
+    },
+    {
+      "n": 9648,
+      "input_index": 9658,
+      "action": "W,A,F,B@161,90",
+      "metrics": {
+        "st": "over",
+        "t": 9648,
+        "tm": 9622,
+        "dead": 1,
+        "wave": 6,
+        "kills": 2536,
+        "lvl": 11,
+        "xp": 11428,
+        "bosses": 1,
+        "best_combo": 2288,
+        "enemies_alive": 341,
+        "wells_alive": 4,
+        "ash_pct": 7,
+        "player_hp": 0,
+        "player_mhp": 100,
+        "player_x": 886.54,
+        "player_y": 1222.07,
+        "prng_state": 298133640,
+        "actions_taken": 9658
+      },
+      "adapter_state_sha256": "sha256:d43675642971de8df95e5ba0eb230bc594e94e0bbbbaa1d210dabf4280749aa4",
+      "display": {
+        "weapon": "PRISM",
+        "ammo": 0,
+        "combo": 2288,
+        "shake": 0,
+        "frz": 0,
+        "rush": 0,
+        "mech": 0,
+        "flash": 0,
+        "hstop": 0,
+        "shards": 2,
+        "inv": 20,
+        "banner": null,
+        "banner_t": 0,
+        "player_bullets": 0,
+        "enemy_bullets": 49,
+        "sparks": 0,
+        "rails": 0,
+        "bolts": 0,
+        "visible": 113,
+        "bosses": [],
+        "player": [
+          160.00001366617187,
+          89.99994656067247
+        ],
+        "aim": [
+          161,
+          90
+        ],
+        "ash_display": 7,
+        "choices": null,
+        "audio_active": false,
+        "lit": 0,
+        "difficulty": "HARD",
+        "difficulty_multiplier": 1.4
+      },
+      "seed_after_drawing": 298133640,
+      "raw_rgba_sha256": "sha256:a6317dece3a304836754bbd495cb7156edda262f07aecaa71445b808c30287f1",
+      "sha256": "sha256:fae339750755af63870a6f9e799d13d7009f198fe1d8c4a40833a1b2866f905d",
+      "png_validation": {
+        "width": 320,
+        "height": 180,
+        "rgba_sha256": "sha256:a6317dece3a304836754bbd495cb7156edda262f07aecaa71445b808c30287f1",
+        "distinct_rgba": 4417,
+        "readback": [
+          {
+            "x": 101,
+            "y": 80,
+            "text": "2536 KILLS   WAVE 6   LEVEL 11",
+            "color": "e5e5e5ff"
+          },
+          {
+            "x": 89,
+            "y": 92,
+            "text": "SURVIVED 2:40   COMBO X2288   ASH 7%",
+            "color": "b2b2b2ff"
+          }
+        ]
+      },
+      "path": "gallery/out-of-office-hard/tick-9648.png",
+      "text": "结算时又多了 10 次击杀，最高连击达到 2,288"
+    }
+  ],
+  "limitations": "两次离线重放均由原版渲染器逐帧绘制。为对齐榜单的无画面模拟，绘制时隔离花朵生长值，绘制后恢复随机数状态。10 次升级选择不推进游戏帧。",
+  "method": {
+    "logic": "One unmodified adapter replay followed by two fresh sequential Node processes with a Canvas host. Exact input tape only. No policy execution. getMetrics and SHA-256 of JSON.stringify(getState()) compared after every input, including perk choices.",
+    "renderer": "The 17 original src/*.js files, sorted and concatenated exactly as in the adapter. Verified the actual VM source prefix. The in-memory host supplies @napi-rs/canvas and exposes the VM context. No game source edits. Native render() once per advanced tick, after step, before next action. No window, AudioContext, external image, texture, font, overlay, resize or retouch.",
+    "isolation": "render() may consume rs() and meadow() updates fg, which is read by stepPlayer() for randomized petal effects. Each render uses a fresh copy of the just-simulated fg. Restore original fg and pre-draw seed before the next action. msgT is display-only and counts down normally. A seed-only trial diverged at input 154 and was discarded. These are native renders of benchmark states, not a real-time browser run.",
+    "timing": "n = t, the 1-based tick after an input, at nominal 60 Hz. P:* does not tick. HUD time uses floor(tm/60), where tm excludes hit-stop, and includes the post-death period. ASH is truncated on screen but rounded by getMetrics().",
+    "hash": "Repository computeHardHash(actions, observedMetrics, 42, 2), independently checked using Node and Python compact JSON. trace SHA-256 covers UTF-8 JSONL [one_based_input_index,action,getMetrics(),sha256(JSON.stringify(getState()))]. Each line ends LF. This is the adapter-visible state, not a serialization of all VM memory.",
+    "pixels": "SHA-256 of concatenated raw 320x180 RGBA frames t=1..9648, plus byte-for-byte equality of all candidate PNG digests. Selected PNGs independently decompressed with CRC checks. Read existing HUD text by matching glyphs from src/12_font.js at native pixel coordinates.",
+    "coverage": {
+      "rendered_twice": 9648,
+      "action_states_compared": 9658,
+      "non_tick_choices": 10,
+      "hit_stop_ticks": 26,
+      "matched_candidate_pngs": 365,
+      "published_pngs": 12
+    }
+  },
+  "scripts": {
+    "replay.cjs": "sha256:5b38a179754a7c7a00dd61cee50e5347d02e3a4f8e1ff5cbba8fa4edb4a9420e",
+    "environment.sh": "sha256:13e623e58521e1f205db3d3f177b83d7a2f7bbe2ab065b0b8f6f25600a9e216a",
+    "inspect_png.py": "sha256:6dd16751fb5cccebec478c2d2f65be1b41c91ea5d2ca7f99a9f7cb5bd1a349e9",
+    "package_capture.py": "sha256:4e7a359c6c4705613a615952e1b9a74d8488028bc550416b285b1d3f31615fb3",
+    "verify.py": "sha256:6fa018a18e358b4638274fe5fdb727ce3c97cbbc940aee884506efa15fe6e71c",
+    "run.sh": "sha256:efdd66edc404455e48ddcca7577255b2430a074b7d963bde8014cf620a62429a"
+  },
+  "validation_sources": {
+    "scripts/import_native.py": "sha256:cb0d58456b3a2b58926b9e6d9b4ee23f9fd6c7f07c6d8402147db8252b8a0ca6",
+    "scripts/native_replays.py": "sha256:113bd0ecde244cda52de0302c0912a86156ecf6b6d9036bcbcaabfeb91177e18",
+    "site/native.template.html": "sha256:4669e1a079d12b082231f31d83de6136ffc8dbcf1614d653c07e23ec69482506"
+  },
+  "commands": [
+    "nice -n 15 /bin/sh ./run.sh",
+    "nice -n 15 /bin/sh ./run.sh verify"
+  ]
+}

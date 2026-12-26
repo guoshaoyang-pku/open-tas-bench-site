@@ -1,0 +1,465 @@
+{
+  "game_id": "ext_js_tiny_platformer",
+  "source": "50cbd06c410efe768b7c76f4458387a194130339",
+  "run_file": "submissions/runs/ext_js_tiny_platformer_speedrun_tas_speedrun_seed42.json",
+  "run_sha256": "sha256:ef656e1c90077ae63ca71fb1f6c8780a971cdf8a73743700265329c6bddb1991",
+  "determinism_hash": "sha256:e88d82ecc40e75a65a035ed625a3af75ae964858dc2739455bc15bf589436c42",
+  "observed_hash": "sha256:e88d82ecc40e75a65a035ed625a3af75ae964858dc2739455bc15bf589436c42",
+  "metric_label": "score (10000*treasure + 500*stomp - 50000*death - ticks)",
+  "limitations": "原版以色块表示角色、怪物和宝物。截图保留透明画布，不含网页背景和帧率浮层。每个选帧都在物理更新后调用原版绘制函数，不做位置插值。",
+  "frame_indexing": "60 Hz • F1 = first submitted input. See capture for draw order.",
+  "level_id": "tiny_platformer_all_treasure_0death_fast",
+  "agent_id": "tas_speedrun_beam",
+  "rng_seed": 42,
+  "actions_sha256": "sha256:fcee5f9fcffac7accb6766be8cd4f17c267019ecaa7fd6152f961a7dcb7b1bb5",
+  "tick_rate_hz": 60,
+  "frames_or_moves": 1481,
+  "final_score": 80019,
+  "upstream_repo": "https://github.com/jakesgordon/javascript-tiny-platformer",
+  "source_files": {
+    "index.html": "sha256:5565940e2b29bd4d8f726c643800a70a07e9a23364e2685b3756149bbb8f7406",
+    "platformer.js": "sha256:c67966aae382f2e87fca56d864a252a01f80434b9028b18886a7eb3b932671e4",
+    "level.json": "sha256:7943215a4c9162a7e9bdcb9937d8dd80bebb311b13b383932e62b9967e422eda"
+  },
+  "adapter": "harness/adapters/ext_js_tiny_platformer/adapter.js",
+  "adapter_sha256": "sha256:f8261983505ed172201bc56f57777550f5d0f79d4c55eaa86fd22d08522c9d61",
+  "renderer": "platformer.js • render(ctx, tick, 0)",
+  "capture": "Original JavaScript renderer exposed through the adapter’s in-memory observation hooks. Draw sampled states immediately after update(step), without interpolation. Native transparent canvas only, excluding page CSS and FPS meter.",
+  "backend": {
+    "width": 2048,
+    "height": 1536,
+    "node": "v26.3.0",
+    "canvas": "0.1.100",
+    "font": null,
+    "audio": false
+  },
+  "verified": {
+    "same_adapter_state_every_tick": 1481,
+    "trace_sha256": "sha256:ad7517d169cbb05d6d4782aeccc91d77705e7bd7929763ad14b4b1624811903e",
+    "simulation_hash": "sha256:e88d82ecc40e75a65a035ed625a3af75ae964858dc2739455bc15bf589436c42",
+    "observed_hash": "sha256:e88d82ecc40e75a65a035ed625a3af75ae964858dc2739455bc15bf589436c42",
+    "matched": true,
+    "score": 80019,
+    "zero_deaths": true
+  },
+  "events": [
+    {
+      "n": 38,
+      "action": "R",
+      "x": 194.66666666666666,
+      "y": 847.4346666666668,
+      "dx": 312,
+      "dy": 1191.6799999999998,
+      "gold": 1,
+      "stomps": 0,
+      "deaths": 0
+    },
+    {
+      "n": 96,
+      "action": "R",
+      "x": 126.13333333333334,
+      "y": 1312,
+      "dx": -248,
+      "dy": 0,
+      "gold": 2,
+      "stomps": 0,
+      "deaths": 0
+    },
+    {
+      "n": 295,
+      "action": "L",
+      "x": 1104.5333333333333,
+      "y": 1285.2160000000001,
+      "dx": -96,
+      "dy": 1066.2400000000002,
+      "gold": 2,
+      "stomps": 1,
+      "deaths": 0
+    },
+    {
+      "n": 365,
+      "action": "R",
+      "x": 634.9333333333332,
+      "y": 1152,
+      "dx": -368,
+      "dy": 0,
+      "gold": 3,
+      "stomps": 1,
+      "deaths": 0
+    },
+    {
+      "n": 549,
+      "action": "R",
+      "x": 1916,
+      "y": 1314.496,
+      "dx": 480,
+      "dy": 376.3200000000001,
+      "gold": 3,
+      "stomps": 2,
+      "deaths": 0
+    },
+    {
+      "n": 554,
+      "action": "R",
+      "x": 1956,
+      "y": 1344,
+      "dx": 480,
+      "dy": 0,
+      "gold": 4,
+      "stomps": 2,
+      "deaths": 0
+    },
+    {
+      "n": 703,
+      "action": "L",
+      "x": 1714.2666666666669,
+      "y": 813.2160000000001,
+      "dx": -144,
+      "dy": 266.24000000000035,
+      "gold": 4,
+      "stomps": 3,
+      "deaths": 0
+    },
+    {
+      "n": 871,
+      "action": "R",
+      "x": 1831.2000000000003,
+      "y": 384,
+      "dx": 480,
+      "dy": 0,
+      "gold": 5,
+      "stomps": 3,
+      "deaths": 0
+    },
+    {
+      "n": 1037,
+      "action": "R",
+      "x": 734.133333333333,
+      "y": 387.30666666666673,
+      "dx": -416,
+      "dy": 627.2000000000002,
+      "gold": 6,
+      "stomps": 3,
+      "deaths": 0
+    },
+    {
+      "n": 1222,
+      "action": "R",
+      "x": 1960.933333333333,
+      "y": 192,
+      "dx": 480,
+      "dy": 0,
+      "gold": 7,
+      "stomps": 3,
+      "deaths": 0
+    },
+    {
+      "n": 1481,
+      "action": "R",
+      "x": 62.13333333333348,
+      "y": 192,
+      "dx": -368,
+      "dy": 0,
+      "gold": 8,
+      "stomps": 3,
+      "deaths": 0
+    }
+  ],
+  "frame_checks": [
+    {
+      "n": 1,
+      "text": "从左侧出发，金色小块是宝物",
+      "path": "gallery/tiny-platformer/000001.png",
+      "sha256": "sha256:c4ed81c1df879ede1631431305f32673be0df646b299ace7123e2f053c416b84",
+      "state": {
+        "n": 1,
+        "action": "R",
+        "x": 96,
+        "y": 480,
+        "dx": 16,
+        "dy": 31.360000000000003,
+        "gold": 0,
+        "stomps": 0,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 38,
+      "text": "沿左侧下落，拿到第一件宝物",
+      "path": "gallery/tiny-platformer/000038.png",
+      "sha256": "sha256:907cc0503a8686ed7632a4b960bab9084d2d44d104bee906a795dfcc4193172d",
+      "state": {
+        "n": 38,
+        "action": "R",
+        "x": 194.66666666666666,
+        "y": 847.4346666666668,
+        "dx": 312,
+        "dy": 1191.6799999999998,
+        "gold": 1,
+        "stomps": 0,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 96,
+      "text": "左下角拿到第二件宝物",
+      "path": "gallery/tiny-platformer/000096.png",
+      "sha256": "sha256:3e8967018acc029eeb0a02dc14b1c4082ddc931bdd31a693bf296dc868e4c5e1",
+      "state": {
+        "n": 96,
+        "action": "R",
+        "x": 126.13333333333334,
+        "y": 1312,
+        "dx": -248,
+        "dy": 0,
+        "gold": 2,
+        "stomps": 0,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 295,
+      "text": "在下层中央第一次踩掉巡逻怪",
+      "path": "gallery/tiny-platformer/000295.png",
+      "sha256": "sha256:2c884b479b942a7c1d6166469c3604c382f217755abcca4383f8e11df70de8bc",
+      "state": {
+        "n": 295,
+        "action": "L",
+        "x": 1104.5333333333333,
+        "y": 1285.2160000000001,
+        "dx": -96,
+        "dy": 1066.2400000000002,
+        "gold": 2,
+        "stomps": 1,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 365,
+      "text": "向左折返，收集第三件宝物",
+      "path": "gallery/tiny-platformer/000365.png",
+      "sha256": "sha256:65218b38a2eb9488af39bf4cf38cc305951565ea88bcb34889a376f1d408c94e",
+      "state": {
+        "n": 365,
+        "action": "R",
+        "x": 634.9333333333332,
+        "y": 1152,
+        "dx": -368,
+        "dy": 0,
+        "gold": 3,
+        "stomps": 1,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 549,
+      "text": "右下角踩掉第二只巡逻怪",
+      "path": "gallery/tiny-platformer/000549.png",
+      "sha256": "sha256:20b40b6a5118b854111f62c6c05c1d39254403eced8000d41f2341a896ad15e9",
+      "state": {
+        "n": 549,
+        "action": "R",
+        "x": 1916,
+        "y": 1314.496,
+        "dx": 480,
+        "dy": 376.3200000000001,
+        "gold": 3,
+        "stomps": 2,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 554,
+      "text": "五帧后拿到第四件宝物",
+      "path": "gallery/tiny-platformer/000554.png",
+      "sha256": "sha256:c53bf5231d8bbe5aa298863e80e5f28e6bbc55f85386453f6a4c7546d941e551",
+      "state": {
+        "n": 554,
+        "action": "R",
+        "x": 1956,
+        "y": 1344,
+        "dx": 480,
+        "dy": 0,
+        "gold": 4,
+        "stomps": 2,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 703,
+      "text": "爬到右侧中段，第三次踩怪",
+      "path": "gallery/tiny-platformer/000703.png",
+      "sha256": "sha256:1d4d11a3fd12f862baae4b9b71b7e11f9fe35de497f4a806e4769e89de046755",
+      "state": {
+        "n": 703,
+        "action": "L",
+        "x": 1714.2666666666669,
+        "y": 813.2160000000001,
+        "dx": -144,
+        "dy": 266.24000000000035,
+        "gold": 4,
+        "stomps": 3,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 871,
+      "text": "右上方拿到第五件宝物",
+      "path": "gallery/tiny-platformer/000871.png",
+      "sha256": "sha256:5eeb727026d4eaee225f701b1801dda7159b7b4ef73bdf63afe6040918b46fef",
+      "state": {
+        "n": 871,
+        "action": "R",
+        "x": 1831.2000000000003,
+        "y": 384,
+        "dx": 480,
+        "dy": 0,
+        "gold": 5,
+        "stomps": 3,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 1037,
+      "text": "横穿上层，拿到第六件宝物",
+      "path": "gallery/tiny-platformer/001037.png",
+      "sha256": "sha256:9cb1aefc4003bc39eb82d0c4880997eeb980c45924aa671b8e45c4f0d7bd7458",
+      "state": {
+        "n": 1037,
+        "action": "R",
+        "x": 734.133333333333,
+        "y": 387.30666666666673,
+        "dx": -416,
+        "dy": 627.2000000000002,
+        "gold": 6,
+        "stomps": 3,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 1222,
+      "text": "到达右上角，收集第七件宝物",
+      "path": "gallery/tiny-platformer/001222.png",
+      "sha256": "sha256:4fe4ae2df77854bd3ffb6aec3d4a4df533ef50a7ca39ea825030a7901c6ad7ea",
+      "state": {
+        "n": 1222,
+        "action": "R",
+        "x": 1960.933333333333,
+        "y": 192,
+        "dx": 480,
+        "dy": 0,
+        "gold": 7,
+        "stomps": 3,
+        "deaths": 0
+      }
+    },
+    {
+      "n": 1481,
+      "text": "左上角收齐八件宝物，左上角显示八枚金标、三枚灰标",
+      "path": "gallery/tiny-platformer/001481.png",
+      "sha256": "sha256:e13642aa71e33c3542c47c6685a6409a9bcb6cca3b2aedaf7c8618ec9044f63f",
+      "state": {
+        "n": 1481,
+        "action": "R",
+        "x": 62.13333333333348,
+        "y": 192,
+        "dx": -368,
+        "dy": 0,
+        "gold": 8,
+        "stomps": 3,
+        "deaths": 0
+      }
+    }
+  ],
+  "frames": [
+    {
+      "n": 1,
+      "text": "从左侧出发，金色小块是宝物",
+      "path": "gallery/tiny-platformer/000001.png",
+      "sha256": "sha256:c4ed81c1df879ede1631431305f32673be0df646b299ace7123e2f053c416b84"
+    },
+    {
+      "n": 38,
+      "text": "沿左侧下落，拿到第一件宝物",
+      "path": "gallery/tiny-platformer/000038.png",
+      "sha256": "sha256:907cc0503a8686ed7632a4b960bab9084d2d44d104bee906a795dfcc4193172d"
+    },
+    {
+      "n": 96,
+      "text": "左下角拿到第二件宝物",
+      "path": "gallery/tiny-platformer/000096.png",
+      "sha256": "sha256:3e8967018acc029eeb0a02dc14b1c4082ddc931bdd31a693bf296dc868e4c5e1"
+    },
+    {
+      "n": 295,
+      "text": "在下层中央第一次踩掉巡逻怪",
+      "path": "gallery/tiny-platformer/000295.png",
+      "sha256": "sha256:2c884b479b942a7c1d6166469c3604c382f217755abcca4383f8e11df70de8bc"
+    },
+    {
+      "n": 365,
+      "text": "向左折返，收集第三件宝物",
+      "path": "gallery/tiny-platformer/000365.png",
+      "sha256": "sha256:65218b38a2eb9488af39bf4cf38cc305951565ea88bcb34889a376f1d408c94e"
+    },
+    {
+      "n": 549,
+      "text": "右下角踩掉第二只巡逻怪",
+      "path": "gallery/tiny-platformer/000549.png",
+      "sha256": "sha256:20b40b6a5118b854111f62c6c05c1d39254403eced8000d41f2341a896ad15e9"
+    },
+    {
+      "n": 554,
+      "text": "五帧后拿到第四件宝物",
+      "path": "gallery/tiny-platformer/000554.png",
+      "sha256": "sha256:c53bf5231d8bbe5aa298863e80e5f28e6bbc55f85386453f6a4c7546d941e551"
+    },
+    {
+      "n": 703,
+      "text": "爬到右侧中段，第三次踩怪",
+      "path": "gallery/tiny-platformer/000703.png",
+      "sha256": "sha256:1d4d11a3fd12f862baae4b9b71b7e11f9fe35de497f4a806e4769e89de046755"
+    },
+    {
+      "n": 871,
+      "text": "右上方拿到第五件宝物",
+      "path": "gallery/tiny-platformer/000871.png",
+      "sha256": "sha256:5eeb727026d4eaee225f701b1801dda7159b7b4ef73bdf63afe6040918b46fef"
+    },
+    {
+      "n": 1037,
+      "text": "横穿上层，拿到第六件宝物",
+      "path": "gallery/tiny-platformer/001037.png",
+      "sha256": "sha256:9cb1aefc4003bc39eb82d0c4880997eeb980c45924aa671b8e45c4f0d7bd7458"
+    },
+    {
+      "n": 1222,
+      "text": "到达右上角，收集第七件宝物",
+      "path": "gallery/tiny-platformer/001222.png",
+      "sha256": "sha256:4fe4ae2df77854bd3ffb6aec3d4a4df533ef50a7ca39ea825030a7901c6ad7ea"
+    },
+    {
+      "n": 1481,
+      "text": "左上角收齐八件宝物，左上角显示八枚金标、三枚灰标",
+      "path": "gallery/tiny-platformer/001481.png",
+      "sha256": "sha256:e13642aa71e33c3542c47c6685a6409a9bcb6cca3b2aedaf7c8618ec9044f63f"
+    }
+  ],
+  "receipt_sha256": "sha256:96b58f072d7b6d634760973752e36e5573880991a5c6bffa1b1f8b7c0adc0af5",
+  "version": "50cbd06c410efe768b7c76f4458387a194130339",
+  "scope": "逐帧比对原版绘制和无画面复跑的适配器状态。截图由本地原版客户端绘制，榜单不含历史像素基准。",
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_tiny_platformer_speedrun_tas_speedrun_seed42.json",
+    "run_sha256": "sha256:ef656e1c90077ae63ca71fb1f6c8780a971cdf8a73743700265329c6bddb1991",
+    "actions_sha256": "sha256:fcee5f9fcffac7accb6766be8cd4f17c267019ecaa7fd6152f961a7dcb7b1bb5",
+    "observed_hash": "sha256:e88d82ecc40e75a65a035ed625a3af75ae964858dc2739455bc15bf589436c42",
+    "sources": [
+      "harness/adapters/ext_js_tiny_platformer/adapter.js"
+    ],
+    "steps": 1481,
+    "score": 80019,
+    "finished": true,
+    "stable": true,
+    "exact": true
+  }
+}

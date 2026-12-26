@@ -1,0 +1,3740 @@
+{
+  "game_id": "ext_ts_simple_catan",
+  "run_file": "submissions/runs/ext_ts_simple_catan_catan_3p_seat2_seed606_tas_ev_lookahead_v1_seed606.json",
+  "source": "c0ba90a00df2b36f302d329c2c8ea0d5ef9136d6",
+  "run_sha256": "sha256:a7afc690dd036b32497a74d7bfeadf1031a7759e96fd6e846a1e197a15b88013",
+  "determinism_hash": "sha256:49363d8faeb617a75995047b11f03624bd0e827731f0a96f30027fb2517f3c93",
+  "observed_hash": "sha256:49363d8faeb617a75995047b11f03624bd0e827731f0a96f30027fb2517f3c93",
+  "provenance": {
+    "repo": "https://github.com/Erodenn/Simple-Catan",
+    "commit": "c0ba90a00df2b36f302d329c2c8ea0d5ef9136d6",
+    "tree": "199e680ee99aa5c78ac9a5b9087324609b91b1df",
+    "licenses": {
+      "LICENSE": "MIT License\n\nCopyright (c) 2025 Owen Sterling\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "pixi.js/LICENSE": "The MIT License\n\nCopyright (c) 2013-2023 Mathew Groves, Chad Engler\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n"
+    },
+    "files": {
+      "LICENSE": {
+        "git_blob": "fedbfaa8e54fa656612b2a6ac735c351c26a2f16",
+        "sha256": "sha256:53606e268c45508197fd2de1aa5084de89d12f3cff814b437ee368ecc231a016"
+      },
+      "README.md": {
+        "git_blob": "5803cfa71fb4f699c419bfbb79e17bfaf5b1a6f7",
+        "sha256": "sha256:d7dcd6fcbefad9db66c2a28207c81d145217ba0e50a385df07a7a02c326dc8d0"
+      },
+      "index.html": {
+        "git_blob": "19921e5c46a3d0793ca916d14fd3d52c5b66eb56",
+        "sha256": "sha256:9740a9a655184dfafc9325bbbd33c77afbdfd016d91444ba2111254e11a41a04"
+      },
+      "package-lock.json": {
+        "git_blob": "02d957dbbf32f8122642ba109a84bc1bb57ad041",
+        "sha256": "sha256:297e15d779f703014f3d1627f72b13ae2880a6e17dd6b44363ffa3321760aaae"
+      },
+      "package.json": {
+        "git_blob": "dca4266fed0d46bb3a5ba3d026a40c230a4e5ec5",
+        "sha256": "sha256:67db066d9a0af65741b7aaad9e1c9b276512c659b656985d38033dadb21bf55e"
+      },
+      "src/controller/game-controller.ts": {
+        "git_blob": "4baf1683c311322bab249d39178fef1d6e0e59ba",
+        "sha256": "sha256:bd658e4b8186c256cfa15d9c06ed732b5548b92acb204043fe26f61c250cb585"
+      },
+      "src/controller/input-handler.ts": {
+        "git_blob": "7234b261b98b53f79d6379552b7c59a2643eccbc",
+        "sha256": "sha256:c36418d47c03cf4831d9a3caf7e3b65e053133103400789738d14f900fd69a3b"
+      },
+      "src/main.ts": {
+        "git_blob": "2c109850462eea73d025d59a640134cc7001c127",
+        "sha256": "sha256:3569ccbd3b4d4933a1d9572f161f7d4717b7c8719909cf6abd88d6287ce837bd"
+      },
+      "src/model/actions.ts": {
+        "git_blob": "91e3c33dbecd1078fcc65024ad2d2481de32cae5",
+        "sha256": "sha256:96eed6bb6d8c43f780d2e66c569c7e4ab86571973e20b3131878402cf58d2918"
+      },
+      "src/model/board-constants.ts": {
+        "git_blob": "c4b4233cb388d9b11f7ea317b48689abbda961b4",
+        "sha256": "sha256:f1333bec5d0db6790ab2fa8174e5e69f6c6f846972e349ae80f5ce711d1d69fc"
+      },
+      "src/model/board-graph.ts": {
+        "git_blob": "c06dde30386c8102966c575a58965457092bd942",
+        "sha256": "sha256:3b549814a49e235db5417fdf0e5e723e0868c6680101f950ecc9b76338e30a96"
+      },
+      "src/model/board.ts": {
+        "git_blob": "b94a9ad3eb184143eccf1e6f5eb58ff7722a5bca",
+        "sha256": "sha256:fe3b3ba7a1a1282064212d4db183c46af12da11a6fad866fd28f24b08b81272e"
+      },
+      "src/model/decks.ts": {
+        "git_blob": "375a8426dcdf9171518f15ce9d64830bf0b72405",
+        "sha256": "sha256:c248cfa1521ec6b2fd63a909131a97b007ba818e19b2a1fb74023eb141740457"
+      },
+      "src/model/game-logic.ts": {
+        "git_blob": "84259142ca820d5b25345029215483ae08dbe6d7",
+        "sha256": "sha256:f2ba8bb7a4c5b03f8788a93fcebb167965af0e464db52c8870c0686ff7d18649"
+      },
+      "src/model/hex-math.ts": {
+        "git_blob": "c51f59ea22ab2dc86bfbea1a89d9b891ebac724f",
+        "sha256": "sha256:2e7b2da5d80d07018518177e5179c58baab1d4441cc7f55f35e74d51d1fdf868"
+      },
+      "src/model/longest-road.ts": {
+        "git_blob": "878a95552c2ebcbd686b58915ba0226b9fda9462",
+        "sha256": "sha256:fbc1f60c6b8b233d788be2a92cee7c7b4de63506a8aa3529c236cb33b154ed5c"
+      },
+      "src/model/setup.ts": {
+        "git_blob": "40afda082906bc46ae4d4eac4f8a390a8e8b40b8",
+        "sha256": "sha256:198c955d6e0bb9d403b8da87cb2c3b9e910e67a7642f3588299eb7291637edff"
+      },
+      "src/model/types.ts": {
+        "git_blob": "a91cc535892a384dfea692d443c12e07d7076609",
+        "sha256": "sha256:793bc9213c3991c1a514a2ccd159422f0e0456e61fffb9f8ed0c158a285bccf5"
+      },
+      "src/model/validation.ts": {
+        "git_blob": "e471104e13f106eed5e8b9b3c1beb477df6dce8f",
+        "sha256": "sha256:9d7f96f9ec3602bb41aae462a5015e81d25dc18994257836f2ae04b95c8e20f1"
+      },
+      "src/utils/debug.ts": {
+        "git_blob": "19d95a4eba823881988968c8357f3baab4040bdc",
+        "sha256": "sha256:f19113358c80180bdc296304f745c515e46c9d2839eaf7df9ca800e3860d7fb7"
+      },
+      "src/utils/random.ts": {
+        "git_blob": "50a06ebe71f0f36e3e61edb3f8d3dcbaa02a6fe9",
+        "sha256": "sha256:62bfa96147c2aff0548e325654b30afd553c4f63c820f7b6e9b2bac1cbe74df7"
+      },
+      "src/view/board-view.ts": {
+        "git_blob": "1b98e498db6ddbab771cbc9133938509c203c4b5",
+        "sha256": "sha256:8421a4e8736fffe39007c8337ef73eacdb06e7507fc112975a94c763a3b43c14"
+      },
+      "src/view/building-renderer.ts": {
+        "git_blob": "d2059ba3dad46c28492137b7e2f070e1e5708319",
+        "sha256": "sha256:e94a834ab9e99655786311c82867a5d9f90d2d46e410522abc45540b71acb958"
+      },
+      "src/view/colors.ts": {
+        "git_blob": "07901226cfbeb72fe1f4d3e65d7aced07b8b9b9d",
+        "sha256": "sha256:85b4de0f2a4464c78188f64e98ae8a4b7e266c497c58d7f789aa40c7e1c89cf0"
+      },
+      "src/view/dice-view.ts": {
+        "git_blob": "72c4c91a9e4d776b572ee8a5da7debf69cba4fd9",
+        "sha256": "sha256:7501f6d38b3a7959ed0b0c70fe0e4c95a44b19227b64183bed680b39aa5b067f"
+      },
+      "src/view/game-over-overlay.ts": {
+        "git_blob": "5c1f750db91cf256206db73e95a7626258ff6042",
+        "sha256": "sha256:c00ff843ad176ecfbaeb177b9d217a525e3994b253709776711c4b1798b6d40a"
+      },
+      "src/view/hex-renderer.ts": {
+        "git_blob": "743309537c3cadaa29df27e3db7b6d518bb1684d",
+        "sha256": "sha256:cde936441d6ad22349b648ae4fd95e6502f9bf7fd00609755c54bb0ea75f9dd0"
+      },
+      "src/view/hud-view.ts": {
+        "git_blob": "8f61e6fb79403bb604366f6f76e450389ceb4579",
+        "sha256": "sha256:d1ddd38dae91b88efb883ee8b1d7069fb33af8a6577d75e41677941fcd65529c"
+      },
+      "src/view/layout.ts": {
+        "git_blob": "aac6eda2620ae87615bbee2e880217e575ce5fce",
+        "sha256": "sha256:381dcccfa969875c338f14ea68404560ab203a634b8ff4e75d7d23b061a186a3"
+      },
+      "src/view/phase-bar.ts": {
+        "git_blob": "0bd17e0c1cc7c5a057c44ab8efd8211b514804c8",
+        "sha256": "sha256:6b46473cdf37eb016362f8b3fa67f3fc6b39d953a5c22c8ce81e2c00b8648d99"
+      },
+      "src/view/player-banner.ts": {
+        "git_blob": "f3e6cf13eab6713d78c06916bab7ace51ff10f89",
+        "sha256": "sha256:fd1242b90639bec8acdb9a3d03e640eea43cb8eb8467536b3a5ed8ccb96e8307"
+      },
+      "src/view/port-renderer.ts": {
+        "git_blob": "f287fc638103a67cd50333b5df98d366efa209a1",
+        "sha256": "sha256:fd2390cfb25ccd82e18eaab59a6fec2fd5d1ba41c872a301f9536d1b4b97ccfd"
+      },
+      "src/view/setup-overlay.ts": {
+        "git_blob": "5c54d6453b3986a42d1e9fd03bf2772e06406e58",
+        "sha256": "sha256:63f66c7b62558b59d9b656576e534738ef7beb625e6fe3a81f665b6874170bae"
+      },
+      "src/view/sidebar-panel.ts": {
+        "git_blob": "caefe9a79035f7a238d330891c1d094901830e5a",
+        "sha256": "sha256:19bc1021b57ee084a2700ef42447ae15bc21a917fac1f95160b4bb7b7bc28530"
+      },
+      "src/view/trade-panel.ts": {
+        "git_blob": "7bee3d96b4a263295b3b1619c3203fd43617667b",
+        "sha256": "sha256:2f8191f057542789487268042542ab21eecdf45d9ca5c799ba0c74f7e38313fb"
+      }
+    },
+    "generated_by_upstream": {},
+    "matching_vendored_subset": {
+      "LICENSE": "sha256:53606e268c45508197fd2de1aa5084de89d12f3cff814b437ee368ecc231a016",
+      "README.md": "sha256:d7dcd6fcbefad9db66c2a28207c81d145217ba0e50a385df07a7a02c326dc8d0",
+      "src/model/actions.ts": "sha256:96eed6bb6d8c43f780d2e66c569c7e4ab86571973e20b3131878402cf58d2918",
+      "src/model/board-constants.ts": "sha256:f1333bec5d0db6790ab2fa8174e5e69f6c6f846972e349ae80f5ce711d1d69fc",
+      "src/model/board-graph.ts": "sha256:3b549814a49e235db5417fdf0e5e723e0868c6680101f950ecc9b76338e30a96",
+      "src/model/board.ts": "sha256:fe3b3ba7a1a1282064212d4db183c46af12da11a6fad866fd28f24b08b81272e",
+      "src/model/decks.ts": "sha256:c248cfa1521ec6b2fd63a909131a97b007ba818e19b2a1fb74023eb141740457",
+      "src/model/game-logic.ts": "sha256:f2ba8bb7a4c5b03f8788a93fcebb167965af0e464db52c8870c0686ff7d18649",
+      "src/model/hex-math.ts": "sha256:2e7b2da5d80d07018518177e5179c58baab1d4441cc7f55f35e74d51d1fdf868",
+      "src/model/longest-road.ts": "sha256:fbc1f60c6b8b233d788be2a92cee7c7b4de63506a8aa3529c236cb33b154ed5c",
+      "src/model/setup.ts": "sha256:198c955d6e0bb9d403b8da87cb2c3b9e910e67a7642f3588299eb7291637edff",
+      "src/model/types.ts": "sha256:793bc9213c3991c1a514a2ccd159422f0e0456e61fffb9f8ed0c158a285bccf5",
+      "src/model/validation.ts": "sha256:9d7f96f9ec3602bb41aae462a5015e81d25dc18994257836f2ae04b95c8e20f1",
+      "src/utils/random.ts": "sha256:62bfa96147c2aff0548e325654b30afd553c4f63c820f7b6e9b2bac1cbe74df7"
+    },
+    "dependencies": {
+      "pixi.mjs": "sha256:2ba945177fb54e139b72c75420e6e99fd6a69b73af1dc5cec39ecda4030566e6",
+      "LICENSE": "sha256:5ce7447bc57f7349ffc48338782fbcabe613696e00712b20d66bc58e780f9473"
+    },
+    "adapter_files": {
+      "UPSTREAM.md": "sha256:2cc64320b231ef0d8d7dac9fc2f8b876d94439aea0c5281dad20cab72a83f56f",
+      "adapter.mjs": "sha256:c5d0caa6d3fbbb54fa9293279fd905014b599515ad2c73c8cebacadee7471392",
+      "run_and_verify.mjs": "sha256:3cc525cc7a24302de24c0a97f69cc611ce4e03be9c5e45fd1bb7878831e10bfc",
+      "scenarios.mjs": "sha256:f5539ae0a1b58e07dd6dddca108c60c1283ed0bd34eb672b653c0df6211d896f",
+      "ts_loader.mjs": "sha256:ea83692fc849d74e25f72e3d2a061a3dd820cbe947d89b07a40904928a12eeb5"
+    }
+  },
+  "level_id": "catan_3p_seat2_seed606",
+  "agent_id": "tas_ev_lookahead_v1",
+  "rng_seed": 606,
+  "inputs": [
+    "R:S:33",
+    "R:R:33-34",
+    "B:S:21",
+    "B:R:20-21",
+    "O:S:2",
+    "O:R:1-2",
+    "O:S:31",
+    "O:R:30-31",
+    "B:S:18",
+    "B:R:18-19",
+    "R:S:6",
+    "R:R:6-7",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:R:10-21",
+    "B:END",
+    "O:ROLL",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:R:29-30",
+    "O:S:29",
+    "O:END",
+    "R:ROLL",
+    "R:T:brick>ore@4",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:T:brick>wood@4",
+    "B:R:10-11",
+    "B:END",
+    "O:ROLL",
+    "O:R:0-1",
+    "O:S:0",
+    "O:END",
+    "R:ROLL",
+    "R:T:brick>wood@4",
+    "R:R:34-35",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:END",
+    "R:ROLL",
+    "R:S:35",
+    "R:R:7-10",
+    "R:END",
+    "B:ROLL",
+    "B:T:brick>wood@4",
+    "B:R:11-12",
+    "B:END",
+    "O:ROLL",
+    "O:R:0-5",
+    "O:R:4-5",
+    "O:END",
+    "R:ROLL",
+    "R:T:brick>wheat@3",
+    "R:END",
+    "B:ROLL",
+    "B:T:brick>wood@4",
+    "B:R:12-13",
+    "B:END",
+    "O:ROLL",
+    "O:R:4-9",
+    "O:R:8-9",
+    "O:END",
+    "R:ROLL",
+    "R:R:22-34",
+    "R:R:22-23",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:C:2",
+    "O:END",
+    "R:ROLL",
+    "R:T:sheep>wood@3",
+    "R:S:23",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:S:4",
+    "O:T:ore>wheat@4",
+    "O:S:8",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:S:11",
+    "B:END",
+    "O:ROLL",
+    "O:R:2-17",
+    "O:R:16-17",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:C:21",
+    "B:END",
+    "O:ROLL",
+    "O:END",
+    "R:ROLL",
+    "R:R:33-44",
+    "R:R:44-45",
+    "R:END",
+    "B:ROLL",
+    "B:END",
+    "O:ROLL",
+    "O:T:wood>brick@4",
+    "O:END",
+    "R:ROLL",
+    "R:END",
+    "B:ROLL",
+    "B:T:wheat>wood@4",
+    "B:R:17-18",
+    "B:END",
+    "O:ROLL",
+    "O:C:0",
+    "O:END"
+  ],
+  "frames_or_moves": 20,
+  "input_count": 141,
+  "final_score": 1572,
+  "method": "图号按三方累计动作数。榜单只计橙方的 20 次建设和交易。原版客户端用榜单地图种子开局，全部动作经控制器检查。末帧背景状态栏误用下一位玩家的颜色，弹窗与引擎均判橙方胜。",
+  "independent_recomputation": {
+    "actions": "sha256:00f93c68bf385dd210cdaed75e377ddcaa2e0d1836f392280e1fd5cd4e514ca7",
+    "state": "sha256:2d1ab94933c40a8996613695230e20f3c018b5dd9ba72adc5bf806513e234d72",
+    "determinism": "sha256:49363d8faeb617a75995047b11f03624bd0e827731f0a96f30027fb2517f3c93"
+  },
+  "pass_log_hashes": [
+    "sha256:014208d709c702135c616325c849d441ab9deaa75b0cbb9df8684c1fdf5e0bdf",
+    "sha256:014208d709c702135c616325c849d441ab9deaa75b0cbb9df8684c1fdf5e0bdf"
+  ],
+  "identical_png_bytes_both_passes": true,
+  "frames": [
+    {
+      "n": 0,
+      "text": "三人局由红方先选址，橙方排第三。",
+      "path": "gallery/simple-catan/step-000.png",
+      "sha256": "sha256:f38f3094ef9c4c6b21ac328ca2cb164bb4e4a2ba84bafb63c6b8f44ee013a715"
+    },
+    {
+      "n": 12,
+      "text": "初始布置完成，各有两座定居点。橙方两条短路还未连通。",
+      "path": "gallery/simple-catan/step-012.png",
+      "sha256": "sha256:c55b9f5b822fd242b8aaeedff2ac76087b2d5ef2d53c3d760b24d217b527ca82"
+    },
+    {
+      "n": 32,
+      "text": "橙方在 29 号节点落下第三座定居点，率先拿到 3 分。",
+      "path": "gallery/simple-catan/step-032.png",
+      "sha256": "sha256:3449db299c03ef28a7d301faaa088c2cfd6f91486b315779eb19dd48af66a461"
+    },
+    {
+      "n": 55,
+      "text": "另一端的路也延长一段。橙方建成第四座定居点，领先 2 分。",
+      "path": "gallery/simple-catan/step-055.png",
+      "sha256": "sha256:e1ab7333167bbd5cc6bee5935ecfee477fb2f66d06a17075b98df92da100cf83"
+    },
+    {
+      "n": 82,
+      "text": "蓝方率先连通五段路，获得最长道路奖励，追平橙方。看右下方的 LR 标记。",
+      "path": "gallery/simple-catan/step-082.png",
+      "sha256": "sha256:f7386a7b3f21cc1e096e675eeb95f6d53cc39ca593ded7cac4668fd8b4e251b3"
+    },
+    {
+      "n": 85,
+      "text": "橙方也连成五段路。打平时，标记仍留在蓝方。",
+      "path": "gallery/simple-catan/step-085.png",
+      "sha256": "sha256:c62c1989f49606400bee31844c25ef6dc7af7bef94278521b5e03f14904eb522"
+    },
+    {
+      "n": 86,
+      "text": "橙方再接一段，最长道路改归橙方。橙方升至 6 分，蓝方退回 2 分。",
+      "path": "gallery/simple-catan/step-086.png",
+      "sha256": "sha256:0dbaa23228f51c53f69175f4f105e5e97bea9f45d65e8a30e18f4250125a53e7"
+    },
+    {
+      "n": 95,
+      "text": "橙方把 2 号节点升级为城市，拿到第 7 分。",
+      "path": "gallery/simple-catan/step-095.png",
+      "sha256": "sha256:6090fd4d19a081003c0cf7f09d395f3be28638597bc76f78fcd21137680425b3"
+    },
+    {
+      "n": 106,
+      "text": "先建一座定居点，再用四份矿石换小麦建第二座，橙方已有 9 分。",
+      "path": "gallery/simple-catan/step-106.png",
+      "sha256": "sha256:b2d498522ca57db751965b0dd45506a03dd5af2374f535d3408396b2a86fd715"
+    },
+    {
+      "n": 115,
+      "text": "橙方把最长道路延长到八段。修路保住了奖励，胜利分仍是 9。",
+      "path": "gallery/simple-catan/step-115.png",
+      "sha256": "sha256:2660d60899e704542ccec73d4f7cebcdeebac89339768ee9ae65df599181af82"
+    },
+    {
+      "n": 140,
+      "text": "0 号节点升级为城市。橙方达到 10 分，尚未结束回合。",
+      "path": "gallery/simple-catan/step-140.png",
+      "sha256": "sha256:63e919d0cd919d1d5141c7a253d010ebb12502a7023ace673b1c940847dda2a3"
+    },
+    {
+      "n": 141,
+      "text": "橙方结束回合，弹窗确认橙方胜。右上角误报红方胜利，红方实际只有 4 分。",
+      "path": "gallery/simple-catan/step-141.png",
+      "sha256": "sha256:57055e37e01a109f22cc86b3cc7cb354774b51cab7c5ddcb897e8b47df8643f2"
+    }
+  ],
+  "decoded": [
+    {
+      "n": 0,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:8de603eb94ca24611153bb626219e849dbc24dfd7f8e2576e7839e3f1beedf11"
+    },
+    {
+      "n": 12,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:f89ca738fee8f9d5c6e54eb27b3000ce41df84a057c4d3c6e8bae39c5e738cff"
+    },
+    {
+      "n": 32,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:6476df48b3f61990de36d2583ae78eb473724f4a1baeb12c264bbf975b5c1cd6"
+    },
+    {
+      "n": 55,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:97783cd34ffb960a4f97f3ca54079a6cf560e6bb4c27ede0e45aaed1804a02d4"
+    },
+    {
+      "n": 82,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:3631f0712d8d4e5783e1d0336a86a49591132695dffd62058603ebc8260c5a68"
+    },
+    {
+      "n": 85,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:626dbe94e8a9a5d856a6ca19d9343a76763087bc38107b9a72ae48f088de9f34"
+    },
+    {
+      "n": 86,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:44f7afaa9d733440a4ac78ec15a9954b86549ec1c5ba2c9920b5d6782c14450a"
+    },
+    {
+      "n": 95,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:c27521cc6d9144789e47b422909faf4fe4bc1353a8d63476bf33534c91bcc6cc"
+    },
+    {
+      "n": 106,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:4992adff82ed403f440e4579836d2790c5d8892c2868c573e9c3f8dca6d84be0"
+    },
+    {
+      "n": 115,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:e7fe079188acbcac0dd8ae79c5f17a1bb003b9036af301c4cef37394ebe12127"
+    },
+    {
+      "n": 140,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:7590c077a45f572cd1e48ceefce0afbc1c8923a2a043ac8e3acde2019067e889"
+    },
+    {
+      "n": 141,
+      "width": 1200,
+      "height": 800,
+      "rgb_sha256": "sha256:790f17063996c78cdc184d9e065e69afee452869c8dbce24fb15458366de0b7f"
+    }
+  ],
+  "replay": {
+    "trace": [
+      {
+        "n": 0,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 1,
+          "playerIndex": 0,
+          "placing": "settlement"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          0,
+          0,
+          0
+        ],
+        "longest": [
+          0,
+          0,
+          0
+        ],
+        "holder": null,
+        "hash": "sha256:0305fcc237bd4fc325ba7a31b344dacf6be0f78b0c94b3c77a1472b553b00598",
+        "boardHash": "sha256:d827049039f82a8b65a9b0f52e637cf3bc5d1e0dec7d6198edf901a5e3dcae7d"
+      },
+      {
+        "n": 1,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 1,
+          "playerIndex": 0,
+          "placing": "road",
+          "settlementNode": 33
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          1,
+          0,
+          0
+        ],
+        "longest": [
+          0,
+          0,
+          0
+        ],
+        "holder": null,
+        "hash": "sha256:c8d12724e482daeb1d4aa0d09c46c48fb62bb4b8c6aac59407a9fee13d26e469",
+        "boardHash": "sha256:1121f3fd7c95ad934810d545716ec8420b7beb4905e1aa6dd446e72440f6ee8b"
+      },
+      {
+        "n": 2,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 1,
+          "playerIndex": 1,
+          "placing": "settlement"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          1,
+          0,
+          0
+        ],
+        "longest": [
+          1,
+          0,
+          0
+        ],
+        "holder": null,
+        "hash": "sha256:dc2cca9ac2d14fac3565356c95b402eb880795359ee3963e0731d505ebe2621e",
+        "boardHash": "sha256:2cebe0d2c187f521174fc8af2e0273ee491d47edecdfe42a99e3a0b9907272d8"
+      },
+      {
+        "n": 3,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 1,
+          "playerIndex": 1,
+          "placing": "road",
+          "settlementNode": 21
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          1,
+          1,
+          0
+        ],
+        "longest": [
+          1,
+          0,
+          0
+        ],
+        "holder": null,
+        "hash": "sha256:5d4c75382a7ad21a984f9444b37629ae955c8f3741245d15fa460a0328ff61c2",
+        "boardHash": "sha256:08eae169ce7b0da8e12ffa1d06064767284fe795697e7a228199f55bddc6de67"
+      },
+      {
+        "n": 4,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 1,
+          "playerIndex": 2,
+          "placing": "settlement"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          1,
+          1,
+          0
+        ],
+        "longest": [
+          1,
+          1,
+          0
+        ],
+        "holder": null,
+        "hash": "sha256:f8c96321f59d855e237ae1fff1d4c7ac5d3082c16f423573c49f8ef365a0614e",
+        "boardHash": "sha256:eb98369d777a84da3e42188a78725cbabd22c06a6b6c7226d43bbb542b995241"
+      },
+      {
+        "n": 5,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 1,
+          "playerIndex": 2,
+          "placing": "road",
+          "settlementNode": 2
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          1,
+          1,
+          1
+        ],
+        "longest": [
+          1,
+          1,
+          0
+        ],
+        "holder": null,
+        "hash": "sha256:fbc03b46cc2539c4d993f9d2ee05590f3be007978b54405e93f174bb550112ab",
+        "boardHash": "sha256:621a0a3a3b4b3d90c6c41bb433eab0580702391c8dcf7dc7a820c23226eec5f9"
+      },
+      {
+        "n": 6,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 2,
+          "playerIndex": 2,
+          "placing": "settlement"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          1,
+          1,
+          1
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:6e9394d20b2d2f13a8b75bbe26b59074243632018627a7ce7389c8be9a88aa9c",
+        "boardHash": "sha256:e278b482a0403a329c0fb19bd6daa3b4f774c4723e3f4cfc6b347d12b1533c3e"
+      },
+      {
+        "n": 7,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 2,
+          "playerIndex": 2,
+          "placing": "road",
+          "settlementNode": 31
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          1,
+          1,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:864c092547fecf423db73958db52f6988eb5aa0c6530c0938e6218e1637aed6e",
+        "boardHash": "sha256:873d56693ac559ad316fd8305bd80c4a17d1a30eb4172e06996f03ba5285c779"
+      },
+      {
+        "n": 8,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 2,
+          "playerIndex": 1,
+          "placing": "settlement"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          1,
+          1,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:89c854b21fabccf765fa575453389c76e898b917e6f85343ec8a2fd6c048a3ff",
+        "boardHash": "sha256:6affd8a6dc7da5faad2eb36c48944b928a352dae5dbafab97393bc6d5b0505c4"
+      },
+      {
+        "n": 9,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 2,
+          "playerIndex": 1,
+          "placing": "road",
+          "settlementNode": 18
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          1,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:ba712c13d210fd35863dd1ecab4d5bbb09c229f44e8b7d451b0bff39a0ff6b6f",
+        "boardHash": "sha256:4c4cae20755667e3400caa80c1c1b2b2c3213d8735ada6f3ed2376c2a289ae81"
+      },
+      {
+        "n": 10,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 2,
+          "playerIndex": 0,
+          "placing": "settlement"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          1,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:2ffb00d31a2a01f0131ba65eb281eb69828d18e838b15ef87c74d322718e5276",
+        "boardHash": "sha256:146a43bb44790d02ffd8c87b75297c1f55f7bd0aad95c636e9a631c00f5a9950"
+      },
+      {
+        "n": 11,
+        "turn": 0,
+        "phase": {
+          "type": "setup",
+          "round": 2,
+          "playerIndex": 0,
+          "placing": "road",
+          "settlementNode": 6
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:6e64a332ce42a049b28c8ab7008c501bc26a018529e589e60deb186a59ca42b8",
+        "boardHash": "sha256:671349c7d402e36687340104e8fb5eb158ada72a449e0a5562abcf3bcabc4706"
+      },
+      {
+        "n": 12,
+        "turn": 0,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:53f557cab5ba8bbbdc1ee9dffc04e7c8e2a1f040118033e95cc5beb32668d4f2",
+        "boardHash": "sha256:d036bcd858a7dee8465016225289ce335a685b7ee9b9638773f0af66b273800a"
+      },
+      {
+        "n": 13,
+        "turn": 0,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:431d7802e89fdc520acdcd52c220f89a4ef0c450f8b96288ffb627e2fa083986",
+        "boardHash": "sha256:d036bcd858a7dee8465016225289ce335a685b7ee9b9638773f0af66b273800a"
+      },
+      {
+        "n": 14,
+        "turn": 1,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:1a602e2069664fe4950e778db54820fb0fef4091bf8ff3d2d27c84618ec0a272",
+        "boardHash": "sha256:d036bcd858a7dee8465016225289ce335a685b7ee9b9638773f0af66b273800a"
+      },
+      {
+        "n": 15,
+        "turn": 1,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          1,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:51d36530f43de1715b61f57d8b4815192b58178c52d204f4441b0efaeee26590",
+        "boardHash": "sha256:d036bcd858a7dee8465016225289ce335a685b7ee9b9638773f0af66b273800a"
+      },
+      {
+        "n": 16,
+        "turn": 1,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:4e0fc3198292fbb4c473491b1adb54a849f287444b1ea81e124e3e5862bc03c5",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 17,
+        "turn": 2,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:5b66ca8812854b67b198c8b777e957c6eed4580a3a41c98b15badfbfb2d4b5d3",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 18,
+        "turn": 2,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:7d02921ad0bce74bff73b1fab040277aa13338efa62230ed8f5cf3682b3a083a",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 19,
+        "turn": 3,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:279f2da0504905e17a6a506e262d3e7fc93b59d96cadd3547cbb7a30b737808d",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 20,
+        "turn": 3,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:13a371dfaf243b3e660af523347ba8635aa7a3243d8d2a280ed346540353d7d2",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 21,
+        "turn": 4,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:0e8169c141c89c2bc2750e8196c729a8eb3006b93d45aebaabf5a8d4ea7d42c5",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 22,
+        "turn": 4,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:cf8352a6025704d4692f3356954602427a7b1cd4ca04a42a728c1dd72c97a0d9",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 23,
+        "turn": 5,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:63fcc259d05ce503bb48d379985be9511353de657338cc5e774fc7fa47141298",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 24,
+        "turn": 5,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:b03b229b59c50214e7db1eed683794c1d83ffcc7e7058d749eaaf65ff57c454b",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 25,
+        "turn": 6,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:830db6ebc063ad9175067635f0cc0fc5e9f7a583a8999bb33fbf24bd528d5bf4",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 26,
+        "turn": 6,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:3c54d33e4d0cbe1bad03992c39f91edb2a94fa03d8ed7d9edc1e6a29bbee6440",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 27,
+        "turn": 7,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:7c1996b598487560793831769bb9bf8cd2d57a1f6c73feed46e3b17723b05bd3",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 28,
+        "turn": 7,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:1c497199123374642333ebacad73138fc29ecaa6549345f67b10358fbbdcd08b",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 29,
+        "turn": 8,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:672057905946c86b484508a0480eda4deacdc5cdd4594efe8e3f1bb8a2de624b",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 30,
+        "turn": 8,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          1
+        ],
+        "holder": null,
+        "hash": "sha256:ddd2e0e2be082c89c817dd13d48437a365483f0641cac53aae51abd1c0f5c094",
+        "boardHash": "sha256:d60c0f12cdca98d393e9b5f8efe191e7ebb348783743edc22f2ee8a38397c560"
+      },
+      {
+        "n": 31,
+        "turn": 8,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          2
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:b6e8bc48b086e1815bc47470ac95e814d7369ee601f5806785b4eb392a13eea5",
+        "boardHash": "sha256:92456defe584e2aa4e36a5cd8de46f26893050a02c86a9f57ea38a8c7c2b2e6d"
+      },
+      {
+        "n": 32,
+        "turn": 8,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:547ba9385518f2e31a6e7f945468724e6a963ad2c85683ec7ba7eb3cb40bfd1c",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 33,
+        "turn": 9,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:403af087f1f7529ae88af94f7caeb035ed4d151b52b9149ef2e9ab8915a493b3",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 34,
+        "turn": 9,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:909ad75e25e6ae3d7be261683601142c3d03ee037c81f87130fda61318ee6ff2",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 35,
+        "turn": 9,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:f469d2c77f23ed72929a81db54cd0a51681ac252a1755dbdb9c3094b01a15c3e",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 36,
+        "turn": 10,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:e5cac210d64f02f076e1ab795b9b6a74629ce4dd5fae60a8e98c302538c9808e",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 37,
+        "turn": 10,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:fd85e0b22c6d501c9783a929c8713cd36b2beb089e27338b4695931fa602b7f4",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 38,
+        "turn": 11,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:e2b11905b2031157fe4931a686f8998c0fb31212f8396305cae1e01b4efbda5f",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 39,
+        "turn": 11,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:e1ccac3fca5654634b96b4a94840122bf609bdb5609b8bd10600f54b4808f41f",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 40,
+        "turn": 12,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:90cde8df23c01c6da669efb2e2e5d9bc3ce747483793c60ffd13e69b1378b9bd",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 41,
+        "turn": 12,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:71c2f5512cb468dfe6ea9f761310bc7f2aa429acccdc7400245cfcae2486094d",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 42,
+        "turn": 13,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:f2adc9504965c920b021466576cdfa8085f1dabe125cc45212cabdf502d10be0",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 43,
+        "turn": 13,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:737054f761319d3bed0df31005564f145e0ffe845fff22eeb6ce2297dc928d6c",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 44,
+        "turn": 14,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:bad0d89716ed05800e763d53b4685aaf5e3e66044a92eea46ff033d4b8e59d5e",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 45,
+        "turn": 14,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:00ffdb9e485534fc7897e43e21ed781f4ff80ffc40f7b934b8d692474bb3ee67",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 46,
+        "turn": 15,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:159e7ce3b1dbc10d3f3a2d3b2160f6b23ee70e6c722c9626cbeb43e2c882b17d",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 47,
+        "turn": 15,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:508365d3851d656fb7a9225c4a5d7ff393b5ed22891f5b8428931cdbef794066",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 48,
+        "turn": 16,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:2e878b42990bb2e2771427aa5e47f56133755d7a55b1435866591c86abbf5e49",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 49,
+        "turn": 16,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:dacc8220ec399571cf0f4d35887bb346205293c4d0a3eb5b57e31c3e24c8d17e",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 50,
+        "turn": 16,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          2,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:db404cbf6a121be680d22af1e11041809b22109ca35d9960d60574bbf3e926b1",
+        "boardHash": "sha256:f57921d03d4db063e5ffaab5aea1b65a085a47cc7d054e18e19098ea86b6864f"
+      },
+      {
+        "n": 51,
+        "turn": 16,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:31831d6aea3aa166896348b0ea2e93b780073dc0c6aa86624ecf3d066efc49f7",
+        "boardHash": "sha256:8f308491bfc40ff185c8811b667418922b2b68670bdda8ab1f810f7f74701d57"
+      },
+      {
+        "n": 52,
+        "turn": 17,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:10f6a4bd74edb57202258f147a62deb9cebcda14f7451d518eb1be3c9e1d9e18",
+        "boardHash": "sha256:8f308491bfc40ff185c8811b667418922b2b68670bdda8ab1f810f7f74701d57"
+      },
+      {
+        "n": 53,
+        "turn": 17,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:9e08b415375459851306d15d71ec253250087bd8b1c5e66430b8b2916e4efab0",
+        "boardHash": "sha256:8f308491bfc40ff185c8811b667418922b2b68670bdda8ab1f810f7f74701d57"
+      },
+      {
+        "n": 54,
+        "turn": 17,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          3
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:eaca8175fe38255f2c4bdc0507a80f6b4e35c579f964853a235b154c6382422d",
+        "boardHash": "sha256:b599282932dbfa0455186b3daef33d77b037dd5655ee7dc1e63db915539a3be4"
+      },
+      {
+        "n": 55,
+        "turn": 17,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:e36fbb3a0460c7cd8d23f57009b0af157797548ce2c48c5f372cc8b30bf7ccbe",
+        "boardHash": "sha256:9fb6efbdf8dff26c5e28504236e8ddc827d8a610fd515f5a49b2f643de1024b1"
+      },
+      {
+        "n": 56,
+        "turn": 18,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:c40cdbb35ddcdbfbf168965647668a0346a3368e6db9f79655767adf0c7a7d80",
+        "boardHash": "sha256:9fb6efbdf8dff26c5e28504236e8ddc827d8a610fd515f5a49b2f643de1024b1"
+      },
+      {
+        "n": 57,
+        "turn": 18,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:c3e5c2e9d13791321dd0b66437774907196796ae53f7616d7a5661db3ab5021c",
+        "boardHash": "sha256:9fb6efbdf8dff26c5e28504236e8ddc827d8a610fd515f5a49b2f643de1024b1"
+      },
+      {
+        "n": 58,
+        "turn": 18,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          1,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:ddba91d647bf3f9af1d9335ccdf415896ec5369c17d552ec9dc71e76db6f0d03",
+        "boardHash": "sha256:9fb6efbdf8dff26c5e28504236e8ddc827d8a610fd515f5a49b2f643de1024b1"
+      },
+      {
+        "n": 59,
+        "turn": 18,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:6bcd44ee89e1b0c51d5ef6a79db46ca2bbc025269529a8b8ea5687aa61aa22e1",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 60,
+        "turn": 19,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:78fb4329407035629177a927caeb202e5d629cadf525631c172d33b049fbc935",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 61,
+        "turn": 19,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:8aa3d30616868ed89b29ee2eb9986247a278b9c1a7e61ea602d6908f47311d5e",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 62,
+        "turn": 20,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:bf2c53e15f59ed5d7be48820d38638594b3109a6b823860fcc13857d977345bd",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 63,
+        "turn": 20,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:40c4d362fa002a229e9bca749830c34caa24f748890e257c9b91c236868de29a",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 64,
+        "turn": 21,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:b1532e5d01c1afc8d96ddde13f2e80ecb59d4278ea59403da6008f3c1ed92dec",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 65,
+        "turn": 21,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          2,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:994b05abcb66e45704bb1a11c7ccd346d9ede1d5cf55b44723637f7c0ab55500",
+        "boardHash": "sha256:0f34ac31f6767f7061e920e67229f170a46a507e0f4afbfe4d78bed9d26449fd"
+      },
+      {
+        "n": 66,
+        "turn": 21,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:38afaee354b476b9db847c6e65aff931d6216012532735ae648303fe173036e2",
+        "boardHash": "sha256:fa6894b7cb74aa3175a32a069fadb5b185cf3f5dee462553767ed63f2aeffe9c"
+      },
+      {
+        "n": 67,
+        "turn": 21,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:ff5424b2ca9b0f3796bcb00ac176209fc99fbd48fd4727cf126a015dd26dcd01",
+        "boardHash": "sha256:99dcc6055591ea67e2df4107d9a187dee705e3e7dc4a162401c2a65554202154"
+      },
+      {
+        "n": 68,
+        "turn": 22,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:368683c7a7374bd0f5320f0ec34b71c98940212d35ee3e62803d1aa0bebd7f39",
+        "boardHash": "sha256:99dcc6055591ea67e2df4107d9a187dee705e3e7dc4a162401c2a65554202154"
+      },
+      {
+        "n": 69,
+        "turn": 22,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:f7b0164c8c6adca45d15d16a3affcff53f8caeb1ba47f0301c4110037f93856b",
+        "boardHash": "sha256:99dcc6055591ea67e2df4107d9a187dee705e3e7dc4a162401c2a65554202154"
+      },
+      {
+        "n": 70,
+        "turn": 22,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          3,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:9f69b34e7019747424c3bd94cf8175be690108955d37b9bf6b8e61a7f8cab7ba",
+        "boardHash": "sha256:99dcc6055591ea67e2df4107d9a187dee705e3e7dc4a162401c2a65554202154"
+      },
+      {
+        "n": 71,
+        "turn": 22,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:6c98024c4fa8d8550d33ae04cece4d2fceb4c7b5f07bbfc60f014efbb68ae529",
+        "boardHash": "sha256:94a65e17cabd12710ea2084edbb67ca2a64e959a6aaccc351b40864dd6c3c5da"
+      },
+      {
+        "n": 72,
+        "turn": 23,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:9155550af424460bc7d604b92db67580927e5dcc31568a0746cde544017edefc",
+        "boardHash": "sha256:94a65e17cabd12710ea2084edbb67ca2a64e959a6aaccc351b40864dd6c3c5da"
+      },
+      {
+        "n": 73,
+        "turn": 23,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          2
+        ],
+        "holder": null,
+        "hash": "sha256:3f1b89b4a0084b22e6e8be585d0e8360280d1f6bcbf1ced3694bd8dc7455639e",
+        "boardHash": "sha256:94a65e17cabd12710ea2084edbb67ca2a64e959a6aaccc351b40864dd6c3c5da"
+      },
+      {
+        "n": 74,
+        "turn": 23,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          3
+        ],
+        "holder": null,
+        "hash": "sha256:1a75eef62fbb3a34f98d0450b8b71c0eb50f96705fbe5c06903bc5dab3996357",
+        "boardHash": "sha256:8bc2165c4c6a2110634ecd5143c093de7ef9a03fe364c4e78b4abb01114f6244"
+      },
+      {
+        "n": 75,
+        "turn": 23,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:953de6873d9a9cc620be2a5308bf16a2483a1da7d978f43c3716a7f9f669d74f",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 76,
+        "turn": 24,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:fa8f517fc0edde8368bb17ee767c469c475d75c8fed1fb1c6887f317707c3cbe",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 77,
+        "turn": 24,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:5d553366c05fc80c2d12a6f362d50e1c15caf9b84c6a3c76ae738c14e710af37",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 78,
+        "turn": 24,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:f5d0d8216cdace5c2b867653de94c0742d9dfb80007e830c41cc2f78db991a7b",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 79,
+        "turn": 25,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:763be34831b3ffb524e3db477b3fcabb6fee8efcc22c49cd35fee519a5907362",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 80,
+        "turn": 25,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:6c63eb95700db8fed7f334c65ed04073678508a84dae63cb3c80968d675e8f97",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 81,
+        "turn": 25,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          4
+        ],
+        "longest": [
+          2,
+          4,
+          4
+        ],
+        "holder": null,
+        "hash": "sha256:b6b8bebb1988c0cb8fba3280628970da494a9ba5aaceb67dc5887c67cb428f6a",
+        "boardHash": "sha256:03dd9bd5f78628544b7ef11393584526d854744d4d14c160ffa9e80fe8beb46d"
+      },
+      {
+        "n": 82,
+        "turn": 25,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          4,
+          4
+        ],
+        "longest": [
+          2,
+          5,
+          4
+        ],
+        "holder": "blue",
+        "hash": "sha256:702f6b8d4f72884fe417d3d7022dcde239e2f6e3972eef418e11c36b281befa6",
+        "boardHash": "sha256:8754c10166b4169bd676c19d23a0ede0adcdeabc4d814fa63afafe4dfe329322"
+      },
+      {
+        "n": 83,
+        "turn": 26,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          4,
+          4
+        ],
+        "longest": [
+          2,
+          5,
+          4
+        ],
+        "holder": "blue",
+        "hash": "sha256:e3b5ba2accd8233bafece73cb7efb9408b49fbf0e4bcc44eb0bc8a8469e78bdb",
+        "boardHash": "sha256:8754c10166b4169bd676c19d23a0ede0adcdeabc4d814fa63afafe4dfe329322"
+      },
+      {
+        "n": 84,
+        "turn": 26,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          4,
+          4
+        ],
+        "longest": [
+          2,
+          5,
+          4
+        ],
+        "holder": "blue",
+        "hash": "sha256:970da4833b537aad342492f95ebd5a890a6b169c4afe50cdf492ba48eeedaf40",
+        "boardHash": "sha256:8754c10166b4169bd676c19d23a0ede0adcdeabc4d814fa63afafe4dfe329322"
+      },
+      {
+        "n": 85,
+        "turn": 26,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          4,
+          4
+        ],
+        "longest": [
+          2,
+          5,
+          5
+        ],
+        "holder": "blue",
+        "hash": "sha256:27fc91497ca22eb615a38cea526e82a677a232e08007b0a6f296b3bb8165e9b5",
+        "boardHash": "sha256:6e01db6881a1ca3ad7bc0e207b4fce1ae44e18ca98ad1a5a6fae3860e2074b1b"
+      },
+      {
+        "n": 86,
+        "turn": 26,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          2,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:2aab961291f9c762e274fdc909a6740fdd6ba85a7e9409faa2f2705a7f634230",
+        "boardHash": "sha256:3791c2e31a838f3e083a156fcb92caaebf59fb72c75bd2ca22d31760faedaf3c"
+      },
+      {
+        "n": 87,
+        "turn": 27,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          2,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:7a40d3bd02000bb7ccab263e887cf0a677daed9486265de37dadaa9f1769bc50",
+        "boardHash": "sha256:3791c2e31a838f3e083a156fcb92caaebf59fb72c75bd2ca22d31760faedaf3c"
+      },
+      {
+        "n": 88,
+        "turn": 27,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          2,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:ca28346fdc933cccaea47c43e69a69bce59155c64ee9245078a42f6e9ac81dbb",
+        "boardHash": "sha256:3791c2e31a838f3e083a156fcb92caaebf59fb72c75bd2ca22d31760faedaf3c"
+      },
+      {
+        "n": 89,
+        "turn": 27,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          2,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:9fe6f11adb62ebacbb96a322af9ec6f2345ee2977d060463f76995a07c7b9c7e",
+        "boardHash": "sha256:ad558f475ab2d7df41a64dbdfdec331790f779fa97e743b6e3af7aaa22a15e81"
+      },
+      {
+        "n": 90,
+        "turn": 27,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:a983333101e2c6bac58f11ce88852ff73297d43c5af3e34ef696c577692652cf",
+        "boardHash": "sha256:06ec73eb8fd1cdcfd0a0bbb20a75fb6ecb22df0c431b79c7b43ed80ccb5a2e64"
+      },
+      {
+        "n": 91,
+        "turn": 28,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:ee3f4f2a0979dcc03917178ddd5fe3232af6d7373d559b0417c595d11a1ea5f3",
+        "boardHash": "sha256:06ec73eb8fd1cdcfd0a0bbb20a75fb6ecb22df0c431b79c7b43ed80ccb5a2e64"
+      },
+      {
+        "n": 92,
+        "turn": 28,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:ed1479155ee3a92c149936452aed628084965d60ea4d5122f71cbd6688993269",
+        "boardHash": "sha256:06ec73eb8fd1cdcfd0a0bbb20a75fb6ecb22df0c431b79c7b43ed80ccb5a2e64"
+      },
+      {
+        "n": 93,
+        "turn": 29,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:8f6724aabb4b26f632bffa93bbecb553173c3f3eb72d0e21919fff7cd862ff31",
+        "boardHash": "sha256:06ec73eb8fd1cdcfd0a0bbb20a75fb6ecb22df0c431b79c7b43ed80ccb5a2e64"
+      },
+      {
+        "n": 94,
+        "turn": 29,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          6
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:b71fdd1dac5ce74335c55c9e1fb904e331e2addf36b0cbeec5466cdd8ba0f53c",
+        "boardHash": "sha256:06ec73eb8fd1cdcfd0a0bbb20a75fb6ecb22df0c431b79c7b43ed80ccb5a2e64"
+      },
+      {
+        "n": 95,
+        "turn": 29,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:908cdeaf09591ce2cfa9705b67b983a4578cff87a989cecfb5d4dc39a004373e",
+        "boardHash": "sha256:30f26b9f6d5a8fd4c6cd28c1c5464733af538a0bd0b93c185c2b0808f6121250"
+      },
+      {
+        "n": 96,
+        "turn": 30,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:5ecd6f6549955fd1ef2de94875b7d4af39bb2c8d126e2ad9d636007a7e678948",
+        "boardHash": "sha256:30f26b9f6d5a8fd4c6cd28c1c5464733af538a0bd0b93c185c2b0808f6121250"
+      },
+      {
+        "n": 97,
+        "turn": 30,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:a7eb2cccce784953d449d2e3dcfff8dca0cae82e42e1c8212c38b841c54faa25",
+        "boardHash": "sha256:30f26b9f6d5a8fd4c6cd28c1c5464733af538a0bd0b93c185c2b0808f6121250"
+      },
+      {
+        "n": 98,
+        "turn": 30,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          3,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:c4aad58abcd21af6d6698616ea6bc7095502184ad2e4d094ce640a0c4d7dd2aa",
+        "boardHash": "sha256:30f26b9f6d5a8fd4c6cd28c1c5464733af538a0bd0b93c185c2b0808f6121250"
+      },
+      {
+        "n": 99,
+        "turn": 30,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:da2e96cd18bdfe8757a8df67eb98cacde801b919dd0a1a1f2bda50922e239a18",
+        "boardHash": "sha256:a86ac62da64dd43785e6d94f6327536a54feac742dc0cedfd7d235b97154c4be"
+      },
+      {
+        "n": 100,
+        "turn": 31,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:318552d7d3798bb0b81c20606c5ba129603d8b1f0ba4f0800f43e9c9c8c2ac55",
+        "boardHash": "sha256:a86ac62da64dd43785e6d94f6327536a54feac742dc0cedfd7d235b97154c4be"
+      },
+      {
+        "n": 101,
+        "turn": 31,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:1fdd82cfb7324196d744aba0fa9fe40cd3cb3bb9558887261483f64fd8f76212",
+        "boardHash": "sha256:a86ac62da64dd43785e6d94f6327536a54feac742dc0cedfd7d235b97154c4be"
+      },
+      {
+        "n": 102,
+        "turn": 32,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:400744028ab5c3cc0fab7d598081c8f8c15b616422f79af5b5c543b9a3bdb596",
+        "boardHash": "sha256:a86ac62da64dd43785e6d94f6327536a54feac742dc0cedfd7d235b97154c4be"
+      },
+      {
+        "n": 103,
+        "turn": 32,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          7
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:a751fb41fc5d19f10b225121f28e50f5d7d9c1fa003f8186dab3c7571c766adf",
+        "boardHash": "sha256:a86ac62da64dd43785e6d94f6327536a54feac742dc0cedfd7d235b97154c4be"
+      },
+      {
+        "n": 104,
+        "turn": 32,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          8
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:f77dbc14b4d74c6d90f8d0303acff5d3dbee4c76c42cf4173fa3473e7835f02c",
+        "boardHash": "sha256:15b2fb44b1e17469421cdf4721a9d8d75def3777fde68066b4a3f3f3f76075d4"
+      },
+      {
+        "n": 105,
+        "turn": 32,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          8
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:595988090a5b6dde39c0b18eaba21c199cbae7e58d9fc3e49f7231f1a1d0ecf6",
+        "boardHash": "sha256:15b2fb44b1e17469421cdf4721a9d8d75def3777fde68066b4a3f3f3f76075d4"
+      },
+      {
+        "n": 106,
+        "turn": 32,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:fdd600c4c1240d0dcc3940f39ecf52046660df13af9c071a0a5666c7477cf5e9",
+        "boardHash": "sha256:1b75f034811e78e7b96c1f3412ba7fcd87dac0dda073ba92fdd5555baa6035a5"
+      },
+      {
+        "n": 107,
+        "turn": 33,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:c17089e02174d359d522265dc34f4539b77e422aa7a30be5538b28437a4ee3dd",
+        "boardHash": "sha256:1b75f034811e78e7b96c1f3412ba7fcd87dac0dda073ba92fdd5555baa6035a5"
+      },
+      {
+        "n": 108,
+        "turn": 33,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:12dc062ae1576622acbfef945ed8fe7c62cd8fdfeb9dfe6e94dfff4b981990ab",
+        "boardHash": "sha256:1b75f034811e78e7b96c1f3412ba7fcd87dac0dda073ba92fdd5555baa6035a5"
+      },
+      {
+        "n": 109,
+        "turn": 34,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:a0b8dcaab726c65ae8b1c9df177fa9eb89d7f06813701e0823e8164db7e9bfca",
+        "boardHash": "sha256:1b75f034811e78e7b96c1f3412ba7fcd87dac0dda073ba92fdd5555baa6035a5"
+      },
+      {
+        "n": 110,
+        "turn": 34,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          2,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:92424818776de7b87d8de531cfb6530ac36ba2fe1794774c0224a1253bf8dbb8",
+        "boardHash": "sha256:1b75f034811e78e7b96c1f3412ba7fcd87dac0dda073ba92fdd5555baa6035a5"
+      },
+      {
+        "n": 111,
+        "turn": 34,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:883277971ad239f699078272366e930f80b2c81a73ee7ac7ce0e777edffea2ad",
+        "boardHash": "sha256:f337b5b83a55447a04533643958cd73dadab947af53de9265ced6cd8595da1d5"
+      },
+      {
+        "n": 112,
+        "turn": 35,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:6a5eccb2460897f7e658b1b413ddd050b301433b288b0cb133ce23886dea188c",
+        "boardHash": "sha256:f337b5b83a55447a04533643958cd73dadab947af53de9265ced6cd8595da1d5"
+      },
+      {
+        "n": 113,
+        "turn": 35,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          6
+        ],
+        "holder": "orange",
+        "hash": "sha256:cd0f7db21e7ba4935a42581bd01dbe59c508bc076326717403f7a500a11a22d4",
+        "boardHash": "sha256:f337b5b83a55447a04533643958cd73dadab947af53de9265ced6cd8595da1d5"
+      },
+      {
+        "n": 114,
+        "turn": 35,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          7
+        ],
+        "holder": "orange",
+        "hash": "sha256:d7ef6c566bbf3c9e5ccf1cb615426612a98d0376904a1fa9d9705b9a2ec3df57",
+        "boardHash": "sha256:7274cd319cbcca469749f5572e1249abc8d22b6be33ed507b09b2e959c9f73ca"
+      },
+      {
+        "n": 115,
+        "turn": 35,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:15d50bd9c53bd79528e5c79898ada66c2b587bc7820852b7c0ecf956a54d45fc",
+        "boardHash": "sha256:bcca0eeec7427eae5bf47636c6375ea0d7eeb17522d80696c12099ff953c487b"
+      },
+      {
+        "n": 116,
+        "turn": 36,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:19f6dac74d62e3c75fc8a8a75c11842b34497f242e04154853feb475ccaa0672",
+        "boardHash": "sha256:bcca0eeec7427eae5bf47636c6375ea0d7eeb17522d80696c12099ff953c487b"
+      },
+      {
+        "n": 117,
+        "turn": 36,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:5211fdf9c62ad07dd426fc1c857ea65aed7003dad06db4613d98837432f3888d",
+        "boardHash": "sha256:bcca0eeec7427eae5bf47636c6375ea0d7eeb17522d80696c12099ff953c487b"
+      },
+      {
+        "n": 118,
+        "turn": 37,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:72969fbc549039b13bd4d9662f844d846193c6c0a5ff1a4327b4fcfc741d211b",
+        "boardHash": "sha256:bcca0eeec7427eae5bf47636c6375ea0d7eeb17522d80696c12099ff953c487b"
+      },
+      {
+        "n": 119,
+        "turn": 37,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          3,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:a05e0f10a367ef6bb14ce326f4e4fa831b76a5fabb03fae32a43dc56dab99e4f",
+        "boardHash": "sha256:bcca0eeec7427eae5bf47636c6375ea0d7eeb17522d80696c12099ff953c487b"
+      },
+      {
+        "n": 120,
+        "turn": 37,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:809b4306290660589947faf1f3f9093c4fa046fed3a9e3e9b477c128ea889d8b",
+        "boardHash": "sha256:01158efad5581df20db0be387dcb0d8228b0ac10a9daee661270ad020cc3b934"
+      },
+      {
+        "n": 121,
+        "turn": 38,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:f5be1c21dfa3cf8867834740736ed904a8e5956810f639dc36ee4990c5e5ab16",
+        "boardHash": "sha256:01158efad5581df20db0be387dcb0d8228b0ac10a9daee661270ad020cc3b934"
+      },
+      {
+        "n": 122,
+        "turn": 38,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:0834fd20c835ad2366a39b0c95652bd9d959e270e30cae4988c7b79aa21c1bb0",
+        "boardHash": "sha256:01158efad5581df20db0be387dcb0d8228b0ac10a9daee661270ad020cc3b934"
+      },
+      {
+        "n": 123,
+        "turn": 39,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:8281817373ffac42b0b16068444a754a9ee7a31fec6194aa8e859d2e3bfb6a49",
+        "boardHash": "sha256:01158efad5581df20db0be387dcb0d8228b0ac10a9daee661270ad020cc3b934"
+      },
+      {
+        "n": 124,
+        "turn": 39,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          3,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:321f780eb93e3e2f3ef5c3694da723fa1586741642cf37634ce7486f4093b72e",
+        "boardHash": "sha256:01158efad5581df20db0be387dcb0d8228b0ac10a9daee661270ad020cc3b934"
+      },
+      {
+        "n": 125,
+        "turn": 39,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          4,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:87587e4fe8b99560facb3ba6d803c53bbc075044bb3fc4283133df38e6f20d50",
+        "boardHash": "sha256:3b949638efbf5903d660354d983ec38b32f1e2e53f4578b8e1d7284592532862"
+      },
+      {
+        "n": 126,
+        "turn": 39,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:9fc9ccb3c75a7e12d3ef780b56207d14f598e6d056808cdc06f25a65f6ca4bbd",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 127,
+        "turn": 40,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:6d2d2dc77b8b26e45f20961370df4913581a1b4bb24848e7ea4681c9180c97c4",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 128,
+        "turn": 40,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:4cef61a04a31156936ebfd01b7329f0ed7431cfe8ff5f2c09b89505f95bfcbda",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 129,
+        "turn": 41,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:30b69c5792541ea9571bddd6d6d4e2e9f01e01bb983ac670b1ee66c0e61227d0",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 130,
+        "turn": 41,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:34280b9cf884c5770a543719efa49b80b45201d06a8527e5323d59af4a49c1e0",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 131,
+        "turn": 41,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:5f13b7202b48cd6eb7d9b323bf985093c1516e7c319ec6c2a8ab4c420bc0b3b8",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 132,
+        "turn": 42,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:6bbaf4e1148181d820c7b1dcc3800dcd418bc1fb464d9892baadada06287e0a8",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 133,
+        "turn": 42,
+        "phase": {
+          "type": "main"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:383af6b0f5ad1bbb08ef2d563c428082605d77cfb078f203d3320dc1d5208c9b",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 134,
+        "turn": 43,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:c77c6a2917792d61fa4796527beffa54a84deeab8a49bf85ae5fcfe928652079",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 135,
+        "turn": 43,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:a821bd372b698ae8b6a73dbc8e9361142a358416d8ac3d1141c125805fde6ff3",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 136,
+        "turn": 43,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:d58356f9cff41240082cd4cc7d4685e33e1dab898d8a01495aba67b912685868",
+        "boardHash": "sha256:461a4c87561b763e8884334b1a8c4fe4d5b803e1469f3f9c483b6abfbe8a9f92"
+      },
+      {
+        "n": 137,
+        "turn": 43,
+        "phase": {
+          "type": "main"
+        },
+        "current": "blue",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:074c06d2d529d517d3c324bbcd90c5df82d5790545d1b67074a329bd67cc76e4",
+        "boardHash": "sha256:1be85cf5882f61b5a435ce84db4c56c7fe1cbdf95b776f037cd15897cd216243"
+      },
+      {
+        "n": 138,
+        "turn": 44,
+        "phase": {
+          "type": "roll"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:ea5ea11391079888f5d3a65228c53709807ab168f9d89200d093d22706cc9fb2",
+        "boardHash": "sha256:1be85cf5882f61b5a435ce84db4c56c7fe1cbdf95b776f037cd15897cd216243"
+      },
+      {
+        "n": 139,
+        "turn": 44,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          9
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:436cec68566e9c6ffe96c03257ed415589e8fa0a89645870785fc6c5801b448c",
+        "boardHash": "sha256:1be85cf5882f61b5a435ce84db4c56c7fe1cbdf95b776f037cd15897cd216243"
+      },
+      {
+        "n": 140,
+        "turn": 44,
+        "phase": {
+          "type": "main"
+        },
+        "current": "orange",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          10
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:eb976aa4c83888e923730c6a713e15e22ed28ea5f95fa1972e2483948f459c24",
+        "boardHash": "sha256:f47b64ae113fea4e87e76359510a2e04be8e8052df3046b672fc95a4e3216d81"
+      },
+      {
+        "n": 141,
+        "turn": 45,
+        "phase": {
+          "type": "gameOver",
+          "winner": "orange"
+        },
+        "current": "red",
+        "roll": null,
+        "vp": [
+          4,
+          4,
+          10
+        ],
+        "longest": [
+          5,
+          5,
+          8
+        ],
+        "holder": "orange",
+        "hash": "sha256:2d1ab94933c40a8996613695230e20f3c018b5dd9ba72adc5bf806513e234d72",
+        "boardHash": "sha256:f47b64ae113fea4e87e76359510a2e04be8e8052df3046b672fc95a4e3216d81"
+      }
+    ],
+    "final": {
+      "turn": 45,
+      "phase": {
+        "type": "gameOver",
+        "winner": "orange"
+      },
+      "longestRoadHolder": "orange",
+      "players": [
+        {
+          "color": "red",
+          "vp": 4,
+          "roads": 8,
+          "settlements": 4,
+          "cities": 0,
+          "longestRoad": 5,
+          "resources": [
+            0,
+            0,
+            2,
+            1,
+            3
+          ],
+          "pips": 38
+        },
+        {
+          "color": "blue",
+          "vp": 4,
+          "roads": 7,
+          "settlements": 2,
+          "cities": 1,
+          "longestRoad": 5,
+          "resources": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "pips": 43
+        },
+        {
+          "color": "orange",
+          "vp": 10,
+          "roads": 10,
+          "settlements": 4,
+          "cities": 2,
+          "longestRoad": 8,
+          "resources": [
+            7,
+            1,
+            3,
+            1,
+            1
+          ],
+          "pips": 60
+        }
+      ],
+      "buildingsCount": 13,
+      "roadsCount": 25
+    },
+    "actionsSha": "sha256:00f93c68bf385dd210cdaed75e377ddcaa2e0d1836f392280e1fd5cd4e514ca7",
+    "stateSha": "sha256:2d1ab94933c40a8996613695230e20f3c018b5dd9ba72adc5bf806513e234d72",
+    "finalScore": 1572,
+    "observed_hash": "sha256:49363d8faeb617a75995047b11f03624bd0e827731f0a96f30027fb2517f3c93",
+    "run_file": "submissions/runs/ext_ts_simple_catan_catan_3p_seat2_seed606_tas_ev_lookahead_v1_seed606.json",
+    "capture": {
+      "requests": {
+        "/": "sha256:9740a9a655184dfafc9325bbbd33c77afbdfd016d91444ba2111254e11a41a04",
+        "/src/main.ts": "sha256:4b4fbcbbe94507ae2e4802349c4b4372abee3a131f78d446c91927d0c3c36af1"
+      },
+      "denied": [],
+      "errors": [],
+      "browser": "161.0.8219.4"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "otb-deep-dual-run-proof-v1",
+  "id": "aiwana-deep-794",
+  "status": "offline_candidate_not_submitted",
+  "distinct_from": {
+    "pb794_determinism_hash": "sha256:84bfdd8239000addabb75e13fbcaab3cb6c4e8d680f46dfe14703a3a66c3a3b0",
+    "pb794_search_ticks_used": 45221,
+    "aiwana_deep_812_ticks": 812,
+    "aiwana_deep_clear_ticks": 852
+  },
+  "submission": {
+    "source_file": "under800/final.json",
+    "run_sha256": "sha256:ec9f8f07a64f3fdf1c24058da8d0d71e5326ea32435dfb5391805568b908d56b",
+    "frames_sha256": "sha256:cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c",
+    "source_receipt_sha256": "sha256:6287bd64df548e3ccb15b3e112d2f770fd6d3d7ba20a567ac8b86d513e8db62f",
+    "actions_sha256": "sha256:80096034ffc7ff0448f12d553c57e8f713bfc46894d2bf52dcf11a3c45509cab",
+    "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+    "ticks": 794,
+    "duration_s": 15.88,
+    "score": 10000,
+    "deaths": 0,
+    "cleared": true
+  },
+  "provenance": {
+    "run_and_verify.mjs": "1aeecdfd21e53e9242abb2a8e9645784d651ddee68d6668d084d7f6f1df0ef15",
+    "aiwana_adapter.mjs": "b9c54ffbb4610e30611bb721962c98fe1d3002792723ba85797054fe68fa0036",
+    "aiwana.html": "ab9315958e7963cc468b41358bbb4dd08569366376a2f22dafba8d1a5e86a53b"
+  },
+  "upstream_commit": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+  "frozen_certification_processes": [
+    {
+      "pid": 53990,
+      "node": "v26.3.0",
+      "actions_sha256": "80096034ffc7ff0448f12d553c57e8f713bfc46894d2bf52dcf11a3c45509cab",
+      "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c",
+      "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+      "ticks": 794,
+      "deaths": 0,
+      "alerts": [
+        "clear"
+      ]
+    },
+    {
+      "pid": 54021,
+      "node": "v26.3.0",
+      "actions_sha256": "80096034ffc7ff0448f12d553c57e8f713bfc46894d2bf52dcf11a3c45509cab",
+      "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c",
+      "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+      "ticks": 794,
+      "deaths": 0,
+      "alerts": [
+        "clear"
+      ]
+    }
+  ],
+  "independent_adapter_replays": [
+    {
+      "pid": 74769,
+      "node": "v26.3.0",
+      "replay": {
+        "file": "final.json",
+        "sha256": "ec9f8f07a64f3fdf1c24058da8d0d71e5326ea32435dfb5391805568b908d56b",
+        "ticks": 794,
+        "clear": true,
+        "deaths": 0,
+        "alerts": [
+          "clear"
+        ],
+        "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+        "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c"
+      }
+    },
+    {
+      "pid": 74840,
+      "node": "v26.3.0",
+      "replay": {
+        "file": "final.json",
+        "sha256": "ec9f8f07a64f3fdf1c24058da8d0d71e5326ea32435dfb5391805568b908d56b",
+        "ticks": 794,
+        "clear": true,
+        "deaths": 0,
+        "alerts": [
+          "clear"
+        ],
+        "determinism_hash": "sha256:5c247478eb9f0d68fd9811900e0f61047231061a06cd8b561499ab0b55f124dc",
+        "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c"
+      }
+    }
+  ],
+  "mirror_matches_every_tick": true,
+  "render_passes": [
+    {
+      "pass": "a",
+      "pid": 74849,
+      "node": "v26.3.0",
+      "report_sha256": "327636c046e37a04bfa12fb61bc627d103d79f6c9f5dfbacf9b6e9089bd8f7a2",
+      "hashes_sha256": "f107b02a03b58387d94de4a0b5eef7ab37c61305a7f09b7c6fa021cd4a92a780",
+      "input_trace_sha256": "e945686b9f75efe6966d93c9bea1393f727f3aa9875bded2e9c61437e26ab560",
+      "frames": 794,
+      "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c"
+    },
+    {
+      "pass": "b",
+      "pid": 75460,
+      "node": "v26.3.0",
+      "report_sha256": "327636c046e37a04bfa12fb61bc627d103d79f6c9f5dfbacf9b6e9089bd8f7a2",
+      "hashes_sha256": "f107b02a03b58387d94de4a0b5eef7ab37c61305a7f09b7c6fa021cd4a92a780",
+      "input_trace_sha256": "e945686b9f75efe6966d93c9bea1393f727f3aa9875bded2e9c61437e26ab560",
+      "frames": 794,
+      "trace_sha256": "cd7aba62988d54a3e07a3809907e955a77da5f821657cc61c6482534d807a15c"
+    }
+  ],
+  "pixel_determinism": {
+    "passes": 2,
+    "frames": 794,
+    "a_equals_b": true,
+    "pixel_hashes_sha256": "sha256:f107b02a03b58387d94de4a0b5eef7ab37c61305a7f09b7c6fa021cd4a92a780",
+    "input_trace_sha256": "sha256:e945686b9f75efe6966d93c9bea1393f727f3aa9875bded2e9c61437e26ab560",
+    "capture_report_sha256": "sha256:327636c046e37a04bfa12fb61bc627d103d79f6c9f5dfbacf9b6e9089bd8f7a2",
+    "png_count": 12
+  },
+  "video_psnr_against_pass_b_yuv420p": {
+    "frames": 794,
+    "psnr_avg_min_db": 55.03,
+    "psnr_avg_max_db": 57.61,
+    "psnr_avg_mean_db": 57.3128,
+    "psnr_y_min_db": 55.64,
+    "inf_frames": 0
+  },
+  "video": {
+    "path": "gallery/aiwana-deep-794/deep.mp4",
+    "sha256": "sha256:4d81e5290e9cf8842c77cd286949a48842536416453632e0376b3646e0942449",
+    "frames": 794,
+    "fps": 50.0,
+    "width": 800,
+    "height": 608,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart": true
+  }
+}

@@ -1,0 +1,872 @@
+{
+  "id": "only-one-hard",
+  "game_id": "ext_only_one_hard",
+  "source": "93fa08f5f725388f57a27f762704d524fc017969",
+  "run_file": "submissions/runs/ext_only_one_hard_scripted_combat_evasion_seed99.json",
+  "run_sha256": "sha256:21526e6893549b8a30de0e58287223a2bcb4a35798cf68b42adac26757455d96",
+  "determinism_hash": "sha256:6f4bd048489aa22a91ba589c2862d5d1febc3287f16c4d8a8411d4eeda55a091",
+  "observed_hash": "sha256:6f4bd048489aa22a91ba589c2862d5d1febc3287f16c4d8a8411d4eeda55a091",
+  "level_id": "full_run_5_levels_no_hit_48_kills",
+  "seed": 99,
+  "agent": "scripted_combat_evasion",
+  "actions_sha256": "sha256:ac35cc292f01eef49b8c77ee4b6b9ef21e70621135eb26c679c43e8d3d94bb97",
+  "node": "v26.3.0",
+  "cache": "/private/tmp/open-tas-ext-batch8/only-one",
+  "verified_git_blobs": {
+    "index.html": "sha256:90cb89013ded9dbf4aac1764c13e58da19a61e823ec2a471d6c0e1375ac9ba9d",
+    "game.min.js": "sha256:b85f5d68fe66d017556ced86865f41177aef99720ef03a2af8f46f14ce910688"
+  },
+  "adapter_sha256": "sha256:fa54fe5a8fc227b36aa4c2cb82a76ffcc753032e6680d266539be492ac04bb72",
+  "score_contract_sha256": "sha256:4fc18dac021be347e7786e5149b95f0586c59988f36841b0569c0a44a766ca92",
+  "script_sha256": "sha256:557bbfb650a9ccde96d4e2d9bc73fc5763b018f43ef5634afc029b887ccb81cd",
+  "method": "Two fresh Chromium launches using the repository adapter telemetry bridge plus two independent Node adapter VMs, all 10,800 post-step states and RNG counters compared. Require exact equality for all discrete fields and absolute error below 1e-9 for positions, velocities and rotations. Differences reported per field. Browser passes must match exactly, including state digest. Third Chromium launch uses byte-identical upstream index.html and game.min.js with no telemetry. Native canvas PNGs from this third pass must equal both observed passes byte for byte. All launches use seeded mulberry32, synthetic key and mouse events, silent AudioContext stub, virtual requestAnimationFrame/Date/performance. No game code or pixel edits to the final pass.",
+  "passes": [
+    {
+      "chromium": "161.0.8219.4",
+      "bundle_sha256": "sha256:b9e37fc02165fdc1f1b2f97994a5e04ec8f8180e1282ad042cd54a9fab05211c",
+      "observed_with_adapter_bridge": true,
+      "inputs": 10800,
+      "frame_hashes": [
+        "sha256:14701d97b5d8bf200decfdb0bbe5d2d81dfcf705e127ca1c15a3f26549ca2f61",
+        "sha256:122c9e3b826ab1534eccaf236c37e2a9a689631b86294694c92e3f2fb261426a",
+        "sha256:71d67b18d1db3f01c2a2e10c5a76aa5b9417945928b271e6ee76b6d833c3dfc5",
+        "sha256:3508becb919b6ad5aa489529738591ff16f0a11b06cf9f0b6bc742e144907967",
+        "sha256:faa7185b61f5b774f96d5b8e99e2f092cc2bb0d58d39148238f382aea61f9a3d",
+        "sha256:3f5dfd154622cdb04567ccaa9317f826db2154217aa4a81f2c4edee9d2d40695",
+        "sha256:f15787895f0ec38264dc7278cde9b7087cf293e3aadb0a06c8fc2c3496750e65",
+        "sha256:c8344ff24ede7365ccdd6eb5c7186ebb0d7931f7ad94a93ff5fb4b2bf04f575e",
+        "sha256:e40854b61d0e8eae9f337116df5eef510be148cabce22e2686a76ca076dc18f8",
+        "sha256:a09db78cdeb3738141c0f396eca44b3cb5ed6e35a337109ba56b6722e4640704",
+        "sha256:9fd051a4c08d2990dcac29521f590510d8f8d2c836e1c9eeed94e4ea74b6c2e0",
+        "sha256:e802dcf51df39df1cab6773868a7844d42323f2ff27e547f0062b21976e0726c"
+      ],
+      "errors": [],
+      "hash": "sha256:6f4bd048489aa22a91ba589c2862d5d1febc3287f16c4d8a8411d4eeda55a091",
+      "metrics": {
+        "level": 2,
+        "levels_cleared": 2,
+        "hp": 3,
+        "max_hp": 3,
+        "kills": 12,
+        "damage_taken": 0,
+        "ticks": 10800,
+        "rng_calls": 77,
+        "first_hit_tick": null,
+        "death_tick": null,
+        "solved": false
+      },
+      "states_sha256": "sha256:f5d72d5c18db47e2ba61eb52a7eb6db37dfedc9efef429682cfc6c52399389d8",
+      "vm_checked_steps": 10800,
+      "continuous_differences": {
+        ".s.sword.rotation": {
+          "first": 430,
+          "count": 540,
+          "max_abs": 8.881784197001252e-16
+        },
+        ".s.sword.x": {
+          "first": 524,
+          "count": 153,
+          "max_abs": 1.1368683772161603e-13
+        },
+        ".s.sword.y": {
+          "first": 588,
+          "count": 211,
+          "max_abs": 5.684341886080802e-14
+        },
+        ".s.arrows.1.rotation": {
+          "first": 3294,
+          "count": 39,
+          "max_abs": 4.440892098500626e-16
+        },
+        ".s.arrows.0.rotation": {
+          "first": 3333,
+          "count": 303,
+          "max_abs": 4.440892098500626e-16
+        }
+      }
+    },
+    {
+      "chromium": "161.0.8219.4",
+      "bundle_sha256": "sha256:b9e37fc02165fdc1f1b2f97994a5e04ec8f8180e1282ad042cd54a9fab05211c",
+      "observed_with_adapter_bridge": true,
+      "inputs": 10800,
+      "frame_hashes": [
+        "sha256:14701d97b5d8bf200decfdb0bbe5d2d81dfcf705e127ca1c15a3f26549ca2f61",
+        "sha256:122c9e3b826ab1534eccaf236c37e2a9a689631b86294694c92e3f2fb261426a",
+        "sha256:71d67b18d1db3f01c2a2e10c5a76aa5b9417945928b271e6ee76b6d833c3dfc5",
+        "sha256:3508becb919b6ad5aa489529738591ff16f0a11b06cf9f0b6bc742e144907967",
+        "sha256:faa7185b61f5b774f96d5b8e99e2f092cc2bb0d58d39148238f382aea61f9a3d",
+        "sha256:3f5dfd154622cdb04567ccaa9317f826db2154217aa4a81f2c4edee9d2d40695",
+        "sha256:f15787895f0ec38264dc7278cde9b7087cf293e3aadb0a06c8fc2c3496750e65",
+        "sha256:c8344ff24ede7365ccdd6eb5c7186ebb0d7931f7ad94a93ff5fb4b2bf04f575e",
+        "sha256:e40854b61d0e8eae9f337116df5eef510be148cabce22e2686a76ca076dc18f8",
+        "sha256:a09db78cdeb3738141c0f396eca44b3cb5ed6e35a337109ba56b6722e4640704",
+        "sha256:9fd051a4c08d2990dcac29521f590510d8f8d2c836e1c9eeed94e4ea74b6c2e0",
+        "sha256:e802dcf51df39df1cab6773868a7844d42323f2ff27e547f0062b21976e0726c"
+      ],
+      "errors": [],
+      "hash": "sha256:6f4bd048489aa22a91ba589c2862d5d1febc3287f16c4d8a8411d4eeda55a091",
+      "metrics": {
+        "level": 2,
+        "levels_cleared": 2,
+        "hp": 3,
+        "max_hp": 3,
+        "kills": 12,
+        "damage_taken": 0,
+        "ticks": 10800,
+        "rng_calls": 77,
+        "first_hit_tick": null,
+        "death_tick": null,
+        "solved": false
+      },
+      "states_sha256": "sha256:f5d72d5c18db47e2ba61eb52a7eb6db37dfedc9efef429682cfc6c52399389d8",
+      "vm_checked_steps": 10800,
+      "continuous_differences": {
+        ".s.sword.rotation": {
+          "first": 430,
+          "count": 540,
+          "max_abs": 8.881784197001252e-16
+        },
+        ".s.sword.x": {
+          "first": 524,
+          "count": 153,
+          "max_abs": 1.1368683772161603e-13
+        },
+        ".s.sword.y": {
+          "first": 588,
+          "count": 211,
+          "max_abs": 5.684341886080802e-14
+        },
+        ".s.arrows.1.rotation": {
+          "first": 3294,
+          "count": 39,
+          "max_abs": 4.440892098500626e-16
+        },
+        ".s.arrows.0.rotation": {
+          "first": 3333,
+          "count": 303,
+          "max_abs": 4.440892098500626e-16
+        }
+      }
+    },
+    {
+      "chromium": "161.0.8219.4",
+      "bundle_sha256": "sha256:b85f5d68fe66d017556ced86865f41177aef99720ef03a2af8f46f14ce910688",
+      "observed_with_adapter_bridge": false,
+      "inputs": 10800,
+      "frame_hashes": [
+        "sha256:14701d97b5d8bf200decfdb0bbe5d2d81dfcf705e127ca1c15a3f26549ca2f61",
+        "sha256:122c9e3b826ab1534eccaf236c37e2a9a689631b86294694c92e3f2fb261426a",
+        "sha256:71d67b18d1db3f01c2a2e10c5a76aa5b9417945928b271e6ee76b6d833c3dfc5",
+        "sha256:3508becb919b6ad5aa489529738591ff16f0a11b06cf9f0b6bc742e144907967",
+        "sha256:faa7185b61f5b774f96d5b8e99e2f092cc2bb0d58d39148238f382aea61f9a3d",
+        "sha256:3f5dfd154622cdb04567ccaa9317f826db2154217aa4a81f2c4edee9d2d40695",
+        "sha256:f15787895f0ec38264dc7278cde9b7087cf293e3aadb0a06c8fc2c3496750e65",
+        "sha256:c8344ff24ede7365ccdd6eb5c7186ebb0d7931f7ad94a93ff5fb4b2bf04f575e",
+        "sha256:e40854b61d0e8eae9f337116df5eef510be148cabce22e2686a76ca076dc18f8",
+        "sha256:a09db78cdeb3738141c0f396eca44b3cb5ed6e35a337109ba56b6722e4640704",
+        "sha256:9fd051a4c08d2990dcac29521f590510d8f8d2c836e1c9eeed94e4ea74b6c2e0",
+        "sha256:e802dcf51df39df1cab6773868a7844d42323f2ff27e547f0062b21976e0726c"
+      ],
+      "errors": []
+    }
+  ],
+  "samples": [
+    {
+      "tick": 329,
+      "action": "D@419,310",
+      "s": {
+        "gameStop": false,
+        "level": 0,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 3,
+        "enemySpawnTime": 3,
+        "archerChance": 0,
+        "spawnTimer": 2.466666666666663,
+        "kills": 0,
+        "damageTaken": 0,
+        "player": {
+          "x": 482.5,
+          "y": 310,
+          "radius": 20,
+          "dx": 0.15,
+          "dy": 0
+        },
+        "sword": {
+          "x": 446.5,
+          "y": 310,
+          "rotation": 3.3237956023409954,
+          "isSwinging": true,
+          "time": 83.33333333333334
+        },
+        "enemies": [
+          {
+            "x": 421.766164969162,
+            "y": 310.4594728919441,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": false,
+            "arrowTimer": 0
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 419,
+          "y": 310
+        }
+      },
+      "rng_calls": 5,
+      "sha256": "sha256:14701d97b5d8bf200decfdb0bbe5d2d81dfcf705e127ca1c15a3f26549ca2f61"
+    },
+    {
+      "tick": 1116,
+      "action": "N",
+      "s": {
+        "gameStop": true,
+        "level": 1,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 0,
+        "enemySpawnTime": 3,
+        "archerChance": 0,
+        "spawnTimer": 9.533333333333387,
+        "kills": 3,
+        "damageTaken": 0,
+        "player": {
+          "x": 605.7537879754125,
+          "y": 207.46951672795058,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0
+        },
+        "sword": {
+          "x": 569.7546523298028,
+          "y": 207.22005176248607,
+          "rotation": -0.8784320962580894,
+          "isSwinging": true,
+          "time": 233.3333333333333
+        },
+        "enemies": [],
+        "arrows": [],
+        "pointer": {
+          "x": 538,
+          "y": 207
+        }
+      },
+      "rng_calls": 18,
+      "sha256": "sha256:122c9e3b826ab1534eccaf236c37e2a9a689631b86294694c92e3f2fb261426a"
+    },
+    {
+      "tick": 1700,
+      "action": "S,D@188,183",
+      "s": {
+        "gameStop": false,
+        "level": 1,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 4,
+        "enemySpawnTime": 2,
+        "archerChance": 0,
+        "spawnTimer": 1.6833333333333322,
+        "kills": 4,
+        "damageTaken": 0,
+        "player": {
+          "x": 289.6320343559642,
+          "y": 229.68777079743074,
+          "radius": 20,
+          "dx": 0.10606601717798211,
+          "dy": 0.10606601717798211
+        },
+        "sword": {
+          "x": 256.9186876287175,
+          "y": 214.659898496172,
+          "rotation": -1.9509769330680933,
+          "isSwinging": true,
+          "time": 166.66666666666666
+        },
+        "enemies": [
+          {
+            "x": 339.0226486860504,
+            "y": 125.98762164188193,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 188.57237450649973,
+            "y": 183.72729363014238,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 266.3757760369206,
+            "y": 78.43100240904897,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 188,
+          "y": 183
+        }
+      },
+      "rng_calls": 39,
+      "sha256": "sha256:71d67b18d1db3f01c2a2e10c5a76aa5b9417945928b271e6ee76b6d833c3dfc5"
+    },
+    {
+      "tick": 1750,
+      "action": "S@227,213",
+      "s": {
+        "gameStop": false,
+        "level": 1,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 4,
+        "enemySpawnTime": 2,
+        "archerChance": 0,
+        "spawnTimer": 0.49999999999999994,
+        "kills": 4,
+        "damageTaken": 0,
+        "player": {
+          "x": 305.2386360737625,
+          "y": 297.794372515229,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0.15
+        },
+        "sword": {
+          "x": 280.82612813478755,
+          "y": 271.33630274191626,
+          "rotation": -0.822110845613314,
+          "isSwinging": true,
+          "time": 199.99999999999997
+        },
+        "enemies": [
+          {
+            "x": 325.33606748720814,
+            "y": 173.93060030205595,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 227.85056253191811,
+            "y": 214.19644558633087,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 274.6592043357599,
+            "y": 127.73803528017373,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 58.89880567024808,
+            "y": 413.7891880641683,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": false,
+            "arrowTimer": 0
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 227,
+          "y": 213
+        }
+      },
+      "rng_calls": 44,
+      "sha256": "sha256:3508becb919b6ad5aa489529738591ff16f0a11b06cf9f0b6bc742e144907967"
+    },
+    {
+      "tick": 1899,
+      "action": "D@495,357",
+      "s": {
+        "gameStop": false,
+        "level": 1,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 4,
+        "enemySpawnTime": 2,
+        "archerChance": 0,
+        "spawnTimer": 2.9833333333333276,
+        "kills": 4,
+        "damageTaken": 0,
+        "player": {
+          "x": 561.2741699796952,
+          "y": 356.32990642116175,
+          "radius": 20,
+          "dx": 0.15,
+          "dy": 0
+        },
+        "sword": {
+          "x": 525.2760099953838,
+          "y": 356.6938813432599,
+          "rotation": 6.149279118079368,
+          "isSwinging": true,
+          "time": 283.3333333333333
+        },
+        "enemies": [
+          {
+            "x": 381.471992940635,
+            "y": 291.24644975275686,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 339.56374881252844,
+            "y": 302.9290881313385,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 345.2395217311314,
+            "y": 248.64671513408013,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 498.10814460594986,
+            "y": 356.72128064777735,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": false,
+            "arrowTimer": 0
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 495,
+          "y": 357
+        }
+      },
+      "rng_calls": 44,
+      "sha256": "sha256:faa7185b61f5b774f96d5b8e99e2f092cc2bb0d58d39148238f382aea61f9a3d"
+    },
+    {
+      "tick": 2107,
+      "action": "A,S@536,347",
+      "s": {
+        "gameStop": false,
+        "level": 1,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 2,
+        "enemySpawnTime": 2,
+        "archerChance": 0,
+        "spawnTimer": 6.449999999999982,
+        "kills": 6,
+        "damageTaken": 0,
+        "player": {
+          "x": 575.4378605318065,
+          "y": 431.81087680972473,
+          "radius": 20,
+          "dx": -0.10606601717798211,
+          "dy": 0.10606601717798211
+        },
+        "sword": {
+          "x": 560.2584201935691,
+          "y": 399.16758360854953,
+          "rotation": 1.0117352685679741,
+          "isSwinging": true,
+          "time": 283.3333333333333
+        },
+        "enemies": [
+          {
+            "x": 536.1871307508931,
+            "y": 347.45567575330915,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 531.7096117401655,
+            "y": 332.5997064739894,
+            "width": 40,
+            "height": 40,
+            "speed": 1,
+            "isArcher": false,
+            "arrowTimer": 0
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 536,
+          "y": 347
+        }
+      },
+      "rng_calls": 46,
+      "sha256": "sha256:3f5dfd154622cdb04567ccaa9317f826db2154217aa4a81f2c4edee9d2d40695"
+    },
+    {
+      "tick": 2259,
+      "action": "S,ATK@543,482",
+      "s": {
+        "gameStop": true,
+        "level": 2,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 0,
+        "enemySpawnTime": 2,
+        "archerChance": 0,
+        "spawnTimer": 8.98333333333336,
+        "kills": 8,
+        "damageTaken": 0,
+        "player": {
+          "x": 545.3858223313789,
+          "y": 571.8629150101533,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0.15
+        },
+        "sword": {
+          "x": 544.4303742582648,
+          "y": 535.8755961467039,
+          "rotation": -0.2821053827211866,
+          "isSwinging": true,
+          "time": 16.666666666666668
+        },
+        "enemies": [],
+        "arrows": [],
+        "pointer": {
+          "x": 543,
+          "y": 482
+        }
+      },
+      "rng_calls": 48,
+      "sha256": "sha256:f15787895f0ec38264dc7278cde9b7087cf293e3aadb0a06c8fc2c3496750e65"
+    },
+    {
+      "tick": 2600,
+      "action": "W@187,288",
+      "s": {
+        "gameStop": false,
+        "level": 2,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 5,
+        "enemySpawnTime": 2,
+        "archerChance": 0.3,
+        "spawnTimer": 1.6333333333333324,
+        "kills": 8,
+        "damageTaken": 0,
+        "player": {
+          "x": 196.86291501015245,
+          "y": 170.63708498984852,
+          "radius": 20,
+          "dx": 0,
+          "dy": -0.15
+        },
+        "sword": {
+          "x": 193.84818290894194,
+          "y": 206.5106322128084,
+          "rotation": 1.9058001747950561,
+          "isSwinging": true,
+          "time": 133.33333333333334
+        },
+        "enemies": [
+          {
+            "x": 187.22067355207912,
+            "y": 285.80316991993413,
+            "width": 40,
+            "height": 40,
+            "speed": 2,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 350.78431647126604,
+            "y": 436.08719729870705,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": false,
+            "arrowTimer": 0
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 187,
+          "y": 288
+        }
+      },
+      "rng_calls": 58,
+      "sha256": "sha256:c8344ff24ede7365ccdd6eb5c7186ebb0d7931f7ad94a93ff5fb4b2bf04f575e"
+    },
+    {
+      "tick": 2900,
+      "action": "N",
+      "s": {
+        "gameStop": false,
+        "level": 2,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 3,
+        "enemySpawnTime": 2,
+        "archerChance": 0.3,
+        "spawnTimer": 0.5833333333333335,
+        "kills": 10,
+        "damageTaken": 0,
+        "player": {
+          "x": 270.5761184457489,
+          "y": 88.13708498984852,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0
+        },
+        "sword": {
+          "x": 268.1216851347214,
+          "y": 124.05331749162575,
+          "rotation": 1.7427854803465896,
+          "isSwinging": true,
+          "time": 100.00000000000001
+        },
+        "enemies": [
+          {
+            "x": 389.6795491096804,
+            "y": -14.764448571313766,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": true,
+            "arrowTimer": 0.5166666666666666
+          },
+          {
+            "x": 263.6965085767241,
+            "y": 193.04227825863765,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": false,
+            "arrowTimer": 0
+          },
+          {
+            "x": 53.369246457921896,
+            "y": 1.8786997825960157,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": true,
+            "arrowTimer": 0.2833333333333333
+          }
+        ],
+        "arrows": [],
+        "pointer": {
+          "x": 263,
+          "y": 199
+        }
+      },
+      "rng_calls": 75,
+      "sha256": "sha256:e40854b61d0e8eae9f337116df5eef510be148cabce22e2686a76ca076dc18f8"
+    },
+    {
+      "tick": 3120,
+      "action": "N",
+      "s": {
+        "gameStop": false,
+        "level": 2,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 1,
+        "enemySpawnTime": 2,
+        "archerChance": 0.3,
+        "spawnTimer": 4.24999999999999,
+        "kills": 12,
+        "damageTaken": 0,
+        "player": {
+          "x": 404.64466094067313,
+          "y": 96.56854249492471,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0
+        },
+        "sword": {
+          "x": 370.5384042391113,
+          "y": 85.04624872123671,
+          "rotation": -1.2157959133083476,
+          "isSwinging": false,
+          "time": 0
+        },
+        "enemies": [
+          {
+            "x": 177.62249771214505,
+            "y": 20.451904925726097,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": true,
+            "arrowTimer": 1.2000000000000006
+          }
+        ],
+        "arrows": [
+          {
+            "x": 371.52661252008465,
+            "y": 142.87476504821478,
+            "rotation": -2.7244376111866124,
+            "width": 20,
+            "height": 5
+          }
+        ],
+        "pointer": {
+          "x": 178,
+          "y": 20
+        }
+      },
+      "rng_calls": 77,
+      "sha256": "sha256:a09db78cdeb3738141c0f396eca44b3cb5ed6e35a337109ba56b6722e4640704"
+    },
+    {
+      "tick": 3480,
+      "action": "N",
+      "s": {
+        "gameStop": false,
+        "level": 2,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 1,
+        "enemySpawnTime": 2,
+        "archerChance": 0.3,
+        "spawnTimer": 10.250000000000089,
+        "kills": 12,
+        "damageTaken": 0,
+        "player": {
+          "x": 379.89592359914377,
+          "y": 173.81727983645348,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0
+        },
+        "sword": {
+          "x": 352.12673480704683,
+          "y": 150.90719136371126,
+          "rotation": -0.8517817299375214,
+          "isSwinging": false,
+          "time": 0
+        },
+        "enemies": [
+          {
+            "x": 208.3861684089294,
+            "y": 32.33848359405796,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": true,
+            "arrowTimer": 0.966666666666668
+          }
+        ],
+        "arrows": [
+          {
+            "x": 605.9680889080092,
+            "y": 395.4688553666403,
+            "rotation": -2.415421445569106,
+            "width": 20,
+            "height": 5
+          },
+          {
+            "x": 377.32897133565365,
+            "y": 85.194831820505,
+            "rotation": -2.8355405122667316,
+            "width": 20,
+            "height": 5
+          }
+        ],
+        "pointer": {
+          "x": 208,
+          "y": 32
+        }
+      },
+      "rng_calls": 77,
+      "sha256": "sha256:9fd051a4c08d2990dcac29521f590510d8f8d2c836e1c9eeed94e4ea74b6c2e0"
+    },
+    {
+      "tick": 10800,
+      "action": "S@318,39",
+      "s": {
+        "gameStop": false,
+        "level": 2,
+        "hp": 3,
+        "maxHp": 3,
+        "enemyCount": 1,
+        "enemySpawnTime": 2,
+        "archerChance": 0.3,
+        "spawnTimer": 132.24999999999739,
+        "kills": 12,
+        "damageTaken": 0,
+        "player": {
+          "x": 543.323682863177,
+          "y": 69.87436867076458,
+          "radius": 20,
+          "dx": 0,
+          "dy": 0.15
+        },
+        "sword": {
+          "x": 507.65694928160656,
+          "y": 64.98723089684484,
+          "rotation": -1.4054183599699828,
+          "isSwinging": false,
+          "time": 0
+        },
+        "enemies": [
+          {
+            "x": 318.46535626583943,
+            "y": 39.430643311997365,
+            "width": 40,
+            "height": 40,
+            "speed": 3,
+            "isArcher": true,
+            "arrowTimer": 1.35
+          }
+        ],
+        "arrows": [
+          {
+            "x": 553.9253956178629,
+            "y": 99.49369242159932,
+            "rotation": -2.8918309729904315,
+            "width": 20,
+            "height": 5
+          }
+        ],
+        "pointer": {
+          "x": 318,
+          "y": 39
+        }
+      },
+      "rng_calls": 77,
+      "sha256": "sha256:e802dcf51df39df1cab6773868a7844d42323f2ff27e547f0062b21976e0726c"
+    }
+  ],
+  "limitations": "种子 99，硬核目标是无伤通过五关并击败 48 名敌人。本局在第三关与最后一名弓手周旋至时限。原版画布 640 × 640，虚拟时钟固定 60 Hz，全程静音。部分弓手在画面边缘生成，原版状态栏会遮住场地上方。浏览器与 Node 的连续坐标或角度存在微小浮点差异，实测最大绝对误差约 1.14 × 10⁻¹³，榜单摘要一致。"
+}

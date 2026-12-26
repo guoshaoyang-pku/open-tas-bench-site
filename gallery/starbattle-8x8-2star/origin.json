@@ -1,0 +1,261 @@
+{
+  "id": "starbattle-8x8-2star",
+  "title": "Star Battle · 8×8 双星局",
+  "genre": "逻辑解谜 · 星战放置",
+  "description": "MelodyLucien/starbattle 原版 Canvas 棋盘（8×8，2-Star，种子 401）。每行、每列、每个粗线区域均须恰好放置 2 颗星，且任意两颗星不能在正交或对角方向相邻。",
+  "result": "16 颗星零冲突全部就位 · 求解展开 17 节点通关",
+  "unit": "放星",
+  "pixel": false,
+  "game_id": "ext_js_starbattle",
+  "run_file": "submissions/runs/ext_js_starbattle_sb_8x8_2s_seed401_tas_cp_mrv_backtrack.json",
+  "run_sha256": "sha256:5389caa6df3187afeee522216a3f7117beb154f398bdab0fa9a80547e5b7cdd4",
+  "source": "a8434038d21479af7983baa23f45834d7bc22cfa",
+  "determinism_hash": "sha256:9c7e78ce8dc1caffe870b83f5f0c69ecfe92aefef6ae6b48c6cd0c4ab6a6cd3d",
+  "observed_hash": "sha256:9c7e78ce8dc1caffe870b83f5f0c69ecfe92aefef6ae6b48c6cd0c4ab6a6cd3d",
+  "limitations": "按榜单给定种子 401 复用原版 generate(8,2,false) 还原相同分区，并依榜单解序列点击原版画布逐颗落星。榜单 frames_or_moves=45、final_score=17 记录的是求解器总步数与展开节点，选帧序号 0–16 对应 16 次落星。",
+  "coverage": "game",
+  "poster": 8,
+  "agent_id": "tas_cp_mrv_backtrack",
+  "level_id": "sb_8x8_2s_seed401",
+  "rng_seed": 401,
+  "final_score": 17,
+  "frames_or_moves": 45,
+  "action_count": 16,
+  "basis": "solver_solution_expansion_via_native_canvas_click",
+  "hash_scope": "commit, level, agent, seed, actions digest, and canonical state payload including solver stats",
+  "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "upstream_repo": "MelodyLucien/starbattle",
+  "upstream_commit": "a8434038d21479af7983baa23f45834d7bc22cfa",
+  "upstream_license": "MIT",
+  "upstream_git_verified": true,
+  "pinned_files": {
+    "LICENSE": "sha256:8b9eb3e868cb90bb2d8527f29202dc2d07099a840686746c0c1d895b0e018f66",
+    "index.html": "sha256:177884f355bb3a0a4903d57993b7194511a601f301958982671304f303e1dc28",
+    "app.js": "sha256:ea0306876529bac149978515a0bf8cf0b18ab0fde59e5a8d5aaf9154b346281a",
+    "solver.js": "sha256:6e6a0f30d7618319a0fca709d13597c9a0c10f6a836fe26f6ff239fc54a2989a"
+  },
+  "esbuild_bundle": null,
+  "chromium": "161.0.8219.4",
+  "viewport": {
+    "width": 640,
+    "height": 720
+  },
+  "device_scale_factor": 2,
+  "clip": {
+    "x": 144,
+    "y": 131,
+    "width": 352,
+    "height": 417
+  },
+  "remote_requests": [],
+  "page_errors": [],
+  "dual_run_identical": true,
+  "rounds": 2,
+  "steps": 16,
+  "states": 17,
+  "timeline_sha256": "sha256:1fd9a5d548370e5b2963b26a88a0f74b22dbff95537385071c1c1bfd8c3cc3da",
+  "timeline": [
+    {
+      "n": 0,
+      "action": null,
+      "placed": 0,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · Place 16 stars"
+    },
+    {
+      "n": 1,
+      "action": "place:0,1",
+      "placed": 1,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 1/16 stars placed"
+    },
+    {
+      "n": 2,
+      "action": "place:0,3",
+      "placed": 2,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 2/16 stars placed"
+    },
+    {
+      "n": 3,
+      "action": "place:1,5",
+      "placed": 3,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 3/16 stars placed"
+    },
+    {
+      "n": 4,
+      "action": "place:1,7",
+      "placed": 4,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 4/16 stars placed"
+    },
+    {
+      "n": 5,
+      "action": "place:2,1",
+      "placed": 5,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 5/16 stars placed"
+    },
+    {
+      "n": 6,
+      "action": "place:2,3",
+      "placed": 6,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 6/16 stars placed"
+    },
+    {
+      "n": 7,
+      "action": "place:3,5",
+      "placed": 7,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 7/16 stars placed"
+    },
+    {
+      "n": 8,
+      "action": "place:3,7",
+      "placed": 8,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 8/16 stars placed"
+    },
+    {
+      "n": 9,
+      "action": "place:4,0",
+      "placed": 9,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 9/16 stars placed"
+    },
+    {
+      "n": 10,
+      "action": "place:4,2",
+      "placed": 10,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 10/16 stars placed"
+    },
+    {
+      "n": 11,
+      "action": "place:5,4",
+      "placed": 11,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 11/16 stars placed"
+    },
+    {
+      "n": 12,
+      "action": "place:5,6",
+      "placed": 12,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 12/16 stars placed"
+    },
+    {
+      "n": 13,
+      "action": "place:6,0",
+      "placed": 13,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 13/16 stars placed"
+    },
+    {
+      "n": 14,
+      "action": "place:6,2",
+      "placed": 14,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 14/16 stars placed"
+    },
+    {
+      "n": 15,
+      "action": "place:7,4",
+      "placed": 15,
+      "solved": false,
+      "ui_status": "2-Star · 8×8 · 15/16 stars placed"
+    },
+    {
+      "n": 16,
+      "action": "place:7,6",
+      "placed": 16,
+      "solved": true,
+      "ui_status": "2-Star · 8×8 · Solved!"
+    }
+  ],
+  "selected_frames": [
+    {
+      "n": 0,
+      "text": "8×8 双星初盘，8 个粗线连通区域待放置 16 颗星",
+      "path": "gallery/starbattle-8x8-2star/000.png",
+      "sha256": "sha256:7a7c7f7f14ff6651ec687d42cbb6fb32d17f11f1f8fd3ce0d48f15cd1fa57137",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:ab3621015137e348debfec54bb5cc78acf12d3e7266b943567a190cf9cca05fa"
+    },
+    {
+      "n": 2,
+      "text": "第 2 颗星落位，第 1 行 (0,1) 与 (0,3) 两星完成",
+      "path": "gallery/starbattle-8x8-2star/002.png",
+      "sha256": "sha256:bc90471db2fff28ff1bc2840f0e638d145dd4b735c5df02a076359e3c3e4534f",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:ee0a36b9a9fe79892dad80edce94793f16e3023101694a7bc788352e9c3f0a25"
+    },
+    {
+      "n": 4,
+      "text": "第 4 颗星落位，第 2 行右侧 (1,5) 与 (1,7) 避开首行邻格",
+      "path": "gallery/starbattle-8x8-2star/004.png",
+      "sha256": "sha256:4d7b4d7f7d1f44447ad1ad4c257e3b60228b6893d67facbc701216ac6aeb9296",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:9389de6595655cef255deb4f4e7d635067c223cba66b585ca6255508f168ec01"
+    },
+    {
+      "n": 6,
+      "text": "第 6 颗星落位，第 3 行 (2,1) 与 (2,3) 落定，零冲突",
+      "path": "gallery/starbattle-8x8-2star/006.png",
+      "sha256": "sha256:95ac3db1f08a2f1bcd823735b8d9a20301b01a628214fb7c586598fdf949f114",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:b0b8d8dc88f23feac20a3a023e2f67b60ac78e67e016b0deecae9d6f788c05ea"
+    },
+    {
+      "n": 8,
+      "text": "第 8 颗星落位，上半盘四行全部放满 8 颗星",
+      "path": "gallery/starbattle-8x8-2star/008.png",
+      "sha256": "sha256:5c7f61ad7b9161c455ecd69589866300c166da20e06c6857f68a65e6bfd09f80",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:94af5888e9dce6623fe241ad7fd69ea58e69b364cdcbefe996d84301a0ab0634"
+    },
+    {
+      "n": 10,
+      "text": "第 10 颗星落位，第 5 行左移至 (4,0) 与 (4,2) 避让区域配额",
+      "path": "gallery/starbattle-8x8-2star/010.png",
+      "sha256": "sha256:834f4a1f7603a3fbe5c5196f59bf1444b548dfc1165d7ed5c3576e2d65384357",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:8e7c1479b486221e2a874fde22c063a2d8febdfbc9b1ccbcb9f916d65d642d54"
+    },
+    {
+      "n": 12,
+      "text": "第 12 颗星落位，第 6 行 (5,4) 与 (5,6) 补齐中下区域",
+      "path": "gallery/starbattle-8x8-2star/012.png",
+      "sha256": "sha256:18b8654113acb552e98342b4b3d9b6dc906dbb1bdade5b0f2f86b58fd048b669",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:a1a7b4e9b305852d3967553c1ce8e5e9e3448941a56eecc44dfd56f56e52dbbd"
+    },
+    {
+      "n": 14,
+      "text": "第 14 颗星落位，前七行完成，仅剩底行 2 颗星",
+      "path": "gallery/starbattle-8x8-2star/014.png",
+      "sha256": "sha256:098d42afb697d261084a4515d610c5f711461e19e220e346827ccb77db4519eb",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:f1de52efa1e19d7ff760ca92988d0fcfb8245e69dd89ec1132a5d53896195fda"
+    },
+    {
+      "n": 16,
+      "text": "第 16 颗星落于 (7,6)，每行每列每区恰有 2 星且互不相邻，状态栏显示 Solved!",
+      "path": "gallery/starbattle-8x8-2star/016.png",
+      "sha256": "sha256:034b80a3289cf833d71367df45b70311451fb361c399097bb202865f8d323591",
+      "width": 704,
+      "height": 834,
+      "rgb_sha256": "sha256:7665023d77e4b6c5575ecef99701157227922a56e587fb31a0cf30372ed32360"
+    }
+  ]
+}

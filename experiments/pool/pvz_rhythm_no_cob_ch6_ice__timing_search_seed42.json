@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "game_id": "pvz_rhythm_micro",
+  "commit_sha": "a2d7705ab61085669e2c7aa92de686a13f97134e",
+  "level_id": "no_cob_ch6_ice",
+  "rng_seed": 42,
+  "tick_rate_hz": 100,
+  "actions": [
+    {
+      "tick_cs": 122,
+      "action": "ice_shroom",
+      "row": 2,
+      "col": 6.5,
+      "wave_index": 0
+    },
+    {
+      "tick_cs": 152,
+      "action": "doom_shroom",
+      "row": 2,
+      "col": 7.4,
+      "wave_index": 0
+    },
+    {
+      "tick_cs": 1250,
+      "action": "cherry_bomb",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 1
+    },
+    {
+      "tick_cs": 2150,
+      "action": "jalapeno",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 2
+    },
+    {
+      "tick_cs": 5522,
+      "action": "ice_shroom",
+      "row": 2,
+      "col": 6.5,
+      "wave_index": 6
+    },
+    {
+      "tick_cs": 5552,
+      "action": "doom_shroom",
+      "row": 2,
+      "col": 7.4,
+      "wave_index": 6
+    },
+    {
+      "tick_cs": 6650,
+      "action": "cherry_bomb",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 7
+    },
+    {
+      "tick_cs": 8076,
+      "action": "jalapeno",
+      "row": 4,
+      "col": 6.0,
+      "wave_index": 7
+    }
+  ],
+  "final_score": 577.5,
+  "frames_or_moves": 8586,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+  "agent_id": "timing_search",
+  "verified_at": "2026-12-25T08:21:33.314870Z",
+  "verified_double_run": true,
+  "notes": "Double-run SHA-256 verified pvz_rhythm_micro run (no_cob_ch6_ice, timing_search, rhythm=ch6/I3, zero_loss=False).",
+  "extra": {
+    "level_id": "no_cob_ch6_ice",
+    "rhythm_label": "ch6/I3",
+    "proposition_ids": [
+      "prop_pe_no_cob",
+      "prop_rhythm_ch6",
+      "prop_rhythm_i3_c2u",
+      "prop_zero_loss"
+    ],
+    "won": true,
+    "zero_loss": false,
+    "tick_cs": 8586,
+    "kills": 54,
+    "total_spawned": 54,
+    "window_hits": 7,
+    "sun_remaining": 875,
+    "sun_spent": 1250,
+    "cob_shots": 0,
+    "ice_activations": 2,
+    "instant_uses": 8,
+    "plants_lost": 7,
+    "lawnmowers_lost": 0,
+    "score": 577.5,
+    "solver_meta": {
+      "impact_offset_cs": 100,
+      "ice_lead_offset_cs": 70,
+      "col_aim": 7.4,
+      "candidates_evaluated": 12
+    }
+  }
+}

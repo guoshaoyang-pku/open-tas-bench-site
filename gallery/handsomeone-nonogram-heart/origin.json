@@ -1,0 +1,250 @@
+{
+  "id": "handsomeone-nonogram-heart",
+  "title": "Nonogram · 10×10 爱心最小笔画",
+  "genre": "逻辑解谜 · 数织绘图",
+  "description": "HandsomeOne/Nonogram 原版 Canvas 游戏客户端（nonogram.Game）。基于 Kőnig 二分图最小笔画分解，用 10 次零重叠纵向拖画完成 10×10 爱心图案（优于逐行 11 笔基线）。",
+  "result": "10 次纵向拖画填满 62 格 · 20 条行列线索全绿通关",
+  "unit": "笔画",
+  "pixel": false,
+  "game_id": "ext_js_handsomeone_nonogram",
+  "run_file": "submissions/runs/ext_js_handsomeone_nonogram_10x10-classic_10x10_heart_tas_backtrack_konig_v1_seed42.json",
+  "run_sha256": "sha256:dec1d69d5337556ef703ce0a45af73c3283237d63421afd19c993a1a60fe96a7",
+  "source": "8940df6f986665da7a8ac77f453b03aee30c6171",
+  "determinism_hash": "sha256:9d8ed99f9bb8f99e63cf067f659122e3803b2b8ebf7caeb214106bbe8c98620d",
+  "observed_hash": "sha256:9d8ed99f9bb8f99e63cf067f659122e3803b2b8ebf7caeb214106bbe8c98620d",
+  "limitations": "离线页面直接加载上游预编译原版 docs/nonogram.min.js（未加载示例页外部 CDN 样式），每条榜单笔画通过真实 mousedown→mousemove→mouseup 拖动原版画布执行；终盘推进固定时钟使原版绿色通关对勾渐显至 100%。",
+  "coverage": "game",
+  "poster": 10,
+  "agent_id": "tas_backtrack_konig_v1",
+  "level_id": "10x10-classic_10x10_heart",
+  "rng_seed": 42,
+  "final_score": 10,
+  "frames_or_moves": 10,
+  "action_count": 10,
+  "basis": "native_canvas_drag_stroke_replay",
+  "hash_scope": "run identity, actions digest, final grid and line-correctness state digest, and stroke score",
+  "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "upstream_repo": "HandsomeOne/Nonogram",
+  "upstream_commit": "8940df6f986665da7a8ac77f453b03aee30c6171",
+  "upstream_license": "MIT",
+  "upstream_git_verified": true,
+  "pinned_files": {
+    "LICENSE.md": "sha256:86c5940d96da6f5b15c66623e3ad69704a8729aa05faf048b77d482e51c774e1",
+    "docs/nonogram.min.js": "sha256:36481e4c749bb0f89a8ba8da88a183eed15e42f1151936d11b4077a3f9c4d6e2",
+    "src/Game.ts": "sha256:7c34ad2b187e2fb705fe952d3684875d555e0ae0c0e46c8af32a6e38aa3ce6d4",
+    "src/Nonogram.ts": "sha256:d6db79a371b6d68fe5fd3765e13fa32a3b9b6c17965189555f8e3da36f711c72",
+    "src/colors.ts": "sha256:f4dd599b001ccb1f70ff55bbb74b7caaf825be1cb9a9904f7d1e30717f4a344d",
+    "src/status.ts": "sha256:73e91ad321a619e8525419f85776e4e24fff616916da01ce921fedc08e5fd63b"
+  },
+  "esbuild_bundle": null,
+  "chromium": "161.0.8219.4",
+  "viewport": {
+    "width": 720,
+    "height": 720
+  },
+  "device_scale_factor": 1,
+  "clip": {
+    "x": 16,
+    "y": 16,
+    "width": 660,
+    "height": 660
+  },
+  "remote_requests": [],
+  "page_errors": [],
+  "dual_run_identical": true,
+  "rounds": 2,
+  "steps": 10,
+  "states": 11,
+  "timeline_sha256": "sha256:4ccb1d4e576d3f6b9752df2e6b209edb8dce7fb648c1926be7ceccec2ddef9fa",
+  "timeline": [
+    {
+      "n": 0,
+      "action": null,
+      "filledCount": 0,
+      "rowsCorrect": 1,
+      "colsCorrect": 0,
+      "solved": false
+    },
+    {
+      "n": 1,
+      "action": "V:0:1-4",
+      "filledCount": 4,
+      "rowsCorrect": 1,
+      "colsCorrect": 1,
+      "solved": false
+    },
+    {
+      "n": 2,
+      "action": "V:1:0-5",
+      "filledCount": 10,
+      "rowsCorrect": 1,
+      "colsCorrect": 2,
+      "solved": false
+    },
+    {
+      "n": 3,
+      "action": "V:2:0-6",
+      "filledCount": 17,
+      "rowsCorrect": 1,
+      "colsCorrect": 3,
+      "solved": false
+    },
+    {
+      "n": 4,
+      "action": "V:3:1-7",
+      "filledCount": 24,
+      "rowsCorrect": 1,
+      "colsCorrect": 4,
+      "solved": false
+    },
+    {
+      "n": 5,
+      "action": "V:4:2-8",
+      "filledCount": 31,
+      "rowsCorrect": 1,
+      "colsCorrect": 5,
+      "solved": false
+    },
+    {
+      "n": 6,
+      "action": "V:5:2-8",
+      "filledCount": 38,
+      "rowsCorrect": 2,
+      "colsCorrect": 6,
+      "solved": false
+    },
+    {
+      "n": 7,
+      "action": "V:6:1-7",
+      "filledCount": 45,
+      "rowsCorrect": 3,
+      "colsCorrect": 7,
+      "solved": false
+    },
+    {
+      "n": 8,
+      "action": "V:7:0-6",
+      "filledCount": 52,
+      "rowsCorrect": 4,
+      "colsCorrect": 8,
+      "solved": false
+    },
+    {
+      "n": 9,
+      "action": "V:8:0-5",
+      "filledCount": 58,
+      "rowsCorrect": 6,
+      "colsCorrect": 9,
+      "solved": false
+    },
+    {
+      "n": 10,
+      "action": "V:9:1-4",
+      "filledCount": 62,
+      "rowsCorrect": 10,
+      "colsCorrect": 10,
+      "solved": true
+    }
+  ],
+  "selected_frames": [
+    {
+      "n": 0,
+      "text": "10×10 爱心初盘，右侧与底部的行列数字线索尚未点亮（底行 0 默认满足）",
+      "path": "gallery/handsomeone-nonogram-heart/000.png",
+      "sha256": "sha256:36c82df6aa64be2c008915c4c6f8da3b1f37d8d3d4a5271797e1f577c9a6e267",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:836f1581a1f07c9b6a547a3d7e60480a16be9ecef8d1e90b35d4f4e3e3d5499e"
+    },
+    {
+      "n": 1,
+      "text": "第 1 笔纵向拖画第 1 列 4 格，第 1 列线索 4 立即转绿",
+      "path": "gallery/handsomeone-nonogram-heart/001.png",
+      "sha256": "sha256:17180980d77a6f78ca2ddedc5c14f481d877857b531bf13a0227fd78f19301b7",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:e1a419a8e05cf67fc9cdd7f99f7c9503879284187d5752b59fca2b9cca139b58"
+    },
+    {
+      "n": 2,
+      "text": "第 2 笔纵向拖画第 2 列 6 格，累计填满 10/62 格",
+      "path": "gallery/handsomeone-nonogram-heart/002.png",
+      "sha256": "sha256:4e600c97ea3426d469f444250fb9611a4c1b009513af5ba7f883ced55f322950",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:1799de3aadb571e02bfc6d990ff74bdb4a9024317d8d1c60b2a5f7339e8f8d41"
+    },
+    {
+      "n": 3,
+      "text": "第 3 笔纵向拖画第 3 列 7 格，左半心瓣轮廓浮现（17/62 格）",
+      "path": "gallery/handsomeone-nonogram-heart/003.png",
+      "sha256": "sha256:4c8213dec772680fdbf3fa603d71cc1a4e579658753605da49e3703f7b9d59f4",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:0bfe1ae151a27ae45bd2345d67fd7cae3d97613b3680cb636e38e7f80b5694fe"
+    },
+    {
+      "n": 4,
+      "text": "第 4 笔纵向拖画第 4 列 7 格，累计填满 24/62 格",
+      "path": "gallery/handsomeone-nonogram-heart/004.png",
+      "sha256": "sha256:702c02fad4a9b86d1911a14541d41b49cd6ffde591162be1354086c70ae7edba",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:3012965b210158b0b104d39b57bd5a9529d0e3aa5eb29a79dc3b9621e9df53d9"
+    },
+    {
+      "n": 5,
+      "text": "第 5 笔纵向拖画第 5 列至底尖，左半边 5 列线索全部变绿（31/62 格）",
+      "path": "gallery/handsomeone-nonogram-heart/005.png",
+      "sha256": "sha256:421c3cf7a8e758ce02caf62d9fd1f22e197f2ff5c5917fae36a573959298593b",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:6594b450748792c0ab350aedb35e41205ad485acc210d288621ef1c54e1c92f5"
+    },
+    {
+      "n": 6,
+      "text": "第 6 笔越过中轴拖画第 6 列，底部心尖闭合（38/62 格）",
+      "path": "gallery/handsomeone-nonogram-heart/006.png",
+      "sha256": "sha256:7cf7bc6ecc86b89742fc087e78269dd9c10c1471d627b547672e1e8ea29f2535",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:0359e5cb1eda24d2c972178628006511bf27bab9d60ee7951a0115e4f2fc7d62"
+    },
+    {
+      "n": 7,
+      "text": "第 7 笔纵向拖画第 7 列 7 格，累计填满 45/62 格",
+      "path": "gallery/handsomeone-nonogram-heart/007.png",
+      "sha256": "sha256:d63fa422caea48eb3e6e627fc156290e630c43aaf31b82256666329eef7dd542",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:051e4bf423a86c5ee6bedd26927660954bcc8ab41f82561d588b01d76815441a"
+    },
+    {
+      "n": 8,
+      "text": "第 8 笔纵向拖画第 8 列 7 格，右半心瓣成型（52/62 格）",
+      "path": "gallery/handsomeone-nonogram-heart/008.png",
+      "sha256": "sha256:63cd558833ce2f9594da1f258460309101c13f6f752e0e4bcb0e140b5a3ec0b6",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:74e562b2150d2eeb6465ef910350ca1c87b4eb6000da707be36a83c9bdf7103c"
+    },
+    {
+      "n": 9,
+      "text": "第 9 笔纵向拖画第 9 列 6 格，9 列与 6 行线索已满足（58/62 格）",
+      "path": "gallery/handsomeone-nonogram-heart/009.png",
+      "sha256": "sha256:1fd079350697856b2ce427fb8324947d54f5e626359224b838f114cb93e0e11e",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:c2ea3d4c1e861514cd90e362ba9257687e950b5b08e74398225f0eef7b192541"
+    },
+    {
+      "n": 10,
+      "text": "第 10 笔完成第 10 列 4 格，62 格爱心与全部 20 条线索转绿，右下角浮现通关对勾",
+      "path": "gallery/handsomeone-nonogram-heart/010.png",
+      "sha256": "sha256:ef616f610276ed40a6e009241580960fa4f26fe3d97cefd2394d735f7ac12f7b",
+      "width": 660,
+      "height": 660,
+      "rgb_sha256": "sha256:2c16663c242d8c2f368dc564f69b8c16dfc8bd7ae82d7cdc22c2621fefa7375d"
+    }
+  ]
+}

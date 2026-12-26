@@ -1,0 +1,318 @@
+{
+  "game_id": "tatham-towers",
+  "run_file": "submissions/runs/ext_tatham_hard_v2_towers_solver.json",
+  "run_sha256": "sha256:72dce43d8c4a30205472b2e813c7914469fafaf7f65ff88a03945d5d6e423fbf",
+  "source": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "determinism_hash": "sha256:5e1aab42cac93fffe09f891dbe84b1437ee49066d1ac608db134a47c429f1504",
+  "observed_hash": "sha256:5e1aab42cac93fffe09f891dbe84b1437ee49066d1ac608db134a47c429f1504",
+  "limitations": "按榜单解答顺序展开棋盘，序号按已读项计，不表示求解器的搜索过程。7 个给定高度不重复填写。第 63 项完成，最后一项读到原有的 3。",
+  "frames": [
+    {
+      "n": 0,
+      "text": "7 座楼已有高度，四周留下 19 个观察点",
+      "path": "gallery/tatham-towers/000000.png",
+      "sha256": "sha256:91ae9bfb6f13414cba41a283bd4802dd35378d817cc71c0f510fbed252e09ded"
+    },
+    {
+      "n": 8,
+      "text": "第一行从左数第 5 座楼高 8 层",
+      "path": "gallery/tatham-towers/000008.png",
+      "sha256": "sha256:d628efed901edf574456fbf6a1f9486cdff153ac429b0d6f81ded0f30e847e27"
+    },
+    {
+      "n": 16,
+      "text": "两行排完，全盘已知 20 个高度",
+      "path": "gallery/tatham-towers/000016.png",
+      "sha256": "sha256:bbbae303b4a12ec2edb26d9f99d4db5989df38344f6fcf40e86ef014718bc6ba"
+    },
+    {
+      "n": 24,
+      "text": "第三行最左侧是 8 层高楼",
+      "path": "gallery/tatham-towers/000024.png",
+      "sha256": "sha256:968716128df1be7bd90bbd9ea0437e261157af97f19bc36d8d9ecd36d2349ccc"
+    },
+    {
+      "n": 32,
+      "text": "上半盘排满，35 座楼高度已定",
+      "path": "gallery/tatham-towers/000032.png",
+      "sha256": "sha256:356db56a016ed4ba4f926dc582c2c181201b8dc6965a9b2063200c501adef860"
+    },
+    {
+      "n": 40,
+      "text": "第五行写满，还差 22 座楼",
+      "path": "gallery/tatham-towers/000040.png",
+      "sha256": "sha256:ff23bfd4931fd16c61532b40b1eefc1d2afad3a6ded6eb7e0fbdce50085300a7"
+    },
+    {
+      "n": 48,
+      "text": "第六行补齐，已知 49 个高度",
+      "path": "gallery/tatham-towers/000048.png",
+      "sha256": "sha256:7091c9a5ade1487eaeccc492bfffc93fc5591900d6e58aa6ab58abb1d7eace2a"
+    },
+    {
+      "n": 56,
+      "text": "倒数第二行排完，只剩 7 个空位",
+      "path": "gallery/tatham-towers/000056.png",
+      "sha256": "sha256:e262c0ca12068bc9d5e521d32c2cef58417fc71ac86eae6e008720c5a261eba1"
+    },
+    {
+      "n": 64,
+      "text": "所有楼高确定，从 19 个观察点看到的数量都正确",
+      "path": "gallery/tatham-towers/000064.png",
+      "sha256": "sha256:9db70ea9cac58000803af103a6c7c33f9f0af4727ec7006a6a4313d6e6323fee"
+    }
+  ],
+  "version": "wave77-tatham-1",
+  "scope": "game",
+  "category": "logic",
+  "level_id": "8du-seed42",
+  "rng_seed": 42,
+  "final_score": 1.0,
+  "frames_or_moves": 64,
+  "metric_label": "solved (1=verified)",
+  "agent_id": "tatham_native_c_solver:towers",
+  "tick_rate_hz": 0.0,
+  "actions_sha256": "sha256:01370bb7a660c00e6c678cdd5f5a9f322f859526046e3e3c61816a8bd8235b31",
+  "frame_indexing": "0 is the original board. n counts submitted items consumed, not elapsed time. Only selected static board frames are retained.",
+  "capture": {
+    "upstream": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game": "towers.c",
+    "tile_size": 96,
+    "renderer": "thegame.redraw -> drawing.c -> unmodified osx.m osx_drawing -> NSBitmapImageRep PNG",
+    "host": "Offscreen macOS board only. No window, status bar, overlays, animation, resizing, or audio.",
+    "sources": {
+      "LICENCE": "sha256:324cba4984cf02666dec301689f11806c75cee0bdef56bc81a5bdc75667dd68b",
+      "puzzles.but": "sha256:0cbce8611cc3650c47c65893b54dfc540fdc6cb2b5f5bf6b2a0e3c687266c6fd",
+      "osx.m": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+      "puzzles.h": "sha256:cbab21a296ac9cf315a1029adaf2d8d659a4f6b49a533d7b9188a542699b8bc4",
+      "grid.h": "sha256:942b62090bffa7ce5e0bb2e8b837709d761ba556a69faa5ff8667cea7f4c0dbb",
+      "latin.h": "sha256:e13e734b6c32fe61b47bf75707f9ac40171277d2d98ae855c9546204de16f1b2",
+      "loopgen.h": "sha256:a2cad17dbd3d7ebaac08024e2c8ab25fb649126b77e73b0e0188a3bb0eb43074",
+      "maxflow.h": "sha256:1047b0753de76ea87635744407fe801db696bf9e8f00fd7600b32b70919ff1d9",
+      "penrose.h": "sha256:ce4daea205a488116cc7427f35992f30823494a482a99815fdaadad2a02fa105",
+      "tree234.h": "sha256:5e10292e64c441eb445212b162c15d8f03e5ab5839b70891837783103c36a5fb",
+      "dominosa.c": "sha256:efac04365b2af87c7e5f5ea92b338ad7e39b1d65fd72133ccdb7e5398bb59d0a",
+      "fifteen.c": "sha256:c432e60d9b510959ca14bb73de245fc92b8d29e828cab71a4d40b83e56ad9584",
+      "filling.c": "sha256:cc0e903b1057c2e02d4b49a04350d8cccd1472c60b07b99bc55a258f7c75bbe2",
+      "galaxies.c": "sha256:4eb329b3cd3d668f302273f2f28d98f0a0f7bd96e3af005b67b313bf525f20e6",
+      "keen.c": "sha256:d747955c0892dd70173638a0b23ab7ba5e5d013319cfd8d1c423f00c806d9c9a",
+      "lightup.c": "sha256:851cd01790429d70a769e860b859d142fb43abb47725fc92a616b72fe5209347",
+      "loopy.c": "sha256:03fd5c4886b65415fc5adb667378f40434d632f5ec097f8886268054f83c9336",
+      "magnets.c": "sha256:83602ecac2e5c4ce530df90ebf8fdc92463381685e0570895890b102111ed1b1",
+      "map.c": "sha256:7e1b9ff5aeeeb925af389f4d686210afe08621c16ac6500f9052f5c16eaa7749",
+      "netslide.c": "sha256:e80057cd74ee8b4e98c730ead7ede44db99362adede9753148132b6da8a49266",
+      "pattern.c": "sha256:4ec6b525708114e13f771c39a722253e7f430a9bf944eea63049b191ce193b00",
+      "range.c": "sha256:a0ca26648552c68253e0ae9bd215c54869636e9e95a655b1d43a3d008cab0aae",
+      "rect.c": "sha256:b95c463875ccec0cd245fafd91bdb6e4bd0a9a00dd2d3963ee9fbe80e29c8a73",
+      "signpost.c": "sha256:1ddcd71cae25048fb4f7c4e2db03a55cae32e17850ab54fb7e6494c8f0bc8749",
+      "singles.c": "sha256:e4f905a2b62a562fa50971cfd1bcd4ff5fb75256083fd75594eaf8c9ffc1d2b2",
+      "sixteen.c": "sha256:08690df6b7a690b92c05ad5c53620fb18db51ab3918cb9dce8c99fac399a88bb",
+      "slant.c": "sha256:a14d06a706f9844a444938048f2873bf46a3b542afa0c587bda776f85730e42b",
+      "solo.c": "sha256:d0e269ba9eb7568859391a63794748ad0e04890f6b435bd58b5bd4617c5eb7c7",
+      "tents.c": "sha256:c5bb1b7bc496987fe97180eb5eb0195590f07d53f049e9e871b62504f759c5ee",
+      "towers.c": "sha256:684f556c2d7b1ec5fd5bad3dfca93244fb4d54d389f14838059d5efd67a15f6e",
+      "twiddle.c": "sha256:046be651dbe78739029a5d06e7c31c6edc28d3f7e0fc1cbb06137cff86a049b9",
+      "undead.c": "sha256:d50bd281415d7ea3ab4efd2a394004c831358d3dedbea24fb21e74e3716c67bf",
+      "unequal.c": "sha256:f97472a4f9746539a18b8ba217881eea92569055c312345acebec29eda7355b7",
+      "unruly.c": "sha256:5ce85132a063a76f6ee518e57ef7046bca9a5fd42265a07df45d6d20a24e83a1",
+      "combi.c": "sha256:173c71a2c50039fb1b55da2cbeb8374398840c0a1e8e6bd36455069c2d45229f",
+      "divvy.c": "sha256:ae4f4cfa0016d9a76927d55a8af91c82b93b01ca1dba1865112e920ed0ad5ac5",
+      "drawing.c": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+      "dsf.c": "sha256:59b093fd40d4cf15989a9b5d40b61dcff752064b2c8e7d702538abc329ed50d7",
+      "grid.c": "sha256:d383c2a668f84ceacacf94a7669c20b086cb7ed81196075dffce1be5e633f23b",
+      "latin.c": "sha256:42b917023a1072503ec4cf9d84dbebc9f11bdd92717d0005a9a3db1b46006778",
+      "laydomino.c": "sha256:4f201decc7d723162bfbbd11b7712766284b0ab463f97be16d90f31d88f49618",
+      "loopgen.c": "sha256:8b36b795aa9a366c6dc937e10471504d2a70003a64a37b7a0badf2275cf67459",
+      "malloc.c": "sha256:9c4679518839e14b21e1dbc8c59481231f19f7b289f6a9617ff383930fd93169",
+      "maxflow.c": "sha256:dcaba4949492d92a89e3deed37ea9ed8e1de0cb243c5691c06e9f58b30dd574a",
+      "misc.c": "sha256:f072026914a0ddda8ef9d2f5ce67cd8ef823757f2176664b2bbf15f6d22de0f4",
+      "nullfe.c": "sha256:0931d3f1bdfc90ac3dde3beed1d02be894ebf5dbcfc34eca6699b7f4d431c107",
+      "penrose.c": "sha256:6bb84acaf0cd2809a6c51786cd67d481dc448325ebf0c7fe3c1110146ce97a39",
+      "random.c": "sha256:98b88773a03fdf5b02fa27ecfe96cd3383cc7d275bf58640890bfe628025e1ab",
+      "tree234.c": "sha256:25059d70746e8eb819494b551c6b76120eea86f7a62ac5770084490f09b77c49"
+    },
+    "osx_extracted_sections_sha256": "sha256:e7f1b669f086ea11c4a9cdbfd2df4e7f70f3eb12f1d08993b8c1d4c75ea1c8e2",
+    "scripts": {
+      "run.sh": "sha256:772ff12b2db76ce3086534caf4be1d4decf8c2f632b19a81d191ed813d79ec1b",
+      "core.py": "sha256:47d95ac34aa5cb887731933d51f09178d0be73ea21201e28ec3385571ffcbd79",
+      "capture.m": "sha256:b2e8acfc8e6f47415ed3b4df751396c63850849b02e5393e252ef2c3cf8a8dd9",
+      "inspect.c": "sha256:f7c2d791bb492667ee24ccbbca6a29e2e9a1173143d0aa03f143e61b16e80da9",
+      "playback.py": "sha256:55959ff099df2e509161b4e60857b95f1293a3354ba7a33db1bbe4c097bd29ec",
+      "judge.py": "sha256:2090a14e9489cc11985fef1e3657fc3919b5ae19e93f3cfcf421f1d53a9527ec",
+      "editorial.py": "sha256:577fdecb0d4bec3dc397fd0609356b26a49c5c01e9467856118e1297d2d7a3b9",
+      "picks.py": "sha256:37e03834b0187c58b8d5eb0b379fa53f3ca64013ba457c9503c7904ea6c62ea7",
+      "reproduce.py": "sha256:da013185ed185f087dc80996a4bbc79932b858eabbc5490fd13eb99f5a0bf144",
+      "visual-review.json": "sha256:fc67777fe149de2fc1604d37f9c5422554bb0f9ac509de7440cc512657559301"
+    },
+    "licence": "This software is copyright (c) 2004-2014 Simon Tatham.\n\nPortions copyright Richard Boulton, James Harvey, Mike Pinna, Jonas\nKölker, Dariusz Olszewski, Michael Schierl, Lambros Lambrou, Bernd\nSchmidt, Steffen Bauer, Lennard Sprong and Rogier Goossens.\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation files\n(the \"Software\"), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge,\npublish, distribute, sublicense, and/or sell copies of the Software,\nand to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS\nBE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\nACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "adapter_replay": {
+    "reference_solver_hash": "sha256:5e1aab42cac93fffe09f891dbe84b1437ee49066d1ac608db134a47c429f1504",
+    "reference_solver_run": "submissions/runs/ext_tatham_hard_v2_towers_solver.json",
+    "reference_run_sha256": "sha256:72dce43d8c4a30205472b2e813c7914469fafaf7f65ff88a03945d5d6e423fbf",
+    "params": "8du",
+    "game_id_str": "8:2/3/2/4///3//4///3/5//2/////4//4/2//2//4/3/4/2/2/5,c1b3e4m4i2g6r3",
+    "generator_sha256": "sha256:f9fb6caf9cd5b7bea0ed45ab922e4f642b61dab3e3396de5803eee4683f27d46",
+    "alt_seed_99_sha256": "sha256:4584b29c6da4608f8f11005ef6e3de8b378e7d78e0f84f8f29590894e2baeb0f",
+    "solution_sha256": "sha256:96339fdd83046426fdc10258e056d95b9c0eece14f7f016f0421957ccceff88a",
+    "solution_bytes": 65,
+    "reference_original_status": 0,
+    "reference_solution_status": 1,
+    "native_pipeline_repeats": 2,
+    "repository_binary_stdout_equal": true,
+    "adapter_files": {
+      "harness/adapters/ext_tatham_hard_v2/run_and_verify.py": "sha256:4d944221cb5358a4106ca0b8d9491bee9985de7b6d1202d4e30ddf6b5c9171d3",
+      "harness/adapters/ext_tatham_b3/headless_gen.c": "sha256:244551cdc4b87816ae37cfdb424b0d53bdd0647f322d9fc7160bbd2628d08b72",
+      "harness/adapters/ext_tatham_b3/bin/towers_gen": "sha256:c3f5d69c4bf10a8759e352778808429dcdbd1df98c661c41e7f97466e440d920",
+      "harness/adapters/ext_tatham_b3/bin/towerssolver": "sha256:00d4ef40a172312abd50f67be191e2b22cc0767a86f0386e3a0f92e9fae43fdd"
+    },
+    "observed_hash": "sha256:5e1aab42cac93fffe09f891dbe84b1437ee49066d1ac608db134a47c429f1504",
+    "hash_scope": "standalone native solver stdout for exact GAME_ID (separate from generation and solution token order)",
+    "selected_actions_match": true,
+    "replay_mode": "cell_expansion",
+    "method": "Read solution in row order, skip givens and apply individual native cell moves. Compare full native solution and expanded final board and PNG.",
+    "state_count": 65,
+    "render_repeats": 2,
+    "first_status_one": 63,
+    "final_status": 1,
+    "final_metrics": {
+      "n": 64,
+      "filled": 64
+    },
+    "independent_checks": {
+      "latin_lines": 16,
+      "sightlines": 19
+    },
+    "native_move_count": 57,
+    "native_tsv_sha256": "sha256:c876884394d33aca39b35d7ae7c0faaf44a2c2b5ab59992e73c8a26029ba2d9c",
+    "state_jsonl_sha256": "sha256:354d2869c10586c89bc617198fee6cbc4efd6bc4d475aa1ecf34e83024636c35",
+    "raw_solution_status": 1,
+    "full_solution_board_and_png_equal": true,
+    "selected_pngs_and_observations_identical": true
+  },
+  "frame_checks": [
+    {
+      "n": 0,
+      "status": 0,
+      "metrics": {
+        "n": 0,
+        "filled": 7
+      },
+      "board_sha256": "sha256:7bf6e69fab7620321e4f4c9d9eb9ced12cdc263f4b3b0373de6a00d654180770",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:864e31a50cc9286bd7116a8ac6d94a1fd4acf03908ed1eb4e4bfa857de766639",
+      "last_input": null
+    },
+    {
+      "n": 8,
+      "status": 0,
+      "metrics": {
+        "n": 8,
+        "filled": 13
+      },
+      "board_sha256": "sha256:af95495bceb5a27f304fd6fef8c69294202fc33d6f518881975c317c2140f109",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:c4da23fd555212ab12aff643e02551e6ebd42a2381ddc46d4cee8209065725dc",
+      "last_input": "6"
+    },
+    {
+      "n": 16,
+      "status": 0,
+      "metrics": {
+        "n": 16,
+        "filled": 20
+      },
+      "board_sha256": "sha256:409643cc776afbb5d515d41c1fd3be9ab3036d171ff827f646d6ecdd72ad0fa6",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:7034061e72c1cf7bf9e8f32ae62c1e776346af53522cfdd205e4b80aec15f48f",
+      "last_input": "8"
+    },
+    {
+      "n": 24,
+      "status": 0,
+      "metrics": {
+        "n": 24,
+        "filled": 28
+      },
+      "board_sha256": "sha256:fd81a518ce10180f0551ecad46e09d73b01c01d6b2ceb795e59cdb24abe1a6a5",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:8b33ea4aea0963d8bb23b5268d4dfa780b43087c92e9ffe5ed9c5c95da6f7365",
+      "last_input": "1"
+    },
+    {
+      "n": 32,
+      "status": 0,
+      "metrics": {
+        "n": 32,
+        "filled": 35
+      },
+      "board_sha256": "sha256:f9cadfc878f1e8384aacc715e36658894bf43fc5432cf4053be82e1eac85ce6b",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:992e0f422e8de15245e6bb65adbd9722ae6c9ff2c1afe48c42a3c68d16a54b7b",
+      "last_input": "5"
+    },
+    {
+      "n": 40,
+      "status": 0,
+      "metrics": {
+        "n": 40,
+        "filled": 42
+      },
+      "board_sha256": "sha256:39b0a0c74ad027c9ae284f9888eda954d7b1df5f13790bd99fa27490b689932f",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:4b7768fdfeca2b53c6cec43e634e9fc5d14e5f4979b71b11767e6730a1e278a7",
+      "last_input": "4"
+    },
+    {
+      "n": 48,
+      "status": 0,
+      "metrics": {
+        "n": 48,
+        "filled": 49
+      },
+      "board_sha256": "sha256:47e133f3b0a62a24d2cae02e705e6f69de8a4dc74f883218beaeda3770384eaf",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:57d61ba5187a86bcc580b9d9804fbb4eb1c7f9db2e4f0b7a4adb0c631c49576d",
+      "last_input": "2"
+    },
+    {
+      "n": 56,
+      "status": 0,
+      "metrics": {
+        "n": 56,
+        "filled": 57
+      },
+      "board_sha256": "sha256:38a47b577a3c34e7b85c759ff917a6bdf3851d21a1e1776c1db4ecf85c5293d2",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:30bc14e96010535d70f5293242119ae503d114d970d84c46ddad84cb49b72984",
+      "last_input": "7"
+    },
+    {
+      "n": 64,
+      "status": 1,
+      "metrics": {
+        "n": 64,
+        "filled": 64
+      },
+      "board_sha256": "sha256:0f1496a8007d0cd4e0ffc478f813fa7e9676d583e29af7767a189d1ec078d2ef",
+      "width": 984,
+      "height": 984,
+      "rgba_sha256": "sha256:d42049854d2f8ec68cd750768d542d13960ec369c2fae0a42ee8af9d349e5c32",
+      "last_input": "3"
+    }
+  ],
+  "visual_review": {
+    "n": 32,
+    "note": "侧面高度线与外圈数字清晰，题面黑字和填写绿字有区别",
+    "sha256": "sha256:356db56a016ed4ba4f926dc582c2c181201b8dc6965a9b2063200c501adef860"
+  }
+}

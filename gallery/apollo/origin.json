@@ -1,0 +1,1017 @@
+{
+  "game_id": "ext_js_asteroidal_lander",
+  "run_file": "submissions/runs/ext_js_asteroidal_lander_tas_fuel_opt_seed99.json",
+  "frames": [
+    "lander/tick-0001.png",
+    "lander/tick-0055.png",
+    "lander/tick-0180.png",
+    "lander/tick-0419.png",
+    "lander/tick-0542.png",
+    "lander/tick-0750.png",
+    "lander/tick-0897.png",
+    "lander/tick-1190.png",
+    "lander/tick-1550.png",
+    "lander/tick-1636.png",
+    "lander/tick-1734.png",
+    "lander/tick-1761.png",
+    "lander/tick-1845.png",
+    "lander/tick-1998.png"
+  ],
+  "source": "https://github.com/benburrill/asteroidal-lander/tree/27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "matched": true,
+  "representative_frame": "lander/tick-1734.png",
+  "limitations": [
+    "The benchmark supplies seeded terrain noise in place of open-simplex-noise and sets the initial heading. The stock random map will differ.",
+    "The native loop draws the stabilized landing before the restart screen. The benchmark computes the score from remaining fuel. The game HUD only shows telemetry."
+  ],
+  "run_sha256": "sha256:2d479a55b4b44dfea0ba88c47b11ba6019a293556249b5b2e8e0a1df6abf1b47",
+  "repo_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "adapter_sha256": "sha256:9c1b75a4fac8eff342f18f82a282cdeac6c4513ace50e7c33bcb6b4bdfc32866",
+  "archive_sha256": "sha256:2a2a7907828aa86ad608ede0906de7ecab130d62892836de22e66da99517e18f",
+  "source_commit": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "license": "MIT",
+  "leaderboard_generated_at": "2026-12-26T03:06:35+00:00",
+  "level_id": "asteroidal_lander_cool_spot",
+  "rng_seed": 99,
+  "tick_rate_hz": 60,
+  "frames_or_moves": 1998,
+  "final_score": 6337,
+  "determinism_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+  "verified_double_run": true,
+  "outcome": "landed_cool_spot",
+  "damage": 0,
+  "adapter_result": {
+    "outcome": "landed_cool_spot",
+    "landed": true,
+    "crashed": false,
+    "cool_spot": true,
+    "pad_idx": 158,
+    "damage": 0,
+    "ticks": 1998,
+    "time_elapsed_ms": 33300,
+    "remaining_fuel_pct": 63.3661,
+    "fuel_used_pct": 36.6339,
+    "impact_velocity": 0.04414852,
+    "final_speed": 2.276e-05,
+    "final_omega": -3.8549e-07,
+    "final_align_dot": 1,
+    "final_pos": [
+      1463.8879,
+      -5427.5539
+    ],
+    "final_vel": [
+      -1e-05,
+      -2.1e-05
+    ],
+    "final_theta": 4.979194,
+    "determinism_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+    "trace_len": 1998,
+    "score": 6337
+  },
+  "adapter_hashes": [
+    "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+    "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0"
+  ],
+  "browser_hashes": [
+    "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+    "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0"
+  ],
+  "browser_scores": [
+    6337,
+    6337
+  ],
+  "browser_terminal": {
+    "scene": "GameOverScene",
+    "stable": true,
+    "frames": 1998
+  },
+  "all_selected_pngs_byte_identical": true,
+  "render": "src/main.js AsteroidalLander.draw + upstream GameLoop, Ship, Asteroid, StarField",
+  "browser": "161.0.8219.4",
+  "node": "v26.3.0",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "state_columns": [
+    "x",
+    "y",
+    "vx",
+    "vy",
+    "theta",
+    "omega",
+    "fuel",
+    "scene_transition"
+  ],
+  "initial": [
+    0,
+    -6533.46958946145,
+    0.2142834797996138,
+    0,
+    1.164681929687652,
+    0,
+    1,
+    false
+  ],
+  "samples": [
+    {
+      "tick": 1,
+      "file": "lander/tick-0001.png",
+      "sha256": "sha256:d1d98d64dcf11bcac826d573fe355950f95fa28ea541dd963d1ed912995023f2",
+      "action": "R",
+      "state": [
+        3.5713913299935633,
+        -6533.467637231343,
+        0.2142834797996138,
+        0.00011713380638544825,
+        1.1647652630209855,
+        5e-06,
+        0.9999444444444444,
+        false
+      ]
+    },
+    {
+      "tick": 55,
+      "file": "lander/tick-0055.png",
+      "sha256": "sha256:2aa7d2a582fae926e71aac793390018ee265db292f4f2a3b05175beab3c30af0",
+      "action": "R",
+      "state": [
+        196.39694278327528,
+        -6530.463361264071,
+        0.2141884024096871,
+        0.006441467126109597,
+        1.2930152630209855,
+        0.0002750000000000004,
+        0.9969444444444427,
+        false
+      ]
+    },
+    {
+      "tick": 180,
+      "file": "lander/tick-0180.png",
+      "sha256": "sha256:f1699a151701fc19ec936f5302ac9f2293ef3918c76a42598455417572617cc2",
+      "action": "L",
+      "state": [
+        641.8136638908751,
+        -6501.692702017373,
+        0.21325274679508485,
+        0.021050924952401313,
+        2.450681929687654,
+        0.0006200000000000013,
+        0.9899999999999944,
+        false
+      ]
+    },
+    {
+      "tick": 419,
+      "file": "lander/tick-0419.png",
+      "sha256": "sha256:d660e9b6855fe3582dbd07ece039e4bf0d80ec8d2a3ce0240d575f4f8b06ada4",
+      "action": "UL",
+      "state": [
+        1457.5955421523652,
+        -6364.582072603504,
+        0.16525883231400706,
+        0.044437224460178996,
+        3.275848596354322,
+        6.500000000000001e-05,
+        0.9352222222222106,
+        false
+      ]
+    },
+    {
+      "tick": 542,
+      "file": "lander/tick-0542.png",
+      "sha256": "sha256:28e2820893fdcedaa257ae72721b87682f0581692702d0b50ff8d3469d0ec10f",
+      "action": "UR",
+      "state": [
+        1709.6210187093711,
+        -6274.690546647951,
+        0.08173655653750585,
+        0.040877264112775036,
+        3.459098596354324,
+        0.00012,
+        0.887388888888878,
+        false
+      ]
+    },
+    {
+      "tick": 750,
+      "file": "lander/tick-0750.png",
+      "sha256": "sha256:566a4984f3edd62a07a6a4ba74c552a5fc192d38c1e50cab98535a0a88fbe915",
+      "action": "R",
+      "state": [
+        1935.5330287917839,
+        -6107.559245535918,
+        0.060869664110168496,
+        0.05988294824842292,
+        3.907765263020988,
+        8e-05,
+        0.8684999999999835,
+        false
+      ]
+    },
+    {
+      "tick": 897,
+      "file": "lander/tick-0897.png",
+      "sha256": "sha256:f28c67799e126af1161ea063d4f3e4fe163784eae70f4e5024c9130850260755",
+      "action": "U",
+      "state": [
+        2035.2590247017022,
+        -5982.870455748942,
+        0.007271882607849623,
+        0.02839129389263722,
+        3.935848596354322,
+        1.1858461261560205e-20,
+        0.8129999999999853,
+        false
+      ]
+    },
+    {
+      "tick": 1190,
+      "file": "lander/tick-1190.png",
+      "sha256": "sha256:0d33dd1aef292ae58f17d5a9c972447f096c4a81bdd6aff2db461975a2812cf4",
+      "action": "L",
+      "state": [
+        1870.9970850715056,
+        -5932.294274858665,
+        -0.04550733106742209,
+        0.021843239533284483,
+        4.534181929687656,
+        6.500000000000001e-05,
+        0.7719444444444264,
+        false
+      ]
+    },
+    {
+      "tick": 1550,
+      "file": "lander/tick-1550.png",
+      "sha256": "sha256:5bbb30713bd628cac235d3396326c3f320521b2c8750956ed22c01b5bcb339b7",
+      "action": "UL",
+      "state": [
+        1566.3668567887776,
+        -5667.429897110284,
+        -0.03407404772249665,
+        0.05938206764992271,
+        6.009348596354349,
+        0.000115,
+        0.7187777777777491,
+        false
+      ]
+    },
+    {
+      "tick": 1636,
+      "file": "lander/tick-1636.png",
+      "sha256": "sha256:9c222ca0787b06e2eb6df9ef8f05496f122cbcc9bd540939e216ded5f91d7ff3",
+      "action": "UL",
+      "state": [
+        1530.972125273247,
+        -5577.820252831086,
+        -0.02383577583248983,
+        0.06779535881519477,
+        5.862431929687682,
+        -0.0003150000000000005,
+        0.6797222222221915,
+        false
+      ]
+    },
+    {
+      "tick": 1734,
+      "file": "lander/tick-1734.png",
+      "sha256": "sha256:1a794a85b3168bbe08cee9bd8b77d1a9cb317528c85282e01d8b64ee03a923df",
+      "action": "UR",
+      "state": [
+        1490.1461641609867,
+        -5457.0886591794015,
+        -0.022876365810744,
+        0.07447516990941126,
+        5.1900152630210155,
+        -0.0003150000000000005,
+        0.6515499999999661,
+        false
+      ]
+    },
+    {
+      "tick": 1761,
+      "file": "lander/tick-1761.png",
+      "sha256": "sha256:93ea2f4973948494175d52d27268f6d190c7d9239e6cfc2080dbc4b006e6e27f",
+      "action": "UR",
+      "state": [
+        1481.278722397362,
+        -5426.642747166471,
+        -0.020778684311989398,
+        0.019974547274181517,
+        5.067431929687681,
+        -0.0007827809944881529,
+        0.6399944444444101,
+        false
+      ]
+    },
+    {
+      "tick": 1845,
+      "file": "lander/tick-1845.png",
+      "sha256": "sha256:c21d53bd32a431861ee0b5b3b17ced9b31a084240c89e02cb33eeccafb077d20",
+      "action": "D",
+      "state": [
+        1474.733172259947,
+        -5433.670875445198,
+        -0.004566804199632127,
+        -0.0018152241115230877,
+        4.98084933938227,
+        2.39858602079859e-06,
+        0.6356611111110744,
+        false
+      ]
+    },
+    {
+      "tick": 1998,
+      "file": "lander/tick-1998.png",
+      "sha256": "sha256:d10121bc213817b487c8b95ae6df4e2b30e3b9fb94bfb6d9f8f7dc92644f3bb0",
+      "action": "D",
+      "state": [
+        1463.8878646021603,
+        -5427.553905179205,
+        -9.536567295144432e-06,
+        -2.066685736907519e-05,
+        4.979193523985846,
+        -3.8549417472026493e-07,
+        0.6336611111110733,
+        true
+      ]
+    }
+  ],
+  "receipt": "lander/receipt.json",
+  "reproduce": "./reproduce.sh /absolute/path/to/open-tas-bench",
+  "games": [
+    {
+      "game_id": "ext_js_asteroidal_lander",
+      "run_file": "submissions/runs/ext_js_asteroidal_lander_tas_fuel_opt_seed99.json",
+      "frames": [
+        "lander/tick-0001.png",
+        "lander/tick-0055.png",
+        "lander/tick-0180.png",
+        "lander/tick-0419.png",
+        "lander/tick-0542.png",
+        "lander/tick-0750.png",
+        "lander/tick-0897.png",
+        "lander/tick-1190.png",
+        "lander/tick-1550.png",
+        "lander/tick-1636.png",
+        "lander/tick-1734.png",
+        "lander/tick-1761.png",
+        "lander/tick-1845.png",
+        "lander/tick-1998.png"
+      ],
+      "source": "https://github.com/benburrill/asteroidal-lander/tree/27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+      "matched": true,
+      "representative_frame": "lander/tick-1734.png",
+      "limitations": [
+        "The benchmark supplies seeded terrain noise in place of open-simplex-noise and sets the initial heading. The stock random map will differ.",
+        "The native loop draws the stabilized landing before the restart screen. The benchmark computes the score from remaining fuel. The game HUD only shows telemetry."
+      ],
+      "run_sha256": "sha256:2d479a55b4b44dfea0ba88c47b11ba6019a293556249b5b2e8e0a1df6abf1b47",
+      "repo_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+      "adapter_sha256": "sha256:9c1b75a4fac8eff342f18f82a282cdeac6c4513ace50e7c33bcb6b4bdfc32866",
+      "archive_sha256": "sha256:2a2a7907828aa86ad608ede0906de7ecab130d62892836de22e66da99517e18f",
+      "source_commit": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+      "license": "MIT",
+      "leaderboard_generated_at": "2026-12-26T03:06:35+00:00",
+      "level_id": "asteroidal_lander_cool_spot",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "frames_or_moves": 1998,
+      "final_score": 6337,
+      "determinism_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+      "verified_double_run": true,
+      "outcome": "landed_cool_spot",
+      "damage": 0,
+      "adapter_result": {
+        "outcome": "landed_cool_spot",
+        "landed": true,
+        "crashed": false,
+        "cool_spot": true,
+        "pad_idx": 158,
+        "damage": 0,
+        "ticks": 1998,
+        "time_elapsed_ms": 33300,
+        "remaining_fuel_pct": 63.3661,
+        "fuel_used_pct": 36.6339,
+        "impact_velocity": 0.04414852,
+        "final_speed": 2.276e-05,
+        "final_omega": -3.8549e-07,
+        "final_align_dot": 1,
+        "final_pos": [
+          1463.8879,
+          -5427.5539
+        ],
+        "final_vel": [
+          -1e-05,
+          -2.1e-05
+        ],
+        "final_theta": 4.979194,
+        "determinism_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+        "trace_len": 1998,
+        "score": 6337
+      },
+      "adapter_hashes": [
+        "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+        "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0"
+      ],
+      "browser_hashes": [
+        "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+        "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0"
+      ],
+      "browser_scores": [
+        6337,
+        6337
+      ],
+      "browser_terminal": {
+        "scene": "GameOverScene",
+        "stable": true,
+        "frames": 1998
+      },
+      "all_selected_pngs_byte_identical": true,
+      "render": "src/main.js AsteroidalLander.draw + upstream GameLoop, Ship, Asteroid, StarField",
+      "browser": "161.0.8219.4",
+      "node": "v26.3.0",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "state_columns": [
+        "x",
+        "y",
+        "vx",
+        "vy",
+        "theta",
+        "omega",
+        "fuel",
+        "scene_transition"
+      ],
+      "initial": [
+        0,
+        -6533.46958946145,
+        0.2142834797996138,
+        0,
+        1.164681929687652,
+        0,
+        1,
+        false
+      ],
+      "samples": [
+        {
+          "tick": 1,
+          "file": "lander/tick-0001.png",
+          "sha256": "sha256:d1d98d64dcf11bcac826d573fe355950f95fa28ea541dd963d1ed912995023f2",
+          "action": "R",
+          "state": [
+            3.5713913299935633,
+            -6533.467637231343,
+            0.2142834797996138,
+            0.00011713380638544825,
+            1.1647652630209855,
+            5e-06,
+            0.9999444444444444,
+            false
+          ]
+        },
+        {
+          "tick": 55,
+          "file": "lander/tick-0055.png",
+          "sha256": "sha256:2aa7d2a582fae926e71aac793390018ee265db292f4f2a3b05175beab3c30af0",
+          "action": "R",
+          "state": [
+            196.39694278327528,
+            -6530.463361264071,
+            0.2141884024096871,
+            0.006441467126109597,
+            1.2930152630209855,
+            0.0002750000000000004,
+            0.9969444444444427,
+            false
+          ]
+        },
+        {
+          "tick": 180,
+          "file": "lander/tick-0180.png",
+          "sha256": "sha256:f1699a151701fc19ec936f5302ac9f2293ef3918c76a42598455417572617cc2",
+          "action": "L",
+          "state": [
+            641.8136638908751,
+            -6501.692702017373,
+            0.21325274679508485,
+            0.021050924952401313,
+            2.450681929687654,
+            0.0006200000000000013,
+            0.9899999999999944,
+            false
+          ]
+        },
+        {
+          "tick": 419,
+          "file": "lander/tick-0419.png",
+          "sha256": "sha256:d660e9b6855fe3582dbd07ece039e4bf0d80ec8d2a3ce0240d575f4f8b06ada4",
+          "action": "UL",
+          "state": [
+            1457.5955421523652,
+            -6364.582072603504,
+            0.16525883231400706,
+            0.044437224460178996,
+            3.275848596354322,
+            6.500000000000001e-05,
+            0.9352222222222106,
+            false
+          ]
+        },
+        {
+          "tick": 542,
+          "file": "lander/tick-0542.png",
+          "sha256": "sha256:28e2820893fdcedaa257ae72721b87682f0581692702d0b50ff8d3469d0ec10f",
+          "action": "UR",
+          "state": [
+            1709.6210187093711,
+            -6274.690546647951,
+            0.08173655653750585,
+            0.040877264112775036,
+            3.459098596354324,
+            0.00012,
+            0.887388888888878,
+            false
+          ]
+        },
+        {
+          "tick": 750,
+          "file": "lander/tick-0750.png",
+          "sha256": "sha256:566a4984f3edd62a07a6a4ba74c552a5fc192d38c1e50cab98535a0a88fbe915",
+          "action": "R",
+          "state": [
+            1935.5330287917839,
+            -6107.559245535918,
+            0.060869664110168496,
+            0.05988294824842292,
+            3.907765263020988,
+            8e-05,
+            0.8684999999999835,
+            false
+          ]
+        },
+        {
+          "tick": 897,
+          "file": "lander/tick-0897.png",
+          "sha256": "sha256:f28c67799e126af1161ea063d4f3e4fe163784eae70f4e5024c9130850260755",
+          "action": "U",
+          "state": [
+            2035.2590247017022,
+            -5982.870455748942,
+            0.007271882607849623,
+            0.02839129389263722,
+            3.935848596354322,
+            1.1858461261560205e-20,
+            0.8129999999999853,
+            false
+          ]
+        },
+        {
+          "tick": 1190,
+          "file": "lander/tick-1190.png",
+          "sha256": "sha256:0d33dd1aef292ae58f17d5a9c972447f096c4a81bdd6aff2db461975a2812cf4",
+          "action": "L",
+          "state": [
+            1870.9970850715056,
+            -5932.294274858665,
+            -0.04550733106742209,
+            0.021843239533284483,
+            4.534181929687656,
+            6.500000000000001e-05,
+            0.7719444444444264,
+            false
+          ]
+        },
+        {
+          "tick": 1550,
+          "file": "lander/tick-1550.png",
+          "sha256": "sha256:5bbb30713bd628cac235d3396326c3f320521b2c8750956ed22c01b5bcb339b7",
+          "action": "UL",
+          "state": [
+            1566.3668567887776,
+            -5667.429897110284,
+            -0.03407404772249665,
+            0.05938206764992271,
+            6.009348596354349,
+            0.000115,
+            0.7187777777777491,
+            false
+          ]
+        },
+        {
+          "tick": 1636,
+          "file": "lander/tick-1636.png",
+          "sha256": "sha256:9c222ca0787b06e2eb6df9ef8f05496f122cbcc9bd540939e216ded5f91d7ff3",
+          "action": "UL",
+          "state": [
+            1530.972125273247,
+            -5577.820252831086,
+            -0.02383577583248983,
+            0.06779535881519477,
+            5.862431929687682,
+            -0.0003150000000000005,
+            0.6797222222221915,
+            false
+          ]
+        },
+        {
+          "tick": 1734,
+          "file": "lander/tick-1734.png",
+          "sha256": "sha256:1a794a85b3168bbe08cee9bd8b77d1a9cb317528c85282e01d8b64ee03a923df",
+          "action": "UR",
+          "state": [
+            1490.1461641609867,
+            -5457.0886591794015,
+            -0.022876365810744,
+            0.07447516990941126,
+            5.1900152630210155,
+            -0.0003150000000000005,
+            0.6515499999999661,
+            false
+          ]
+        },
+        {
+          "tick": 1761,
+          "file": "lander/tick-1761.png",
+          "sha256": "sha256:93ea2f4973948494175d52d27268f6d190c7d9239e6cfc2080dbc4b006e6e27f",
+          "action": "UR",
+          "state": [
+            1481.278722397362,
+            -5426.642747166471,
+            -0.020778684311989398,
+            0.019974547274181517,
+            5.067431929687681,
+            -0.0007827809944881529,
+            0.6399944444444101,
+            false
+          ]
+        },
+        {
+          "tick": 1845,
+          "file": "lander/tick-1845.png",
+          "sha256": "sha256:c21d53bd32a431861ee0b5b3b17ced9b31a084240c89e02cb33eeccafb077d20",
+          "action": "D",
+          "state": [
+            1474.733172259947,
+            -5433.670875445198,
+            -0.004566804199632127,
+            -0.0018152241115230877,
+            4.98084933938227,
+            2.39858602079859e-06,
+            0.6356611111110744,
+            false
+          ]
+        },
+        {
+          "tick": 1998,
+          "file": "lander/tick-1998.png",
+          "sha256": "sha256:d10121bc213817b487c8b95ae6df4e2b30e3b9fb94bfb6d9f8f7dc92644f3bb0",
+          "action": "D",
+          "state": [
+            1463.8878646021603,
+            -5427.553905179205,
+            -9.536567295144432e-06,
+            -2.066685736907519e-05,
+            4.979193523985846,
+            -3.8549417472026493e-07,
+            0.6336611111110733,
+            true
+          ]
+        }
+      ],
+      "receipt": "lander/receipt.json"
+    },
+    {
+      "game_id": "ext_js_apollo_docking",
+      "run_file": "submissions/runs/ext_js_apollo_docking_tas_fuel_opt_seed99.json",
+      "frames": [
+        "apollo/tick-0006.png",
+        "apollo/tick-0028.png",
+        "apollo/tick-0042.png",
+        "apollo/tick-0055.png",
+        "apollo/tick-0070.png",
+        "apollo/tick-0089.png",
+        "apollo/tick-0108.png",
+        "apollo/tick-0129.png",
+        "apollo/tick-0145.png",
+        "apollo/tick-0159.png",
+        "apollo/tick-0164.png",
+        "apollo/tick-0165.png"
+      ],
+      "source": "https://github.com/gcgarriga/apollo-docking-game/tree/c356dbf9397c27a2df1fac8e21357f75f788316d",
+      "matched": true,
+      "representative_frame": "apollo/tick-0055.png",
+      "limitations": [
+        "The upstream game controller is exposed for observation and the RAF delta is fixed to 1/60 s in memory. Visual RNG and clock are seeded. Web Audio is disabled.",
+        "The native 800x600 playfield includes the original DOM HUD. Achievement animation is paused at time zero for the terminal screenshot. The HUD rounds fuel and time."
+      ],
+      "run_sha256": "sha256:090615341e2cf765708b32420872e88147d1abd0db02793fd407e347e14e0bd1",
+      "repo_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+      "adapter_sha256": "sha256:388ab84e1cfc5cba9098129867b7b76c691f987abc5f250444aa50f644c1104b",
+      "archive_sha256": "sha256:c16f29a87a6ba7a50c88802bb082591939c3dbf923c54c46d83ba23685690a4d",
+      "source_commit": "c356dbf9397c27a2df1fac8e21357f75f788316d",
+      "license": "MIT",
+      "leaderboard_generated_at": "2026-12-26T03:06:35+00:00",
+      "level_id": "apollo_docking_soft_zero_dmg",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "frames_or_moves": 165,
+      "final_score": 1818,
+      "determinism_hash": "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+      "verified_double_run": true,
+      "outcome": "docking_success",
+      "damage": 0,
+      "adapter_result": {
+        "seed": 99,
+        "tick_rate_hz": 60,
+        "outcome": "docking_success",
+        "docked": true,
+        "damage": 0,
+        "ticks": 165,
+        "time_elapsed_ms": 2750,
+        "initial_csm_x": 208.37265,
+        "initial_lm": {
+          "x": 400,
+          "y": 520,
+          "vx": 0,
+          "vy": 0,
+          "fuel": 100
+        },
+        "final_lm": {
+          "x": 353.84,
+          "y": 66.25,
+          "vx": 0.56,
+          "vy": 0,
+          "fuel": 88.15
+        },
+        "final_csm_x": 323.87265,
+        "remaining_fuel": 88.15,
+        "fuel_used": 11.85,
+        "rel_vx": 0.14,
+        "rel_vy": 0,
+        "impact_velocity": 0.14,
+        "score": 1818,
+        "rng_calls": 1,
+        "csm_close_approaches": 33,
+        "determinism_hash": "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+        "actions_sha256": "sha256:bfb6079fd00e2f4a013a5dca38bec1a6fa3e2cc8b669415ddd1eb20bb40680b9"
+      },
+      "adapter_hashes": [
+        "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+        "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6"
+      ],
+      "browser_hashes": [
+        "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+        "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6"
+      ],
+      "browser_scores": [
+        1818,
+        1818
+      ],
+      "browser_terminal": "Docking Successful!Fuel Remaining: 88%Time: 2.8s⭐ SCORE: 1818🏆 5 Achievements Unlocked!─── Day 1 Summary ───Integrity: 100% → 100%Fuel Budget: 100% → 100%\nSupplies: 3 → 4",
+      "all_selected_pngs_byte_identical": true,
+      "render": "game.js createGameController.loop + apollo_docking.html HUD",
+      "browser": "161.0.8219.4",
+      "node": "v26.3.0",
+      "dimensions": [
+        800,
+        600
+      ],
+      "state_columns": [
+        "x",
+        "y",
+        "vx",
+        "vy",
+        "fuel",
+        "csm_x",
+        "csm_y",
+        "csm_speed",
+        "game_state"
+      ],
+      "initial": [
+        400,
+        520,
+        0,
+        0,
+        100,
+        208.37264992296696,
+        100,
+        0.7,
+        "playing"
+      ],
+      "samples": [
+        {
+          "tick": 6,
+          "file": "apollo/tick-0006.png",
+          "sha256": "sha256:5514dc8fba33bbf02bdfafaf4364a7a1d8e5fec0ef23b9d3de59273dc8866f2b",
+          "action": "U",
+          "state": [
+            400,
+            517.9,
+            0,
+            -0.5999999999999999,
+            98.79999999999998,
+            212.5726499229669,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 28,
+          "file": "apollo/tick-0028.png",
+          "sha256": "sha256:501f8a2bd43d61e3dc2247c5c3a133a8c56a2bb80fee5daf4458fb3d14043478",
+          "action": "U",
+          "state": [
+            400,
+            479.3999999999999,
+            0,
+            -2.799999999999999,
+            94.39999999999992,
+            227.97264992296664,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 42,
+          "file": "apollo/tick-0042.png",
+          "sha256": "sha256:3cc028ec48ab49123a00bbe06f61d40011564d41226d328aa1655e473fae732f",
+          "action": "U",
+          "state": [
+            396.8000000000001,
+            429.69999999999993,
+            -0.4,
+            -4.200000000000001,
+            91.3499999999999,
+            237.77264992296648,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 55,
+          "file": "apollo/tick-0055.png",
+          "sha256": "sha256:862ede5f67a22b972ddd687f06d699dd8280636edc670c5c701166457c6b4512",
+          "action": "U",
+          "state": [
+            391.6000000000004,
+            365.9999999999999,
+            -0.4,
+            -5.500000000000008,
+            88.74999999999986,
+            246.87264992296633,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 70,
+          "file": "apollo/tick-0070.png",
+          "sha256": "sha256:40ce07317b8cef49cd1784c34d1f913bea54dac706e4cf3f738f03603df0e2b5",
+          "action": "N",
+          "state": [
+            385.60000000000076,
+            289.4999999999997,
+            -0.4,
+            -4.750000000000011,
+            88.74999999999986,
+            257.37264992296616,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 89,
+          "file": "apollo/tick-0089.png",
+          "sha256": "sha256:aa0efa4fa44b7615e1322f1e8e1d6d70d32cda84cc81d96b4a2699bab75900fa",
+          "action": "N",
+          "state": [
+            378.0000000000012,
+            208.7499999999995,
+            -0.4,
+            -3.800000000000014,
+            88.74999999999986,
+            270.67264992296595,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 108,
+          "file": "apollo/tick-0108.png",
+          "sha256": "sha256:d2b358ec6769e2d663b193fc1949982d5ebdd616107a1cabcdb97a8f0392ba6d",
+          "action": "N",
+          "state": [
+            370.4000000000016,
+            146.0499999999992,
+            -0.4,
+            -2.8500000000000174,
+            88.74999999999986,
+            283.97264992296573,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 129,
+          "file": "apollo/tick-0129.png",
+          "sha256": "sha256:5d5816e296b167c48b7d6479194d3f051a03a5e779684624bbf31917bbe1f9e2",
+          "action": "N",
+          "state": [
+            362.0000000000021,
+            97.74999999999879,
+            -0.4,
+            -1.8000000000000203,
+            88.74999999999986,
+            298.6726499229655,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 145,
+          "file": "apollo/tick-0145.png",
+          "sha256": "sha256:9ad4daf0a042ffa029008c00257bfcb04fd6fb648ba512aaedbb7daa44207632",
+          "action": "N",
+          "state": [
+            355.60000000000247,
+            75.74999999999848,
+            -0.4,
+            -1.0000000000000195,
+            88.74999999999986,
+            309.8726499229653,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 159,
+          "file": "apollo/tick-0159.png",
+          "sha256": "sha256:08bac46fa74b9f49f7103c1627d64cf7cdedefae81ad5b20abae4a3cdd6e8e48",
+          "action": "R",
+          "state": [
+            351.6800000000026,
+            66.9999999999982,
+            0.08000000000000003,
+            -0.30000000000001914,
+            88.44999999999987,
+            319.67264992296515,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 164,
+          "file": "apollo/tick-0164.png",
+          "sha256": "sha256:e0ab725321f6eacaa2c761361d0394a43bdb87d5914e82bc741739c149caa95d",
+          "action": "R",
+          "state": [
+            353.28000000000264,
+            66.2499999999981,
+            0.4800000000000001,
+            -0.05000000000001917,
+            88.19999999999989,
+            323.1726499229651,
+            100,
+            0.7,
+            "playing"
+          ]
+        },
+        {
+          "tick": 165,
+          "file": "apollo/tick-0165.png",
+          "sha256": "sha256:1b78b4597aba626ba3c7f8129fb02155267fe7ca1f4f39b222451520da99e505",
+          "action": "R",
+          "state": [
+            353.84000000000265,
+            66.24999999999808,
+            0.56,
+            -1.9165224962591765e-14,
+            88.14999999999989,
+            323.8726499229651,
+            100,
+            0.7,
+            "won"
+          ]
+        }
+      ],
+      "receipt": "apollo/receipt.json"
+    }
+  ],
+  "all_matched": true,
+  "total_pngs": 26
+}

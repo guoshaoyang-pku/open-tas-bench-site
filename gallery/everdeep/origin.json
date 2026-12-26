@@ -1,0 +1,843 @@
+{
+  "run_file": "submissions/runs/ext_js_everdeep_everdeep_01_gauntlet_tas_omniscient_lookahead_v1.json",
+  "run_sha256": "sha256:1988e0be3a243e948710b1b19eaac4661ba86e038468e50d02621c5969a511de",
+  "game_id": "ext_js_everdeep",
+  "source": "450a486aabef70c2aa4831db5f1454bd1530deef",
+  "actions_sha256": "sha256:32612601db155908b0b3aecb708544daf6dad99ed3aa99b6d55c3b23447d2076",
+  "determinism_hash": "sha256:237a52aea6988c503a6d12934aa346b9bd34ae827145a3d8855001f293dea58d",
+  "terminal": {
+    "terminalStatus": "WIN",
+    "depth": 12,
+    "turns": 372,
+    "kills": 8,
+    "hp": 2,
+    "maxHp": 32,
+    "pos": {
+      "x": 3,
+      "y": 12
+    },
+    "rng": {
+      "rootSeed": "everdeep-1",
+      "streams": {
+        "root": {
+          "streamId": "root",
+          "seed": "everdeep-1",
+          "parentStreamId": null,
+          "draws": 0
+        },
+        "combat": {
+          "streamId": "combat",
+          "seed": "everdeep-1",
+          "parentStreamId": "root",
+          "draws": 58
+        },
+        "ai": {
+          "streamId": "ai",
+          "seed": "everdeep-1",
+          "parentStreamId": "root",
+          "draws": 0
+        },
+        "items": {
+          "streamId": "items",
+          "seed": "everdeep-1",
+          "parentStreamId": "root",
+          "draws": 0
+        }
+      }
+    }
+  },
+  "state_sha256": "sha256:ab06bd24e191d29c16177404adfea7a263022cb30e8838121a59545979426a78",
+  "observed_hash": "sha256:237a52aea6988c503a6d12934aa346b9bd34ae827145a3d8855001f293dea58d",
+  "pack_sha256": "sha256:66fe330f120517942b3b9cab74bc92257d85eea1e8fde58dd9a84c3c8c18e1d6",
+  "trace_sha256": "sha256:86a7716dc8a73737571dc1c5880abd93be77fd7c73836673cea106ce7d6c3564",
+  "repository": "https://github.com/KeigoShimadaCC/generative-gaming",
+  "upstream_commit": "450a486aabef70c2aa4831db5f1454bd1530deef",
+  "tree_sha256": "sha256:e3b21dfd87dd88b2da3ddbb7bfb294becd91782d4488aebcb8606def83e735bf",
+  "verified_blob_count": 526,
+  "source_files": {
+    "app/api/director/engine-runtime-web.ts": "sha256:fcbaa1e25e09d7079335d4873639e211d78e96398a8943ac75163d36aa7fa24a",
+    "app/api/director/fallback-provider-web.ts": "sha256:3ce672b5b43c7783d3ebc05b88351fb445a00feaa6998aac6ffc2c8f42c7cec1",
+    "app/audio/preferences.ts": "sha256:3fb7199b2848b8f342b5ab9e21ded6eab71b596664fdbaced46b477870c7eb95",
+    "app/components/GameShell.tsx": "sha256:0e0c65a194fb4ab8217b611dd15037bb2e1492cdc84d315016a886d73837c80a",
+    "app/components/artifacts/ArtifactViewer.module.css": "sha256:c38210e6fa6f31640b86b11712a1c1e623a198dea256c31d466253f77852331b",
+    "app/components/artifacts/ArtifactViewer.tsx": "sha256:82ad80f25332a7064c5c7a153b36922b560b23be7ce73981c00f35f6236873d5",
+    "app/components/artifacts/api-client.ts": "sha256:84140c0dde2e2e1c748672c3072146da88824d60b35cef5d51f3f63326aacbf6",
+    "app/components/artifacts/model.ts": "sha256:5e52117ed4b8f76519262fbe4d5410cca3a414347920e9e6b1b58bc72f184a2a",
+    "app/components/diary/DiaryLayer.module.css": "sha256:642455ee80eb368b10c287c90f4796e10b63700c13ffd3a0bef932d696c9eee8",
+    "app/components/diary/DiaryLayer.tsx": "sha256:8a5519a94f4171a714e9c6674a261c681d392ed3d4370af452df528fe145b047",
+    "app/components/diary/DiaryPanel.module.css": "sha256:d0951545a18b1a1f1bb0c483cdf272c3fbc9db0fcad0c65ced2448627b0b5965",
+    "app/components/diary/DiaryPanel.tsx": "sha256:c0fe1ddfcc60ce4798c005a37abb97ce7a0252bdd723b8df22c80d79d4130c15",
+    "app/components/diary/index.ts": "sha256:f9ac2d1a0f3d221ac259ed294ee3bdf4d70694bcaa1db5a381b583b615f3dd7e",
+    "app/components/grid/GameGrid.module.css": "sha256:7b3ed8ea98c8718e1b9b9e1788fad587976ce3f8831fb00c8e3255ddb85550bb",
+    "app/components/grid/GameGrid.tsx": "sha256:47db865b7aadfb34bab20249a431461b5399d223b31d9ed6c94a1f51a21324c5",
+    "app/components/grid/fixtures.ts": "sha256:ee057ee8a31e9e27470813564256322a93fbbd95b1057a6d0100c655b0d6c154",
+    "app/components/grid/index.ts": "sha256:e3ef840e0adea9978bc7a2765ea21fdc0491b38e700fcdbc10936e572486db13",
+    "app/components/grid/model.ts": "sha256:bb233919d2fd7dd12c2b257573fd6daea172a282e6358df36c000ecb0d6ed1ba",
+    "app/components/hud/Hud.module.css": "sha256:b6d1bfdb7749b6f19679b79c94009d0a4aceb8ee5b8b987c6a9f80bad352944a",
+    "app/components/hud/Hud.tsx": "sha256:2e679469a881859afe2eb5208dd2d49e51c74c3fe196ac77d981b82d914dd5ca",
+    "app/components/hud/index.ts": "sha256:29dcb0bc1147f64cf2274175cde96173f2549930864816ff4cb7da226a9c0630",
+    "app/components/hud/model.ts": "sha256:efa2887efaf5a79d2c098861e2d5e7ca6f6b16d0717fdc948a9f8d26314c8a17",
+    "app/components/keymap-overlay/KeymapOverlay.module.css": "sha256:6ac089e78c855240fd24cc25668fc6ab47bdcdab2209e1fa04283eaf4e963c8e",
+    "app/components/keymap-overlay/KeymapOverlay.tsx": "sha256:0e46e4002328ce59cc03e03b6aed3a77630d000faa36fd48c40ff73ce2cb2c6b",
+    "app/components/log/MessageLog.module.css": "sha256:e3745b7107d583cc56828e952c43c0c26e1ccd581d3b5ef1585469474760dea8",
+    "app/components/log/MessageLog.tsx": "sha256:0d42362482ae9c476df26005310d3c4ba630c8519b5ecce248e659347b551077",
+    "app/components/log/index.ts": "sha256:20f07c126a4016c89eca0530e9992ff6012aafe7966ceeda4f2e70bb417ebcef",
+    "app/components/log/model.ts": "sha256:f448f97b562385a5e4b49b48f02c953b05a50966e7be6c29127630d7b58e25e8",
+    "app/components/minimap/Minimap.module.css": "sha256:e3dc8d891a17b880cee4dc6aa962a16de5c2b159b6a3006918f2286b2699b9d8",
+    "app/components/minimap/Minimap.tsx": "sha256:d1a90a99c0a3953355d85c9a1035b834c145c8ba7eab7084186e621764985f52",
+    "app/components/minimap/index.ts": "sha256:dbb8623a458f60b3712fbd0ad12cead69da14fdfd6536ca6fb3ecd5711a30196",
+    "app/components/minimap/model.ts": "sha256:a2b4dfd2d70945b80c23c5c5ebac073617df21ad982de1a1237996bab3623ffa",
+    "app/components/panels/dialogue/DialoguePanel.tsx": "sha256:ed864174934bb8447c11699f19baba5f20a68a6fc9851f5a5ca984f90c10b03c",
+    "app/components/panels/frame.tsx": "sha256:1f0c6bbf54bbb68818621e35059a26e5c02d2f79fcfe152599a7e3d11bf375c6",
+    "app/components/panels/inspect/InspectPanel.tsx": "sha256:557c663d3c0777ab60e57f698a0ec34d8ac43d2ff304895abb8f4336f41e6f9a",
+    "app/components/panels/inventory/InventoryPanel.tsx": "sha256:c43a6b6abad72d1fc2663f7225b3ca4c7c09373c9c3a05eb191485066155852f",
+    "app/components/panels/model.ts": "sha256:21302bff5028c29f1880f452562679bdec1a030b9a2fb9722111ccfdfb8501c9",
+    "app/components/panels/quest/QuestPanel.tsx": "sha256:1d04a4af5e191e9a9e47c12c0dd9487249006cd5baaf41a232ba252d349d8d32",
+    "app/components/runindex/RunIndexScreen.module.css": "sha256:af8cb4e19e2693fc6b96295293bba5a46f5b4dff0eb32ca88b12b488ddd6bd6b",
+    "app/components/runindex/RunIndexScreen.tsx": "sha256:48691e645cd09bcae8ba32bf094ffac9854611b2f6925eec3d773bf14d45e67a",
+    "app/components/runindex/index.ts": "sha256:0874cc6d4ba95f6fe06efa5443f1020ee14c5677104ca71aafb7e91453b4bbf9",
+    "app/components/runindex/model.ts": "sha256:953d6fece7999251ac99300bc2467d355354ce62f321907579eb078b58a950fb",
+    "app/components/runindex/replay.ts": "sha256:3a6be374d14e57196cc53cfa38b1853c8158b6f7035ec2cb42acd9f6a583db1b",
+    "app/components/settings/SettingsScreen.module.css": "sha256:b37a3f0e617279ab0c358ea177a9c90fe458689595081579d363ab9572a81db5",
+    "app/components/settings/SettingsScreen.tsx": "sha256:f9cf9464b9db2cc2c5baf6d9609a589096b049a0a6f3be4f16d7612cb5811f54",
+    "app/components/settings/audio-settings.ts": "sha256:df4db9fd4f0ae86ab72612e28906fdd754d5884fdfa00c99081da5f129e464ad",
+    "app/components/settings/index.ts": "sha256:e814aae0fa089dda3543f77a0ad0662c3a489735428479aa5f8cf4f111e71307",
+    "app/components/settings/model.ts": "sha256:8eb5144dbd8b90520f0add28da8a47af313da99d5597cca5d261d5d8088f08c6",
+    "app/components/stage/PixiStage.module.css": "sha256:d574766329db43fba483d99276dd3ab5fb971fb070735e8fd5b3054a5a328ec5",
+    "app/components/stage/PixiStage.tsx": "sha256:99985fcb62286e7886fc300d769a80b1eafa37963522e22a8fec86baf4252b01",
+    "app/components/stage/PixiStageCanvas.tsx": "sha256:86e033f9a13425563a84b55464c1b76a4efb2e327e96c4cd7aa6d080e6552a74",
+    "app/components/stage/StageRegion.tsx": "sha256:ea7330cc49ccfbdad5850d237b680db2e2dd574edeb2de610807f14e9b4078c8",
+    "app/components/stage/a11y-mirror.tsx": "sha256:e134a6919ad1be4ebf1b32708e13e9dc207024c52013928bc1d485067984aa23",
+    "app/components/stage/animation.ts": "sha256:1c986c7801d4cd6db586524f426f6f343f9f9cd4d90af5f15d480fa070090df1",
+    "app/components/stage/camera.ts": "sha256:8d21c3f2d7520741a63cf4da703b7271c1976c9a6eb0a1d601f4a6f508aa73d1",
+    "app/components/stage/draw-list.ts": "sha256:2120a5f6ec3d6e8c84bace5d0b25f16a8b21d29448c6a4f4e7d4648783c4af4e",
+    "app/components/stage/fog.ts": "sha256:66c6dcf568bf3c8ecc5d56548269c0e821b6499b411713a84b40b780b2884fef",
+    "app/components/stage/index.ts": "sha256:a08e2efd40560c609f865501d05ccf964f0342df911675893fd675b3df7872b2",
+    "app/components/stage/seam.ts": "sha256:8c2e275e924e709757397931d0b941edbc7382875e97c12ea051b8c2bfd51389",
+    "app/components/stage/sprite-layer.ts": "sha256:98019e34660abfa117009e2cb417a1abe9e7eecbc0d98270fcd80da576d89cf2",
+    "app/components/stage/tilemap.ts": "sha256:53937676b99c2593060cf611b1efb32679d93ea1cec31c2cd8eceb8ac373bd79",
+    "app/components/title/TitleScreen.module.css": "sha256:98ea4a0f22e36b20ef429ab5816324b0b395dabef4e733dee2b10f94e0323f2d",
+    "app/components/title/TitleScreen.tsx": "sha256:96085f6c798ea3f9a0e65028578f44b2cdee3fda8320d1fabc71fca42eb042e4",
+    "app/components/title/index.ts": "sha256:8b05fa933fb5ccfcdec9bc95832814526231d99f26a8ec147a654cb345725c09",
+    "app/components/title/model.ts": "sha256:79989cf8ec666a1e3eb5a14559f54944d4364f8bed33e76405e4e3e176c8c39f",
+    "app/components/transition/FloorTransitionOverlay.module.css": "sha256:f5f89e806e2cc24cb61eb7cfcc1cfd1a67534c5832eec70355c73b0cb18aea91",
+    "app/components/transition/FloorTransitionOverlay.tsx": "sha256:85ca6f6743d57cbf171e5e1682054e1b8f939c0049e94bead91ab749ba0b6aea",
+    "app/components/transition/cinematic.ts": "sha256:52d2b5af7fcbcd369424ae8787488f755fe27e077d2b021248badf37470f694e",
+    "app/components/transition/index.ts": "sha256:bbaac3ddab8ec348ef58143fe3a4256761aae994e536836201ef01fd09be9272",
+    "app/components/transition/model.ts": "sha256:393dd4d16951e6fa459a8d174f490c04016ebef681296a19f8b6472e0e77ccba",
+    "app/components/transition/motion.ts": "sha256:9908ac5023203eb9f6b5cd144324152a28b3216070039e047b3f22b6404420b3",
+    "app/globals.css": "sha256:b686ecbc631d8a1990838c2e677120e06a0318dd4e78ec5e0cfa4419eeccc458",
+    "app/input/InlineConfirmPrompt.tsx": "sha256:7ede061ceb6361b174584027fddd2ab5144717b35e0b6eafe893b6e213b74748",
+    "app/input/dispatcher.ts": "sha256:4a2200032e43f2177ae033c9ee903d7e7de6755a911d7f1413313773a1b14ec4",
+    "app/input/game-session.ts": "sha256:f4f607c45c58380c3c7cf3524ab1b4d8e7ff87599ffb9cbd57f8490742c0c495",
+    "app/input/index.ts": "sha256:cdd4c3bd9e972bb372c1e8854abe925d502844bb9b4584523ca242452d5aff0b",
+    "app/input/keys.ts": "sha256:20cf52c7aef14de28897e2dd85d99bdad3b5a97de740a77674c8450a0adfecf9",
+    "app/input/panel-focus.ts": "sha256:759f557cd90171caa37adb8aacb4986245c921f706f2bc90e310aa516cbc2c07",
+    "app/input/travel.ts": "sha256:09d8f030267c910c24d4000dc311f7963b99706ebc5a7acfeb3b7ef7aa1a7680",
+    "app/input/use-game-input-owner.tsx": "sha256:8c70dd7587a9c894019818601696026417b102e8eb59361ad33d05351f319efb",
+    "app/store/game-store.ts": "sha256:85c9b13fdda1d3f5a06010e41ded7cf0c640f317ae9204cea8f58d98734533f4",
+    "content/art/fallback/index.json": "sha256:6d860c08f1f25f19005d4f35e43f94b19d02dda30dbaed023f43c5b47fc105ae",
+    "content/art/generated/ferrous-fungal-middle/actor.player.json": "sha256:ec2e85e0af581999f99a5ac736b4c2eacf6e5c38986d27a678d2ebe423e309f6",
+    "content/art/generated/ferrous-fungal-middle/enemy.brute.json": "sha256:2d58e0150e648bbe0654eaca7ebccdfc7987191a09f4a874ff67a1c3e6d47cb3",
+    "content/art/generated/ferrous-fungal-middle/enemy.caster.json": "sha256:9a6e303dffb8b17976ce8db2aa3a8be943b6ab5225a25696f351b58ae8a526f6",
+    "content/art/generated/ferrous-fungal-middle/enemy.skirmisher.json": "sha256:08c797a06948508272ac8f2fadddb5524e8d0f2cc1bacbcdae66600104440682",
+    "content/art/generated/ferrous-fungal-middle/feature.hoard.json": "sha256:76e9f83c5019b0ef23bf3911fe24edf2ab9d44fbfbfd8dce844681f2d2fb3eb8",
+    "content/art/generated/ferrous-fungal-middle/item.consumable.json": "sha256:d992f1ff3b5899d4368e545de2a322d6c3978447746e0a02b17a60643ba9c0b6",
+    "content/art/generated/ferrous-fungal-middle/item.gear.json": "sha256:c15d902fc04a63e3505ddd984e5c28b4e7f295bfd50a192e713554e4cb40c98c",
+    "content/art/generated/ferrous-fungal-middle/item.treasure.json": "sha256:a1b977807b0f4ffb58856c7f89eb9bec1fa097cb4f1a79ecac467f179736ce77",
+    "content/art/generated/ferrous-fungal-middle/npc.keeper.json": "sha256:d4fbcfba075dcccf7f6a4e6aeee55022f44273bf77f34446f48eb0afc7d0f102",
+    "content/art/generated/ferrous-fungal-middle/terrain.door.json": "sha256:90f8f46db143daee9ba5a464a0ec389baf8debcf03b6f5e537fb3d57c1b67c80",
+    "content/art/generated/ferrous-fungal-middle/terrain.entrance.json": "sha256:c35c4691253a2d989c56f40936ccf1d35e4b1edfaad56a89e6da1226c2df54de",
+    "content/art/generated/ferrous-fungal-middle/terrain.floor.json": "sha256:8afbb2fd85194237a94231283690e4cc31d76f2ec8604871ef1fbf29285fd216",
+    "content/art/generated/ferrous-fungal-middle/terrain.stairs_down.json": "sha256:20bd3d7467abe7e3286d4b3894b97ca470ef003cd80dac245ea6aa5f8aec0646",
+    "content/art/generated/ferrous-fungal-middle/terrain.wall.json": "sha256:4798ca0bf565466bd17df3ba66f55047d97e040f1440f36d1adaf4c3ca3a035c",
+    "content/art/generated/ferrous-fungal-middle/terrain.water.json": "sha256:d492b8b1a0971c069713fcdcd0d07097d3f0fc854ac491e1251f42c0a9f6cf83",
+    "content/art/generated/ferrous-fungal-middle/trap.hidden.json": "sha256:1bd50ed1b00aca582aec5b429057feedeec1b33787791e697ed62c383863452d",
+    "content/art/generated/ferrous-fungal-middle/trap.revealed.json": "sha256:720ddaef16a345e240f92d096ff39739a28e56a7a31c1f7c200a0084e699a1a9",
+    "content/art/generated/index.json": "sha256:c68475a305dabbea147e110fcf08ffbc0abf02b16865fb2b83ba40e514f42d08",
+    "content/art/generated/torchlit-limestone/actor.player.json": "sha256:cf288ce0c59120c867f6b2db537d6006bd50db439e9266d364c68dd7fbdb9b7f",
+    "content/art/generated/torchlit-limestone/enemy.brute.json": "sha256:8c44fff4a8caab28e45840131ec9566b4d2a1d5007d2456872d3253e0385737d",
+    "content/art/generated/torchlit-limestone/enemy.caster.json": "sha256:1737bc2e97ced537e393f454f12276d32e48cbea03e882059e0a93802a0f93b4",
+    "content/art/generated/torchlit-limestone/enemy.skirmisher.json": "sha256:1cd0c23808cf834d278994d5f831e63fc9b78b667c0f03f8d100b3e7c4895595",
+    "content/art/generated/torchlit-limestone/feature.hoard.json": "sha256:327fb31f8b8ff467994681852ce1307c090d60f34459418655d9c50a118bf7e9",
+    "content/art/generated/torchlit-limestone/item.consumable.json": "sha256:5836272aaa58e7e6e1495b0e924f761f510dfc2dd08188256604c6c2862722a5",
+    "content/art/generated/torchlit-limestone/item.gear.json": "sha256:9fbbe84a998201ec735c3c1b732a061e584a85de8f087d177f94503a9eee3ccd",
+    "content/art/generated/torchlit-limestone/item.treasure.json": "sha256:3a0c7cfc78bc6b4fd78bdf012a3595d57e210d27f14e2d759b168a3bd0201691",
+    "content/art/generated/torchlit-limestone/npc.keeper.json": "sha256:3064ec12e2caa6af7ede2c259fc74314dfe0ec5f2917a1023cd48064ff789e98",
+    "content/art/generated/torchlit-limestone/terrain.door.json": "sha256:121f20363eb585194f766e7b5085fa7227b808d5fb8c67691aac9081bcb05bdf",
+    "content/art/generated/torchlit-limestone/terrain.entrance.json": "sha256:897b661fa23fb236624ceae2af377f1cb5fb90e4d5653c0e62c51d36ae33da05",
+    "content/art/generated/torchlit-limestone/terrain.floor.json": "sha256:1060c4fd5ec3ee9df0d3b46b6d0475b8e3002dea3bf84ddc1df4116251b3593f",
+    "content/art/generated/torchlit-limestone/terrain.stairs_down.json": "sha256:d81591d0ea5208ee1bca82b9ad5e00a8a9bc9e530c5845551ae415c4c6cb3f92",
+    "content/art/generated/torchlit-limestone/terrain.wall.json": "sha256:512368b48c3e0e2820361c92b1bb7069fdfecc9c26e49a68f49f0147f49bb613",
+    "content/art/generated/torchlit-limestone/terrain.water.json": "sha256:a9290460d20ab8c94c3cf42f717562672941d4100b22c08f4eea6d3a7e4a7050",
+    "content/art/generated/torchlit-limestone/trap.hidden.json": "sha256:f0b94aa54f938370c134a447ab8dda215ba83c3f503bc1137fe3af53d869f469",
+    "content/art/generated/torchlit-limestone/trap.revealed.json": "sha256:c8c281d1c9dd30f278d8ad260738a9d886bef212c0233b598877310ba672f179",
+    "content/art/generated/void-ember-lowest/actor.player.json": "sha256:b69c0d92348532f86c3bd726b52c1aeb2582c1c65cb32ca26d97f51867f4d03c",
+    "content/art/generated/void-ember-lowest/enemy.brute.json": "sha256:cd653b7c2d2ca7b6466a760de2276d342c5c499f52f21beba1125b38026c190f",
+    "content/art/generated/void-ember-lowest/enemy.caster.json": "sha256:70e5cf9ecf3f5792cfba2cb6b07bb3609217815158af47bc6927634a19399fb8",
+    "content/art/generated/void-ember-lowest/enemy.skirmisher.json": "sha256:b2a651e09031177050c986943587b4a521114ba400de7b58c35a461d40c86f67",
+    "content/art/generated/void-ember-lowest/feature.hoard.json": "sha256:3218016b8e263da9317b175080d47f0f656d834e5ac4f52dd0698672eb1ff1c9",
+    "content/art/generated/void-ember-lowest/item.consumable.json": "sha256:a89ad349abf1206db1ff6329476fed9d8690ce5c39d9a7ee5d0bf198025fa249",
+    "content/art/generated/void-ember-lowest/item.gear.json": "sha256:e880d094e7940f8d950f47beaac97067c834d8df794e9bb498b1b0ee72fd1bfd",
+    "content/art/generated/void-ember-lowest/item.treasure.json": "sha256:b5b16e88a82c36229fafed796bb6b29420f4a505e0c285a073ee37fdb927b6ed",
+    "content/art/generated/void-ember-lowest/npc.keeper.json": "sha256:ff575186101c5374f37abbf866aba0eb0b4f833b8e2612de23f7b86f304c0f53",
+    "content/art/generated/void-ember-lowest/terrain.door.json": "sha256:79a7dc6b53a2e47f14451e5f701e59e3981c86a29f6f23472e7aafe42397c9b3",
+    "content/art/generated/void-ember-lowest/terrain.entrance.json": "sha256:57bda1f203bf29d1a9eaf1a57800f7ce371c3387dbe8a3c9f18ea1c96d36f0ea",
+    "content/art/generated/void-ember-lowest/terrain.floor.json": "sha256:cba46c769b28fe147a94fca4be0768163c0d8cbba0657b1a6bce4dd515740107",
+    "content/art/generated/void-ember-lowest/terrain.stairs_down.json": "sha256:b12d959d236f9175af00d0347e1598167026eb49f7c445c957c4a9885cd5ec4f",
+    "content/art/generated/void-ember-lowest/terrain.wall.json": "sha256:80b4a6cae279cc17c89e3e800c11edd4c0dbb02d9fca1901ee0d920307a62dc2",
+    "content/art/generated/void-ember-lowest/terrain.water.json": "sha256:de673f0d748c61d8eedf6893dcfa0eb45f018a4bdac26db97a170377f35af36d",
+    "content/art/generated/void-ember-lowest/trap.hidden.json": "sha256:a4064a8ab7f3bac4197716c20e6d63f76d51eb857a73cbfb5e67835e47016c25",
+    "content/art/generated/void-ember-lowest/trap.revealed.json": "sha256:1abdfe6640dee30add9d9bd7ad71f8cbd02e114ed10e62021b088edf7d492393",
+    "content/fallback/enemies.json": "sha256:aaa243b6a90b7b15c582b0ce97116e70da528bd2f93e0272582c356317d5832d",
+    "content/fallback/floors/1.json": "sha256:b33d9bcc8a732ceac9036ba53999f40c1c05ee2d411d4f58d5562727d3019a08",
+    "content/fallback/floors/10.json": "sha256:1ef4dd2925f589d4044b1710ad826df073d56f008624935eadc63f86e248ed1d",
+    "content/fallback/floors/11.json": "sha256:ef8922b027cac4a25c68c1534eaf2b15968c5a75bbb0406b6c53d4dc09faef7c",
+    "content/fallback/floors/12.json": "sha256:f60921b0385b989ad85e697d91aeb173fbdc22d4b283c9ec438582c8f25c0973",
+    "content/fallback/floors/2.json": "sha256:1db607508516943db7ba6d875712030bb191f20d7b01684968c6efc5b3e87115",
+    "content/fallback/floors/3.json": "sha256:8ffcf9289616f9394c305dc35aef79cfb008f8525a4112641092b183421e6a7d",
+    "content/fallback/floors/4.json": "sha256:61e61f4044b6a3e025861889286d63dcf689dafb9de3ce98f52381b315ae0aaa",
+    "content/fallback/floors/5.json": "sha256:da840c3c9d7b0a8803d4c97d5551093b8f3d86633b86240fc23c6bccc3caff95",
+    "content/fallback/floors/6.json": "sha256:198a34eef2937123b89413aafb6ea4b0d1d74bf5b02f3ec2610db77fa53cb3c9",
+    "content/fallback/floors/7.json": "sha256:cf9d03c8883529228679d55ed56bc0c929e97ae6cfd5dccc66e8f3f273937635",
+    "content/fallback/floors/8.json": "sha256:78ccf2c4c9ed797193c2adc37a0763cfc352d985e89b2326777b5f6da73538ad",
+    "content/fallback/floors/9.json": "sha256:8df15f27e5cd3d0872513e6bae2ea3636846c1a290d11c1e98854cc36b270c77",
+    "content/fallback/items.json": "sha256:16a7cc6a56595b2fc3afeb0308185664c51581d4de6b40f546bacbdcf8af61dc",
+    "content/fallback/npcs.json": "sha256:ad5a9645958582c695cc1bb60bbd389888db68e320179f25374942e4a32320a3",
+    "content/fallback/quests.json": "sha256:e53111cd2475a21a157246a2360a32b4a278208012af8168d29b18bf91b2fd4e",
+    "content/fallback/traps.json": "sha256:d5888f2e8f8a07ea64d288b7aca44bd3a1313d1b6d998440fab2574fcf551522",
+    "package.json": "sha256:70c132f51a6c7345537161202d2c4f5fe6f38a6b8e07ceaab411e0dc1e145ee4",
+    "src/art/atlas.ts": "sha256:6f0c264ae47dae9022a56202c654bc5967d1022d2ccd426494934f4cda073f9b",
+    "src/art/fallback.ts": "sha256:4ed0d0978fc148412c1f0e9b920d064ddd18aa938bdf23fe770f691fa7a2efaf",
+    "src/art/generated-records.ts": "sha256:0ce86d1c945c207bee9a6fa1bf9830b5ea1cba892260ef9487d0b6f502d7c0d8",
+    "src/art/resolver.ts": "sha256:449ab1c561f1f87b81471a6663cc1853d55063f5c8f8e2fb5ea8122fdcf6f7a0",
+    "src/art/sprite-manifest.ts": "sha256:b2b2bd1878265d40f7273dc5f9b5911f8d566bfa9401badccc6b045fa9a8e06f",
+    "src/config/index.ts": "sha256:ceae6fa2141d746bee449fd91965febf835cbab01c86337ed8bf7fc6e41818ce",
+    "src/director/memory/callbacks.ts": "sha256:80f011ac7a27e7bccae0db2d07fc3c3635ce28d6dbfb27f2c1681c97aea18b54",
+    "src/engine/behaviors/movement.ts": "sha256:a3fef915bb0af532e444ee1e01cd49447dac9f07d865f07dae1ff3a9cd460717",
+    "src/engine/behaviors/perception.ts": "sha256:ee83f70df6e51a3dd80dccc7c2e871547c2eb3174b37f3e1e1c7b7839e54293a",
+    "src/engine/behaviors/special.ts": "sha256:bfbec74d87e4f1bf81bc1a99de23661addfce9dd3d8cca0be98bfc2d14635933",
+    "src/engine/clock/index.ts": "sha256:acae8ec9a7f5d457e4f4a23e19818b8b902de440da80a1ef0d0349e081050985",
+    "src/engine/config.ts": "sha256:86f1a1a90b3755d710f8480835aa790decd2985f6bacfda6748250fa389bd23e",
+    "src/engine/effects/core.ts": "sha256:9fd7bdfffdc971c6d7b1a2594b7322bddf8f25ee915c41ff4a263358aa185391",
+    "src/engine/effects/geometry.ts": "sha256:9693d7b886e8c54c7ac4260b757c4622de7a1dccff7a7a46bdf1303c71e25b8c",
+    "src/engine/effects/registry.ts": "sha256:e61fc83ac63510b40e50b2ff4a8336c522dcf002ac5032a5a0b450d4a07d036a",
+    "src/engine/effects/spatial.ts": "sha256:c2894c4da8d9e82a8ea7cb94c01e7959c11c3d64dcdd395aabf6b82b75699d2f",
+    "src/engine/enemies/assembly.ts": "sha256:d4510ef7ecf47f000a08a4a49bbd84084bcfb970c40e8e95f73cec2dec778e87",
+    "src/engine/enemies/cost.ts": "sha256:f34259017673fcab7be94e1a20cbf30250e9b7153e6438a8a726d2896592a806",
+    "src/engine/enemies/index.ts": "sha256:98056d90cc405562c5b2db20de581a1e0a2ee380e7d58f2442ac5cd6112e2fe6",
+    "src/engine/floorgen/flavors.ts": "sha256:669696b4617f362de868d3b8bec1800b4a7eb0638f7c1ff9a046de825b2713aa",
+    "src/engine/floorgen/generate.ts": "sha256:b4fcda82cd480fd8be5b60a1bba63a63b83dbdba71e3a14b80b767391139779b",
+    "src/engine/floorgen/index.ts": "sha256:646ee517965559baa128ad590cbcc1712b9bfb45b1c67d1df7067991b40abf98",
+    "src/engine/floorgen/place.ts": "sha256:4d59de9e789f2561d27fea0c1d9b4ab7d7189c1eeaa1efed070bb71adabd3e22",
+    "src/engine/items/identify.ts": "sha256:9cf1dd75b421705b0683715c2cec91f88da2236b9d122d28650372ca30e6d1f8",
+    "src/engine/items/index.ts": "sha256:ca26a18b365bb4475b8f3c47fa17115018b2bf0c690515537a1473d8c90c930e",
+    "src/engine/items/triggers.ts": "sha256:6eaf6150eaef3685062337a67a248ba92b0db7d9ac7f1bdcd6d83bd8d743fe8a",
+    "src/engine/map/fov.ts": "sha256:cf9cfc4984f97fcd0b6f33718a8e5f2070f5e0333e41e277e85befa765b74ad9",
+    "src/engine/map/grid.ts": "sha256:833021a57b3343716a0f277c2d9af887fd524cb98de2c3fd4487fffaf03dca9e",
+    "src/engine/map/index.ts": "sha256:e40e9a5a80455a6d13c21c9f4dd9cda441b7d3050af68a3639ef5dab7321e299",
+    "src/engine/map/path.ts": "sha256:ea6a7043749b945c40b547ef07c4b9ec0933fc383c3f7134c6759325a5cfe2b4",
+    "src/engine/map/terrain.ts": "sha256:0e3845a7241d77f5f5a8eaecdb7f11d52111e08596b851765868dcbf83d929d1",
+    "src/engine/npc/barter.ts": "sha256:ddf17ec5a5d1dab437531cb2f9a840353ba989b7fc408938e34d052ede1b707e",
+    "src/engine/npc/dialogue.ts": "sha256:d7ebc3fe7f09d77ad399c55a518cc441be5c00c68b913024c2c2151056d07415",
+    "src/engine/npc/index.ts": "sha256:453cfa2f09ba500e55b82b2cb9fb0eb7e01653e177fb49c5578c9681344321f2",
+    "src/engine/npc/runtime.ts": "sha256:13714a3010be6fce42c4eff94c0b9b763684189d7e7e8584b4d6b84ea8287fdb",
+    "src/engine/quests/index.ts": "sha256:fa1f3ed57c85f16637a4998bef00bbc0555535aabfcd689c666d05db53588abb",
+    "src/engine/quests/log.ts": "sha256:f60afacfbf8b8b8d2462841f348de55cfa86a0d61f46ffd2ed76140381fdd8c2",
+    "src/engine/quests/machine.ts": "sha256:1eedbac9dfa474041e6cb055dc4e4340926eb6428f2f5c8c6a6b3c9b89cca85b",
+    "src/engine/quests/objectives.ts": "sha256:e0e95df93669d83f4a8e86c395f72bbe83c9049bd850d59d6da8055ccd4458d2",
+    "src/engine/quests/types.ts": "sha256:c1fc4469211f2ff5a157e339a266c083f4e0f29079f602a9cb57917a1f8c8dfb",
+    "src/engine/render/floor-runtime.ts": "sha256:a22f9b683d5d1a927e4e9f649d8e05be91bc901e56f9045f4085d89424b72824",
+    "src/engine/render/glyphs.ts": "sha256:7ef88478d223cd1eddc7d25f84b5b59f1008ad5dbca4141c8df7485365bbeed8",
+    "src/engine/render/grid.ts": "sha256:4c3f6cc8744402ebd1737224387cd7d430f809fb65d91ca479119626d6452c04",
+    "src/engine/render/index.ts": "sha256:cf522714b6815e3510573d50a5d8a5e795ce3f204cfed0b9ad19e1de4fad20a5",
+    "src/engine/render/log.ts": "sha256:0c0cdddf40ff5a0c31bd9861fd52ed804ab04c7e23af6ebbdee9f5790bd91229",
+    "src/engine/rng/index.ts": "sha256:e89a1c638cc4fd4a610f95586be4aa38a38c044ae1fa6fa3ffe31dc71b5651e8",
+    "src/engine/run/endings.ts": "sha256:bb071ce79f0a1241e86e4d070a00db8e26c807bb8d03ba76895260153c33ef2a",
+    "src/engine/run/events.ts": "sha256:4b12a0e71e84a6c3fb7d017c59dcaaf376aa43876b8dbd347ebfa365379060a8",
+    "src/engine/run/index.ts": "sha256:f4590f6fafcc2601780f024a1f882a01eaa92c25f1cf78e23914a9eea8f6a7b9",
+    "src/engine/run/loop.ts": "sha256:307b509d3184a365f0a9f53afa16d223767ce967509a37a8ffd8b5d2cc698d67",
+    "src/engine/state/index.ts": "sha256:b413789aa636f9c1abc8f6a0cdc250c9e34dbc095138ad72b255524ad79edc92",
+    "src/engine/state/init.ts": "sha256:e9e18acc078a36aeadf905a37878ba56337b778f53eb4d13a0cc10ba7223755c",
+    "src/engine/state/serialize.ts": "sha256:31dc3279529dfdb81048ad3ecefc1a0a35ca0ba375a21c50804d5ce905905918",
+    "src/engine/state/types.ts": "sha256:b9ac1d4579819c2bfaf645a35db53062564de0c5d238795e5289447a29129166",
+    "src/engine/systems/combat.ts": "sha256:9bd29a1ef44bc40199c769d3b6889259b96db21c7de6381e06652e69729f68a1",
+    "src/engine/systems/index.ts": "sha256:828040bb6ac323840a37ad80c687efadd79370ee04cfde373eaceb7c9533b08b",
+    "src/engine/systems/inventory.ts": "sha256:72985a9ae59d685b121ecf49ce10d7ea35fcd91fccece2bec81b5dc96e5237dc",
+    "src/engine/systems/movement.ts": "sha256:7b6e37fa9a4a75d0bc871d8ee8f78cf4a9c49ca827c720f4e0e474add90a656a",
+    "src/engine/systems/player.ts": "sha256:426ce8d4bc0b0f0d388a4217ee6c32cb6ecdcc7fbac603e614b5908ccbb98e5b",
+    "src/engine/systems/status.ts": "sha256:3a27893cb3250f176e3b56843b02face4e44c2d1b57fd6e041c29a28185c58a2",
+    "src/engine/turn/actions.ts": "sha256:4cca7ddb13e257f704abcb04f82ec52be5c4a79b27345095c406aef53ab63276",
+    "src/engine/turn/index.ts": "sha256:5a128c1272bfda8f35a9813a77138ca4cbddb349aa6bd539b2446f8ace514446",
+    "src/engine/turn/loop.ts": "sha256:e96d54e190dfe8f65664d8b99c207e9c3ddd849e11441af43a47c4094989f9c7",
+    "src/harness/diary.ts": "sha256:82b5fcbb69b2d47127e206c3920e1969ce0e677ec01178cff9a51e026d1500a4",
+    "src/schemas/common.ts": "sha256:0a594ee2200f42e775dd72dabfd2f2e54dc628d11b8a72c793d8eaf8be9f9212",
+    "src/schemas/entities/common.ts": "sha256:586a2f202bded0e27128982d2e9d061d39dff51fec88bc663db7001b50f3c871",
+    "src/schemas/entities/enemies.ts": "sha256:8eda8bec5139468d3103638c297d99250a3a461dce49125900b3e99894987036",
+    "src/schemas/entities/index.ts": "sha256:48fcf377ed22acd489338254c28ce8ccdfed90e0853a724a977ccc9356aea54c",
+    "src/schemas/entities/items.ts": "sha256:5f5bf559b3f6f03c26a8f4fffd84a50a4afa18384a343366370c20e8068039d2",
+    "src/schemas/entities/narration.ts": "sha256:1b67f0e0efb0564cb5b1364d98c51ffb6ce9744f09d2e27e680ec73c6a8b92bf",
+    "src/schemas/entities/npcs.ts": "sha256:6fb2e70cd8bf7818b767dcff667820f400ae5f247cd9ce7ba2f820a025bbace3",
+    "src/schemas/entities/quests.ts": "sha256:f327716be5cc3c96700eb85360b32a0549dabf2ecedda97cce6d5a792c192f00",
+    "src/schemas/entities/traps.ts": "sha256:6247673782fea3a9d2e71ae635ac6fa775ca6d0b7fdc00211a21c0354336740a",
+    "src/schemas/fixtures/entities.ts": "sha256:4e41a10f55046b2f8c8676ba89d74d478ae1fdb1ae0d93cae2451a93bb7a182a",
+    "src/schemas/fixtures/manifest.ts": "sha256:12bbdcdf0ed225db612bc56ae5e590156f694c0fa2b1fb96a643ebf0d3b8fb36",
+    "src/schemas/fixtures/vocab.ts": "sha256:cb8a064b5e32a97a8a216148611d8b9147a2bf79825cff6af4288cdd488b536c",
+    "src/schemas/protocol.ts": "sha256:08baba00be2e4dfb036ef40938e857aa9a98d8f8f8d35b3b520a649dea435854",
+    "src/schemas/vocab/bundles.ts": "sha256:e0b3bd3619c85045c768a54bb7a2b41d296024e6c233236927676ce212039827",
+    "src/schemas/vocab/effects.ts": "sha256:b7e0f587f6c0ec693a32e9ca2d79e8f080fac24fa1fa141e5e906955c5b625c1",
+    "src/schemas/vocab/index.ts": "sha256:eab2177be3224c4465b87a639b52c8450552d2a8f1c3862f571604d0ce2c65dd",
+    "src/schemas/vocab/statuses.ts": "sha256:b12d8de1741ae090897a01f6ab1c6210db13a0459cfd4af24d98920556fee7ba",
+    "src/schemas/vocab/targeting.ts": "sha256:a278a7d757e75214f9b7c52bd6bb24bbb7160306954ff935b4a0fdc691d83fab",
+    "src/schemas/vocab/triggers.ts": "sha256:9003a0b70f50b785cbb98f00b81ff10b5d5270d0d0f6839c861f7850d769b180",
+    "tailwind.config.ts": "sha256:59cd7f1d5509f5afdcff979102f80fc1595a134ad18bf8824bd586dda17d7e11",
+    "tsconfig.json": "sha256:87520743d79ea3f7e2415bdef82987dca5141831416ee7b4661e36a207a7bbae"
+  },
+  "adapter_files": {
+    "engine.bundle.mjs": "sha256:6c36403cf12123cd976bf5444e5a96c737a0724b9a4df32a0e19ab8b37208e43",
+    "run_and_verify.mjs": "sha256:b884d4c659efe299310a137b79db0992b4dc138069cf6e6b6dbf4ff446b14779",
+    "scenarios.mjs": "sha256:663eaad0d86d0ecda0d37db0cc4d38b3cdd283a703cf0cabc8e8b67077b58075",
+    "solver.mjs": "sha256:d9d4375f0acb91f6962228898e13e7613f1f2235b4469acbf668990c395ccd47"
+  },
+  "dependencies": {
+    "autoprefixer": "10.4.21",
+    "pixi.js": "8.19.0",
+    "postcss": "8.5.3",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "tailwindcss": "3.4.17",
+    "zod": "4.4.3",
+    "zustand": "5.0.14"
+  },
+  "build_files": {
+    "ever.js": "sha256:b8b4b28b3ce4468084249723da02237b4d516756d1294264e3699c80f8ebe647",
+    "base.css": "sha256:39971b498adeb50afd75981fa2fa1cd2eb1cde16a1796d1cb3a741e13d670b68",
+    "ever.css": "sha256:4a047cd0092e89a2f1d3f552c6faa197113f37910ed0b24fcc4376a4b02a59f1",
+    "ever.html": "sha256:4ba063dc0ec6b45ec44fe69f582f1de2cd8261880a802b193ad265ba049f6040"
+  },
+  "license": "MIT License\n\nCopyright (c) 2026 Keigo Shimada\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "renderer": "GameShell / StageRegion / PixiStageCanvas / TitleScreen",
+  "method": "按上游 bots/driver 注册效果和行动模块。浏览器原版 startRun、stepRun 接收本地 fallback provider 的逐层输出。每次校验楼层种子，逐步比较整个 JSON 状态与榜单引擎。GameShell 读取 Zustand 状态，终局使用原版日记。仅替换框架异步加载与音频入口，使用原版慢速消息和减弱动态效果。",
+  "frames": [
+    {
+      "n": 0,
+      "sha256": "sha256:f4fcaa5ce5933fa92568c49e3301f4155f6d2c3890ecce1cc443d01540924aaa",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:30320a6eb4ff8eb3362674a64f2fa36b3a138766b80b0928c7323d69d3d28450",
+      "state": {
+        "n": 0,
+        "turns": 0,
+        "depth": 1,
+        "kills": 0,
+        "deaths": 0,
+        "hp": {
+          "current": 24,
+          "max": 24
+        },
+        "pos": {
+          "x": 25,
+          "y": 3
+        },
+        "hash": "sha256:30dda2ad37047a6f16046484cc62ceac64f29317a0d70de81275237880641f72",
+        "events": []
+      },
+      "display_text_sha256": "sha256:e3986e7b8a99b93c41dbbf54bf8f8c27ffb12f02de3a5203589149e032c51d05"
+    },
+    {
+      "n": 20,
+      "sha256": "sha256:8ee5b58e1e293fcb1c1d4ec019a9a4fab354aa4ab8cdfa9c3f10d89f282a20ff",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:a647af369e05f4f7d5cbfd4f85557f7b36c78c9afd3363547572beffced393a3",
+      "state": {
+        "n": 20,
+        "turns": 20,
+        "depth": 1,
+        "kills": 1,
+        "deaths": 1,
+        "hp": {
+          "current": 24,
+          "max": 24
+        },
+        "pos": {
+          "x": 24,
+          "y": 15
+        },
+        "action": {
+          "kind": "use_item",
+          "itemId": "item#3"
+        },
+        "hash": "sha256:422df6d611373ac36eee22e9b43aba63b103bd6149dcde01c88d85830e301068",
+        "events": [
+          "item_equipped",
+          "actor_turn",
+          "enemy_waited",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:cbd943f10b094deeb098b58f88f62a0d7feb0fd2aa956016b9b9b402c06df1d1"
+    },
+    {
+      "n": 31,
+      "sha256": "sha256:bd564bedd2b40b2a93b27a307ca1951271e9f9ab074ca55b5c2763424e7f1283",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:d01a96f6daa60da2fabf7bc820fb56f22826c3547f6658e9a2d8819503cb3c6b",
+      "state": {
+        "n": 31,
+        "turns": 31,
+        "depth": 1,
+        "kills": 2,
+        "deaths": 2,
+        "hp": {
+          "current": 28,
+          "max": 28
+        },
+        "pos": {
+          "x": 17,
+          "y": 14
+        },
+        "action": {
+          "kind": "attack",
+          "targetId": "enemy#1"
+        },
+        "hash": "sha256:da48157950f40772dd9e1a5f562c36e8143d447fd0c1d9fb6c0ac0ff9cbb25c4",
+        "events": [
+          "attack_hit",
+          "entity_died",
+          "xp_gained",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "level_up",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:73cade1bcac399daad29107e91864a58893bbe42b66c7fcf01c569a09edd0282"
+    },
+    {
+      "n": 102,
+      "sha256": "sha256:1970819c5e4f63517df80923c20948c8c8308a9311fa9026a4c861aa230f89c8",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:68e286b6a94ae81012a8d63ff64dcd03b8856e29977a91c8515a0901aa2d0d5b",
+      "state": {
+        "n": 102,
+        "turns": 102,
+        "depth": 3,
+        "kills": 6,
+        "deaths": 6,
+        "hp": {
+          "current": 31,
+          "max": 32
+        },
+        "pos": {
+          "x": 28,
+          "y": 15
+        },
+        "action": {
+          "kind": "attack",
+          "targetId": "enemy#7"
+        },
+        "hash": "sha256:a16b8168478a1ee526fd707dda2b325e21d82428a0a72f7f7995e36b556687d7",
+        "events": [
+          "attack_hit",
+          "entity_died",
+          "xp_gained",
+          "actor_turn",
+          "enemy_waited",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "level_up",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:59c4e5fd09f9f4b21e8eb3e5a927b1cd7917e0d6f5dcff963a2e25bf21c4c537"
+    },
+    {
+      "n": 152,
+      "sha256": "sha256:2ca02b68dcbebd921508dbc0ef884f83e6e48641c6226963ee03e97b87a29f95",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:c861dce0ca2aa86c8490d17c543c4d4f5695791e05a0d22f340148d83bced38d",
+      "state": {
+        "n": 152,
+        "turns": 152,
+        "depth": 5,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 32,
+          "max": 32
+        },
+        "pos": {
+          "x": 11,
+          "y": 16
+        },
+        "action": {
+          "kind": "descend"
+        },
+        "hash": "sha256:0b95afc0bab810e64c151675bb96dd00f198523d65dd1076fa5cd2fc60bd7be0",
+        "events": [
+          "actor_turn",
+          "enemy_waited",
+          "actor_turn",
+          "enemy_waited",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "run_floor_entered"
+        ]
+      },
+      "display_text_sha256": "sha256:1239b395beed23445be0c7bc8373a6023691d207e1b29d6412be4d8812dd72ea"
+    },
+    {
+      "n": 222,
+      "sha256": "sha256:ff9d516b31d8ba19f933f50132619432d2f5564e8a74c7e5537b4a46535494cf",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:891fb631e1c3cf4985225c7c79b977e84693e17d860573ad90239e773c02ef49",
+      "state": {
+        "n": 222,
+        "turns": 222,
+        "depth": 8,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 32,
+          "max": 32
+        },
+        "pos": {
+          "x": 15,
+          "y": 12
+        },
+        "action": {
+          "kind": "move",
+          "direction": "south"
+        },
+        "hash": "sha256:9b2b70cd3c3ea20578af24c156da48a2eaf04f0a1718301dce5d020e4cd2e542",
+        "events": [
+          "moved",
+          "actor_turn",
+          "enemy_waited",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:628b30ef6ed6866afd829315644ba9ba2a7a1412ab6f85973bfb0b11803ae8c3"
+    },
+    {
+      "n": 284,
+      "sha256": "sha256:9f75017b1e2c59341cd7a781995cba1d2a53812da352cb888a0b4af2dad7f7a7",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:91727f947db796973817025163cd3954ab892b6c901e331fb345a418580670ae",
+      "state": {
+        "n": 284,
+        "turns": 284,
+        "depth": 11,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 32,
+          "max": 32
+        },
+        "pos": {
+          "x": 9,
+          "y": 15
+        },
+        "action": {
+          "kind": "descend"
+        },
+        "hash": "sha256:607abf2e7347a380248fc06e676305967a9af1c6430cad6563787b6a7e6766c6",
+        "events": [
+          "actor_turn",
+          "enemy_moved",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "run_floor_entered"
+        ]
+      },
+      "display_text_sha256": "sha256:469a82de1c2d1e033caddfa3cc107f4a06e304dbbb9729d63f462ccff3861205"
+    },
+    {
+      "n": 337,
+      "sha256": "sha256:541746d4b15f5996c763d6f59dc0a691becbc61fafb9099a58478dfd98028c6c",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:0131a6c8f067d10dc319ccd2de33964036275cd41acb81f043f734f32339e3f5",
+      "state": {
+        "n": 337,
+        "turns": 337,
+        "depth": 12,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 19,
+          "max": 32
+        },
+        "pos": {
+          "x": 30,
+          "y": 17
+        },
+        "action": {
+          "kind": "descend"
+        },
+        "hash": "sha256:dac7dd46a32d1a372f43385afe46f60da4130b9ebf54b370533cee57c84d8870",
+        "events": [
+          "actor_turn",
+          "attack_hit",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "run_floor_entered"
+        ]
+      },
+      "display_text_sha256": "sha256:befb166e6867f627e3c75fd9bcb0dc9ddef4e9603f7113775d9cfcc67ba8e55a"
+    },
+    {
+      "n": 352,
+      "sha256": "sha256:3a734439819c37ed945ea81353ca315631ae7c0e67989b8eebe5afac253d9aa5",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:198ec701484d01c45eb5e3ef9288f1b1dd925260582c95ca3bd632c633926bc7",
+      "state": {
+        "n": 352,
+        "turns": 352,
+        "depth": 12,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 15,
+          "max": 32
+        },
+        "pos": {
+          "x": 21,
+          "y": 13
+        },
+        "action": {
+          "kind": "use_item",
+          "itemId": "item#13"
+        },
+        "hash": "sha256:6ca120e963f32521b14c8473f2963feccf6a6b899931ed8490edb0dd74d873cd",
+        "events": [
+          "item_triggered",
+          "effect_executed",
+          "item_consumed",
+          "actor_turn",
+          "attack_hit",
+          "actor_turn",
+          "enemy_waited",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:61eb13fa863087ddfff124ce52f56e564516d74063f9072a62069b447829d305"
+    },
+    {
+      "n": 367,
+      "sha256": "sha256:f2376ea63cca20dab6c53a434ee496021de8c2eb31c16d644bef9cce0e822827",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:b4e2255a049fa0ebc476f3dfef1a84baf6461dbcf16ba5c2460fbf5f137882c1",
+      "state": {
+        "n": 367,
+        "turns": 367,
+        "depth": 12,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 1,
+          "max": 32
+        },
+        "pos": {
+          "x": 8,
+          "y": 13
+        },
+        "action": {
+          "kind": "move",
+          "direction": "west"
+        },
+        "hash": "sha256:70e76659adf202495ed05af9a1ff5ab32af4587fa182744aac9a7fe38b6b980a",
+        "events": [
+          "door_opened",
+          "actor_turn",
+          "attack_hit",
+          "actor_turn",
+          "enemy_ability_used",
+          "effect_executed",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:acf5ef49d611ea0ec286ee6a92ab34eacbabe9fd14fb0fc6a85fd5efca3f1780"
+    },
+    {
+      "n": 372,
+      "sha256": "sha256:495e00b29190fc1bad39d07faa4d8972eb37d40e65a89f75b7d331367d5c5ad0",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:7e20baabb44ff6a138e642428126e8235af5f790a31f552a7c120ceb7a116df8",
+      "state": {
+        "n": 372,
+        "turns": 372,
+        "depth": 12,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 2,
+          "max": 32
+        },
+        "pos": {
+          "x": 3,
+          "y": 12
+        },
+        "action": {
+          "kind": "move",
+          "direction": "west"
+        },
+        "hash": "sha256:1a45f287ce2300aae86026d73baba1d1b8c4e1ec82730c3b0ef0354edb2aabb3",
+        "events": [
+          "moved",
+          "actor_turn",
+          "enemy_moved",
+          "actor_turn",
+          "enemy_ability_used",
+          "effect_executed",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook",
+          "tick_hook"
+        ]
+      },
+      "display_text_sha256": "sha256:10b0c0873e8643958d8d4fe3bf8c0bc878648c33c8fcb88206f05db20a375e1a"
+    },
+    {
+      "n": 373,
+      "sha256": "sha256:72f589c74764ae7c106d6f0b5f84615f3092db61830c201681c62542e7865601",
+      "size": [
+        1112,
+        736
+      ],
+      "rgb_sha256": "sha256:b524248607eebe5d3750bc94412f55aab9ba657664ee5ddd294a82e7abb420ae",
+      "state": {
+        "n": 373,
+        "turns": 372,
+        "depth": 12,
+        "kills": 8,
+        "deaths": 8,
+        "hp": {
+          "current": 2,
+          "max": 32
+        },
+        "pos": {
+          "x": 3,
+          "y": 12
+        },
+        "action": {
+          "kind": "take_hoard"
+        },
+        "hash": "sha256:c1d0d19d30d83f2ba53f9a83290ab1f010b530512158431b8cdab9484fe439a1",
+        "events": [
+          "run_action_resolved",
+          "hoard_taken",
+          "terminal_state"
+        ]
+      },
+      "display_text_sha256": "sha256:510dabc54a04d88c860f94f85455cca55ebebdffc496fce8e89ce94a7dd01a07"
+    }
+  ],
+  "frame_index": "completed input count",
+  "coverage": "game",
+  "capture": "selected stills",
+  "score": 9628,
+  "actions": 373,
+  "seed": 101,
+  "steps": 372,
+  "runs": [
+    {
+      "browser": "161.0.8219.4",
+      "viewport": [
+        1112,
+        736
+      ],
+      "steps": 374,
+      "state_sha256": "sha256:a6fb87eb04e3514289021c2d45e15e1249d3136a02a6ab94f41f20c120a62922",
+      "screens_sha256": "sha256:533af78da656c0ba223a8b14f69f5b6098b7a87dc45cbaf323994806ef579d74",
+      "errors": [],
+      "external": []
+    },
+    {
+      "browser": "161.0.8219.4",
+      "viewport": [
+        1112,
+        736
+      ],
+      "steps": 374,
+      "state_sha256": "sha256:a6fb87eb04e3514289021c2d45e15e1249d3136a02a6ab94f41f20c120a62922",
+      "screens_sha256": "sha256:533af78da656c0ba223a8b14f69f5b6098b7a87dc45cbaf323994806ef579d74",
+      "errors": [],
+      "external": []
+    }
+  ],
+  "verification": {
+    "all_states_equal": true,
+    "all_selected_png_equal": true,
+    "matching_leaderboard_digest": true,
+    "unique_rgb": true,
+    "floor_content_files_byte_equal": 17,
+    "hash_basis": "sha256(actions_sha256 + \":\" + state_sha256), canonicalStateDigest from adapter"
+  },
+  "string_seed": "everdeep-1"
+}

@@ -1,0 +1,173 @@
+{
+  "rng_seed": 42,
+  "level_id": "s08_six_ball_spread",
+  "agent_id": "tas_coarse_to_fine",
+  "final_score": 4027.3506,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "frames_or_moves": 2,
+  "tick_rate_hz": 40,
+  "game_id": "ext_py_billiards",
+  "source": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "run_file": "submissions/runs/ext_py_billiards_s08_six_ball_spread_tas_coarse_to_fine_seed42.json",
+  "run_sha256": "sha256:87c466c2c500f5b69d15bf1934fef60a39466c37245f750f5a0d7c2a0578bb59",
+  "determinism_hash": "sha256:d5bd7ac249965f8305fcc45af422939a7695e334c93fdbaf33c1d76a4e5634e2",
+  "observed_hash": "sha256:d5bd7ac249965f8305fcc45af422939a7695e334c93fdbaf33c1d76a4e5634e2",
+  "version": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "actions_sha256": "sha256:d3c1ecff99396b1f8fe8ba69526a26d910216bb51bde6d18d5b2019dd19986b0",
+  "action_digest_in_run": true,
+  "receipt_sha256": "sha256:4caddd0ba6974bf7bab6d7a2ab03131c035c187684ed15b75ba0e1cfbb7ad3c6",
+  "capture_script_sha256": "sha256:ed196fa89856b55c773a03ae4f383097c20f84d1d86df76feb703d1c54840df6",
+  "capture": "上游 billiards.visualize_matplotlib.plot，Agg 后端。绿色圆盘为障碍，橙色箭头表示速度。每杆开始时仅母球有初速。",
+  "frame_indexing": "n 为镜头序号。按杆号、杆内物理步排列，分别为第 1 杆 0/80 步和第 2 杆 0/80 步。每步 0.025 秒。进球移除后引擎重新计时。",
+  "limitations": "上游 Matplotlib 图中所有球同色，袋口和球号未绘出。球号来自结算记录。每杆 80 步，进球后重建球桌会重置图内时钟。序号只表示四个取景时刻。",
+  "frames": [
+    {
+      "n": 1,
+      "text": "第一杆起点，左侧母球向右下方出发",
+      "path": "gallery/billiards-s08/000001.png",
+      "sha256": "sha256:93251b61d1844ff6b81c22fc725d5ca6b42af282bc035ddfcdf63fd157a48d23"
+    },
+    {
+      "n": 2,
+      "text": "第一杆第 80 步，3 号和 6 号球已进袋",
+      "path": "gallery/billiards-s08/000002.png",
+      "sha256": "sha256:e2b6bd57d962ab1207504beda6114fd33ac85268de92de5722e4148eb21a7cf7"
+    },
+    {
+      "n": 3,
+      "text": "第二杆起点，右侧母球调头向左",
+      "path": "gallery/billiards-s08/000003.png",
+      "sha256": "sha256:9b0b1b98b287cf2e75802abc14af75c2bf3cf9d56da8e7addca39f28160de6e1"
+    },
+    {
+      "n": 4,
+      "text": "第二杆第 80 步，留下母球和两个目标球",
+      "path": "gallery/billiards-s08/000004.png",
+      "sha256": "sha256:cf51dbfc147b0c6e696c11b8d0d160cc0cb901191ec13ab1d34bb4c41692fdb5"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_py_billiards_s08_six_ball_spread_tas_coarse_to_fine_seed42.json",
+    "run_sha256": "sha256:87c466c2c500f5b69d15bf1934fef60a39466c37245f750f5a0d7c2a0578bb59",
+    "observed_hash": "sha256:d5bd7ac249965f8305fcc45af422939a7695e334c93fdbaf33c1d76a4e5634e2",
+    "actions_sha256": "sha256:d3c1ecff99396b1f8fe8ba69526a26d910216bb51bde6d18d5b2019dd19986b0",
+    "score": 4027.3506,
+    "steps": 2,
+    "report": "physics.json",
+    "report_sha256": "sha256:a09dbf08867275e5a56562751133eae1039fe16d34e1c966585dd5b53c473878",
+    "protocol": "Pinned files + leaderboard identity + per-game checks. Billiards replayed twice with numpy_shim. Billiards variants keep all other actions fixed through episode end. See shot_probes.json for golf and artillery engine replays.",
+    "state": {
+      "potted_ids": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "potted_count": 4,
+      "target_count": 6,
+      "scratched": false,
+      "cue_final": [
+        0.641018,
+        0.680229
+      ],
+      "solved": false,
+      "remaining": [
+        [
+          1,
+          0.68,
+          0.22
+        ],
+        [
+          5,
+          1.345124,
+          0.770731
+        ]
+      ],
+      "events": 320,
+      "final_score": 4027.3506
+    },
+    "state_sha256": "sha256:d765ba06695cabffa2a4bfdf9c6aeaa595d65124e1595f7dab0a199e4ea5ead9",
+    "replay_matched": true
+  },
+  "original_pngs": {
+    "shot-1-tick-000.png": "sha256:93251b61d1844ff6b81c22fc725d5ca6b42af282bc035ddfcdf63fd157a48d23",
+    "shot-1-tick-080.png": "sha256:e2b6bd57d962ab1207504beda6114fd33ac85268de92de5722e4148eb21a7cf7",
+    "shot-2-tick-000.png": "sha256:9b0b1b98b287cf2e75802abc14af75c2bf3cf9d56da8e7addca39f28160de6e1",
+    "shot-2-tick-080.png": "sha256:cf51dbfc147b0c6e696c11b8d0d160cc0cb901191ec13ab1d34bb4c41692fdb5"
+  },
+  "original_trace_hashes": {},
+  "capture_recheck_sha256": "sha256:2db0c7d846f10b89f662197404abc497b1a9f95dcfb7ec65ea1894809e2fdcd7",
+  "scope": "本包核对既有回放收据、原运行和图像字节。轨迹摘要与原图摘要分别校验。未重新运行游戏或渲染画面。",
+  "local_ticks": [
+    {
+      "n": 1,
+      "step": 1,
+      "tick_in_shot": 0
+    },
+    {
+      "n": 2,
+      "step": 1,
+      "tick_in_shot": 80
+    },
+    {
+      "n": 3,
+      "step": 2,
+      "tick_in_shot": 0
+    },
+    {
+      "n": 4,
+      "step": 2,
+      "tick_in_shot": 80
+    }
+  ],
+  "key_inputs": [
+    {
+      "step": 1,
+      "input": {
+        "angle_rad": -0.282995,
+        "speed": 3.2
+      },
+      "result": {
+        "potted_this_shot": [
+          3,
+          6
+        ],
+        "potted_cumulative": [
+          3,
+          6
+        ],
+        "cue_after": [
+          1.961139,
+          0.671522
+        ],
+        "scratched": false,
+        "prefix_score": 2056.1303
+      }
+    },
+    {
+      "step": 2,
+      "input": {
+        "angle_rad": -3.082748,
+        "speed": 2.2
+      },
+      "result": {
+        "potted_this_shot": [
+          2,
+          4
+        ],
+        "potted_cumulative": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "cue_after": [
+          0.641018,
+          0.680229
+        ],
+        "scratched": false,
+        "prefix_score": 4027.3506
+      }
+    }
+  ]
+}

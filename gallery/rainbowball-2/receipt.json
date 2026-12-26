@@ -1,0 +1,969 @@
+{
+  "game_id": "ext_rainbowball_2",
+  "run_file": "submissions/runs/ext_rainbowball_2_scripted_striker_seed42.json",
+  "source": "c206d73c1282f97bd2804a4bee883038c26e8595",
+  "run_sha256": "sha256:bdbc990e878b7204205f06bd6bfeaeac6e545e71cb5016a0ba3c9ca3b498ed7a",
+  "determinism_hash": "sha256:b8a2810dabef8b199271eceb1e07bf39ca7a85da73c824c817be1dd1d6ac0708",
+  "observed_hash": "sha256:b8a2810dabef8b199271eceb1e07bf39ca7a85da73c824c817be1dd1d6ac0708",
+  "source_equals_git_head": true,
+  "level_id": "div0-match0",
+  "rng_seed": 42,
+  "input_count": 6776,
+  "actions_sha256": "sha256:638043fa9e437036b5ccaa60e06c5ddf43906fa23ee1af2b322f1aba0943a6b9",
+  "tick_rate_hz": 60,
+  "adapters": {
+    "harness/adapters/ext_rainbowball_2/adapter.js": "sha256:b1dc07e64c8163402da699d92360410ffc273a665fc1dcc97c54e7d305c595ce"
+  },
+  "client_files": {
+    "src/00_boot.js": "sha256:752be5942801c72a3d92d84826a92107946509ecf1546b64261d010c02f7fd9e",
+    "src/10_core.js": "sha256:93fd365bc5314fa43c9c3971f789d30a84f07c3d6c6dcf3f9b7783a3ab59f088",
+    "src/12_font.js": "sha256:76bd672b757211851ff1b331e4d7747b8e03ada27550012321f108b22e0d3549",
+    "src/20_data.js": "sha256:e6a5e34215984847152b28f5582960e1b2c418f4ffd554dbb584458bb535e36e",
+    "src/30_state.js": "sha256:2449342b4d9a5aac8949fc530b5b2246189f8f0e22d389199a89796dcbc24f09",
+    "src/32_squad.js": "sha256:222514a4be2f4ba2075380adb0d5607c6e2d51298fc7f77c366ff3d51cb094c4",
+    "src/40_fx.js": "sha256:86c8011bdf3d98eaf5a533fb2ca1a359424508b266d3696e4a00c10221a84b63",
+    "src/50_unicorn.js": "sha256:7020845607a1ce45e868aa7e78ea3b4e7579303b910cf0988951aea2a01f2764",
+    "src/52_arena.js": "sha256:95242bb638482cab420cdec51ffbb35c63cb8f230b40bd547639ab535647841b",
+    "src/60_input.js": "sha256:ca36c544470fe882471ff59e45f92b7d9188b06e7af97707d52d977f217e2e59",
+    "src/70_sim.js": "sha256:abe480db4097a236afabcb8082cd646d75ec32c03f6832673c050ac0a545eca5",
+    "src/74_rainbows.js": "sha256:13715e67dc9c37a9aa200f2cce2634bbd968845bd1db9cf2d4aac5f9fd5968c0",
+    "src/76_ai.js": "sha256:bbc312feaf91fe2286078babe6bf423e88de46571152267ae726f9a73c88c1e7",
+    "src/78_players.js": "sha256:7a74c261548abf019d32ea8903be39a139e5de7c214e94ff65cc53c21a7c7607",
+    "src/79_ball.js": "sha256:e252ca243afd567c17fb067d36f6e830e3e7683be9b4d2a07e1805404df00e25",
+    "src/80_draw.js": "sha256:8d84c2bc7a59e4829e9ed1761a3dcea906a99e684308516c7ead4b90bd52f2c3",
+    "src/82_screens.js": "sha256:eb4e9e5f00dec12481fedf0ab09ee6609451cdb7098a99bc8090260da1a25304",
+    "src/90_loop.js": "sha256:656addc114b57ec291caf149c085db844bd22d7e752769140d877cf4450b6fdd"
+  },
+  "node": "v26.3.0",
+  "browser": null,
+  "renderer": {
+    "backend": "@napi-rs/canvas 1.2.1",
+    "rngDrawsIsolated": 1682,
+    "curtainTicksAfterOver": 10
+  },
+  "method": "Original non-audio source modules in lexical order. Node VM with physical Canvas 2D backend. setKeys, tick and original render every step. Each render observes a disposable fx array and restores its random seed. Full getState checked before/after drawing and against the adapter at every step. Leaderboard hash includes canonical terminal state and input length. The terminal hash is sealed at over. Post-match screen ticks alter only t among reported state fields.",
+  "size": [
+    200,
+    300
+  ],
+  "reference": {
+    "hash": "sha256:b8a2810dabef8b199271eceb1e07bf39ca7a85da73c824c817be1dd1d6ac0708",
+    "arena": {
+      "n": "CLOUD PALACE",
+      "len": 736,
+      "gw": 64,
+      "zap": false,
+      "move": true,
+      "ice": false,
+      "sky": false
+    },
+    "bounds": {
+      "FL": 8,
+      "FR": 308,
+      "FT": 0,
+      "FB": 736,
+      "CX": 158,
+      "GX0": 126,
+      "GX1": 190
+    },
+    "clock": -0.01666666666283474,
+    "t": 6776,
+    "state": "over",
+    "goals": 5,
+    "score": [
+      60,
+      0
+    ],
+    "held": true,
+    "finalSeed": 256137115,
+    "money": 2660
+  },
+  "events": {
+    "score_changes": [
+      {
+        "n": 1803,
+        "score": [
+          10,
+          0
+        ],
+        "goals": 1,
+        "state": "goal",
+        "hurt": null
+      },
+      {
+        "n": 3091,
+        "score": [
+          20,
+          0
+        ],
+        "goals": 2,
+        "state": "goal",
+        "hurt": null
+      },
+      {
+        "n": 4258,
+        "score": [
+          30,
+          0
+        ],
+        "goals": 3,
+        "state": "goal",
+        "hurt": null
+      },
+      {
+        "n": 4973,
+        "score": [
+          40,
+          0
+        ],
+        "goals": 4,
+        "state": "goal",
+        "hurt": null
+      },
+      {
+        "n": 5278,
+        "score": [
+          50,
+          0
+        ],
+        "goals": 4,
+        "state": "play",
+        "hurt": {
+          "x": -10,
+          "y": 529.92,
+          "ph": 0,
+          "pTeam": 1
+        }
+      },
+      {
+        "n": 6151,
+        "score": [
+          60,
+          0
+        ],
+        "goals": 5,
+        "state": "goal",
+        "hurt": null
+      }
+    ],
+    "late_possession": [
+      {
+        "n": 6111,
+        "st": "play",
+        "t": 6111,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": 1,
+        "idx": 5,
+        "x": 171.76024230428936,
+        "y": 17.17626835250699,
+        "z": 0,
+        "vx": -0.013370112113970607,
+        "vy": -3.004122404124314,
+        "h": 4,
+        "hp": 0.8036526625751516,
+        "heroY": 68.36470385565406,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "RU"
+      },
+      {
+        "n": 6114,
+        "st": "play",
+        "t": 6114,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": -1,
+        "idx": -1,
+        "x": 169.65954735561346,
+        "y": 23.951703651775205,
+        "z": 0.74,
+        "vx": -0.18811610180158883,
+        "vy": 3.288063163298871,
+        "h": 4,
+        "hp": 0.8036526625751516,
+        "heroY": 64.60234178090894,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "LU"
+      },
+      {
+        "n": 6128,
+        "st": "play",
+        "t": 6128,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": 0,
+        "idx": 1,
+        "x": 184.20711348144852,
+        "y": 70.63819373060785,
+        "z": 5.3249999999999975,
+        "vx": 1.8267439901015796,
+        "vy": 3.2293836566290675,
+        "h": 1,
+        "hp": 0.7322683497968688,
+        "heroY": 73.72437053436018,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "RD"
+      },
+      {
+        "n": 6130,
+        "st": "play",
+        "t": 6130,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": -1,
+        "idx": -1,
+        "x": 177.72910580002312,
+        "y": 63.559314897659114,
+        "z": 6.064999999999998,
+        "vx": -2.0333562469077875,
+        "vy": -2.625883358613186,
+        "h": 1,
+        "hp": 0.7322683497968688,
+        "heroY": 70.425753812208,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 1,
+        "tag": "LUA"
+      },
+      {
+        "n": 6150,
+        "st": "play",
+        "t": 6150,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": -1,
+        "idx": -1,
+        "x": 152.99543941613675,
+        "y": 5.17614230042498,
+        "z": 16.39499999999999,
+        "vx": -1.2034871497284263,
+        "vy": -2.7027439845095946,
+        "h": 1,
+        "hp": 0.7322683497968688,
+        "heroY": 44.35216287389429,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "LU"
+      },
+      {
+        "n": 6151,
+        "st": "goal",
+        "t": 6151,
+        "sc": [
+          60,
+          0
+        ],
+        "gls": 5,
+        "own": -1,
+        "idx": -1,
+        "x": 158,
+        "y": -4,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 1,
+        "hp": 0.7322683497968688,
+        "heroY": 42.96714801531043,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "LU"
+      }
+    ]
+  },
+  "selected": [
+    {
+      "frame": {
+        "n": 1776,
+        "text": "蓝队带球从左路切向上方球门",
+        "path": "gallery/rainbowball-2/001776.png",
+        "sha256": "sha256:07578cb96f5f75f8f10e3ffd21752450aff3ace3b3b45e9f098e9d4f6d63c176"
+      },
+      "state": {
+        "n": 1776,
+        "st": "play",
+        "t": 1776,
+        "sc": [
+          0,
+          0
+        ],
+        "gls": 0,
+        "own": 0,
+        "idx": 4,
+        "x": 106.06432973019037,
+        "y": 18.618871438910894,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 4,
+        "hp": 0.9045002027996545,
+        "heroY": 23.568618907216724,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 1,
+        "ride": 0,
+        "tag": "RU"
+      }
+    },
+    {
+      "frame": {
+        "n": 1826,
+        "text": "横向射门借彩虹轨道转入门内，蓝队先得 10 分",
+        "path": "gallery/rainbowball-2/001826.png",
+        "sha256": "sha256:69fce2b80fbdc50480ffc9e48e79973fc9f1d19861b5da0b2c335640e238fa21"
+      },
+      "state": {
+        "n": 1826,
+        "st": "goal",
+        "t": 1826,
+        "sc": [
+          10,
+          0
+        ],
+        "gls": 1,
+        "own": -1,
+        "idx": -1,
+        "x": 158,
+        "y": -4,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 4,
+        "hp": 0.9045002027996545,
+        "heroY": 5,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "N"
+      }
+    },
+    {
+      "frame": {
+        "n": 3108,
+        "text": "红队门前失球，原版判作乌龙球，比分变为 20 比 0",
+        "path": "gallery/rainbowball-2/003108.png",
+        "sha256": "sha256:20380e73efe1d1083424f8c0894e4f05ddd1018f5464189ad1b3a2c11eeb619b"
+      },
+      "state": {
+        "n": 3108,
+        "st": "goal",
+        "t": 3108,
+        "sc": [
+          20,
+          0
+        ],
+        "gls": 2,
+        "own": -1,
+        "idx": -1,
+        "x": 158,
+        "y": -4,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 1,
+        "hp": 0.8808859505844508,
+        "heroY": 14.062937677866277,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "N"
+      }
+    },
+    {
+      "frame": {
+        "n": 4221,
+        "text": "蓝队再从中路起脚，球沿彩虹轨道抬升",
+        "path": "gallery/rainbowball-2/004221.png",
+        "sha256": "sha256:5a1fe2fe4178b42df453d8075b8260efa4de99a839f4de324d517919e9062fb4"
+      },
+      "state": {
+        "n": 4221,
+        "st": "play",
+        "t": 4221,
+        "sc": [
+          20,
+          0
+        ],
+        "gls": 2,
+        "own": -1,
+        "idx": -1,
+        "x": 153.60209312190312,
+        "y": 56.44846516576086,
+        "z": 5.3249999999999975,
+        "vx": -1.5173895955884416,
+        "vy": -2.990724520079541,
+        "h": 3,
+        "hp": 0.6462756937976696,
+        "heroY": 75.72363490092044,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 1,
+        "ride": 8,
+        "tag": "LU"
+      }
+    },
+    {
+      "frame": {
+        "n": 4279,
+        "text": "红队在左门柱旁被抢断，第二次乌龙让蓝队拿到 30 分",
+        "path": "gallery/rainbowball-2/004279.png",
+        "sha256": "sha256:926e0d13804b19e241081dc9f40bc5e53427611212bef1a936cd238a5f26af7e"
+      },
+      "state": {
+        "n": 4279,
+        "st": "goal",
+        "t": 4279,
+        "sc": [
+          30,
+          0
+        ],
+        "gls": 3,
+        "own": -1,
+        "idx": -1,
+        "x": 158,
+        "y": -4,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 3,
+        "hp": 0.6462756937976696,
+        "heroY": 8.160050168294697,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 1,
+        "ride": 0,
+        "tag": "N"
+      }
+    },
+    {
+      "frame": {
+        "n": 4970,
+        "text": "第四球从右侧横穿门前，场上同时有五条彩虹轨道",
+        "path": "gallery/rainbowball-2/004970.png",
+        "sha256": "sha256:3d5e511bad21f84abe2ec40c914ec2cb721175c00cdcd7c36e77d22d8cb9872e"
+      },
+      "state": {
+        "n": 4970,
+        "st": "play",
+        "t": 4970,
+        "sc": [
+          30,
+          0
+        ],
+        "gls": 3,
+        "own": -1,
+        "idx": -1,
+        "x": 166.5617598567336,
+        "y": 5.880530723392191,
+        "z": 3.6149999999999993,
+        "vx": -3.1678508379759904,
+        "vy": -1.2719463057174911,
+        "h": 3,
+        "hp": 0.6462756937976696,
+        "heroY": 5,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 5,
+        "ride": 6,
+        "tag": "LU"
+      }
+    },
+    {
+      "frame": {
+        "n": 5275,
+        "text": "蓝队已领先 40 分，追上左侧持球的红队球员，发动抢断",
+        "path": "gallery/rainbowball-2/005275.png",
+        "sha256": "sha256:abf78cb8e1439714e7e8f9bafab7dcc64d70d9a330c0530964d9026d528e86ee"
+      },
+      "state": {
+        "n": 5275,
+        "st": "play",
+        "t": 5275,
+        "sc": [
+          40,
+          0
+        ],
+        "gls": 4,
+        "own": 1,
+        "idx": 8,
+        "x": 59.890235432137345,
+        "y": 415.06369032303417,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 4,
+        "hp": 0.9045002027996545,
+        "heroY": 402.3939064226122,
+        "dash": 13,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 0,
+        "ride": 0,
+        "tag": "LDA"
+      }
+    },
+    {
+      "frame": {
+        "n": 5310,
+        "text": "对手伤退，蓝队再得 10 分，进球数仍是 4",
+        "path": "gallery/rainbowball-2/005310.png",
+        "sha256": "sha256:b29ab295d914918c018868b472bd84ffa2670b7d305175ecfeea2f6842e25eae"
+      },
+      "state": {
+        "n": 5310,
+        "st": "play",
+        "t": 5310,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": -1,
+        "idx": -1,
+        "x": 59.88138144572878,
+        "y": 420.1349932174678,
+        "z": 0,
+        "vx": -0.6717611718139712,
+        "vy": 1.8668135761353142,
+        "h": 4,
+        "hp": 0.9045002027996545,
+        "heroY": 407.1288022946688,
+        "dash": 10,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          999,
+          0
+        ],
+        "hurt": {
+          "x": -10,
+          "y": 529.92,
+          "ph": 32,
+          "pTeam": 1
+        },
+        "bows": 0,
+        "ride": 0,
+        "tag": "N"
+      }
+    },
+    {
+      "frame": {
+        "n": 6111,
+        "text": "还剩约 8 秒，红队在门前截住第一脚射门",
+        "path": "gallery/rainbowball-2/006111.png",
+        "sha256": "sha256:73ed2fd4fc10da64ddeb37125d472b7783eb24bf008e3e8ef0c177cd16c7a27d"
+      },
+      "state": {
+        "n": 6111,
+        "st": "play",
+        "t": 6111,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": 1,
+        "idx": 5,
+        "x": 171.76024230428936,
+        "y": 17.17626835250699,
+        "z": 0,
+        "vx": -0.013370112113970607,
+        "vy": -3.004122404124314,
+        "h": 4,
+        "hp": 0.8036526625751516,
+        "heroY": 68.36470385565406,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "RU"
+      }
+    },
+    {
+      "frame": {
+        "n": 6148,
+        "text": "蓝队抢回解围球并补射，球从人群上方飞向门线",
+        "path": "gallery/rainbowball-2/006148.png",
+        "sha256": "sha256:41b5ca6af91d9bf2497eab5efc31a229d2d63f1712a174e9ae8072fbd768c566"
+      },
+      "state": {
+        "n": 6148,
+        "st": "play",
+        "t": 6148,
+        "sc": [
+          50,
+          0
+        ],
+        "gls": 4,
+        "own": -1,
+        "idx": -1,
+        "x": 155.41211925712366,
+        "y": 10.603426591899892,
+        "z": 15.85999999999999,
+        "vx": -1.2229765032847724,
+        "vy": -2.7465124062150377,
+        "h": 1,
+        "hp": 0.7322683497968688,
+        "heroY": 46.84844609006697,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "LU"
+      }
+    },
+    {
+      "frame": {
+        "n": 6178,
+        "text": "补射入网，第五球把比分改写为 60 比 0",
+        "path": "gallery/rainbowball-2/006178.png",
+        "sha256": "sha256:21a4096644ea37a2dd1adb307048ad08c37c7798dc50e39269561fed9d405c4b"
+      },
+      "state": {
+        "n": 6178,
+        "st": "goal",
+        "t": 6178,
+        "sc": [
+          60,
+          0
+        ],
+        "gls": 5,
+        "own": -1,
+        "idx": -1,
+        "x": 158,
+        "y": -4,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 1,
+        "hp": 0.7322683497968688,
+        "heroY": 42.96714801531043,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 2,
+        "ride": 0,
+        "tag": "N"
+      }
+    },
+    {
+      "frame": {
+        "n": 6776,
+        "text": "终场零封对手，解锁零失球成就",
+        "path": "gallery/rainbowball-2/006776.png",
+        "sha256": "sha256:93df82767478e26d27d705518db31608a1e09ee8ad734a7a766ec3f2879322e8"
+      },
+      "state": {
+        "n": 6776,
+        "st": "over",
+        "t": 6776,
+        "sc": [
+          60,
+          0
+        ],
+        "gls": 5,
+        "own": 0,
+        "idx": 4,
+        "x": 161.48548128608894,
+        "y": 175.08802175732967,
+        "z": 0,
+        "vx": 0,
+        "vy": 0,
+        "h": 4,
+        "hp": 0.8036526625751516,
+        "heroY": 182.08802175732967,
+        "dash": 0,
+        "down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hurt": null,
+        "bows": 0,
+        "ride": 0,
+        "tag": "U"
+      }
+    }
+  ],
+  "trace_definition": "SHA-256 of one lowercase hex state SHA-256 per line including initial state and LF after each. State projection defined in state.js or the Rainbowball adapter getState. Observation vs no-draw is exact within runtime.",
+  "cross_runtime": null,
+  "passes": [
+    {
+      "states": 6777,
+      "reference_trace_sha256": "sha256:590f5d9690f10c0c40c410a41f7982fcb1bed424119fcebcc8a134c10ca90345",
+      "trajectory": "sha256:590f5d9690f10c0c40c410a41f7982fcb1bed424119fcebcc8a134c10ca90345",
+      "terminal": "sha256:dbd93751d7a248f4d5037481818171d7ca7c17b3b148ee1042686837c140f3ae",
+      "observed_hash": "sha256:b8a2810dabef8b199271eceb1e07bf39ca7a85da73c824c817be1dd1d6ac0708",
+      "events_file_sha256": "sha256:29ba1f412704e7333dda16544d2258b6ee30d00f51e23295b580f9b8a169dff1",
+      "png": {
+        "1776": "sha256:07578cb96f5f75f8f10e3ffd21752450aff3ace3b3b45e9f098e9d4f6d63c176",
+        "1826": "sha256:69fce2b80fbdc50480ffc9e48e79973fc9f1d19861b5da0b2c335640e238fa21",
+        "3108": "sha256:20380e73efe1d1083424f8c0894e4f05ddd1018f5464189ad1b3a2c11eeb619b",
+        "4221": "sha256:5a1fe2fe4178b42df453d8075b8260efa4de99a839f4de324d517919e9062fb4",
+        "4279": "sha256:926e0d13804b19e241081dc9f40bc5e53427611212bef1a936cd238a5f26af7e",
+        "4970": "sha256:3d5e511bad21f84abe2ec40c914ec2cb721175c00cdcd7c36e77d22d8cb9872e",
+        "5275": "sha256:abf78cb8e1439714e7e8f9bafab7dcc64d70d9a330c0530964d9026d528e86ee",
+        "5310": "sha256:b29ab295d914918c018868b472bd84ffa2670b7d305175ecfeea2f6842e25eae",
+        "6111": "sha256:73ed2fd4fc10da64ddeb37125d472b7783eb24bf008e3e8ef0c177cd16c7a27d",
+        "6148": "sha256:41b5ca6af91d9bf2497eab5efc31a229d2d63f1712a174e9ae8072fbd768c566",
+        "6178": "sha256:21a4096644ea37a2dd1adb307048ad08c37c7798dc50e39269561fed9d405c4b",
+        "6776": "sha256:93df82767478e26d27d705518db31608a1e09ee8ad734a7a766ec3f2879322e8"
+      }
+    },
+    {
+      "states": 6777,
+      "reference_trace_sha256": "sha256:590f5d9690f10c0c40c410a41f7982fcb1bed424119fcebcc8a134c10ca90345",
+      "trajectory": "sha256:590f5d9690f10c0c40c410a41f7982fcb1bed424119fcebcc8a134c10ca90345",
+      "terminal": "sha256:dbd93751d7a248f4d5037481818171d7ca7c17b3b148ee1042686837c140f3ae",
+      "observed_hash": "sha256:b8a2810dabef8b199271eceb1e07bf39ca7a85da73c824c817be1dd1d6ac0708",
+      "events_file_sha256": "sha256:29ba1f412704e7333dda16544d2258b6ee30d00f51e23295b580f9b8a169dff1",
+      "png": {
+        "1776": "sha256:07578cb96f5f75f8f10e3ffd21752450aff3ace3b3b45e9f098e9d4f6d63c176",
+        "1826": "sha256:69fce2b80fbdc50480ffc9e48e79973fc9f1d19861b5da0b2c335640e238fa21",
+        "3108": "sha256:20380e73efe1d1083424f8c0894e4f05ddd1018f5464189ad1b3a2c11eeb619b",
+        "4221": "sha256:5a1fe2fe4178b42df453d8075b8260efa4de99a839f4de324d517919e9062fb4",
+        "4279": "sha256:926e0d13804b19e241081dc9f40bc5e53427611212bef1a936cd238a5f26af7e",
+        "4970": "sha256:3d5e511bad21f84abe2ec40c914ec2cb721175c00cdcd7c36e77d22d8cb9872e",
+        "5275": "sha256:abf78cb8e1439714e7e8f9bafab7dcc64d70d9a330c0530964d9026d528e86ee",
+        "5310": "sha256:b29ab295d914918c018868b472bd84ffa2670b7d305175ecfeea2f6842e25eae",
+        "6111": "sha256:73ed2fd4fc10da64ddeb37125d472b7783eb24bf008e3e8ef0c177cd16c7a27d",
+        "6148": "sha256:41b5ca6af91d9bf2497eab5efc31a229d2d63f1712a174e9ae8072fbd768c566",
+        "6178": "sha256:21a4096644ea37a2dd1adb307048ad08c37c7798dc50e39269561fed9d405c4b",
+        "6776": "sha256:93df82767478e26d27d705518db31608a1e09ee8ad734a7a766ec3f2879322e8"
+      }
+    }
+  ]
+}

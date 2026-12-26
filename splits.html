@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>竞速录像分段对照 · 离线工具</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1014;--panel:#131c22;--line:#2c3942;--text:#eef4f7;--dim:#a7bac5;--a:#80e4cf;--b:#99c6ff;--warn:#ffcb88}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1340px,94%);margin:auto;padding:20px 0 36px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(23px,2.1vw,30px);letter-spacing:.02em}
+h2{font-size:17px}
+p,small,footer,label,.dim{color:var(--dim)}
+small,footer,label,.legend{font-size:13px}
+button,input,textarea,select{color:var(--text);font:inherit;min-width:0}
+button,input:not([type=range],[type=checkbox]),textarea,select{background:#0e161c;border:1px solid #3b4b55;border-radius:6px;padding:7px 10px}
+button,select,input[type=range],input[type=checkbox]{cursor:pointer}
+button{white-space:nowrap;background:#1a262f;font-weight:550}
+button:hover:enabled,select:hover{color:var(--a);border-color:#72b3a9}
+button.primary{color:#081e1a;background:var(--a);border-color:transparent}
+button.primary:hover:enabled{background:#a5f2df;color:#081e1a}
+button:disabled,input:disabled{opacity:.48;cursor:default}
+input:not([type=checkbox]),textarea{width:100%}
+input::placeholder,textarea::placeholder{color:#8598a5}
+input[aria-invalid=true]{border-color:var(--warn)!important}
+input[type=checkbox]{width:17px;height:17px;margin:0;accent-color:var(--a);flex:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.flex,.bar,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.bar{justify-content:space-between;gap:10px 18px}
+header{margin-bottom:16px}
+header a{color:inherit;font-size:14px;text-underline-offset:3px}
+.brand{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px}
+.brand h1,.brand nav{white-space:nowrap}
+.brand nav:empty{display:none}
+header>div,.bar>div,.flex>div{min-width:0}
+.brand::before{content:"";width:7px;height:23px;transform:skew(-18deg);background:var(--a);box-shadow:10px 0 var(--b);margin:0 9px 0 4px}
+header p{margin-top:4px}
+[data-tone=warn]{color:var(--warn)}
+[data-tone=ok],.a{color:var(--a)}
+.b{color:var(--b)}
+#notice:not(:empty),#transfer{padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:14px;overflow-wrap:anywhere}
+textarea{display:block;font:13px/1.45 ui-monospace,monospace;margin:8px 0;resize:vertical}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{--accent:var(--a);border:1px solid var(--line);background:var(--panel);border-radius:10px;overflow:hidden}
+article+article{--accent:var(--b)}
+.clip-head,.transport,.conditions{padding:10px 14px}
+.clip-head{display:flex;align-items:center;gap:10px}
+.clip-head strong{color:var(--accent);font-size:16px}
+.clip-head span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto}
+.screen{display:grid;place-items:center;position:relative;aspect-ratio:16/9;background:#04080b;border-block:1px solid var(--line)}
+.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.empty{max-width:90%;text-align:center;padding:12px;overflow-wrap:anywhere}
+.empty b{display:block;font-size:18px;color:var(--accent);margin-bottom:6px}
+.empty::before{content:"";display:block;width:40px;height:24px;border:1.5px solid #506472;border-radius:4px;margin:0 auto 14px;background:linear-gradient(90deg,transparent 48%,#506472 48% 52%,transparent 52%)}
+.transport input{display:block;margin:0 0 6px;accent-color:var(--accent)}
+.transport output{font-size:13px;white-space:nowrap;margin-right:auto}
+.transport button{padding:5px 9px}
+.frameTools{margin-top:8px;gap:6px}
+.frameTools select{padding:5px}
+.frameTools small{margin-left:auto;color:var(--accent);white-space:nowrap}
+#frameHelp{margin-top:8px;font-size:13px}
+#reading,#highlight,.stationName{overflow-wrap:anywhere;white-space:normal}
+#reading:not(:empty){margin-top:10px;color:var(--text)}
+#highlight{margin-bottom:8px;text-align:left}
+.stationName{display:block;font-size:13px;font-weight:400;color:var(--dim)}
+.mark>button:first-child{min-width:0;white-space:normal}
+.delta .a,.delta .b{font-weight:650}
+.conditions{border-top:1px solid var(--line);display:grid;grid-template-columns:1.35fr 1.1fr minmax(60px,.5fr) 1fr;gap:9px;padding-bottom:14px}
+.conditions label{min-width:0}
+.conditions input{margin-top:4px;font-size:14px}
+#sync{margin:16px 0;padding:14px 16px;border-block:1px solid var(--line);background:var(--panel)}
+#sync strong{font-size:16px}
+#jump{max-width:100%;color:var(--a)}
+#offset{width:112px;text-align:center}
+#sync .tools{gap:6px}
+#syncHint{font-size:13px;margin-top:5px}
+#syncError:not(:empty){margin-top:6px}
+#verdict{font-weight:650}
+#checks{margin:6px 0;gap:5px 18px;font-size:13px}
+#checks span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin:0 6px 2px 0}
+#issues{margin:4px 0;color:var(--warn);overflow-wrap:anywhere}
+#confirmLabel{display:flex;align-items:center;gap:8px;color:var(--text);margin:10px 0}
+#total{font-size:15px;font-weight:650;overflow-wrap:anywhere}
+#total:not(:empty){margin:12px 0}
+.grid{display:grid;align-items:center;grid-template-columns:116px repeat(2,minmax(0,1fr)) 98px 98px 56px;gap:10px;padding:10px 12px}
+.legend{color:var(--dim);background:var(--panel);border-radius:6px 6px 0 0}
+.mark{border-bottom:1px solid var(--line)}
+.mark.active{background:#122522;box-shadow:inset 3px 0 var(--a)}
+.mark [aria-pressed=true]{color:var(--a);border-color:#438d82;background:#14302c}
+.cell{display:grid;gap:6px;align-items:center;grid-template-columns:minmax(0,1fr) 104px 74px;min-width:0}
+.cell input:first-of-type:last-of-type{grid-column:1/3}
+.cell small{text-align:right;white-space:nowrap}
+.delta{text-align:right}
+.mini{display:none}
+#guide{margin:6px 0 12px}
+footer{padding-top:18px}
+@media(max-width:1080px){
+  .conditions{grid-template-columns:1fr 1fr}
+}
+@media(max-width:1240px){
+  .grid{grid-template-columns:84px repeat(2,minmax(0,1fr)) 80px 80px 52px;gap:7px;padding:9px}
+  .cell{grid-template-columns:minmax(0,1fr) 98px}
+  .cell small{grid-column:1/-1;text-align:left}
+  .cell small:not(:empty)::before{content:"本段 "}
+  button,input:not([type=range],[type=checkbox]){padding:7px}
+}
+@media(min-width:761px) and (max-width:960px){
+  .cell{grid-template-columns:96px minmax(0,1fr)}
+  .cell input:first-of-type{grid-column:1/-1}
+  .cell input+input+small{grid-column:2;text-align:right}
+  .cell input+input+small:not(:empty)::before{content:none}
+}
+@media(max-width:760px){
+  main{width:94%;padding-top:12px}
+  .pair{grid-template-columns:1fr;gap:12px}
+  input:not([type=range],[type=checkbox]),.conditions input,textarea,select{font-size:16px}
+  .clip-head,.transport,.conditions,#sync{padding:10px}
+  .legend{display:none}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 8px;gap:8px}
+  .frameTools button{padding:6px}
+  .mark>button:first-child{grid-area:1/1/2/-1;margin-right:60px;max-width:calc(100% - 60px);text-align:left;justify-self:start}
+  .stationName:not(:empty){display:inline;margin-left:8px}
+  .mark>button:last-child{grid-area:1/2;justify-self:end}
+  .cell{grid-column:1/-1;grid-template-columns:18px minmax(0,1fr) 104px}
+  .cell input:first-of-type:last-of-type{grid-column:2/-1}
+  .cell small{grid-column:2/-1}
+  .cell small:empty{display:none}
+  .mini{display:inline}
+  .delta{text-align:left;font-size:13px}
+  .delta .mini{color:var(--dim);margin-right:6px}
+  #sync .tools{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto auto;width:100%}
+  #offset{width:100%}
+  #syncUnit{grid-column:1/-1;justify-self:start}
+  #sync .tools button{padding:8px}
+}
+@media(max-width:400px){
+  header>.tools{display:grid;grid-template-columns:repeat(4,auto);gap:4px;width:100%}
+  header>.tools button{padding:7px 3px;font-size:13px}
+  .conditions{grid-template-columns:minmax(0,1fr) 74px}
+  .conditions label:first-child,.conditions label:last-child{grid-column:1/-1}
+  .frameTools select{font-size:14px}
+  .frameTools{gap:4px}
+  .frameTools small{font-size:12px}
+  #offset{font-size:14px;padding:7px 2px}
+  #sync .tools button{padding-inline:6px}
+}
+@media(max-width:359px){
+  .cell input:first-of-type{grid-column:2/-1}
+  .cell input+input{grid-column:2}
+  .cell input+input+small{grid-column:3}
+}
+</style>
+</head>
+<body spellcheck="false">
+<main>
+<header class="bar">
+  <div>
+    <div class="brand"><h1>竞速录像分段对照</h1><small>离线 · 静音</small><nav><a href="showcase.html">精选赛道</a>　<a href="racing.html">竞速专题</a></nav></div>
+    <p>录像只在本机读取，刷新后请重新选择有权使用的文件。人工标记不入榜，暂无 QQ 飞车已认证录像。</p>
+  </div>
+  <div class="tools">
+    <button id="undo" disabled>撤销修改</button>
+    <button id="import">导入 JSON</button><input type="file" id="jsonFile" accept=".json,application/json" hidden>
+    <button id="export">导出 JSON</button>
+    <button id="toggle" aria-controls="transfer" aria-expanded="false">文本</button>
+  </div>
+</header>
+<noscript>请在浏览器启用 JavaScript，直接打开此文件即可离线使用。</noscript>
+<section id="transfer" hidden>
+  <label for="source">粘贴本页导出的 JSON，或将当前标记转为文本手动保存。导入会替换两侧的填写内容，可撤销。</label>
+  <textarea id="source" rows="5" spellcheck="false" autocomplete="off"></textarea>
+  <div class="tools"><button id="apply">应用文本</button><button id="copy">生成文本并选中</button></div>
+</section>
+<div role="status" id="notice"></div>
+<div class="pair">
+  <article aria-labelledby="nameA">
+    <div class="clip-head">
+      <strong id="nameA">A</strong><span id="fileA">未加载 · 参考录像</span>
+      <button id="pickA">选择录像 A</button><input type="file" id="inputA" accept="video/*" hidden>
+    </div>
+    <div class="screen" id="screenA">
+      <div class="empty" id="emptyA"><b>选择参考录像</b><p>保留起跑信号和冲线画面。<br>拖动时间轴，找到计时开始的第一帧。</p></div>
+    </div>
+    <div class="transport">
+      <input type="range" id="rangeA" aria-describedby="frameHelp" aria-label="录像 A 进度" min="0" max="0" step="1" value="0" disabled>
+      <div class="flex"><button id="playA" disabled>播放</button><output id="clockA">— / — 秒</output><button id="markA" disabled>标为起跑</button></div>
+      <div class="flex frameTools">
+        <select id="fpsA" aria-label="录像 A 的固定帧率" aria-describedby="frameHelp" disabled></select>
+        <button id="backA" aria-label="录像 A 后退一帧" disabled>−1 帧</button>
+        <button id="nextA" aria-label="录像 A 前进一帧" disabled>+1 帧</button>
+        <small id="frameA"></small>
+      </div>
+    </div>
+    <div class="conditions" id="conditionsA">
+      <label>赛道<input id="trackA" maxlength="64" placeholder="名称与方向"></label>
+      <label>车辆<input id="carA" maxlength="64" placeholder="车型与改装"></label>
+      <label>圈数<input id="lapsA" inputmode="numeric" maxlength="3" placeholder="圈"></label>
+      <label>路况<input id="roadA" maxlength="64" placeholder="天气与路面"></label>
+    </div>
+  </article>
+  <article aria-labelledby="nameB">
+    <div class="clip-head">
+      <strong id="nameB">B</strong><span id="fileB">未加载 · 对照录像</span>
+      <button id="pickB">选择录像 B</button><input type="file" id="inputB" accept="video/*" hidden>
+    </div>
+    <div class="screen" id="screenB">
+      <div class="empty" id="emptyB"><b>选择对照录像</b><p>尽量匹配赛道方向、车辆、圈数和路况。<br>两段片头长短可以不同。</p></div>
+    </div>
+    <div class="transport">
+      <input type="range" id="rangeB" aria-describedby="frameHelp" aria-label="录像 B 进度" min="0" max="0" step="1" value="0" disabled>
+      <div class="flex"><button id="playB" disabled>播放</button><output id="clockB">— / — 秒</output><button id="markB" disabled>标为起跑</button></div>
+      <div class="flex frameTools">
+        <select id="fpsB" aria-label="录像 B 的固定帧率" aria-describedby="frameHelp" disabled></select>
+        <button id="backB" aria-label="录像 B 后退一帧" disabled>−1 帧</button>
+        <button id="nextB" aria-label="录像 B 前进一帧" disabled>+1 帧</button>
+        <small id="frameB"></small>
+      </div>
+    </div>
+    <div class="conditions" id="conditionsB">
+      <label>赛道<input id="trackB" maxlength="64" placeholder="名称与方向"></label>
+      <label>车辆<input id="carB" maxlength="64" placeholder="车型与改装"></label>
+      <label>圈数<input id="lapsB" inputmode="numeric" maxlength="3" placeholder="圈"></label>
+      <label>路况<input id="roadB" maxlength="64" placeholder="天气与路面"></label>
+    </div>
+  </article>
+</div>
+<p id="frameHelp">固定帧率录像请分别选 fps。聚焦时间轴按 ← → 逐帧，Shift 跳 10 帧，Enter 标记当前画面。帧号从 0 开始，按帧首记时，毫秒显示不代表计时精度。未知或可变帧率请用秒模式。</p>
+<section id="sync" aria-labelledby="anchor">
+  <div class="bar">
+    <div>
+      <div class="flex">
+        <strong id="anchor">同步定位</strong><select id="jump" aria-label="选择标记并同步定位"></select>
+        <label class="flex"><input id="compact" type="checkbox">收起比赛条件</label>
+      </div>
+      <p>以各自标记为零点，按相同时间偏移。聚焦偏移框按 ← → 微调，Shift 调整 10 步。</p>
+    </div>
+    <div class="tools">
+      <select id="syncUnit" aria-label="同步步长" hidden>
+        <option value="">0.01 秒</option><option value="A">按 A 帧</option><option value="B">按 B 帧</option>
+      </select>
+      <button id="minus" aria-label="偏移减少 0.01 秒">−</button>
+      <input id="offset" value="0.000" aria-label="同步偏移秒数" autocomplete="off">
+      <button id="plus" aria-label="偏移增加 0.01 秒">＋</button>
+      <button id="seek" class="primary">同步定位</button><button id="zero">归零</button>
+    </div>
+  </div>
+  <p id="syncHint" class="dim"></p>
+  <p id="reading" aria-live="polite"></p>
+  <p id="syncError" role="status"></p>
+</section>
+<section aria-labelledby="heading">
+  <div class="bar"><h2 id="heading">人工标记</h2><strong id="verdict" role="status">不可比较</strong></div>
+  <div id="checks" class="flex dim"></div>
+  <p id="issues" aria-live="polite"></p>
+  <label id="confirmLabel"><input type="checkbox" id="confirm">我已核对两段录像、比赛条件及各标记的位置与计时口径。</label>
+  <div id="total" aria-live="polite"></div>
+  <button id="highlight" hidden></button>
+  <div class="bar" id="guide">
+    <p>填写录像内的绝对秒数，最多三位小数。点行首选择标记并定位，再用各侧按钮取当前时间。<br>按经过顺序标出入弯、出弯或桥头等固定参照，多圈请带圈次。差值为 B − A，负数表示 B 用时更短。</p>
+    <button id="add">＋ 添加分段</button>
+  </div>
+  <div class="grid legend" aria-hidden="true">
+    <span>标记</span><span class="a">A　桩号 / 秒数 / 本段</span><span class="b">B　桩号 / 秒数 / 本段</span>
+    <span class="delta">本段差 (秒)</span><span class="delta">累计差 (秒)</span>
+  </div>
+  <div id="rows"></div>
+</section>
+<footer>
+  仅供人工复盘。页面只检查输入和录像时长，无法识别赛道、桩号或验证真实性。人工差值不代表游戏计时或 TAS 成绩。
+  JSON 仅含条件与标记，不含录像、文件名、帧率或确认状态。关闭页面前请导出保存。
+</footer>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const sides = ['A','B'];
+const fields = {track:'赛道',car:'车辆',laps:'圈数',road:'路况'};
+const labels = Object.keys(fields);
+const maxSplits = 48, maxBytes = 128 * 1024;
+const seconds = ms => (ms / 1000).toFixed(3);
+const signed = ms => (ms > 0 ? '+' : '') + seconds(ms);
+const pointName = (i, count) => i === 0 ? '起跑' : i === count - 1 ? '冲线' : '分段 ' + i;
+const exact = (obj, keys) => obj && typeof obj === 'object' && !Array.isArray(obj)
+  && Object.keys(obj).length === keys.length && keys.every(key => Object.hasOwn(obj, key));
+function check(ok, message) {
+  if (!ok) throw new Error(message);
+}
+function parseTime(value, signed = false) {
+  const pattern = signed ? /^[+-]?\d{1,5}(?:\.\d{1,3})?$/ : /^\d{1,5}(?:\.\d{1,3})?$/;
+  if (!pattern.test(value.trim()) || Math.abs(Number(value)) > 86400) return null;
+  return Math.round(Number(value) * 1000);
+}
+function validText(value) {
+  return typeof value === 'string' && value.trim().length > 0 && value.length <= 64
+    && !/[\u0000-\u001f\u007f\u200b-\u200f\u2028-\u202e\u2066-\u2069\ufeff]/.test(value);
+}
+
+// Use integer milliseconds for all arithmetic. A missing duration never stands for a loaded clip.
+function inspect(draft, durations) {
+  const checks = [], errors = [], times = {}, invalid = new Set();
+  function compare(name, a, b, complete) {
+    const status = !complete ? '待填写' : a === b ? '一致' : '不一致';
+    checks.push([name, status]);
+  }
+  for (const key of labels) {
+    const values = sides.map(side => {
+      const raw = draft[side][key];
+      const ok = key === 'laps' ? /^[1-9]\d{0,2}$/.test(raw.trim()) : validText(raw);
+      if (!ok) {
+        invalid.add(key + side);
+        if (raw) errors.push(side + ' ' + fields[key] + (key === 'laps' ? '应为 1–999 的整数' : '无效'));
+      }
+      return ok ? raw.trim() : '';
+    });
+    compare(fields[key], ...values, values.every(Boolean));
+  }
+  const count = draft.A.points.length;
+  let complete = true, matched = true;
+  for (const side of sides) {
+    const seen = new Set();
+    times[side] = draft[side].points.map(({station,time}, i) => {
+      const name = side + ' ' + pointName(i, count);
+      if (i > 0 && i < count - 1) {
+        const id = station.trim();
+        if (!validText(station) || seen.has(id)) {
+          invalid.add('station' + side + i);
+          complete = false;
+          if (station) errors.push(name + ' 桩号无效或重复，请加上圈次');
+        }
+        if (id !== draft.A.points[i].station.trim()) matched = false;
+        seen.add(id);
+      }
+      const ms = parseTime(time);
+      const prev = i && parseTime(draft[side].points[i-1].time);
+      let problem = '';
+      if (ms === null) problem = time ? '请填 0–86400 秒，最多三位小数' : '缺少秒数';
+      else if (durations[side] != null && ms > durations[side]) problem = '超出录像时长';
+      else if (i && prev !== null && ms <= prev) problem = '须晚于上一标记';
+      if (problem) {
+        invalid.add('time' + side + i);
+        errors.push(name + ' ' + problem);
+      }
+      return ms;
+    });
+  }
+  if (count > 2) compare('桩号', true, matched, complete);
+  else checks.push(['桩号','仅起终点']);
+  const valid = invalid.size === 0;
+  const eligible = valid && sides.every(s => durations[s] != null) && !checks.some(([,v]) => v === '不一致');
+  return {checks, errors, times, invalid, valid, eligible};
+}
+function differences({A,B}) {
+  return A.map((a,i) => {
+    const partA = i ? a - A[i-1] : 0, partB = i ? B[i] - B[i-1] : 0;
+    return {partA, partB, split:partB - partA, total:(B[i] - B[0]) - (a - A[0])};
+  });
+}
+function encode(draft, report) {
+  check(report.valid, '请补齐两侧条件、桩号和有效秒数后再导出。');
+  const data = {format:'race-splits/1'};
+  for (const side of sides) {
+    const run = draft[side];
+    data[side] = {track:run.track.trim(), car:run.car.trim(), laps:Number(run.laps), road:run.road.trim(),
+      points:run.points.map(({station},i) => ({station:station.trim(), seconds:report.times[side][i] / 1000}))};
+  }
+  return JSON.stringify(data,null,2);
+}
+function decode(text, durations) {
+  check(new Blob([text]).size <= maxBytes, 'JSON 不能超过 128 KiB。');
+  let data;
+  try { data = JSON.parse(text); } catch { throw new Error('JSON 语法错误。'); }
+  check(exact(data,['format','A','B']) && data.format === 'race-splits/1', '需要本页导出的 race-splits/1 JSON。');
+  const draft = {};
+  for (const side of sides) {
+    const run = data[side];
+    check(exact(run,[...labels,'points']) && ['track','car','road'].every(k => validText(run[k]))
+      && Number.isInteger(run.laps) && run.laps > 0 && run.laps <= 999, side + ' 比赛条件无效。');
+    check(Array.isArray(run.points) && run.points.length >= 2 && run.points.length <= maxSplits + 2, side + ' 标记数量无效。');
+    draft[side] = {...run, laps:String(run.laps), points:run.points.map((p,i) => {
+      const end = i === 0 || i === run.points.length - 1;
+      check(exact(p,['station','seconds']) && (end ? p.station === '' : validText(p.station))
+        && typeof p.seconds === 'number' && parseTime(String(p.seconds)) !== null, side + ' 标记格式无效。');
+      return {station:p.station,time:seconds(parseTime(String(p.seconds)))};
+    })};
+  }
+  check(draft.A.points.length === draft.B.points.length, '两侧标记数量不同。');
+  const report = inspect(draft,durations);
+  check(report.valid, report.errors[0] || '标记无效。');
+  return draft;
+}
+
+const clips = {A:null,B:null};
+const durations = () => ({A:clips.A?.duration, B:clips.B?.duration});
+const historyStack = [];
+let rows = [], active = 0, lastDraft, editing, revision = 0;
+function notice(text, tone = '') {
+  $('notice').textContent = text;
+  $('notice').dataset.tone = tone;
+}
+function make(tag, text, className = '') {
+  const el = document.createElement(tag);
+  el.className = className;
+  el.textContent = text;
+  return el;
+}
+function readForm() {
+  const draft = {};
+  for (const side of sides) {
+    const run = draft[side] = {};
+    for (const key of labels) run[key] = $(key + side).value;
+    run.points = rows.map(row => ({time:row[side].time.value, station:row[side].station?.value ?? ''}));
+  }
+  return draft;
+}
+function compact(value) {
+  $('compact').checked = value;
+  for (const s of sides) $('conditions'+s).hidden = value;
+}
+$('compact').onchange = () => compact($('compact').checked);
+function resetReview() {
+  $('confirm').checked = false;
+  $('offset').value = '0.000';
+  $('syncError').textContent = '';
+  $('offset').removeAttribute('aria-invalid');
+  notice('');
+  revision++;
+}
+function remember() {
+  historyStack.push({draft:lastDraft, active});
+  if (historyStack.length > 60) historyStack.shift();
+  $('undo').disabled = false;
+}
+function bind(input) {
+  input.oninput = () => {
+    if (editing !== input) remember();
+    editing = input;
+    resetReview();
+    render();
+  };
+  input.onchange = input.onblur = () => { editing = null; };
+}
+function markInput(id, value, label, placeholder, numeric) {
+  const input = document.createElement('input');
+  input.id = id;
+  input.value = value;
+  input.placeholder = placeholder;
+  input.maxLength = numeric ? 9 : 64;
+  input.setAttribute('aria-label',label);
+  if (numeric) input.inputMode = 'decimal';
+  bind(input);
+  return input;
+}
+function selectPoint(index) {
+  active = index;
+  $('offset').value = '0.000';
+  render();
+  seekPair();
+}
+$('jump').onchange = () => selectPoint(Number($('jump').value));
+function setForm(draft, index = 0) {
+  if (labels.some(k => sides.some(s => draft[s][k] !== $(k+s).value))) compact(false);
+  resetReview();
+  editing = null;
+  active = index;
+  for (const side of sides) for (const key of labels) $(key + side).value = draft[side][key];
+  $('rows').replaceChildren();
+  $('jump').replaceChildren();
+  const count = draft.A.points.length;
+  rows = draft.A.points.map((_, i) => {
+    const name = pointName(i,count), split = i > 0 && i < count - 1;
+    const line = make('div','','grid mark');
+    const button = make('button',name);
+    const stationName = make('span','','stationName');
+    button.append(stationName);
+    const option = make('option',name);
+    const row = {line,button,name,stationName,option};
+    option.value = String(i);
+    $('jump').append(option);
+    button.onclick = () => selectPoint(i);
+    line.append(button);
+    for (const side of sides) {
+      const point = draft[side].points[i], prefix = side + ' ' + name;
+      const cell = make('div','','cell ' + side.toLowerCase());
+      const part = make('small','');
+      const time = markInput('time'+side+i,point.time,prefix+' 绝对秒数','秒数',true);
+      const station = split && markInput('station'+side+i,point.station,prefix+' 桩号','桩号',false);
+      cell.append(make('span',side,'mini'));
+      if (station) cell.append(station);
+      cell.append(time,part);
+      line.append(cell);
+      row[side] = {time,station,part};
+    }
+    for (const [key,title] of [['split','本段差'],['total','累计差']]) {
+      const cell = make('div','','delta');
+      row[key] = make('span','—');
+      cell.append(make('span',title,'mini'), row[key]);
+      line.append(cell);
+    }
+    if (split) {
+      const remove = make('button','删除');
+      remove.setAttribute('aria-label','删除' + name);
+      remove.onclick = () => {
+        remember();
+        const next = readForm();
+        for (const side of sides) next[side].points.splice(i,1);
+        setForm(next, active > i ? active - 1 : active);
+      };
+      line.append(remove);
+    }
+    $('rows').append(line);
+    return row;
+  });
+  $('add').disabled = count >= maxSplits + 2;
+  render();
+}
+function render() {
+  lastDraft = readForm();
+  const report = inspect(lastDraft,durations());
+  const {eligible,invalid,checks,errors,times} = report;
+  $('confirm').disabled = !eligible;
+  if (!eligible) $('confirm').checked = false;
+  const show = eligible && $('confirm').checked;
+  const deltas = show ? differences(times) : null;
+  $('verdict').textContent = show ? '可比较 · 人工标记，未经验证' : eligible ? '不可比较 · 待人工核对' : '不可比较';
+  $('verdict').dataset.tone = show ? 'ok' : 'warn';
+  $('checks').replaceChildren();
+  const mediaChecks = [];
+  for (const side of sides) {
+    const ready = clips[side]?.duration != null;
+    const state = clips[side] ? (ready ? '已加载' : '读取中') : '未加载';
+    mediaChecks.push([side,state]);
+    $('mark'+side).textContent = '标为' + rows[active].name;
+    for (const key of labels) flag($(key + side));
+  }
+  function flag(input) {
+    input.setAttribute('aria-invalid', input.value && invalid.has(input.id) ? 'true' : 'false');
+  }
+  for (const [name,state] of [...mediaChecks,...checks]) {
+    const item = make('span',name + ' ' + state);
+    item.dataset.tone = state === '不一致' ? 'warn' : ['已加载','一致'].includes(state) ? 'ok' : '';
+    $('checks').append(item);
+  }
+  $('issues').textContent = errors.find(e => !e.includes('缺少秒数')) || (times.A.concat(times.B).some(t => t !== null) ? errors[0] : '') || '';
+  $('total').textContent = show ? '全程　A ' + seconds(times.A.at(-1)-times.A[0]) + ' 秒　 B '
+    + seconds(times.B.at(-1)-times.B[0]) + ' 秒　 差值 ' + signed(deltas.at(-1).total) + ' 秒' : '';
+  // Only describe comparisons after the existing validation and manual review.
+  const names = rows.map((row,i) => {
+    const station = lastDraft.A.points[i].station.trim();
+    const common = validText(station) && station === lastDraft.B.points[i].station.trim() ? station : '';
+    row.stationName.textContent = common;
+    row.option.textContent = common ? row.name + ' · ' + common : row.name;
+    return common || row.name;
+  });
+  const gap = ms => ms ? (ms < 0 ? 'B' : 'A') + ' 快 ' + seconds(Math.abs(ms)) + ' 秒' : '用时相同';
+  const section = i => names[i-1] + ' → ' + names[i];
+  $('reading').textContent = show && active ? section(active) + '　本段 ' + gap(deltas[active].split)
+    + '　累计 ' + gap(deltas[active].total) : '';
+  const highlight = $('highlight');
+  highlight.hidden = true;
+  highlight.textContent = '';
+  highlight.onclick = null;
+  if (show && rows.length > 2) {
+    const peak = deltas.reduce((best,d,i) => Math.abs(d.split) > Math.abs(deltas[best].split) ? i : best,0);
+    if (peak) {
+      highlight.textContent = '最大单段差　' + section(peak) + '　' + gap(deltas[peak].split) + '　定位段末 ↗';
+      highlight.onclick = () => {
+        selectPoint(peak);
+        $('jump').focus();
+        $('sync').scrollIntoView?.({block:'end'});
+      };
+      highlight.hidden = false;
+    }
+  }
+  $('jump').value = String(active);
+  rows.forEach((row,i) => {
+    row.line.classList.toggle('active',active === i);
+    row.button.setAttribute('aria-pressed', String(active === i));
+    for (const side of sides) {
+      flag(row[side].time);
+      if (row[side].station) flag(row[side].station);
+      row[side].part.textContent = show && i ? seconds(deltas[i]['part'+side]) : '';
+    }
+    for (const key of ['split','total']) {
+      const value = show && i ? deltas[i][key] : null;
+      row[key].textContent = value == null ? '—' : signed(value);
+      row[key].className = value ? value < 0 ? 'b' : 'a' : '';
+    }
+  });
+}
+$('add').onclick = () => {
+  if (rows.length >= maxSplits + 2) return;
+  remember();
+  const next = readForm(), index = rows.length - 1;
+  for (const side of sides) next[side].points.splice(index,0,{station:'',time:''});
+  setForm(next,index);
+  rows[index].A.station.focus();
+};
+$('undo').onclick = () => {
+  const previous = historyStack.pop();
+  if (previous) setForm(previous.draft, previous.active);
+  $('undo').disabled = !historyStack.length;
+};
+$('confirm').onchange = () => {
+  if ($('confirm').checked && $('notice').dataset.tone === 'ok') notice('');
+  render();
+};
+
+// Optional constant-rate grid, with exact broadcast rates. Never infer fps from playback speed.
+// Keep frame indices until display/export. Seeking to the rounded millisecond can show the prior frame.
+const rates = [24000/1001,24,25,30000/1001,30,48,50,60000/1001,60,90,100,120000/1001,120,144,165,240];
+const rate = side => Number($('fps'+side).value) || 0;
+// Half-millisecond ties round away from zero. Allow for division at 1001-based rates.
+const roundMs = ms => Math.sign(ms) * Math.round(Math.abs(ms) + 1e-7);
+const frameMs = (index,fps) => roundMs(index * 1000 / fps);
+const lastFrame = (clip,fps) => Math.max(0, Math.round(clip.duration * fps / 1000) - 1);
+const clampFrame = (clip,fps,index) => Math.max(0,Math.min(lastFrame(clip,fps),index));
+const frameTime = (clip,fps,index) => Math.min(clip.duration / 1000,(clampFrame(clip,fps,index) + .25) / fps);
+function currentFrame(clip,fps) {
+  return clampFrame(clip,fps,Math.floor((clip.video.currentTime + 1e-6) * fps));
+}
+function positionMs(clip,fps) {
+  return fps ? frameMs(currentFrame(clip,fps),fps) : Math.min(Math.round(clip.video.currentTime*1000),clip.duration);
+}
+// Recover a rounded frame boundary (including signed offsets), preserving arbitrary timestamps.
+function framePosition(ms,fps) {
+  const pos = ms * fps / 1000, nearest = Math.round(pos);
+  return frameMs(nearest,fps) === ms ? nearest : pos;
+}
+function targetFrame(clip,fps,ms,offset) {
+  const origin = Math.min(lastFrame(clip,fps),framePosition(ms,fps));
+  return Math.floor(origin + offset * fps / 1000 + 1e-7);
+}
+function targetTime(clip,fps,ms,offset = 0) {
+  return fps ? frameTime(clip,fps,targetFrame(clip,fps,ms,offset)) : (ms + offset) / 1000;
+}
+function syncControls() {
+  const unit = $('syncUnit');
+  unit.hidden = !sides.every(rate);
+  if (unit.hidden) unit.value = '';
+  const label = unit.value ? unit.value + ' 的 1 帧' : '0.01 秒';
+  $('minus').setAttribute('aria-label','偏移减少 ' + label);
+  $('plus').setAttribute('aria-label','偏移增加 ' + label);
+  $('syncHint').textContent = unit.hidden ? '每步 0.01 秒。' :
+    sides.map(s => s + ' 每帧 ' + (1000 / rate(s)).toFixed(3) + ' ms').join('　') +
+    (rate('A') === rate('B') ? '' : '　两侧按时间对齐，低帧率一侧可能重复。');
+}
+$('syncUnit').onchange = syncControls;
+function syncMessage(text, invalid = false) {
+  $('offset').setAttribute('aria-invalid',String(invalid));
+  $('syncError').textContent = text;
+  $('syncError').dataset.tone = text ? 'warn' : '';
+}
+function seekPair(step = 0, frameStep = 0) {
+  const offset = parseTime($('offset').value,true);
+  if (offset === null) return syncMessage('偏移请输入带正负号或无符号的秒数，最多三位小数。',true);
+  if (sides.some(s => clips[s]?.duration == null)) return syncMessage('请先加载两段录像。');
+  const points = sides.map(s => parseTime(rows[active][s].time.value));
+  if (points.some(t => t === null)) return syncMessage('请填写两侧当前标记的有效秒数。');
+  if (points.some((t,i) => t > clips[sides[i]].duration)) return syncMessage('当前标记超出录像时长。');
+  const low = -Math.min(...points), high = Math.min(...sides.map((s,i) => clips[s].duration - points[i]));
+  const unit = $('syncUnit').value;
+  let next = offset + step;
+  if (unit) {
+    // One common clock. Snap in the direction of travel when switching step sizes.
+    const fps = rate(unit), pos = framePosition(next,fps);
+    const base = frameStep > 0 ? Math.floor(pos) : frameStep < 0 ? Math.ceil(pos) : pos;
+    next = (base + frameStep) * 1000 / fps;
+    if (sides.some((s,i) => {
+      const index = targetFrame(clips[s],rate(s),points[i],next);
+      return index < 0 || index > lastFrame(clips[s],rate(s));
+    })) return syncMessage('已超出两段录像共同可用的帧范围。',!step && !frameStep);
+  }
+  const nextMs = roundMs(next);
+  if (nextMs < low || nextMs > high) return syncMessage('共同可用偏移为 ' + seconds(low) + ' 至 ' + seconds(high) + ' 秒。',!step && !frameStep);
+  const before = sides.map(s => clips[s].video.currentTime);
+  try {
+    for (const s of sides) clips[s].video.pause();
+    sides.forEach((s,i) => { clips[s].video.currentTime = targetTime(clips[s],rate(s),points[i],next); });
+    $('offset').value = seconds(nextMs);
+    syncMessage('');
+  } catch {
+    sides.forEach((s,i) => { try { clips[s].video.currentTime = before[i]; } catch {} });
+    syncMessage('浏览器无法同步定位，请拖动时间轴或重新选片。');
+  }
+}
+function nudge(count) {
+  if ($('syncUnit').value) seekPair(0,count);
+  else seekPair(10 * count);
+}
+$('seek').onclick = () => seekPair();
+$('minus').onclick = () => nudge(-1);
+$('plus').onclick = () => nudge(1);
+$('zero').onclick = () => { $('offset').value = '0.000'; seekPair(); };
+$('offset').onkeydown = e => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
+  if (e.key === 'Enter') { e.preventDefault(); seekPair(); }
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+    e.preventDefault();
+    nudge((e.key === 'ArrowLeft' ? -1 : 1) * (e.shiftKey ? 10 : 1));
+  }
+};
+
+function release(side) {
+  const clip = clips[side];
+  if (!clip) return;
+  clips[side] = null;
+  clip.video.pause();
+  clip.video.removeAttribute('src');
+  clip.video.load();
+  clip.video.remove();
+  URL.revokeObjectURL(clip.url);
+}
+function loadClip(side,file) {
+  if (!file) return;
+  const empty = $('empty'+side), label = $('file'+side), range = $('range'+side);
+  const play = $('play'+side), mark = $('mark'+side), clock = $('clock'+side);
+  const selector = $('fps'+side), back = $('back'+side), next = $('next'+side), frame = $('frame'+side);
+  function unavailable(message) {
+    release(side);
+    compact(false);
+    resetReview();
+    empty.hidden = false;
+    empty.textContent = message;
+    label.textContent = '未加载 · ' + file.name;
+    label.dataset.tone = 'warn';
+    selector.value = '';
+    selector.disabled = back.disabled = next.disabled = true;
+    frame.textContent = '';
+    syncControls();
+    range.disabled = play.disabled = mark.disabled = true;
+    range.value = 0;
+    play.textContent = '播放';
+    clock.textContent = '— / — 秒';
+    render();
+  }
+  if (!file.size || (file.type && !file.type.startsWith('video/'))) return unavailable('请重新选择非空的本地视频文件。');
+  unavailable('正在读取本地录像…');
+  const video = document.createElement('video');
+  video.muted = video.defaultMuted = video.playsInline = video.disableRemotePlayback = true;
+  video.volume = 0;
+  video.preload = 'auto';
+  video.hidden = true;
+  video.setAttribute('aria-label','本地录像 ' + side);
+  const current = () => clips[side]?.video === video;
+  const update = () => {
+    if (!current() || clips[side].duration == null) return;
+    const fps = rate(side), clip = clips[side], now = positionMs(clip,fps);
+    const index = fps && currentFrame(clip,fps);
+    frame.textContent = fps ? '帧 ' + index : '';
+    back.disabled = !fps || index === 0;
+    next.disabled = !fps || index === lastFrame(clip,fps);
+    range.value = now;
+    clock.textContent = seconds(now) + ' / ' + seconds(clips[side].duration) + ' 秒';
+    range.setAttribute('aria-valuetext',seconds(now) + ' 秒' + (fps ? ' ' + frame.textContent : ''));
+    play.textContent = video.paused ? '播放' : '暂停';
+  };
+  // Some mobile browsers defer the first frame until an explicit play gesture.
+  video.onloadedmetadata = () => {
+    if (!current() || clips[side].duration != null) return;
+    play.disabled = false;
+    empty.textContent = '等待首帧。若画面未出现，点“播放”静音载入。';
+  };
+  function decoded() {
+    if (!current()) return;
+    if (!video.videoWidth || !video.videoHeight || !Number.isFinite(video.duration) || video.duration < .001 || video.duration > 86400)
+      return unavailable('需要带画面和有效时长的录像（最长 24 小时）。');
+    const duration = Math.floor(video.duration * 1000 + 1e-7);
+    if (clips[side].duration != null && clips[side].duration !== duration) resetReview();
+    clips[side].duration = duration;
+    range.max = clips[side].duration;
+    selector.disabled = range.disabled = play.disabled = mark.disabled = video.hidden = false;
+    empty.hidden = true;
+    label.dataset.tone = '';
+    label.textContent = file.name;
+    update();
+    render();
+  }
+  video.onloadeddata = decoded;
+  video.oncanplay = () => { if (current() && clips[side].duration == null) decoded(); };
+  video.ondurationchange = () => { if (current() && clips[side].duration != null) decoded(); };
+  video.onerror = () => {
+    if (current()) unavailable('此录像无法解码。请尝试浏览器支持的本地 MP4 或 WebM 文件。');
+  };
+  video.ontimeupdate = video.onseeked = video.onplay = video.onpause = update;
+  video.onvolumechange = () => { if (!video.muted) video.muted = true; };
+  play.onclick = async () => {
+    if (!current()) return;
+    if (!video.paused) return video.pause();
+    video.muted = true;
+    try { await video.play(); }
+    catch { if (current()) syncMessage(side + ' 无法播放，请拖动时间轴查看。'); }
+  };
+  selector.onchange = () => {
+    if (!current()) return;
+    video.pause();
+    resetReview();
+    syncControls();
+    update();
+    render();
+  };
+  function seek(target) {
+    if (!current()) return;
+    video.pause();
+    try { video.currentTime = target; syncMessage(''); }
+    catch { syncMessage(side + ' 无法定位，请重新选片。'); }
+    update();
+  }
+  function stepFrame(delta) {
+    const fps = rate(side), clip = clips[side];
+    if (current() && fps) seek(frameTime(clip,fps,currentFrame(clip,fps) + delta));
+  }
+  back.onclick = () => stepFrame(-1);
+  next.onclick = () => stepFrame(1);
+  range.oninput = () => {
+    if (current()) seek(targetTime(clips[side],rate(side),Number(range.value)));
+  };
+  range.onkeydown = e => {
+    if (!current() || e.ctrlKey || e.altKey || e.metaKey || e.isComposing) return;
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (!e.repeat) mark.click();
+    } else if (rate(side) && ['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)) {
+      e.preventDefault();
+      stepFrame((['ArrowLeft','ArrowDown'].includes(e.key) ? -1 : 1) * (e.shiftKey ? 10 : 1));
+    }
+  };
+  mark.onclick = () => {
+    if (!current()) return;
+    video.pause();
+    if (video.seeking) return syncMessage('画面仍在定位，请稍后再标记。');
+    remember();
+    const input = rows[active][side].time;
+    input.value = seconds(positionMs(clips[side],rate(side)));
+    resetReview();
+    render();
+  };
+  try {
+    clips[side] = {video,url:URL.createObjectURL(file)};
+    label.textContent = '读取中 · ' + file.name;
+    $('screen'+side).append(video);
+    render();
+    video.src = clips[side].url;
+  } catch { unavailable('无法读取本地文件，请更换浏览器或重新选片。'); }
+}
+for (const side of sides) {
+  for (const key of labels) bind($(key+side));
+  const selector = $('fps'+side);
+  for (const fps of [0,...rates]) {
+    const option = make('option',fps ? +fps.toFixed(3) + ' fps' : '秒模式');
+    option.value = fps ? String(fps) : '';
+    selector.append(option);
+  }
+  const picker = $('input'+side);
+  $('pick'+side).onclick = () => picker.click();
+  picker.onchange = () => {
+    const file = picker.files[0];
+    picker.value = '';
+    loadClip(side,file);
+  };
+}
+
+function openText(open) {
+  $('transfer').hidden = !open;
+  $('toggle').setAttribute('aria-expanded', String(open));
+  if (open) $('source').focus();
+}
+function importText(text) {
+  const draft = decode(text,durations());
+  remember();
+  setForm(draft);
+  notice('已导入人工标记。请核对 A、B 录像与标记，需要时可撤销。','ok');
+}
+function exportText() {
+  const draft = readForm();
+  return encode(draft,inspect(draft,durations()));
+}
+$('toggle').onclick = () => openText($('transfer').hidden);
+$('apply').onclick = () => {
+  try { importText($('source').value); }
+  catch (error) { notice('导入失败，原标记已保留。' + error.message,'warn'); }
+};
+$('import').onclick = () => $('jsonFile').click();
+$('jsonFile').onchange = async () => {
+  const file = $('jsonFile').files[0], before = ++revision;
+  $('jsonFile').value = '';
+  if (!file) return;
+  try {
+    check(file.size <= maxBytes,'JSON 不能超过 128 KiB。');
+    const text = await file.text();
+    check(before === revision,'读取期间内容有变化，请重新选择文件。');
+    importText(text);
+  } catch (error) { notice('导入失败，原标记已保留。' + error.message + ' 也可通过“文本”粘贴。','warn'); }
+};
+$('copy').onclick = () => {
+  try {
+    $('source').value = exportText();
+    $('source').select();
+    notice('已选中文本，请复制并保存为 JSON。');
+  } catch (error) { notice(error.message,'warn'); }
+};
+$('export').onclick = () => {
+  let text;
+  try {
+    text = exportText();
+    const link = document.createElement('a');
+    check('download' in link,'浏览器不支持下载。');
+    const url = URL.createObjectURL(new Blob([text],{type:'application/json'}));
+    try {
+      link.href = url;
+      link.download = 'race-splits.json';
+      link.click();
+      notice('若未下载，请点“文本”生成 JSON 后手动保存。');
+    } finally { setTimeout(() => URL.revokeObjectURL(url),30000); }
+  } catch (error) {
+    if (text) { openText(true); $('source').value = text; $('source').select(); }
+    notice(text ? '下载失败，请复制选中的 JSON 手动保存。' : error.message,'warn');
+  }
+};
+const blank = {track:'',car:'',road:'',laps:'',points:[{station:'',time:''},{station:'',time:''}]};
+syncControls();
+setForm({A:blank,B:blank});
+</script>
+</body>
+</html>

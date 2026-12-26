@@ -1,0 +1,858 @@
+{
+  "run_file": "submissions/runs/ext_js_rump_and_jun_tas_beam_mpc_seed42.json",
+  "game_id": "ext_js_rump_and_jun",
+  "run_sha256": "sha256:f69f1b5ef3567b14b7844c3a8586894571fda311f178fe13f91ee26345759f6a",
+  "source": "d16250c6489511bda475c81ae230c880dd2462fb",
+  "commit": "d16250c6489511bda475c81ae230c880dd2462fb",
+  "repo": "mpmamaci/rump-and-jun",
+  "adapter": "harness/adapters/ext_js_rump_and_jun/adapter.mjs",
+  "adapter_sha256": "sha256:34ee324269de9434292dd57453993df10df30cd477ae43aafc89a1f451440e2e",
+  "actions_sha256": "sha256:a2e5ed8241504968dead22bf458b9e89428865240b41e7bc9c599610004efd8d",
+  "rng_seed": 42,
+  "steps": 3600,
+  "tick_rate_hz": 60,
+  "score": 820,
+  "observed_hash": "sha256:f443cef6d2afe988af44af08fe559cd68f3aed5875fe9ea3265baeececcfe903",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:2650ca9d69803a3d54e615bf56d23aef76994e4640f2fba252a9334ccbd6da9d",
+      "observed_hash": "sha256:f443cef6d2afe988af44af08fe559cd68f3aed5875fe9ea3265baeececcfe903"
+    },
+    {
+      "trace_sha256": "sha256:2650ca9d69803a3d54e615bf56d23aef76994e4640f2fba252a9334ccbd6da9d",
+      "observed_hash": "sha256:f443cef6d2afe988af44af08fe559cd68f3aed5875fe9ea3265baeececcfe903"
+    }
+  ],
+  "summary": {
+    "score": 820,
+    "meters": 240,
+    "distance_px": 3851.6655,
+    "coins": 33,
+    "stomp_points": 250,
+    "best_combo": 1,
+    "tier": 1,
+    "zone": 0,
+    "deaths": 0,
+    "fox_triggered": false,
+    "ticks": 3600,
+    "player_x": 3917.6655,
+    "player_y": 205.8667,
+    "cam_x": 3451.5723,
+    "state": "run"
+  },
+  "events": [
+    [
+      307,
+      1,
+      0,
+      47
+    ],
+    [
+      311,
+      2,
+      0,
+      58
+    ],
+    [
+      319,
+      3,
+      0,
+      69
+    ],
+    [
+      327,
+      4,
+      0,
+      80
+    ],
+    [
+      690,
+      5,
+      0,
+      108
+    ],
+    [
+      707,
+      6,
+      0,
+      119
+    ],
+    [
+      723,
+      7,
+      0,
+      130
+    ],
+    [
+      1054,
+      8,
+      0,
+      159
+    ],
+    [
+      1246,
+      9,
+      0,
+      181
+    ],
+    [
+      1501,
+      10,
+      0,
+      207
+    ],
+    [
+      1538,
+      12,
+      0,
+      229
+    ],
+    [
+      1549,
+      13,
+      0,
+      240
+    ],
+    [
+      1714,
+      13,
+      50,
+      300
+    ],
+    [
+      1752,
+      14,
+      50,
+      312
+    ],
+    [
+      1794,
+      15,
+      50,
+      325
+    ],
+    [
+      1842,
+      16,
+      50,
+      338
+    ],
+    [
+      1889,
+      17,
+      50,
+      351
+    ],
+    [
+      1938,
+      18,
+      50,
+      364
+    ],
+    [
+      2008,
+      19,
+      50,
+      378
+    ],
+    [
+      2085,
+      19,
+      100,
+      433
+    ],
+    [
+      2185,
+      19,
+      150,
+      488
+    ],
+    [
+      2212,
+      20,
+      150,
+      500
+    ],
+    [
+      2241,
+      21,
+      150,
+      513
+    ],
+    [
+      2290,
+      22,
+      150,
+      526
+    ],
+    [
+      2542,
+      23,
+      150,
+      552
+    ],
+    [
+      2715,
+      24,
+      150,
+      573
+    ],
+    [
+      2795,
+      24,
+      200,
+      628
+    ],
+    [
+      2829,
+      25,
+      200,
+      640
+    ],
+    [
+      2873,
+      26,
+      200,
+      653
+    ],
+    [
+      2920,
+      27,
+      200,
+      666
+    ],
+    [
+      2965,
+      28,
+      200,
+      679
+    ],
+    [
+      3012,
+      29,
+      200,
+      692
+    ],
+    [
+      3057,
+      30,
+      200,
+      705
+    ],
+    [
+      3257,
+      31,
+      200,
+      728
+    ],
+    [
+      3277,
+      32,
+      200,
+      739
+    ],
+    [
+      3297,
+      33,
+      200,
+      750
+    ],
+    [
+      3518,
+      33,
+      250,
+      815
+    ]
+  ],
+  "render_method": "Rump & Jun 原版 Game.update、draw、像素字体和精灵。沿用榜单的世界种子与逻辑随机序列，独立固定震屏随机数。比较每步位置、速度、镜头、道具、得分、里程和游戏状态。只绘制所列步。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "mpmamaci/rump-and-jun",
+    "commit": "d16250c6489511bda475c81ae230c880dd2462fb",
+    "files": {
+      "LICENSE": "sha256:4ede19d2513f3b72410bae5d1d8c454ebab41c1891a7faa6fa0d55f7b9cf2796",
+      "README.md": "sha256:6109fa20fba4f995d4b3a913f2c1b58ff657c04a2cc695b07f287e51c3da6427",
+      "assets/fonts/pixel-font.json": "sha256:fafbd868861045d3c04c48e7fe25020a1ff469fc2478671b7cd407a244476210",
+      "assets/skins/chicken/player.json": "sha256:1d1c51546ed96ca7924bb51d256f011209fc558e87158866700c2afc042a5ef7",
+      "assets/skins/index.json": "sha256:46748355ef9a488139b8eed8d04ece89fba85c50483da1d55f671deef249ac58",
+      "assets/skins/test1/player.json": "sha256:5a0ffd30c4c302d4cebaa04a13954bd7d99f113d1a06f0f3b9e1dcd65565dd55",
+      "assets/sprites/brick.json": "sha256:cc460ff33a66d195d57c4650b43b080738efec68fac8031d38791ba7075bd9b3",
+      "assets/sprites/coin.json": "sha256:2a51366b47683709c55eac4ebd1bf254d56a197d5e2b3716352829082d6e7eb4",
+      "assets/sprites/crumble.json": "sha256:3eb3c9b0a8a77c7fa771b7a8f1eacaa784d4ab5ce1928ce107c123bfc7a67dd3",
+      "assets/sprites/flyer.json": "sha256:2ce6103735b48c09654033887924f979b50577995192c54dcb14e2953bdd7a80",
+      "assets/sprites/fox.json": "sha256:ccf8459377cbe7c1a61cc309af19db5ce5ae5b63fdb7a978155ef1dd8b267731",
+      "assets/sprites/ground-top.json": "sha256:09857ffbfd03c02f87658a44326d4347d5025500be12bedcc8fcd48cd9934c63",
+      "assets/sprites/ground.json": "sha256:ec2f654ea2a55c33049c789bcb549f128f412aad814b0da4abd409eb4ee538b9",
+      "assets/sprites/index.json": "sha256:33268932f86842d77a39743f40cdea2d1446750de4032a13ccff728b91037522",
+      "assets/sprites/jumper.json": "sha256:ee532f4d1b3a272cc4f425ffed05c15f356109bab7ef176f155a168707012d65",
+      "assets/sprites/lift.json": "sha256:a8b3adc4c0fac2c233ea96a1ab14f029e2b45f7620a94244b25041802ebcd7a1",
+      "assets/sprites/player.json": "sha256:31aacd87bffc1d4af16d68a190171e2d11587e4c8b22da6f9a572c82ee00dc1f",
+      "assets/sprites/powerup-doublejump.json": "sha256:7b3197b6fd451990490d309fc18f669f00d1d0db19164081f60fdb84b3fcc40b",
+      "assets/sprites/powerup-rocket.json": "sha256:563f6f4b17f4791ca74322cf9b1ff2c7f4351717782e8e2533b87172f0369404",
+      "assets/sprites/powerup-shield.json": "sha256:d1c2a8c336c0b1af389dd0fccdfb47d6852d245b0b5c66c27887f06ac3314afd",
+      "assets/sprites/powerup-slowmo.json": "sha256:1d08b84b63e7a9f30b918e210036855f3048991d008735e00907f212a24e28ce",
+      "assets/sprites/spikes.json": "sha256:96e17e71a639a913342a3610fb1ca9c51a9ed40a182b2478f94463d85968f651",
+      "assets/sprites/spring.json": "sha256:f94beabce0527daa155ae70f007ec2704854d444add602fa7b3ff22bcf893f71",
+      "assets/sprites/swooper.json": "sha256:6fb4b2c37649472f6f2e5fa12f3b2e311988afb2bbda0d277e665d6602a5d15b",
+      "assets/sprites/walker.json": "sha256:e77723433ad6ff4f0daa4a1d44db4381f585ebe07098ec53da06f12d17dae036",
+      "package.json": "sha256:8a182334efbb07660468eea4ede9196bb62fb4d0be580e8d01d974e080fa7a6b",
+      "src/config.js": "sha256:44e45c0d9acc5fe5334fdab8d84c329b28782710b023787545eda55e66fb7b61",
+      "src/core/random.js": "sha256:11e3b60c41b2f04e296bef6b3e01d2a01a2f5ce389697f8a516d40ed6466784e",
+      "src/data/biomes.js": "sha256:bf5a9b9243e8b32c8ad8f03c8891d150fb6d1f85df159de8404391967470d7e2",
+      "src/data/chunks.js": "sha256:9cc2a767bfc8edebd4be6e94345de42eee89fb1683320833d89836c1dbd08b70",
+      "src/data/palette.js": "sha256:c1c40bdf82eda00fefa3f478ee99ac4b7fedb21c2da9b5119b754d744a6ce873",
+      "src/entities/enemy.js": "sha256:c6f8d1677186a8875defc770ce34ef36cfcdb072cdc3a7c2d967d9543e571178",
+      "src/entities/platform.js": "sha256:15727bec4acc4560526995c5367d3576ecb3a7b393eb7198f9dc813ff5cd0a1c",
+      "src/entities/player.js": "sha256:ed7bb2d5cb376e5df5494099c6cc65f4cbfbd88b768a9baebd5c35365d0a74ab",
+      "src/entities/powerup.js": "sha256:178e6023839c485c2c0d028258599fb9e4a978b56cf51f0067b5b9399f53ad8f",
+      "src/fox/fox.js": "sha256:cae7b55231256712883dc8602e40b234ba9e8efd47f2bed020eb5501605fbdd8",
+      "src/fox/tictactoe.js": "sha256:c9abfcd7cf0e5828f842fb82c59215d81fb7fa17ec5ff9219361b5bd8bcc506a",
+      "src/game.js": "sha256:9ef6aeba26217ed047d91825064428dd396e49470d36c17bf6741ad32e19f6da",
+      "src/i18n.js": "sha256:566e1ad67ea2fe4aaa7f511221261bff8a3f43a8044de3c5ca7d9491c583eed8",
+      "src/input.js": "sha256:53eadf77a92395cf2cab2990bd6e19641201a24d6de953c305b0041629c06ccc",
+      "src/particles.js": "sha256:9a67b0be24c7f3b7f0300749dc99dd0f95a4e43f9adaf6d345c8c7f773830074",
+      "src/physics.js": "sha256:16e698bc8752e4d2f9f878643549eabdd290068572d871fd56658abe693bde67",
+      "src/render/assets.js": "sha256:e2e1bbe1470d176ae125757761fd44b0c5a62d4b4eeac34a4a5e5f73ca0696b3",
+      "src/render/font.js": "sha256:cb8a275b2f6856c70d9a829b6101ecf1c47704629bf6c8118b28e496201506a9",
+      "src/render/renderer.js": "sha256:e5fbb2fc88bdd54210694ca3675ce8fe6d03853c2fa879121b99cabb915bb824",
+      "src/storage/best.js": "sha256:9d5bbc28fa5cc6ec7b54e58ff8162cf8fad5a4ce95a054cf2ff398804619ab6b",
+      "src/storage/leaderboard.js": "sha256:132023e9a07e7a4e73806d8bfd61a65c2e8cba49029131174444dd04a36eb852",
+      "src/storage/skin.js": "sha256:b6372e924269ed549d42cb2a52dbfdc23bdaaf4804de6ccb9eaa2fd3c290171e",
+      "src/storage/tempo.js": "sha256:fa2dc8ae49f28db7ce11be1b903a1c09f4d0c2decf40297f1490fcf6512f30d8",
+      "src/storage/touch-layout.js": "sha256:9bd88d47ece6d0cce9929734dec34d83bf1cf4b81a88ff3b03b934f1e8b0250f",
+      "src/ui/buttons.js": "sha256:de548558538ee6088c2fa6672f323a370aa2ff8e69926287cc1dab3b9eda3636",
+      "src/ui/fullscreen.js": "sha256:01243d2431c24340b55729d1b63276a4c847c4c275b3a45d32f3adc55d3070f0",
+      "src/ui/gamepad.js": "sha256:a0400a1262239d5ebd1d29fe82ce3540e2e8a13534c83f75721cb731d7a9f538",
+      "src/ui/menu.js": "sha256:9aacf673097c9a08e13cbaa648709834fbc1533409ca3dff065522f2e924bada",
+      "src/ui/touch.js": "sha256:954624fb9b93049d4f819f378b68abe29f81c886171d0defe6be00e1bb4a5ce6",
+      "src/world/difficulty.js": "sha256:7eed025ce3df8daec8b2b7c2b2d3ec9c10de8484c647cc0b9695141e45b7c180",
+      "src/world/world.js": "sha256:b2a70748378e022d92fc2b220993b5a924423c8d0fe5f298d8e0a70ed984efae"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 3600,
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:2650ca9d69803a3d54e615bf56d23aef76994e4640f2fba252a9334ccbd6da9d",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 120,
+            "sha256": "sha256:d896aafeccc98f9069d3889eca4e9e7d4715833e0ffcab70c98d7dc2e3632046",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:fafdc891b97f68d51f255318643dfa9ffb7b67d1cfdffd7d329344d68bcdcfc2"
+          },
+          {
+            "n": 242,
+            "sha256": "sha256:628c9df65237718e27b7627ed90aa4ba7c16290ce3a3939cfd8e2e6aa2ba801e",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:cc72e696c77696f34bf17c8b2c0168a6172d0e83de8bd38961a268dec34b0604"
+          },
+          {
+            "n": 320,
+            "sha256": "sha256:584cd57ff054b062c5f76e0c5c5c1a9220cf226099f68cbcbf787e5f1c6a8c27",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:eebe969f32f294ce26e3b82ffcd0552e8d38de3ce3dbde75c385f83391461121"
+          },
+          {
+            "n": 415,
+            "sha256": "sha256:639795e9286107acf6bd4b555e2679f075c11ca76b9ea70fd4d0d910dff3e639",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:b149be1c5dca16099a701aa9530ac435d4d4b4fed02b5b239005fae98fe83a4d"
+          },
+          {
+            "n": 1058,
+            "sha256": "sha256:55bcf75bc804856d3f4b11d25269dabb53f37c66d98841648febdf85d0c68d0b",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:4a8a1a5dea3a840b93d8a71e505f2838598984ba0aeacc352c2d4550f77dee58"
+          },
+          {
+            "n": 1214,
+            "sha256": "sha256:68256820ca8878f743ed1c0d664347fb847ffd443d060785c95b3cda029eeba1",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:8b9e4515e30aaa499cef1b62c70568877d2f8b874f1bdaf4ae7438931d560824"
+          },
+          {
+            "n": 1544,
+            "sha256": "sha256:ac607f7adb6fe14b5f7b8d51195dbe8874936dc0d97697220869705d116e4d6b",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:0f136add5bc8f4b418eab7e2984dd13899ee951f7d2a76cfe92d434b6e1df3f0"
+          },
+          {
+            "n": 2197,
+            "sha256": "sha256:ccce952775e57be6b917092d3ca818e24840be8c9ebfe18190dcd86bed0bdc53",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:211a428d8eef14c49974cb2b00e46deb0f8cd3c6899420f8c72f33f5bb66345e"
+          },
+          {
+            "n": 2679,
+            "sha256": "sha256:f198ca2c3ee00a841d8341f711ce0da6e1de8c35f31a0f88556e6825027adab1",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:8e44718bf7cd62b6a8d0059a08c38d6ad0d47ca685e920a23a4d89300431fdf3"
+          },
+          {
+            "n": 3565,
+            "sha256": "sha256:6d353e0eff2f9b763d8b0a6c6d8d5c3bba792494da3ddb4065b538b52e706498",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:83cfc092259cf24864e33bb4fe3b59f2482f7e0c103a963ae4682d72a7ffebdf"
+          },
+          {
+            "n": 3600,
+            "sha256": "sha256:94b8a01f1e7a1c8a23d5b7cbd27cb1d48a1b5b5fcec617e626a59637c56102b7",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:4544ea68ff8186f46b181d655cf44e7301fafd4ad7eba7a8d4beee52d3534bec"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 3600,
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:2650ca9d69803a3d54e615bf56d23aef76994e4640f2fba252a9334ccbd6da9d",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 120,
+            "sha256": "sha256:d896aafeccc98f9069d3889eca4e9e7d4715833e0ffcab70c98d7dc2e3632046",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:fafdc891b97f68d51f255318643dfa9ffb7b67d1cfdffd7d329344d68bcdcfc2"
+          },
+          {
+            "n": 242,
+            "sha256": "sha256:628c9df65237718e27b7627ed90aa4ba7c16290ce3a3939cfd8e2e6aa2ba801e",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:cc72e696c77696f34bf17c8b2c0168a6172d0e83de8bd38961a268dec34b0604"
+          },
+          {
+            "n": 320,
+            "sha256": "sha256:584cd57ff054b062c5f76e0c5c5c1a9220cf226099f68cbcbf787e5f1c6a8c27",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:eebe969f32f294ce26e3b82ffcd0552e8d38de3ce3dbde75c385f83391461121"
+          },
+          {
+            "n": 415,
+            "sha256": "sha256:639795e9286107acf6bd4b555e2679f075c11ca76b9ea70fd4d0d910dff3e639",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:b149be1c5dca16099a701aa9530ac435d4d4b4fed02b5b239005fae98fe83a4d"
+          },
+          {
+            "n": 1058,
+            "sha256": "sha256:55bcf75bc804856d3f4b11d25269dabb53f37c66d98841648febdf85d0c68d0b",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:4a8a1a5dea3a840b93d8a71e505f2838598984ba0aeacc352c2d4550f77dee58"
+          },
+          {
+            "n": 1214,
+            "sha256": "sha256:68256820ca8878f743ed1c0d664347fb847ffd443d060785c95b3cda029eeba1",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:8b9e4515e30aaa499cef1b62c70568877d2f8b874f1bdaf4ae7438931d560824"
+          },
+          {
+            "n": 1544,
+            "sha256": "sha256:ac607f7adb6fe14b5f7b8d51195dbe8874936dc0d97697220869705d116e4d6b",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:0f136add5bc8f4b418eab7e2984dd13899ee951f7d2a76cfe92d434b6e1df3f0"
+          },
+          {
+            "n": 2197,
+            "sha256": "sha256:ccce952775e57be6b917092d3ca818e24840be8c9ebfe18190dcd86bed0bdc53",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:211a428d8eef14c49974cb2b00e46deb0f8cd3c6899420f8c72f33f5bb66345e"
+          },
+          {
+            "n": 2679,
+            "sha256": "sha256:f198ca2c3ee00a841d8341f711ce0da6e1de8c35f31a0f88556e6825027adab1",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:8e44718bf7cd62b6a8d0059a08c38d6ad0d47ca685e920a23a4d89300431fdf3"
+          },
+          {
+            "n": 3565,
+            "sha256": "sha256:6d353e0eff2f9b763d8b0a6c6d8d5c3bba792494da3ddb4065b538b52e706498",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:83cfc092259cf24864e33bb4fe3b59f2482f7e0c103a963ae4682d72a7ffebdf"
+          },
+          {
+            "n": 3600,
+            "sha256": "sha256:94b8a01f1e7a1c8a23d5b7cbd27cb1d48a1b5b5fcec617e626a59637c56102b7",
+            "size": [
+              480,
+              270
+            ],
+            "rgba_sha256": "sha256:4544ea68ff8186f46b181d655cf44e7301fafd4ad7eba7a8d4beee52d3534bec"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:467714f847caf01ad54f29cdbc60b4631fa752c49c65430b30d5bf6056eeefe0",
+    "driver_sha256": "sha256:3ece59de7746a0d51c6a51e9fdcadf56cecf5f703b0a96658ac3cc48866271a5"
+  },
+  "samples": {
+    "120": {
+      "score": 14,
+      "meters": 14,
+      "distance_px": 232.5714,
+      "coins": 0,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 120,
+      "player_x": 298.5714,
+      "player_y": 226,
+      "cam_x": 110.4881,
+      "state": "run",
+      "x": 298.5714285714285,
+      "y": 226,
+      "vx": 119.99999999999807,
+      "vy": 0,
+      "effects": {
+        "doublejump": 0,
+        "shield": false,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "242": {
+      "score": 29,
+      "meters": 29,
+      "distance_px": 476.5714,
+      "coins": 0,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 242,
+      "player_x": 542.5714,
+      "player_y": 210,
+      "cam_x": 223.9548,
+      "state": "run",
+      "x": 542.5714285714284,
+      "y": 210,
+      "vx": 119.99999999999997,
+      "vy": 0,
+      "effects": {
+        "doublejump": 0,
+        "shield": false,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "320": {
+      "score": 69,
+      "meters": 39,
+      "distance_px": 632.5714,
+      "coins": 3,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 320,
+      "player_x": 698.5714,
+      "player_y": 178,
+      "cam_x": 293.3338,
+      "state": "run",
+      "x": 698.5714285714284,
+      "y": 178,
+      "vx": 119.99999999999997,
+      "vy": 0,
+      "effects": {
+        "doublejump": 0,
+        "shield": false,
+        "slowmo": 4.833333333333334,
+        "rocket": null
+      }
+    },
+    "415": {
+      "score": 85,
+      "meters": 45,
+      "distance_px": 721.8103,
+      "coins": 4,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 415,
+      "player_x": 787.8103,
+      "player_y": 220.7778,
+      "cam_x": 347.1052,
+      "state": "run",
+      "x": 787.8102538347584,
+      "y": 220.77777777777777,
+      "vx": 28,
+      "vy": -313.3333333333333,
+      "effects": {
+        "doublejump": 0,
+        "shield": false,
+        "slowmo": 3.250000000000006,
+        "rocket": null
+      }
+    },
+    "1058": {
+      "score": 159,
+      "meters": 79,
+      "distance_px": 1278.1513,
+      "coins": 8,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 1058,
+      "player_x": 1344.1513,
+      "player_y": 193.3,
+      "cam_x": 886.2911,
+      "state": "run",
+      "x": 1344.1512731552104,
+      "y": 193.3,
+      "vx": 113.93861727103271,
+      "vy": 97.33333333333336,
+      "effects": {
+        "doublejump": 0,
+        "shield": false,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "1214": {
+      "score": 168,
+      "meters": 88,
+      "distance_px": 1413.3345,
+      "coins": 8,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 1214,
+      "player_x": 1472.8901,
+      "player_y": 220.7778,
+      "cam_x": 1037.2497,
+      "state": "run",
+      "x": 1472.8901084855904,
+      "y": 220.77777777777777,
+      "vx": 49.07438703208787,
+      "vy": -313.3333333333333,
+      "effects": {
+        "doublejump": 0,
+        "shield": false,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "1544": {
+      "score": 230,
+      "meters": 110,
+      "distance_px": 1761.4019,
+      "coins": 12,
+      "stomp_points": 0,
+      "best_combo": 0,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 1544,
+      "player_x": 1827.4019,
+      "player_y": 178,
+      "cam_x": 1359.4019,
+      "state": "run",
+      "x": 1827.4018508771899,
+      "y": 178,
+      "vx": 0,
+      "vy": 0,
+      "effects": {
+        "doublejump": 0,
+        "shield": true,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "2197": {
+      "score": 488,
+      "meters": 148,
+      "distance_px": 2383.9435,
+      "coins": 19,
+      "stomp_points": 150,
+      "best_combo": 1,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 2197,
+      "player_x": 2448.7775,
+      "player_y": 219.6067,
+      "cam_x": 2008.1139,
+      "state": "run",
+      "x": 2448.777515684673,
+      "y": 219.60666666666668,
+      "vx": 57.570155787332666,
+      "vy": 111.19999999999999,
+      "effects": {
+        "doublejump": 0,
+        "shield": true,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "2679": {
+      "score": 559,
+      "meters": 179,
+      "distance_px": 2869.4451,
+      "coins": 23,
+      "stomp_points": 150,
+      "best_combo": 1,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 2679,
+      "player_x": 2935.4451,
+      "player_y": 209.4778,
+      "cam_x": 2496.384,
+      "state": "run",
+      "x": 2935.4451163083045,
+      "y": 209.47777777777776,
+      "vx": 53.32632510843621,
+      "vy": 170.66666666666669,
+      "effects": {
+        "doublejump": 0,
+        "shield": true,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "3565": {
+      "score": 817,
+      "meters": 237,
+      "distance_px": 3804.1966,
+      "coins": 33,
+      "stomp_points": 250,
+      "best_combo": 1,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 3565,
+      "player_x": 3870.1966,
+      "player_y": 187.4444,
+      "cam_x": 3414.7517,
+      "state": "run",
+      "x": 3870.196633735802,
+      "y": 187.44444444444446,
+      "vx": 59.192230194305175,
+      "vy": 16.66666666666668,
+      "effects": {
+        "doublejump": 10.266666666666431,
+        "shield": true,
+        "slowmo": 0,
+        "rocket": null
+      }
+    },
+    "3600": {
+      "score": 820,
+      "meters": 240,
+      "distance_px": 3851.6655,
+      "coins": 33,
+      "stomp_points": 250,
+      "best_combo": 1,
+      "tier": 1,
+      "zone": 0,
+      "deaths": 0,
+      "fox_triggered": false,
+      "ticks": 3600,
+      "player_x": 3917.6655,
+      "player_y": 205.8667,
+      "cam_x": 3451.5723,
+      "state": "run",
+      "x": 3917.6655287549306,
+      "y": 205.86666666666665,
+      "vx": 61.32653827160493,
+      "vy": 276.79999999999995,
+      "effects": {
+        "doublejump": 9.683333333333069,
+        "shield": true,
+        "slowmo": 0,
+        "rocket": null
+      }
+    }
+  },
+  "verifier_sha256": "sha256:6348eeca83e6b421cd016ffb9933c6498f44143f815c17a36929ae31939cc6e2",
+  "render_entry_sha256": "sha256:0e7102d69d540018194f0c12a215e2b085fe727a168bc980923c31a143a6c374",
+  "license_text": "MIT License\n\nCopyright (c) 2026 mpmamaci\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

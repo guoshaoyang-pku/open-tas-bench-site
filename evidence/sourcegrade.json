@@ -1,0 +1,5152 @@
+{
+  "2048-continuation-13732": {
+    "title": "2048 · 16384 之后",
+    "game_id": "ext_2048_expectimax_d5_cont",
+    "run_sha256": "sha256:bde565d553927636ec4e9b387957ec9e8489469df04e29e03401b596482c00ce",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面逐手接收完整按键，首次胜利后使用原版继续按钮。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/2048-continuation-13732/receipt.json",
+      "sha256": "sha256:0612d369895c4ab8a7909c04af77ba02fd7724d039dc936fea6aa7fac2b3192c",
+      "fields": [
+        "method",
+        "scope"
+      ]
+    }
+  },
+  "2048-corner-16384": {
+    "title": "2048 · 右上角的 16384",
+    "game_id": "ext_2048_expectimax_d5",
+    "run_sha256": "sha256:e9793d86687293547703f383e101699314724131dcbb0ae1f23267a50d849226",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面逐手接收完整按键，首次胜利后使用原版继续按钮。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/2048-corner-16384/receipt.json",
+      "sha256": "sha256:6d602ffd439ec49a6167e2a866b051fdb2eca8fb7a1d1c9b5dce7c7a00f47585",
+      "fields": [
+        "method",
+        "scope"
+      ]
+    }
+  },
+  "2048-left-8192": {
+    "title": "2048 · 满盘到 8192",
+    "game_id": "ext_2048_expectimax_d4_s99",
+    "run_sha256": "sha256:ce772e427db5e446bb9b20e6ccca2f01d3816e8eaf6d989130b7ca65979a225c",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面逐手接收完整按键，首次胜利后使用原版继续按钮。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/2048-left-8192/receipt.json",
+      "sha256": "sha256:d44857cba6fcf2a5ea4a78c9877282f4d6c1f97055bb2105aa203dbb508c6941",
+      "fields": [
+        "method",
+        "scope"
+      ]
+    }
+  },
+  "aiwana-clear": {
+    "title": "Aiwana · 零死亡通关",
+    "game_id": "ext_iwanna_aiwana",
+    "run_sha256": "sha256:fab9fb4147d9e84832dac281de9a368348471a0b0bec0fa4b8434d5a4ac3580e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "适配器连续推进，原版 systemUpdate 在离屏画布绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/aiwana-clear/origin.json",
+      "sha256": "sha256:d749a43fc619eb8ac3bfaf6c620a79f70b455fde5260e52df66e39752a5f89d0",
+      "fields": [
+        "capture/method",
+        "capture/renderer"
+      ]
+    }
+  },
+  "aiwana-deep": {
+    "title": "Aiwana · 首段搜索",
+    "game_id": "ext_iwanna_deep",
+    "run_sha256": "sha256:bfc8aaf0f4513c55ac5de3c426237faec99a179cefa73dc5330cb189eb72a704",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "适配器连续推进，原版 systemUpdate 在离屏画布绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/aiwana-deep/origin.json",
+      "sha256": "sha256:d749a43fc619eb8ac3bfaf6c620a79f70b455fde5260e52df66e39752a5f89d0",
+      "fields": [
+        "capture/method",
+        "capture/renderer"
+      ]
+    }
+  },
+  "akari-gallery-10x10": {
+    "title": "Akari",
+    "game_id": "ext_ts_akari",
+    "run_sha256": "sha256:3a080101e73dadb430fe6bef03197e9edeeef09c3992ce1d8be13b299cf68dd0",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原版棋盘借 Hint 逐项展开 80 次求解器约束传播赋值，未记录玩家点击与搜索耗时。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/akari-gallery-10x10/origin.json",
+      "sha256": "sha256:9abcec175c051f13e490c8d94d89a9c8ff65596aca595c07eac7c2c0216fc6e4",
+      "fields": [
+        "basis",
+        "hash_scope",
+        "verification/solver",
+        "limitations"
+      ]
+    }
+  },
+  "apollo": {
+    "title": "Apollo Docking",
+    "game_id": "ext_js_apollo_docking",
+    "run_sha256": "sha256:090615341e2cf765708b32420872e88147d1abd0db02793fd407e347e14e0bd1",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版对接控制器循环与网页仪表运行，终局对接成功。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/apollo/origin.json",
+      "sha256": "sha256:3191d089a8c574259e6187ce3191a1403be5043a7fee308abd6cf68b4074d68b",
+      "fields": [
+        "games/1/render",
+        "games/1/browser_terminal",
+        "games/1/matched"
+      ]
+    }
+  },
+  "arkanoid-multiplayer": {
+    "title": "Arkanoid Multiplayer",
+    "game_id": "ext_js_arkanoid_mp",
+    "run_sha256": "sha256:ae720a3916f7558b307f8d1b9cc9e5d8944222ea2c944c0ab528d19b2f9e3d43",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版回合模拟逐条推进，按每张快照新建原版场地，未重放画面事件。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/arkanoid-multiplayer/origin.json",
+      "sha256": "sha256:5d1b845a83a54ec6516bc978e68bcc36d18c070a5975ed40e54acdff81acb33f",
+      "fields": [
+        "method",
+        "verification/basis",
+        "steps",
+        "@limitations"
+      ]
+    }
+  },
+  "ascent": {
+    "title": "Apex Ascent",
+    "game_id": "ext_js_apex_ascent",
+    "run_sha256": "sha256:0bcc299c9d7c3597ec740a0c35c9807432129d6daa1b01e5611bc8424eaf188d",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面、键盘和动画循环运行，固定时钟及视觉随机数。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ascent/origin.json",
+      "sha256": "sha256:e19b9b2c4586b9d34b853fd14e571e48c9c58df8daf7c5cb5da2b0b62c5f3e99",
+      "fields": [
+        "render",
+        "browser_double_run_match"
+      ]
+    }
+  },
+  "asteroid-fleet-deep-space": {
+    "title": "Asteroid Fleet",
+    "game_id": "ext_js_asteroid_fleet",
+    "run_sha256": "sha256:694ccb373ebf4e4ec884d2e96aa83ee8eb526bdbf22b46263c956d11a4c58bc5",
+    "grade": "divergent",
+    "label": "客户端已知分歧",
+    "reason": "独立浏览器第 4730 步拒绝扩仓，图库使用 Node 原模拟快照驱动原场景。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/asteroid-fleet-deep-space/origin.json",
+      "sha256": "sha256:bccf05f4de0bf7554ab6637403b2bfbae9fc70e3c87ad8abcdf045ee6ff12dd7",
+      "fields": [
+        "browser_simulation_excluded",
+        "snapshots",
+        "limitations"
+      ]
+    }
+  },
+  "asteroids-ace": {
+    "title": "Asteroids",
+    "game_id": "ext_js_asteroids",
+    "run_sha256": "sha256:46bc5fa6415df6ecf6a40db393cb2ba0f1c3819c8907a95f65f73c33cad9071c",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "浏览器原画布复跑，船头显示角存在浮点尾差，计分来自榜单。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/asteroids-ace/receipt.json",
+      "sha256": "sha256:1a768ec808f7b985c4e90dd0d6b66be6086b4ec752bc671c70a723759c2f82e8",
+      "fields": [
+        "renderer",
+        "reference/compared",
+        "reference/exact",
+        "@limitations"
+      ]
+    }
+  },
+  "battle-drones-riverlands": {
+    "title": "Battle Drones",
+    "game_id": "ext_js_battledrones",
+    "run_sha256": "sha256:53e1dc8a5379f289bc0b1b1eb5242592287250f9bbea9eca81bdf73c9f0decd4",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "榜单脚本驱动对战，原版观战视角绘制，省略操作面板。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/battle-drones-riverlands/origin.json",
+      "sha256": "sha256:22a0f7139c8421cfe01d32e9f52f72adbf054f9cd911b79b3b5e83b7b6ec0d2f",
+      "fields": [
+        "renderer",
+        "benchmark_driver",
+        "limitations"
+      ]
+    }
+  },
+  "billiards-s07": {
+    "title": "Python Billiards · 双挡板",
+    "game_id": "ext_py_billiards",
+    "run_sha256": "sha256:6bd97feb6fb15bc0ef2835fb2f74425470c14c103c7cb5c719876ea4ecae8ce5",
+    "grade": "diagram",
+    "label": "物理示意",
+    "reason": "上游 Matplotlib 物理示意，袋口按适配器判定，图中未画出。",
+    "native_visual": false,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/billiards-s07/origin.json",
+      "sha256": "sha256:e6a9b6f0a844efa3c26589399871ea757c40b0d429e667b65912d353e65a70ed",
+      "fields": [
+        "capture",
+        "limitations"
+      ]
+    }
+  },
+  "billiards-s08": {
+    "title": "Python Billiards · 六球局",
+    "game_id": "ext_py_billiards",
+    "run_sha256": "sha256:87c466c2c500f5b69d15bf1934fef60a39466c37245f750f5a0d7c2a0578bb59",
+    "grade": "diagram",
+    "label": "物理示意",
+    "reason": "上游 Matplotlib 物理示意，袋口按适配器判定，图中未画出。",
+    "native_visual": false,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/billiards-s08/origin.json",
+      "sha256": "sha256:d776b890369c2122b1d97ade65c7311c3f73b1a72f0d194c85dc60c63c15cc24",
+      "fields": [
+        "capture",
+        "limitations"
+      ]
+    }
+  },
+  "briarwake": {
+    "title": "Briarwake",
+    "game_id": "ext_js_briarwake",
+    "run_sha256": "sha256:4ecf74074b22bd842b502d228a587f6e25a7f5ce9c576fc897df11459931ca60",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部 60 Hz 逐步驱动原版 Engine 与侧栏绘制，未插入命中停顿，粒子随机数独立固定。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/briarwake/origin.json",
+      "sha256": "sha256:d9e656d33959c8314be2f74e2226b106172f1d531b19c29b5f397de7d94eca05",
+      "fields": [
+        "renderer_name",
+        "scope",
+        "trace_scope",
+        "@limitations"
+      ]
+    }
+  },
+  "bsp-roguelike": {
+    "title": "BSP Roguelike",
+    "game_id": "ext_bsp_roguelike",
+    "run_sha256": "sha256:5100d9cd055355979a10001136a11a31a8e50e988c81347634db7d11718f63f3",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "浏览器运行原版游戏循环或按键处理，逐步与适配器对照。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/bsp-roguelike/receipt.json",
+      "sha256": "sha256:8db89199464c128808cedbbf595d5ead6cc3af7e4a7f7cc9c1d1e8ee0238d9ed",
+      "fields": [
+        "renderer",
+        "verification"
+      ]
+    }
+  },
+  "bullethell": {
+    "title": "Bullet Hell",
+    "game_id": "ext_js_bullethell",
+    "run_sha256": "sha256:786289d9f384b52c874af83b92c73d64e839d66800f2a3cd3d9f0ef7ec9a272b",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 p5 与游戏脚本完整复跑，有无观察器的轨迹和选帧均核对。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/bullethell/origin.json",
+      "sha256": "sha256:e26a68411d4236b73ee7279eca9f71afaa654bc356e649cdf21271827514c3fd",
+      "fields": [
+        "capture",
+        "capture_alignment/comparison"
+      ]
+    }
+  },
+  "by-your-side-aisle-7": {
+    "title": "By Your Side",
+    "game_id": "ext-ps-hard-v10-byyourside",
+    "run_sha256": "sha256:577c311367bdb3b383e365e8aae428996a17c8349acf619f0449d8801c00082a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/by-your-side-aisle-7/receipt.json",
+      "sha256": "sha256:fa10230dd41555bc38a1893552224601cdb14575bb450e9541fca38a691b15f4",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "castlemouse-chain-17": {
+    "title": "Memories Of Castlemouse",
+    "game_id": "ext-ps-hard-v4-castlemouse",
+    "run_sha256": "sha256:19450fe799820353fce3e85309cccf9c1ede76d18b30f7aab1758200068b21a5",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 PuzzleScript 两次输入触发 31 次自动更新，按更新编号取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/castlemouse-chain-17/receipt.json",
+      "sha256": "sha256:ea84964538db1adabcc8cf6d21e9329016a7eb75fa72375387b801a0c6f8d6c6",
+      "fields": [
+        "renderer",
+        "matched_automatic_updates",
+        "@limitations"
+      ]
+    }
+  },
+  "checkers-brazilian": {
+    "title": "Checkers",
+    "game_id": "ext_js_learning_checkers",
+    "run_sha256": "sha256:2eacaa89b0f511c9cdd8d7cc96ba09bd66e7009baa7ec7e7acd147d29d20e319",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版双人模式逐手输入双方棋谱，未在页面重算对手策略。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/checkers-brazilian/receipt.json",
+      "sha256": "sha256:8cb42c4f37af643176726e6ee6e6833170a7a3e154c000e47628b371d1615a19",
+      "fields": [
+        "method",
+        "coverage"
+      ]
+    }
+  },
+  "clearfield-9x9": {
+    "title": "ClearField",
+    "game_id": "ext_clear_field",
+    "run_sha256": "sha256:6fa7aa6a5882f953b8318c7f3ee0d3b957b8ed0ee7fd7825fddd65a6b0bec649",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版页面按榜单 23 手开格与插旗输入跑至通关，界面计时停在 00:00。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/clearfield-9x9/origin.json",
+      "sha256": "sha256:b8c5f5248fc70291ad50a55d1d9d3ac5565ecb7b6b83c1af1d3e31ab67900572",
+      "fields": [
+        "basis",
+        "hash_scope",
+        "verification/solver",
+        "limitations"
+      ]
+    }
+  },
+  "clockwork-keep": {
+    "title": "Clockwork Keep",
+    "game_id": "ext_js_ludra_clockwork_keep",
+    "run_sha256": "sha256:d5b3e567949bbe710651a7cc5f213354befbc316dbdfa7e07ec4fe506d6ac83d",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 captureFrames 离屏选帧，另用 World 检查动作及快照。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/clockwork-keep/origin.json",
+      "sha256": "sha256:8a6011ecb03fb40bbab50b8c0a0eccc4aee742bbf83b6b6a7e4776c077fb4aa7",
+      "fields": [
+        "capture",
+        "recorded_render/matched_steps",
+        "scope"
+      ]
+    }
+  },
+  "codekeep": {
+    "title": "CodeKeep: The Pale",
+    "game_id": "ext_js_codekeep",
+    "run_sha256": "sha256:730384a894b82ce53a2266f84d10531660f2cd4ba6f0dca722ca5148b4ff97e7",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "离线逐步驱动同版引擎，将状态直接送入原版 Ink 视图经 renderToString 与 xterm.js 显示，未连服务端或录按键。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/codekeep/origin.json",
+      "sha256": "sha256:0dd94b2e8725496cd8aa54fcbedf19a6c2da0dda961c0f8a15ded2162aca9d0a",
+      "fields": [
+        "renderer",
+        "method",
+        "verification/terminal_text_readback",
+        "@limitations"
+      ]
+    }
+  },
+  "codex-3d-racing": {
+    "title": "Codex 3D Racing Game",
+    "game_id": "ext_js_codex_3d_racing",
+    "run_sha256": "sha256:2e64f769c287ee7865ebdd6143f34662379c7e5e1eab05075fc8a41e20a7d8e0",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版输入管理器和游戏世界逐步运行，跳过未选步的显卡绘制。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/codex-3d-racing/origin.json",
+      "sha256": "sha256:a50fa0fa0c750e99491511c09dd4a22b4e6b95ae2f6c338369ff13b23f536747",
+      "fields": [
+        "renderer",
+        "timing",
+        "verification"
+      ]
+    }
+  },
+  "coffee-under-fire": {
+    "title": "Coffee Under Fire",
+    "game_id": "ext_js_coffee_under_fire",
+    "run_sha256": "sha256:6bf2df1f8322f2ac8611c1c9aebf1d1a21e71da2a22c905567be2db92370606d",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步调用原版 Simulation、场景与动画并按选帧提交 WebGL 与原 DOM，升级不占步，跨运行时仅有 1.1e-13 浮点尾差。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/coffee-under-fire/origin.json",
+      "sha256": "sha256:1da2f39765502ecc0d95813568d602ffd7abfded650a17865b3510c40bcb99d7",
+      "fields": [
+        "renderer_name",
+        "scope",
+        "control/first",
+        "control/max",
+        "control/terminal",
+        "@limitations"
+      ]
+    }
+  },
+  "colour-chained-overflow-14": {
+    "title": "Colour Chained",
+    "game_id": "ext-ps-hard-v4-color-chained",
+    "run_sha256": "sha256:5ec76b0e72854856635e147d714f6b83305c0c7538adb57dd6a2b44b892aa343",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/colour-chained-overflow-14/receipt.json",
+      "sha256": "sha256:9f60b5ff9568cce9f186559e0dfee8ccdcaf908745d8248285cad90940fb6a89",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "craigoley-neon-drift": {
+    "title": "Neon Drift",
+    "game_id": "ext_js_craigoley_neon_drift",
+    "run_sha256": "sha256:ed20ee777cf80eb1c9862bc0f737ee5e8abd1ff290365651d850980e9cd91fac",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "固定时钟推进原版 Classic 状态与镜头，选帧提交显卡绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/craigoley-neon-drift/receipt.json",
+      "sha256": "sha256:c0bd59d1694ffc25bbd2bcbbe573fdf975ef71cfb7a3e6d8f2f0d9d84f4d631c",
+      "fields": [
+        "method",
+        "full_input"
+      ]
+    }
+  },
+  "cratopia-ladder-14": {
+    "title": "Cratopia",
+    "game_id": "ext-ps-hard-v9-cratopia",
+    "run_sha256": "sha256:e19de2c76bb0886e808dbe241404f6bd4ae702c2cadd1ef631d24c593652a39e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/cratopia-ladder-14/receipt.json",
+      "sha256": "sha256:113e2c12b5fceacad79577c8d4d31924ffbd3986903dc1d9b7db031abdd0ad07",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "crisp-balltour": {
+    "title": "BALL TOUR",
+    "game_id": "ext_crisp_c_balltour",
+    "run_sha256": "sha256:887941a1fd73ee3d37a5463c7544086401307072dbaddca04ba9b46d04122bb9",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-balltour/origin.json",
+      "sha256": "sha256:2b6c910ba680dc8f7e4592bc133a0b3f3b33ec86f138e677369b2a33407a5384",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-castn": {
+    "title": "CAST N",
+    "game_id": "ext_crisp_c_hard_v3_castn",
+    "run_sha256": "sha256:c442c0ec6489914cefe4f8d7bbc5cd562fd51cce7e2a5ae3ba1debaa35356415",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-castn/origin.json",
+      "sha256": "sha256:f0b6d827fb7b97a85d85974cce14d594d541db2c71f2a5993a2b1ac54e427269",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-colorroll": {
+    "title": "COLOR ROLL",
+    "game_id": "ext_crisp_c_hard_colorroll",
+    "run_sha256": "sha256:4018f63717c5d90db6dc90d68bf142d263025e5875b074775385749d0b274f64",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-colorroll/origin.json",
+      "sha256": "sha256:37eeb5aa26e60da208b6dfdbbb27d926bd28c983e19e1f96e91c97b8dbac2b7f",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-fracave": {
+    "title": "FRACAVE",
+    "game_id": "ext_crisp_c_b2_fracave",
+    "run_sha256": "sha256:af295ca2821e108f972a562f152ff713c402308e975e748977ea64578e28d8f4",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-fracave/origin.json",
+      "sha256": "sha256:a365deb690f93e2d1f98201234e10b159aea686e6871b22b8f619819fafe0f53",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-froooog": {
+    "title": "FROOOOG",
+    "game_id": "ext_crisp_c_b2_froooog",
+    "run_sha256": "sha256:b40e0c2682a074a93c9dc96e2996feab0917925a113f635fc2dab4130314c5a0",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-froooog/origin.json",
+      "sha256": "sha256:b2dd5fa263a58e31c02e5bb15d124600b30030a3c9fc489e7145f62aedfbe73b",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-grapplingh": {
+    "title": "GRAPPLING H",
+    "game_id": "ext_crisp_c_b2_grapplingh",
+    "run_sha256": "sha256:3b7ab2f848422d08d4304192e9803be4002393efb73a4ef7f48c1817e6d033c7",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-grapplingh/origin.json",
+      "sha256": "sha256:b861576c8f3af8899669d9852d7351d07a5f971b34991c4d530c5d6ca256a60b",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-hexmin": {
+    "title": "HEXMIN",
+    "game_id": "ext_crisp_c_b2_hexmin",
+    "run_sha256": "sha256:8ac9433a68fd8ecf48c4a948e0f125344ac81a9772151274918df8ed127433d9",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-hexmin/origin.json",
+      "sha256": "sha256:0b45e526034b8b4b68de759bcb9b97d56c6f1be1afd57bff9cffb5d58dd9e452",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-intow": {
+    "title": "IN TOW",
+    "game_id": "ext_crisp_c_b3_intow",
+    "run_sha256": "sha256:a75b281afc93bb86515fc3045354e8bb6fc54ac3e19a33929b0b78ec29fa3502",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-intow/origin.json",
+      "sha256": "sha256:642b48cb1dc5bfc8223fe4bf89efc91a143d3311bbc55ab9ca92f859ceeeea88",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-ladderdrop": {
+    "title": "LADDER DROP",
+    "game_id": "ext_crisp_c_b3_ladderdrop",
+    "run_sha256": "sha256:6722c19cc40c569a998f1683d9e1cd23e56e8292fa4660b34980a2afb3c55225",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-ladderdrop/origin.json",
+      "sha256": "sha256:200da7c0bb6d4630f59eb98b0eb5ce2295487524e8dc6928069f5e375cc59804",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-pakupaku": {
+    "title": "PAKU PAKU",
+    "game_id": "ext_crisp_c_pakupaku",
+    "run_sha256": "sha256:faa85161f25186efa17aae0e4ec440affa6172b5f9c1727452a17258b64636fb",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-pakupaku/origin.json",
+      "sha256": "sha256:77872abe9d867cf256a98fd9e760bc11b6dc8f836c728736bc845ad34463de9f",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-pinclimb": {
+    "title": "PIN CLIMB",
+    "game_id": "ext_crisp_c_hard_pinclimb",
+    "run_sha256": "sha256:30eba1ad283e69827a05ce4129f7120c9a8772b379caec7f26b6b014dea3af3a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-pinclimb/origin.json",
+      "sha256": "sha256:ddb0b2457cc9a60dca0326ef33d495cc499980c02d9bd194fd4d680231a7187e",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-reflector": {
+    "title": "REFLECTOR",
+    "game_id": "ext_crisp_c_hard_v3_reflector",
+    "run_sha256": "sha256:75cb63a3599a24e3beb0cedd449d47798cadd779f46ffbfcba2c90c02bf8757c",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-reflector/origin.json",
+      "sha256": "sha256:9a6d3381b62376cd084339455e50d224e1ffb1c7fb40e3feec071ff0e496fae3",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-rwheel": {
+    "title": "R WHEEL",
+    "game_id": "ext_crisp_c_rwheel",
+    "run_sha256": "sha256:0ce488fbece50624c2ca1760eb18ec7e097daefd2b5ea20c6d7479a7c981647d",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-rwheel/origin.json",
+      "sha256": "sha256:b99d0584aff5129a8d2aef5a117493cb6b3d7b2e3144aade9490dca22c68f71c",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-survivor": {
+    "title": "SURVIVOR",
+    "game_id": "ext_crisp_c_survivor",
+    "run_sha256": "sha256:d38270de05052e4d1e0e31ae0694f7f48bc8ed45867e668ffc8857221fedee19",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-survivor/origin.json",
+      "sha256": "sha256:e14c34c251871238c98cb6b224f8d619120dbe11976ec8f65e1cdd6fb29826f6",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-thunder": {
+    "title": "THUNDER",
+    "game_id": "ext_crisp_c_thunder",
+    "run_sha256": "sha256:f32de60ce9e33275461b42a9336bb7396bb22c14e1f3f60f155470cf67d4382c",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-thunder/origin.json",
+      "sha256": "sha256:0dcc12e57efb1cd84b826248d7aaa716ce0e0e29e341623fb78ac31359ef0c53",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "crisp-timbertest": {
+    "title": "TIMBER TEST",
+    "game_id": "ext_crisp_c_b3_timbertest",
+    "run_sha256": "sha256:8671d7e3aec9f4286a23ce68186d824f0fd75279d414755bf114be9a466e226e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原 C 碰撞与绘制经回调送入原网页绘图模块，摘要核对绘图调用流。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "draw_stream",
+    "evidence": {
+      "path": "gallery/crisp-timbertest/origin.json",
+      "sha256": "sha256:9f93ca48fc427df9da82a2d7a299ed7e39a464a761743be35e17ae3c575b8045",
+      "fields": [
+        "renderer",
+        "format",
+        "measurement"
+      ]
+    }
+  },
+  "danmaku": {
+    "title": "Danmaku",
+    "game_id": "ext_js_danmaku",
+    "run_sha256": "sha256:9e2eac3469c515ab996f5d227a06fff89613379a773b1db05cb1e9c1d590a08d",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "独立程序调用原版 Run.tick 与场景绘制，略过菜单和输入采样。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/danmaku/origin.json",
+      "sha256": "sha256:36ceac11fb7e7d5835e6d3d4136d3df1b5c584d0f394f9956b7db092c7513a15",
+      "fields": [
+        "source/input",
+        "source/render_shell",
+        "verification/complete_render_replays"
+      ]
+    }
+  },
+  "deadend-arrow-stones-11": {
+    "title": "DeadEnd",
+    "game_id": "ext_js_dead_end",
+    "run_sha256": "sha256:d1692ef394ccf27dba4724949b486ee146c3a28a33286475f038b5a6bcf37566",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版按键和动画回调推进，合成三层原画布。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/deadend-arrow-stones-11/receipt.json",
+      "sha256": "sha256:116be867a5e6fd33b7867ef9b5e92019abb88b472e26d2027f0d19ef3f9c0560",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  },
+  "dictionary-act-0": {
+    "title": "Multi-word Dictionary Game",
+    "game_id": "ext-ps-hard-v8-wordgame",
+    "run_sha256": "sha256:f5089b25fc6f5248cf0d9e1ee1a1d731a0aa6ecc7f1ea010580196240a09c79b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/dictionary-act-0/receipt.json",
+      "sha256": "sha256:9226c5e4b34be2154a3c52607fe42c9d39e0b1ebfd35e65fa7a93328b09c7e7e",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "drift": {
+    "title": "Drift Duel",
+    "game_id": "ext_js_drift_duel",
+    "run_sha256": "sha256:dac6bb7c1fd091049e17fc0c245b97c108264ec106ad77d75a360929a48692af",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版跑到玩家冲线 8574 步，完整摘要还需求解器续跑 2122 步。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solver_tail",
+    "evidence": {
+      "path": "gallery/drift/origin.json",
+      "sha256": "sha256:bb4f7cc261cad281f1dbce3afd4fc074d9c8875740699f019737e947be3b689c",
+      "fields": [
+        "source/renderer",
+        "verification/exported_actions",
+        "verification/post_finish_ticks",
+        "limitations/2"
+      ]
+    }
+  },
+  "driftlight": {
+    "title": "Driftlight",
+    "game_id": "ext_js_driftlight",
+    "run_sha256": "sha256:72487fad94295e47fa85f117eff0a52ffaa1fbfedfd07ec624bb1693bec8564b",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原网页回放接口按九段输入逐关启动，使用手动时钟。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/driftlight/origin.json",
+      "sha256": "sha256:84147e2cb7197b71b82a10f6f323c4d7a5c3bd002cf029c41bc21484c3ef820d",
+      "fields": [
+        "render_method"
+      ]
+    }
+  },
+  "dungeon": {
+    "title": "Gauntlet · Hard",
+    "game_id": "ext_js_gauntlet_hard",
+    "run_sha256": "sha256:fe78ce852d2a44c11958a292571e872aceb50d33f25fbcaa66191636669ddbbc",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部逐步回放并抽取原画布，网页动画由适配器替代。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/dungeon/origin.json",
+      "sha256": "sha256:d9cabca04dbc8ba94b5314e5a397fb5814f716d9668502255b4bdfc4fc8bfbde",
+      "fields": [
+        "limitations/1",
+        "checks/canonical_states_compared"
+      ]
+    }
+  },
+  "dungeon-scoundrel": {
+    "title": "Dungeon Scoundrel",
+    "game_id": "ext_js_dungeonscoundrel",
+    "run_sha256": "sha256:15652dc71b7d33e5e21736b35cad6945be40d2326f34b0462fbfc0547d4117dd",
+    "grade": "divergent",
+    "label": "客户端已知分歧",
+    "reason": "第 6、18 步原版禁用回避，适配器代为执行，原界面显示结果。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/dungeon-scoundrel/receipt.json",
+      "sha256": "sha256:a5ac8c58b7e8a9a1bc7f3a07c9ea31112cacf98ecdd094f403eff5b2c7ad327c",
+      "fields": [
+        "method",
+        "limitations",
+        "scope"
+      ]
+    }
+  },
+  "echo-survivors": {
+    "title": "Echo Survivors",
+    "game_id": "ext_js_ecsia",
+    "run_sha256": "sha256:1cbde391de24781c9ab36d7d71af7075da3b27a9115d8e8777af5b47fd2cdd50",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版单线程内置回放器 startReplay 与验证页跑完全程 5400 步，左上角模拟耗时随负载变化。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/echo-survivors/receipt.json",
+      "sha256": "sha256:fe66a8ff3721ad84d6aeb3d31676b4b632de6abff9991dbf431064536f09d8e8",
+      "fields": [
+        "renderer",
+        "repeated_runs/0/browser_trace",
+        "repeated_runs/0/node_trace",
+        "observations/verification",
+        "pixel_difference_bounds",
+        "@limitations"
+      ]
+    }
+  },
+  "everdeep": {
+    "title": "Everdeep",
+    "game_id": "ext_js_everdeep",
+    "run_sha256": "sha256:1988e0be3a243e948710b1b19eaac4661ba86e038468e50d02621c5969a511de",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "浏览器调用原版 startRun/stepRun 与离线 fallback 楼层包逐步推进并同步 GameShell，跳过联网生成与换层过场。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/everdeep/origin.json",
+      "sha256": "sha256:c140152dbed75e9f06113d7aca1dba3cad00f5761ba648528f0f2b309ffd449f",
+      "fields": [
+        "renderer",
+        "method",
+        "verification/floor_content_files_byte_equal",
+        "@limitations"
+      ]
+    }
+  },
+  "faience": {
+    "title": "Faïence",
+    "game_id": "ext_js_azul_ludometer",
+    "run_sha256": "sha256:c4922861f52899705694212cd3a57d575713a14046e8206a84a668b6fd07e9ad",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版游戏会话逐手运行，对手按榜单策略落子。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/faience/receipt.json",
+      "sha256": "sha256:cd4779c7b3802aaa7862ca2d91ff1d8b5185b706d51f2a0ba1f609c3c2902380",
+      "fields": [
+        "method"
+      ]
+    }
+  },
+  "fallstar-pinball": {
+    "title": "坠星",
+    "game_id": "ext_js_fallstar_pinball",
+    "run_sha256": "sha256:206b8894425d9489b067181e21b2bf822bb6c04e4d16ec6b99bae119b70326be",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "Node 复跑后将状态与事件片段送原版浏览器绘制，特效按段取样。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/fallstar-pinball/origin.json",
+      "sha256": "sha256:731f9bef64dbd370913cb22c9ed248832f333ac2ac441d13976980116543d8ff",
+      "fields": [
+        "renderer",
+        "capture_detail"
+      ]
+    }
+  },
+  "fimbulvetr": {
+    "title": "Fimbulvetr",
+    "game_id": "ext_js_fimbulvetr",
+    "run_sha256": "sha256:8cb61aacc8e1a1f6f0d93ad88a4fd2c8cc9e68c4a64d9d3d0c3139916befea37",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 Phaser 场景从第三地牢存档以 60 Hz 经 InputLatch 跑完 880 步首领战，关闭震屏。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/fimbulvetr/receipt.json",
+      "sha256": "sha256:bd3110d8b5dc7f43e071d7b042f5957ec11c03bf407fc8063bd5c18b3cf363ba",
+      "fields": [
+        "renderer",
+        "summary/sc/saveFile",
+        "repeated_runs/0/browser_trace",
+        "@limitations"
+      ]
+    }
+  },
+  "flatland-td-first-front": {
+    "title": "Flatland TD",
+    "game_id": "ext_js_koala_tower",
+    "run_sha256": "sha256:067f25f756aacdb38939fdb87f006ba501b708d63bb8602e64225e202e05721e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "按榜单配置推进引擎并调用原版战场，关闭粒子与震屏。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/flatland-td-first-front/origin.json",
+      "sha256": "sha256:00e9211e58ad9635304fe4cc347c36a6ff0412131ea164a4ae200a9f9e1c4a4b",
+      "fields": [
+        "renderer",
+        "benchmark_driver",
+        "limitations"
+      ]
+    }
+  },
+  "flight": {
+    "title": "Flight Combat",
+    "game_id": "ext_js_jev_flight_combat",
+    "run_sha256": "sha256:7b0a978a5a1969c9935bd1bb24723f38da31e7f610b5f804de8408ce16e08160",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "Node 原模拟逐步送状态给浏览器原绘制，独立浏览器在第 17 步有浮点差异。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/flight/origin.json",
+      "sha256": "sha256:3111e18b226f210f7bfda8e20877ae841af9792d08cef8cc922fa9062b88081e",
+      "fields": [
+        "trace_verification/method",
+        "trace_verification/matched_states",
+        "limitations/1"
+      ]
+    }
+  },
+  "gakaga-perfect": {
+    "title": "Gakaga Perfect",
+    "game_id": "ext_js_gakaga_perfect",
+    "run_sha256": "sha256:1d38aced4018e1462b7f124f4b43461780821ff7fde86a5bad906de8073d8aac",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "离屏调用原版初始化、更新与绘制，逐步核对按键和状态。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gakaga-perfect/origin.json",
+      "sha256": "sha256:cbd9b4d461e3c7b56025a5beb7285b99c4476e61f34ae12dab97e7e9c6ee4cec",
+      "fields": [
+        "capture",
+        "capture_alignment/comparison"
+      ]
+    }
+  },
+  "gamelabz-tower-defense": {
+    "title": "Tower Defense",
+    "game_id": "ext_tower_defense",
+    "run_sha256": "sha256:72f0ae6e50a11d2a0242394c56a73767e34d6cf2c1097d0a9f508597e50c3f88",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原游戏帧循环调用 draw，选帧经离屏画布输出。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gamelabz-tower-defense/origin.json",
+      "sha256": "sha256:c270d63b9b28fd7b33786541c790b677066603e0c239ea5f325026e26b07161c",
+      "fields": [
+        "capture",
+        "scope"
+      ]
+    }
+  },
+  "gh-arcade-astro": {
+    "title": "Astro Blaster",
+    "game_id": "ext_js_gh_arcade_astro",
+    "run_sha256": "sha256:ad921553eed11fd3e5f853c55fd5a16916608c257f7bab104a8c39e6e72fae3c",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "原场景显示适配器状态，碰撞顺序和随机流按榜单，跳过客户端波间等待。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/gh-arcade-astro/origin.json",
+      "sha256": "sha256:dfc584889bfafbd641e40b6846a02c7c0d6e94c0122175ea0da9a28f3448cab7",
+      "fields": [
+        "method",
+        "limitations",
+        "capture/states_checked",
+        "capture/max_shadow_abs_error"
+      ]
+    }
+  },
+  "gh-arcade-glide": {
+    "title": "Neon Glide",
+    "game_id": "ext_js_gh_arcade_glide",
+    "run_sha256": "sha256:24ee1ec012e58344974efdc0c83a9fecf14421c2611affd6af431c434416d112",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步调用原 GameScene.update，仪表按原刷新间隔落后一步。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gh-arcade-glide/origin.json",
+      "sha256": "sha256:136d1e5df125dc77812d2b27800a4f8f31da34d2d8d09121f58b1f411cc96655",
+      "fields": [
+        "method",
+        "capture/states_checked",
+        "capture/max_shadow_abs_error",
+        "limitations"
+      ]
+    }
+  },
+  "gh-arcade-lander": {
+    "title": "Neon Lander",
+    "game_id": "ext_js_gh_arcade_lander",
+    "run_sha256": "sha256:0b0695ea56b2e78f3dfd46600985095988753cf4e9bf0db412bbbf776998dcd4",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "从第三关逐步调用原场景更新，分别核对接触和停稳状态。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gh-arcade-lander/origin.json",
+      "sha256": "sha256:a1a526380fc48e1b516f6753a7242282b55d971f72800c8a0a278a627e3898f1",
+      "fields": [
+        "method",
+        "capture/states_checked",
+        "capture/max_shadow_abs_error"
+      ]
+    }
+  },
+  "ghostline": {
+    "title": "Ghostline Racer",
+    "game_id": "ext_py_ghostline_racer",
+    "run_sha256": "sha256:04fee02354913214ff4c0a953ff35247256a0181c44896b7c9ff1e656902f213",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "使用兼容数学函数和原版回放器，离屏调用原版车手视角。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ghostline/origin.json",
+      "sha256": "sha256:de4be8cdf9b91782296e35ce9536e036791a64151c1eb0f0c4aead602031d94d",
+      "fields": [
+        "capture/renderer",
+        "reproduction/math",
+        "reproduction/checks/1"
+      ]
+    }
+  },
+  "golf-2d-demo": {
+    "title": "Golf 2D Demo · Edge Links",
+    "game_id": "ext_js_golf_2d_demo",
+    "run_sha256": "sha256:c9b540f059fb5f7b6716a297a2ecfbc9c794d225f211739e36cebc21fb0bc971",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "按每杆状态离屏调用原版 GolfCanvas，跳过杆间停顿。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/golf-2d-demo/origin.json",
+      "sha256": "sha256:b81d5fccf0a6c5231904be10c3cd76fce367791c86162216fc5c0da4da5b9a48",
+      "fields": [
+        "capture",
+        "limitations"
+      ]
+    }
+  },
+  "gomoku-fork-white": {
+    "title": "五子棋 · 左翼纵攻",
+    "game_id": "ext_js_gomoku_ai_fork",
+    "run_sha256": "sha256:01b2be1db60adc6c184fe4222fab9362cbdc4520c7c3f48de6d8548f812bb7cc",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版网页接收一侧点击，另一侧由内置 AI 应答。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gomoku-fork-white/receipt.json",
+      "sha256": "sha256:a6390047073b8b02bd6e4d15d065615ed179c234ab022ee63d0086f7f664d93b",
+      "fields": [
+        "client"
+      ]
+    }
+  },
+  "gomoku-greedy-white": {
+    "title": "五子棋 · 双头活四",
+    "game_id": "ext_js_gomoku_ai",
+    "run_sha256": "sha256:7632188dd7e452d9c165592e9282e1fceea4263a1f39115faccac89a110b3919",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版网页接收一侧点击，另一侧由内置 AI 应答。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gomoku-greedy-white/receipt.json",
+      "sha256": "sha256:453cd023196870c118f720c6d4bb830a63520ced343eae03df2b74145709ac47",
+      "fields": [
+        "client"
+      ]
+    }
+  },
+  "gravity-switch-29": {
+    "title": "Gravity Switch",
+    "game_id": "ext_js_gravity_switch",
+    "run_sha256": "sha256:2d2c7914af49473191e6e26e6de6592426718e599b9475c98ca6985fefa92f23",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版关卡与游戏循环按固定时钟运行，核对全部 255 步。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/gravity-switch-29/receipt.json",
+      "sha256": "sha256:8b1bf7008cd6c48a6b3f398b9db6a783ff7fbcfc1a46e5f66499a537905a41c1",
+      "fields": [
+        "renderer",
+        "verification"
+      ]
+    }
+  },
+  "grimsheet": {
+    "title": "Grimsheet",
+    "game_id": "ext_js_grimsheet",
+    "run_sha256": "sha256:160dbb09ee2580adaaf1cea61660c454f1862443c81b82db88c3584e39014366",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 mountApp 接收按键、工作表点击与公式栏输入，并经原胜利按钮跑完六关 65 步。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/grimsheet/origin.json",
+      "sha256": "sha256:f333cb3ad6a5f476f424dd482faa704b72c63a71577c3d18148a4d0326a3832e",
+      "fields": [
+        "renderer",
+        "method",
+        "verification/matching_leaderboard_digest",
+        "@limitations"
+      ]
+    }
+  },
+  "gta7-city-pursuit": {
+    "title": "GTA 7",
+    "game_id": "ext_js_gta7",
+    "run_sha256": "sha256:2f91499cbaa32682eb5bfc40f3e904ffa493ccd68d3d1d16b0a2c32b5c3194e0",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "榜单核心控制追逐、目标和得分，原版城市、车辆与仪表负责显示。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/gta7-city-pursuit/receipt.json",
+      "sha256": "sha256:449c56251bd6d374427b13f91a7c47c0ee158883ae323741ab43ef93b6d1bdbe",
+      "fields": [
+        "method",
+        "@limitations"
+      ]
+    }
+  },
+  "heroes-bard-31": {
+    "title": "Heroes of Sokoban III: The Bard and The Druid",
+    "game_id": "ext-ps-hard-v5-heroes-of-sokoban-3",
+    "run_sha256": "sha256:91f898c62ff1ef3f4a35dfd3add08552385ea998be7d83900afc5ebb2aeb9d02",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/heroes-bard-31/receipt.json",
+      "sha256": "sha256:b7b580d36f048061e4a31103de01222b4ec88b1f1f191e2ab739c14957129cf7",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "hex-west-east": {
+    "title": "Hex",
+    "game_id": "ext_cpp_hex_game_ai",
+    "run_sha256": "sha256:eeeddeb57e81af608777b84c316df83c4100001b46a8f178a82488808b5f193f",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原网页接收双方落子，原 C++ 接口在本机编译，策略单独运行。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/hex-west-east/receipt.json",
+      "sha256": "sha256:67967bc2c99543c3c104c7f15ac0d4e4d96f160a5d552a7905865f5fd7e9a262",
+      "fields": [
+        "method",
+        "coverage"
+      ]
+    }
+  },
+  "hexfolk": {
+    "title": "hexfolk",
+    "game_id": "ext_js_hexfolk",
+    "run_sha256": "sha256:e726833855b9bfa750e71db7f8e1461c7ba971bde5c533ff68b5d533e4eb664b",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版回放器按玩家回合推进，图号按双方动作累计。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/hexfolk/receipt.json",
+      "sha256": "sha256:c2dc1ebdf75f5ff31a85d77b729d8faf6b6ab927582f02cc63d80a11e8230bbb",
+      "fields": [
+        "method"
+      ]
+    }
+  },
+  "html-dungeon-crawl": {
+    "title": "HTML Dungeon Crawl · 迷雾地牢",
+    "game_id": "ext_html_dungeon_crawl",
+    "run_sha256": "sha256:1f2ba346335d612d5919032af756b0c1acc88232408e2c9d5cd476e60dba34e3",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面从启动按钮开始，逐条触发按键，暂停空闲动画。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/html-dungeon-crawl/evidence.json",
+      "sha256": "sha256:3fe8765a0aab715ab8a01d2f078618260a35f918c6c76f94be469e60f2c69c2d",
+      "fields": [
+        "method/renderer",
+        "method/actions"
+      ]
+    }
+  },
+  "html5-asteroids": {
+    "title": "HTML5-Asteroids",
+    "game_id": "ext_asteroids",
+    "run_sha256": "sha256:36cb726cdafe715a60c981efdcaa6f2f467d049c8db462dd7d634f9a7441f17e",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "浏览器原画布复跑，逐步状态与参考记录一致。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/html5-asteroids/receipt.json",
+      "sha256": "sha256:21321ba1510e1913080fd8083ebd2211e14447d678fdcc8ceb4c650fc5dcfbe1",
+      "fields": [
+        "renderer",
+        "reference/compared",
+        "reference/exact",
+        "@limitations"
+      ]
+    }
+  },
+  "iioengine-platformer": {
+    "title": "iioEngine Platformer",
+    "game_id": "ext_js_iioengine_platformer",
+    "run_sha256": "sha256:3a3ae2855dd309b107ee6eaa7427159815eb8d25197c80c64e5ec26a946b3deb",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版示例配榜单引擎核心，逐步调用输入、更新与绘制，位置和通关一致。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/iioengine-platformer/origin.json",
+      "sha256": "sha256:1c14908ae9a7af392c367218277850306e3995538d1fdfef19ca6496be3d111a",
+      "fields": [
+        "mode",
+        "hash_basis",
+        "adapter_check/solved"
+      ]
+    }
+  },
+  "iioengine-racer": {
+    "title": "iio 2 · racer",
+    "game_id": "ext_js_iioengine_racer",
+    "run_sha256": "sha256:84cff43149404fce1b38782ff101ba6fb7a753243e4ee1b14b07721453eed6be",
+    "grade": "divergent",
+    "label": "客户端已知分歧",
+    "reason": "榜单将过线判定移到运动后。默认客户端跑完 6010 步仍未置完赛标志。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/iioengine-racer/receipt.json",
+      "sha256": "sha256:cbde2fe1dd80f4c5c3cccadd5acf012a78d9a6275b546ab6929240a26fb74fb3",
+      "fields": [
+        "default_comparison/note",
+        "default_comparison/default_terminal/finished",
+        "default_comparison/benchmark_transitions",
+        "default_comparison/default_transitions"
+      ]
+    }
+  },
+  "iioengine-scrollshooter": {
+    "title": "iioEngine Scrollshooter",
+    "game_id": "ext_js_iioengine_scrollshooter",
+    "run_sha256": "sha256:3a75777f1e60562aa1baabdcde75e85452f67bbdb8400fb2c23c7f379d368fc0",
+    "grade": "divergent",
+    "label": "客户端已知分歧",
+    "reason": "图库采用榜单 64 像素碰撞网格复现 3160 分。原演示默认 4 像素网格第 366 步起分歧，终局仅 1310 分。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/iioengine-scrollshooter/origin.json",
+      "sha256": "sha256:2242ecdd98dabd0062be84ae447d0d075f6cea24d4beb4ad6439f14b503882d3",
+      "fields": [
+        "renderer_name",
+        "scope",
+        "control/cellSize",
+        "control/first",
+        "control/score",
+        "result/score",
+        "@limitations"
+      ]
+    }
+  },
+  "industry-bridges": {
+    "title": "Bridges",
+    "game_id": "tatham-bridges",
+    "run_sha256": "sha256:25c7b6024bcd1999177b4d3c632805f7beaa932d062586756149bbf50458aace",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "按求解器输出依次展示原版棋盘，顺序不能代表搜索过程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/industry-bridges/receipt.json",
+      "sha256": "sha256:7ff730091fdb311d5c85bf8ca4f8db0a58bde62e5b5c1c2c0ee71afab35b847b",
+      "fields": [
+        "renderer",
+        "hash_scope",
+        "@limitations"
+      ]
+    }
+  },
+  "industry-cat-navigation": {
+    "title": "Learn to Code Cat",
+    "game_id": "ext_learn_to_code_cat",
+    "run_sha256": "sha256:eb253f7a02c283640ed98197adc8e740ae610d6d88ecc4b5c962671525b9c33a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "每张图从头复跑原脚本，独立取景避免视觉随机数影响动作。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/industry-cat-navigation/receipt.json",
+      "sha256": "sha256:7a00237f0b0b846c67b41a897b1f69324b5de1db35f1ef6a34ef7aae18c7c8b2",
+      "fields": [
+        "renderer",
+        "hash_scope"
+      ]
+    }
+  },
+  "industry-lightup": {
+    "title": "Light Up",
+    "game_id": "tatham-lightup",
+    "run_sha256": "sha256:44cf0272898d4753e88d65a9445de8bd9f0ea31ae122ba7ffda0eaf4c78f8b69",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "按求解器输出依次展示原版棋盘，顺序不能代表搜索过程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/industry-lightup/receipt.json",
+      "sha256": "sha256:5e29db1b822587d2abc293e73b09b722541b8badcfa131f5db743f154e8d26b3",
+      "fields": [
+        "renderer",
+        "hash_scope",
+        "@limitations"
+      ]
+    }
+  },
+  "industry-map": {
+    "title": "Map",
+    "game_id": "tatham-map",
+    "run_sha256": "sha256:cdbaafe35d95b3fb12f462d4fa87d5e302a7491db9e9a7f2bee0eefcfc260fa5",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "按求解器输出依次展示原版棋盘，顺序不能代表搜索过程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/industry-map/receipt.json",
+      "sha256": "sha256:b32e5e9ea2dd5a383fea753b8bdc22d710d2e35d7e0924b865c7d455bc546afb",
+      "fields": [
+        "renderer",
+        "hash_scope",
+        "@limitations"
+      ]
+    }
+  },
+  "industry-sokoban-basic": {
+    "title": "Sokoban Basic",
+    "game_id": "ext-puzzlescript-sokoban-basic",
+    "run_sha256": "sha256:c701bc6811236f1b95bdf199e2f4fe02601416edb61a2ca475877b10b989fa72",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步执行原版 PuzzleScript 关卡，离屏重绘棋盘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/industry-sokoban-basic/receipt.json",
+      "sha256": "sha256:7a1a1db1ec543d6d28a00830d6d7f7fdc3463d30b1d51244a4e7ff264c9f01c2",
+      "fields": [
+        "renderer",
+        "moves",
+        "@limitations"
+      ]
+    }
+  },
+  "industry-tents": {
+    "title": "Tents",
+    "game_id": "tatham-tents",
+    "run_sha256": "sha256:ed39a177e78587970596aa7024f397cfd6e94fe8613ce378c915cd977d347c8d",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "按求解器输出依次展示原版棋盘，顺序不能代表搜索过程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/industry-tents/receipt.json",
+      "sha256": "sha256:112d3e6e838da3328a63fbb7b680e5c184eaee1239d2473123498849dff724b6",
+      "fields": [
+        "renderer",
+        "hash_scope",
+        "@limitations"
+      ]
+    }
+  },
+  "ink-fill": {
+    "title": "Ink Fill",
+    "game_id": "ext_ink_fill",
+    "run_sha256": "sha256:3beb79d6e6d020dd3a29a521344a15ed4e4d334e2ca9901a2147d8f06480f31c",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面逐步运行最终关，命中停顿与结算沿用原版。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ink-fill/receipt.json",
+      "sha256": "sha256:7acfa9dc8a23358b121c3824e4429c46543f0b351d8e38255800902c0b3a6b96",
+      "fields": [
+        "method",
+        "@limitations"
+      ]
+    }
+  },
+  "invaders-five-levels": {
+    "title": "Space Invaders",
+    "game_id": "ext_js_space_invaders_tas_v2",
+    "run_sha256": "sha256:a777e09603037bb9133292970b58d2d9e67a2996cebf9c5c4d547fe4c87409cd",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "浏览器原画布复跑，逐步状态与参考记录一致。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/invaders-five-levels/receipt.json",
+      "sha256": "sha256:912b0c2eaf132154083a1538a55a212695e93cfb7a732f6ba12093c4489448fc",
+      "fields": [
+        "renderer",
+        "reference/compared",
+        "reference/exact",
+        "@limitations"
+      ]
+    }
+  },
+  "javascript-breakout": {
+    "title": "JavaScript Breakout",
+    "game_id": "ext_js_breakout",
+    "run_sha256": "sha256:144a40d86fcec99397ed1941896bf09654ab9e6ec2a4ba2ac17c03a3f58cdbed",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 Runner 与砖块画布运行，逐步状态相同，显示分数有动画延迟。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/javascript-breakout/origin.json",
+      "sha256": "sha256:2aebeb757e3644f5a9826855a673eb59f6f35095b0b805f3b70f4869408b6bf6",
+      "fields": [
+        "method",
+        "verification/basis",
+        "steps",
+        "@limitations"
+      ]
+    }
+  },
+  "javascript-pong": {
+    "title": "JavaScript Pong",
+    "game_id": "ext_js_pong",
+    "run_sha256": "sha256:f03e030ad6e28913166604aaeeac5c92cc45d736a53a1797e64220076f49ea9e",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 Runner 与球场运行，逐步核对状态，保留获胜菜单。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/javascript-pong/origin.json",
+      "sha256": "sha256:f891344b81c891d8ab09439d93e3332d43f8ffc991e54e3e2896908434abfe7f",
+      "fields": [
+        "method",
+        "verification/basis",
+        "steps",
+        "@limitations"
+      ]
+    }
+  },
+  "js-idle-shmup": {
+    "title": "JS Idle Shmup",
+    "game_id": "ext_js_jsidleshmup",
+    "run_sha256": "sha256:9a5bf9a66684885be65de600c43d54fecbd786374872ece849b6b2390da58a6c",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "按原版训练模式逐步驱动，独立背景随机流，不显示部分特效。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/js-idle-shmup/receipt.json",
+      "sha256": "sha256:d2f2f64d3571ed25bd8bf33d5c585ee7e40c7ef4aea415bda363a022abed1ca6",
+      "fields": [
+        "capture",
+        "renderer"
+      ]
+    }
+  },
+  "kaboom-pwmarcz": {
+    "title": "Kaboom",
+    "game_id": "ext_js_kaboom_pwmarcz",
+    "run_sha256": "sha256:7767e9966280a11418f19f262e0d679de46de5e865b2777ff0d780e868a9286d",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面装载棋盘，按原点击和刷新逻辑运行。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/kaboom-pwmarcz/origin.json",
+      "sha256": "sha256:bdbac024289ce66957bb0f7a71724bf57eb7b4efe1dbebc51e34cafb48e18b38",
+      "fields": [
+        "renderer"
+      ]
+    }
+  },
+  "kaios-frogger": {
+    "title": "KaiOS Frogger",
+    "game_id": "ext_js_kaios_frogger",
+    "run_sha256": "sha256:24dfc769acff69a9d2c84e89749cf8fdf1f2c079363c270c33eadcba043299fc",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版游戏循环推进并绘制，取景时刻与判定时刻按原版顺序区分。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/kaios-frogger/origin.json",
+      "sha256": "sha256:b46fa569797183935e442aa977a5f604c3bb65f7d683d556784239c8c305f4a1",
+      "fields": [
+        "renderer",
+        "control/ticks",
+        "@limitations"
+      ]
+    }
+  },
+  "karakuri-pin-rescue": {
+    "title": "Karakuri · Pin Rescue",
+    "game_id": "ext_js_karakuri",
+    "run_sha256": "sha256:8c59789afc23f40351d4ab68936198a83ff5115324de79afeef3751799dcbaff",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版指针处理、更新和绘制运行，逐步对照 Node 轨迹。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/karakuri-pin-rescue/origin.json",
+      "sha256": "sha256:7e33b80ef32ee457519dd3f433f88d1d04ac17bdc090ea5bf4bf6782b73546db",
+      "fields": [
+        "renderer",
+        "capture_detail"
+      ]
+    }
+  },
+  "key-quest": {
+    "title": "Key Quest",
+    "game_id": "ext_js_ludra_key_quest",
+    "run_sha256": "sha256:1ade8ddb3195a0f84e1ad22d790695e2bf5ccaee72ffa1dca2118284a87fbd3e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 captureFrames 接口推进场景，逐步比对输入和世界快照。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/key-quest/origin.json",
+      "sha256": "sha256:3e6a7f7203529b32eb1bd8a5ce995d3a53c03adf79165ba7646742b102c2f8b2",
+      "fields": [
+        "render_method"
+      ]
+    }
+  },
+  "lander": {
+    "title": "Asteroidal Lander",
+    "game_id": "ext_js_asteroidal_lander",
+    "run_sha256": "sha256:2d479a55b4b44dfea0ba88c47b11ba6019a293556249b5b2e8e0a1df6abf1b47",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 GameLoop 运行，初始朝向和地形噪声按榜单设定。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/lander/origin.json",
+      "sha256": "sha256:3191d089a8c574259e6187ce3191a1403be5043a7fee308abd6cf68b4074d68b",
+      "fields": [
+        "games/0/render",
+        "games/0/limitations/0",
+        "games/0/matched"
+      ]
+    }
+  },
+  "lander-seed42": {
+    "title": "Asteroidal Lander · 种子 42",
+    "game_id": "ext_js_asteroidal_lander",
+    "run_sha256": "sha256:acc1b2f28255a9c4da2fc679038aee0c487d0695ea4797e116794c1184234e5b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "种子 42 的原版场景按选定步离屏绘制，着陆结果见复验。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/lander-seed42/origin.json",
+      "sha256": "sha256:94774b13bb79019eb918f8186abff87bba5c4ec0665ce90a1908667dd53e6fb9",
+      "fields": [
+        "capture",
+        "limitations"
+      ]
+    }
+  },
+  "luna-adventures": {
+    "title": "Luna Adventures",
+    "game_id": "ext_js_luna_adventures",
+    "run_sha256": "sha256:d3367e183a32907feb394098d02602f0f02a6ac609db340731ef72c8483291b2",
+    "grade": "divergent",
+    "label": "客户端已知分歧",
+    "reason": "原场景显示适配器通关状态。同输入 Phaser 首步位置不同，第 1093 步掉坑。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/luna-adventures/origin.json",
+      "sha256": "sha256:a68eac3820e90a54598b32eff9da2adfd3fdfa140c8f72e5caf3159d25eb62a3",
+      "fields": [
+        "mode",
+        "hash_basis",
+        "arcade_control/method",
+        "summary/won",
+        "summary/ticks",
+        "arcade_control/mismatch/n",
+        "arcade_control/end",
+        "arcade_control/status/statusText"
+      ]
+    }
+  },
+  "meikyuu-five-keys-768": {
+    "title": "Meikyuu 迷宮",
+    "game_id": "ext_js_meikyuu",
+    "run_sha256": "sha256:41967ded632356caa88c7aa0422cfa1dddff7921faa86902b9cf938ad0458ce9",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 drawMaze 独立绘制棋盘，按移动路径逐步核对。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/meikyuu-five-keys-768/receipt.json",
+      "sha256": "sha256:a093db2a7d3fa012f69af88c80c0e3e949319c1a02fd19f9fc2d75da30c663c5",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "mini-rts-economy": {
+    "title": "Mini RTS · 经济进攻",
+    "game_id": "ext_mini_rts",
+    "run_sha256": "sha256:4b308bf67fd38aa4eac44efd0b9b0e423b3d88db69856ea632f153234cc01b2d",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版本地对局按榜单输入推进，每步执行原绘制与随机调用。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/mini-rts-economy/origin.json",
+      "sha256": "sha256:523fe73e6f52c6f8c9c75c26b3c20a0c84e43a933284a7fe05c4b8c4c3f08610",
+      "fields": [
+        "capture",
+        "scope"
+      ]
+    }
+  },
+  "mini-rts-rush": {
+    "title": "Mini RTS Rush",
+    "game_id": "ext_mini_rts_rush",
+    "run_sha256": "sha256:ced580a182d4bac48419f4c8bc2e7fab9cb3f6d34da09d06a5d95614694cd35e",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版本地对局按榜单输入推进，每步执行原绘制与随机调用。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/mini-rts-rush/origin.json",
+      "sha256": "sha256:940bac0ea1c14f9424d9b38ec09fb4bfde072dbd572b002bbfc159a78277e0ac",
+      "fields": [
+        "capture",
+        "scope"
+      ]
+    }
+  },
+  "mini-rts-rush-seed99": {
+    "title": "Mini RTS Rush · 主城失守",
+    "game_id": "ext_mini_rts_rush",
+    "run_sha256": "sha256:0a2c5ab5e1fdd10c7d38a420c2045747992b938a50b103ee58492d1e33075609",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版本地对局按榜单输入推进，每步执行原绘制与随机调用。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/mini-rts-rush-seed99/origin.json",
+      "sha256": "sha256:df988c0b70ebee51ef15e78fba2cf9de566a95ae1aaadb6b58f7ca799f1cc42c",
+      "fields": [
+        "capture",
+        "scope"
+      ]
+    }
+  },
+  "molecular-pinball": {
+    "title": "Molecular Pinball",
+    "game_id": "ext_js_molecular_pinball",
+    "run_sha256": "sha256:3c502eb3218cba9a8b331889d1547bd38ff93ae15bad6df23aa65d949553f362",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部以正常速度调用原版物理和特效绘制，未运行网页慢动作。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/molecular-pinball/origin.json",
+      "sha256": "sha256:23279908e54fd76ae300e3fc969c21a4e03010b599f0e4c2c3a2583bf12bea16",
+      "fields": [
+        "renderer"
+      ]
+    }
+  },
+  "moonlit-shrine": {
+    "title": "Moonlit Shrine",
+    "game_id": "ext_js_ludra_moonlit_shrine",
+    "run_sha256": "sha256:2559a659466ce8c69ed337c015b77d8266cd0d429520bf359f7193f6ed05ea21",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 captureFrames 逐步核对。抽帧列表改变可影响像素。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/moonlit-shrine/origin.json",
+      "sha256": "sha256:5cf111c657267692b7533a28616a030efce02b8cf1a845eb5eb450bc8e33c29c",
+      "fields": [
+        "capture",
+        "client/verification",
+        "sampling/comparison"
+      ]
+    }
+  },
+  "narabe-clear-drop": {
+    "title": "Narabe · Clear Drop",
+    "game_id": "ext_js_narabe",
+    "run_sha256": "sha256:89ea6667059d261bbd0e325adc0675f506edf183bac1f90149cf56886cde9d59",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原回放组件逐手播放棋谱，使用原版 SVG 棋盘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/narabe-clear-drop/receipt.json",
+      "sha256": "sha256:46e217d0da4f19fdc4c96aa85319668004117ba476ca5423a82545a0e53184fa",
+      "fields": [
+        "method",
+        "coverage"
+      ]
+    }
+  },
+  "neon-pinball": {
+    "title": "Neon Pinball",
+    "game_id": "ext_js_neon_pinball",
+    "run_sha256": "sha256:34aa39ba8af4c5973eb00f33f2f45fec988d61eb48a1f3c52ea96cee71200428",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "Node 复跑后将状态与事件片段送原版浏览器绘制，特效按段取样。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/neon-pinball/origin.json",
+      "sha256": "sha256:9ecab7733059b63cccde1668c59fdaaa0287daa61cd4086c51f13ebffc00e0ec",
+      "fields": [
+        "renderer",
+        "capture_detail"
+      ]
+    }
+  },
+  "neon-roads": {
+    "title": "Neon Roads",
+    "game_id": "ext_js_neon_roads",
+    "run_sha256": "sha256:feb492a34e05fb8d7f6492b9ece2a29c00166ee7a23c2504730d4ec13a5545a9",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "上游 Session、GameView 与仪表绘制，摘要由适配器复核。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/neon-roads/origin.json",
+      "sha256": "sha256:e4c9f90acb0dc1166a192a8e61b984c3e88b82e2626db79d6694f4c25eb30e07",
+      "fields": [
+        "capture",
+        "adapter_replay/exact"
+      ]
+    }
+  },
+  "neuro-racer-lab": {
+    "title": "Neuro Racer Lab",
+    "game_id": "ext_js_neuro_racer_lab",
+    "run_sha256": "sha256:ff7d196c1101523206c318ea8db49a9c45af5342ea26ca820469f4e454510d24",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原车物理采用 Node 数学函数，默认对照仅有浮点尾差，选帧相同。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/neuro-racer-lab/receipt.json",
+      "sha256": "sha256:14504c49a1540612be1a580d541476e772ae2ec5066c70acb0528d6093ca3b68",
+      "fields": [
+        "renderer",
+        "comparison",
+        "default_comparison/note",
+        "default_comparison/max_abs_scalar_error",
+        "default_comparison/png_differences"
+      ]
+    }
+  },
+  "night-rally": {
+    "title": "Night Rally",
+    "game_id": "ext_js_night_rally",
+    "run_sha256": "sha256:249c7d9143794bc3c118e3c8df2d0d5fe9ec5f9e1532b15ffb614b6234e735b8",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版页面用兼容数学函数跑完，浏览器与 Node 摘要均匹配。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/night-rally-exact/receipt.json",
+      "sha256": "sha256:9e34ed7f09608e9f4ac9fbd68da3448b39587b1b48943711d7d1dd7f337a169b",
+      "fields": [
+        "source",
+        "matched_scope",
+        "compatibility/scope"
+      ]
+    }
+  },
+  "ninja-game": {
+    "title": "Ninja Game",
+    "game_id": "ninja-game",
+    "run_sha256": "sha256:f529809cf62f8ead981b55e0fed756a7f6a0a06183c0537b84489dc365ea9c78",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "按训练环境快速模拟和敌人活动范围推进，原版镜头及仪表显示。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/ninja-game/origin.json",
+      "sha256": "sha256:6b57c350da2fbcf27af4c7250111275e8ff50aaf5d716060ecb83d1fe48390dd",
+      "fields": [
+        "mode",
+        "limitations",
+        "hash_basis"
+      ]
+    }
+  },
+  "nut-sort-eight-types-20": {
+    "title": "Nut Sort",
+    "game_id": "ext_js_nut_sort",
+    "run_sha256": "sha256:e32eaaa49f7c551a220e216456a5f1b7f87874b722e8300b6dc76e1d43b26c56",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "独立 React 棋盘接收点击，原版 advanceGame 推进，关闭过渡。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/nut-sort-eight-types-20/receipt.json",
+      "sha256": "sha256:6d621c2bc1b92a5f52b110663363512ed69d19d6b70dfc18c14bed78820d0763",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  },
+  "octat-switchback-5": {
+    "title": "Octat",
+    "game_id": "ext-puzzlescript-octat",
+    "run_sha256": "sha256:cd57a526d5b1db3e375f52c7a8372fddc6c657057822c0255d290f3aad8cb6ab",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/octat-switchback-5/receipt.json",
+      "sha256": "sha256:ddde73d5199b5191d71b3ac498a52da4bfa17c0dc9ad0aeeb05af8a65e8d22e6",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "only-one": {
+    "title": "Only One",
+    "game_id": "ext_only_one",
+    "run_sha256": "sha256:7c83ccc5d3e6ae8047e8d8929d74ac05b1e4c257935696eb1573757a1585897c",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原客户端另做无插桩采图，位置与角度仅有跨运行时尾差。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/only-one/evidence.json",
+      "sha256": "sha256:678c183990a57ea7888363d0d3f6c096cbb546a97520b4565a33aa2059adc8a9",
+      "fields": [
+        "method",
+        "limitations"
+      ]
+    }
+  },
+  "only-one-hard": {
+    "title": "Only One",
+    "game_id": "ext_only_one_hard",
+    "run_sha256": "sha256:21526e6893549b8a30de0e58287223a2bcb4a35798cf68b42adac26757455d96",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原客户端另做无插桩采图，位置与角度仅有跨运行时尾差。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/only-one-hard/receipt.json",
+      "sha256": "sha256:ee83381b11d77eddb431268fceff2273b91eb66fb12e5785b282914065d015de",
+      "fields": [
+        "method",
+        "limitations"
+      ]
+    }
+  },
+  "out-of-office": {
+    "title": "Out of Office",
+    "game_id": "ext_out_of_office",
+    "run_sha256": "sha256:3fcbda1d69338a7f587858cd109fad0b3532accefc21a486ebbc132d3460bba8",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原脚本由适配器推进，隔离花朵和绘制随机数，升级选择不推进帧。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/out-of-office/evidence.json",
+      "sha256": "sha256:6d45e59ab9678c7e3dc0c4e1a8b5e27bfa1f39e1d4955bc1a196cd19f9e9bd2c",
+      "fields": [
+        "method",
+        "limitations"
+      ]
+    }
+  },
+  "out-of-office-hard": {
+    "title": "Out of Office · 困难",
+    "game_id": "ext_out_of_office_hard",
+    "run_sha256": "sha256:5a74a73129fe1cb0d5c29fb691dffe8ded1a379fd9dcd90feca73405eace1820",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部逐步驱动原模块，绘制时隔离花朵和随机数，未见玩法分歧。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/out-of-office-hard/evidence.json",
+      "sha256": "sha256:1097191a19527113a25b08b322c72273f9714e287a3549b3e014eb594f1c4b73",
+      "fields": [
+        "method/logic",
+        "method/isolation",
+        "limitations"
+      ]
+    }
+  },
+  "pacman-six-ghosts": {
+    "title": "Pacman · 六鬼迷宫",
+    "game_id": "ext_js_pacman",
+    "run_sha256": "sha256:76da5d9a8ed1102ecf4d512f42a8af4eab5a0a46230b43e9f5dd1e2dfd446a03",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版游戏循环推进并绘制，取景时刻与判定时刻按原版顺序区分。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/pacman-six-ghosts/origin.json",
+      "sha256": "sha256:a9e1fdc3d26aed28062bc8e6bd1784511d5d032994912c1620e237052e193e77",
+      "fields": [
+        "renderer",
+        "control/ticks",
+        "@limitations"
+      ]
+    }
+  },
+  "pencil-puzzle-tapa-5x5": {
+    "title": "Pencil Puzzle Bench · Tapa",
+    "game_id": "ext_js_pencil_puzzle_bench",
+    "run_sha256": "sha256:9c9b437e3b9cde22802588603a9bdf5fc2e4956d06475b3b129d397ba9e8f169",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "上游 pzpr.js 棋盘按求解器解答逐格涂黑 16 格，不代表实际搜索与猜测过程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/pencil-puzzle-tapa-5x5/origin.json",
+      "sha256": "sha256:ce3b00cc6b1623d6694baa32b1c84d9e0b6702841a363d26522cf164324af745",
+      "fields": [
+        "basis",
+        "hash_scope",
+        "verification/solver",
+        "limitations"
+      ]
+    }
+  },
+  "phoenix-infinity": {
+    "title": "PHOENIX ∞",
+    "game_id": "ext_js_phoenix_infinity",
+    "run_sha256": "sha256:05ed2b26af09b763caa5bb8bb65a80ddaa5a0c683727955771dc3ec28758cb15",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "适配器逐步运行，调用原版绘制保留液晶残影，自动循环未启用。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/phoenix-infinity/receipt.json",
+      "sha256": "sha256:d03c27807848ad13ff27282fdddc2611a3d20dd8d1779bf4cbd735ecd6952fbc",
+      "fields": [
+        "capture",
+        "renderer"
+      ]
+    }
+  },
+  "pinertia-tiny-table": {
+    "title": "Pinertia",
+    "game_id": "ext_js_pinertia",
+    "run_sha256": "sha256:f23ff710e06775267e65856dd035bf384dbbdd65692280c285b3204f8142d91a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版示例场景和镜头配合打包的榜单核心，逐步对照 Node 轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/pinertia-tiny-table/origin.json",
+      "sha256": "sha256:2efb98387f5e66ebae2d59c2dc3d46f561c87a9cfc4ff1af24ce1f46cffc738b",
+      "fields": [
+        "renderer",
+        "capture_detail"
+      ]
+    }
+  },
+  "pirate-cup": {
+    "title": "Pirate Cup",
+    "game_id": "ext_js_pirate_cup",
+    "run_sha256": "sha256:cf7f93811c01c09e1a3e16ab07682cc742628456093f5019099ddd0be5b092b4",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版客户端复放 382 次全场动作，含初态核对 383 个状态。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/pirate-cup/receipt.json",
+      "sha256": "sha256:033ab0aff0bb68050627148a3cb2a6ad2ea36f45676b9451b4fd1b5394fc8a2f",
+      "fields": [
+        "scope",
+        "states",
+        "rendering/client_states_verified"
+      ]
+    }
+  },
+  "pixel-forge": {
+    "title": "Pixel Forge",
+    "game_id": "ext_js_pixel_forge",
+    "run_sha256": "sha256:57209d064e61572d3d974aa0ec25206a8562eb1515cb593391065dfee2215e89",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版编译、模拟和绘制模块按榜单关卡逐步运行。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/pixel-forge/origin.json",
+      "sha256": "sha256:366710d7f01506a2d7797a93a0a35ad0457cb0f86666bc112ca0824dc545dc6b",
+      "fields": [
+        "render_method"
+      ]
+    }
+  },
+  "platform-pillage": {
+    "title": "Platform Pillage",
+    "game_id": "ext_js_html5_platformer",
+    "run_sha256": "sha256:e933c1ae92dd6ee615a42d6793c967f01a2cbc7c75911c9036da906f4c213289",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版主循环逐步绘制，角色先画后移动，分数随后更新。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/platform-pillage/origin.json",
+      "sha256": "sha256:dcc2079ec9c28c0ce82005709f60b58a0a5b9ba12bf04d39c2025d2faf881b50",
+      "fields": [
+        "renderer",
+        "capture"
+      ]
+    }
+  },
+  "pocket-peak": {
+    "title": "Pocket Peak",
+    "game_id": "ext_js_pocket_peak",
+    "run_sha256": "sha256:529efb6d57c595f294f5251be5d744aacced5ce7acada819116faed1ed87e48e",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原 Game.frame 按世界坐标输入运行，每步推进动画与镜头。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/pocket-peak/receipt.json",
+      "sha256": "sha256:4323366f43370f8635b6e0ba4b9a413ea166856767aef48e1f45b0289c88cbc9",
+      "fields": [
+        "methods/clock",
+        "methods/input",
+        "@limitations"
+      ]
+    }
+  },
+  "pocket-turbo-kingdom": {
+    "title": "Pocket Turbo Kingdom",
+    "game_id": "ext_js_pocket_turbo_kingdom",
+    "run_sha256": "sha256:b03d3fc4bce8aaede4ead61b4a2e4a363d8fe90e3bc771a4ac8f705e6b8c9a3a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部驱动原版游戏、物理与镜头，逐步核对 18 项，末图在冲线前。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/pocket-turbo-kingdom/origin.json",
+      "sha256": "sha256:1fee1c2ecdb40062f9760f4fa1001079bf811c48f3704a94d56b635a3776c9f5",
+      "fields": [
+        "capture",
+        "limitations"
+      ]
+    }
+  },
+  "prism-campaign": {
+    "title": "Prism",
+    "game_id": "ext_js_prism",
+    "run_sha256": "sha256:6b479aec58af5c9a59f6077b395d48c3dbc83209be9a9ef9cbc3b32415d2f6aa",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "按榜单笔画推进 40 关，原版画面和结算选帧覆盖 9 关。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/prism-campaign/origin.json",
+      "sha256": "sha256:f8fbe8e179762ac59c710c37d6ac6cbda3847181ff9bacbdb2c526c7b65f94f1",
+      "fields": [
+        "renderer",
+        "capture_detail",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-atlas-shrank-6": {
+    "title": "Atlas Shrank",
+    "game_id": "ext-ps-hard-v6-atlas-shrank",
+    "run_sha256": "sha256:4f27960311cbf76e41946fd53a948055515bf621e7dfae630a70b221906c6bfc",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-atlas-shrank-6/receipt.json",
+      "sha256": "sha256:3e8f7ebc7514a8909592c5ddcba3877a9c4087af3bd59276b875fa54b0512857",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-blockfaker-0": {
+    "title": "Block Faker",
+    "game_id": "ext-puzzlescript-blockfaker",
+    "run_sha256": "sha256:bc94406d4cee04ea9692a7360443167805b8e2de928cda4c8440d2322ff8df00",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-blockfaker-0/receipt.json",
+      "sha256": "sha256:7c2dfa6cf9c07aff06f28073c3b5d59b5a8fb0dbe4c896322f922f9cfcaec824",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-by-your-side-8": {
+    "title": "By Your Side",
+    "game_id": "ext-ps-hard-v2-byyourside",
+    "run_sha256": "sha256:ca58b14755148d86b0b968db747242ad96f8735f78f71e596f7e3e9f69867f0f",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-by-your-side-8/receipt.json",
+      "sha256": "sha256:eb74f4c5f7836e0b8029ea8d1155a1f20a023830fa4858efec7490bf27366c88",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-cakemonsters-40": {
+    "title": "Cake Monsters",
+    "game_id": "ext-ps-hard-v2-cakemonsters",
+    "run_sha256": "sha256:be0c4c3b5b04c84f4a2a72266a9df9e8cf2d151787e240b15d00deba6141d237",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-cakemonsters-40/receipt.json",
+      "sha256": "sha256:793376e8ddb43822f38aa28ea9d25c82ea4d1c089b53a8b5f843846bf9c642ec",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-ebony-and-ivory-0": {
+    "title": "Ebony & Ivory",
+    "game_id": "ext-puzzlescript-ebony-and-ivory",
+    "run_sha256": "sha256:471a27c5a561cf12caee718ce99115b8ec90fe482aa97b5cae25659199d15411",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-ebony-and-ivory-0/receipt.json",
+      "sha256": "sha256:e63040770367dec82c0113a18c5fa873f12d739dd7c5a9d4b0a5048d490088a2",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-equestrian-3": {
+    "title": "MC Escher’s Equestrian Armageddon",
+    "game_id": "ext-ps-hard-v7-m-c-eschers-armageddon",
+    "run_sha256": "sha256:9761bdbe634760bdd07a9b53549f2072ed095b419a0395e7429b377cf7b48ec3",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-equestrian-3/receipt.json",
+      "sha256": "sha256:34ef5e39db845c89d68627a044ba3550deaa88f80066b15e00ccd1262a54d587",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-gobble-rush-19": {
+    "title": "Gobble Rush!",
+    "game_id": "ext-ps-hard-v4-gobble-rush",
+    "run_sha256": "sha256:9dde53c99fc68c5be000f537be6060aa0a3f50bdd846e7fdf0eb3ad56e3cb8c0",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-gobble-rush-19/receipt.json",
+      "sha256": "sha256:4d471d7da60051e89a69f0dbd38c0d4f4c3df3c6baee04bfbd84afe6529a2e44",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-icecrates-5": {
+    "title": "IceCrates",
+    "game_id": "ext-puzzlescript-icecrates",
+    "run_sha256": "sha256:7430ad2e6ef41e9c5215b3c3983c7cf230ca395d68862c68a579749d38ff0db8",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-icecrates-5/receipt.json",
+      "sha256": "sha256:a4861db6292df316d1adf147509820d3c927bccc06a7b04a85869c37a9c7f3b7",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-kettle-25": {
+    "title": "Kettle",
+    "game_id": "ext-ps-hard-v3-kettle",
+    "run_sha256": "sha256:071441eee135857c54ddbfce6df515468fd87b75224c7f6d7f2bf97403af6d5a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-kettle-25/receipt.json",
+      "sha256": "sha256:c908f530732bf3cdd8314db1900b99bc4eb324fa75ae60e7cd917d1738f5b893",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-lovendpieces-1": {
+    "title": "Love and Pieces",
+    "game_id": "ext-puzzlescript-lovendpieces",
+    "run_sha256": "sha256:b1d98d1d2bc793a5938ddcb0be96f6059d3c39dc5699a70822679f6882765f27",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-lovendpieces-1/receipt.json",
+      "sha256": "sha256:244d6e39a767325e62a55a3d7ee9f19dbd55c1a024946845dd1fd8cf52e8f2f8",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-lunar-lockout-1": {
+    "title": "Lunar Lockout",
+    "game_id": "ext-puzzlescript-lunar-lockout",
+    "run_sha256": "sha256:ce80724a095d6717c3108ac0ca89e1a6873a9a0b780e7450e50a902613963155",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-lunar-lockout-1/receipt.json",
+      "sha256": "sha256:7b8874f07047d07cb392ecf95a11927fe30c9e68a82b28f126267f0ee66b388a",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-manic-ammo-16": {
+    "title": "Manic Ammo",
+    "game_id": "ext-ps-hard-v10-manic-ammo",
+    "run_sha256": "sha256:b1a0cb4591bca3b1cbdc276cabdac859f6e634008cf8014e94d09b26ef9bc94b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-manic-ammo-16/receipt.json",
+      "sha256": "sha256:954c99f1b5cf050a5128436f796f0e01fc3ee5174333b896096a495c592352d4",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-mazezam-1": {
+    "title": "MazezaM",
+    "game_id": "ext-puzzlescript-mazezam",
+    "run_sha256": "sha256:770a7036ccf3e324c994d11ee81a000a1cd8d607161ce30a8426b4bbc757805b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-mazezam-1/receipt.json",
+      "sha256": "sha256:0136430640d7fb5b14a167931a66ee35f9ad81daaaa5a45adf1b15a9b63ae235",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-microban-19": {
+    "title": "Microban",
+    "game_id": "ext-ps-hard-microban",
+    "run_sha256": "sha256:533d34daff73c61380445f3d5fa686fca679a56dbc1d0cac17ae197afb927226",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-microban-19/receipt.json",
+      "sha256": "sha256:a14e6151408367c7b732e9f9a77b349bfa4e208cfa8b4e8b6be7d91e74d22491",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-midas-2": {
+    "title": "Midas",
+    "game_id": "ext-puzzlescript-midas",
+    "run_sha256": "sha256:76b3de768c4a5f8e43eecb6e511ceb4cb57d938424eb8984a8928e6edbbead3b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-midas-2/receipt.json",
+      "sha256": "sha256:32bb480b7cdb2d7a21d96de7376a9bf747ae62dc0426f443835b349f911f9e7a",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-modality-1": {
+    "title": "Modality",
+    "game_id": "ext-puzzlescript-modality",
+    "run_sha256": "sha256:02021cd3077ec39a80bcbdb13fd0a52b67ee404b966cf886c45c448414750324",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-modality-1/receipt.json",
+      "sha256": "sha256:bcc2e8e3dd34be67d37678ccc3ed44397f0e2fcca2c0e8160a33bc9ec17c71eb",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-nekopuzzle-19": {
+    "title": "neko puzzle",
+    "game_id": "ext-ps-hard-v4-nekopuzzle",
+    "run_sha256": "sha256:e00ba0e15956b4033fea17c36a53aec63c5091eaaa37e457a1cb22020183db89",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-nekopuzzle-19/receipt.json",
+      "sha256": "sha256:1cc18b4c5e62f27cbf06b8c1ef3ebe88378959c73763e14ce7b5fc5ab7429ab2",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-octat-15": {
+    "title": "Octat",
+    "game_id": "ext-ps-hard-octat",
+    "run_sha256": "sha256:75a219b55a2380170e77562ed010cc4b07bdb2df459e3d5b42bef82b4be616e4",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-octat-15/receipt.json",
+      "sha256": "sha256:f803f3e9018a8c235b027c29191c9f06056d3ba434aa8bab51a693fc3613f40d",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-slidings-21": {
+    "title": "Slidings",
+    "game_id": "ext-ps-hard-v8-slidings",
+    "run_sha256": "sha256:f9abbe1e679975c5e788d80d299b42d78f9ea258108811725b8ba0f0a03fdf9e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-slidings-21/receipt.json",
+      "sha256": "sha256:bc3725a023299ae1689ac7ed80d28ac7afd3cd23369f548d222f15e894d396f4",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-smother-28": {
+    "title": "Smother",
+    "game_id": "ext-ps-hard-v3-smother",
+    "run_sha256": "sha256:fc3769e0b4a028e7b87680e89aa536df1b77124d736e1117dba2c3c9c350a5c5",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-smother-28/receipt.json",
+      "sha256": "sha256:ced0c29ffc49177826a85ca1ee9e0232ed3762f4dae3ebae9489692d31faf937",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-sokoban-match3-0": {
+    "title": "Match 3 Block Push",
+    "game_id": "ext-puzzlescript-sokoban-match3",
+    "run_sha256": "sha256:5d6ebb7b5a9b99a205f961d2c10d5446e6b73141b92a53a18e11437f74cf60cd",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-sokoban-match3-0/receipt.json",
+      "sha256": "sha256:98673fa8ab9332d5753c696307ac0de684d40a7bb7370cc85f47566c0f66c105",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-sokobond-24": {
+    "title": "Sokobond: The Demake",
+    "game_id": "ext-ps-hard-v9-sokobond-demake",
+    "run_sha256": "sha256:939d989dcd3e3467e4312db1c1696853515ad40cdf34ac4a56d130fa7329c8b7",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-sokobond-24/receipt.json",
+      "sha256": "sha256:4c81ab51fcde748ad32aa4a8f1d89597f23846d9a08f8a58d87c8082efad0d64",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-sticky-blocks-0": {
+    "title": "Sticky Blocks",
+    "game_id": "ext-puzzlescript-sokoban-sticky",
+    "run_sha256": "sha256:0149b808ee25e11ea0b17942ca6ec1c525a73387f23d5e6a3a8e8826c8343878",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-sticky-blocks-0/receipt.json",
+      "sha256": "sha256:76ff59e2e4a418fc363885a28b7776e5c5f0c7107f80cb83bdfe7fcfdfc5346c",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-take-heart-lass-11": {
+    "title": "Take Heart Lass",
+    "game_id": "ext-ps-hard-v6-take-heart-lass",
+    "run_sha256": "sha256:4051e0c1b4287a11826fa7a42c5ea7b4408b4f775e47a27696cc9c6cd2e5523c",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-take-heart-lass-11/receipt.json",
+      "sha256": "sha256:42a7295de5c00975d1030b5bdbf3ae8644e88f2b8ee82a6acb54908ee53bdfe7",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "ps-whaleworld-1": {
+    "title": "2D Whale World",
+    "game_id": "ext-puzzlescript-whaleworld",
+    "run_sha256": "sha256:1ab0d3189867b1482c3baa6f14c36ffc827b3a31046bc73a2adf1c73c7d11836",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐条输入驱动 PuzzleScript 引擎，等待自动动作结束后原版重绘。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ps-whaleworld-1/receipt.json",
+      "sha256": "sha256:68083999f969959dfd7aa4f016ef235ee504100d28adab748b902d3dfa08c53a",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "push-one-shove-1": {
+    "title": "PUSH",
+    "game_id": "ext-ps-hard-v5-push",
+    "run_sha256": "sha256:04aa53e1bb2f663b551fee4fa63082238cc319238595068ea82a018948324d0c",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/push-one-shove-1/receipt.json",
+      "sha256": "sha256:a5db6055227ac538ebbdff812d47397d3d3a547fd6bbceb5e140be68722029b7",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "q1k3": {
+    "title": "Q1K3",
+    "game_id": "ext_q1k3_deep",
+    "run_sha256": "sha256:142534babad5280fda4b9c28604b809ea37ae02b69956b1957cb4edc1493d7a7",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 WebGL 按输入复跑，历史像素摘要只覆盖末帧。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/q1k3/capture.json",
+      "sha256": "sha256:c4fc4485080b0fe64aae7196f026ad99e46359bbefc89e3e42dc33f52d1b69f6",
+      "fields": [
+        "stills/method",
+        "stills/state_frames_equal_all_runs",
+        "stills/historical_hash_coverage"
+      ]
+    }
+  },
+  "q1k3-advance": {
+    "title": "Q1K3",
+    "game_id": "ext_q1k3",
+    "run_sha256": "sha256:f73ea45cd6de6fc779f6f9b58eade2d6daba816bbf64471c8023bfc7f966d9c2",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原 WebGL 运行完整 240 步定长输入，未到出口。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/q1k3-advance/origin.json",
+      "sha256": "sha256:ee181b0af1645c91bf38883b38fb4b3f9ddeeab633e4cd0e0065cb47e729a31c",
+      "fields": [
+        "renderer",
+        "steps",
+        "rounds/0/pixel_sample_count",
+        "@limitations"
+      ]
+    }
+  },
+  "quindici-expert-08": {
+    "title": "Quindici",
+    "game_id": "ext_js_quindici",
+    "run_sha256": "sha256:1dde5b7b86b6caf71ac26bd1dba0ffb760754f34f6606adc7285814c5723ebd1",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步调用原版移动和棋盘绘制，未录制面板与动画。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/quindici-expert-08/receipt.json",
+      "sha256": "sha256:7ee49e6bce9393ffbe65c7ae504c6488ede1377b95cfedba52a2f264c4736786",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  },
+  "quintus2-artillery": {
+    "title": "Quintus2 Artillery",
+    "game_id": "ext_js_quintus2_artillery",
+    "run_sha256": "sha256:a3f6737981a1a0ef2d5eaf6ff12547d44afcc4fbc8d38efb27889f5a5fb1f54b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原运行以 Quintus 原场景绘图，第三发的截短对照未入选。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/quintus2-artillery/origin.json",
+      "sha256": "sha256:a187cf7adb42e6f4165995c1ad195f9bfb26db65a83e9aed8da0c2a279815e71",
+      "fields": [
+        "capture",
+        "limitations"
+      ]
+    }
+  },
+  "quoridor-wall-race": {
+    "title": "Quoridor Game AI",
+    "game_id": "ext_ts_quoridor_ai",
+    "run_sha256": "sha256:03a59e18d9cf3972fc35c4549f184e7212eea8dcb73ebb8f169d1a37a457df7b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "双方棋谱交给原版合法性检查与棋盘更新，略过默认 AI。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/quoridor-wall-race/receipt.json",
+      "sha256": "sha256:07a9cf0c564d8caf65e5ccc12fa37b6e0154e80a1ddb8923487684ddab0a85b4",
+      "fields": [
+        "method",
+        "coverage"
+      ]
+    }
+  },
+  "rabbit-hole": {
+    "title": "Rabbit Hole",
+    "game_id": "ext_js_rabbit_hole",
+    "run_sha256": "sha256:77c1d6c4f4827d1c3310e0b997ae75aded091af58eaa881dc99d7f69e553a133",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "用榜单文章驱动原版更新与相机，独立粒子随机流，仅到跳转触发。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/rabbit-hole/origin.json",
+      "sha256": "sha256:613728728a4604cfe2143110120e673aadb6ea1651963317d16d81bc51aa7b3e",
+      "fields": [
+        "renderer",
+        "note"
+      ]
+    }
+  },
+  "race": {
+    "title": "Racer · Hard",
+    "game_id": "ext_js_racer_hard",
+    "run_sha256": "sha256:92e8edab9f4099e884132c7a96c47b5165fa4663a3973e00eaaa9420ab88d63a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版更新配合抽帧绘制，7708 步按榜单精度一致。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/race/origin.json",
+      "sha256": "sha256:ee08093caea3c1a6fab67a12716b69679ec9037e9ba9353a976bb5422cf9235f",
+      "fields": [
+        "limitations/1",
+        "checks/matched_ticks_at_6dp",
+        "checks/full_precision_different_ticks"
+      ]
+    }
+  },
+  "raceforge": {
+    "title": "RaceForge",
+    "game_id": "ext_js_raceforge",
+    "run_sha256": "sha256:48953b42145bb3f57303ee047edb355cd3c8ba9250a5fd5612989f1f52052886",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版读取按键，1818 步状态、进度及完赛回调核对一致。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/raceforge/origin.json",
+      "sha256": "sha256:9a7bc9ef7d7a0a6ff593adac589086eb5c5a1776c57647918f134a35edd95b58",
+      "fields": [
+        "verification/exact_native_state_and_progress_ticks",
+        "verification/input_readbacks_matching",
+        "verification/finish_callback_and_results_match"
+      ]
+    }
+  },
+  "radius-raid": {
+    "title": "Radius Raid",
+    "game_id": "ext_radius_raid",
+    "run_sha256": "sha256:b316b9d47eac1c7147401c9238c5911e58e1b056d60428da4bd3a856282e9cf6",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "适配器提供输入和时钟，原脚本生成六层画布。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/radius-raid/origin.json",
+      "sha256": "sha256:5de0716bcb4a5bf01181788e1e5ece894450b821292958563a49bb2089f1ccfe",
+      "fields": [
+        "capture",
+        "capture_alignment/comparison"
+      ]
+    }
+  },
+  "rainbowball-2": {
+    "title": "Rainbowball 2",
+    "game_id": "ext_rainbowball_2",
+    "run_sha256": "sha256:bdbc990e878b7204205f06bd6bfeaeac6e545e71cb5016a0ba3c9ca3b498ed7a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步调用原模块并隔离粒子随机数。封存终局后仅为结算幕再走 10 步。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/rainbowball-2/receipt.json",
+      "sha256": "sha256:6048d2809f71b850eacddf5049a3f3ecff5a375ac4e730aa657e3f0d89c16b31",
+      "fields": [
+        "method",
+        "renderer/rngDrawsIsolated",
+        "renderer/curtainTicksAfterOver"
+      ]
+    }
+  },
+  "retro-3d-example": {
+    "title": "Retro 3D Example",
+    "game_id": "ext_retro_3d",
+    "run_sha256": "sha256:aaf84079f92835982f2ee6589805fe0b9774b7022d27d001e188c3b6b91994f0",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "榜单更换出生点并追加五枚金币，原版模块按调整后的关卡运行。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/retro-3d-example/origin.json",
+      "sha256": "sha256:723ae107508af77784be0849bb3a3b0a71a1f435591be87192e934058822ec2b",
+      "fields": [
+        "render_method",
+        "@limitations"
+      ]
+    }
+  },
+  "reversai-tiger": {
+    "title": "ReversAi",
+    "game_id": "ext_js_reversai",
+    "run_sha256": "sha256:0385fb120d6c88c7da4ee4bd13d5f671ca98e737870a6f1418802f69c5485b3c",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版双人模式逐手输入双方棋谱，未在页面重算对手策略。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/reversai-tiger/receipt.json",
+      "sha256": "sha256:c1da1b80fb5cf5fdd0381da11269a3c50b18b5d166b496e1ef84a83f9bf641e4",
+      "fields": [
+        "method",
+        "coverage"
+      ]
+    }
+  },
+  "ricochet-robot-yellow": {
+    "title": "Ricochet Robot",
+    "game_id": "ext_ricochet_robot",
+    "run_sha256": "sha256:59bb9e550a0f7d1a2c691347d55906816e72278e4aa1915130350502ef274ac7",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版棋盘与机器人模块离线推进，关闭移动补间和联机流程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/ricochet-robot-yellow/receipt.json",
+      "sha256": "sha256:a599af25c2332d75155cfd2930db033636c6fa41721f82b1c85f8a39cb7ca060",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  },
+  "road-racer": {
+    "title": "JavaScript Racer",
+    "game_id": "javascript-racer",
+    "run_sha256": "sha256:0da4ef7d89a68bbf2451e0cdc7c87f0478d821cfcfff43edc1a4468c0c3d89ce",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原页面暂停自动循环，逐步调用更新与绘制，横坐标仅一步有浮点尾差。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/road-racer/origin.json",
+      "sha256": "sha256:c07facc4111c5f8524eef79725367b1dc7d555508cabc1c8252e6b7f1496a5ab",
+      "fields": [
+        "browser/method",
+        "browser/ticks_checked",
+        "browser/playerX_per_tick"
+      ]
+    }
+  },
+  "roadster": {
+    "title": "Roadster",
+    "game_id": "ext_js_roadster",
+    "run_sha256": "sha256:a9a352402d22ab0b309181ed46f435580ed7aa4eed879ec6de85bf7b86b0ff7b",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 App.tick 与镜头取图，末图早于适配器落地判定。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/roadster/origin.json",
+      "sha256": "sha256:f2702004d39724dcf4a1662b65fe937565a2956c8fd9c874e54ff2a95425f880",
+      "fields": [
+        "capture",
+        "adapter_replay/steps",
+        "limitations"
+      ]
+    }
+  },
+  "rogue-2d": {
+    "title": "Rogue 2D",
+    "game_id": "ext_rogue_2d_js",
+    "run_sha256": "sha256:28abc1a21a9233c1e29720789ac36963fcd9992ee5854d3345d262facc5c05ce",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "浏览器运行原版游戏循环或按键处理，逐步与适配器对照。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/rogue-2d/receipt.json",
+      "sha256": "sha256:20e03386ac8029f0467e9745bc8e9f6b51e6139fa7d79a9041f55c2f5dfbe883",
+      "fields": [
+        "renderer",
+        "verification"
+      ]
+    }
+  },
+  "rogue-544-deep": {
+    "title": "Rogue 5.4.4",
+    "game_id": "ext_c_rogue544_deep",
+    "run_sha256": "sha256:511461812f137ccd319852401c18f2a114f88b6fe911b73d07f4040e6c573a78",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原程序按提交键序输出终端字节，xterm.js 显示。滚屏解析差异不影响计分。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/rogue-544-deep/receipt.json",
+      "sha256": "sha256:a4d5ff9b2bf1a1015463f5c93e1246016fddcd548cdde9547ded224f38be0690",
+      "fields": [
+        "method",
+        "limitations"
+      ]
+    }
+  },
+  "roygbiv": {
+    "title": "ROYGBIV",
+    "game_id": "ext_roygbiv",
+    "run_sha256": "sha256:f5349c146fd9b4ae0c4e13e8d38b42a6c5382784ba3675ee5b9e47800d7211c6",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "浏览器两轮状态逐步相同，Node 对照仅有浮点尾差。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/roygbiv/origin.json",
+      "sha256": "sha256:ed2749c6c51c4dc62e7cf9b301a57765c4957c25a8e47598eda2f510921f4093",
+      "fields": [
+        "renderer",
+        "cross_runtime",
+        "steps",
+        "@limitations"
+      ]
+    }
+  },
+  "rump-and-jun": {
+    "title": "Rump & Jun",
+    "game_id": "ext_js_rump_and_jun",
+    "run_sha256": "sha256:f69f1b5ef3567b14b7844c3a8586894571fda311f178fe13f91ee26345759f6a",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步调用原版更新，选定步调用绘制，震屏独立取随机数。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/rump-and-jun/origin.json",
+      "sha256": "sha256:1bc226cc6abebfce1da30701b76f179acc5dcbbc6bf05bb85ead0a444387f659",
+      "fields": [
+        "render_method"
+      ]
+    }
+  },
+  "rush-hour-truck-10": {
+    "title": "Rush Hour Game",
+    "game_id": "ext_py_ai_search_problem",
+    "run_sha256": "sha256:2e48ef4c8b7b36ba18821909c88d84dc9181e6a08323803e62672341c96ccd1f",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版棋盘和车辆绘制到 Pygame 离屏表面。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/rush-hour-truck-10/receipt.json",
+      "sha256": "sha256:430c64bcd87e0747f9df6df3aa83c4ffab239cee87416ddfb43ff52c6041fb25",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  },
+  "scenoco-spline-race": {
+    "title": "Spline Race",
+    "game_id": "ext_js_scenoco_three_race",
+    "run_sha256": "sha256:ac258f004634db9df0c886709c7bdffc79309031db92fd6bc9363b82e5f9eded",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "原版场景显示 RaceSim 单车平面轨迹，未跑三车 Rapier 物理，仅适配器摘要匹配。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": null,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/scenoco-spline-race/origin.json",
+      "sha256": "sha256:8989f3dc46c43636ccdc4d7883a739bb3be1eeec0464d67cb4addb2be8662e2f",
+      "fields": [
+        "scope",
+        "native_gameplay_verified",
+        "renderer",
+        "comparison/details",
+        "adapter_hash_basis",
+        "adapter_passes/0/observed_hash",
+        "adapter_passes/1/observed_hash"
+      ]
+    },
+    "adapter_digest_match": true
+  },
+  "scenoco-tiny-bastion-greenvale": {
+    "title": "Tiny Bastion",
+    "game_id": "ext_js_scenoco_three_td",
+    "run_sha256": "sha256:cac2b8d6df6e7757927939068a0f332a51c198c9944174de30947e3c5ff940df",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "原场景显示 TdSim 状态，寻路与瞄准规则不同，未跑原版关卡结算，仅适配器摘要匹配。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": null,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/scenoco-tiny-bastion-greenvale/origin.json",
+      "sha256": "sha256:000fa4c0118fcfedb54f733ac490d4822544dd55b38f26a059543a09e3351e6b",
+      "fields": [
+        "scope",
+        "native_gameplay_verified",
+        "renderer",
+        "comparison/details",
+        "adapter_hash_basis",
+        "adapter_passes/0/observed_hash",
+        "adapter_passes/1/observed_hash"
+      ]
+    },
+    "adapter_digest_match": true
+  },
+  "siege-pinball": {
+    "title": "Siege Pinball",
+    "game_id": "ext_js_siege_pinball",
+    "run_sha256": "sha256:7f28f5c33fc968b091a3669b2c3a47027b8148d88092d52cb801f124dfc778e2",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版球桌只展示首次攻城前后，10800 步成绩来自引擎复验。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/siege-pinball/origin.json",
+      "sha256": "sha256:326fb9f9c97ac22bb955a9379d90184138f20817f360cf6eb9183d69646f2b75",
+      "fields": [
+        "capture",
+        "limitations",
+        "adapter_replay/steps"
+      ]
+    }
+  },
+  "simple-catan": {
+    "title": "Simple Catan",
+    "game_id": "ext_ts_simple_catan",
+    "run_sha256": "sha256:a7afc690dd036b32497a74d7bfeadf1031a7759e96fd6e846a1e197a15b88013",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原控制器逐手校验，末帧状态栏颜色有误，弹窗与引擎胜方一致。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/simple-catan/receipt.json",
+      "sha256": "sha256:0ec8bb5382dea4e2756b1ca6de522576a7a1a730d3554b67715dd8b8bfb90473",
+      "fields": [
+        "method"
+      ]
+    }
+  },
+  "sky-blaster": {
+    "title": "Sky Blaster — Space Shooter",
+    "game_id": "ext_js_polished_arcade_shooter",
+    "run_sha256": "sha256:233bad6c5f048d35656fe27f4afbb11b68c6ff7fcd93888eed77753b8ec08bb4",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "使用原版引擎与结算绘制，外部固定时钟并独立采样震屏。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/sky-blaster/receipt.json",
+      "sha256": "sha256:09db90cb7576c72ce0a7aec3c0b727b806f8ecd6c639929ccd8b02d9af80c23b",
+      "fields": [
+        "capture",
+        "renderer"
+      ]
+    }
+  },
+  "skybobble": {
+    "title": "Skybobble",
+    "game_id": "ext_js_skybobble",
+    "run_sha256": "sha256:48d9c8f5aa423b661fef724a829ca6772ad18c6877aae55735a06812559e6d71",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "适配器未执行原客户端连击倒计时。原版绘制，背景随机流另行隔离。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/skybobble/receipt.json",
+      "sha256": "sha256:f8c1f93c02f5be9159480e627f96367092bd417e000ef751ae21aa1345449421",
+      "fields": [
+        "method",
+        "cross_runtime/maxima",
+        "@limitations"
+      ]
+    }
+  },
+  "slotcarsim": {
+    "title": "SlotCarSim",
+    "game_id": "ext_js_slotcarsim",
+    "run_sha256": "sha256:3f476761b06426991dd75b6ce6023d9e0c3dbd74052e66b7fe1e42daf13a7ce0",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版场景按采样点取景，镜头重置且 Three.js 小版本不同。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/slotcarsim/origin.json",
+      "sha256": "sha256:a09edd2560dbfe8841985a29a74483adc4ed316a8da4aaa9660ed7ebb7523ceb",
+      "fields": [
+        "capture",
+        "scope"
+      ]
+    }
+  },
+  "small-flame": {
+    "title": "Small Flame",
+    "game_id": "ext_js_hayao_js_small_flame",
+    "run_sha256": "sha256:ff997ebaa33d5cbd9de2214cab22152edc0a0d72f4231f6e1fac63ea0c0ce029",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部调用原世界、视图、绘制与结算模块，核对全程模拟状态。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/small-flame/origin.json",
+      "sha256": "sha256:56be6745487a6b08648aa955abbaad99ca1025570fe01f8f4eabfcc20503b554",
+      "fields": [
+        "render_method"
+      ]
+    }
+  },
+  "sokobond-helium-28": {
+    "title": "Sokobond: The Demake",
+    "game_id": "ext-ps-hard-v2-sokobond-demake",
+    "run_sha256": "sha256:1bd63a33475a3999a49a110dd2bb0ae085d211900c5a8633d845dbad5ee775d4",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "逐步驱动原版 PuzzleScript 关卡与棋盘重绘，按动作取图。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/sokobond-helium-28/receipt.json",
+      "sha256": "sha256:735ea511e6e2ca16ff035c8dec5a94875edc8314bb68c4587e2945052c6156f8",
+      "fields": [
+        "renderer",
+        "matched_all_states",
+        "@limitations"
+      ]
+    }
+  },
+  "solitaire-ai": {
+    "title": "Solitaire AI",
+    "game_id": "ext_py_knightfall_solitaire",
+    "run_sha256": "sha256:84b8458daa162eb86e3217fd13d04708cceae886e9dabe7cb26e9579f1814619",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 Pygame 离屏绘制，回收废牌不计入界面步数。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/solitaire-ai/receipt.json",
+      "sha256": "sha256:83afe3adf4215b8d9064ab4116ddd5936f35b307e56619ca5259ef76b60d676c",
+      "fields": [
+        "method",
+        "replay/driver"
+      ]
+    }
+  },
+  "space-cadet-pinball": {
+    "title": "Space Cadet Pinball",
+    "game_id": "ext_js_space_pinball",
+    "run_sha256": "sha256:e3555cd5c6290368d428f99158319fdd9c1d926c22c87d8e904c2e451e30a121",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "浏览器逐步比对 Node 轨迹，原版桌面与仪表模块绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/space-cadet-pinball/origin.json",
+      "sha256": "sha256:c84aa4f06b38341a5cbd0cefd973bf647dbe36aa5c366a293033c221f3d375ca",
+      "fields": [
+        "renderer",
+        "capture_detail"
+      ]
+    }
+  },
+  "sports": {
+    "title": "FootballSim",
+    "game_id": "ext_js_footballsim",
+    "run_sha256": "sha256:21f1e94125f55907abf2027b466471e6645944539b5e3bf352a5904fa8b7e457",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "比赛状态送入原版演示场景，回放接口替换演示程序的工作线程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/sports/origin.json",
+      "sha256": "sha256:ca43fcf83f4346cbcf18be0b165c0e95931889bf553d75c04d31fead44569261",
+      "fields": [
+        "source/capture",
+        "limitations/1"
+      ]
+    }
+  },
+  "strategy": {
+    "title": "Fantasy Tower Defense",
+    "game_id": "ext_js_fantasy_td",
+    "run_sha256": "sha256:d025cfd1eeef717d9b62e4fb8fb33770b9f838c6b211ae24cb2c5d7ffc4d11b5",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部逐步推进并调用原版绘制，未启动实时循环。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/strategy/origin.json",
+      "sha256": "sha256:bbde0d7750912db5a174e6da9a60d7ecaa73b1013424912743065bca5e5ab280",
+      "fields": [
+        "source/renderer",
+        "limitations/0",
+        "verification/browser_matches_node"
+      ]
+    }
+  },
+  "survival": {
+    "title": "Dead Signal",
+    "game_id": "ext_js_dead_signal_zombies",
+    "run_sha256": "sha256:d8b47c6109fdd0c68da605e4704485e6a5b446d784408df4d6caa0a0376a891c",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "按榜单 v5 推进和保留掉落物，原版 WebGL 及小地图按需绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/survival/origin.json",
+      "sha256": "sha256:5ae82c1713ad4a2a22e545be738ec56d07d44e35329d64dae4c586fac965b14a",
+      "fields": [
+        "limitations/0",
+        "limitations/1"
+      ]
+    }
+  },
+  "table-games-mahjong": {
+    "title": "Mahjong",
+    "game_id": "ext_js_table_games",
+    "run_sha256": "sha256:67e4fb1b05f9683faf89465851770d50d7a62dfce4a3d6da51fafd564e84bd95",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "上游无界面引擎推进，原版渲染器显示手牌与结算。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/table-games-mahjong/receipt.json",
+      "sha256": "sha256:16f1af892c1ab0ecb32ee47e1aaf6ab1184451fc5d2ff98b0dd61003bf782ecd",
+      "fields": [
+        "method"
+      ]
+    }
+  },
+  "take6": {
+    "title": "Take 6",
+    "game_id": "ext_ts_take6",
+    "run_sha256": "sha256:4bbc543334f269fdf5e29da7424eabe69ef7a2bc780de5f50a89ff507bd6ed51",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "榜单策略和洗牌兼容模块驱动，原版三维观察器显示。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/take6/receipt.json",
+      "sha256": "sha256:9d97a1976bbd99facfd76b9dce2de675d5a1cf1f06f06da35e239fc8133661c3",
+      "fields": [
+        "method"
+      ]
+    }
+  },
+  "tania-sokoban-1": {
+    "title": "Sokoban · Tania Rascia",
+    "game_id": "ext_tania_sokoban",
+    "run_sha256": "sha256:be9a5b248cc400b32d90e40a8bccac95c09842450952005e8c2fffc815308366",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版按键处理和棋盘绘制，沿用适配器的模块加载方式。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tania-sokoban-1/receipt.json",
+      "sha256": "sha256:36e5a684932b21585a6b5dc5ae4d5ecebf6bf77c48b0cd48aca0072b2ccee550",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  },
+  "tatham-dominosa": {
+    "title": "Dominosa",
+    "game_id": "tatham-dominosa",
+    "run_sha256": "sha256:45b7b67a950bbc017807cbd51ab5d912308b7bc625de9927ac556ddfd8b034b4",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-dominosa/origin.json",
+      "sha256": "sha256:fc19c1a93dbd2fb8e115a3fa234ed6c62d73401d0d208a0939e2b7b6823e995a",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-fifteen": {
+    "title": "Fifteen",
+    "game_id": "tatham-fifteen",
+    "run_sha256": "sha256:fd1068814d83f55370527a27baa0e506e1ebcae1131b11fa497c323273cf9cf7",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原棋盘逐步执行 64 次真实贪心操作，未通关，未直接写入解答。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tatham-fifteen/origin.json",
+      "sha256": "sha256:d6b9d273bea9d0f491b89a64a2a8c7f89b4a006fa73a30c632b9697cac3fd7b0",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/method",
+        "adapter_replay/hash_scope",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-filling": {
+    "title": "Filling",
+    "game_id": "tatham-filling",
+    "run_sha256": "sha256:e43577601085521f2218119d2195ef373c16170b3bb0c773d6dea61f123d8e44",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-filling/origin.json",
+      "sha256": "sha256:5c833d1cda3b4532265186007500f065c7e18ede568146e8bc6121c969995d3f",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-galaxies": {
+    "title": "Galaxies",
+    "game_id": "tatham-galaxies",
+    "run_sha256": "sha256:cd9fed7312cb72b912709896b56babc039d1e2b5b0fb4c92af2b7a35b00c2db0",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-galaxies/origin.json",
+      "sha256": "sha256:b18724a8ce3307e6ab39b75c01f30534878f7ef378dd0b2dcedafa7d626bfcad",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-keen": {
+    "title": "Keen",
+    "game_id": "tatham-keen",
+    "run_sha256": "sha256:ece03d99a8074e2e4359bfc7d80b62bbce1181a162abec04e6f2d47b27cb25b2",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-keen/origin.json",
+      "sha256": "sha256:b2374bce0e3774dd70cb9433db6e139e31eeda0bc703704da6e46d16f4d61c88",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-loopy": {
+    "title": "Loopy",
+    "game_id": "tatham-loopy",
+    "run_sha256": "sha256:e7c7d08b654424584dacd15d54cf3943dc7d72c60c06eef6d00b00526a1917a9",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-loopy/origin.json",
+      "sha256": "sha256:e15048a910215f8487cb58a589d8435238d708051577483a51baaf711fd45cbc",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-magnets": {
+    "title": "Magnets",
+    "game_id": "tatham-magnets",
+    "run_sha256": "sha256:9f3961f9b6d73f4776279f7262245a41ae64ed73fb85e4d1820efb2a8fdc61a5",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-magnets/origin.json",
+      "sha256": "sha256:89873ae75a4f7cc8152c97420368461d0913030b7e094b6461fddec1895251db",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-net": {
+    "title": "Net · 环绕电路",
+    "game_id": "tatham-net",
+    "run_sha256": "sha256:25dd06c0c4c50d6144c48230aca8ac7ed252c923bfe8936c03245e507aeb4bb2",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按求解串前缀展示答案，摘要覆盖求解器输出。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-net/origin.json",
+      "sha256": "sha256:131e5f671f8e3f2c5fc300a29158314ddde8e880ce753e79639aaffbbf01dfab",
+      "fields": [
+        "capture/renderer",
+        "hash_scope",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-netslide": {
+    "title": "Netslide",
+    "game_id": "tatham-netslide",
+    "run_sha256": "sha256:f9c24399ed73586d6a49936e898e2920b1ca9c6e3d509623cd0994a71f49f3e7",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "121 个编码一次载入，只有初盘和终盘，没有滑动过程。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-netslide/origin.json",
+      "sha256": "sha256:c9ba1a50ed20b032a429f3c80e6d5fed5e057c94237043f6077eee58ad3be367",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/method",
+        "adapter_replay/hash_scope"
+      ]
+    }
+  },
+  "tatham-pattern": {
+    "title": "Pattern",
+    "game_id": "tatham-pattern",
+    "run_sha256": "sha256:1bcee804537353b651ecf2a732c64a8d964cdffd07a8a3812c80d62d50b311e4",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-pattern/origin.json",
+      "sha256": "sha256:77a1adfff1c7f08d5ec932b89fdda7851b454bbefd98887cddb1160a0f0ecae9",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-range": {
+    "title": "Range",
+    "game_id": "tatham-range",
+    "run_sha256": "sha256:5ddd891bd33b0e0c72a10c8982d1a7abceb090229dcff2d4ba8919a92dc33773",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-range/origin.json",
+      "sha256": "sha256:7b39d834b008b18ff7c166e79eaa3937baadc1bfc3beba070d2eb8d5155f2891",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-rect": {
+    "title": "Rectangles",
+    "game_id": "tatham-rect",
+    "run_sha256": "sha256:61ab126b1758979821dbf1238c0a2ac80a825755309d092f8fcebda47697a1b0",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-rect/origin.json",
+      "sha256": "sha256:fa656132c82689495f57ab2fd8ac97eceea5574779f853a860b960e3620ab30f",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-signpost": {
+    "title": "Signpost",
+    "game_id": "tatham-signpost",
+    "run_sha256": "sha256:59d1124261ead0f682c76b7d1236a816c2ad2dd5d7faa708ab12cecdf93c6d31",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-signpost/origin.json",
+      "sha256": "sha256:f1a7a2e080499e29ff0fe202920942c5b3d6834e9280d19c6267f90294191c70",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-singles": {
+    "title": "Singles",
+    "game_id": "tatham-singles",
+    "run_sha256": "sha256:3ab4c8c09aa5c8a4204c565992c0684aa44775241998952a99c87e7fa919c6e7",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-singles/origin.json",
+      "sha256": "sha256:5664d0159e022988493b54acee67fafbddd5116c2989183d9f1a0e44f5e96544",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-sixteen": {
+    "title": "Sixteen",
+    "game_id": "tatham-sixteen",
+    "run_sha256": "sha256:25de6c6b970a5241864b15791ec9fe683c9d240cb6548b78476f1b9c6170202c",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原棋盘逐步执行 64 次真实贪心操作，未通关，未直接写入解答。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tatham-sixteen/origin.json",
+      "sha256": "sha256:dee76b43dfa60853c8be0878e9356533dd37353595ce89e0bb159c5c5d6a43d7",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/method",
+        "adapter_replay/hash_scope",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-slant": {
+    "title": "Slant",
+    "game_id": "tatham-slant",
+    "run_sha256": "sha256:393803f27e8cb77235af2cf0fabd873bd6f6c7a79ccf8654e72697a52b15692e",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-slant/origin.json",
+      "sha256": "sha256:5fc35cdae875a275fbd1ff1b67e1c491a507ef4183099f7b96d0ee2551169927",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-solo": {
+    "title": "Solo",
+    "game_id": "tatham-solo",
+    "run_sha256": "sha256:9f9b89575ba76cceca106b4b56050110478ffbea20cb47a8a5730aa729e29a57",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-solo/origin.json",
+      "sha256": "sha256:8dfd7c773e051962eb3868bcf702393ffe9d120d71253932dbb080fbe37db192",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-towers": {
+    "title": "Towers",
+    "game_id": "tatham-towers",
+    "run_sha256": "sha256:72dce43d8c4a30205472b2e813c7914469fafaf7f65ff88a03945d5d6e423fbf",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-towers/origin.json",
+      "sha256": "sha256:0c5a359aa2b4f4a705187ea0e5eb697e55907568a93d08c9f9448aeab2b066c3",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-tracks": {
+    "title": "Tracks · 铁路连线",
+    "game_id": "tatham-tracks",
+    "run_sha256": "sha256:0a2af13979e3d3c1d2914ca5a1a15bfeea9c52db9af14fe50f478313f2d503d1",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按求解串前缀展示答案，摘要覆盖求解器输出。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-tracks/origin.json",
+      "sha256": "sha256:da564abca2cf4c93a74529e29e2117fdb15b2b1879c5b1cebb4df3a47ffcefbc",
+      "fields": [
+        "capture/renderer",
+        "hash_scope",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-twiddle": {
+    "title": "Twiddle",
+    "game_id": "tatham-twiddle",
+    "run_sha256": "sha256:73645c7518c867d3424b5b47bfd683a4a6d548949706736e0fa295907f7bae29",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原棋盘逐步执行 64 次真实贪心操作，未通关，未直接写入解答。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tatham-twiddle/origin.json",
+      "sha256": "sha256:fd2479e062350135c8a24db8b4b8c0b115e5d020dcf215923226fef78aa64e77",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/method",
+        "adapter_replay/hash_scope",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-undead": {
+    "title": "Undead",
+    "game_id": "tatham-undead",
+    "run_sha256": "sha256:f6242796f5941029617433b1d151b4a0b2f428e1a31ff2f1c4153bb0efbcfdf3",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-undead/origin.json",
+      "sha256": "sha256:04a986b7022c87a4f05fd1fb091956af99a45ebe5bc9cef16e64c3ce139f46a7",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-unequal": {
+    "title": "Unequal",
+    "game_id": "tatham-unequal",
+    "run_sha256": "sha256:f80c18506e4eb7d780edbc082d671aa5fdb32b47ef3ee757e10adbba9b3b166f",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-unequal/origin.json",
+      "sha256": "sha256:c7c27359850099b257a9c442e7f0f55084b188facfcf8188e0e6eed556121fd8",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-unruly": {
+    "title": "Unruly",
+    "game_id": "tatham-unruly",
+    "run_sha256": "sha256:081d3ba9593eb2f93c9a1352d0f372e51380b0d726a3c7b379378a06025ac691",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按解答项展开，摘要核对求解输出，不代表实际搜索轨迹。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-unruly/origin.json",
+      "sha256": "sha256:b9c299bd8e31fbcc1c0e3c417eafeaac410aca9b1e8b7405cce17606e5931ba0",
+      "fields": [
+        "capture/renderer",
+        "adapter_replay/hash_scope",
+        "adapter_replay/method",
+        "limitations"
+      ]
+    }
+  },
+  "tatham-untangle": {
+    "title": "Untangle · 八十点解结",
+    "game_id": "tatham-untangle",
+    "run_sha256": "sha256:1a77984725168939dcbc44794ba5ee4a4ec727317779e75c7f613cc7d9ff5474",
+    "grade": "solution",
+    "label": "解答展示",
+    "reason": "原棋盘按求解串前缀展示答案，摘要覆盖求解器输出。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "solution_output",
+    "evidence": {
+      "path": "gallery/tatham-untangle/origin.json",
+      "sha256": "sha256:d0e7dd00a5334438abb3a3def62f698e7f9ce67467a3ab1c574c518aa84cbe9f",
+      "fields": [
+        "capture/renderer",
+        "hash_scope",
+        "limitations"
+      ]
+    }
+  },
+  "tetris-sprint-1111": {
+    "title": "Javascript Tetris · 双消收尾",
+    "game_id": "ext_js_tetris_sprint_1150t",
+    "run_sha256": "sha256:df72632976f124b5767099ec567a9131a5eab5484a88049073e0400fd4f271e5",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "整段按键经原页面处理，原版红色动画分数滞后于内部得分。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tetris-sprint-1111/receipt.json",
+      "sha256": "sha256:e6b736b835021267404a313e9691cdc2a612030bf6a6f1257522c0647b08c562",
+      "fields": [
+        "method",
+        "scope"
+      ]
+    }
+  },
+  "tetris-sprint-1196": {
+    "title": "Javascript Tetris · 四块消五行",
+    "game_id": "ext_js_tetris_sprint_1200t",
+    "run_sha256": "sha256:2c672bac20509ff9cc5c55837778ae86c2a7bc8a8d64fc7d014521fb33674ce9",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "整段按键经原页面处理，原版红色动画分数滞后于内部得分。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tetris-sprint-1196/receipt.json",
+      "sha256": "sha256:aa87d98258ccf34ecb8cbd099de1ca6736f68e31b4ee1bcd7b451090645e96a0",
+      "fields": [
+        "method",
+        "scope"
+      ]
+    }
+  },
+  "tetris-sprint-895": {
+    "title": "Javascript Tetris · 40 行竞速",
+    "game_id": "ext_js_tetris_sprint_1100t_v2",
+    "run_sha256": "sha256:caff4e9f89fc95ff34d5afceb50de302052e1a9c12702f890678554fc153ac36",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "整段按键经原页面处理，原版红色动画分数滞后于内部得分。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tetris-sprint-895/receipt.json",
+      "sha256": "sha256:03f4cad18a40c143800c79afc4095508f3eef486ead249f82ff42719c4780a65",
+      "fields": [
+        "method",
+        "scope"
+      ]
+    }
+  },
+  "the-lost-olive": {
+    "title": "The Lost Olive",
+    "game_id": "ext_js_canvas_sidescroller",
+    "run_sha256": "sha256:b3e02030e1c19d5c04ca05ebc084311139478672b5289eed2767f3be13e2d8e3",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "回放入口逐步调用原键盘监听、更新和绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/the-lost-olive/origin.json",
+      "sha256": "sha256:5853d731e18fda9b6486d21790ed1b6806f11cd02c459854fcef29ea6c73b558",
+      "fields": [
+        "render_method"
+      ]
+    }
+  },
+  "thor-marble-race": {
+    "title": "Thor Marble Race",
+    "game_id": "ext_js_marble_race",
+    "run_sha256": "sha256:b5c14b1912285fef27e7eaf99511a1c635cafb4814541026c10c24f493065f55",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "换位与延迟放球由榜单控制，x64 模拟送原版绘制，无客户端逐步核验。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/thor-marble-race/receipt.json",
+      "sha256": "sha256:636c6a5be1c15fbd3aef6e55d238a96c4481411bc93eb0ce4929f99dc769f3aa",
+      "fields": [
+        "scope",
+        "rendering/client_states_verified",
+        "runtime/node"
+      ]
+    }
+  },
+  "time-loan": {
+    "title": "Time Loan",
+    "game_id": "ext_js_time_loan",
+    "run_sha256": "sha256:039eac51ae948b5d51ad043781e76c8d6b9a709d9c2a3013e8eb346cbdcb2e23",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部 120 Hz 逐步推进原规则并调用原版 makeView 绘制，五次奖励选择不计步，表现随机流独立固定。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/time-loan/receipt.json",
+      "sha256": "sha256:9528bdc9b01f9860ff6ce3c6edcae64cde6ee84b4414dc41f52ce4d07b538640",
+      "fields": [
+        "renderer",
+        "trace_basis",
+        "repeated_runs/0/browser_trace",
+        "@limitations"
+      ]
+    }
+  },
+  "tiny-platformer": {
+    "title": "Tiny Platformer",
+    "game_id": "ext_js_tiny_platformer",
+    "run_sha256": "sha256:ef656e1c90077ae63ca71fb1f6c8780a971cdf8a73743700265329c6bddb1991",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "适配器在原版更新后调用绘制，未做插值。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tiny-platformer/origin.json",
+      "sha256": "sha256:7e6fe0a8dc0bac756dda900ae963e0c11c381b004abebea850587d9e01923a7f",
+      "fields": [
+        "capture",
+        "renderer"
+      ]
+    }
+  },
+  "topdown-car": {
+    "title": "Topdown Car",
+    "game_id": "ext_js_topdown_car",
+    "run_sha256": "sha256:5d06beaa0686f8fdc788820d7ef15b194c3908acce24fc564b1ec99894eb1292",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版 CarCanvas 在 Skia 离屏绘制，收据只证实模拟摘要。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/topdown-car/origin.json",
+      "sha256": "sha256:2e26943055b8cd84a3d4ca716c5c8cd6006f24353268842c7948a7ed601dc8ee",
+      "fields": [
+        "capture",
+        "scope"
+      ]
+    }
+  },
+  "tower-claudefence-cinder": {
+    "title": "Tower ClauDefence",
+    "game_id": "ext_js_towerclaudefence",
+    "run_sha256": "sha256:e86f3dfd430030a391c2f8362a6491041cebbf6b0e970c6f26eebca4d7bfd374",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版结算统计塔击杀 293，榜单计全部死亡 294，统计口径不同。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tower-claudefence-cinder/origin.json",
+      "sha256": "sha256:2572d0fc6158dc5ea3223651262c9abeb1cc5af7240a66c7d92475634e581d54",
+      "fields": [
+        "renderer",
+        "benchmark_driver",
+        "limitations"
+      ]
+    }
+  },
+  "tower-defense-game-fresh": {
+    "title": "Tower Defense Game",
+    "game_id": "ext_js_claude_game_fresh_survival",
+    "run_sha256": "sha256:6bc2ca09333db221ed730b4c3786802949a8e37ff142633c94e7c5f615f757aa",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 Game 初始化后逐步更新，核对状态、敌人及弹丸。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tower-defense-game-fresh/origin.json",
+      "sha256": "sha256:ad537628679003f9e655a6148c801c99f8b40ebc3668177edf3ae8bd5a837065",
+      "fields": [
+        "renderer",
+        "client_comparison",
+        "client_reference_updates"
+      ]
+    }
+  },
+  "tower-defense-game-prestige": {
+    "title": "Tower Defense Game",
+    "game_id": "ext_js_claude_game_prestige_wave10",
+    "run_sha256": "sha256:66dd55436f9e0dbd834c5722282b7254b6ead89d6522f81f8265b564bd386ca1",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 Game 初始化后逐步更新，核对状态、敌人及弹丸。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/tower-defense-game-prestige/origin.json",
+      "sha256": "sha256:edbd8deecc147fbbfc6cf2b9b5cd3839db896fcfec3f2754c0ca2c8d2ed4be7d",
+      "fields": [
+        "renderer",
+        "client_comparison",
+        "client_reference_updates"
+      ]
+    }
+  },
+  "trex-runner": {
+    "title": "T-Rex Runner",
+    "game_id": "ext_trex",
+    "run_sha256": "sha256:598d54f9f6fc4d5c329458cacc87fefca7a24fc8f30eb43654f27bc32c7f367a",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原 Runner 和画布按虚拟时钟运行，3600 步为榜单截点。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/trex-runner/origin.json",
+      "sha256": "sha256:3cea193d58c7648d2952daab0cb4f79189a060b67d2b8ba82eda17844bfaddea",
+      "fields": [
+        "method",
+        "verification/basis",
+        "steps",
+        "@limitations"
+      ]
+    }
+  },
+  "triqui-walljump": {
+    "title": "Triqui · Wall Jumps",
+    "game_id": "ext_js_triqui_engine",
+    "run_sha256": "sha256:1feba29ae69250b366b8d19867d60cae02c58d6d36ca4a7fc811f2e2d328b6e5",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版帧循环响应键盘并绘制，登顶按榜单目标判定。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/triqui-walljump/origin.json",
+      "sha256": "sha256:8338fffd45f35e2c7da09c5b19bdfb65c54ec976fe72b7fc41baf8044705c4c9",
+      "fields": [
+        "renderer",
+        "verification/determinism_basis",
+        "@limitations"
+      ]
+    }
+  },
+  "typejoy-impossible": {
+    "title": "Typejoy · 极限打字",
+    "game_id": "ext_js_typejoy",
+    "run_sha256": "sha256:28a3d723d8718bfddfc04d7290fcea9d8b9b8a3c373cc6c6bc959466f455a058",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面输入至结算，两轮判定一致，选用字节一致的静帧。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/typejoy-impossible/origin.json",
+      "sha256": "sha256:403f5706ac8b0bf39909e1ef3dda49530aa5a35b0c663da417a717e45ae28fe3",
+      "fields": [
+        "capture/first/final/state/isComplete",
+        "capture/second/final/state/isComplete",
+        "excluded_unequal_png",
+        "@limitations"
+      ]
+    }
+  },
+  "underrun": {
+    "title": "Underrun",
+    "game_id": "ext_underrun",
+    "run_sha256": "sha256:ac0e180d23bf995312e610b26fe86e7e694a7d15ecf0099d742aaf311159a95b",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版 WebGL 从首关按固定时钟运行，逐帧状态通过核对。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/underrun/origin.json",
+      "sha256": "sha256:1b193f8f9b47698a0f27ce81e96a9d5b66ebcda3ab467989306e3d7cd6248b90",
+      "fields": [
+        "source",
+        "limitations/0",
+        "checks/all_frame_hashes"
+      ]
+    }
+  },
+  "unicorn-drift": {
+    "title": "Unicorn Drift",
+    "game_id": "ext_js_unicorn_drift",
+    "run_sha256": "sha256:4463ca764383957f9c8b1c455a481f64ac84d0b4b98e727747642482f14b1db9",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版玩家、键盘和仪表从倒计时运行至完赛，跨运行时仅有浮点尾差。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/unicorn-drift/receipt.json",
+      "sha256": "sha256:57a8d91e58740fee263b86599fee2a878f617bfc08bd36fafb63e192ae42329d",
+      "fields": [
+        "method",
+        "full_input",
+        "cross_runtime_max_abs_delta",
+        "@limitations"
+      ]
+    }
+  },
+  "vampire-survivors-crypt-nightmare": {
+    "title": "吸血鬼幸存者 · 沉没地窟",
+    "game_id": "ext_vampire_survivors",
+    "run_sha256": "sha256:aae03c39106441240721be77b2e5eeabfa494a1fe2883548e873c544909b9c98",
+    "grade": "benchmark",
+    "label": "榜单规则驱动原画面",
+    "reason": "适配器接管升级和步进，选定时刻调用原版画布与界面。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/vampire-survivors-crypt-nightmare/evidence.json",
+      "sha256": "sha256:dc311385ddf790efe176306d50ac9b08b4ec6d37f28756b81d63e1600548e195",
+      "fields": [
+        "method/2",
+        "method/3",
+        "limitations/0"
+      ]
+    }
+  },
+  "velocity": {
+    "title": "Velocity Rush",
+    "game_id": "ext_js_velocity_rush",
+    "run_sha256": "sha256:aea564462707b5c4891f922408536d6a128fbc29264289c96438e999b24736a3",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原版基线跑完 8471 步，另一个 v3 记录的氮气分歧不适用于本卡。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/velocity/origin.json",
+      "sha256": "sha256:201f1e60a81f1a1e56c2ff7ba789c22b8699bd0289d5e07b337e1becccfb5231",
+      "fields": [
+        "provenance/renderer",
+        "native/stock/tick",
+        "native/stock/matches_historical_hash"
+      ]
+    }
+  },
+  "velocity-v3": {
+    "title": "Velocity Rush · 腾空接漂移",
+    "game_id": "ext_js_velocity_rush",
+    "run_sha256": "sha256:27b10659a122593e968dd9a5a73962272fd3594572806ef9fad85d05a847850a",
+    "grade": "prefix",
+    "label": "分歧前段",
+    "reason": "原版仅展示 1440 步。6504 步适配器多加 26 点氮气，原版跑完输入仍未冲线。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": null,
+    "digest_scope": "missing",
+    "evidence": {
+      "path": "gallery/velocity-v3/origin.json",
+      "sha256": "sha256:43275acc182907c7a190846a9edd3f1044aef1ac30d44aa1169e0546270ce30c",
+      "fields": [
+        "recording/scope",
+        "recording/stock_trace_exact_ticks",
+        "recording/submitted_ticks",
+        "recording/context/first_stock_vs_adapter_divergence_tick",
+        "recording/context/adapter_extra_nitro_at_divergence",
+        "recording/context/full_stock_finished",
+        "@limitations"
+      ]
+    }
+  },
+  "web-game-td-scurve": {
+    "title": "Web Game TD · S-Curve",
+    "game_id": "ext_js_web_game_td",
+    "run_sha256": "sha256:f5f38f2b831c43ac6e59ba9e9b5d49edededce3d5b46751e21d6716f03d18204",
+    "grade": "prefix",
+    "label": "分歧前段",
+    "reason": "原版仅展示至 780 步。798 步原版 30 金、榜单 55 金，原版无法建塔。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/web-game-td-scurve/origin.json",
+      "sha256": "sha256:3871db9daa41c82df4958562fa1674156f30f2df8ba43fdc62dbdbd8b7ab53dd",
+      "fields": [
+        "capture_evidence/hash_scope",
+        "capture_evidence/firstDelta",
+        "capture_evidence/firstFailed/action/tick",
+        "limitations"
+      ]
+    }
+  },
+  "web-game-td-spiral": {
+    "title": "Web Game TD · Spiral",
+    "game_id": "ext_js_web_game_td",
+    "run_sha256": "sha256:53544a09d0fa961ee695dffb591debd229845d789ffc46c59e01457994cecb0c",
+    "grade": "prefix",
+    "label": "分歧前段",
+    "reason": "原版仅展示至 820 步。853 步金钱分歧，1010 步原版无法建塔。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": true,
+    "digest_match": true,
+    "digest_scope": "benchmark",
+    "evidence": {
+      "path": "gallery/web-game-td-spiral/origin.json",
+      "sha256": "sha256:f077bb1ff0104d8affe684331bebd2fe23f11825c4e017caf6ff26eaf3e2348d",
+      "fields": [
+        "capture_evidence/hash_scope",
+        "capture_evidence/firstDelta",
+        "capture_evidence/firstFailed/action/tick",
+        "limitations"
+      ]
+    }
+  },
+  "webmaku": {
+    "title": "Webmaku",
+    "game_id": "ext_js_webmaku",
+    "run_sha256": "sha256:56d3b85bb91a2e189360808e1c0a6d20ed249252d34304f2903f5be366b43aeb",
+    "grade": "client",
+    "label": "原客户端运行",
+    "reason": "原页面按键与虚拟帧时钟复跑，弹道存在跨运行时浮点尾差。",
+    "native_visual": true,
+    "client_full": true,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/webmaku/origin.json",
+      "sha256": "sha256:64f9c41c6e9f3efa3594a79e0b18d8e9d4bb043e62f1636a13259dad9ef824b5",
+      "fields": [
+        "verification/rendered",
+        "limitations/0"
+      ]
+    }
+  },
+  "wobble-rush-3d": {
+    "title": "Wobble Rush 3D",
+    "game_id": "ext_js_wobble_rush_3d",
+    "run_sha256": "sha256:be0b8d6d59b7c76b539fdf636db08d2dd398e4f54ca84542bb6494d9104e1a5e",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "原版单人模块按输入驱动，朝向有浮点尾差，未加载对手和联机界面。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/wobble-rush-3d/origin.json",
+      "sha256": "sha256:ea687db6dc741d26acf9c8f371c62c444cd2375b21dd7ea29490374431674374",
+      "fields": [
+        "render_method",
+        "client_capture/runs/0/differences"
+      ]
+    }
+  },
+  "xx142-b2exe-ghost": {
+    "title": "xx142-b2.exe",
+    "game_id": "ext_xx142_b2exe",
+    "run_sha256": "sha256:81c0a3e8f27e86af2697b1becc1e61e56a610cced3893d393514c33f6e5a7aba",
+    "grade": "stepped",
+    "label": "外部逐步驱动原绘制",
+    "reason": "外部在每个逻辑步末调用原版 WebGL 绘制。",
+    "native_visual": true,
+    "client_full": false,
+    "known_divergence": false,
+    "digest_match": true,
+    "digest_scope": "record",
+    "evidence": {
+      "path": "gallery/xx142-b2exe-ghost-219/receipt.json",
+      "sha256": "sha256:0cd987d6ce0cbe8f594f259fa9685b4a1e6abd09f2919998a7b60687610112c2",
+      "fields": [
+        "renderer",
+        "matched_all_states"
+      ]
+    }
+  }
+}

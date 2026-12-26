@@ -1,0 +1,2555 @@
+{
+  "run_file": "submissions/runs/ext_js_pirate_cup_tas_beam_flog_seed42.json",
+  "run_sha256": "sha256:cf7f93811c01c09e1a3e16ab07682cc742628456093f5019099ddd0be5b092b4",
+  "game_id": "ext_js_pirate_cup",
+  "source": "989fb7bbd40c",
+  "trace_sha256": "sha256:5c320d59872cb8865d7d2441cb8f14deb82a8a4f804257866dcf593834a2e310",
+  "states": 383,
+  "client_sha256": "sha256:f0c741fbfadce2b1e6ed5fb3ea8bf7498af25a93102ece5b2d4bf324b50375fa",
+  "sampled": [
+    {
+      "n": 0,
+      "step": 0,
+      "turn": 1,
+      "active": "player-1",
+      "phase": "input",
+      "node": "a30",
+      "laps": 0,
+      "checkpoint": 0,
+      "events": [],
+      "state_sha256": "sha256:29f85eac3d861244abe26adf0815e26bfdd277bc695b9475229df5337373ae0c",
+      "render_input_sha256": "sha256:4518a62eff4e7a761cdf745ca9e655a5228aa1a5a66bd65f6f0cf80480742279",
+      "native_events": []
+    },
+    {
+      "n": 9,
+      "step": 9,
+      "turn": 1,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "a8",
+      "laps": 0,
+      "checkpoint": 0,
+      "action": "MOVE:forward",
+      "events": [
+        "SHIP_MOVED"
+      ],
+      "state_sha256": "sha256:fc0eec341f7f6def1de148fd9d5ffa7d61b92a02c3f271bae3d9cbe79c88818a",
+      "render_input_sha256": "sha256:1445965d26d93a022f806454857ca9f196126ef699097f9a2bec9741a90bd733",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "a7",
+          "to": "a8"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "step": 56,
+      "turn": 2,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "c16",
+      "laps": 0,
+      "checkpoint": 1,
+      "action": "MOVE:laneIn",
+      "events": [
+        "SHIP_MOVED"
+      ],
+      "state_sha256": "sha256:f3bbfd5492061deb15df5846d2e18a3552492028b525950e992aebdec615babf",
+      "render_input_sha256": "sha256:7f20118449676fe3d09bb3e56a850f3af93612438f28abd8c753366eef88b196",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "d17",
+          "to": "c16"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "step": 92,
+      "turn": 3,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "d32",
+      "laps": 0,
+      "checkpoint": 2,
+      "action": "MOVE:forward",
+      "events": [
+        "SHIP_MOVED"
+      ],
+      "state_sha256": "sha256:89eca77f0143f1c1b48f929598aee28ce13c8a6f018879bcded9b314bf500b64",
+      "render_input_sha256": "sha256:4c0f08bcb8da90eccb7ee4a580f540795d9b2b2f19e195016f9ebb58c170ef00",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "d31",
+          "to": "d32"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "step": 128,
+      "turn": 4,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "c1",
+      "laps": 1,
+      "checkpoint": 0,
+      "action": "MOVE:forward",
+      "events": [
+        "SHIP_MOVED",
+        "LAP_COMPLETED"
+      ],
+      "state_sha256": "sha256:ba37e8be36ed7d1f2d4010b45616be9122965c842368e7af2559f95dfbcde78f",
+      "render_input_sha256": "sha256:f92d499b0ff9e09647fc6eee4451e2106e96495aa0de98ecc982c7aeeb9288ea",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "c40",
+          "to": "c1"
+        },
+        {
+          "type": "LAP_COMPLETED",
+          "playerId": "player-1",
+          "lap": 1
+        }
+      ]
+    },
+    {
+      "n": 69,
+      "step": 176,
+      "turn": 5,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "a13",
+      "laps": 1,
+      "checkpoint": 1,
+      "action": "MOVE:forward",
+      "events": [
+        "SHIP_MOVED",
+        "CORNERING_DRAWN",
+        "CORNERING_DRAWN",
+        "CORNERING_DRAWN",
+        "SHIP_MOVED"
+      ],
+      "state_sha256": "sha256:34629385f343f13e8b4cab5a6ef9c6f78fe637db6736ed1404e237f454af6206",
+      "render_input_sha256": "sha256:2182437dcd0836a7e7f82f95b817370984961f86e8b00437ebb36a7a12c3c505",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "b14",
+          "to": "b15"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "hold"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "hold"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "moveIn1"
+        },
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "b15",
+          "to": "a13"
+        }
+      ]
+    },
+    {
+      "n": 70,
+      "step": 177,
+      "turn": 5,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "a14",
+      "laps": 1,
+      "checkpoint": 1,
+      "action": "MOVE:forward",
+      "events": [
+        "RAMMING",
+        "SHIP_MOVED",
+        "SHIP_MOVED"
+      ],
+      "state_sha256": "sha256:b3a85700d8e973e8131384b53c158edec3b06a7058704d7d6a0ea4ca211532f5",
+      "render_input_sha256": "sha256:039e4679c1ab1872987a7be4fcdaecc9e800e4d0ed949113c1ecc52f1eb0bab8",
+      "native_events": [
+        {
+          "type": "RAMMING",
+          "rammerId": "player-1",
+          "rammedId": "player-4",
+          "hitSide": "rear",
+          "rammedSide": "rear",
+          "rammedDamage": 6,
+          "rammerHullSide": "front",
+          "rammerHullDamage": 2,
+          "rammerMastDamage": 4
+        },
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-4",
+          "from": "a14",
+          "to": "b17"
+        },
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "a13",
+          "to": "a14"
+        }
+      ]
+    },
+    {
+      "n": 98,
+      "step": 240,
+      "turn": 6,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "a1",
+      "laps": 2,
+      "checkpoint": 0,
+      "action": "MOVE:forward",
+      "events": [
+        "SHIP_MOVED",
+        "LAP_COMPLETED"
+      ],
+      "state_sha256": "sha256:2fa67befb3ba643156f6b7f05f81c08bf5b99160315fd79c4f8845913b00d012",
+      "render_input_sha256": "sha256:a11bc26c89d53ff7bbf9b1a80edfddfbb3d1794fe3b7a5a7e325c815c3a7542d",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "a30",
+          "to": "a1"
+        },
+        {
+          "type": "LAP_COMPLETED",
+          "playerId": "player-1",
+          "lap": 2
+        }
+      ]
+    },
+    {
+      "n": 114,
+      "step": 289,
+      "turn": 7,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "c15",
+      "laps": 2,
+      "checkpoint": 1,
+      "action": "MOVE:laneIn",
+      "events": [
+        "SHIP_MOVED",
+        "CORNERING_DRAWN",
+        "CORNERING_DRAWN",
+        "CORNERING_DRAWN",
+        "SHIP_MOVED",
+        "CORNERING_DRAWN",
+        "SHIP_MOVED"
+      ],
+      "state_sha256": "sha256:c6b7de55cdebb7aeb154ad8b7a558ccf7fdfe329c615742203062881eb50fd1e",
+      "render_input_sha256": "sha256:3bc0a6ab7bf5dd006dd9a96ae3cf26a8c9ec2bdb55db8573fdd7402d9e4ea1ab",
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "a11",
+          "to": "a12"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "hold"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "hold"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "drift1"
+        },
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "a12",
+          "to": "b14"
+        },
+        {
+          "type": "CORNERING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "drift1"
+        },
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "b14",
+          "to": "c15"
+        }
+      ]
+    },
+    {
+      "n": 138,
+      "step": 373,
+      "turn": 9,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "d34",
+      "laps": 2,
+      "checkpoint": 3,
+      "action": "SUBMIT:5",
+      "events": [
+        "TURN_INPUT_RECEIVED",
+        "PHASE_CHANGED"
+      ],
+      "state_sha256": "sha256:5faee40638860e6a6e71178b42a64d5f3c9c4cbc79ffa5366d1e0018be8b02ec",
+      "render_input_sha256": "sha256:bebe9920715a25fccfb7691b6c139fe2dcad11796cb75349d85776a9c5c33fa1",
+      "native_events": [
+        {
+          "type": "TURN_INPUT_RECEIVED",
+          "playerId": "player-1",
+          "speed": 5
+        },
+        {
+          "type": "PHASE_CHANGED",
+          "from": "input",
+          "to": "movement"
+        }
+      ]
+    },
+    {
+      "n": 146,
+      "step": 381,
+      "turn": 9,
+      "active": "player-1",
+      "phase": "movement",
+      "node": "a30",
+      "laps": 2,
+      "checkpoint": 3,
+      "action": "FLOG:1",
+      "events": [
+        "FLOGGING_DRAWN"
+      ],
+      "state_sha256": "sha256:8618b4c18c1e1a954aaa8087e916de389c5aab16dc15aa707ca7d1173bd07a9d",
+      "render_input_sha256": "sha256:78f305f8db8d9cfd3f7814b3e67d6f7e9fedcf3b9a60de04cdcd06514a9c031f",
+      "native_events": [
+        {
+          "type": "FLOGGING_DRAWN",
+          "playerId": "player-1",
+          "outcome": "move1"
+        }
+      ]
+    },
+    {
+      "n": 147,
+      "step": 382,
+      "turn": 9,
+      "active": null,
+      "phase": "finished",
+      "node": "a1",
+      "laps": 3,
+      "checkpoint": 0,
+      "action": "MOVE:forward",
+      "events": [
+        "SHIP_MOVED",
+        "LAP_COMPLETED",
+        "RACE_WON",
+        "PHASE_CHANGED"
+      ],
+      "state_sha256": "sha256:8876bb4981fef656a0a6c7f1e29c59f367f7c2ad59c81e1a82b0924f8be9fcb4",
+      "render_input_sha256": "sha256:671d9888c8525d3caf5c810974c5504831856fd93a8cad74eec38baa69b4aa24",
+      "terminal_state": {
+        "config": {
+          "playerCount": 4,
+          "lapsToWin": 3,
+          "flogAttemptsPerTurn": 6,
+          "startingPositions": [
+            "a30",
+            "b36",
+            "c40",
+            "d44"
+          ],
+          "shipColors": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ]
+        },
+        "seed": "42",
+        "turn": 9,
+        "phase": "finished",
+        "activePlayerId": null,
+        "movementOrder": [],
+        "movementIndex": 0,
+        "ships": {
+          "player-1": {
+            "id": "player-1",
+            "ownerId": "player-1",
+            "color": "red",
+            "positionId": "a1",
+            "lapsCompleted": 3,
+            "nextCheckpoint": 0,
+            "hasStarted": true,
+            "maxSpeed": 6,
+            "chosenSpeed": 5,
+            "movementRemaining": 0,
+            "corneringChecksRemaining": 0,
+            "driftRemaining": 0,
+            "bonusMovement": 0,
+            "flogAttemptsRemaining": 4,
+            "turnDamageTaken": 1,
+            "destroyed": false,
+            "hull": {
+              "front": 15,
+              "rear": 28,
+              "left": 56,
+              "right": 53,
+              "structure": 30
+            },
+            "crew": {
+              "captainHp": 10,
+              "boarderHp": 10
+            },
+            "rowers": {
+              "hp": 39,
+              "temperament": "calm"
+            }
+          },
+          "player-2": {
+            "id": "player-2",
+            "ownerId": "player-2",
+            "color": "blue",
+            "positionId": "a15",
+            "lapsCompleted": 1,
+            "nextCheckpoint": 1,
+            "hasStarted": true,
+            "maxSpeed": 8,
+            "chosenSpeed": 5,
+            "movementRemaining": 0,
+            "corneringChecksRemaining": 0,
+            "driftRemaining": 0,
+            "bonusMovement": 0,
+            "flogAttemptsRemaining": 0,
+            "turnDamageTaken": 0,
+            "destroyed": false,
+            "hull": {
+              "front": 24,
+              "rear": 28,
+              "left": 56,
+              "right": 50,
+              "structure": 30
+            },
+            "crew": {
+              "captainHp": 10,
+              "boarderHp": 2
+            },
+            "rowers": {
+              "hp": 53,
+              "temperament": "calm"
+            }
+          },
+          "player-3": {
+            "id": "player-3",
+            "ownerId": "player-3",
+            "color": "green",
+            "positionId": "c21",
+            "lapsCompleted": 1,
+            "nextCheckpoint": 1,
+            "hasStarted": true,
+            "maxSpeed": 8,
+            "chosenSpeed": 7,
+            "movementRemaining": 0,
+            "corneringChecksRemaining": 0,
+            "driftRemaining": 0,
+            "bonusMovement": 0,
+            "flogAttemptsRemaining": 0,
+            "turnDamageTaken": 0,
+            "destroyed": false,
+            "hull": {
+              "front": 28,
+              "rear": 28,
+              "left": 56,
+              "right": 47,
+              "structure": 30
+            },
+            "crew": {
+              "captainHp": 10,
+              "boarderHp": 2
+            },
+            "rowers": {
+              "hp": 48,
+              "temperament": "calm"
+            }
+          },
+          "player-4": {
+            "id": "player-4",
+            "ownerId": "player-4",
+            "color": "yellow",
+            "positionId": "d15",
+            "lapsCompleted": 1,
+            "nextCheckpoint": 1,
+            "hasStarted": true,
+            "maxSpeed": 2,
+            "chosenSpeed": 14,
+            "movementRemaining": 0,
+            "corneringChecksRemaining": 0,
+            "driftRemaining": 0,
+            "bonusMovement": 0,
+            "flogAttemptsRemaining": 0,
+            "turnDamageTaken": 0,
+            "destroyed": false,
+            "hull": {
+              "front": 29,
+              "rear": 22,
+              "left": 50,
+              "right": 23,
+              "structure": 30
+            },
+            "crew": {
+              "captainHp": 10,
+              "boarderHp": 10
+            },
+            "rowers": {
+              "hp": 15,
+              "temperament": "mutiny"
+            }
+          }
+        },
+        "displacedCrew": {},
+        "activeCrewId": null,
+        "inputs": {
+          "player-1": {
+            "speed": 5,
+            "moves": []
+          }
+        },
+        "pendingCombat": [],
+        "winnerId": "player-1",
+        "finishReason": "laps"
+      },
+      "native_events": [
+        {
+          "type": "SHIP_MOVED",
+          "playerId": "player-1",
+          "from": "a30",
+          "to": "a1"
+        },
+        {
+          "type": "LAP_COMPLETED",
+          "playerId": "player-1",
+          "lap": 3
+        },
+        {
+          "type": "RACE_WON",
+          "playerId": "player-1"
+        },
+        {
+          "type": "PHASE_CHANGED",
+          "from": "movement",
+          "to": "finished"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "seed": 42,
+    "finished": true,
+    "winner_id": "player-1",
+    "player1_won": true,
+    "player1_rank": 1,
+    "finish_reason": "laps",
+    "turns": 9,
+    "total_game_actions": 382,
+    "player1_actions": 147,
+    "p1_moves": 122,
+    "p1_collisions": 2,
+    "p1_wall_hits": 1,
+    "p1_ram_count": 1,
+    "p1_rammed_count": 0,
+    "p1_cornering_checks": 33,
+    "p1_drift_draws": 16,
+    "p1_flog_attempts": 37,
+    "p1_flog_moves_gained": 40,
+    "p1_flog_mutinies": 1,
+    "p1_damage_taken": 0,
+    "p1_attacks_declared": 0,
+    "p1_destroyed": false,
+    "p1_hull_structure": 30,
+    "p1_hull_front": 15,
+    "p1_hull_points": 182,
+    "p1_rowers_hp": 39,
+    "p1_max_speed": 6,
+    "p1_laps_completed": 3,
+    "p1_race_score": 3.021389,
+    "total_wall_hits": 16,
+    "total_rams": 1,
+    "total_wrecks": 0,
+    "total_cornering_checks": 100,
+    "total_flog_attempts": 57,
+    "total_events": 669,
+    "rng_calls": 195,
+    "standings": [
+      "player-1",
+      "player-3",
+      "player-2",
+      "player-4"
+    ],
+    "personalities": {
+      "player-1": "daredevil",
+      "player-2": "opportunist",
+      "player-3": "racer",
+      "player-4": "bruiser"
+    },
+    "determinism_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+    "actions_sha256": "sha256:7c2698425d392ed943727bd5b43057a5a42b991a1a3d01ea28979bd3a34fd907"
+  },
+  "actions_sha256": "sha256:7c2698425d392ed943727bd5b43057a5a42b991a1a3d01ea28979bd3a34fd907",
+  "state_sha256": "sha256:fc3042f1f613f75f583751deb606b40c8a5b8675a934c2000ae9133a3dd4cc44",
+  "observed_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+  "id": "pirate-cup",
+  "actions": [
+    "SUBMIT:8",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "FLOG:1",
+    "FLOG:1",
+    "MOVE:forward",
+    "SUBMIT:6",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "SUBMIT:8",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "SUBMIT:8",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "SUBMIT:7",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "SUBMIT:5",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "SUBMIT:7",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "MOVE:laneOut",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:forward",
+    "MOVE:forward",
+    "SUBMIT:7",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward",
+    "MOVE:forward",
+    "SUBMIT:5",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "MOVE:laneIn",
+    "MOVE:forward",
+    "MOVE:laneIn",
+    "FLOG:1",
+    "MOVE:forward",
+    "FLOG:1",
+    "MOVE:forward"
+  ],
+  "seed": 42,
+  "determinism_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+  "provenance": {
+    "repository": "https://github.com/mbutler/pirate-cup",
+    "commit": "989fb7bbd40c709fbb59e6371ace3e4695c5fb69",
+    "license": "MIT",
+    "license_text": "MIT License\n\nCopyright (c) 2025 Phaser Studio Inc\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "git_tree_sha256": "sha256:c20e42abd74cb934b5c44283128e43bb2ad01dc59a10c928fa374fce8381ddca",
+    "files": {
+      "upstream/pirate/LICENSE": {
+        "git_blob": "ffd83604cdc6e30e73c116519e912cbee0ef253a",
+        "sha256": "sha256:2280b0fc1261427dd55f810ddffcfd7409428318250040ba880b3afe91c25c57"
+      },
+      "upstream/pirate/README.md": {
+        "git_blob": "4b2dbaec17b973289937c27080669ce803f61802",
+        "sha256": "sha256:75780d5ac9da294c770c464f56e660cfc510c5ff800c5fd9daa2e4e32472084e"
+      },
+      "upstream/pirate/index.html": {
+        "git_blob": "e544da8a5c9e8b0b1cd82a4b0be7154e7392e522",
+        "sha256": "sha256:fbfb7caae172b497299109f6247ef90267a30e837c84e66a4f28f512b15c89d3"
+      },
+      "upstream/pirate/package-lock.json": {
+        "git_blob": "a610058572f4a307a89bc08b5311910252806267",
+        "sha256": "sha256:19cbe78b766a56652c85e0e9dc3cef4e6a2f9e3b3531ff1fa659544c79d84fbf"
+      },
+      "upstream/pirate/package.json": {
+        "git_blob": "48bac64e0db4a3ed0b849d53ad2afabc46e49fae",
+        "sha256": "sha256:261bb6a5c95b4b7e5405c9240b9f0d3548e72b0c57317eec92389bf1a30066cd"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-01.png": {
+        "git_blob": "88808c4a04f88000fe006b11e876e3e3ad97ea0b",
+        "sha256": "sha256:e8f0bbd007d4746867a715c0f902e70fc97be90a0e5f74e5278245cd0d7f8cbb"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-02.png": {
+        "git_blob": "15e565636f0cb2a4134ec339d0353338f064da19",
+        "sha256": "sha256:95f620cfcc60c5ad35225000af8e34ed22f6545934e242511a808f390b9ca364"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-03.png": {
+        "git_blob": "729e93c07e2f289fe7514636e47f8451edad173c",
+        "sha256": "sha256:e1ba27e798534fca7c9295ae7c18ef9e19aef6408df3ef77291af3bca86e41b2"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-17.png": {
+        "git_blob": "60001c0a8cd15299d6c6d9fde876a9a4cf89b658",
+        "sha256": "sha256:0c3cf1bdb3f6c335b2633810d1c0c4c595fcf82550240d40897e5ff2580b2800"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-19.png": {
+        "git_blob": "f11aada2ebf5d421c2c5a8ba68520e640d6c2602",
+        "sha256": "sha256:d377de8049466cbc723fcae48664616f9d2c01cc185a109e44088c1bd78f1c04"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-33.png": {
+        "git_blob": "306eb7a3556b84d0662c60ecad9a89efaebeb8a0",
+        "sha256": "sha256:ca1f23804f73a3f9a9b55e5f1eb5311b886f7b65e0e4f6bac2f7dbdbb091644e"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-34.png": {
+        "git_blob": "934f94def66dfc80988faa7f7e80d33082b07a11",
+        "sha256": "sha256:421534e3e9dcdd07c2a9f9a7c87c1a20cc9eb7d4c13ffa024a0a2e541fe39704"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-35.png": {
+        "git_blob": "714b5f24a94ca33cf19e74ebebbbcc9a8e156503",
+        "sha256": "sha256:2c7a10b6e7b905041d197a892ded948d86b38cd1ac464ead74ca7bac10ed44fd"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-51.png": {
+        "git_blob": "fa766c0c02380f1a864ac6193a649345dfd2718a",
+        "sha256": "sha256:91997319878f4d2458965764bf3c8960894e23b9acd41f4c8338087f2755aea3"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-66.png": {
+        "git_blob": "86679f23866529929f344ffa05fc2b72d07ee1f6",
+        "sha256": "sha256:f0e649b836abc7c69973040a8526e9294aa0935e815448f80db03b86cfe7ffca"
+      },
+      "upstream/pirate/public/assets/map/island-tileset-69.png": {
+        "git_blob": "af2375a6cfcc080e3a0c8d76f5a9e4032e247a9a",
+        "sha256": "sha256:9a4072b9bca9e27230572fbb987915b046d75c44f881133f3853b81a7084178b"
+      },
+      "upstream/pirate/public/assets/map/ocean-water-tile.png": {
+        "git_blob": "b543c08b9ab29f21aa36acc61c9cae1e9f7826d0",
+        "sha256": "sha256:c5e9c67eebb4b089953e4620930278947ce34a575404492b296da79b92cbecb0"
+      },
+      "upstream/pirate/public/assets/map/race-course-tilemap.json": {
+        "git_blob": "e5c0b6cfedcd05f03a53856355724c7bebddbb49",
+        "sha256": "sha256:53d5c9e76c9956af48e0c3e5381523d7ea8dfa37381f30af960d41667090621b"
+      },
+      "upstream/pirate/public/assets/map/race-track-overlay.png": {
+        "git_blob": "d5b2a14d8907b33747d20c4dc1fac9ce07017421",
+        "sha256": "sha256:15f65ba6b166196b6984e2aedc853da77b5b1cf88872b2bb4bb7d967ce33f0ed"
+      },
+      "upstream/pirate/public/assets/props/dinghy-large-east.png": {
+        "git_blob": "26c97cb44a8892d67373ded6013002232207f897",
+        "sha256": "sha256:476ccf934be548361e49ceb051bb966ca539a28a88d5d54a934068dda9d88de2"
+      },
+      "upstream/pirate/public/assets/props/dinghy-large-north.png": {
+        "git_blob": "6e7bdad4e39eb28fda5f9c929ef5ad65e9d60e67",
+        "sha256": "sha256:b90ec60b2530bc96bfe1f3befb5b63d0ef023a3e75542f0d0eb8e8d9f674443a"
+      },
+      "upstream/pirate/public/assets/props/dinghy-large-south.png": {
+        "git_blob": "ac5404d9e57ed5c903f4f2bf81a2e005d2c614b4",
+        "sha256": "sha256:0352e48f87e98e20b4e112c8cdf30484c5053ee74a3b896835134f9c9c2b84b1"
+      },
+      "upstream/pirate/public/assets/props/dinghy-small-east.png": {
+        "git_blob": "4fa76f36a61019a7f193bd9386e086baf93a6cd0",
+        "sha256": "sha256:a8efd25e3cda55431cfb652f6e8f3e3cd98d3e74487d4466a1a163c4000e2a13"
+      },
+      "upstream/pirate/public/assets/props/dinghy-small-north.png": {
+        "git_blob": "32cd54e1fe3d108a45e6f26322d3409d9ad896ef",
+        "sha256": "sha256:fae036d43a4f7e9d6f2e5d0137b05db38d3727bf4a95395ab66b4d4acdcf3e50"
+      },
+      "upstream/pirate/public/assets/props/dinghy-small-south.png": {
+        "git_blob": "b175c5dfb291c74c977aa80158d41f8e30bb1e49",
+        "sha256": "sha256:6ce5d08bfc637ed47919d68e8f60e8f2a502eb73c14db8350f78a0df82c129f0"
+      },
+      "upstream/pirate/public/assets/ships/ship-black-race-states.png": {
+        "git_blob": "b8829699e79b8a85a04efdcf28fdcfbae0f63797",
+        "sha256": "sha256:d854dbdefaa8535ffaed9d9e73083e0fcd38bca040e692f8ed9d75af0c407fd4"
+      },
+      "upstream/pirate/public/assets/ships/ship-blue-race-states.png": {
+        "git_blob": "f782b7384fbdf66aa2136c363746761d453b69bf",
+        "sha256": "sha256:417d3a53431af9eed6a46905b08071f93cbbd63ca7cf457feb2237fef2d8850d"
+      },
+      "upstream/pirate/public/assets/ships/ship-green-race-states.png": {
+        "git_blob": "e70b41bb848bc973d6c2e0cfde72167b3a191d53",
+        "sha256": "sha256:c88285d791b7838557f42b1f4ace60cd2ff7c794a089b8e933984284cb4a1f34"
+      },
+      "upstream/pirate/public/assets/ships/ship-red-race-states.png": {
+        "git_blob": "549d7f8d626da12d070a6a21034f2cd1476f069e",
+        "sha256": "sha256:de6ae8450c60959886f91f6ce80a2718c69f208823ea26ac101c3a9366dc7938"
+      },
+      "upstream/pirate/public/assets/ships/ship-white-race-states.png": {
+        "git_blob": "49c60521b248efeaf89900615944870c93985ce0",
+        "sha256": "sha256:6961418548cdc00e6235292a8f0649814b21e469b79156b7c0fa9e2dc4f48c42"
+      },
+      "upstream/pirate/public/assets/ships/ship-yellow-race-states.png": {
+        "git_blob": "4f65f4fbe059ef43066fdb2f1c3719df8d67add6",
+        "sha256": "sha256:5d01681fc9e4cfe1ba414ec2ae63cdc6aedd3fb423e3a8f40cca48237ece22d9"
+      },
+      "upstream/pirate/public/style.css": {
+        "git_blob": "db06d04c9f38f0652939b8a29dc31f384d040eb3",
+        "sha256": "sha256:0b4c6ee5448d94ec9d5aad2d7626190ca5f351d16389c92a76f7caea10efdcb4"
+      },
+      "upstream/pirate/src/client/GameSession.ts": {
+        "git_blob": "5a8487a27bb60660caf1b52cb8a30b094cf62a57",
+        "sha256": "sha256:9ce75414f7481433a3275767933f21a944a0b32a37eba4db4e229c11cbb38d99"
+      },
+      "upstream/pirate/src/client/RaceSave.ts": {
+        "git_blob": "a27b899537093d0df429aeac4a935f2f2ea90308",
+        "sha256": "sha256:a3df6fbbbcc6167e9d4aadd77d4643fee0e6846bcb8a14b57e1ce4e5bff92f4f"
+      },
+      "upstream/pirate/src/client/config.ts": {
+        "git_blob": "68511da4c465a6c25c9bc0fc67e154ca92e03f91",
+        "sha256": "sha256:0a7028fa315aa32372ec3160683470d21c4913e107736f17d989bbe45b42c63f"
+      },
+      "upstream/pirate/src/client/input/keyboard.ts": {
+        "git_blob": "9df12ee1ecd358e38d42fa256c399d73acfdf275",
+        "sha256": "sha256:5e8bbbb5772578da6e2c5ff306d6bc295fe3133c0e7fc8e215778ebffb6c2156"
+      },
+      "upstream/pirate/src/client/main.ts": {
+        "git_blob": "670d4edd2aa04c3e6a2caea1c77b2db649a223fa",
+        "sha256": "sha256:db581321838cadf03b5bb7b85bc8a0112217ffba51e25381899df8f2be8370d1"
+      },
+      "upstream/pirate/src/client/race/MovePreview.ts": {
+        "git_blob": "91341eba0fea1717c13dc7ab7d0ac2ed3be886ae",
+        "sha256": "sha256:9dd197004db50323434da273f5a7d70dfd18ba814aae698e3c41a6ece623909b"
+      },
+      "upstream/pirate/src/client/race/RaceBoard.ts": {
+        "git_blob": "921cd0852dbf0c50877c01c60dc197caf0ff7da2",
+        "sha256": "sha256:83428d49ff126bd2ca996fd34d7e39795f4462f3356d5bebd2ca40d6ab8caa46"
+      },
+      "upstream/pirate/src/client/race/RaceController.ts": {
+        "git_blob": "a18d6999e8b603e24fd84bf16b9c4281f9e03757",
+        "sha256": "sha256:07a28523c7e74868a9b04ac57824b5e3f4773bc724559cf702a17b93077162bf"
+      },
+      "upstream/pirate/src/client/scenes/Boot.ts": {
+        "git_blob": "db0abd30f9f583489ab2ad2705d985e094d06636",
+        "sha256": "sha256:c3d253c5021dd3ff76517fc23dc24d6fcf95efc54174679a5b43468c458e01c9"
+      },
+      "upstream/pirate/src/client/scenes/MainMenu.ts": {
+        "git_blob": "27afafee7bbd05f22e095791fb8c73fdc40ddf65",
+        "sha256": "sha256:adb1b5b460d5516bd8dd2c1448c92f6d8982452c4398e446b45bff2c4eb6bb5e"
+      },
+      "upstream/pirate/src/client/scenes/Race.ts": {
+        "git_blob": "44db2e088bd2f63a0b0d70f8d743b96065f7c9c2",
+        "sha256": "sha256:b71474baf5cbce64c26ebcc32c56dcdbb1a8d1c893c58695d12993c484cd1f15"
+      },
+      "upstream/pirate/src/client/track/Reefs.ts": {
+        "git_blob": "c68f63f865ab4cf96138d520c9372487c466e1a1",
+        "sha256": "sha256:3a8118690be8b0599183a7ff1652c77421753377dd082aad1c2e8a09868f3039"
+      },
+      "upstream/pirate/src/client/track/TrackLayout.ts": {
+        "git_blob": "723fb0d76e8bc5dc6a81767cad6d56a2ca9b0e51",
+        "sha256": "sha256:18aded43422d1b48b54452843a8596f0e119c815c956cffddb2bedb23787ebfe"
+      },
+      "upstream/pirate/src/client/ui/GameHud.ts": {
+        "git_blob": "2da8d54368ea9e46eb9d3f36ce03d7ae828d48c2",
+        "sha256": "sha256:c3bd9f52f12c2450bf8e75ee8f8fb9886514b43969bb6d2b457bfc01699fea60"
+      },
+      "upstream/pirate/src/client/ui/dom.ts": {
+        "git_blob": "54195a8d4e1754229456982faa607b0555a71137",
+        "sha256": "sha256:76913833d5b8e83d5f4fe045ddc73324b057d955e0825a674d8410e69a18fa03"
+      },
+      "upstream/pirate/src/client/ui/formatters.ts": {
+        "git_blob": "47ff305787dafdcba9bfa3ae4ed2590dc858ac6e",
+        "sha256": "sha256:15bc8d95b57d01cbfb20737909b18a6a7cf9636f1d104ea295fbf85770eacf80"
+      },
+      "upstream/pirate/src/core/actions/types.ts": {
+        "git_blob": "43c7886168bed97f4d93211c3430123931426287",
+        "sha256": "sha256:e1c207511c2bd4aceb60e72e4a4ccc5dafc74db1bb5cf7fd0160c609cd84e3d8"
+      },
+      "upstream/pirate/src/core/ai/Captain.ts": {
+        "git_blob": "6844a937f51ef32c896f14e2a5f1054752e6da4b",
+        "sha256": "sha256:fd01d142623da988b91ef31c175bd78281ef36e4c8609e5aaec41ba6e519d89a"
+      },
+      "upstream/pirate/src/core/ai/Personality.ts": {
+        "git_blob": "e7aa79c60a31bb4169057344f481a5cc1b2a59fc",
+        "sha256": "sha256:c6862287fb379a4ab57d516a1baa17852e099f91e985f2e5689697da0b46d8bc"
+      },
+      "upstream/pirate/src/core/ai/simulate.ts": {
+        "git_blob": "0249cf0a329bc400db6536029909925fcf992edd",
+        "sha256": "sha256:d4bec2bf99aa6df83b76ccc72452f5d18e08c617ec95cec35196fd4015c9b5e0"
+      },
+      "upstream/pirate/src/core/cards/decks.ts": {
+        "git_blob": "e2a8da7aa944f3352a6b98cb0344e44e2fb5d072",
+        "sha256": "sha256:1ab4ce989fdf5f13b9f0a2078c12ea1d9fe26da43cef3ff2214f1f83442f5c1c"
+      },
+      "upstream/pirate/src/core/config/GameConfig.ts": {
+        "git_blob": "5f39abe5c48a92b618f0b8caf492ad9a80a3cf1a",
+        "sha256": "sha256:a67492b6b95999823e38fc25cafbccb32733f9448ab9697a6260073d0a91c2b9"
+      },
+      "upstream/pirate/src/core/engine/GameEngine.ts": {
+        "git_blob": "737a77a27799d7a83ed19a7cefc64f68579c834c",
+        "sha256": "sha256:3634c38cd8c796b8f66b4931e4d06e1307a11ff7db3615d1d7cc9665cbc09590"
+      },
+      "upstream/pirate/src/core/entities/types.ts": {
+        "git_blob": "ac4debe91cc76df11d7949290dfb03d4229cf486",
+        "sha256": "sha256:05b5e88054ce50335cba6a1c1bbd93ada3a3ee3f632009c37b2766cf4b7b2136"
+      },
+      "upstream/pirate/src/core/events/types.ts": {
+        "git_blob": "02acfe76689a0802fec8f891e031e502fd4704b4",
+        "sha256": "sha256:46bb963d393bcf01e2904077337a63e2886b8a7a980f8d647b3d13a0461c8c4a"
+      },
+      "upstream/pirate/src/core/index.ts": {
+        "git_blob": "68cc689214cec03163bf76948595baa6a9122809",
+        "sha256": "sha256:f4583bc397a7173f55f59c9ed4b5a867bd719a3d2c14ab2c9c6e9eb320819038"
+      },
+      "upstream/pirate/src/core/rng/Rng.ts": {
+        "git_blob": "3bc1d7aa00fa8328536ca519e27fbf3e0b2bfa19",
+        "sha256": "sha256:8d287c6c15a4e97b1b63f6d724a9b3fa4b68a3e0c56e8c5ec59c42b8882c77c9"
+      },
+      "upstream/pirate/src/core/rules/combat.ts": {
+        "git_blob": "e5b81b093627a021780a20570d17ee87cd70c04f",
+        "sha256": "sha256:03026f3e4bb16654678cb66fe68b3d3c18e0ea4cff765a23c556abed639751c2"
+      },
+      "upstream/pirate/src/core/rules/crew.ts": {
+        "git_blob": "dc44342bcd4b9e75dedd0e0a41b3afbe497f7b2a",
+        "sha256": "sha256:b2323b959aa5197938a5d4f13fc7c923c94494f87881e7ab3df03570bebede0c"
+      },
+      "upstream/pirate/src/core/rules/crewSkill.ts": {
+        "git_blob": "38c026de557cc72ec805e44926b8adf3f64c7ef2",
+        "sha256": "sha256:a90ccc1b93197d7610e68ca7039a9d1aa53f28233b4e68bec7c0a6557df58dd1"
+      },
+      "upstream/pirate/src/core/rules/damage.ts": {
+        "git_blob": "5c6f55e2e81b57f793f8741563e6269046fe2395",
+        "sha256": "sha256:12d1f665e5ecb98c903c4d1f5b897e9c916b5b470726404263aa67982e5312e4"
+      },
+      "upstream/pirate/src/core/rules/frenzy.ts": {
+        "git_blob": "e80443d2992771ea579e95b61fe75671c10b81c9",
+        "sha256": "sha256:0c6f52ef6091d1268c59e2a44f0f4a3c359454234f0eb9f5bcd3ca094667b888"
+      },
+      "upstream/pirate/src/core/rules/movement.ts": {
+        "git_blob": "93a19874cc1e6406a155a82224201d58bd4d147e",
+        "sha256": "sha256:2f40fdc716e7446016fa97ee71fa453b5f8f84ce1ff671423397035037cdc711"
+      },
+      "upstream/pirate/src/core/rules/race.ts": {
+        "git_blob": "9e33282ddcb5b30b1684786ee8337ef0b1bcd0be",
+        "sha256": "sha256:306fab979f1007b62ecc71c9ff3bf73306aef0249541fef2d50ffb49b9a6ddcc"
+      },
+      "upstream/pirate/src/core/rules/ramming.ts": {
+        "git_blob": "c289050bdb33e6b8d5707ec6b2a6e46bf77247f2",
+        "sha256": "sha256:310eb6981274746e404a0a0c943d3b1094a37f92a693b1c690866e6d3f7f10ad"
+      },
+      "upstream/pirate/src/core/rules/wallCollision.ts": {
+        "git_blob": "169cc223929941c151fa3872380a2102429cfa56",
+        "sha256": "sha256:6adb4a10681cea6ea7db761cc246b6d21d3763ab030f2b4eda2f62600dba76c3"
+      },
+      "upstream/pirate/src/core/state/GameState.ts": {
+        "git_blob": "e8f09ba076eebf6383f729cf58600ddd57df7b59",
+        "sha256": "sha256:35afc88a5a631b70b9766f6e32b6700a660d8471070f7b37ebcc226e41d0eb5c"
+      },
+      "upstream/pirate/src/core/track/TrackGraph.ts": {
+        "git_blob": "1a76eb4a882db39f3f0b519c0c7be2a4f8dad65d",
+        "sha256": "sha256:42dc5516eff073c30ff93935fb7dd57a4e8bbd23f284158bebcf0c039433af7a"
+      },
+      "upstream/pirate/src/core/track/data/track.json": {
+        "git_blob": "21156ca80da8647011c56f59d214b2c0551a7b73",
+        "sha256": "sha256:55078535d0075ceac398e1dc12ec9ddf61b47083fcb9c57b242e1626ff86d614"
+      },
+      "upstream/pirate/src/core/track/types.ts": {
+        "git_blob": "a29b73363e1d58c9d60d38f26e5001ab2f2fce76",
+        "sha256": "sha256:875e5efaa6f200d2b4041e7b2ee46c607dd440be41077f537f1dd6d14927e81d"
+      },
+      "upstream/pirate/src/main.ts": {
+        "git_blob": "c0778e9b72c4eac0cdbdb4ac6a657931b96e4b88",
+        "sha256": "sha256:b74ca88931b5508b1326d34eb9daf8b63d3304a899fa28d14fb820159517d66b"
+      },
+      "upstream/pirate/src/vite-env.d.ts": {
+        "git_blob": "11f02fe2a0061d6e6e1f271b21da95423b448b32",
+        "sha256": "sha256:65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      }
+    },
+    "linked_or_loaded": [
+      "upstream/pirate/public/assets/map/island-tileset-01.png",
+      "upstream/pirate/public/assets/map/island-tileset-02.png",
+      "upstream/pirate/public/assets/map/island-tileset-03.png",
+      "upstream/pirate/public/assets/map/island-tileset-17.png",
+      "upstream/pirate/public/assets/map/island-tileset-19.png",
+      "upstream/pirate/public/assets/map/island-tileset-33.png",
+      "upstream/pirate/public/assets/map/island-tileset-34.png",
+      "upstream/pirate/public/assets/map/island-tileset-35.png",
+      "upstream/pirate/public/assets/map/island-tileset-51.png",
+      "upstream/pirate/public/assets/map/island-tileset-66.png",
+      "upstream/pirate/public/assets/map/island-tileset-69.png",
+      "upstream/pirate/public/assets/map/ocean-water-tile.png",
+      "upstream/pirate/public/assets/map/race-course-tilemap.json",
+      "upstream/pirate/public/assets/map/race-track-overlay.png",
+      "upstream/pirate/public/assets/props/dinghy-large-east.png",
+      "upstream/pirate/public/assets/props/dinghy-large-north.png",
+      "upstream/pirate/public/assets/props/dinghy-large-south.png",
+      "upstream/pirate/public/assets/props/dinghy-small-east.png",
+      "upstream/pirate/public/assets/props/dinghy-small-north.png",
+      "upstream/pirate/public/assets/props/dinghy-small-south.png",
+      "upstream/pirate/public/assets/ships/ship-black-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-blue-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-green-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-red-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-white-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-yellow-race-states.png",
+      "upstream/pirate/src/client/GameSession.ts",
+      "upstream/pirate/src/client/RaceSave.ts",
+      "upstream/pirate/src/client/config.ts",
+      "upstream/pirate/src/client/input/keyboard.ts",
+      "upstream/pirate/src/client/race/MovePreview.ts",
+      "upstream/pirate/src/client/race/RaceBoard.ts",
+      "upstream/pirate/src/client/race/RaceController.ts",
+      "upstream/pirate/src/client/scenes/Race.ts",
+      "upstream/pirate/src/client/track/Reefs.ts",
+      "upstream/pirate/src/client/track/TrackLayout.ts",
+      "upstream/pirate/src/client/ui/GameHud.ts",
+      "upstream/pirate/src/client/ui/dom.ts",
+      "upstream/pirate/src/client/ui/formatters.ts",
+      "upstream/pirate/src/core/ai/Captain.ts",
+      "upstream/pirate/src/core/ai/Personality.ts",
+      "upstream/pirate/src/core/ai/simulate.ts",
+      "upstream/pirate/src/core/cards/decks.ts",
+      "upstream/pirate/src/core/config/GameConfig.ts",
+      "upstream/pirate/src/core/engine/GameEngine.ts",
+      "upstream/pirate/src/core/entities/types.ts",
+      "upstream/pirate/src/core/events/types.ts",
+      "upstream/pirate/src/core/index.ts",
+      "upstream/pirate/src/core/rng/Rng.ts",
+      "upstream/pirate/src/core/rules/combat.ts",
+      "upstream/pirate/src/core/rules/crew.ts",
+      "upstream/pirate/src/core/rules/crewSkill.ts",
+      "upstream/pirate/src/core/rules/damage.ts",
+      "upstream/pirate/src/core/rules/frenzy.ts",
+      "upstream/pirate/src/core/rules/movement.ts",
+      "upstream/pirate/src/core/rules/race.ts",
+      "upstream/pirate/src/core/rules/ramming.ts",
+      "upstream/pirate/src/core/rules/wallCollision.ts",
+      "upstream/pirate/src/core/state/GameState.ts",
+      "upstream/pirate/src/core/track/TrackGraph.ts",
+      "upstream/pirate/src/core/track/data/track.json",
+      "upstream/pirate/src/core/track/types.ts"
+    ],
+    "adapter_files": {
+      "harness/adapters/ext_js_pirate_cup/adapter.mjs": "sha256:f45f794ad5fc74e90c930dc48d6a38417be9c24b473b30323d69cb34fa5eded0",
+      "harness/adapters/ext_js_pirate_cup/UPSTREAM.md": "sha256:c5d81991f7f80c9da089e7c5c5ae55bd408f9e6bf27431a35a24650fdbe82859",
+      "harness/adapters/ext_js_pirate_cup/core/pirate_cup_core.mjs": "sha256:e3b11f046627b845254ebf8002090b48a1e1eccc982855587a65e67991261048"
+    },
+    "dependencies": {
+      "phaser.tgz": "sha256:28072ac311934e28db39cf71e8761ebc1bf3aa3656538ad51bc0fe67fd1acc6f",
+      "phaser/dist/phaser.min.js": "sha256:84f08d1161b9b0adde36dd8bc89343eada10f57a90c0615ef9a1ffedb1c9be0b"
+    }
+  },
+  "runtime": {
+    "node": "v22.24.0 x64",
+    "node_sha256": "sha256:87ba859040228b40d4c9ed4d909a7eab498480c1eb731b4f2eb8f1576221469e",
+    "esbuild": "0.25.12",
+    "esbuild_sha256": "sha256:3e030ee2aa86ad3c33e5e95ae0e53bb03de40e0da35c9b1180a67de4a497cae5",
+    "shell_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "checks": {
+    "matched_all_states": true,
+    "matching_png_bytes": true,
+    "rounds": [
+      "upstream TypeScript",
+      "repository core"
+    ],
+    "render_network_requests": 0,
+    "media_tracks": 0
+  },
+  "rendering": {
+    "browser": "161.0.8219.4",
+    "viewport": [
+      1480,
+      978
+    ],
+    "details": {
+      "engine": "Phaser 4.0.0",
+      "canvas": [
+        1920,
+        720
+      ],
+      "soundDisabled": true
+    },
+    "local": [
+      "tmp/race.html",
+      "upstream/pirate/public/assets/map/island-tileset-01.png",
+      "upstream/pirate/public/assets/map/island-tileset-02.png",
+      "upstream/pirate/public/assets/map/island-tileset-03.png",
+      "upstream/pirate/public/assets/map/island-tileset-17.png",
+      "upstream/pirate/public/assets/map/island-tileset-19.png",
+      "upstream/pirate/public/assets/map/island-tileset-33.png",
+      "upstream/pirate/public/assets/map/island-tileset-34.png",
+      "upstream/pirate/public/assets/map/island-tileset-35.png",
+      "upstream/pirate/public/assets/map/island-tileset-51.png",
+      "upstream/pirate/public/assets/map/island-tileset-66.png",
+      "upstream/pirate/public/assets/map/island-tileset-69.png",
+      "upstream/pirate/public/assets/map/ocean-water-tile.png",
+      "upstream/pirate/public/assets/map/race-course-tilemap.json",
+      "upstream/pirate/public/assets/map/race-track-overlay.png",
+      "upstream/pirate/public/assets/props/dinghy-large-east.png",
+      "upstream/pirate/public/assets/props/dinghy-large-north.png",
+      "upstream/pirate/public/assets/props/dinghy-large-south.png",
+      "upstream/pirate/public/assets/props/dinghy-small-east.png",
+      "upstream/pirate/public/assets/props/dinghy-small-north.png",
+      "upstream/pirate/public/assets/props/dinghy-small-south.png",
+      "upstream/pirate/public/assets/ships/ship-black-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-blue-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-green-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-red-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-white-race-states.png",
+      "upstream/pirate/public/assets/ships/ship-yellow-race-states.png"
+    ],
+    "errors": [],
+    "client_states_verified": 383,
+    "photos": [
+      {
+        "n": 0,
+        "sha256": "sha256:e5441c77d28582d15904a507da54ecacfaf3f76d034545e215f5a31010d61587",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a30",
+              1525,
+              430,
+              "shipRed"
+            ],
+            "player-2": [
+              "b36",
+              1580,
+              385,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c40",
+              1526,
+              340,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d44",
+              1580,
+              292,
+              "shipYellow"
+            ]
+          },
+          "preview": null,
+          "mode": "pick_speed",
+          "headline": "How fast, captain?",
+          "log": "Welcome aboard. Pick speed, then move one hex at a time."
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:e3caef663a1f25073f1011136800331d37b6d986f85758a7e6df47d94ebea10d",
+        "width": 1480,
+        "height": 978,
+        "bytes": 389788
+      },
+      {
+        "n": 9,
+        "sha256": "sha256:492e4bf197703ab95894f4f2a530f5e08160d1161c146c7d3ac2556515cf62ad",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a8",
+              618,
+              432,
+              "shipRed"
+            ],
+            "player-2": [
+              "b36",
+              1580,
+              385,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c40",
+              1526,
+              340,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d44",
+              1580,
+              292,
+              "shipYellow"
+            ]
+          },
+          "preview": null,
+          "mode": "flog_prompt",
+          "headline": "One more push?",
+          "log": "Moved a7 → a8"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:01267cd761dcddf69196048e4faeb06ebaeee2d9b28682a56e61e8771bdb1cf5",
+        "width": 1480,
+        "height": 978,
+        "bytes": 389442
+      },
+      {
+        "n": 21,
+        "sha256": "sha256:ba17cff01778ce9922201e7c4a681d90af0e3b2448c7fab2ee2b2f4b3b219b58",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "c16",
+              93,
+              622,
+              "shipRed"
+            ],
+            "player-2": [
+              "b8",
+              671,
+              384,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c10",
+              393,
+              339,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d8",
+              671,
+              294,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "c16",
+            "to": "b16",
+            "direction": "laneIn"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Moved d17 → c16"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:665bb9776518fb67966bb60303aab18b96fb8a908763f4c15c8660e4f5e6c915",
+        "width": 1480,
+        "height": 978,
+        "bytes": 398810
+      },
+      {
+        "n": 37,
+        "sha256": "sha256:0da4580ba8a5351ece94a581a42dfc293db6a0a360df37a0d0d77100f8ece630",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "d32",
+              1471,
+              787,
+              "shipRed"
+            ],
+            "player-2": [
+              "d18",
+              60,
+              665,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c15",
+              73,
+              544,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d13",
+              181,
+              312,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "d32",
+            "to": "c30",
+            "direction": "laneIn"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Moved d31 → d32"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:ad8c7fbbb194f8cf5aed0f4052ac12a09236566bf6f39a7f5b120ee3438b33e8",
+        "width": 1480,
+        "height": 978,
+        "bytes": 397119
+      },
+      {
+        "n": 49,
+        "sha256": "sha256:55a6b993180e31d735b555e375205aab27e1244f9a13100e4b5ef512934e176e",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "c1",
+              1423,
+              339,
+              "shipRed"
+            ],
+            "player-2": [
+              "c25",
+              965,
+              740,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c21",
+              505,
+              740,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d14",
+              113,
+              349,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "c1",
+            "to": "c2",
+            "direction": "forward"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Red completes lap 1!"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:62eafa129b16f80b64a3d84821a4e5e615f1ef9c26a42c54e31f2461060ff3c5",
+        "width": 1480,
+        "height": 978,
+        "bytes": 402232
+      },
+      {
+        "n": 69,
+        "sha256": "sha256:1c33de691c1565c7c9e7d2661bf3201f60056c052f7de72fe8042b6595e93dfc",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a13",
+              181,
+              592,
+              "shipRed"
+            ],
+            "player-2": [
+              "c32",
+              1723,
+              725,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c30",
+              1526,
+              740,
+              "shipGreen"
+            ],
+            "player-4": [
+              "a14",
+              288,
+              654,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "a13",
+            "to": "a14",
+            "direction": "forward"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Moved b15 → a13"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:5089d9bb98611051546e9c8ce527ebe32bb2f2e60f2139782264348761cf99a9",
+        "width": 1480,
+        "height": 978,
+        "bytes": 396542
+      },
+      {
+        "n": 70,
+        "sha256": "sha256:5c4a791ab5b209afd66aa2aa27d5b9da8426df12d8f809257bd8ac429e1ab823",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a14",
+              288,
+              654,
+              "shipRed"
+            ],
+            "player-2": [
+              "c32",
+              1723,
+              725,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c30",
+              1526,
+              740,
+              "shipGreen"
+            ],
+            "player-4": [
+              "b17",
+              238,
+              690,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "a14",
+            "to": "a15",
+            "direction": "forward"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Moved a13 → a14"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:219e4334a5f4f3977e55e564550fb18fb799fe4d2eb71eb1c58bc9fb7debc5e4",
+        "width": 1480,
+        "height": 978,
+        "bytes": 397983
+      },
+      {
+        "n": 98,
+        "sha256": "sha256:b98fdea992b82a8e7590fb19d92f2460f3149437f6f9d117aff561c8298b984f",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a1",
+              1423,
+              432,
+              "shipRed"
+            ],
+            "player-2": [
+              "c38",
+              1713,
+              352,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c37",
+              1785,
+              394,
+              "shipGreen"
+            ],
+            "player-4": [
+              "b28",
+              1470,
+              694,
+              "shipYellow"
+            ]
+          },
+          "preview": null,
+          "mode": "flog_prompt",
+          "headline": "One more push?",
+          "log": "Red completes lap 2!"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:4f5ff5e1db0cc6c4e35f83000e6646ca0630eab0ba5b438f931adb8665608b86",
+        "width": 1480,
+        "height": 978,
+        "bytes": 391543
+      },
+      {
+        "n": 114,
+        "sha256": "sha256:628673f07bd9616924ffafbc293a736479bdb945275f020d491f2aa0195ca209",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "c15",
+              73,
+              544,
+              "shipRed"
+            ],
+            "player-2": [
+              "c7",
+              731,
+              339,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c4",
+              1065,
+              339,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d44",
+              1580,
+              292,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "c15",
+            "to": "d17",
+            "direction": "laneOut"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Moved b14 → c15"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:a42af03b03a5dcbfc7c02530c520c3086fda251b28b2dd9d8515d3c33b963635",
+        "width": 1480,
+        "height": 978,
+        "bytes": 400015
+      },
+      {
+        "n": 138,
+        "sha256": "sha256:de0c0fd57b01e2340dbb48a1a4e622eecf50e15c397dcef5b70b9d5b7d7f0f58",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "d34",
+              1673,
+              785,
+              "shipRed"
+            ],
+            "player-2": [
+              "a15",
+              388,
+              654,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c21",
+              505,
+              740,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d15",
+              60,
+              419,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "d34",
+            "to": "c32",
+            "direction": "laneIn"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Red locked speed 5"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:adee740911b9a0b1d7c6370bb48fe6a6d512e365c2c33ffc2c9207147a0c7b57",
+        "width": 1480,
+        "height": 978,
+        "bytes": 395990
+      },
+      {
+        "n": 146,
+        "sha256": "sha256:7bfbef4c5ffa86625878a820d7109b760f6c44bc45c5796117e409bb8deaa809",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a30",
+              1525,
+              430,
+              "shipRed"
+            ],
+            "player-2": [
+              "a15",
+              388,
+              654,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c21",
+              505,
+              740,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d15",
+              60,
+              419,
+              "shipYellow"
+            ]
+          },
+          "preview": {
+            "from": "a30",
+            "to": "a1",
+            "direction": "forward"
+          },
+          "mode": "choose_move",
+          "headline": "Choose your next move.",
+          "log": "Flogging: +1 move"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:911a5726dd53f10074fa60aae32d9638d2c5a768d88ef1789fa089ab1da1b1a7",
+        "width": 1480,
+        "height": 978,
+        "bytes": 396717
+      },
+      {
+        "n": 147,
+        "sha256": "sha256:bdd34be3e4949d8dff889828339b5ce488c0c1edd0d222648e0f4d0b5860f908",
+        "client": {
+          "sprites": {
+            "player-1": [
+              "a1",
+              1423,
+              432,
+              "shipRed"
+            ],
+            "player-2": [
+              "a15",
+              388,
+              654,
+              "shipBlue"
+            ],
+            "player-3": [
+              "c21",
+              505,
+              740,
+              "shipGreen"
+            ],
+            "player-4": [
+              "d15",
+              60,
+              419,
+              "shipYellow"
+            ]
+          },
+          "preview": null,
+          "mode": "finished",
+          "headline": "RED wins the cup!",
+          "log": "Red wins the race!"
+        },
+        "alpha_range": [
+          255,
+          255
+        ],
+        "rgba_sha256": "sha256:dc2d05e192cfa4dc18f0c5c0e938952a7831b9f74c2f6af8b73a1ee8f68568b4",
+        "width": 1480,
+        "height": 978,
+        "bytes": 384403
+      }
+    ]
+  },
+  "trace": [
+    "sha256:29f85eac3d861244abe26adf0815e26bfdd277bc695b9475229df5337373ae0c",
+    "sha256:092bf40cf1c809d0f598d482b29805f78df7d58456b38af89e41f1d5ed092d7d",
+    "sha256:47337ee7af7ee217b2c08200d60e61256e331a2784ee5c823c83b1841f1dfea5",
+    "sha256:35ef4023d10d3a5c6580dc86e640840df3083bbc836335e27cfbc5c2fd28c69c",
+    "sha256:cdca6ad5764b9cfa31d8d150419156b899d27f9145700e05c9eb8e470e71d175",
+    "sha256:ce851cd1eb98c4adfa0b3c7e591e747fa7fa88edd1632f2b362af59aa075fae2",
+    "sha256:876f07664b8350cb3e7444d85c21211b44fc4d8e7ffe252ebc405a199d6aab6d",
+    "sha256:74eb573bb22375833d573658cfaacaf74c165b2df9a82bba46d8d3095c1310ee",
+    "sha256:73d891fd7fcb62bfbe0251334ef8577cf6d7203e8a8bd8f33b16b2bf65e5356e",
+    "sha256:fc0eec341f7f6def1de148fd9d5ffa7d61b92a02c3f271bae3d9cbe79c88818a",
+    "sha256:e753e35b4d4536a7c90fe1e625ee94a702f81b6bb06b2caf09f16563f86fdf8f",
+    "sha256:803ea9a6d81bb72a4bf367e37d36bae7e58baaaa8be28d09f8bb6219db73a317",
+    "sha256:1e50b4a17256b4947f0b2357c9acef34c746db2e8bfb960c074572c1e8dd4773",
+    "sha256:7261f12d46a5724d5d119c7b2ed53d7a06235f91840946a4081d51a7f6256b5e",
+    "sha256:cd1e58d0516ba87945384d0badc8b23e7fe472d7b70f4e542ddb5fd5c590d440",
+    "sha256:3ab52aee07f356b5a4efd3945b91cc2691f564083e0d9c00ac1511007ef6e210",
+    "sha256:9c5ffd2adb879f53b28ef14793b11491850c92610ab000fbc9b54d57b5d3f9b8",
+    "sha256:160cf57985b1a930cb66ed941ad31ed2adc8f532b72b6db8c5eff3a25ace3908",
+    "sha256:c7018886b12370ed78f97d757869f5dc7f3481aac3d21aa9fca613d3bd3d523a",
+    "sha256:c1820866673e15b911179d3e027fe92c5338949c6f60580d970d622fd144db55",
+    "sha256:608c6c4d8d0ac44413f56597a99fb419fd223b71fbfe97d7864e8c9f99c6aa9c",
+    "sha256:784f6e7a56b17afa1bdd7275204af684665f20d87bdce28d6b594b06db010939",
+    "sha256:af78f2409dbeb92ceef27861cef57ecf09c36dd416c2730f2fa7c656501d9551",
+    "sha256:f24b8626eb7fe3e9ee8a74c6baa5fa77ed0d6fb636a8683a481212baf188c673",
+    "sha256:5e470d1e9d70c1cfec6ec26fb9b757def558226fcd03a118f63aa7788aefd5e1",
+    "sha256:4fb4cdd730bbdb14a3dfc0870c59c9954aba9bced294e3e6a00d5a6d9be65273",
+    "sha256:6d2f2608659a020a9839432d12d39d142732aeb5a9478e4a30f78bb148a62143",
+    "sha256:8e9c77f1841d7fb0f8a47cc6892fca6c2f92521c6e78f5b3b046d3785ed4c920",
+    "sha256:b9eff5a9390f43dd2882ab79eafa6850d547ed9107739f2923198f63c28bfe46",
+    "sha256:634891b98029d88c6bee29a4c4e9ed75f96ee12034af4edcb34c25154d9dc04e",
+    "sha256:6e8f3073f6f4cc3eeabae41d759861b1541e993e9f90799e200ab1f2f8becfa8",
+    "sha256:ee119cfad420924c0d91d00d14667a006919bb18435bf708f93bc4f2f1a710aa",
+    "sha256:5418e62c38bfa41f6fd10b29190e96e3286812ced9ed1b6772543ef453a72dcf",
+    "sha256:4bba9fcf99d7e8fde5150b6795cd6f0e17f44ce4301f0665be5cf5c4cf747274",
+    "sha256:772470ca3c5a5996d380d84bd47872adaa8e3f303bf4034fb83b04a4182c7d3d",
+    "sha256:3f341705773ec5062bace51f7aef789a5f166f1af33a831c57388b44b5b790f5",
+    "sha256:9605a767ddd155e4e03424c16df36bb77bb0c0b65b76c5e05c05630fba46cab1",
+    "sha256:eae823f8a716ca51b9174fac0946c7d8a43353e308f46c9c0c205c32aad65cc6",
+    "sha256:1ff62ed4852c3e9bcf671b666d143407f1257b85d0ac25ae96b25314d623edc8",
+    "sha256:9fc5b7fe30d5f04a5c8d004fdcfc6b82ceccd0b81c2b2f9c7d918a8698ca5b13",
+    "sha256:0fc01f39a3cbae9e4e274f9838c5657f0445c4107b64a082420ed49fa073b340",
+    "sha256:a39b73f20d44050c5245c2f673218268d6fdbb7c4a075d4f481720c4996c1434",
+    "sha256:235f6d9285ed872630a89eb9e6bab231e496633126b388a50ca66b2c16478e71",
+    "sha256:849c9486109fd9607d0a2e25f840c9bc66ec06121ad662ca60b8e21b05a1ddc2",
+    "sha256:46bcf98f8339fc02ba7e0e0735c98fb4ff48ed058e8234a19ea3710c78e1518b",
+    "sha256:6e573eb4c87dfea8428f55cb722e19268d300bce51a3c431379ac83f7ab3ceb4",
+    "sha256:ed432ddb0a65b51cc958e5c29ba525803e37c081062ef668b6a1b75b45edb13c",
+    "sha256:ca775c17750aecdeb5ac26319ddb6b9c451c264e30770a8a7d50ad5cc4c7ac43",
+    "sha256:4b8899624e0a6e5cfca948309c56ae93226f109c79e18334878d078c0e5e5318",
+    "sha256:eac19924b5d192413a82773c91e73031e02d8886310ffdef512a314db0244f0f",
+    "sha256:976f9b3c10dbf8f4c5ac8048a59114f61c13c13c65b186f14713b7c9c6c696bf",
+    "sha256:97cd9b06a7f2a90bd5c3ff63cf1cbc2f138af72b364091f5ff4b14e2c38fc98f",
+    "sha256:0eca1ad0206ac915a2b9bd5e4b9b43132ee258488f3d96bc55df5f9acc8ce6b1",
+    "sha256:fb849e267050886d8793cc73f7f03409e4d500d170e257a6aa1492428e3c32c2",
+    "sha256:a80540b0b17f50e373cb43ac5830ecb5aee57a9b4934577c6e2153518efd8df7",
+    "sha256:8ec1657d79907411278b6f14bc5cabc45a16e31254bfb43a5b393b2728f03f80",
+    "sha256:f3bbfd5492061deb15df5846d2e18a3552492028b525950e992aebdec615babf",
+    "sha256:eaf833a6ac8f40a6dac0791b2e26d7efaceccf9355ae7df484cc0e8c807e742c",
+    "sha256:dd850bbd01ae10fe7775bfefda50a7ae8bc3813381fcb1da8d8559d2d36e8156",
+    "sha256:db881ba1455ef8e71c75456fb8c0a7922e843e48da58a50c3fdabaf82f055129",
+    "sha256:6027aabba31a2b390eb70fc2c7cd0bc62fcc8d65451a0fb543d4f7b657972ccf",
+    "sha256:6dfb67ecf6ea5431027ea0688490770dee8fdb537f694a63caa99f2ddd26c17e",
+    "sha256:254482067a80d6bf913b29ba5f6afe7fd3124c8a9b530381c32b40688bce049a",
+    "sha256:9361b6e8775030d39fd7c362ff58562f6703d463cd9fdce3eebef74a7c52f8f8",
+    "sha256:6d0979ef35bb8b315773c7905bd2fd0a0f9a2f73bbab024b4cca990496e016e8",
+    "sha256:40ef5c794ff3c117ea2b2cc4ee52a9b185a6c7ac0f596391bae2954e86e26e99",
+    "sha256:43f5c8b9bd74e4b5f4c68304f8b30a302497392e7db818eccc1c9ce6e97f81bd",
+    "sha256:65b922c8cfcc977272379d4ec1be44f5685748c46fbf0673faac1f95c5ba110b",
+    "sha256:300c01cf44eb57d99f6de51a52a28094cc07054ed90c67952eaa94272b2d625d",
+    "sha256:d9cbf61ea907657f5039fe5152267cccc2cca3b7b3fb9dc702c532e077de50fc",
+    "sha256:7ec4e86fd5d50af0196ea4ef39a8c2eae548f3e6b1c5523a12a0b5bc9626e35f",
+    "sha256:51a90647eb0d3bda20c3a5b2fa66e23323468f97a1a297370669fbbac883417a",
+    "sha256:7666df9034bf5d6483fbf4522ac7de2d8b40f85621d8923a0690b0c31e785cdc",
+    "sha256:05e40fadb3e0f3d3e8b3327f2ec6acdaaa4d064de76e175a5f6323eafb47f80a",
+    "sha256:14b3e172b1fd4ab0a38eb03580ca1fd30764ba528189326482da56b93b2bfd33",
+    "sha256:3fa056afabb9086b649aa9e3854de6b9d1dea806e62d164048f53bf4128c1be9",
+    "sha256:7da145169e78cbcd6b5f5b8674d8a8b0a8fe456c7f292f001fa14a93739271ef",
+    "sha256:7730d1c7b366a83ba10070bee87e00653513ba834c543bf7d3c5921de1131229",
+    "sha256:a8dbabb3c7961d9a75fce5566a6d89d1cd18afda49a6900ccbc668ed607d823c",
+    "sha256:936b3ec798c27838f684f8e0ee8abe4d642e3ac359edba528c9022a324858dc6",
+    "sha256:b5d45659e28b59acb88f085fcfb11fd6d6eab98d1536059c363dd9785224d03c",
+    "sha256:c1f184b128df3a92102d181f413faa073e3835c9e7034fb4f07ef6fbbde64931",
+    "sha256:419f038f1abfad9cab8fc87e8c68dd30e7faecb5bb19f365429e02ec561f5a4f",
+    "sha256:3f507cbb604e281e312b1cfe74a309c0b844f96ff67105e4b94246d2f9a98fbe",
+    "sha256:c9e8af19b355807b260b0c964a087c55ced0f5f561b4a4448b704cc18097b95f",
+    "sha256:7b6ccb22cfc561e46f8e8cd7b9f606d5285a471f162f0b1f749d6804708cbb38",
+    "sha256:d528030721b1272f41e0b1fcb1e1154763300e53c9be2ac55e50801c6d0c6026",
+    "sha256:182c94161897839b468bead70eb43097a758a55cf62736b80fd30ecc11eaa737",
+    "sha256:4c40de7c71c967c9fad37a610edf77cdcbde14ca46c5827d5e85b9f7956c0f5f",
+    "sha256:bab7df6bba393f1eb8a0e420c4057c2d25090fa315b8420285541d30cde9f45f",
+    "sha256:1f874d86cf34ff5cfef3195db65b4c586e4e8afac46862c1aca6b6f42e1c6c35",
+    "sha256:c99062c29a3a3fa537eee1ceb7836443eb89af04c8925673948d5b8422bc0975",
+    "sha256:89eca77f0143f1c1b48f929598aee28ce13c8a6f018879bcded9b314bf500b64",
+    "sha256:22cab007885808798408f81b6840715971d41e50cfc7dd0d232c1d77943fe0f0",
+    "sha256:bce1a8e39a04f333aa83ce854d7f7e8cd13631a98697c4cb24281cdae38eb42c",
+    "sha256:680045304286069fbe8a3adccf413370ecffd84758d7cb51cfb3f2a11a2fcab0",
+    "sha256:b1dcf0f97bc60bfecd44a55b9527a59577af5ceac0a65f7c35dd110cb8a3d7df",
+    "sha256:dd7b738b3c780e80155ef7077a8f9a8f103a36c6606ea25fb1451021e413488d",
+    "sha256:dfe4cf7159625b025ed453850989d2b9591641db082e078288cac46b6b347fa8",
+    "sha256:4a57f7dcdfcc177ffe8943263d0dd04254913359ed58ddfc6a4ca5af639418c3",
+    "sha256:ad5079a7e0e6fe1f82efd5d5df8694ffe4051f7fbe747fd92649535261c7e845",
+    "sha256:ed50ec73f3eee1dc40e2b36e82096a19a5756b6114977c3a1d33ebfac85c82da",
+    "sha256:0e3f266c4dfb510fba4cd4be52cf4c169df1e1809736809f9a0fce7ea5de2db3",
+    "sha256:586f1ec8aa811a1b43a4fbadfa6eb146058f95b10d3c95b367151877bf030179",
+    "sha256:38a9f4299721fba63bad26b101719fa00b53f3486a216fb8ddcb97f0728f85cf",
+    "sha256:aaafbcd4d1fa752ff69e483d38d1b4cca12b80e425b5f3a2b76f48de2cb1b97f",
+    "sha256:6528cf454fe7b2c342d85920eed9c8d4dedd73a28efcb43e769c5df2ce08e101",
+    "sha256:47f6353eea40e9efe0f88224c5aa07638a9e46f2e05a6d358e0bd1b91d7de00a",
+    "sha256:a0f1cc6d08768ac5466d1359bb52182011cec1e7011571b691d864eccc78430c",
+    "sha256:17b3a15686361add9666525a1e1637be2655bca1686c52a8674c7c4604459e85",
+    "sha256:52383ac6fdee0cf9a813f7b049d481c4d08cc553a429dcb0932c029ac03ec1a3",
+    "sha256:cbbd7135fe059c66f672db250edcb111d099d915662bade90440b4e9554ae160",
+    "sha256:cf2384c46ffec5dbb7f4daf3f893f7cf418d62b399348e251240819f9bd9b262",
+    "sha256:7a752fa61b4038144eef8175a61b5ee7454b61fa3a9d51551843594557817391",
+    "sha256:fa93bd6589c563cf5a74ea8023cddbf18e2af61276240ab326b5e9c5ae52e8e2",
+    "sha256:84eee51d4e6aa6543e5f34983435152f04a50d8e0dbf4abd46dbf2acb8d1ac3e",
+    "sha256:9209241228711ca05e1710d50b4bea9b456300fca221ba6b5cebf20196e559bb",
+    "sha256:17d0b9b354363a41a437fe69d83dfdccbd1e46000e7b5564e1b122376c8f1c8e",
+    "sha256:386b8f076cc542969871e2d51263706884a6fd282b7ff4c7ddca726e03b62eb2",
+    "sha256:6991dcb65453c01ffff30b9c7fde74cfa75d04f328e33128572026818459d582",
+    "sha256:3c3c5e5aa520ca5907ceaccf762c80fb673d8936f53cc4bec50ab3f7572e64a2",
+    "sha256:b3fcd527c28d18c7809eca643fc520500dbbb1a79398c858d5cb1a970d30797e",
+    "sha256:89ac5f08666c813ea1814e1c599041b4611c2895bd00382395cd43ad24f35ab8",
+    "sha256:ebdd5cbe768acc8dc80f3e9b3a0ca5509a31619cdaaa6fe05e8ec4e215310d46",
+    "sha256:85ca9e67c0921b81a67e18c96927b73eeb257cec18c92fd274fa92120e0472b8",
+    "sha256:77e8871fbf6e20586d5e93a57311e364790690f63b074cf90089924c1c350cab",
+    "sha256:a2d80dddc408945a1d57ceb7d7741e7f12f5f8fa3ba063807a750738c97902b2",
+    "sha256:3951472c60dde533001a8f7c2a87bd278c70633941b91ce70222a17144f35e75",
+    "sha256:ba37e8be36ed7d1f2d4010b45616be9122965c842368e7af2559f95dfbcde78f",
+    "sha256:5a974202438a140c5bfe2b559ea3982571ccdd0e20826f27f6ae92bd45b52b8c",
+    "sha256:ee51d82c9e61b568496708d8788452806c5a9aa18c3670d39f501af548ebd857",
+    "sha256:525052911ff013cbb27139082d19bc9d674204dce199075a2a661d5f6e60cbce",
+    "sha256:eaeaee8b09afd864470f1a1a8580d5d7aa684f635822c2d0b27d9e995e2d5298",
+    "sha256:3fb47affe9ba12b342856fd9ca0833eeb015d746f01468d82c78abfcc377e745",
+    "sha256:3ed305a1990869dd460bd8616c0471ffba1582c468ad2a7f6dd009c9ad8fa4df",
+    "sha256:1fb073dbda855c1ca99b1d661d6f50dd35450e1e92bfa630848c6b768ccde2ec",
+    "sha256:b756dd34094618316790d79b574a39acdfa432c024f1ececfb7a580da5b1a094",
+    "sha256:82e6a22c9795a653661c5fead1e0e6573a5f840e9f9ecaf2b0fd80a2d19f7025",
+    "sha256:5ef6d39b762d2ab28b63ec4ed015025e7f98a97bd2140cfecfdfd599c5008f92",
+    "sha256:e4b63c2ff9b4b763312015f6f9ff7b8a9c58b77c15b31b2f63df350c1356ce74",
+    "sha256:7b8c4fa225b7d256dd71549b9cc743633df4585a85179020cf29637e62cc4eac",
+    "sha256:01c49017fdb76ebe7c821187b1fa462f6881514803046b43a7a43fee0319354a",
+    "sha256:664bcc3e6e0a51d05c6218c956541a98ff16252ef0c28e3de8bf1e978b9c3909",
+    "sha256:998cf207bae5eb19c0537e1c55d75c508755b005946b193330c0565ff952274a",
+    "sha256:4fbf65f63378f41b2b61b62628e078a0302dccaa93ee22960a663ea08d0a770c",
+    "sha256:1f7844b0f59cc5da8abfc851c8de5509b5ae35944d07cff860eda4e41706e63a",
+    "sha256:1ea92f4d72ec3c952884fb8cbe32a0c2bd41ece8b9b98b150fe908c0014dd466",
+    "sha256:fbf8602fbef2506bda2a7bbf21482b7b328bb4f0a0d6ab12febbffd764ef7190",
+    "sha256:82149d29424ef4d55299e9d8ca30beb002274c3b0b6eaf6242628ebace8afe6d",
+    "sha256:45e8ff8f0077db1650404f8ff7e62eea436f50d58acf3b973bfc161161828287",
+    "sha256:a7d31794f21d0b314078f4ca43a45794f4f33959b55c2b7a6784f58cbfd80b35",
+    "sha256:f4db7a0507a970acbc54ddbb2001a4fdf368c04234055b2739e45e52cdaf1033",
+    "sha256:c4e2a18b0917d9ddee6e24c58b97fceceb881aaf2a8f4818436812230bd065e4",
+    "sha256:4767fafd7403734a099368d58a35831c41648abdab7cccbbeb8baff5bc98c576",
+    "sha256:b2cd86d838b9759323819557b070d7d1c5fd870b3b93ffcd803bc9049fb597e2",
+    "sha256:b1f7a92a1a60904805befb68f5cfcd34674949076951c1d7369b412f0dbc8e11",
+    "sha256:34bc2fa1f2cdd9940990b7077be69a7dd05abaf6234a5b970bb37db22a846ba1",
+    "sha256:f28fe5d444efa0de5b335be14e9d69cc7905f4dde8e830ddc51b2cb33468004e",
+    "sha256:6919a9edea403221985e43dd796bb95c51568746856019469e6515c0b8d477b9",
+    "sha256:aee6d99a395ac0f187a4e4cd4ced608cb5a2691244e28304e3378c8170a01d29",
+    "sha256:4159384dc2c7db274a1306b4d60f9f5f6a9674a4e6fdcb3571dfb0bcea76f7be",
+    "sha256:b1aca35e18e4a79da91b31ddc72f47ab6830811d46734bedfcc4948857df5b65",
+    "sha256:2c1a29b71bc6ba4187259f798576b04183ea03636cf48e86d1fad6111444042e",
+    "sha256:e2aaff225b93176ed851d374cb68a4a866b66a205f2e91d864842b274c1ff74a",
+    "sha256:7280546b64c10a259338f1af5436da0da956a4a3364318e40e6d68ca4da703f6",
+    "sha256:f221bbfb21ab0f635a4d8092b028443a10f6a27263c3454a0b378cbbf942e617",
+    "sha256:1a7d6fe2167998c43a149c4a79dbc54c17c36edd3a7c4f893478fd58ea7f3e9f",
+    "sha256:66fcd57cc9dd5a85126f89d69963f7919047eb7b0d77f8268b0136faaed87aa8",
+    "sha256:81e62fe2ce18fa0cc914468ed49e36d13f6e4a059a6ad7a85740b4198036fc2d",
+    "sha256:b5b8b75dbf27c923c6953ca5ce7db90c23768c324b16b29d3f71318aab814bea",
+    "sha256:b984368d55316d447b9d2200c8781b6d6669ebdc5aac022353f6f612b5e816ab",
+    "sha256:7adf8968aacf0a24ce77943f3f2b7a6d14e251124f7ea9bfa30fddc13d74d792",
+    "sha256:1f2dfbb4999369480cb8a681cf764942abc920d28b010b98441176cc8410d698",
+    "sha256:00ea8114743d998810f8bb0f1db3df426db65406ed3585c03f9a12541a1075bc",
+    "sha256:40f18d56e78e86f2d30f1d208b3313aab743934e99be08b35149d005277a285c",
+    "sha256:670e270c04742e2b58520af89f8cc6f7ac1e5439284961c23e6e9cb3c9666a47",
+    "sha256:34629385f343f13e8b4cab5a6ef9c6f78fe637db6736ed1404e237f454af6206",
+    "sha256:b3a85700d8e973e8131384b53c158edec3b06a7058704d7d6a0ea4ca211532f5",
+    "sha256:0d2670509ccdb517ef76ba8e5c0e4d1d3db56d9602a42bcccef408e564e8ff04",
+    "sha256:905e838cfea0a90500eb33711cf617e38f4a83a7c1abcd415a1c9b0a9c9f427c",
+    "sha256:17726eb1b1ba59a44fad46c8a6f68520b3e8bd4437364c9b567348b9b18b464d",
+    "sha256:4a302a8253d1c73a65ac4e998436e61d92421edec24c6721f3ff59dc4fae7e28",
+    "sha256:81bf4feba01ca01d8ae8f29824e2a4594a22a8f7966d582f2be18b9335e6b0df",
+    "sha256:64c6d0027ee115dfa25cc0c95d12f1e058ff72b1c3376265aa40a43fdf06acff",
+    "sha256:8d893dec62bd794e1f389c313995c17cfddb5045be7de8f8ee8a83aa68e24212",
+    "sha256:629fb6e2f422e414d6dbe4a9bf34ef2c514fe9dd91c10af63dc27386dfcef300",
+    "sha256:5aec66ad2cdad6ffabe25cd34b30de1122acc4bcae097cae4ba2a8bf88fe4a25",
+    "sha256:f86037afdffa7622f1c2a7fb52a06d9c7010b1b5b8079da2b3d38cd0a75640b2",
+    "sha256:271bdc7576ede53d54b145c4a52256bbe0cce5c179e967690f87f94f4b4b9d16",
+    "sha256:529628aa735598c387cdf469197a400606d7c5f662415ab957a223aaa269237c",
+    "sha256:e0e5e7b208b87660a273ac90d21f4b7e6ae63076ecfa888bceddcc12d71d9ae7",
+    "sha256:058bb96e9cd7db7f4ff0a626cd56532abb8cc5c2fb3c7db39b78b15549cd19de",
+    "sha256:09659153b7428ea260e6f1176c84e6efc1be154d8bff05e9fde3bc4cad304a21",
+    "sha256:ba4069d1652441f91844d9d273172c18492d8fa315e7f7438493adeec6b3f2f6",
+    "sha256:bba6cf30b84c38a973ab7cc16620b595c0fb07f08fdc829cc563b96e257c9f1f",
+    "sha256:1f89dc8fbf5d1dec12ae99a322d153a59f293ed00a70328327ec2955328f1251",
+    "sha256:79f0d6b9f1ece1952f09318e5ed26612fb8beb8f2c4969e36fd53b5ed84bb007",
+    "sha256:ffdd700d65e3306c30763b0e1cb6f91ebb29e1293fc3ce749e1539b2c84086fc",
+    "sha256:489b118f203c0669db27bf2b143a6f9a1332870c315ca7ddf526533627077388",
+    "sha256:67cad80a120801651ae386047f916253952066faf6138a41c372c7a1c72a0b92",
+    "sha256:1405ad4c69474dc8464f3b57d315395a0b8371f7f0e46a1b5cf45bd095cab784",
+    "sha256:7aa347da2dd1e1a0fa569991fd83831b46dd297bc1dd571b00c1320a1279493f",
+    "sha256:4c113886d4804151131153e45f1117ce2d001eb449e149360d5de57dd723c36e",
+    "sha256:9026eb36df1002cf550f5f333f2f244d4ca49f59353919badbb3237790172a4b",
+    "sha256:048d1ff7623abda42160ccf754a9e3d12014da49981312294677edbc4bde0474",
+    "sha256:6061142a55b13ef95466604a8123e31147428c6e3019d4fcc8444c8e5c27c1b7",
+    "sha256:4fd9a3016c65ee3bcb9bbf5c158bd97bd1f4a9ac40e718227b89974450d7fd98",
+    "sha256:2eadc24aa47f42a4a39a39ac2d77bc3105edbccaf4cbcc6c4ec1a8ced9f544a3",
+    "sha256:0d2528d91d08a8545a39f1566801e89f442256d24d71cb56f3d38a332e1f5461",
+    "sha256:54a943783a75f838ff6838f1fd34ff7393a528d7153378fa5dc768a029914c1c",
+    "sha256:fd91847bd96ab305b63bd87d8933681a297b7f73c8103b486a9f2be60d02399d",
+    "sha256:4a5a30281df5a38f5ba02f9c635c28777cf39d2db34c07519d27db1b0db951e9",
+    "sha256:0e60326eef5fc9dc25fa8fed73efe35748e15eebcb317bf8f29a43f868faa46d",
+    "sha256:e00f4f78d8f473d503c7d4d4626957c26b43d3612511015302d79efc1ef33eea",
+    "sha256:d8b9840842bfa8edec2f940f32932ea1ea3d3ac63098eb8406389141af3bb5e2",
+    "sha256:c004a57ddb04427c8bc8efc74fceb11b36b813a085756ff0fe168d1b1a4753d9",
+    "sha256:2a2b471d03eb03209714bdaa236f51591443870fdefc8af476b370de3c103f64",
+    "sha256:3a36a054c5e7037db5d102ce33a696fa4e8b0469a4ec565d40f973abe6db03ec",
+    "sha256:bcb0cd12870f458b6431a37853348917eeee7dfe5e4cba5cf7d272e4b29da046",
+    "sha256:974e264c3bbd784fdaeab457994a0b46cb8329c344f570e558a6f4599de82ec7",
+    "sha256:93877d628aa24883a7902d69a6694557d9903f21370a447b1448361f3efb5610",
+    "sha256:7fcccd7a10fd87f760ccbb5f9a0523fc3e1e0403842a0919fa327eb64f8492b4",
+    "sha256:77c786fb8f9ceab8b4abcdad6116f59dcd620a788b21c49169873f78cc2d1912",
+    "sha256:9800c5bbfc31a99537e0b1daed60f37c1f599656f5839562d689738c3dd03607",
+    "sha256:27c39c791187b9d4c9863723d220032d74f311354dc36857d63708a5a6946d2f",
+    "sha256:d5d673f0e4989d5e802177dcea3367b8a9e6ab9f73ece18de7854b4aa0130c9a",
+    "sha256:fe1d501354bc31bc8c2390c0ca2c31db6c9e8bf6532ef5c933962362c20619ba",
+    "sha256:17c9a900de59bae6a572b664bd7311c7ddbc64d6063144aa69c65ce581d7410a",
+    "sha256:b2cad2691a08ac6727393a0a67fb08153ce70c2d1077f72a0c9d6980277dd229",
+    "sha256:904cc6ba138c0b8b1089b519543e83ebc24b225936b0a48ef82a3e109d5c6beb",
+    "sha256:2ade96bade4eb91beab9795f21691273d71d5662dfcf34863d7f44cf91d58316",
+    "sha256:aa3877465083782a6a994bb38e6e82b3d9fb1d31d7d5e1dc5dfbe00429d380c5",
+    "sha256:bd028ede53e367bd3c401501583022521252a96eea5b0e4c09a89615c4a88f42",
+    "sha256:901156bd0838fff00c8c96c66869aa7b67db02c7c20ccc7e5af1475295763e13",
+    "sha256:8428cd824de00a590c9c4095cc968922d58b97b6b64b1c0889f7ce9cf8011880",
+    "sha256:f46555a7eec3504ad0c64c5daa4bedd896d916229c2dad2d9d715b1781c5c2f7",
+    "sha256:9aa25a59ac9132ebdfcc53580b9a8827225af08f0db41f95e4353dbea8687026",
+    "sha256:309512fe3570b4604f67f7703f3aa7ba5c0b7c0872ba9b7f86ba4a234ae44600",
+    "sha256:238c3f91f546a2d9f748c2e9e640b58d474c10f71d4046c78495367e658cd8f4",
+    "sha256:1d4ea3bc98def135daebd115983c100191097ecc381a086e94ccf66d4d0f5ce5",
+    "sha256:2fa67befb3ba643156f6b7f05f81c08bf5b99160315fd79c4f8845913b00d012",
+    "sha256:5bd012227fa3f39fe8f45e9a047984bbcf42aa29a1432c2dd23161de5c82267c",
+    "sha256:e2d72a19ed5945f979aa15b119b619ff24fc9ec5f36915b899eae76756f5d8fd",
+    "sha256:88136eaeb3203c51ab7fa0cf96a4e836629ff5ba83bccf0757f1023329b002a0",
+    "sha256:90ed4cb6dfe15b9aeaacf0d4a3d51b699a8308f56e1888facb4185d5d9f98233",
+    "sha256:590344c57906f8aaf0ec8cd9adf15451911d75f35b29f49f37e59d6c60ac3be6",
+    "sha256:7928b6492e98dcc413962617d5b150f581ffe277822a22febd01eeec42179fb9",
+    "sha256:b2f27a9b38d706c479395e19110da15ec43387b4003dda11a2549341deb06d1e",
+    "sha256:2b3bb08c941b9974c8d9cc44b062b2bb895a4dcb48b88214d1191a5773c8962e",
+    "sha256:b648d428f99a206c8b20357a317247e147a66f5c58367aba474570ea8e72b0ea",
+    "sha256:3cd7762f7567bd9ae185b259996a7a0f4c3b0e30de26fd1ba3f7dde414405771",
+    "sha256:a9891bb55ef631518572b3a9239ca5b9c6cdce5800155d0c94697bd2e762ecf6",
+    "sha256:c19c38d2dd40f884d2a37fa1a06c323bfaaf044a25ca19a50a34d8d89a36f20c",
+    "sha256:fb244b5e43c192d2aec24e5677222de22893cbafc2bcf0ffaad021480ebb7108",
+    "sha256:823f3fd1dc1b0b2205e1f64421c77bbca1b5b3a92d42ca6a9b87b79d38a87037",
+    "sha256:5802262887a51b48b505e91b9bae2d48a4659001c135dabf7a8acac83d4c58e0",
+    "sha256:b6845367acc04cafacdb5ebb215ff5078e6a721295b1e564d8383ae8c7d2bfc3",
+    "sha256:cb57805fb05df89c615644c1f663e5afd17d685ac6d640987d80630fc3ad6e41",
+    "sha256:962910417e0775eb3445dc373b083d0ca0ea20681e2cc6049b1970dbf62fe2df",
+    "sha256:d1ad27a7da0cc963e4a87f98a37b06dcca8ad87b1e56448eb40d84bdddeb1abf",
+    "sha256:8811c5e0aeb17ee2129a29eb2f0f541ccdda7a3a7b4c25e6d55e3d0e7bbb4251",
+    "sha256:85573cc437b89457881ab447c916f9e2fe2b20677ee432a46db54e9cdd9c0335",
+    "sha256:6fd0ec8078174a3d916f569eaacfb036c73d4922121cd93adc4627377deedcff",
+    "sha256:bcc2d83c59becf8e61e5c027a221b98f7a81874fef26c6959198ffac6430dfcd",
+    "sha256:ab85ea9005f3d0297cfb0e0f69342cba53d1713a4020340a4214907af0a31d13",
+    "sha256:d68bec4d3a458db3eb5e831f2f109ea680416c42a39db76fe2376f8071e1eefb",
+    "sha256:7382cef9f1f0ae1955609913115f90cd36e417aab8b9ee27a5112d250981a77e",
+    "sha256:cacc3953fdca3b772c857d4429d553af9df68aaf54798d81b1b9a84c971bb715",
+    "sha256:70d494902e9046366290394ee25d2aa0d692592fe0a5205887b360958d41dafb",
+    "sha256:64437c2e6d3348ca9dd7a4a44804ceb87451f0b7a820bb0699c4fdfe17ebbdc6",
+    "sha256:a375fe71ed51081f67901ab587697e45727b2797e2fc457f59710b559ab7f0cf",
+    "sha256:1c304cdbac43648d5c40fd79b251e320be27885265730920128d23156d9185d7",
+    "sha256:bccbf096464230202a565cfae99215a1f084242bbd88798f9178ac2f81810946",
+    "sha256:7b59ec4a74927225da9300a6c00b42e918630d9d7e0c7e5ae195ea8a6989c5b2",
+    "sha256:db47f2e4f0974a1d85deb263b144fe7c19b581dd0fdf354bfe3781e3e2ebaf71",
+    "sha256:9d557b96ffa9d86534d5889fe659487945f2d9d779a96d92db31c53e9ed204d6",
+    "sha256:c9caedd62e8628cdc41d35cc06cf47aa389829212182bed9f4a85cf483e5ba1e",
+    "sha256:0ccae31eda76da512abf296c1c5db4cf8951d0e71cc0a178f389cd89c9745337",
+    "sha256:47b9935dfe20a501db3f442bef11eda4b3a402071f73789d7edcabe623d27af0",
+    "sha256:90a9783eb5cea4f5ade588f5f946fb83a722f2186758866843ae4cb2db6b0cc0",
+    "sha256:28834394edf8afdcfea29907569d83e3d58243ba76ab798e43aa9d560b0053c6",
+    "sha256:73950520f32ef8d38ac816170fc73df96ee2664810c10a63e56dca2c61798f42",
+    "sha256:6beff6bff24b7078765556b385ea92582852dbac0ac3cfb4cfec9afbc3c072c0",
+    "sha256:c34c8759d91d14249a3ed55c62eff4cdb3fd760198baf0b4cfca6c2b25ad049f",
+    "sha256:baa29e5afe4463dbc55c938e23079d1c4a0389aad1cbd945dbe23e837dc7c345",
+    "sha256:8a9801312b36e61cfa133eac186b30853521c1b2191a6410015d4f9153414476",
+    "sha256:e02d964d75a6b4e7223e957a35093380b04d01899425ce42b3882b2cc7a2d871",
+    "sha256:f25fbcb3c0a680fe29b06bcf11f70a5a869486787975a781b5fc9e2166816515",
+    "sha256:2c5aa8fde05f976aab24297bf022bc0a69483ba9498f55b312e2a8108becfab9",
+    "sha256:c6b7de55cdebb7aeb154ad8b7a558ccf7fdfe329c615742203062881eb50fd1e",
+    "sha256:091897739dd55e97b3e64971dc9b71b4951e5eec595a0c3385189f443bc78c7e",
+    "sha256:7b819b2852f79b77d668ee41ce3322af4c8c5369955d9cce1abd282dd838de0e",
+    "sha256:f050296b9aa1d90e554d60fb2bc0ab5f684fa88cafee47448239a2241c6f9d04",
+    "sha256:dcc4b3312b7405a1453281c63084c0eea411dd1adb237703a8d45533e1531f48",
+    "sha256:889c4ce6e1bb1695e87458f1b7e8486dbad49ede631ff078aa81589b8561a53a",
+    "sha256:3d38426f2bd3ff86a5bac6571e6c7d911afcbd81e2d4e5374d352da1d825eb3e",
+    "sha256:d12bb721655e223157187eeffc320bfa43dbd127b993f535fd1d3963706a670e",
+    "sha256:085ee33c14ed428e608de819ff611ebd73a832bde1129b96a125178cd4fc6d65",
+    "sha256:f3b621284baec6812fbbb6e1fd73a2640510a8c7667d2c9a79d09487dc7fd6ef",
+    "sha256:e73e5bf29d904ee29dca98e62d0ae3ade093f8a1528d4ef096c243ad5d8b256d",
+    "sha256:84a9c4776533f026dc4cfd516cd4c3617bb7b7daf57630e552789461dfc15237",
+    "sha256:62aba19aa7fcb7ecfa62e49826fac385541ddf538707eebfdc65b8389433c924",
+    "sha256:31873f81b0d10b03533979e245d33e6d7fd750983c33ff49c5d1cbdf4308a02c",
+    "sha256:9c734f151b280e4c1d7c7688ee1c140d11dc3c40d991470e81e288e236dc6a24",
+    "sha256:cdad81c07db6d2aa50e42e06479f734256d08154918df74a9fb9436c1cdfb5ce",
+    "sha256:d4f10342fc89807f03cc54adebd28dfcf3b22fc866ea6b73c27a4023f14c4824",
+    "sha256:85ccdccb063dde13aac3586ab1c2422c3e8f131d8f8baa643cc6e859f6300202",
+    "sha256:0b85cf15c7846799047b058b4f55bd69aaefea287aa8e5c382c7e6fb9f91ad1c",
+    "sha256:9c72ad9a7e710561c37c263bda3a6e6b6d207cdd7d64b724c2c59d147bd12751",
+    "sha256:3f6425ca96b7651210f2bf7afc31ffcd4b05f6612f50c6c210f51ad41d0adf36",
+    "sha256:083e280dd47f49e06117018493fe29b9b1a1f80b60cd57ac46ae550f5879eb75",
+    "sha256:c695729633d8631039b6c7af940d2d5932213ff327791116dfb084f3036b5c62",
+    "sha256:7a8b73f0dab7c555deafa5d30922bafe7bf7cc007d4d7d15b9d719539f194a43",
+    "sha256:a7cfc1214f857ed78f9693b9e2b8fca144faf5fcf09a48323bfb7714f151431d",
+    "sha256:8c1d106f9abad78ec74c4f7362e496698b1d9f655cc95892812bf0efda4790b1",
+    "sha256:19534aee02cb493db4a64b242f1d866730f64484d979faf2b14feaff68924d18",
+    "sha256:5917ffb39b226c79336fcb0f6996a80f41e1d7d25c66fcb55305caed06538c81",
+    "sha256:87b7d4f7d6d520d5c719f019d0f6fd3567b08d337aac7444961b9c6059206edb",
+    "sha256:c32f52431dec223a75cd4c763772671dfec30e7a20a530d6b4e564028cf80378",
+    "sha256:b0ca1a71e4401ec088bd8ed9de90ceca5fae2ad8090086f12730502d7cccd789",
+    "sha256:b424a81da6dfc7da63a52ae451e942bd26858fae1bdaf9e148e3fb47fd8f0329",
+    "sha256:5d471eaa8ad0d644b1b5e07eddb5539d1a4c7e5445a5e502fe06340d31bd5213",
+    "sha256:74ed84c6dce822f94c74c40fea22ec03b1a611db05b67eebdd30a27900eeeac2",
+    "sha256:643505cfce2f336b670556e9f8076ff5bf2f752c0da7b2e9edd8ba0e85d38f2d",
+    "sha256:434021ae016acb179e4aa3b1ae5c33ce705eb13312fdfcea5dc6046ddebcd6d5",
+    "sha256:7947ca38bbb9ddec8f1697ec6f21632945780f336557b8297c9e4b189db3c49d",
+    "sha256:066d0b1be33af193ba4267ce9c92fe76abd83a1848e5e35abdef539a9dfc3c86",
+    "sha256:31360a19ac2ee6f9ccb4a0b80af1c5ca645a66e86a97d137a370a2bb8d90e5df",
+    "sha256:a6e870089c29a0c9d901bc88bc54628c1810fef36f99af85bc0ed1e46e905c70",
+    "sha256:07344d1dcc9b57081a11eb394dc54ece7c3113968dee65e8ba661689ba68ba31",
+    "sha256:85fa16e15b33263ecdf72cd569404396d2749749ecc391a1dc530aa08d04683d",
+    "sha256:40d1af6dfe0d008605b71a786eeea189a2ebc61d8742d69d93b0f09622674bc9",
+    "sha256:4f88978b7b79a57ff2929b52e3326101237bac35c8af1a63fd54822ec667a022",
+    "sha256:2d3c3f0f1f6764e6a6d587e51c3b3fc07bf61029f1a4a12f3f51fefae12ce2cf",
+    "sha256:553b1628667c0feace3d98fa3edd676b26cb14772460d5d5a946694962efedee",
+    "sha256:4a855f7a8a5c77b084dbfa6f39dfce89371279e6106025754fc4d775ef9cac53",
+    "sha256:f58b06fbf012f072251ea54d42fc3ff244a50f49c82181a1142a2e6eb72bfd5d",
+    "sha256:53753d8d8a04e5ce0cd191d4b19116af5e76dd73ab18d11cb51788693a1ab0e8",
+    "sha256:cc6f2b88840d3bc1c11184a92ac85d76d15ffed0de6509d4acd7af36809cda40",
+    "sha256:b84161757e4a9cde778a661bf85777d05dcd54242e5457f6f5749a74133dd226",
+    "sha256:69913ff91baf7cc8e36c7e7cb71f57bb5b3cd43941814cae38aebd364310460f",
+    "sha256:92307b31554afed2588165d2b5992f66a2cc30c775d85a7c978421696131ddce",
+    "sha256:0fbec581ebbeac5e84754740c584cdcbaf15f638e8e5a4465d0addc1500cdc28",
+    "sha256:db2f31b1407b6e7793dc7cb3b932e1b70d779683ab2ba0e610b0e8c1eccd12a1",
+    "sha256:984f9173f30f54e540d53254b07225d17b010297051cc574e5ba5c5466d514b5",
+    "sha256:0fc9ba9fb293d62e7f592f5e2e2549de05754d9ed8880d29b4b0147cf35cbcc0",
+    "sha256:7e0c1d05b0707e33b9aab013f8ea4a8e00b63f896928cf2477fd3a3ae9d9ee81",
+    "sha256:7835633c5db25111f73f98a0c4a69f185cbe9d1596b092b380d51527e640320f",
+    "sha256:fc825e126558dbe687f7029035ed0d9f75f0c5d820a6ab351f38e2cf8f4a7538",
+    "sha256:6c8640676fb933b46cedb13406a70dd0d70ceba8db66aede9d34d07f222c0538",
+    "sha256:a89bb31ba1d15a3d6c602ff69fbc5869c417a047d12632134e1bfabab27fccb3",
+    "sha256:49412faa242f552e0b9ed172e4407f1de42dbd4c6df6341a18243654849786eb",
+    "sha256:1b824bb479778964e1386e049e0d3d98fffe842735c047bcadfec39dffcc1c47",
+    "sha256:cda2b9548f1ab41074a668c0dd4259b9c498032023492eb2f63a95ec22fae7f2",
+    "sha256:2ddada5ad4110672e53b3372baf9e6e0bf24829c41a59c45fbc9fd6f840c2a14",
+    "sha256:95edff446ba7e0a988a7da35601fc76eb3d1435d13dc17336665e4adf17023d7",
+    "sha256:fddb0eee136b9eb48584245661e545f9e3db65a7f3dd853e3f5fd14607f686da",
+    "sha256:33384a9d0355b06ef1954da84b1627252e6b0cbf8df86ca244de8689406a7ecc",
+    "sha256:2d8144a4beaff2f45e0944d1bc2ce3f7f9589078633bcd87788382fb7e335d14",
+    "sha256:6f3aabf95b8fda2212e2663da082c7a30c347ba05a43d38acc2fe89db3e62492",
+    "sha256:33c6f3350b6b2cc49294bdd49d1ace34d6fd800c2cd5c8e432115f2b129970bf",
+    "sha256:a7cf7b31dabffa76128978ca079d3d62c5371a383a3b9b093948a02fbaaf2965",
+    "sha256:031b4e734797be037a4ad83c05faa257df2f50192102f0136ac37002723a41fb",
+    "sha256:d02d5acb1c7ee304cf3ce40b8b782ce1aba09a97082931c6ead2429e8f62f69b",
+    "sha256:f5208bd1eaa545cdcdc9d6b669fc2e15a51c6f3d5414453a4105819572be7fc2",
+    "sha256:cf919e2076d9fab5326b7350d7dbce1acfb4567c4e1dc522703582df612547b0",
+    "sha256:bddf72d4fba10f0d0a0af7fd1d759b8c6e4ebdea25e3b81fe77841f97bccc984",
+    "sha256:9b536483eac1cfaa6ba2662c4ab6b143b449c126d9a9b50d3c6739a0b8b312c7",
+    "sha256:87e906854dd64e99b4d4148fb757bcfd6338bcfec861fb44dc26429bef534f89",
+    "sha256:6078341236153dbd2baef303c4fccad9c96139b62a9f9c3104e5ff93c4fcd98a",
+    "sha256:160022f94f860dbad18361e7698e037020e7a5168d347c0210a272ef5b33e018",
+    "sha256:77238fd45a92ed928c6fd7f7eef754ae2b3e313e7a5b12b44ce7bb921049557b",
+    "sha256:03ab3ac1afd44141892f63619b2b30052a787e624fed6491391491cff4c48b0f",
+    "sha256:5faee40638860e6a6e71178b42a64d5f3c9c4cbc79ffa5366d1e0018be8b02ec",
+    "sha256:21adaa0a7e7c879cb6d6bc4f8385a2574bb72e6eca9d0a50c7105252b03c815b",
+    "sha256:8338b0f6614d95c9a88be3454e3d2e4e996d1d48a6f9f6cf48f03c8423670d38",
+    "sha256:1f12a8fc096f58c1d8518f4a4ad3b52fe30ff77c9ef42c33465ec2e8cf9bba3b",
+    "sha256:7d1458b0441f6d4e6577ee4a84ca99b5fc58a83fa0c1fd10060492e3f68c7adb",
+    "sha256:a37db1d662eb39757025fc9ea0413739852f885bcbc2b880d2a01ae702537f27",
+    "sha256:04748059a787fed1d13654323a81f5e05d4730cd10118498852ba91fc23d8df6",
+    "sha256:6d8116f41358881fc4ee5fee5712ce46c00a3405554ee2997546786a40ff08f8",
+    "sha256:8618b4c18c1e1a954aaa8087e916de389c5aab16dc15aa707ca7d1173bd07a9d",
+    "sha256:8876bb4981fef656a0a6c7f1e29c59f367f7c2ad59c81e1a82b0924f8be9fcb4"
+  ],
+  "scope": "本地四船对局，共 382 次全场动作。12 张原版客户端选帧按红船已执行的指令数编号。方向预览对应下一条移动，省略动作补间和声音。",
+  "client_trace": [
+    "sha256:259b84d7986b23c2a596df4dbcf2685832a3a73d30fb1faab3f8729756381351",
+    "sha256:8b938e076aa581d34acd667ac2dfba932b5a94409139237f67872fbd030541b9",
+    "sha256:c6ddaa62b6d8b91bfda425b229cd1121eba2ccf5824d3f337c35b8492a1d0d44",
+    "sha256:bbc2299a0375d8a902c660267bcc71b28c2e34a8816a1b7674889c4a6e185eec",
+    "sha256:9f9e2bcab111549e21a82e725b00bb72c86fccd4df205c84594d8e34ac31a707",
+    "sha256:199c687d7f161d2c92e6fa44ba977681051d66f9e111d2fe31dfa512abde82b6",
+    "sha256:dfb78d43b76120f6c5ef20acb5a3a530be992fabcb89c3c41cd7ba1c6015a86e",
+    "sha256:4e0eba87d39f3724c7e2a4e6c6bf5f4626b5bc358b0d99f1fd09f8cf6f55672c",
+    "sha256:c28a5b1242b0e394e771fad548d2fa2645bc84aae683e44699d19bddc8bcef4e",
+    "sha256:51cfeb2d5c5103f5e3f7348caf3ad90ea303bd6af79204d5e0453cac939730e4",
+    "sha256:d3cc0e31c294e26e96eee8e837cd71232058c32f1e45f79ab363c4f6da51390e",
+    "sha256:a43483de9d86bee58e410e6eeb34f31aa9ad1425a822f17c149b65f440276d34",
+    "sha256:c48d036843014ed75b13e061f6b1fbc2bec1caf62bd740d371f33f0ed6c0a628",
+    "sha256:df9d6a0adeeecadd15623ca5aee600f821acd77ecbae2f03bbdde4d0d30bb44a",
+    "sha256:01142ea8764a93cb9165ed85015556dc3c06d5de9c67ab1c8522e0407bb0d3e9",
+    "sha256:1eb13dec02082e3245f9ddeedcadc6531540fd79b1f0fe172dab66a16f26dd7c",
+    "sha256:4246147a52e918f9caecb8f38b60a10aa0a2e59c83561e5060a28897b54d310c",
+    "sha256:3666a29abb265898e40a4a49cf8a565df5928fd32ee843cbee04e29c969b4656",
+    "sha256:293a74328afb1fb5e3b0e2eea61ae67a51f3b2bee52a8f624f9601a26ac0426f",
+    "sha256:8fc56a2c7ce781a39d9bc07218930ada6e1d1f9a26db38c6900e616e3a3b9c50",
+    "sha256:0fa63883f2e60c6ea30a23dd296c9a0400ac0e998149220df0e8209022a35fbb",
+    "sha256:16e11aac4e83aa61c3c5620af6afab60f84bb1890af7842ca4889ec53abb721b",
+    "sha256:9f09b5b53feb9979131176724b85f70ec02309db9a1219957a574b4c9c3cb247",
+    "sha256:ffdf5bff41334462aa0ba33f9decf461d106418786b7715edb7443532aa8eadc",
+    "sha256:c47216e494e09ea589f6e617d42499618961f66fa358cd5232225f5ed0d4808a",
+    "sha256:f4fd16ec3b4e87b2fed799cdb6f6111fb50c38b7e8eed0c13208941a6fe43eef",
+    "sha256:074bb9149066a1f604c4c4fcd2419c04d8fd1d6546c6a2c2a825cddd0c512eb9",
+    "sha256:0b0999adb5a2e2000c94cd2d30cf8fe68fd4c018e3e82f47d966cb60a694a489",
+    "sha256:416f24f9aa9f2443a6fd7ec9cd7b48518ed1e30e0efe3f1b8fcde6f16e96e558",
+    "sha256:26856b29e81d81e2e1f13486feded9084abf81d35eca9968038b53cbaa856f35",
+    "sha256:27c78ebd97180b726db87fa7d1a231babce0b356a6a0c2484db7f2617cb72919",
+    "sha256:c0c9a70865e6c7db33f31f64982929bc36d5b5706fff43f2ec4eec937f23d7d6",
+    "sha256:83440af62470df337505c133c54ce2b10d4ade07c786d7fdf674098e9cad446f",
+    "sha256:a0d4dacd8cec7e3a53de99a08e509312e92a398375cefa84b208d8e6d82965a5",
+    "sha256:fa3389be88445f4ff28e399e9bbe9f494a3fd94d346dc66f700d8c77cd2b7331",
+    "sha256:9acd512ee688d4f358b011bee23e60fcfde98435983a298e4680015f61e7b217",
+    "sha256:b5927aa7028e344164645e85120ab5caf768e5389bb494301ff61b04adce9601",
+    "sha256:3679ce6cb37ff3f6a2f65dba3b509bd7fcc2aaa18730b359b899f09114a65507",
+    "sha256:18f9850dcfbae5d08c7415a8c2cd888c73d5ce881b2bf791027677b7343d26ec",
+    "sha256:80b8c71d6df7a82907f7e5534226a45873f4ea3aa2e9504d6d6cfe8cb6002ba8",
+    "sha256:0ac7cbb5bc8afffecd9a258076032c5958a56e0a227ee1ce20a46efc9b6271be",
+    "sha256:2c5198ecc63206011e5a79c1def4c9567236d2a18625ba7ceccd0bf49d21ca12",
+    "sha256:29671e7ba7c88b39cf1f3c6afee1c4b01fbf2b40c00e8b529caf5a64ab551e13",
+    "sha256:67d4a6c132f4fc585be967912b147d0cd458337616a448f87fe9fc6291e82c67",
+    "sha256:776c91dbef3dc389d7cbbc496e9c59b44ccc8366c932f9402d711fee148c27fb",
+    "sha256:c65bfaf9d68e9b7a03edaee2d3d579748a581e2cb4f5d71a907079b79f28f11b",
+    "sha256:932f495216e5fbf5f9c83b79c5c966b7d8c18f59dc89bdce0ebbc1bd2e508ff5",
+    "sha256:9a0d1f4b372904a07b8c123f40db17808f11f7a2bb14bff3da7b713e1126bd8d",
+    "sha256:d011e2cad3c8b4271c51ee958b0812d1d51465749817146db8d7870067ae4796",
+    "sha256:1ea4b18deafd774f59279a297849e99dc65fed13a7bfc7ba7c197d0f5045a9a9",
+    "sha256:b923130e6d0962f6d3c7f3392b79b3ad222d6a201f37d02cc501fd5e628b54a3",
+    "sha256:b65fe301d6b822732fa8850d83968763af3afa339c7e36df0e8708f9fcc6d729",
+    "sha256:bb8ea5d6f824860be3326517f0468357c86ce148a2c5fd3b9808fb102cbac2cc",
+    "sha256:a86a35df94d23702efd6c53c54b061f3067510cff0f79efa2cd55e6a4962d4bf",
+    "sha256:d97cd18a86dcd89f780e6c2bf3d1d614ccf6f2ae9c345ce8d80c283b9a55c343",
+    "sha256:67f1e58d834aeb0d3e1beea89b9654b8873ab037df3aa5ae3d08946f352adbc1",
+    "sha256:3d9de186bec9c4287c5174eafec08f99e9c8c9f4ea577f029681199993dfffa3",
+    "sha256:c53be408365ecd4f97ef51aec02302e3823b84a4732de41b59705d157ee05e1e",
+    "sha256:70b149f539589a5a70fe382e299b3cdc01a911c68da472f0852a2d88d13fe3f3",
+    "sha256:df62edb74e64d4648e486f9b434f2707ae54430139da0c4615431d4d8447eb78",
+    "sha256:3b0e659a23cb178b43c1568e69a4fe872a6146c56358ab2871cdd84c288e1361",
+    "sha256:35a2465361ef63424b5d415152c4c9d32b2e7c1b29cd7aef09cb3573628f578e",
+    "sha256:8cd931e1202f7aeefc8d2be0f1793baa07d344ba6259ea780437997f0b951925",
+    "sha256:d6185436dc317bdf3b52510fdc65602eae6c50a2c366017a19c27d63eb17c7e9",
+    "sha256:4fa46565a285633ea48c79b44d28a223c55e978b63f28d55326803bc8c8ef565",
+    "sha256:2f862424fdbdbae5efa448b4102e92caf311f25350c822a9ac01865270807dac",
+    "sha256:67939a43fb1de0a7e420927f643e2ff5bd7bc4f0ed702ca55628f22e5bfd2d9b",
+    "sha256:cbf4a68506438e386873da6fbe9cd4f5e26bee6c2c5f832cc5002e4e865980df",
+    "sha256:14be307c6b88771f7fb1dd329b237a7ec77f0b7528a0092b70a7c15aaa1a3a8f",
+    "sha256:5e06c7760f0684468206e08542b1949c5e717ae743d369bcc1cd0db0197b162d",
+    "sha256:a12ec0996e89cde76dcb34060a6a8af7928e3119fd7f334ce314a81ccef7e8a3",
+    "sha256:9d79cfe86372e3999a270d1c33dcecd8c5ee7018461ef9f243643f7cf9b558a9",
+    "sha256:5621b3b92b5c6cbc2616de68beb95dfcb610ea90829eb14ea734b43c8d74a720",
+    "sha256:867a666a4c551c09e20a68015c5b3e0110e4e0d8c4f1a08e71535b9e341acf1f",
+    "sha256:54f4ae76636ce4f75662ffa948816d155530d4293d4eb97870cdf361cc78a2f2",
+    "sha256:5ae7affff80a9f31ecad7aa453e45b6d342549c0eedcf9e1060105dcf544bfe6",
+    "sha256:04ab9f9009edc30973918959d248747eff787d0c6f39720d63b3d195ac87fb83",
+    "sha256:69780b53f53d7ce2b441a228761b052b2dffdee0273ffd2364963b92fffb1cfb",
+    "sha256:615faf01958ca1f2957cbdb8932b9805dc4a4dbaddc4ca191dd55a198455c82e",
+    "sha256:1c42e1a5a4cdbbb90aecc84962a4e48839ef93b3aaf0440af53b61ea490fb760",
+    "sha256:bf80dd14f3fbe9991107f07bf736d4ae7a3e9f018b77e8dc69781df021c302a5",
+    "sha256:1f14866475eb406d41cd067be72da77ea60233f4468710b8341c528cb44a01fa",
+    "sha256:75a1471467764f2c9885a6603102eeb437849ce2984de35b32ede9735d85fce4",
+    "sha256:14cdbe2b8460b84141ca3ac20e7b07f546a1fbb370afe41b7598397d90547a60",
+    "sha256:32fb9334061ab9062915d89d813aadaf233354b9c78345672b44a5069c6acb05",
+    "sha256:b69ee3a63ff014fca2fbd1dc4be893e53051092b31e471d05e3847bd9d506ea1",
+    "sha256:c93924eaafc74a9315240a2b6112c105d1c50198e27cec1257822fd27834cf5e",
+    "sha256:b90a0beaaa474cba63f7986533b210a9661cc06ee2b9ec1168ab08a9a7daf2b0",
+    "sha256:a0219041ed8d7f8a76a2cc9e4ffe43f22ee6311f7d4faa8fede43c665636ec6a",
+    "sha256:5cc87602130124ac662ef9f05547a8f9831195ecea98dfdbb96bafb6ec821eba",
+    "sha256:f5cf18e0ccf5dc3893c5411dd2016c695a59de4a663c0af699252e4adb7a0f34",
+    "sha256:dfe1effd966dae12fce971237d85991a5d20723ed7a768828334bc3835940118",
+    "sha256:411765799888c173203c3632c21b8c8408c5584894eee4064d8e0fd7572b18e2",
+    "sha256:6dae9fb3b8862d8e5c246a60563cf63dca2b30e488bff34d7d703941689363cd",
+    "sha256:a29141aa51722bd224ceeca073c1058ee428b03fbfee90ad76e366163a80c2b7",
+    "sha256:52b323729f065856c68f628f9f0cbf09d1194bab8930f3e9ce50a742051aa067",
+    "sha256:2ed521e2af4a9c1cd1e9466b45da096256e64cc9e03cf16acd1c16b97262d469",
+    "sha256:17251fd0c9d1a010b8aa193aedeec76dbc4e92a01c0a2c1ce1a1674caf083708",
+    "sha256:5379041824ee6caf574054f4fad24f7a724fd216068ab3cc6987c4b30f0c94fa",
+    "sha256:be4a2af5c0507636a669d81787018b86ca2f2c4bad591e661ee70bc35a5e222c",
+    "sha256:47066077f8c0cd1cf15e5fb046c6fe0549708d62730626dc42e6fbf903b3cee8",
+    "sha256:7af4e32dce7af9cd8e0968535321dfa5c619d74c751b3b1faf44ce926688d673",
+    "sha256:c49cb818641dc89d02eac76da63d2031df85acaf690e01a98468fcba9ff64cf3",
+    "sha256:fcfe0abcb26642147159e8d9c2cb31e6b6866df262e556936abee2b2a6226aeb",
+    "sha256:d2ea8d57096e6259b9730ec742353e6263d74741562e8277e1ee00534dc3fb7f",
+    "sha256:111f3c6e914645fe4bf5187fb307ffbec1bb8168278bf3ace43c59acd58dffd0",
+    "sha256:f45cdb35acb30654290cf84e4abaf999cfe1344d1e7a94bee650d03982af629d",
+    "sha256:e11c2af4944d06097bd85a8a9611d59ae8b1a98e3addb654c312dd6cb1027b09",
+    "sha256:a44b542274f79134c405b587efdc5df9ce5e84fe85311c396a5187f800a89584",
+    "sha256:71f11e51380a431e1fdae1ce287e0691045c35f3a1564cd0fc967423aad8ac9f",
+    "sha256:8ca4679e7d10aaf89b7b86b99b21bb48662c9ea2290bc7493199a7d9cc8b2ad7",
+    "sha256:89909e65afb0ec02810f1f713855eb31459d901c92c8a7400f0ea6ae40587a86",
+    "sha256:68fb457b36f6e8ffff8b5106188da6f57afc2d436b1593af67a489e44450f952",
+    "sha256:2f2dff3ea4616e9bb2cf441d1edd82ed950fb41041a1c14d43eb95174c5dd7eb",
+    "sha256:46cc84011aec52f53dcf592325ef9b2e5e9a24e88b09354c8c96d41503907401",
+    "sha256:8fd7153d1c02e3eb4038e08be91b9747cbf027885c88c2023d616d5ef4355d20",
+    "sha256:5ff55544e1535fcf5f5fd18571d001eba07a0f89bb1a3329f1ca2991135a1d11",
+    "sha256:d9a753cde80038c6bc8248b89e1c927ccce8b6a9a921322a338b275f49f2050b",
+    "sha256:1b87cdcc794e1acbcdb38ea8fa6dc061fb280aa2f6d4d40a26c180d98b03d313",
+    "sha256:8a7364711c90887bb8720047ca48b5707dc9395e5f96ca9fce39b3dd0460c9c6",
+    "sha256:1298b456b492e199d14dc8ad8339c6e95f0138cc7f63e47660e2bf4ca9ce8b5d",
+    "sha256:fbba1527bddb28a6b9003eed2d08744ea023593023e5cae91e628540141052a1",
+    "sha256:0a9702c02e885abafc365de4fe698119b9eff682abd0429b00d7e07831a54f1d",
+    "sha256:d59fc1632147cd14c27d2e5178ed268de56f68a83c6635a31289c7cb9bc3b80a",
+    "sha256:5a89dea301c14628fedb21fe8a1fdaf230b39f92b7da26b3154b8e1a2ca3a182",
+    "sha256:1aa857c58c65d3aca627e9ca5bbef58db65272e04f01e6d6a83659c1db703f18",
+    "sha256:98350c8e28e62e06b33e45b0cbe94f4b6ebb0083f9acb4f450c38166b8fe22a4",
+    "sha256:d266f6d5cf1f90c2e32e2bf1926dc0effdaed4888d8e5f1945c3a186c86dc871",
+    "sha256:fdd5cb6d00841155ec0b127452bc4a99f6025932fbf2328e8773f89d0ef9fbe3",
+    "sha256:5e4a5a9be04986965ce019be4264d50b3068b88be46b5eea65f0138244d6ec99",
+    "sha256:61a9f0c80f17d138576e06cb96be39ba1890faebd7121ef7ed7b744937f5afbf",
+    "sha256:d9c19ea0becf4e64945533af835d87d3f2f6d58388bbe710dcfbaac399fdaaea",
+    "sha256:fa8e7b7658d3502cb326e2dae0a255acbd17b5db94b420fd32c8de60df1472a8",
+    "sha256:15efa8eeee7a019de4743adfb83d04e4782783a1ee14b471ac6eaec13188775b",
+    "sha256:6780687130a528caf51fcd90a368dd0bb82de288ced5d8bc5396ad0c25938462",
+    "sha256:c9338ed8b2c6e03d99d339c89b63b12b93534a4d51727cbbfdfaf37464e33203",
+    "sha256:7825d953bac421ee9cf78ead382c7c7432e725615ffcf45bd3355030e93d8f2c",
+    "sha256:3c651824eb8c01a00d4375cceef684a9d4b07906c03ff06f9b532da2da05c48b",
+    "sha256:e1f35f5cd5fec29e2e229e2e5cdc966b305ddcc99152323b410297297164624d",
+    "sha256:9baf36d141a37f8e588385c85e75940aeedf8f758f823a56199f6e6b331b83c4",
+    "sha256:8195faf282337546d3402aa3486481e58d0cbd9275e02859eb9eca543ae6c0ba",
+    "sha256:95633f2911d6a7232698e2abd334f15077083169ff2e3f318654072bc1659a3a",
+    "sha256:90ed04d15bd00e32ea7062dc30197489110c9261d35b92a42248016826fed9e7",
+    "sha256:c5f0a91157805322fe4f31546d1dd26284c91da77c40341c36120b80c9e3c495",
+    "sha256:e637cd2f4c475ed543e3d5352df9cce8d80be2cb1a80abcc2931312a31d8c6eb",
+    "sha256:552b505148fceccc64144becda599937bc0abad9b6cc11480e9bde2fae1f65b7",
+    "sha256:84c9463cea2117bcba184b45baf9a25d100c940a59e2d32818e340e772e47fff",
+    "sha256:1cc7b2281459630ca50571710eb9c4362f16645393e69630300f186704e2d434",
+    "sha256:5a852d6a0e1042e18335f8ce7f6e5d4c0428ae3c7350d63a4c1bbbe7e1cc49d1",
+    "sha256:889b6be44ec9f05e8fc0718f8d77478a30fdb5e35bf02062060f437a2773f62f",
+    "sha256:12bb26a86803aea54ba29a6ed495f2acefc2507750e0b60a4ca5c013fbd05f69",
+    "sha256:2ea0899043dae2437be1c7e20b9188de834839df00dce1c0be1c068084cb9539",
+    "sha256:df8788ebb35e7297dc3b86c6f987f2b1c299526fff1b0676a587d9a3ed8c65da",
+    "sha256:f2147b2342e30923ed97f00fa021ac6cefd62e30632bd9ad1386bee39f496b6c",
+    "sha256:ce5ae70a1098e6fbb5c56c045fe7e3329b9dc569490a5656e2e1b3440569af9b",
+    "sha256:e283fae7e1f8ece5011e7c653801f8217a209c34f29f9acfc117a4c7f6401475",
+    "sha256:eb769d68a5f15ae6702d4c689da325580507618ea4517278dddae4684b408e6b",
+    "sha256:19758a3d69deefc9f16e4437b5b3071ad4f2ce125d1894d1e7d34f4ab68a07b7",
+    "sha256:84b3986aa0491e6909e916e22657e7f758a6e50d2959697898d74f44faf270bf",
+    "sha256:fbb1507d579f974985e4b16d2e1dc0fc53d7b6e1d2412aca6ee75c315e782d64",
+    "sha256:01988c36a9a97e96c446b7330cf61f2a9f8cd8767956ef233c33f564dcb15947",
+    "sha256:f27975584d968d18f6872981c102eb9107eb265add5f19d2e9af8eca6ad422e0",
+    "sha256:56f7b3332acc61664cae5fc96ef2a56793cf61d43ba73c5394a855ddcec833a4",
+    "sha256:1c1bc05917048865477817364856b532a0b2b6251d045cc5e942152d08c62769",
+    "sha256:f6e19e061cdffbb13998524381974d2283f472a3fe4a9f8ee9f455dfb4fd3ef9",
+    "sha256:b58f56d62f9c42c347a95dbe6de89c0a5accb3d3e2ce107a25113a07be02a94f",
+    "sha256:9a24646cde02b37722cb9d58d080e5c74c41031bf6538a1bfb61a4ce7c2307be",
+    "sha256:0b6e399f2c0918e4f00a73a2a25f2538b10d191bace3965327778331e4bdba2b",
+    "sha256:1bc73fbc7d99a06fdf5a8ff3bbb124174fad5dcc9ed098fc88f7cf1bfc4e9295",
+    "sha256:042aa27221ce275700c7bb24306cc740b7528771ab21bd6d4a120b4ed69b39f6",
+    "sha256:be999308358d5a777a5663f58e5a5a0495bb9ad32410c49e275c6ce1acd16a1c",
+    "sha256:7297186aaeaa56fec1783793e361f7e78aeee1b6923f14aa583d17e61ef1be49",
+    "sha256:09efb5140c5ff2bcf6bdcbdd22b2c4e99ac079578761dfc78b526c0ef01e43d5",
+    "sha256:a0271dd37469786a07de135cd467f1feb3e6fa8e695164354126451601956ffd",
+    "sha256:3f36434193682fc3169491516779eb923177e0d2f7adc0ac8f951634e97514db",
+    "sha256:071f19a70805f935568b890e789f8819d21e354c6c91cb60e395d3da9c27f065",
+    "sha256:9dc003fc21324193b7cdaee95a3cd3103c3e60d24eadb67998a3e1a946b793f9",
+    "sha256:ce245d83dfb7c4f3b3baf72df20addfd175bed09a7efdcc3097dba4a6ada555b",
+    "sha256:3d06ba2e3f3ddd371d76cf3573a388a80e4831c49b6241eddb5c32051c681b46",
+    "sha256:74add1db8175fed56d98b1062d2063cc43cc2707f49a497c67ca5da0f2f74e68",
+    "sha256:f069fe12396208eeb1a426f3f78b443c839f03fac67594241d5fb78471e42ea2",
+    "sha256:dd34273db8657ef52abe85e23c2fe163f3efef344b67baae8d78a923a762da76",
+    "sha256:d21e61349100f743cb18eb823d298a113a849b7712cce9d26dd1ddaf780fb6c7",
+    "sha256:ead4160f52cb13d1c0c315ecba2439b682d0b1a5253ba38954c735636f161014",
+    "sha256:b82b7f7e935f8eb657ad8789cf5590ff01518f84e480e9f118a128d24f0c8148",
+    "sha256:b6d5cc69910f1cb56e97e9c9c95c1f994079ffabf45024dee641eec52e6bfed3",
+    "sha256:b823e88ef2774aecc75495812b7df395f182fd3da6ab32f2d490ea402c18ffd2",
+    "sha256:57de1193c489db6c187858ef9a3ef4fc166f93b33b383bde140ef61994d4ac88",
+    "sha256:4b4438d11b4102ccf448e21e6bb066061b97072d9d7ff8e12ddb18d91286d901",
+    "sha256:836d68adf6c2410a69e386ade13d567fdbc71a4161960614ccdaabd435b1a55f",
+    "sha256:b64a91ef099f100cfcfce9db00c8b6138bd218f05902496cdece7df31fa180de",
+    "sha256:4cc8a892b41bbb32583e9d99c9503c68659ce95f25214dee38d4a9ffab08f26d",
+    "sha256:cb13726c2a52baa13f5fa35453733132807465b7e3da70a257a83e12cf5ad1fb",
+    "sha256:42ec10fdd7046cc097303ed4aa2a48cdab90ecc393ee5d8161626142f17baf38",
+    "sha256:8738599f8a736f9113ac7eaecbe30292d4954719a01d39b026b73bb27974d39c",
+    "sha256:4b24c1491417ba45568c9c502073f0ce8ad610151302c9a485d81bb432266e2d",
+    "sha256:04561707db5f7b7a0d111f73c1dcf6be55c8bf08be8f8010471bdd0c2b9d170e",
+    "sha256:4f96d326c1561a9ca01394fcd682af7bab76f2fa658c683c6c151d2e4a346338",
+    "sha256:aa2fba61aa943cdb964080f7de9db8ec7077526e8569ff2103cfda1836fb3f6f",
+    "sha256:e18e1b0c83b91a31f992dc942d2147d2d84b0b4838d00192d04845eb211c32a5",
+    "sha256:15bf700c647ce1ec47dfe9c14b9d334268f07e13f76f38613624b05073a598e9",
+    "sha256:18e8856dbfb9deb5988ba4167a3e8b04cf42fc46c0ac6e29078a5bbb0f6553a9",
+    "sha256:6dce648009c4b971320bafc80fda3f0ec6d1b0ced39d379727b8a95863a5715f",
+    "sha256:ecbb75829baf339a06946aa346d70f094783727ec976c94218bbef5891e144ed",
+    "sha256:20ff64477fa7f63f66d1c89c6ecb8a3ac2dc9c615f5149d00452e4530481ef33",
+    "sha256:efdf4356f77fe8af0c8ffa37ad960d59417f8f0f1ca1c42d171028ce782ae709",
+    "sha256:5c171e63a05b9c1d75620e565fbf2137ddce24f27dade8cf315dcf1ff290dbaa",
+    "sha256:241ae0edbb8a5cde27bb342843a29aefcff5b0666245873e8182ea24fe883785",
+    "sha256:75df49b7a2ac2a032c9fc962c04a83b299ee098ed64b0a798f110cbfb2642c2a",
+    "sha256:29dcbcaa8cca26bf02c3f4b96b2075842836bab8bb591b5a096f82bc5acac0b2",
+    "sha256:7e507665cdf4d233014891b2dcc9a6626143d548126083b24e1954db3c6b77d5",
+    "sha256:81aa934fe185d5c807465408d3389951daf485b480141b0d03d2193596597a93",
+    "sha256:0252e6de39e0f685f5c185e75b01033ac953bba6ece2bb4b458f07ed02625d6a",
+    "sha256:dc5c133b57473296a8f7f3bde6ee55f7ecb838762de5904db68bf871ab6e2df1",
+    "sha256:b79145b0facba4ff45ddab72d9c1ed1dc577e2fa901633d5b1d94bf8329b264e",
+    "sha256:a7e880a094ce9001ff57b79514062f358416018b119eea8c7d266d2506cfdb9f",
+    "sha256:cdd507a7225d0ff1a5e6c7bf5cfab73f8a7aeffec6f10490f2c229c0e0c3d046",
+    "sha256:cd6fe2b66171bbd23eeb409343d8be4b8a53466ad09ee547bbbdb3d980a55c30",
+    "sha256:89c15ee80c6e7d9e30f7f348e3727e73f44a4819e7010efb2c8b571985a37419",
+    "sha256:abe24f31f665c5e4f865fdd42e81d401569c7e73c4b996b9fffc7ee77d3cafe8",
+    "sha256:a8b7b3c534942b9041b56b993adf962d2fbfe83fd236dcb6d5ce457ddb6fcf76",
+    "sha256:be2cf5d91f7c8b2b0292d4ad9858cf755382d89b90a35ff87fd3c36303f0ab90",
+    "sha256:62955bd18eef0c0432a49f637fbc654f7783abfb30dc4486eba922cfc59d43db",
+    "sha256:79ad963c8b90d852e6d8cd04875d970dc5685e67cdc6bccbe31c058223631c03",
+    "sha256:bf8fbc3a54c8a538707c29e0bae5a40b57f58d162550e415f4e21d8be3ab4573",
+    "sha256:5ef7aae6da1f9d8ad8d5f98a7f131296d3135f9929efaac82b6953ef96c2ad52",
+    "sha256:ecf7e50643804dfe4bc7b3322f6a8e15f632e4f4c777b9e98f200b064dcd995d",
+    "sha256:d7c506ea27f32896a3746ceb76780330d6f1ce2125091676094aae14d0471928",
+    "sha256:d1f09319b42b61b3a34430c9a23f495d2c9aef8fbc06a6be8d5bfc792f5e2d21",
+    "sha256:90547ab7984ee0f3e90e0ffeaa7e6f0605564946c6e7eef2bfa000bab4a3e628",
+    "sha256:30a77bca5ba3e353e3a7e503770d5e4737cd7f237fdd0a65e6fa444874b7c534",
+    "sha256:a53858672b2796349d9c4135c7e8eda6177632f3d13f525b8db2cc0da82f5b02",
+    "sha256:7021cf277c7e56b064b73c14e33b60138305313e4aebe5a7c15fa9bad1eed977",
+    "sha256:e1e5dacea72621aa77e81c4250ab44b3f031fb7b4ac8a9e34288fb275cbbc931",
+    "sha256:859d03f6bd6c4bd6baf8e35cfdd7ffd6d890a8e6203c686e584c04b5de611329",
+    "sha256:20b5d8058ad23a70b6030221cc3f327692e027803fec2639dec6fd82818ef983",
+    "sha256:5497aa3da1c6fd823a5f1d81ba6faffeab037800b7dde04130af32709eff3ab4",
+    "sha256:8da83f83e4eeb5979aa6604adda1fce429ef43beaf949c227cbc689b3fd1e3e5",
+    "sha256:55663ed5ecfdaedc428ba593949f87b11070d79ec3ebe1c5e48ecc59288d1ddb",
+    "sha256:052d178e46492ed1720338c6c450842c7a0bc3640d2715deab397a516f4acca9",
+    "sha256:c3d0246a5c6fd26db044f06ad11f3d22be1d59f3a5fc8345eca93eb238b2b495",
+    "sha256:0e8b1313e52b5e0d82465a6e72639a5c65a26747f04bd347bc3b3588c8012b2f",
+    "sha256:b1ad7e7d574ecc8aad5fca18cf7a24210a985b4eeae1d176987fe3942b6bd2d0",
+    "sha256:d7ab6d64366b04cbff6b1e25741a9374754905b3518067b01936ca9dec6f47a5",
+    "sha256:9f72c249a9c733fad52c808b0eb1f99f6ef8890991342f8fb2a7e73b34e44127",
+    "sha256:bfa09610bf0b1b0c90feafde8a3faf24b8a615db4fcd08dc62c2c072999507ac",
+    "sha256:157250434093fad1f2e23161ffb4f8b776203dcf44ce37bc89d011fbc61664f6",
+    "sha256:132605d0418767845dbb96f3b1d2020f5786ba29e8390fd98d46c2ce0eba0279",
+    "sha256:fe3878201ae4ec50b60937b893e9e8f42c35586abff6ddc77958b24e96690233",
+    "sha256:944ec4b43eeeecad66ace3069e3043184d82e0186f8c5cfa1b2f5d1705e46aa3",
+    "sha256:be4818dae8664cb0c91f7b0cd4df1680493e4634ea1beceb85dc283bfcb6518b",
+    "sha256:cff8cf2b683afa690855c37a0485c61cd301ac04ffcd5259019c51e88cc04a45",
+    "sha256:ce90f234d0edd9db4afb146658e2202db6b415805f9dcdf2797b3d9187159031",
+    "sha256:d62a9de3b4d9ea8dc8eb87e0be1d9b018a52924d6716ba8d6e5e43474faa4023",
+    "sha256:2f21a76a16aeb119df9b136b8b46b3c5437eca0314f44b11471ede891d7ab829",
+    "sha256:b657831842113b4e548bd2d5016453cda21f47fdbda4b0d3cf7a0fbb7135a33d",
+    "sha256:8489002d0d70eaf1726cab08c494a5b1ca12dc2b2c3edd5ca880dd3ac986ce9f",
+    "sha256:c4177207428176481de8ecab13756268bc2fc5b4f40872ca907bb8ea3cba9d7b",
+    "sha256:677f97dd85a00bdc2ed8f6f5d2e7df69dc1df3d3b36e6f7508c739dccbfe4557",
+    "sha256:ada028b3558655bdcf540ec7550456b50bc2a7c7fe3963ce64c6c7ac16140e3a",
+    "sha256:0ee9a358ab8c994e2a1451f99b12ab06e8fb2ed9c7faa642bb9b88a3da7ad30d",
+    "sha256:8c61d8d6549c7ea26e8346c6d823ab96d9e143331536278055184d121149cb73",
+    "sha256:c645ee897361ee86ba82e2c2b02f06bbad7f086e722c6d3efff49f27f5e4add4",
+    "sha256:334bd30f2e3963f0a7333d1d0964812900978b814718bca812525a51947f73d0",
+    "sha256:b0455d211c129dc6e20607617957b92c2c5075df7520733aedcbffc3fdff9273",
+    "sha256:ea8dfe1a4e14d5ecf80261a7531b549120978fd0f60554c094b4de4d43d66479",
+    "sha256:1d19f36e38f12ac2699d766a3cd90e847c8e4aed277a67f53401e8fd980d4940",
+    "sha256:7bc06b3abed23d716fcdcde426d94992c309f8592b4616abb7c123b664a5db0b",
+    "sha256:c741e0fe0a0669131c070b053f05a15256a16263c5a229cffa44a48c9339d028",
+    "sha256:edf0f57eb711080655fd38fb8a04d8451cfd7303f9b76839fca4cfa774395bb9",
+    "sha256:0daf7914a08c100a5887c6bf167fd52e607c9408d13604c418952dcf7fe5c6a2",
+    "sha256:1a049ad365def5d463779519cc38b586aa9e3662aaa85c93838de05911c66ec9",
+    "sha256:5b246f2e29b34e74be081a41840a2d433e72de37e52b897df828ca645f5554f7",
+    "sha256:5d79f8b80fe351d08430901018bd90f3d94a8feb0721381fe5476219e8a2c9b3",
+    "sha256:23c6c525c4401f4f8f81794841d2b4e8ee60a2fd3dc4b3b4fbe1d8bfd0c51c45",
+    "sha256:2c891673a0c3968c82d45383286d312da1c9341fa2de83ed9ff664a2943a2fd8",
+    "sha256:092258a31175567dda8b2b64dc1486c520bc2e0ec9f3f1e33aa814102ace5134",
+    "sha256:473d91c8183586e2163ee8bd51c8977d3f3976236bbb9b8dd84deb704b4ed21d",
+    "sha256:6d0615456f27bb02af8bdc523c878436a93fbfd42172fb09028ff8899c6cf670",
+    "sha256:a52b26539993431a1a9884e65c5a26e4a58d7475c459049d30ccde8d57caa063",
+    "sha256:7a9081d5c61538469ce3b1e6996d623a40d1d5e53d193d09bad177708eba1c5c",
+    "sha256:13fe4baca79188c71492ab62abd8d37e84061561a000eb1dae4c2ecd87041e90",
+    "sha256:c8fd3ccf74699f94788a5ae6c7024f7fb0b840402e139d3dc3f4019bd78ba3da",
+    "sha256:a85ffd35044d26953922a80da5296210ba21b927784fa2ca5822e8f11c235779",
+    "sha256:53edaafb53672fb537aa367b8554fa4dd2fbc19403c681c9e218b19a5a0196a8",
+    "sha256:fe2dc0f934f86591d66ca86652b8ce82e43294c278834cb5011efca7583cd575",
+    "sha256:d779346041f917e1cf10fa550dd28a7901ab160837bdbeae48484ae3eadb36f7",
+    "sha256:178155e0f57d3217b9a9ae40cac9f211b77f7038ce6c974c1bef547e6c598552",
+    "sha256:f0dc5b50adc1be2071649b764ec1dd4d4a55dcfbdbde6e6d33a9eff35b97f7e4",
+    "sha256:7534042bbfe5e598a593d1fc611d680593e39fbf72e291836b540132e4f1e449",
+    "sha256:2665cf8cf93776476e456aeb46f783737ac9f0cb162d302dbb1b52bad0e791d3",
+    "sha256:9bfacd9030bf761654d2a203a9571a6c9b35626d1b48e1e8b0b972bf1c0a19a9",
+    "sha256:0d4123116e827d15f477a9bd8f949ad0a3d3708de07c12a0c231a9dd4e1aee7f",
+    "sha256:e889040801c4960a65a3f53025146d94b8e283e90bef2aa6eed8162fdc113a20",
+    "sha256:7c221342780fe73efc69b5be4e755e0ad3260ae0336f98b7a6ed23bc37390c01",
+    "sha256:9096e99d2c59d5218dbaa579103e37c90c0a70eb8ac2a2e1b10700398b0bd45c",
+    "sha256:82f128bb7af31e703894c7868d56a772db90fa924161df66fcda43aeb1a16c82",
+    "sha256:62d33f06be29ee3f0d22db6f5cf0567162ccc6993b3cc51d9699587fde7c2981",
+    "sha256:fddee6b29b902b7fe20a9a7e59270b37cc69ce5270b61735a8767f866d078d30",
+    "sha256:07cae9ccc30847993769bad7e6c3fad4288c1b18b7f2747133996974a7fec9ed",
+    "sha256:247c79b73aa1ed2179b4e6bbbc311075441c2a3c8af9e05fbfede1d2b54092d2",
+    "sha256:886f0c6db58796fed0b96d3d17816bdcd22bed49552ea6c6e9e6c3a357e3cca1",
+    "sha256:696b780f1dcd707d85884a4a18da2cc59cdebf759e4598f65d84261954641000",
+    "sha256:55b70cace950b307cd99a83291a01c6e1f8332f663e13210c7e32082d851728d",
+    "sha256:841a1a589fc0887938531fce970fc112ea7e2ee146e4741bdcc7522d03776d69",
+    "sha256:d18d98ff2391291de23078375aa8a54e4dbb3774ab3bb5ba8d8871eac04b6ac7",
+    "sha256:f0a1450ff6cd9cc6db643188d078699a2c8eea3baed063ded1a417944489409e",
+    "sha256:4042150ba014a5d465bbc4226104e9ac53b3bbf1dd7c399c5e724b10373ecdee",
+    "sha256:bf2a80935036978a74a8c5b77943a6324e43646441e6f745f7f525452f584508",
+    "sha256:8e45757430a1c6ed9736170ef3caf68cc2ed6441a54c8d924f2ca3fe7ba8931f",
+    "sha256:37452a272ab7d455fb4b91248675a42bc647c9b73baa7a21d30aea2a990a548e",
+    "sha256:677784bd0303e2b984b9ad0ed76d1b82e73f71236912258b454d9caaac91d5cb",
+    "sha256:b216a330a2460c25d037f3a8d68bf81882be5b40938187b625f667324ca1bd2b",
+    "sha256:aecec5dc4de528abfea672994c400e2baae78e4353aca7c36c349a93ecfdc7d6",
+    "sha256:b359465734914f7500d192752ad5c809afc2c2371f8bed8967a56b96834bf4e8",
+    "sha256:282f82497fc9661b6057f68fc451cc1e08f4c80cf04f1bb3c4136cf1b19853da",
+    "sha256:8c5fa64337558433ba9dc937d488473be50c0bfab618cf32aaa66f3484ada341",
+    "sha256:6b9b04732ec6bd004067903be1eed89fdbf55def0567a8c2f1d32ac698a5a50a",
+    "sha256:24ed1dbc9a19bc001013b9fd3689c5addce3a0224e033f79bb9b280f34c657dc",
+    "sha256:a9d9820f292255c0deac201ed6739a71c93c65cf4c40bd0e93c88106256e0988",
+    "sha256:4c197b147f3fa6ab3822c3a62630b1546a8f491fb2acd09846218847c06167bb",
+    "sha256:4b3a147aef4efd75bfa5c20ca79b16e1473295ec58acd20d0129cd27d7fb4a4d",
+    "sha256:da65708588f16a4b1c1489805b8e1436b5e9697eb2bffc310170a729e4af393b",
+    "sha256:80823614682cd9cacc4a99d322b6c0f0d6f973f2f28f041649e78fd4db6ec07e",
+    "sha256:063e1911494ae4a0882952dfff6175ee0bb66a08408b55a518b04fb018f336e0",
+    "sha256:79e48839862ca2b92e7c06e37ad28255a54487cc9e2beeec4dbe56d41d9a2f1b",
+    "sha256:633e724213d53a9dfe5b6496697c802d5aacba82d4f0606a7f8bddc273013988",
+    "sha256:5bdc842dccca9e4ca66dab4dff6fbe8c206ed3b4ce60b6ab04324da1a212011f",
+    "sha256:1adb6f9635e43ca4ca21b5c36cbefe3724c03f9e8d825ea853f15daec40c55a0",
+    "sha256:a5969c14e6ed12e6e51be836a7a4ec09cc20a661431a4f4511d2ef853a100a18",
+    "sha256:9608566d87027e211f204b5bb97efac40d75489f03bb391021b66d881de0f927",
+    "sha256:8298b627ca3791324cbf45976ec2e83830f56131077f8b7e0a0cb1b0c7f85dbf",
+    "sha256:c77ccf70e46a4b0a2b9dffa6037d18ab7a3e15aaac7658980cf2f3d1594341f0",
+    "sha256:e5678dc355d47430c036e0c5fc10e1f0ed0450328e1713949a0a4d810de9f224",
+    "sha256:b09427670b972684cd946e1af2959b600e4c5386f9bf5efcb8c8dbf6fa9c357e",
+    "sha256:edbab659b39b1732da11487e5f95432fb4f7a733b99c302e2a616a0b7f1f046c",
+    "sha256:8be99d64c48cb6480b8c8f21a81dc84141157303eb596793e7ed8aa253dae598",
+    "sha256:10a9e55cbf74954fadfd6d15600af434abf39c12ab44000a153f467366e135aa",
+    "sha256:a56c0cf6e40f3cacfc7854a9eae409399f5925b4c4ec22a0469cd5c330a90e20",
+    "sha256:2aa4e78fe8b50fcc32fdcc62a709bcdd00b9d55e37c4ac9c8432d2b19fa21651",
+    "sha256:4f254806827d1f4dcac2b03da66de2ca14780282fda6bf0db368c9ce3174128b",
+    "sha256:23fade7c9e0ed78f6a6e816e8856e2bb2c27b6b9a618601bf85739f02e8b4b49",
+    "sha256:51f330069acd628a05c6435f6a9903075710823693d6e68e9bf0539f53be4cb2",
+    "sha256:bce3f7565d1f7d6969417b0e2beda6f5c3c95b0f6b9657f783afdf003b6e2370",
+    "sha256:6cf76fe37dc163b02bed2274a549c01889a750e273224f1bd886de733a8d0a7c",
+    "sha256:00712e59299975aa7ce1d4736e037b5ed53707fc2e9979fe40b5ad5f405a1340",
+    "sha256:ac2e3c5e0f9c55ef83e8ccc79cb08972f15c0ba89efcac943c5ee2c6ca2a31bb",
+    "sha256:b5b28e62713fc6fff65926f1092e53a03f3cbaba6e15563b91ba61a6b0899c7f",
+    "sha256:1637d016e680e9c9d3d59da2b597b630b3a06927107746b4342a43ae128388cf",
+    "sha256:e979df97c2becb955f75c1d7a32255bfb8c21a1bef389d1d72c83965dee896eb",
+    "sha256:c7091aec05a3bfc35ca45c9bb6bce351d120df3fd79ec342b61dc4ea1e1e7156",
+    "sha256:97660871fa03455d15f8bbf31ee8542b7ea8ebb9da8f2ba0af68625cf0678b07",
+    "sha256:f6e68f898cb9fd38e10d6fe2aa4cfed673735183e99891087a28bd548f627277",
+    "sha256:5afe39f829d2dbfc1d81602ea2ee54b41e0284ab482b49d35c55b5845e6f6e0a",
+    "sha256:ae61928f7f313b3733d6f247750854d4ac0818c35565b45e3982b11771a85050",
+    "sha256:8ca43ee7518918d701b20d2894a9a4d49e141d63b59c7b3dd0f6ce63acd6cb3b",
+    "sha256:382e7fc01b7a5b3bf2bdf039d3429fb70b4cc195e82396b4254c83ffb5497fd2",
+    "sha256:ea3991e7bab94664658c868dddf0097bb6984bac2cb221298a33fc3281a0e448",
+    "sha256:3802b972c8db268dc4d644f3eb463473757c15862fc38f6be8a186c4ff6064dd",
+    "sha256:124a0462ad90961bf92d0a8d7ccee722f3aaf2612fd8a0701883d9167df07a07",
+    "sha256:136cb4b1d6908fa0fd2260c53c6d2e2b3fcc980aaa463a8a5e1ec48215f01d98",
+    "sha256:bde164bbedcd16acdd211433da4c4bf32b78f02f33226aa069f9a9f1e3b498b1",
+    "sha256:fa6429b02df7d495aed8155bf0d9f70fe7bbc599c030478e23b3660e11018468",
+    "sha256:07a3e7386144c9ca5609d8598d47219bff1f626e91c8a9ca2bc0f17510e912ba",
+    "sha256:28597c2fe825c07f95570a556748ff3c6b3bcf8b7b8ae2171bc6ed944048042f",
+    "sha256:126788763b91d3063b2a19c918beb066bf4c767989f7e9ce92423a019b04d466",
+    "sha256:cf2433d7318cb768cadbbc6971cc1850a8d338a406d0a10227666affb4dc882a",
+    "sha256:19ba1c831715b36c6446f76a8d74b9c9ebdc8ec903e3f6cd2d309656d313836a",
+    "sha256:1997ffb3bf068a1cf6eb37c88f9485d68cd7d2af5315f9d4b661d8d396a8c692",
+    "sha256:8483a97fc687bc257d497d67b03032092b634d518eef6f4c6b7e8e1cdefc25d3",
+    "sha256:af43e21badd1a6858f5af45fc8f5084d7381fc529fb15a38a280f279b05072d3",
+    "sha256:ba1dec9083b2715073ff50cf726963753e535c60adb09be7f795e5bef3caa5df",
+    "sha256:df67141c451147e0239451f2661b384d559d9261eb24baa7454829f9384d8be0",
+    "sha256:3a94c623d9e8a6d9faf4059f505953c5db9643dc16c93f129b8abe7b406099a5",
+    "sha256:ea09667418a19379e841cc27c8005e907e6ca3424109becf630e125b0b6b3cf3",
+    "sha256:c134b4c6ccfe8dd28b16b6df39663a2c80819af52f4746aa10b406802d3310f8",
+    "sha256:31736c1d3fc3ac2706261a788a49391145edb2c084bed404942d076281611312",
+    "sha256:dc011e3bfb666bcee576b4be21374d23d44269ab53da0e162db82b6c6c905714",
+    "sha256:4ff7a2e82718aa29296e78de526c1f1c6d79d9e2047da8ee2371896538379fe6",
+    "sha256:63021cdfdb1d346a397b3a03f87a3b9524965f972c0a3c4c98f003215b9f1eea",
+    "sha256:75a104a7fb2127fc5105b914644d9d6d893b86a1f6b62e034869944ec3502a15",
+    "sha256:92c6cab38b52ebc5b7488b44dcca727d05aea7a505858b9b10dd4737d4475c6f",
+    "sha256:7f1ea9ec61eefb50cae42fcdafa95a49114eeff54b0ca527fb5036d734d9ed2a"
+  ]
+}

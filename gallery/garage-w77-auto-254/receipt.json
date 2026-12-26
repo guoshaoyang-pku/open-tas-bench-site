@@ -1,0 +1,699 @@
+{
+  "id": "garage-w77-auto-254",
+  "title": "Contraption Garage · 自动交付 · 254 步",
+  "scope": "Contraption Garage · 独立物理试炼 · 60 Hz · 未入榜",
+  "status": "independent_unranked",
+  "leaderboard": false,
+  "mode": "automatic",
+  "Hz": 60,
+  "input": "两排各 10 个正向轮，车头 4 个反向轮，3 个节点、74 根杆。按 Space 后零操作。",
+  "description": "24 个轮子带着长车身越过断崖，前排反向轮把球送上终点坡。启动后零操作，254 步送达，较原 272 步快 0.300 秒。入圈时球体可见，终点圈右侧在画外。第 261 步球弹出，胜利保持。",
+  "source": {
+    "repository": "https://github.com/NewKrok/nape-js",
+    "commit": "b6b0e867a670ed8678446a91bc281c66500d8a9d",
+    "license": "MIT plus original Nape notice (upstream/LICENSE)",
+    "files": {
+      "LICENSE": "90bf8f7d5ccbe1ca761e8a8746a31f9097647dd2fcc7dd94e6b0b6d8915fd179",
+      "docs/demo-page.js": "21d6005a9afc5f9b30bd65976dad824290addcb9aadf2b5b23709c3eb64610b7",
+      "docs/demo-runner.js": "ab5bf3cca832a223d83c1c90753fbc142a1f50ac7197bfdc636c103e817c204a",
+      "docs/demos/contraption-garage.js": "f1ff81fcc5546824d2f1aabc54c362bfdbb7e8d1a6dd1c898ef821a47233ee31",
+      "docs/renderer.js": "102412702be6c0adae379519c3fdbf693415b9c92f36d89d2ee88dc35f0ffd4c",
+      "docs/renderers/canvas2d-adapter.js": "ef4449ed9fb8678a48d4efa11efaa5122ce0bcb02ba4379ce7d6967544d33cf7",
+      "docs/renderers/shared-colors.js": "2d0377a48b594cc1a5d82cb133a1e27184367be36d44ba16e4c01034fb5ec4e8",
+      "docs/style.css": "c43ed69607cdf2d77751cb5459dfc5ebc5d2c906c0739cf7fc4bbba7ea6a3542",
+      "docs/walls.js": "ba51dafa71947ee8b51014ed72259ef72a4592ea4bed2de3182adc4c1783848f",
+      "docs/worker-bridge.js": "09b86732b5169eb9e851a6b68c3c48a8387b9426f91a601c1e6eff6a2ae8f4bf",
+      "packages/nape-js/package.json": "3a9fd6e74cc80abbb17034c9a088ec110f99f1771510bc9cf96d8ec9323970ec"
+    }
+  },
+  "provenance": "本机 NewKrok/nape-js 固定快照，核对 11 个文件的 SHA-256 和旧收据，未另验 Git 对象。原 DemoRunner 接受键盘和指针事件，原 Canvas2DAdapter 离屏绘制，ESM 转发接入本地 Nape 3.43.5。",
+  "media": "900 × 500 原始透明 PNG 选帧。沿用跟随镜头，无裁切、叠加、视频或音轨。",
+  "criterion": "组装不计时。货球中心首次距 (3194,326) 不超过 48 像素，上游下一步确认 won。胜利后另观察 600 步，不改变成绩。",
+  "previous": {
+    "id": "garage-w77-automatic-stills",
+    "tick": 272,
+    "trace_sha256": "5c444102debc946eb731f4be19bdbe1643145d971ae4a80ceaabc9db99c921b4",
+    "input_sha256": "64e55061234bd7508eff513d227a1a02891a329196b405249d36300cf5394588",
+    "receipt_sha256": "7da5cd59631517f05aae7aba0d1664d5b108dba940806a5bdce0defa08a91c46"
+  },
+  "observed": {
+    "id": "garage-w77-auto-254",
+    "input_sha256": "1dbbe1697ef24b0e80a0e4eb793bd25706caec4a6f24a60549f7f5514141a2bc",
+    "trace_sha256": "3e0291f93d48038c96f849068bc02140b15872d027431664b866b92c79ff0305",
+    "rows": 255,
+    "hold_sha256": "7eef9cc0cbaf55e9bcb095065bbdc00b72247b3bd845b6fba90cefe688d4ec8b",
+    "extraSteps": 600,
+    "node": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "client": "DemoRunner + Canvas2DAdapter",
+    "canvasVersion": "1.2.1",
+    "engine": "3.43.5",
+    "size": [
+      900,
+      500
+    ],
+    "phase": "won",
+    "winTime": 4.233333333333324,
+    "goal": {
+      "x": 3194,
+      "y": 326
+    },
+    "radius": 48,
+    "firstMotion": 206,
+    "decision": {
+      "tick": 254,
+      "previous": [
+        3145.8205154583065,
+        318.74276652861107
+      ],
+      "previousDistance": 48.722994246675015,
+      "cargo": [
+        3158.2070106236097,
+        319.07416166540276
+      ],
+      "decisionDistance": 36.45689681165098,
+      "bodies": [
+        [
+          2782.6458830109764,
+          174.02835219953855,
+          699.6455000250695,
+          -89.15788664104626,
+          216.7231648249038,
+          53.94054720912811
+        ],
+        [
+          2801.6499517391235,
+          207.81056710314107,
+          618.0576089991579,
+          -26.41267580834096,
+          217.33414762587222,
+          53.940471384958244
+        ],
+        [
+          2821.766236297855,
+          241.56694195729574,
+          552.6518284308765,
+          46.27332409326799,
+          217.9501443789744,
+          53.94039600093255
+        ],
+        [
+          2844.083613410023,
+          274.8551953262247,
+          532.6896256164122,
+          114.69477067433368,
+          217.5411995204378,
+          53.940321070807926
+        ],
+        [
+          2869.658467037995,
+          306.82007366501244,
+          606.1552889620746,
+          140.35658612607412,
+          217.7569640453264,
+          53.94024717135915
+        ],
+        [
+          2903.853291742759,
+          333.25101758004536,
+          754.058626123488,
+          66.28531871444018,
+          217.79291010690812,
+          62.68786823140823
+        ],
+        [
+          2946.1588496323507,
+          345.33130726843603,
+          822.1414045531463,
+          -83.20762322950804,
+          216.96231766005403,
+          61.712881659858326
+        ],
+        [
+          2987.378164139232,
+          342.8205583228023,
+          816.8882149134461,
+          -202.0402149113903,
+          217.0873348405729,
+          60.64459211803925
+        ],
+        [
+          3023.83370420665,
+          334.6091115584994,
+          827.0205190118319,
+          -275.7273342723789,
+          217.89975965039568,
+          59.831653045107764
+        ],
+        [
+          3059.4478009857894,
+          327.3423519745011,
+          853.7518751339553,
+          -298.3908376924954,
+          216.592670435623,
+          59.46185899647135
+        ],
+        [
+          2812.0561421121047,
+          194.57070615511495,
+          1151.46049921451,
+          107.05777647685731,
+          -9.294012678272614,
+          -0.061930617163892136
+        ],
+        [
+          2817.18950981975,
+          157.72050952129703,
+          743.0551492738747,
+          0.643115798070878,
+          28.805987321727404,
+          8.938069382836108
+        ],
+        [
+          2837.635093825228,
+          194.18145111508582,
+          647.322844746696,
+          62.4976652627531,
+          66.75148339140479,
+          17.938600939142958
+        ],
+        [
+          2854.9131753458078,
+          222.99895372878012,
+          577.009223939052,
+          107.24258143370776,
+          104.739382128227,
+          26.939143628339068
+        ],
+        [
+          2875.3451986275463,
+          253.73273282551784,
+          527.1392293086128,
+          125.4137197440299,
+          142.80195095286138,
+          35.939675869569314
+        ],
+        [
+          2898.2000579987,
+          280.8787448494756,
+          535.6770129156024,
+          91.37738768198803,
+          180.5563268752663,
+          44.94054720912812
+        ],
+        [
+          2890.3955716023584,
+          291.27650895280584,
+          605.7088609937215,
+          43.361041425007194,
+          -8.587340155811889,
+          -10.565739203590216
+        ],
+        [
+          2922.2822786893475,
+          300.63651123238634,
+          613.4716395069808,
+          19.111748809209804,
+          29.512659844188093,
+          -1.5657392035902076
+        ],
+        [
+          2952.251910508234,
+          308.15258323402315,
+          685.2279954512888,
+          -98.6505489371458,
+          67.27410376760255,
+          11.259213031009118
+        ],
+        [
+          2985.01957585353,
+          304.0653714705171,
+          706.1770743009117,
+          -190.5022600371908,
+          104.91398860378133,
+          24.164274877878768
+        ],
+        [
+          3020.7090837720834,
+          294.7041397013508,
+          703.4199771543032,
+          -233.54953620530435,
+          142.80752947333048,
+          37.191070895455105
+        ],
+        [
+          3057.5228493178056,
+          290.63858562146464,
+          693.3643678049824,
+          -359.5319608170446,
+          180.11508398161686,
+          53.68786823140824
+        ],
+        [
+          3064.8786382765325,
+          188.54191459944184,
+          58.926512474130995,
+          -288.66650214482473,
+          1.205741088834516,
+          5.34066584801767
+        ],
+        [
+          3097.2665166489674,
+          202.69639288939663,
+          250.43895374624265,
+          -618.2253840702779,
+          -36.89425891116549,
+          -3.6593341519823297
+        ],
+        [
+          3095.2938603963926,
+          235.5834573758603,
+          420.8490120300618,
+          -590.2612666645681,
+          -74.73854214170191,
+          -12.311568164382606
+        ],
+        [
+          3095.3242820516048,
+          268.58181891781476,
+          588.655425159747,
+          -570.4376718706454,
+          -112.45579565195433,
+          -20.95651858297081
+        ],
+        [
+          3096.1368898862993,
+          302.0836896828904,
+          789.6437304130449,
+          -555.3000453046018,
+          -148.69720497786477,
+          -29.658065488832193
+        ]
+      ]
+    },
+    "after": [
+      3170.5904091651214,
+      319.57214062007694
+    ],
+    "motors": [
+      [
+        0,
+        15
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        21
+      ],
+      [
+        6,
+        21
+      ],
+      [
+        7,
+        21
+      ],
+      [
+        8,
+        21
+      ],
+      [
+        9,
+        21
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        17,
+        16
+      ],
+      [
+        18,
+        17
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        20,
+        19
+      ],
+      [
+        21,
+        20
+      ],
+      [
+        23,
+        22
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        25,
+        24
+      ],
+      [
+        26,
+        25
+      ]
+    ],
+    "broken": 0,
+    "lost": 0,
+    "setupEvents": 340,
+    "timedEvents": 0,
+    "displayedSeconds": "4.2",
+    "frames": [
+      {
+        "frame": 0,
+        "file": "frame-000.png",
+        "sha256": "186e6577608f70675b6f704945a85db5ca1309449e666b926d9ebc9d24fbc536"
+      },
+      {
+        "frame": 39,
+        "file": "frame-039.png",
+        "sha256": "c5efa772bd9bf95a50e021aaee18476904ee9de565e9432dae76fd4cc4192475"
+      },
+      {
+        "frame": 66,
+        "file": "frame-066.png",
+        "sha256": "0870839338e7d8320b6a701db72b71e20e3570037093f2260eaec4fd40bbb930"
+      },
+      {
+        "frame": 93,
+        "file": "frame-093.png",
+        "sha256": "cc90368c46dcb278f8a68216ee8e5a8af5e33a2069026e8418a6a2cd9a275a55"
+      },
+      {
+        "frame": 161,
+        "file": "frame-161.png",
+        "sha256": "c6e715bc88d00bebe921f4931d8f5cb0c997701775c17e20b9b408ea2ed145cd"
+      },
+      {
+        "frame": 190,
+        "file": "frame-190.png",
+        "sha256": "e0b89a1539f8cd34cc681fde46ebdb2fd900bbb520d92e767a3f4b1b1e283287"
+      },
+      {
+        "frame": 205,
+        "file": "frame-205.png",
+        "sha256": "23e44ca1e3b16ef8858d10ed05cd3b7d3524f41f780166e43c5a76597b158a97"
+      },
+      {
+        "frame": 206,
+        "file": "frame-206.png",
+        "sha256": "839c9fb4a0e45a14bf965d70e3e3a5fdb9eecf31fc19d6c4e045c0746e569574"
+      },
+      {
+        "frame": 227,
+        "file": "frame-227.png",
+        "sha256": "8c7126b694937c1c8a1b2fcc3766992b79629258cba414f8a705fda902b892c3"
+      },
+      {
+        "frame": 251,
+        "file": "frame-251.png",
+        "sha256": "9433bb9e5f459d0ec35b0c6c19b06c529983c5f4a2b0c8903a7bf65aa751722b"
+      },
+      {
+        "frame": 254,
+        "file": "frame-254.png",
+        "sha256": "928685abcc338fbab30ce3587d647319dd2cebd76b5df4a8f32898c404efd2eb"
+      },
+      {
+        "frame": 255,
+        "file": "frame-255.png",
+        "sha256": "8a68fd2dada93038f9b04abaf19bad4c4fff2fb47d99d5b698030779acc69d11"
+      }
+    ]
+  },
+  "repeated": {
+    "fresh_processes": 2,
+    "byte_identical": true,
+    "runs": [
+      {
+        "pass_id": "A",
+        "observation_sha256": "3e0291f93d48038c96f849068bc02140b15872d027431664b866b92c79ff0305",
+        "hold_sha256": "7eef9cc0cbaf55e9bcb095065bbdc00b72247b3bd845b6fba90cefe688d4ec8b",
+        "capture_sha256": "4a1521b118e5705bc42e9149dc5b60f87c8b403ae5345c777da65f0bca8227f5",
+        "png_sha256": [
+          "186e6577608f70675b6f704945a85db5ca1309449e666b926d9ebc9d24fbc536",
+          "c5efa772bd9bf95a50e021aaee18476904ee9de565e9432dae76fd4cc4192475",
+          "0870839338e7d8320b6a701db72b71e20e3570037093f2260eaec4fd40bbb930",
+          "cc90368c46dcb278f8a68216ee8e5a8af5e33a2069026e8418a6a2cd9a275a55",
+          "c6e715bc88d00bebe921f4931d8f5cb0c997701775c17e20b9b408ea2ed145cd",
+          "e0b89a1539f8cd34cc681fde46ebdb2fd900bbb520d92e767a3f4b1b1e283287",
+          "23e44ca1e3b16ef8858d10ed05cd3b7d3524f41f780166e43c5a76597b158a97",
+          "839c9fb4a0e45a14bf965d70e3e3a5fdb9eecf31fc19d6c4e045c0746e569574",
+          "8c7126b694937c1c8a1b2fcc3766992b79629258cba414f8a705fda902b892c3",
+          "9433bb9e5f459d0ec35b0c6c19b06c529983c5f4a2b0c8903a7bf65aa751722b",
+          "928685abcc338fbab30ce3587d647319dd2cebd76b5df4a8f32898c404efd2eb",
+          "8a68fd2dada93038f9b04abaf19bad4c4fff2fb47d99d5b698030779acc69d11"
+        ]
+      },
+      {
+        "pass_id": "B",
+        "observation_sha256": "3e0291f93d48038c96f849068bc02140b15872d027431664b866b92c79ff0305",
+        "hold_sha256": "7eef9cc0cbaf55e9bcb095065bbdc00b72247b3bd845b6fba90cefe688d4ec8b",
+        "capture_sha256": "4a1521b118e5705bc42e9149dc5b60f87c8b403ae5345c777da65f0bca8227f5",
+        "png_sha256": [
+          "186e6577608f70675b6f704945a85db5ca1309449e666b926d9ebc9d24fbc536",
+          "c5efa772bd9bf95a50e021aaee18476904ee9de565e9432dae76fd4cc4192475",
+          "0870839338e7d8320b6a701db72b71e20e3570037093f2260eaec4fd40bbb930",
+          "cc90368c46dcb278f8a68216ee8e5a8af5e33a2069026e8418a6a2cd9a275a55",
+          "c6e715bc88d00bebe921f4931d8f5cb0c997701775c17e20b9b408ea2ed145cd",
+          "e0b89a1539f8cd34cc681fde46ebdb2fd900bbb520d92e767a3f4b1b1e283287",
+          "23e44ca1e3b16ef8858d10ed05cd3b7d3524f41f780166e43c5a76597b158a97",
+          "839c9fb4a0e45a14bf965d70e3e3a5fdb9eecf31fc19d6c4e045c0746e569574",
+          "8c7126b694937c1c8a1b2fcc3766992b79629258cba414f8a705fda902b892c3",
+          "9433bb9e5f459d0ec35b0c6c19b06c529983c5f4a2b0c8903a7bf65aa751722b",
+          "928685abcc338fbab30ce3587d647319dd2cebd76b5df4a8f32898c404efd2eb",
+          "8a68fd2dada93038f9b04abaf19bad4c4fff2fb47d99d5b698030779acc69d11"
+        ]
+      }
+    ],
+    "numeric_processes": 2,
+    "numeric_sha256": "8ffb0142012a3bb73ef3c55f7c466034e52bb6a7b1d2311b49aa2dcfeed95303"
+  },
+  "independent_check": {
+    "tick": 254,
+    "seconds": 4.233333333333333,
+    "mode": "automatic",
+    "first_motion": 206,
+    "timed_events": 0,
+    "prior_tick": 272,
+    "prior_entry_screen_x": 841.3661594378482,
+    "finish_distances": [
+      48.722994246675015,
+      36.45689681165098,
+      24.276044143651102
+    ],
+    "entry_screen_x": 863.0318617813491,
+    "entry_goal_screen_x": 898.8248511577394,
+    "cargo_body_within_frame_from": 205,
+    "cargo_body_within_frame_through": 255,
+    "screen_center_x_range": [
+      818.7174653821278,
+      870.7092722302418
+    ],
+    "full_target_bounds_at_entry": false,
+    "camera_check": "Recomputed original mean part x, clamp to [0,2354] after subtracting 450, lerp 0.08. Target freezes at won. Error < 1e-8 through extra 600 updates.",
+    "after_win": {
+      "extra_steps": 600,
+      "phase_held": true,
+      "inside_every_step": false,
+      "first_outside": 261,
+      "max_distance_since_entry": 557.5008189699195,
+      "final_xy": [
+        2694.8555173611217,
+        448.06839287770833
+      ],
+      "final_speed": 44.459570136138424
+    },
+    "trace_schema": "trace.jsonl [i,phase,time,cameraX,cargo,parts,rods,snaps,pointerHeld] after update i+1. Body [x,y,vx,vy,angle,angularRate]. Rod [strain,over,broken]. hold.jsonl [completedUpdates,phase,winTime,cameraX,cargo] starts at tick+2."
+  },
+  "files": {
+    "actions.json": {
+      "path": "gallery/garage-w77-auto-254/actions.json",
+      "sha256": "sha256:1dbbe1697ef24b0e80a0e4eb793bd25706caec4a6f24a60549f7f5514141a2bc"
+    },
+    "binding.json": {
+      "path": "gallery/garage-w77-auto-254/binding.json",
+      "sha256": "sha256:2367753a6ec8ebd0a6904f33a232b8648aa6528d0dc79c7b8b243e1eb00c106e"
+    },
+    "observe.mjs": {
+      "path": "gallery/garage-w77-auto-254/observe.mjs",
+      "sha256": "sha256:c6a4e3fda9dc7dd3a9e6d1663fbe3744ba9ec8d12dbd9a957aed653d75e48b85"
+    },
+    "replay.mjs": {
+      "path": "gallery/garage-w77-auto-254/replay.mjs",
+      "sha256": "sha256:b4db423ed0dbc7e3eb66e51513bdcf33dcf4910d9b11a5d2d86ec62572e66da5"
+    },
+    "run.sh": {
+      "path": "gallery/garage-w77-auto-254/run.sh",
+      "sha256": "sha256:4cf173e8d1bc65effc29fdc06b19820f5538dd50cc9bb4e313706b45f5360560"
+    },
+    "capture.json": {
+      "path": "gallery/garage-w77-auto-254/capture.json",
+      "sha256": "sha256:4a1521b118e5705bc42e9149dc5b60f87c8b403ae5345c777da65f0bca8227f5"
+    },
+    "trace.jsonl": {
+      "path": "gallery/garage-w77-auto-254/trace.jsonl",
+      "sha256": "sha256:3e0291f93d48038c96f849068bc02140b15872d027431664b866b92c79ff0305"
+    },
+    "hold.jsonl": {
+      "path": "gallery/garage-w77-auto-254/hold.jsonl",
+      "sha256": "sha256:7eef9cc0cbaf55e9bcb095065bbdc00b72247b3bd845b6fba90cefe688d4ec8b"
+    },
+    "numeric.json": {
+      "path": "gallery/garage-w77-auto-254/numeric.json",
+      "sha256": "sha256:8ffb0142012a3bb73ef3c55f7c466034e52bb6a7b1d2311b49aa2dcfeed95303"
+    }
+  },
+  "frames": [
+    {
+      "path": "gallery/garage-w77-auto-254/frame-000.png",
+      "sha256": "sha256:186e6577608f70675b6f704945a85db5ca1309449e666b926d9ebc9d24fbc536",
+      "text": "组装完成 · 两排蓝轮、四个紫色反向轮和 74 根杆。按 Space 后全程不再操作。",
+      "frame": 0,
+      "rgba_sha256": "c42cf7e3344375097bf39b58ad78cd81fb4f3e2d584d2fd397d27c12f7db20cc",
+      "trace_line": null,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-039.png",
+      "sha256": "sha256:c5efa772bd9bf95a50e021aaee18476904ee9de565e9432dae76fd4cc4192475",
+      "text": "第 39 步后 · 前轮伸出平台，后排仍在地面上。",
+      "frame": 39,
+      "rgba_sha256": "b1754df5c50f6e36ca0d4f5afdd4eddd39974fa962eef407542c6bf0bbeed62a",
+      "trace_line": 39,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-066.png",
+      "sha256": "sha256:0870839338e7d8320b6a701db72b71e20e3570037093f2260eaec4fd40bbb930",
+      "text": "第 66 步后 · 车架跨过低洼，紫色车头已爬上斜坡。",
+      "frame": 66,
+      "rgba_sha256": "f791d78192456bb47bf250163dfe43401ecd0c366667e23beb6dd4538066cdca",
+      "trace_line": 66,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-093.png",
+      "sha256": "sha256:cc90368c46dcb278f8a68216ee8e5a8af5e33a2069026e8418a6a2cd9a275a55",
+      "text": "第 93 步后 · 越过第一道坡顶，长车身向上弯起。",
+      "frame": 93,
+      "rgba_sha256": "d8a07deb81a02d23a695cd93a715dd9eb51402f93af5dacda140cad290f6a2f7",
+      "trace_line": 93,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-161.png",
+      "sha256": "sha256:c6e715bc88d00bebe921f4931d8f5cb0c997701775c17e20b9b408ea2ed145cd",
+      "text": "第 161 步后 · 车头越过缺口，车尾还在起跳边缘。",
+      "frame": 161,
+      "rgba_sha256": "fa56e29c65fd4b10dec65a90dd92f2087bc6ed0f93bb918a08d5215ecd324efb",
+      "trace_line": 161,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-190.png",
+      "sha256": "sha256:e0b89a1539f8cd34cc681fde46ebdb2fd900bbb520d92e767a3f4b1b1e283287",
+      "text": "第 190 步后 · 后轮落地，前轮沿台阶上行。",
+      "frame": 190,
+      "rgba_sha256": "4a8a56e68e54812f5814d372c2cd5b12a0d93669b80012a44e6c336ee1ebaed0",
+      "trace_line": 190,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-205.png",
+      "sha256": "sha256:23e44ca1e3b16ef8858d10ed05cd3b7d3524f41f780166e43c5a76597b158a97",
+      "text": "第 205 步后 · 最下方的紫轮抵住货球，球心仍在起点。",
+      "frame": 205,
+      "rgba_sha256": "7575463f97b573ad64eb5bf69186fdd9bd82641d3dd3d2f61600d3ca8d39d6ab",
+      "trace_line": 205,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-206.png",
+      "sha256": "sha256:839c9fb4a0e45a14bf965d70e3e3a5fdb9eecf31fc19d6c4e045c0746e569574",
+      "text": "第 206 步后 · 货球开始右移，车头沿平台跟进。",
+      "frame": 206,
+      "rgba_sha256": "d9bcfe21ba1b6237827dfb26a62c5a026978abcb5da7caae07f3997af3cd064e",
+      "trace_line": 206,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-227.png",
+      "sha256": "sha256:8c7126b694937c1c8a1b2fcc3766992b79629258cba414f8a705fda902b892c3",
+      "text": "第 227 步后 · 车身和球一起腾空，越过下方深谷。",
+      "frame": 227,
+      "rgba_sha256": "21f8eccf9c9ff1cc357186e3edee57f5975b521a90b7319b067902a9a6c139ed",
+      "trace_line": 227,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-251.png",
+      "sha256": "sha256:9433bb9e5f459d0ec35b0c6c19b06c529983c5f4a2b0c8903a7bf65aa751722b",
+      "text": "第 251 步后 · 货球登上终点平台，距目标中心 73.34 像素。",
+      "frame": 251,
+      "rgba_sha256": "3619a85df21d1be4108b6b2f67e34b5f087b11df21462fe330104d10d5ab8269",
+      "trace_line": 251,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-254.png",
+      "sha256": "sha256:928685abcc338fbab30ce3587d647319dd2cebd76b5df4a8f32898c404efd2eb",
+      "text": "第 254 步后 · 球心首次入圈，距中心 36.46 像素。右侧只露出半圈，球体完整可见。",
+      "frame": 254,
+      "rgba_sha256": "31579ec35c6e7604de94d7b6894cb25c39ef9c87d29d84d5213354f0e686acfb",
+      "trace_line": 254,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-auto-254/frame-255.png",
+      "sha256": "sha256:8a68fd2dada93038f9b04abaf19bad4c4fff2fb47d99d5b698030779acc69d11",
+      "text": "第 255 步后 · 交付成功，计时 4.233 秒。第 261 步球弹出圈，胜利状态保持。",
+      "frame": 255,
+      "rgba_sha256": "58e0325e52a7b84c4eb7be0e53f96a167ccce45d016792ff92758406bf322cec",
+      "trace_line": 255,
+      "hold_line": null
+    }
+  ],
+  "replay": "sh run.sh with the pinned local client and runtime. Input at index i precedes update i+1."
+}

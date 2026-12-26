@@ -1,0 +1,331 @@
+{
+  "run_file": "submissions/runs/ext_js_pinertia_tiny_table_s1337_tas_v2.json",
+  "run_sha256": "sha256:f23ff710e06775267e65856dd035bf384dbbdd65692280c285b3204f8142d91a",
+  "game_id": "ext_js_pinertia",
+  "source": "b4e85d0088d20b03c8bc45094d85d372100d4f4f",
+  "actions_json_sha256": "sha256:b4cc65b50bc8a2cbf8ae3766f62b3f9819f0b6e7b9cb4df01986bff8b031d644",
+  "adapter_sha256": "sha256:1357c8f0c8a87d829d25196c47eb65b588d1345c2b8ec2361dd3a19a81e0196b",
+  "runtime": "v22.24.0 x64",
+  "runs": [
+    {
+      "score": 13900,
+      "bumper_hits": 139,
+      "balls_left": 3,
+      "frames_or_moves": 10800,
+      "solved": false,
+      "determinism_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5"
+    },
+    {
+      "score": 13900,
+      "bumper_hits": 139,
+      "balls_left": 3,
+      "frames_or_moves": 10800,
+      "solved": false,
+      "determinism_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5"
+    }
+  ],
+  "upstream": {
+    "upstream": "XIDA/pinertia",
+    "commit": "b4e85d0088d20b03c8bc45094d85d372100d4f4f",
+    "files": {
+      "LICENSE": "sha256:b575f46297288a3aa5bbc0333d84905c211ebe9c1f56b80daddc13fd1c505db4",
+      "examples/controls.js": "sha256:eff81887f85497ab1c0bcd1f6b7a947a1d68bba75151f4f83670af4d4a4092d3",
+      "examples/table-three.html": "sha256:6ce9a91c0be2c6517e16f0882a89e3aab063086701044ad14631f3052f269b08",
+      "examples/table.html": "sha256:479a7c014b33d0cb85f7f7696e9ea9311edd13801d5f373109585a8434751975",
+      "package.json": "sha256:462974794d0a2c4e42329899a681fdbc9666652ddbdeb49079b46866c0f089ff",
+      "src/play.ts": "sha256:0520323716969d8c3fd1da6473aad33190f4565acb87bb09da1bbca14e2d5fff"
+    }
+  },
+  "renderer": "examples/table-three.html · original Three.js scene, Play and camera with bundled benchmark core",
+  "tick_rate_hz": 240,
+  "rng_seed": 1337,
+  "agent_id": "tas_flipper_beam_hc_v2",
+  "level_id": "tiny_table_s1337",
+  "steps": 10800,
+  "score": 13900,
+  "trace": {
+    "count": 10800,
+    "trace_sha256": "sha256:f334a308842a98853c0b3ecf4b48f95466f3cc808d0f376c832ee48a500628a1",
+    "samples": [
+      [
+        55,
+        0,
+        3,
+        220,
+        424.47184584050325,
+        13.5,
+        0,
+        1.1589098281197359,
+        -25,
+        25,
+        []
+      ],
+      [
+        210,
+        0,
+        3,
+        -48.51636149788018,
+        749.1533884786918,
+        14.034570729194941,
+        0.3406110250925662,
+        0.03883383039550839,
+        -25,
+        25,
+        [
+          "walls"
+        ]
+      ],
+      [
+        362,
+        100,
+        3,
+        58.81931835671644,
+        595.3946719250223,
+        13.80327659690114,
+        -0.9267343613516495,
+        1.5431062479944175,
+        -25,
+        25,
+        [
+          "bumper 2"
+        ]
+      ],
+      [
+        773,
+        300,
+        3,
+        -29.43045247171833,
+        139.99248369549255,
+        13.704616671376918,
+        0.5898101261491363,
+        -0.04993429251167719,
+        24.2063057025064,
+        25,
+        [
+          "left"
+        ]
+      ],
+      [
+        1164,
+        300,
+        3,
+        42.903739939081746,
+        138.18105637009353,
+        13.530042242597283,
+        0.09240200839568671,
+        2.3851891565053336,
+        -25,
+        -25,
+        [
+          "right"
+        ]
+      ],
+      [
+        2091,
+        2100,
+        3,
+        -65.67915247384387,
+        132.75511425736707,
+        15.614400864667884,
+        -1.0157800562360113,
+        1.9663162566680312,
+        25,
+        -25,
+        [
+          "left"
+        ]
+      ],
+      [
+        4534,
+        5400,
+        3,
+        0.4933817575476576,
+        122.29811685255167,
+        14.420715296971153,
+        -1.284823246513164,
+        1.4710380567719805,
+        23.316005607991947,
+        -14.40322778679557,
+        [
+          "right"
+        ]
+      ],
+      [
+        4536,
+        5400,
+        3,
+        -6.516325221431784,
+        135.39949555742936,
+        13.792792836423539,
+        -0.24414445673285606,
+        1.7152765604585527,
+        25,
+        -25,
+        [
+          "left"
+        ]
+      ],
+      [
+        10800,
+        13900,
+        3,
+        202.74682394620487,
+        531.4012478344692,
+        13.5,
+        -0.135592185975516,
+        -0.5884796670668492,
+        -25,
+        25,
+        []
+      ]
+    ],
+    "observed_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5",
+    "columns": "step score ballsLeft x y z vx vy leftAngle rightAngle hits",
+    "format": "SHA256 over JSON.stringify(row) + LF, one per completed physics step. Separate from the ranked digest.",
+    "repeat_sha256": "sha256:f334a308842a98853c0b3ecf4b48f95466f3cc808d0f376c832ee48a500628a1"
+  },
+  "selected_frames": {
+    "browser": "161.0.8219.4",
+    "resources": [
+      "work/pinertia/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0,
+    "size": [
+      610,
+      900
+    ],
+    "view_data_sha256": null,
+    "client_trace_sha256": "sha256:f334a308842a98853c0b3ecf4b48f95466f3cc808d0f376c832ee48a500628a1",
+    "frames": [
+      {
+        "n": 55,
+        "sha256": "sha256:aa0431809455227acd90c9e3c004d0a5fd528f4e7dd1371f10fdf6e2f03d9988",
+        "state": {
+          "step": 55,
+          "score": 0,
+          "at": [
+            220,
+            424.47184583567446,
+            13.5
+          ]
+        }
+      },
+      {
+        "n": 210,
+        "sha256": "sha256:c1dff050ab0e48fee3aee26c254715877a7b49821f605b74f9a68147c3202580",
+        "state": {
+          "step": 210,
+          "score": 0,
+          "at": [
+            -48.516361499103965,
+            749.1533884785848,
+            14.034570728662096
+          ]
+        }
+      },
+      {
+        "n": 362,
+        "sha256": "sha256:985e83e65bdba421a093fda76116cc47f3690fab62bd71f080137a39d722bacc",
+        "state": {
+          "step": 362,
+          "score": 100,
+          "at": [
+            58.81931835832263,
+            595.3946719228538,
+            13.803276596597863
+          ]
+        }
+      },
+      {
+        "n": 773,
+        "sha256": "sha256:9bc56572ad2d7cef5a05bd702bd1c3325c8a8ac0f5da97d98e3cd26a1840c287",
+        "state": {
+          "step": 773,
+          "score": 300,
+          "at": [
+            -29.430452474288337,
+            139.9924836962426,
+            13.704616671172301
+          ]
+        }
+      },
+      {
+        "n": 1164,
+        "sha256": "sha256:f9381f04ed395a4e6816cabece7b5cfb3cb10620d5e5357183199bb90b71c776",
+        "state": {
+          "step": 1164,
+          "score": 300,
+          "at": [
+            42.9037399392454,
+            138.1810563608772,
+            13.530042242611064
+          ]
+        }
+      },
+      {
+        "n": 2091,
+        "sha256": "sha256:3f1f171e7e19e49d0874c16a493f0a2c83b4aca3ebd47bdda02b3a0ab40b38de",
+        "state": {
+          "step": 2091,
+          "score": 2100,
+          "at": [
+            -65.67915246977957,
+            132.75511424937983,
+            15.614400864895092
+          ]
+        }
+      },
+      {
+        "n": 4534,
+        "sha256": "sha256:88b7c8317e76009e704c7c35fef8ab06d3ccfa36bc4fb92d3e892ed3b4482ace",
+        "state": {
+          "step": 4534,
+          "score": 5400,
+          "at": [
+            0.4933817621807828,
+            122.2981168477444,
+            14.420715297526549
+          ]
+        }
+      },
+      {
+        "n": 4536,
+        "sha256": "sha256:5e69b58e3f31843e354f12a1399f1681eaf34ba9448de0f3bb66bac882b1fd18",
+        "state": {
+          "step": 4536,
+          "score": 5400,
+          "at": [
+            -6.516325219775508,
+            135.39949555043802,
+            13.792792836368784
+          ]
+        }
+      },
+      {
+        "n": 10800,
+        "sha256": "sha256:da4f0de3ec552a075f9b1e4f1d353446abfad5143f09f2f4394b245ca8f46a44",
+        "state": {
+          "step": 10800,
+          "score": 13900,
+          "at": [
+            202.74682394676984,
+            531.4012478369212,
+            13.5
+          ]
+        }
+      }
+    ]
+  },
+  "second_capture_sha256": "sha256:c8a87193540a96ae3f9c66e1751bac781e23f7846c5e1fe7ecbd2b546b7897e4",
+  "first_capture_sha256": "sha256:c8a87193540a96ae3f9c66e1751bac781e23f7846c5e1fe7ecbd2b546b7897e4",
+  "capture_detail": "Browser replay independently checked against the Node x64 trace at every step. Native visual modules only. No sound.",
+  "event_counts": {},
+  "frames_manifest_sha256": "sha256:9ae6ea7fd0ae1ad6cfce1992d2d415b5cd67429881e9f65582f98f11304fac05",
+  "capture_inputs": {
+    "bundle.js": "sha256:cfc7266f1834d22945fe730e791fc8cdd626bbce40b6fbdde780d9b22eb1de32",
+    "inputs.json": "sha256:adde2afd19da24e31e2c3b4ece489362967c84434c88966d21964e80727ad40b",
+    "game.html": "sha256:55d03a63fb2511f76b3392c4871229cd997f70d4fc946e65676219f54d5dd570",
+    "entry.ts": "sha256:f7a5d36dae954d998907a1e0511c47e0691e92ef94b11174ab87d667e8c66a18"
+  }
+}

@@ -1,0 +1,4078 @@
+{
+  "summary": {
+    "game_id": "pvz_rhythm_micro",
+    "levels": 2,
+    "runs": 4,
+    "verified": 4,
+    "actions": 42,
+    "window_hits": 20,
+    "plants_lost": 16
+  },
+  "tick_rate_hz": 100,
+  "levels": [
+    {
+      "level_id": "pe_p6_cycle",
+      "rng_seed": 42,
+      "waves": [
+        {
+          "spawn_cs": 420,
+          "start_cs": 480,
+          "end_cs": 660
+        },
+        {
+          "spawn_cs": 1021,
+          "start_cs": 1081,
+          "end_cs": 1261
+        },
+        {
+          "spawn_cs": 1622,
+          "start_cs": 1682,
+          "end_cs": 1862
+        },
+        {
+          "spawn_cs": 2223,
+          "start_cs": 2283,
+          "end_cs": 2463
+        },
+        {
+          "spawn_cs": 2824,
+          "start_cs": 2884,
+          "end_cs": 3064
+        },
+        {
+          "spawn_cs": 3425,
+          "start_cs": 3485,
+          "end_cs": 3665
+        },
+        {
+          "spawn_cs": 4026,
+          "start_cs": 4086,
+          "end_cs": 4266
+        },
+        {
+          "spawn_cs": 4627,
+          "start_cs": 4687,
+          "end_cs": 4867
+        }
+      ],
+      "runs": [
+        {
+          "agent_id": "timing_search",
+          "run_file": "submissions/runs/pvz_rhythm_pe_p6_cycle__timing_search_seed42.json",
+          "run_sha256": "sha256:e10ca74b21994682f4a90225f6dbe5d2ad31d4865fb05fd84efec134e84b7d40",
+          "determinism_hash": "sha256:212eca4b63bed1e0a0ec4092fd2b7c0c750e45558953b979c2de9d76542b1920",
+          "observed_hash": "sha256:212eca4b63bed1e0a0ec4092fd2b7c0c750e45558953b979c2de9d76542b1920",
+          "summary": {
+            "level_id": "pe_p6_cycle",
+            "rhythm_label": "P6",
+            "proposition_ids": [
+              "prop_pe_6_cob",
+              "prop_rhythm_p6_p5_p4",
+              "prop_zero_loss"
+            ],
+            "won": true,
+            "zero_loss": true,
+            "tick_cs": 5516,
+            "kills": 54,
+            "total_spawned": 54,
+            "window_hits": 13,
+            "sun_remaining": 875,
+            "sun_spent": 500,
+            "cob_shots": 10,
+            "ice_activations": 1,
+            "instant_uses": 3,
+            "plants_lost": 0,
+            "lawnmowers_lost": 0,
+            "score": 4847.5
+          },
+          "actions": [
+            {
+              "tick_cs": 147,
+              "action": "cob",
+              "slot": 0,
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 0,
+              "impact_cs": 520,
+              "affected": 3,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 147,
+              "action": "cob",
+              "slot": 1,
+              "row": 4,
+              "col": 7.4,
+              "wave_index": 0,
+              "impact_cs": 520,
+              "affected": 3,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 748,
+              "action": "cob",
+              "slot": 2,
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 1,
+              "impact_cs": 1121,
+              "affected": 4,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 748,
+              "action": "cob",
+              "slot": 3,
+              "row": 4,
+              "col": 7.4,
+              "wave_index": 1,
+              "impact_cs": 1121,
+              "affected": 4,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 1349,
+              "action": "cob",
+              "slot": 4,
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 2,
+              "impact_cs": 1722,
+              "affected": 3,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 1349,
+              "action": "cob",
+              "slot": 5,
+              "row": 4,
+              "col": 7.4,
+              "wave_index": 2,
+              "impact_cs": 1722,
+              "affected": 3,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 1995,
+              "action": "ice_shroom",
+              "row": 2,
+              "col": 6.5,
+              "wave_index": 3,
+              "impact_cs": 2293,
+              "affected": 8,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 2055,
+              "action": "doom_shroom",
+              "row": 2,
+              "col": 7.1000000000000005,
+              "wave_index": 3,
+              "impact_cs": 2353,
+              "affected": 6,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 3753,
+              "action": "cob",
+              "slot": 0,
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 6,
+              "impact_cs": 4126,
+              "affected": 4,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 3753,
+              "action": "cob",
+              "slot": 1,
+              "row": 4,
+              "col": 7.4,
+              "wave_index": 6,
+              "impact_cs": 4126,
+              "affected": 6,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 4354,
+              "action": "cob",
+              "slot": 2,
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 7,
+              "impact_cs": 4727,
+              "affected": 7,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 4354,
+              "action": "cob",
+              "slot": 3,
+              "row": 4,
+              "col": 7.4,
+              "wave_index": 7,
+              "impact_cs": 4727,
+              "affected": 7,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 4637,
+              "action": "cherry_bomb",
+              "row": 4,
+              "col": 7.2,
+              "wave_index": 7,
+              "impact_cs": 4737,
+              "affected": 3,
+              "in_window": true,
+              "window_hit": true
+            }
+          ],
+          "losses": []
+        },
+        {
+          "agent_id": "baseline_reactive",
+          "run_file": "submissions/runs/pvz_rhythm_pe_p6_cycle__baseline_reactive_seed42.json",
+          "run_sha256": "sha256:6bd6efe350ab34e0f32a942c0ddcd7e094e06f7868d0507cf423a21c889a72ae",
+          "determinism_hash": "sha256:f7f97d1c871d9cd05ad29a252014b4465a4974644a2af4f039a2d7ee9de6300d",
+          "observed_hash": "sha256:f7f97d1c871d9cd05ad29a252014b4465a4974644a2af4f039a2d7ee9de6300d",
+          "summary": {
+            "level_id": "pe_p6_cycle",
+            "rhythm_label": "P6",
+            "proposition_ids": [
+              "prop_pe_6_cob",
+              "prop_rhythm_p6_p5_p4",
+              "prop_zero_loss"
+            ],
+            "won": false,
+            "zero_loss": false,
+            "tick_cs": 6128,
+            "kills": 50,
+            "total_spawned": 54,
+            "window_hits": 0,
+            "sun_remaining": 975,
+            "sun_spent": 425,
+            "cob_shots": 12,
+            "ice_activations": 1,
+            "instant_uses": 3,
+            "plants_lost": 3,
+            "lawnmowers_lost": 0,
+            "score": 687.5
+          },
+          "actions": [
+            {
+              "tick_cs": 1185,
+              "action": "cob",
+              "row": 2,
+              "col": 6.2,
+              "wave_index": 0,
+              "impact_cs": 1558,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1186,
+              "action": "cob",
+              "row": 2,
+              "col": 6.2,
+              "wave_index": 0,
+              "impact_cs": 1559,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1187,
+              "action": "cob",
+              "row": 2,
+              "col": 6.2,
+              "wave_index": 0,
+              "impact_cs": 1560,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1188,
+              "action": "cob",
+              "row": 2,
+              "col": 6.19,
+              "wave_index": 0,
+              "impact_cs": 1561,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1189,
+              "action": "cob",
+              "row": 2,
+              "col": 6.19,
+              "wave_index": 0,
+              "impact_cs": 1562,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1190,
+              "action": "cob",
+              "row": 2,
+              "col": 6.19,
+              "wave_index": 0,
+              "impact_cs": 1563,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1612,
+              "action": "ice_shroom",
+              "row": 2,
+              "col": 6.5,
+              "wave_index": 0,
+              "impact_cs": 1910,
+              "affected": 6,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1762,
+              "action": "cherry_bomb",
+              "row": 0,
+              "col": 5.7,
+              "wave_index": 0,
+              "impact_cs": 1862,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1862,
+              "action": "jalapeno",
+              "row": 0,
+              "col": 7.0,
+              "wave_index": 0,
+              "impact_cs": 1962,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 4847,
+              "action": "cob",
+              "row": 5,
+              "col": 6.2,
+              "wave_index": 6,
+              "impact_cs": 5220,
+              "affected": 3,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 4848,
+              "action": "cob",
+              "row": 5,
+              "col": 6.2,
+              "wave_index": 6,
+              "impact_cs": 5221,
+              "affected": 2,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 4849,
+              "action": "cob",
+              "row": 5,
+              "col": 6.19,
+              "wave_index": 6,
+              "impact_cs": 5222,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 4850,
+              "action": "cob",
+              "row": 5,
+              "col": 6.19,
+              "wave_index": 6,
+              "impact_cs": 5223,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 4851,
+              "action": "cob",
+              "row": 5,
+              "col": 6.19,
+              "wave_index": 6,
+              "impact_cs": 5224,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 4852,
+              "action": "cob",
+              "row": 5,
+              "col": 6.19,
+              "wave_index": 6,
+              "impact_cs": 5225,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            }
+          ],
+          "losses": [
+            {
+              "tick_cs": 4611,
+              "wave_index": 4,
+              "row": 5,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 4653,
+              "wave_index": 4,
+              "row": 0,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 5840,
+              "wave_index": 6,
+              "row": 0,
+              "kind": "gargantuar",
+              "cause": "breach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level_id": "no_cob_ch6_ice",
+      "rng_seed": 42,
+      "waves": [
+        {
+          "spawn_cs": 350,
+          "start_cs": 390,
+          "end_cs": 610
+        },
+        {
+          "spawn_cs": 1250,
+          "start_cs": 1290,
+          "end_cs": 1510
+        },
+        {
+          "spawn_cs": 2150,
+          "start_cs": 2190,
+          "end_cs": 2410
+        },
+        {
+          "spawn_cs": 3050,
+          "start_cs": 3090,
+          "end_cs": 3310
+        },
+        {
+          "spawn_cs": 3950,
+          "start_cs": 3990,
+          "end_cs": 4210
+        },
+        {
+          "spawn_cs": 4850,
+          "start_cs": 4890,
+          "end_cs": 5110
+        },
+        {
+          "spawn_cs": 5750,
+          "start_cs": 5790,
+          "end_cs": 6010
+        },
+        {
+          "spawn_cs": 6650,
+          "start_cs": 6690,
+          "end_cs": 6910
+        }
+      ],
+      "runs": [
+        {
+          "agent_id": "timing_search",
+          "run_file": "submissions/runs/pvz_rhythm_no_cob_ch6_ice__timing_search_seed42.json",
+          "run_sha256": "sha256:7aa662d6f417d28d0167c683c0c4ccf0f41acbb4847a89eeab557ef19377120e",
+          "determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+          "observed_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+          "summary": {
+            "level_id": "no_cob_ch6_ice",
+            "rhythm_label": "ch6/I3",
+            "proposition_ids": [
+              "prop_pe_no_cob",
+              "prop_rhythm_ch6",
+              "prop_rhythm_i3_c2u",
+              "prop_zero_loss"
+            ],
+            "won": true,
+            "zero_loss": false,
+            "tick_cs": 8586,
+            "kills": 54,
+            "total_spawned": 54,
+            "window_hits": 7,
+            "sun_remaining": 875,
+            "sun_spent": 1250,
+            "cob_shots": 0,
+            "ice_activations": 2,
+            "instant_uses": 8,
+            "plants_lost": 7,
+            "lawnmowers_lost": 0,
+            "score": 577.5
+          },
+          "actions": [
+            {
+              "tick_cs": 122,
+              "action": "ice_shroom",
+              "row": 2,
+              "col": 6.5,
+              "wave_index": 0,
+              "impact_cs": 420,
+              "affected": 6,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 152,
+              "action": "doom_shroom",
+              "row": 2,
+              "col": 7.4,
+              "wave_index": 0,
+              "impact_cs": 450,
+              "affected": 5,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 1250,
+              "action": "cherry_bomb",
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 1,
+              "impact_cs": 1350,
+              "affected": 3,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 2150,
+              "action": "jalapeno",
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 2,
+              "impact_cs": 2250,
+              "affected": 1,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 5522,
+              "action": "ice_shroom",
+              "row": 2,
+              "col": 6.5,
+              "wave_index": 6,
+              "impact_cs": 5820,
+              "affected": 9,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 5552,
+              "action": "doom_shroom",
+              "row": 2,
+              "col": 7.4,
+              "wave_index": 6,
+              "impact_cs": 5850,
+              "affected": 7,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 6650,
+              "action": "cherry_bomb",
+              "row": 1,
+              "col": 7.4,
+              "wave_index": 7,
+              "impact_cs": 6750,
+              "affected": 6,
+              "in_window": true,
+              "window_hit": true
+            },
+            {
+              "tick_cs": 8076,
+              "action": "jalapeno",
+              "row": 4,
+              "col": 6.0,
+              "wave_index": 7,
+              "impact_cs": 8176,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            }
+          ],
+          "losses": [
+            {
+              "tick_cs": 3125,
+              "wave_index": 1,
+              "row": 5,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 3997,
+              "wave_index": 2,
+              "row": 4,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 4955,
+              "wave_index": 3,
+              "row": 0,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 8525,
+              "wave_index": 7,
+              "row": 4,
+              "kind": "giga_gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 8550,
+              "wave_index": 7,
+              "row": 1,
+              "kind": "giga_gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 8550,
+              "wave_index": 7,
+              "row": 3,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 8550,
+              "wave_index": 7,
+              "row": 5,
+              "kind": "gargantuar",
+              "cause": "breach"
+            }
+          ]
+        },
+        {
+          "agent_id": "baseline_reactive",
+          "run_file": "submissions/runs/pvz_rhythm_no_cob_ch6_ice__baseline_reactive_seed42.json",
+          "run_sha256": "sha256:0550b179d36f6e03d64b0a6f83c39d3af56574af0579d15322b805a307dad1e2",
+          "determinism_hash": "sha256:841d4771ce1108790592ec9c59cbcf50a8619fd69d2c8a23f00032927f9459d2",
+          "observed_hash": "sha256:841d4771ce1108790592ec9c59cbcf50a8619fd69d2c8a23f00032927f9459d2",
+          "summary": {
+            "level_id": "no_cob_ch6_ice",
+            "rhythm_label": "ch6/I3",
+            "proposition_ids": [
+              "prop_pe_no_cob",
+              "prop_rhythm_ch6",
+              "prop_rhythm_i3_c2u",
+              "prop_zero_loss"
+            ],
+            "won": false,
+            "zero_loss": false,
+            "tick_cs": 9750,
+            "kills": 53,
+            "total_spawned": 54,
+            "window_hits": 0,
+            "sun_remaining": 1300,
+            "sun_spent": 850,
+            "cob_shots": 0,
+            "ice_activations": 2,
+            "instant_uses": 6,
+            "plants_lost": 6,
+            "lawnmowers_lost": 0,
+            "score": -125.0
+          },
+          "actions": [
+            {
+              "tick_cs": 1539,
+              "action": "ice_shroom",
+              "row": 2,
+              "col": 6.5,
+              "wave_index": 0,
+              "impact_cs": 1837,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1689,
+              "action": "cherry_bomb",
+              "row": 0,
+              "col": 5.7,
+              "wave_index": 0,
+              "impact_cs": 1789,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 1789,
+              "action": "jalapeno",
+              "row": 0,
+              "col": 7.0,
+              "wave_index": 0,
+              "impact_cs": 1889,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 6539,
+              "action": "ice_shroom",
+              "row": 2,
+              "col": 6.5,
+              "wave_index": 5,
+              "impact_cs": 6837,
+              "affected": 13,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 6689,
+              "action": "cherry_bomb",
+              "row": 4,
+              "col": 5.0,
+              "wave_index": 5,
+              "impact_cs": 6789,
+              "affected": 0,
+              "in_window": false,
+              "window_hit": false
+            },
+            {
+              "tick_cs": 9475,
+              "action": "jalapeno",
+              "row": 4,
+              "col": 7.0,
+              "wave_index": 7,
+              "impact_cs": 9575,
+              "affected": 1,
+              "in_window": false,
+              "window_hit": false
+            }
+          ],
+          "losses": [
+            {
+              "tick_cs": 3994,
+              "wave_index": 2,
+              "row": 1,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 3997,
+              "wave_index": 2,
+              "row": 4,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 4955,
+              "wave_index": 3,
+              "row": 0,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 5835,
+              "wave_index": 4,
+              "row": 5,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 6712,
+              "wave_index": 5,
+              "row": 4,
+              "kind": "gargantuar",
+              "cause": "breach"
+            },
+            {
+              "tick_cs": 6747,
+              "wave_index": 5,
+              "row": 1,
+              "kind": "gargantuar",
+              "cause": "breach"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "best": {
+    "scope": "仓内 pvz_rhythm_micro 微环境，固定 seed 42。新候选仅离线复验，未入榜。时间单位为厘秒，波次和行号从 0 起。",
+    "candidates_ranked": false,
+    "summary": {
+      "game_id": "pvz_rhythm_micro",
+      "levels": 2,
+      "runs": 4,
+      "verified": 4,
+      "actions": 41,
+      "window_hits": 40,
+      "plants_lost": 7
+    },
+    "tick_rate_hz": 100,
+    "levels": [
+      {
+        "level_id": "pe_p6_cycle",
+        "rng_seed": 42,
+        "waves": [
+          {
+            "spawn_cs": 420,
+            "start_cs": 480,
+            "end_cs": 660
+          },
+          {
+            "spawn_cs": 1021,
+            "start_cs": 1081,
+            "end_cs": 1261
+          },
+          {
+            "spawn_cs": 1622,
+            "start_cs": 1682,
+            "end_cs": 1862
+          },
+          {
+            "spawn_cs": 2223,
+            "start_cs": 2283,
+            "end_cs": 2463
+          },
+          {
+            "spawn_cs": 2824,
+            "start_cs": 2884,
+            "end_cs": 3064
+          },
+          {
+            "spawn_cs": 3425,
+            "start_cs": 3485,
+            "end_cs": 3665
+          },
+          {
+            "spawn_cs": 4026,
+            "start_cs": 4086,
+            "end_cs": 4266
+          },
+          {
+            "spawn_cs": 4627,
+            "start_cs": 4687,
+            "end_cs": 4867
+          }
+        ],
+        "runs": [
+          {
+            "agent_id": "poolbest_p6_013",
+            "run_file": "experiments/pool/p6-013.json",
+            "run_sha256": "sha256:f043cf74598d0187ab77d0ab59ae6e1a731e7f50586f4c329cebcb2a1117bf38",
+            "action_sha256": "sha256:c76b9b2c151b55a5ce545fa35753962488fd40b5dd24566ded78f4b2ab9ed119",
+            "determinism_hash": "sha256:644bd79485c230806d89361cd0795c3b9bb13cb96888f6abca8825b99d8615c1",
+            "actions": [
+              {
+                "tick_cs": 107,
+                "action": "cob",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 0,
+                "slot": 0,
+                "ready_cs": 0,
+                "slack_cs": 107,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 0,
+                "impact_cs": 480,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.463462,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 1,
+                    "kind": "normal",
+                    "x": 8.275503,
+                    "hp_before": 189.0,
+                    "hp_after": -1611.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.350509,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 107,
+                "action": "cob",
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 0,
+                "slot": 1,
+                "ready_cs": 0,
+                "slack_cs": 107,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 1,
+                "impact_cs": 480,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 3,
+                    "kind": "normal",
+                    "x": 8.334963,
+                    "hp_before": 189.0,
+                    "hp_after": -1611.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.488941,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.472408,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 708,
+                "action": "cob",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 1,
+                "slot": 2,
+                "ready_cs": 0,
+                "slack_cs": 708,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 2,
+                "impact_cs": 1081,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 7.261462,
+                    "hp_before": 307.65,
+                    "hp_after": -1492.35
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 0,
+                    "kind": "normal",
+                    "x": 8.535654,
+                    "hp_before": 189.0,
+                    "hp_after": -1611.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.203388,
+                    "hp_before": 419.0,
+                    "hp_after": -1381.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 2,
+                    "kind": "normal",
+                    "x": 8.394577,
+                    "hp_before": 189.0,
+                    "hp_after": -1611.0
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  0,
+                  1
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 708,
+                "action": "cob",
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 1,
+                "slot": 3,
+                "ready_cs": 0,
+                "slack_cs": 708,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 3,
+                "impact_cs": 1081,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 7.270408,
+                    "hp_before": 307.65,
+                    "hp_after": -1492.35
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.276939,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 4,
+                    "kind": "jack_in_box",
+                    "x": 8.229728,
+                    "hp_before": 419.0,
+                    "hp_after": -1381.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 8.419607,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  0,
+                  1
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 1384,
+                "action": "ice_shroom",
+                "row": 2,
+                "col": 6.5,
+                "wave_index": 2,
+                "ready_cs": 0,
+                "slack_cs": 1384,
+                "sun_before": 1225,
+                "sun_after": 1075,
+                "impact_cs": 1682,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.316369,
+                    "hp_before": 2919.0,
+                    "hp_after": 2899.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 1,
+                    "kind": "normal",
+                    "x": 8.327651,
+                    "hp_before": 189.0,
+                    "hp_after": 169.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.462965,
+                    "hp_before": 1289.0,
+                    "hp_after": 1269.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 3,
+                    "kind": "normal",
+                    "x": 8.431482,
+                    "hp_before": 189.0,
+                    "hp_after": 169.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.334132,
+                    "hp_before": 1289.0,
+                    "hp_after": 1269.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.451424,
+                    "hp_before": 2919.0,
+                    "hp_after": 2899.0
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  2
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 3713,
+                "action": "cob",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 6,
+                "slot": 0,
+                "ready_cs": 3582,
+                "slack_cs": 131,
+                "sun_before": 1150,
+                "sun_after": 1150,
+                "actual_slot": 0,
+                "impact_cs": 4086,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 4,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 6.135731,
+                    "hp_before": 1296.3,
+                    "hp_after": -503.7
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.509057,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 1,
+                    "kind": "normal",
+                    "x": 8.453556,
+                    "hp_before": 189.0,
+                    "hp_after": -1611.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.526512,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  4,
+                  6
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 3713,
+                "action": "cob",
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 6,
+                "slot": 1,
+                "ready_cs": 3582,
+                "slack_cs": 131,
+                "sun_before": 1150,
+                "sun_after": 1150,
+                "actual_slot": 1,
+                "impact_cs": 4086,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 4,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 6.050894,
+                    "hp_before": 1296.3,
+                    "hp_after": -503.7
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 7.237735,
+                    "hp_before": 477.65,
+                    "hp_after": -1322.35
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 7.111412,
+                    "hp_before": 477.65,
+                    "hp_after": -1322.35
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 3,
+                    "kind": "normal",
+                    "x": 8.441206,
+                    "hp_before": 189.0,
+                    "hp_after": -1611.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.479372,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.320998,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  4,
+                  5,
+                  6
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 3988,
+                "action": "cherry_bomb",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 6,
+                "ready_cs": 0,
+                "slack_cs": 3988,
+                "sun_before": 1175,
+                "sun_after": 1025,
+                "impact_cs": 4088,
+                "affected": 1,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.505057,
+                    "hp_before": 1116.3,
+                    "hp_after": -683.7
+                  }
+                ],
+                "live_affected": 1,
+                "hit_rows": [
+                  0
+                ],
+                "hit_waves": [
+                  6
+                ],
+                "impact_offset_cs": 62
+              },
+              {
+                "tick_cs": 3988,
+                "action": "jalapeno",
+                "row": 5,
+                "col": 7.4,
+                "wave_index": 6,
+                "ready_cs": 0,
+                "slack_cs": 3988,
+                "sun_before": 1025,
+                "sun_after": 900,
+                "impact_cs": 4088,
+                "affected": 1,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 6,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.316998,
+                    "hp_before": 1116.3,
+                    "hp_after": -683.7
+                  }
+                ],
+                "live_affected": 1,
+                "hit_rows": [
+                  5
+                ],
+                "hit_waves": [
+                  6
+                ],
+                "impact_offset_cs": 62
+              },
+              {
+                "tick_cs": 4314,
+                "action": "cob",
+                "row": 1,
+                "col": 6.85,
+                "wave_index": 7,
+                "slot": 2,
+                "ready_cs": 4183,
+                "slack_cs": 131,
+                "sun_before": 900,
+                "sun_after": 900,
+                "actual_slot": 2,
+                "impact_cs": 4687,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.348369,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 8.366816,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "gargantuar",
+                    "x": 8.303938,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 4314,
+                "action": "cob",
+                "row": 4,
+                "col": 6.85,
+                "wave_index": 7,
+                "slot": 3,
+                "ready_cs": 4183,
+                "slack_cs": 131,
+                "sun_before": 900,
+                "sun_after": 900,
+                "actual_slot": 3,
+                "impact_cs": 4687,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "gargantuar",
+                    "x": 8.349837,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 8.3103,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.363392,
+                    "hp_before": 2919.0,
+                    "hp_after": 1119.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 4314,
+                "action": "cob",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 7,
+                "slot": 4,
+                "ready_cs": 0,
+                "slack_cs": 4314,
+                "sun_before": 900,
+                "sun_after": 900,
+                "actual_slot": 4,
+                "impact_cs": 4687,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.348369,
+                    "hp_before": 1119.0,
+                    "hp_after": -681.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "jack_in_box",
+                    "x": 8.636,
+                    "hp_before": 419.0,
+                    "hp_after": -1381.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 8.366816,
+                    "hp_before": 1119.0,
+                    "hp_after": -681.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.636,
+                    "hp_before": 419.0,
+                    "hp_after": -1381.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "gargantuar",
+                    "x": 8.303938,
+                    "hp_before": 1119.0,
+                    "hp_after": -681.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.768,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 60
+              },
+              {
+                "tick_cs": 4314,
+                "action": "cob",
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 7,
+                "slot": 5,
+                "ready_cs": 0,
+                "slack_cs": 4314,
+                "sun_before": 900,
+                "sun_after": 900,
+                "actual_slot": 5,
+                "impact_cs": 4687,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "gargantuar",
+                    "x": 8.349837,
+                    "hp_before": 1119.0,
+                    "hp_after": -681.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.768,
+                    "hp_before": 1289.0,
+                    "hp_after": -511.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 8.3103,
+                    "hp_before": 1119.0,
+                    "hp_after": -681.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "jack_in_box",
+                    "x": 8.636,
+                    "hp_before": 419.0,
+                    "hp_after": -1381.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.363392,
+                    "hp_before": 1119.0,
+                    "hp_after": -681.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "jack_in_box",
+                    "x": 8.636,
+                    "hp_before": 419.0,
+                    "hp_after": -1381.0
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 60
+              }
+            ],
+            "losses": [],
+            "last_seen_alive_after_step_cs": {
+              "0": 1081,
+              "1": 1081,
+              "2": 3829,
+              "3": 3237,
+              "4": 4086,
+              "5": 4086,
+              "6": 4088,
+              "7": 4687
+            },
+            "ranked": false,
+            "entry_type": "offline_candidate",
+            "verification": {
+              "uninstrumented": {
+                "summary": {
+                  "level_id": "pe_p6_cycle",
+                  "rhythm_label": "P6",
+                  "proposition_ids": [
+                    "prop_pe_6_cob",
+                    "prop_rhythm_p6_p5_p4",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": true,
+                  "tick_cs": 4688,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 13,
+                  "sun_remaining": 925,
+                  "sun_spent": 425,
+                  "cob_shots": 10,
+                  "ice_activations": 1,
+                  "instant_uses": 3,
+                  "plants_lost": 0,
+                  "lawnmowers_lost": 0,
+                  "score": 4872.5
+                },
+                "observed_hash": "sha256:644bd79485c230806d89361cd0795c3b9bb13cb96888f6abca8825b99d8615c1",
+                "trajectory_sha256": "sha256:8dc19a5bddf88634cd8451cf6a4fc8114d1b83236379bb09937661ac5f902851"
+              },
+              "traced": {
+                "summary": {
+                  "level_id": "pe_p6_cycle",
+                  "rhythm_label": "P6",
+                  "proposition_ids": [
+                    "prop_pe_6_cob",
+                    "prop_rhythm_p6_p5_p4",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": true,
+                  "tick_cs": 4688,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 13,
+                  "sun_remaining": 925,
+                  "sun_spent": 425,
+                  "cob_shots": 10,
+                  "ice_activations": 1,
+                  "instant_uses": 3,
+                  "plants_lost": 0,
+                  "lawnmowers_lost": 0,
+                  "score": 4872.5
+                },
+                "observed_hash": "sha256:644bd79485c230806d89361cd0795c3b9bb13cb96888f6abca8825b99d8615c1",
+                "trajectory_sha256": "sha256:8dc19a5bddf88634cd8451cf6a4fc8114d1b83236379bb09937661ac5f902851"
+              },
+              "identical": true
+            },
+            "summary": {
+              "level_id": "pe_p6_cycle",
+              "rhythm_label": "P6",
+              "proposition_ids": [
+                "prop_pe_6_cob",
+                "prop_rhythm_p6_p5_p4",
+                "prop_zero_loss"
+              ],
+              "won": true,
+              "zero_loss": true,
+              "tick_cs": 4688,
+              "kills": 54,
+              "total_spawned": 54,
+              "window_hits": 13,
+              "sun_remaining": 925,
+              "sun_spent": 425,
+              "cob_shots": 10,
+              "ice_activations": 1,
+              "instant_uses": 3,
+              "plants_lost": 0,
+              "lawnmowers_lost": 0,
+              "score": 4872.5
+            },
+            "observed_hash": "sha256:644bd79485c230806d89361cd0795c3b9bb13cb96888f6abca8825b99d8615c1",
+            "trajectory_sha256": "sha256:8dc19a5bddf88634cd8451cf6a4fc8114d1b83236379bb09937661ac5f902851"
+          },
+          {
+            "agent_id": "timing_search",
+            "run_file": "experiments/pool/pvz_rhythm_pe_p6_cycle__timing_search_seed42.json",
+            "run_sha256": "sha256:e10ca74b21994682f4a90225f6dbe5d2ad31d4865fb05fd84efec134e84b7d40",
+            "action_sha256": "sha256:57bb3e337a84f27d9431dd7f6b0b1523db43f6bd00ca97f1eceaadb354cabac7",
+            "determinism_hash": "sha256:212eca4b63bed1e0a0ec4092fd2b7c0c750e45558953b979c2de9d76542b1920",
+            "actions": [
+              {
+                "tick_cs": 147,
+                "action": "cob",
+                "slot": 0,
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 0,
+                "ready_cs": 0,
+                "slack_cs": 147,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 0,
+                "impact_cs": 520,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.383462,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 1,
+                    "kind": "normal",
+                    "x": 8.187503,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.262509,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 147,
+                "action": "cob",
+                "slot": 1,
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 0,
+                "ready_cs": 0,
+                "slack_cs": 147,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 1,
+                "impact_cs": 520,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 3,
+                    "kind": "normal",
+                    "x": 8.246963,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.400941,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.392408,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 748,
+                "action": "cob",
+                "slot": 2,
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 1,
+                "ready_cs": 0,
+                "slack_cs": 748,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 2,
+                "impact_cs": 1121,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 7.181462,
+                    "hp_before": 253.65,
+                    "hp_after": -1546.35
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 0,
+                    "kind": "normal",
+                    "x": 8.447654,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.027388,
+                    "hp_before": 365.0,
+                    "hp_after": -1435.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 2,
+                    "kind": "normal",
+                    "x": 8.306577,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  0,
+                  1
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 748,
+                "action": "cob",
+                "slot": 3,
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 1,
+                "ready_cs": 0,
+                "slack_cs": 748,
+                "sun_before": 1200,
+                "sun_after": 1200,
+                "actual_slot": 3,
+                "impact_cs": 1121,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 7.190408,
+                    "hp_before": 253.65,
+                    "hp_after": -1546.35
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.188939,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 4,
+                    "kind": "jack_in_box",
+                    "x": 8.053728,
+                    "hp_before": 365.0,
+                    "hp_after": -1435.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 8.331607,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  0,
+                  1
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 1349,
+                "action": "cob",
+                "slot": 4,
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 2,
+                "ready_cs": 0,
+                "slack_cs": 1349,
+                "sun_before": 1225,
+                "sun_after": 1225,
+                "actual_slot": 4,
+                "impact_cs": 1722,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.236369,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 1,
+                    "kind": "normal",
+                    "x": 8.239651,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.374965,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  2
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 1349,
+                "action": "cob",
+                "slot": 5,
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 2,
+                "ready_cs": 0,
+                "slack_cs": 1349,
+                "sun_before": 1225,
+                "sun_after": 1225,
+                "actual_slot": 5,
+                "impact_cs": 1722,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 3,
+                    "kind": "normal",
+                    "x": 8.343482,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.246132,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.371424,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  2
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 1995,
+                "action": "ice_shroom",
+                "row": 2,
+                "col": 6.5,
+                "wave_index": 3,
+                "ready_cs": 0,
+                "slack_cs": 1995,
+                "sun_before": 1250,
+                "sun_after": 1100,
+                "impact_cs": 2293,
+                "affected": 8,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 7.094369,
+                    "hp_before": 294.15,
+                    "hp_after": 274.15
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 7.229424,
+                    "hp_before": 294.15,
+                    "hp_after": 274.15
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 0,
+                    "kind": "normal",
+                    "x": 8.488829,
+                    "hp_before": 175.5,
+                    "hp_after": 155.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.1433,
+                    "hp_before": 405.5,
+                    "hp_after": 385.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 2,
+                    "kind": "normal",
+                    "x": 8.487746,
+                    "hp_before": 175.5,
+                    "hp_after": 155.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.455442,
+                    "hp_before": 1275.5,
+                    "hp_after": 1255.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 4,
+                    "kind": "jack_in_box",
+                    "x": 8.21005,
+                    "hp_before": 405.5,
+                    "hp_after": 385.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 8.292644,
+                    "hp_before": 1275.5,
+                    "hp_after": 1255.5
+                  }
+                ],
+                "live_affected": 8,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  2,
+                  3
+                ],
+                "impact_offset_cs": 70
+              },
+              {
+                "tick_cs": 2055,
+                "action": "doom_shroom",
+                "row": 2,
+                "col": 7.1000000000000005,
+                "wave_index": 3,
+                "ready_cs": 0,
+                "slack_cs": 2055,
+                "sun_before": 1100,
+                "sun_after": 900,
+                "impact_cs": 2353,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 7.094369,
+                    "hp_before": 193.15,
+                    "hp_after": -1606.85
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 0,
+                    "kind": "normal",
+                    "x": 8.488829,
+                    "hp_before": 74.5,
+                    "hp_after": -1725.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.1433,
+                    "hp_before": 304.5,
+                    "hp_after": -1495.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 2,
+                    "kind": "normal",
+                    "x": 8.487746,
+                    "hp_before": 74.5,
+                    "hp_after": -1725.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.455442,
+                    "hp_before": 1174.5,
+                    "hp_after": -625.5
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 4,
+                    "kind": "jack_in_box",
+                    "x": 8.21005,
+                    "hp_before": 304.5,
+                    "hp_after": -1495.5
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "hit_waves": [
+                  2,
+                  3
+                ],
+                "impact_offset_cs": 130
+              },
+              {
+                "tick_cs": 3753,
+                "action": "cob",
+                "slot": 0,
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 6,
+                "ready_cs": 3622,
+                "slack_cs": 131,
+                "sun_before": 975,
+                "sun_after": 975,
+                "actual_slot": 0,
+                "impact_cs": 4126,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 4,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 6.055731,
+                    "hp_before": 1242.3,
+                    "hp_after": -557.7
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.429057,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 1,
+                    "kind": "normal",
+                    "x": 8.365556,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.438512,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  4,
+                  6
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 3753,
+                "action": "cob",
+                "slot": 1,
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 6,
+                "ready_cs": 3622,
+                "slack_cs": 131,
+                "sun_before": 975,
+                "sun_after": 975,
+                "actual_slot": 1,
+                "impact_cs": 4126,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 4,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 5.970894,
+                    "hp_before": 1242.3,
+                    "hp_after": -557.7
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 7.149735,
+                    "hp_before": 423.65,
+                    "hp_after": -1376.35
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 7.023412,
+                    "hp_before": 423.65,
+                    "hp_after": -1376.35
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 3,
+                    "kind": "normal",
+                    "x": 8.353206,
+                    "hp_before": 135.0,
+                    "hp_after": -1665.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.391372,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.240998,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  4,
+                  5,
+                  6
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 4354,
+                "action": "cob",
+                "slot": 2,
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 7,
+                "ready_cs": 4223,
+                "slack_cs": 131,
+                "sun_before": 975,
+                "sun_after": 975,
+                "actual_slot": 2,
+                "impact_cs": 4727,
+                "affected": 7,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 7.227057,
+                    "hp_before": 253.65,
+                    "hp_after": -1546.35
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.268369,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "jack_in_box",
+                    "x": 8.46,
+                    "hp_before": 365.0,
+                    "hp_after": -1435.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 8.286816,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.46,
+                    "hp_before": 365.0,
+                    "hp_after": -1435.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "gargantuar",
+                    "x": 8.223938,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.68,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  }
+                ],
+                "live_affected": 7,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  6,
+                  7
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 4354,
+                "action": "cob",
+                "slot": 3,
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 7,
+                "ready_cs": 4223,
+                "slack_cs": 131,
+                "sun_before": 975,
+                "sun_after": 975,
+                "actual_slot": 3,
+                "impact_cs": 4727,
+                "affected": 7,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 6,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 7.038998,
+                    "hp_before": 253.65,
+                    "hp_after": -1546.35
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "gargantuar",
+                    "x": 8.269837,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.68,
+                    "hp_before": 1235.0,
+                    "hp_after": -565.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 8.2303,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "jack_in_box",
+                    "x": 8.46,
+                    "hp_before": 365.0,
+                    "hp_after": -1435.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.283392,
+                    "hp_before": 2865.0,
+                    "hp_after": 1065.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "jack_in_box",
+                    "x": 8.46,
+                    "hp_before": 365.0,
+                    "hp_after": -1435.0
+                  }
+                ],
+                "live_affected": 7,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  6,
+                  7
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 4637,
+                "action": "cherry_bomb",
+                "row": 4,
+                "col": 7.2,
+                "wave_index": 7,
+                "ready_cs": 0,
+                "slack_cs": 4637,
+                "sun_before": 1000,
+                "sun_after": 850,
+                "impact_cs": 4737,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "gargantuar",
+                    "x": 8.249837,
+                    "hp_before": 1051.5,
+                    "hp_after": -748.5
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 8.2103,
+                    "hp_before": 1051.5,
+                    "hp_after": -748.5
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.263392,
+                    "hp_before": 1051.5,
+                    "hp_after": -748.5
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 110
+              }
+            ],
+            "losses": [],
+            "last_seen_alive_after_step_cs": {
+              "0": 1121,
+              "1": 1121,
+              "2": 2496,
+              "3": 3223,
+              "4": 4126,
+              "5": 4126,
+              "6": 4727,
+              "7": 5515
+            },
+            "ranked": true,
+            "entry_type": "archived_reference",
+            "verification": {
+              "uninstrumented": {
+                "summary": {
+                  "level_id": "pe_p6_cycle",
+                  "rhythm_label": "P6",
+                  "proposition_ids": [
+                    "prop_pe_6_cob",
+                    "prop_rhythm_p6_p5_p4",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": true,
+                  "tick_cs": 5516,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 13,
+                  "sun_remaining": 875,
+                  "sun_spent": 500,
+                  "cob_shots": 10,
+                  "ice_activations": 1,
+                  "instant_uses": 3,
+                  "plants_lost": 0,
+                  "lawnmowers_lost": 0,
+                  "score": 4847.5
+                },
+                "observed_hash": "sha256:212eca4b63bed1e0a0ec4092fd2b7c0c750e45558953b979c2de9d76542b1920",
+                "trajectory_sha256": "sha256:719fdadcb1e2e9cd6f6ae2ce17b5d691d283634a435eaa31414b59c746f91772"
+              },
+              "traced": {
+                "summary": {
+                  "level_id": "pe_p6_cycle",
+                  "rhythm_label": "P6",
+                  "proposition_ids": [
+                    "prop_pe_6_cob",
+                    "prop_rhythm_p6_p5_p4",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": true,
+                  "tick_cs": 5516,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 13,
+                  "sun_remaining": 875,
+                  "sun_spent": 500,
+                  "cob_shots": 10,
+                  "ice_activations": 1,
+                  "instant_uses": 3,
+                  "plants_lost": 0,
+                  "lawnmowers_lost": 0,
+                  "score": 4847.5
+                },
+                "observed_hash": "sha256:212eca4b63bed1e0a0ec4092fd2b7c0c750e45558953b979c2de9d76542b1920",
+                "trajectory_sha256": "sha256:719fdadcb1e2e9cd6f6ae2ce17b5d691d283634a435eaa31414b59c746f91772"
+              },
+              "identical": true
+            },
+            "summary": {
+              "level_id": "pe_p6_cycle",
+              "rhythm_label": "P6",
+              "proposition_ids": [
+                "prop_pe_6_cob",
+                "prop_rhythm_p6_p5_p4",
+                "prop_zero_loss"
+              ],
+              "won": true,
+              "zero_loss": true,
+              "tick_cs": 5516,
+              "kills": 54,
+              "total_spawned": 54,
+              "window_hits": 13,
+              "sun_remaining": 875,
+              "sun_spent": 500,
+              "cob_shots": 10,
+              "ice_activations": 1,
+              "instant_uses": 3,
+              "plants_lost": 0,
+              "lawnmowers_lost": 0,
+              "score": 4847.5
+            },
+            "observed_hash": "sha256:212eca4b63bed1e0a0ec4092fd2b7c0c750e45558953b979c2de9d76542b1920",
+            "trajectory_sha256": "sha256:719fdadcb1e2e9cd6f6ae2ce17b5d691d283634a435eaa31414b59c746f91772",
+            "source_run_file": "submissions/runs/pvz_rhythm_pe_p6_cycle__timing_search_seed42.json"
+          }
+        ]
+      },
+      {
+        "level_id": "no_cob_ch6_ice",
+        "rng_seed": 42,
+        "waves": [
+          {
+            "spawn_cs": 350,
+            "start_cs": 390,
+            "end_cs": 610
+          },
+          {
+            "spawn_cs": 1250,
+            "start_cs": 1290,
+            "end_cs": 1510
+          },
+          {
+            "spawn_cs": 2150,
+            "start_cs": 2190,
+            "end_cs": 2410
+          },
+          {
+            "spawn_cs": 3050,
+            "start_cs": 3090,
+            "end_cs": 3310
+          },
+          {
+            "spawn_cs": 3950,
+            "start_cs": 3990,
+            "end_cs": 4210
+          },
+          {
+            "spawn_cs": 4850,
+            "start_cs": 4890,
+            "end_cs": 5110
+          },
+          {
+            "spawn_cs": 5750,
+            "start_cs": 5790,
+            "end_cs": 6010
+          },
+          {
+            "spawn_cs": 6650,
+            "start_cs": 6690,
+            "end_cs": 6910
+          }
+        ],
+        "runs": [
+          {
+            "agent_id": "poolbest_ch6_003",
+            "run_file": "experiments/pool/ch6-003.json",
+            "run_sha256": "sha256:fd5c48b3aeded346fb7a03ca72cde574a15b867e6bc6bf137f0515eebb92ead2",
+            "action_sha256": "sha256:09d88372c9b60437d58b578e74b5e6acbfb5f814b80d755adc09f854bf4c5ca7",
+            "determinism_hash": "sha256:b9276bc524037b87d445a7468ac8fcc32e96448eed998f2c615e7bd167002ca3",
+            "actions": [
+              {
+                "tick_cs": 92,
+                "action": "doom_shroom",
+                "row": 2,
+                "col": 6.8,
+                "wave_index": 0,
+                "ready_cs": 0,
+                "slack_cs": 92,
+                "sun_before": 1800,
+                "sun_after": 1600,
+                "impact_cs": 390,
+                "affected": 5,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.497885,
+                    "hp_before": 2938.0,
+                    "hp_after": 1138.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.348003,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.408007,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.395571,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.518753,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  }
+                ],
+                "live_affected": 5,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 40
+              },
+              {
+                "tick_cs": 1190,
+                "action": "cherry_bomb",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 1,
+                "ready_cs": 0,
+                "slack_cs": 1190,
+                "sun_before": 1625,
+                "sun_after": 1475,
+                "impact_cs": 1290,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 1,
+                    "row": 0,
+                    "kind": "jack_in_box",
+                    "x": 8.436749,
+                    "hp_before": 438.0,
+                    "hp_after": -1362.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.30791,
+                    "hp_before": 438.0,
+                    "hp_after": -1362.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 2,
+                    "kind": "normal",
+                    "x": 8.443261,
+                    "hp_before": 208.0,
+                    "hp_after": -1592.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  1
+                ],
+                "impact_offset_cs": 40
+              },
+              {
+                "tick_cs": 1190,
+                "action": "jalapeno",
+                "row": 5,
+                "col": 7.4,
+                "wave_index": 1,
+                "ready_cs": 0,
+                "slack_cs": 1190,
+                "sun_before": 1475,
+                "sun_after": 1350,
+                "impact_cs": 1290,
+                "affected": 1,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 1,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.471071,
+                    "hp_before": 2938.0,
+                    "hp_after": 1138.0
+                  }
+                ],
+                "live_affected": 1,
+                "hit_rows": [
+                  5
+                ],
+                "hit_waves": [
+                  1
+                ],
+                "impact_offset_cs": 40
+              },
+              {
+                "tick_cs": 3692,
+                "action": "ice_shroom",
+                "row": 2,
+                "col": 6.5,
+                "wave_index": 4,
+                "ready_cs": 0,
+                "slack_cs": 3692,
+                "sun_before": 1450,
+                "sun_after": 1300,
+                "impact_cs": 3990,
+                "affected": 9,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 4.809768,
+                    "hp_before": 148.0,
+                    "hp_after": 128.0
+                  },
+                  {
+                    "wave_index": 2,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 4.814088,
+                    "hp_before": 148.0,
+                    "hp_after": 128.0
+                  },
+                  {
+                    "wave_index": 3,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 6.731886,
+                    "hp_before": 1543.0,
+                    "hp_after": 1523.0
+                  },
+                  {
+                    "wave_index": 4,
+                    "row": 0,
+                    "kind": "bucket",
+                    "x": 8.571731,
+                    "hp_before": 1308.0,
+                    "hp_after": 1288.0
+                  },
+                  {
+                    "wave_index": 4,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.422783,
+                    "hp_before": 1308.0,
+                    "hp_after": 1288.0
+                  },
+                  {
+                    "wave_index": 4,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.364259,
+                    "hp_before": 1308.0,
+                    "hp_after": 1288.0
+                  },
+                  {
+                    "wave_index": 4,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.365212,
+                    "hp_before": 1308.0,
+                    "hp_after": 1288.0
+                  },
+                  {
+                    "wave_index": 4,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.545399,
+                    "hp_before": 1308.0,
+                    "hp_after": 1288.0
+                  },
+                  {
+                    "wave_index": 4,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.490745,
+                    "hp_before": 2938.0,
+                    "hp_after": 2918.0
+                  }
+                ],
+                "live_affected": 9,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  2,
+                  3,
+                  4
+                ],
+                "impact_offset_cs": 40
+              },
+              {
+                "tick_cs": 6392,
+                "action": "doom_shroom",
+                "row": 2,
+                "col": 6.8,
+                "wave_index": 7,
+                "ready_cs": 5092,
+                "slack_cs": 1300,
+                "sun_before": 1400,
+                "sun_after": 1200,
+                "impact_cs": 6690,
+                "affected": 13,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 5,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 4.915946,
+                    "hp_before": 148.0,
+                    "hp_after": -1652.0
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 4.845707,
+                    "hp_before": 148.0,
+                    "hp_after": -1652.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 6.735881,
+                    "hp_before": 1543.0,
+                    "hp_after": -257.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.47,
+                    "hp_before": 2938.0,
+                    "hp_after": 1138.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "jack_in_box",
+                    "x": 8.674,
+                    "hp_before": 438.0,
+                    "hp_after": -1362.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "giga_gargantuar",
+                    "x": 8.52,
+                    "hp_before": 5938.0,
+                    "hp_after": 4138.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.762,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "gargantuar",
+                    "x": 8.47,
+                    "hp_before": 2938.0,
+                    "hp_after": 1138.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.762,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "gargantuar",
+                    "x": 8.52,
+                    "hp_before": 2938.0,
+                    "hp_after": 1138.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.762,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "giga_gargantuar",
+                    "x": 8.47,
+                    "hp_before": 5938.0,
+                    "hp_after": 4138.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.762,
+                    "hp_before": 1308.0,
+                    "hp_after": -492.0
+                  }
+                ],
+                "live_affected": 13,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "hit_waves": [
+                  5,
+                  6,
+                  7
+                ],
+                "impact_offset_cs": 40
+              },
+              {
+                "tick_cs": 6591,
+                "action": "cherry_bomb",
+                "row": 4,
+                "col": 7.4,
+                "wave_index": 7,
+                "ready_cs": 6190,
+                "slack_cs": 401,
+                "sun_before": 1225,
+                "sun_after": 1075,
+                "impact_cs": 6691,
+                "affected": 4,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 3,
+                    "kind": "gargantuar",
+                    "x": 8.518,
+                    "hp_before": 1136.45,
+                    "hp_after": -663.55
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "giga_gargantuar",
+                    "x": 8.468,
+                    "hp_before": 4136.45,
+                    "hp_after": 2336.45
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 8.518,
+                    "hp_before": 2936.45,
+                    "hp_after": 1136.45
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 5,
+                    "kind": "jack_in_box",
+                    "x": 8.6696,
+                    "hp_before": 436.45,
+                    "hp_after": -1363.55
+                  }
+                ],
+                "live_affected": 4,
+                "hit_rows": [
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 41
+              },
+              {
+                "tick_cs": 6592,
+                "action": "jalapeno",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 7,
+                "ready_cs": 6190,
+                "slack_cs": 402,
+                "sun_before": 1075,
+                "sun_after": 950,
+                "impact_cs": 6692,
+                "affected": 1,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "giga_gargantuar",
+                    "x": 8.516,
+                    "hp_before": 4134.9,
+                    "hp_after": 2334.9
+                  }
+                ],
+                "live_affected": 1,
+                "hit_rows": [
+                  1
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 42
+              }
+            ],
+            "losses": [],
+            "last_seen_alive_after_step_cs": {
+              "0": 1233,
+              "1": 2024,
+              "2": 4072,
+              "3": 4972,
+              "4": 5872,
+              "5": 6690,
+              "6": 6690,
+              "7": 8198
+            },
+            "ranked": false,
+            "entry_type": "offline_candidate",
+            "verification": {
+              "uninstrumented": {
+                "summary": {
+                  "level_id": "no_cob_ch6_ice",
+                  "rhythm_label": "ch6/I3",
+                  "proposition_ids": [
+                    "prop_pe_no_cob",
+                    "prop_rhythm_ch6",
+                    "prop_rhythm_i3_c2u",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": true,
+                  "tick_cs": 8199,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 7,
+                  "sun_remaining": 1000,
+                  "sun_spent": 1100,
+                  "cob_shots": 0,
+                  "ice_activations": 1,
+                  "instant_uses": 7,
+                  "plants_lost": 0,
+                  "lawnmowers_lost": 0,
+                  "score": 4190.0
+                },
+                "observed_hash": "sha256:b9276bc524037b87d445a7468ac8fcc32e96448eed998f2c615e7bd167002ca3",
+                "trajectory_sha256": "sha256:9ec36c588bb6c874fb081bd80152d371864ebf1ded512da17efe1ecafdb961bf"
+              },
+              "traced": {
+                "summary": {
+                  "level_id": "no_cob_ch6_ice",
+                  "rhythm_label": "ch6/I3",
+                  "proposition_ids": [
+                    "prop_pe_no_cob",
+                    "prop_rhythm_ch6",
+                    "prop_rhythm_i3_c2u",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": true,
+                  "tick_cs": 8199,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 7,
+                  "sun_remaining": 1000,
+                  "sun_spent": 1100,
+                  "cob_shots": 0,
+                  "ice_activations": 1,
+                  "instant_uses": 7,
+                  "plants_lost": 0,
+                  "lawnmowers_lost": 0,
+                  "score": 4190.0
+                },
+                "observed_hash": "sha256:b9276bc524037b87d445a7468ac8fcc32e96448eed998f2c615e7bd167002ca3",
+                "trajectory_sha256": "sha256:9ec36c588bb6c874fb081bd80152d371864ebf1ded512da17efe1ecafdb961bf"
+              },
+              "identical": true
+            },
+            "summary": {
+              "level_id": "no_cob_ch6_ice",
+              "rhythm_label": "ch6/I3",
+              "proposition_ids": [
+                "prop_pe_no_cob",
+                "prop_rhythm_ch6",
+                "prop_rhythm_i3_c2u",
+                "prop_zero_loss"
+              ],
+              "won": true,
+              "zero_loss": true,
+              "tick_cs": 8199,
+              "kills": 54,
+              "total_spawned": 54,
+              "window_hits": 7,
+              "sun_remaining": 1000,
+              "sun_spent": 1100,
+              "cob_shots": 0,
+              "ice_activations": 1,
+              "instant_uses": 7,
+              "plants_lost": 0,
+              "lawnmowers_lost": 0,
+              "score": 4190.0
+            },
+            "observed_hash": "sha256:b9276bc524037b87d445a7468ac8fcc32e96448eed998f2c615e7bd167002ca3",
+            "trajectory_sha256": "sha256:9ec36c588bb6c874fb081bd80152d371864ebf1ded512da17efe1ecafdb961bf"
+          },
+          {
+            "agent_id": "timing_search",
+            "run_file": "experiments/pool/pvz_rhythm_no_cob_ch6_ice__timing_search_seed42.json",
+            "run_sha256": "sha256:7aa662d6f417d28d0167c683c0c4ccf0f41acbb4847a89eeab557ef19377120e",
+            "action_sha256": "sha256:45c38c60c4e14b22b4e614eda7d875d64781c4b5e0f3bdcedd236ddba26b3fc4",
+            "determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+            "actions": [
+              {
+                "tick_cs": 122,
+                "action": "ice_shroom",
+                "row": 2,
+                "col": 6.5,
+                "wave_index": 0,
+                "ready_cs": 0,
+                "slack_cs": 122,
+                "sun_before": 1800,
+                "sun_after": 1650,
+                "impact_cs": 420,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.437885,
+                    "hp_before": 2891.5,
+                    "hp_after": 2871.5
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.282003,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.342007,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.329571,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.452753,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 8.438408,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 70
+              },
+              {
+                "tick_cs": 152,
+                "action": "doom_shroom",
+                "row": 2,
+                "col": 7.4,
+                "wave_index": 0,
+                "ready_cs": 0,
+                "slack_cs": 152,
+                "sun_before": 1650,
+                "sun_after": 1450,
+                "impact_cs": 450,
+                "affected": 5,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 0,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.437885,
+                    "hp_before": 2825.0,
+                    "hp_after": 1025.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.282003,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.342007,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.329571,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  },
+                  {
+                    "wave_index": 0,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.452753,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  }
+                ],
+                "live_affected": 5,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "hit_waves": [
+                  0
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 1250,
+                "action": "cherry_bomb",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 1,
+                "ready_cs": 0,
+                "slack_cs": 1250,
+                "sun_before": 1475,
+                "sun_after": 1325,
+                "impact_cs": 1350,
+                "affected": 3,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 1,
+                    "row": 0,
+                    "kind": "jack_in_box",
+                    "x": 8.172749,
+                    "hp_before": 345.0,
+                    "hp_after": -1455.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 1,
+                    "kind": "jack_in_box",
+                    "x": 8.04391,
+                    "hp_before": 345.0,
+                    "hp_after": -1455.0
+                  },
+                  {
+                    "wave_index": 1,
+                    "row": 2,
+                    "kind": "normal",
+                    "x": 8.311261,
+                    "hp_before": 115.0,
+                    "hp_after": -1685.0
+                  }
+                ],
+                "live_affected": 3,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  1
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 2150,
+                "action": "jalapeno",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 2,
+                "ready_cs": 0,
+                "slack_cs": 2150,
+                "sun_before": 1375,
+                "sun_after": 1250,
+                "impact_cs": 2250,
+                "affected": 1,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 2,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 8.289768,
+                    "hp_before": 2845.0,
+                    "hp_after": 1045.0
+                  }
+                ],
+                "live_affected": 1,
+                "hit_rows": [
+                  1
+                ],
+                "hit_waves": [
+                  2
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 5522,
+                "action": "ice_shroom",
+                "row": 2,
+                "col": 6.5,
+                "wave_index": 6,
+                "ready_cs": 5122,
+                "slack_cs": 400,
+                "sun_before": 1375,
+                "sun_after": 1225,
+                "impact_cs": 5820,
+                "affected": 9,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 4,
+                    "row": 5,
+                    "kind": "gargantuar",
+                    "x": 4.830745,
+                    "hp_before": 101.5,
+                    "hp_after": 81.5
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 6.655946,
+                    "hp_before": 1496.5,
+                    "hp_after": 1476.5
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 6.585707,
+                    "hp_before": 1496.5,
+                    "hp_after": 1476.5
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.475881,
+                    "hp_before": 2891.5,
+                    "hp_after": 2871.5
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.424445,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.48281,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.414565,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.445097,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 5,
+                    "kind": "bucket",
+                    "x": 8.286998,
+                    "hp_before": 1261.5,
+                    "hp_after": 1241.5
+                  }
+                ],
+                "live_affected": 9,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "hit_waves": [
+                  4,
+                  5,
+                  6
+                ],
+                "impact_offset_cs": 70
+              },
+              {
+                "tick_cs": 5552,
+                "action": "doom_shroom",
+                "row": 2,
+                "col": 7.4,
+                "wave_index": 6,
+                "ready_cs": 5152,
+                "slack_cs": 400,
+                "sun_before": 1225,
+                "sun_after": 1025,
+                "impact_cs": 5850,
+                "affected": 7,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 5,
+                    "row": 1,
+                    "kind": "gargantuar",
+                    "x": 6.655946,
+                    "hp_before": 1430.0,
+                    "hp_after": -370.0
+                  },
+                  {
+                    "wave_index": 5,
+                    "row": 4,
+                    "kind": "gargantuar",
+                    "x": 6.585707,
+                    "hp_before": 1430.0,
+                    "hp_after": -370.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.475881,
+                    "hp_before": 2825.0,
+                    "hp_after": 1025.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.424445,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.48281,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 3,
+                    "kind": "bucket",
+                    "x": 8.414565,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  },
+                  {
+                    "wave_index": 6,
+                    "row": 4,
+                    "kind": "bucket",
+                    "x": 8.445097,
+                    "hp_before": 1195.0,
+                    "hp_after": -605.0
+                  }
+                ],
+                "live_affected": 7,
+                "hit_rows": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "hit_waves": [
+                  5,
+                  6
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 6650,
+                "action": "cherry_bomb",
+                "row": 1,
+                "col": 7.4,
+                "wave_index": 7,
+                "ready_cs": 6250,
+                "slack_cs": 400,
+                "sun_before": 1075,
+                "sun_after": 925,
+                "impact_cs": 6750,
+                "affected": 6,
+                "in_window": true,
+                "window_hit": true,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "gargantuar",
+                    "x": 8.35,
+                    "hp_before": 2845.0,
+                    "hp_after": 1045.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 0,
+                    "kind": "jack_in_box",
+                    "x": 8.41,
+                    "hp_before": 345.0,
+                    "hp_after": -1455.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "giga_gargantuar",
+                    "x": 8.4,
+                    "hp_before": 5845.0,
+                    "hp_after": 4045.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 1,
+                    "kind": "bucket",
+                    "x": 8.63,
+                    "hp_before": 1215.0,
+                    "hp_after": -585.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "gargantuar",
+                    "x": 8.35,
+                    "hp_before": 2845.0,
+                    "hp_after": 1045.0
+                  },
+                  {
+                    "wave_index": 7,
+                    "row": 2,
+                    "kind": "bucket",
+                    "x": 8.63,
+                    "hp_before": 1215.0,
+                    "hp_after": -585.0
+                  }
+                ],
+                "live_affected": 6,
+                "hit_rows": [
+                  0,
+                  1,
+                  2
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 100
+              },
+              {
+                "tick_cs": 8076,
+                "action": "jalapeno",
+                "row": 4,
+                "col": 6.0,
+                "wave_index": 7,
+                "ready_cs": 7150,
+                "slack_cs": 926,
+                "sun_before": 975,
+                "sun_after": 850,
+                "impact_cs": 8176,
+                "affected": 1,
+                "in_window": false,
+                "window_hit": false,
+                "live_targets": [
+                  {
+                    "wave_index": 7,
+                    "row": 4,
+                    "kind": "giga_gargantuar",
+                    "x": 5.498,
+                    "hp_before": 3634.7,
+                    "hp_after": 1834.7
+                  }
+                ],
+                "live_affected": 1,
+                "hit_rows": [
+                  4
+                ],
+                "hit_waves": [
+                  7
+                ],
+                "impact_offset_cs": 1526
+              }
+            ],
+            "losses": [
+              {
+                "tick_cs": 3125,
+                "wave_index": 1,
+                "row": 5,
+                "kind": "gargantuar",
+                "cause": "breach"
+              },
+              {
+                "tick_cs": 3997,
+                "wave_index": 2,
+                "row": 4,
+                "kind": "gargantuar",
+                "cause": "breach"
+              },
+              {
+                "tick_cs": 4955,
+                "wave_index": 3,
+                "row": 0,
+                "kind": "gargantuar",
+                "cause": "breach"
+              },
+              {
+                "tick_cs": 8525,
+                "wave_index": 7,
+                "row": 4,
+                "kind": "giga_gargantuar",
+                "cause": "breach"
+              },
+              {
+                "tick_cs": 8550,
+                "wave_index": 7,
+                "row": 1,
+                "kind": "giga_gargantuar",
+                "cause": "breach"
+              },
+              {
+                "tick_cs": 8550,
+                "wave_index": 7,
+                "row": 3,
+                "kind": "gargantuar",
+                "cause": "breach"
+              },
+              {
+                "tick_cs": 8550,
+                "wave_index": 7,
+                "row": 5,
+                "kind": "gargantuar",
+                "cause": "breach"
+              }
+            ],
+            "last_seen_alive_after_step_cs": {
+              "0": 1220,
+              "1": 3125,
+              "2": 3997,
+              "3": 4955,
+              "4": 5872,
+              "5": 5850,
+              "6": 6620,
+              "7": 8585
+            },
+            "ranked": true,
+            "entry_type": "archived_reference",
+            "verification": {
+              "uninstrumented": {
+                "summary": {
+                  "level_id": "no_cob_ch6_ice",
+                  "rhythm_label": "ch6/I3",
+                  "proposition_ids": [
+                    "prop_pe_no_cob",
+                    "prop_rhythm_ch6",
+                    "prop_rhythm_i3_c2u",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": false,
+                  "tick_cs": 8586,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 7,
+                  "sun_remaining": 875,
+                  "sun_spent": 1250,
+                  "cob_shots": 0,
+                  "ice_activations": 2,
+                  "instant_uses": 8,
+                  "plants_lost": 7,
+                  "lawnmowers_lost": 0,
+                  "score": 577.5
+                },
+                "observed_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+                "trajectory_sha256": "sha256:fc9f87f4eeca4df1718822c0088868c675038de858efce04bd3fc83c7dfb7503"
+              },
+              "traced": {
+                "summary": {
+                  "level_id": "no_cob_ch6_ice",
+                  "rhythm_label": "ch6/I3",
+                  "proposition_ids": [
+                    "prop_pe_no_cob",
+                    "prop_rhythm_ch6",
+                    "prop_rhythm_i3_c2u",
+                    "prop_zero_loss"
+                  ],
+                  "won": true,
+                  "zero_loss": false,
+                  "tick_cs": 8586,
+                  "kills": 54,
+                  "total_spawned": 54,
+                  "window_hits": 7,
+                  "sun_remaining": 875,
+                  "sun_spent": 1250,
+                  "cob_shots": 0,
+                  "ice_activations": 2,
+                  "instant_uses": 8,
+                  "plants_lost": 7,
+                  "lawnmowers_lost": 0,
+                  "score": 577.5
+                },
+                "observed_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+                "trajectory_sha256": "sha256:fc9f87f4eeca4df1718822c0088868c675038de858efce04bd3fc83c7dfb7503"
+              },
+              "identical": true
+            },
+            "summary": {
+              "level_id": "no_cob_ch6_ice",
+              "rhythm_label": "ch6/I3",
+              "proposition_ids": [
+                "prop_pe_no_cob",
+                "prop_rhythm_ch6",
+                "prop_rhythm_i3_c2u",
+                "prop_zero_loss"
+              ],
+              "won": true,
+              "zero_loss": false,
+              "tick_cs": 8586,
+              "kills": 54,
+              "total_spawned": 54,
+              "window_hits": 7,
+              "sun_remaining": 875,
+              "sun_spent": 1250,
+              "cob_shots": 0,
+              "ice_activations": 2,
+              "instant_uses": 8,
+              "plants_lost": 7,
+              "lawnmowers_lost": 0,
+              "score": 577.5
+            },
+            "observed_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+            "trajectory_sha256": "sha256:fc9f87f4eeca4df1718822c0088868c675038de858efce04bd3fc83c7dfb7503",
+            "source_run_file": "submissions/runs/pvz_rhythm_no_cob_ch6_ice__timing_search_seed42.json"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "game_id": "pvz_rhythm_micro",
+  "commit_sha": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "level_id": "no_cob_ch6_ice",
+  "rng_seed": 42,
+  "tick_rate_hz": 100,
+  "actions": [
+    {
+      "tick_cs": 92,
+      "action": "doom_shroom",
+      "row": 2,
+      "col": 6.8,
+      "wave_index": 0
+    },
+    {
+      "tick_cs": 1190,
+      "action": "cherry_bomb",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 1
+    },
+    {
+      "tick_cs": 1190,
+      "action": "jalapeno",
+      "row": 5,
+      "col": 7.4,
+      "wave_index": 1
+    },
+    {
+      "tick_cs": 3692,
+      "action": "ice_shroom",
+      "row": 2,
+      "col": 6.5,
+      "wave_index": 4
+    },
+    {
+      "tick_cs": 6392,
+      "action": "doom_shroom",
+      "row": 2,
+      "col": 6.8,
+      "wave_index": 7
+    },
+    {
+      "tick_cs": 6591,
+      "action": "cherry_bomb",
+      "row": 4,
+      "col": 7.4,
+      "wave_index": 7
+    },
+    {
+      "tick_cs": 6592,
+      "action": "jalapeno",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 7
+    }
+  ],
+  "final_score": 4190.0,
+  "frames_or_moves": 8199,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b9276bc524037b87d445a7468ac8fcc32e96448eed998f2c615e7bd167002ca3",
+  "agent_id": "poolbest_ch6_003",
+  "verified_at": "2026-12-26T08:14:18.794951Z",
+  "verified_double_run": true,
+  "notes": "Double-run SHA-256 verified pvz_rhythm_micro run (no_cob_ch6_ice, poolbest_ch6_003, rhythm=ch6/I3, zero_loss=True).",
+  "extra": {
+    "level_id": "no_cob_ch6_ice",
+    "rhythm_label": "ch6/I3",
+    "proposition_ids": [
+      "prop_pe_no_cob",
+      "prop_rhythm_ch6",
+      "prop_rhythm_i3_c2u",
+      "prop_zero_loss"
+    ],
+    "won": true,
+    "zero_loss": true,
+    "tick_cs": 8199,
+    "kills": 54,
+    "total_spawned": 54,
+    "window_hits": 7,
+    "sun_remaining": 1000,
+    "sun_spent": 1100,
+    "cob_shots": 0,
+    "ice_activations": 1,
+    "instant_uses": 7,
+    "plants_lost": 0,
+    "lawnmowers_lost": 0,
+    "score": 4190.0,
+    "solver_meta": {
+      "search_family": {
+        "mode": "one_ice",
+        "freeze": 40,
+        "last": 40,
+        "center": 2,
+        "col": 6.8
+      },
+      "trial": 3,
+      "offline": true
+    }
+  },
+  "ranked": false,
+  "scope": "pvz_rhythm_micro only / offline candidate / unlisted"
+}

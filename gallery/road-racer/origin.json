@@ -1,0 +1,1076 @@
+{
+  "game_id": "javascript-racer",
+  "level_id": "v4_final_lap1",
+  "run_file": "submissions/runs/ext_racer_v4_lap1_apex_steer_solver_seed42.json",
+  "upstream": {
+    "root": "/private/tmp/open-tas-ext-batch3/javascript-racer",
+    "origin": "https://github.com/jakesgordon/javascript-racer.git",
+    "commit_sha": "3e8a060b5900755db27f899612a74a77427c853e",
+    "clean": true,
+    "files": [
+      {
+        "file": "v4.final.html",
+        "git_blob": "81d69357fd1715debe200ac4f0aaadea3332fdba",
+        "sha256": "a70be3caa7eb4fece5ea5ac8c9f6b873ceaba788e142fb909a2c47b8e9db2535"
+      },
+      {
+        "file": "common.js",
+        "git_blob": "a0eb697f4d6afaa8e0525ad72a1e4cc2127d9bfb",
+        "sha256": "f2e07bf70605e2f59792ccf18ffef51398371623e5fee55fd20bb346f64fa0f6"
+      },
+      {
+        "file": "common.css",
+        "git_blob": "5bb2d2b7cc9d741551e29bc3460621ad20d8cebb",
+        "sha256": "4c386c1de0ab8bd948ea7de4cf655aafc04f43b53933a742b81d994bd9f9af93"
+      },
+      {
+        "file": "stats.js",
+        "git_blob": "e9fa9c6cab342a3633cf2d507731965bf24731b6",
+        "sha256": "c2e5cb63bb6abb0cb57071bb0ef76177bf73e309cfa63e1efa2355a34bcd2bb4"
+      },
+      {
+        "file": "images/sprites.png",
+        "git_blob": "0b302ae69ead573eece9704ed1924fe917180b4f",
+        "sha256": "8c68ce1656c969cebfaeed49d799cee32270567f4a0e686d6e2ecce9cd5de216"
+      },
+      {
+        "file": "images/background.png",
+        "git_blob": "6590b026161d9569c8bae34b5da24f0c86fdcafa",
+        "sha256": "8bed55aa1190cadb06de1e11abd6133803dd51f8af6a35885967179530add998"
+      },
+      {
+        "file": "images/mute.png",
+        "git_blob": "5ee7f9125b0b1389eae8e03cf8c31d2c9dea7f0c",
+        "sha256": "b1c606b4a09b454f545e2b69af303665d470d98f31f270a4c02bd732716a8f77"
+      }
+    ]
+  },
+  "board": {
+    "root": "/Users/guoshaoyang/.t3/worktrees/open-tas-bench/t3-828f2f4f-ce8de42db472d771",
+    "catalog": "data/leaderboard.json",
+    "sha256": "a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1",
+    "generated_at": "2026-12-26T03:06:35+00:00",
+    "matching_entries": 2,
+    "verified_finishers": 1,
+    "metric": "lap_time_s",
+    "lower_is_better": true
+  },
+  "adapter": {
+    "file": "harness/adapters/ext_racer/adapter.js",
+    "sha256": "8e3b448743facdfbe802e9f6ace4a5263238729b97f30252cd19ad30b74194aa",
+    "node": "v26.3.0"
+  },
+  "best": {
+    "run_file": "submissions/runs/ext_racer_v4_lap1_apex_steer_solver_seed42.json",
+    "sha256": "0da4ef7d89a68bbf2451e0cdc7c87f0478d821cfcfff43edc1a4468c0c3d89ce",
+    "actions_json_sha256": "6712ffd8b0c8956e7128d593256dcc7609276ad625d223a73a70081f2ef6fdb0",
+    "action_count": 7744,
+    "agent_id": "apex_steer_solver",
+    "rng_seed": 42,
+    "tick_rate_hz": 60,
+    "initial_hash": "sha256:70dc0eba08ffff1e7b0016ce0b3a022594013c2e0ec88b934fcac336eba658cc",
+    "reported_hash": "sha256:cda240ba765a935a12c501a3f41342c69a507c9fd25c665019f10d0481de5726",
+    "observed_hash": "sha256:cda240ba765a935a12c501a3f41342c69a507c9fd25c665019f10d0481de5726",
+    "hash_exact": true,
+    "reported_score": 128.15,
+    "observed_score": 128.15,
+    "score_delta": 0,
+    "completed_lap": true,
+    "first_finish_frame": 7744,
+    "final_state": {
+      "frame": 7744,
+      "time_s": 129.06666666666666,
+      "position": 854.5421150794718,
+      "playerX": -0.8116796654499003,
+      "playerZ": 839.09963117728,
+      "speed": 12000,
+      "maxSpeed": 12000,
+      "segmentIndex": 8,
+      "segmentCount": 6705,
+      "segmentLength": 200,
+      "trackLength": 1341000,
+      "curve": 0,
+      "currentLapTime": 0,
+      "lastLapTime": 128.14999999999412,
+      "lapCount": 2,
+      "cumulativeDistance": 1341854.5421150795,
+      "offRoadFrames": 70,
+      "carCollisionFrames": 10,
+      "spriteCollisionFrames": 0
+    },
+    "timer": {
+      "first_counted_frame": 51,
+      "wrap_frame": 7740,
+      "counted_ticks": 7689
+    }
+  },
+  "baseline": {
+    "run_file": "submissions/runs/ext_racer_v4_lap1_baseline_hold_up_seed42.json",
+    "sha256": "ec89146e039d52865c5ec30e6bb7b7ef936297db4b330389454a0b240dd6fe61",
+    "actions_json_sha256": "8803457617842852d020b4fcb42b7111c6e79c94805a4285fa37a1a693a3ad7a",
+    "action_count": 18000,
+    "agent_id": "hold_up_baseline",
+    "rng_seed": 42,
+    "tick_rate_hz": 60,
+    "initial_hash": "sha256:70dc0eba08ffff1e7b0016ce0b3a022594013c2e0ec88b934fcac336eba658cc",
+    "reported_hash": "sha256:3c500dc2a05322aee180dc50a5b5d4525740dbae97ad9abfca1937b8cf66b83f",
+    "observed_hash": "sha256:3c500dc2a05322aee180dc50a5b5d4525740dbae97ad9abfca1937b8cf66b83f",
+    "hash_exact": true,
+    "reported_score": 300,
+    "observed_score": 300,
+    "score_delta": 0,
+    "completed_lap": false,
+    "first_finish_frame": null,
+    "final_state": {
+      "frame": 18000,
+      "time_s": 300,
+      "position": 127960.90036882272,
+      "playerX": 3,
+      "playerZ": 839.09963117728,
+      "speed": 2400,
+      "maxSpeed": 12000,
+      "segmentIndex": 644,
+      "segmentCount": 6705,
+      "segmentLength": 200,
+      "trackLength": 1341000,
+      "curve": -1.3681245526846781,
+      "currentLapTime": 299.16666666672324,
+      "lastLapTime": null,
+      "lapCount": 1,
+      "cumulativeDistance": 127960.90036882272,
+      "offRoadFrames": 16669,
+      "carCollisionFrames": 9,
+      "spriteCollisionFrames": 16547
+    }
+  },
+  "comparison": {
+    "unit": "in-game cumulative distance, first tick at or above target from reset",
+    "checkpoints": [
+      {
+        "distance": 60000,
+        "baseline": {
+          "frame": 684,
+          "previous": 59990.26007438063,
+          "actual": 60101.58193292884,
+          "seconds": 11.4
+        },
+        "best": {
+          "frame": 451,
+          "previous": 59900,
+          "actual": 60100,
+          "seconds": 7.516666666666667
+        },
+        "frames_saved": 233,
+        "seconds_saved": 3.8833333333333333
+      },
+      {
+        "distance": 100000,
+        "baseline": {
+          "frame": 1058,
+          "previous": 99996.60077719373,
+          "actual": 100141.84117857552,
+          "seconds": 17.633333333333333
+        },
+        "best": {
+          "frame": 651,
+          "previous": 99900,
+          "actual": 100100,
+          "seconds": 10.85
+        },
+        "frames_saved": 407,
+        "seconds_saved": 6.783333333333333
+      },
+      {
+        "distance": 120000,
+        "baseline": {
+          "frame": 1314,
+          "previous": 119998.10458674206,
+          "actual": 120119.91232568893,
+          "seconds": 21.9
+        },
+        "best": {
+          "frame": 751,
+          "previous": 119900,
+          "actual": 120100,
+          "seconds": 12.516666666666667
+        },
+        "frames_saved": 563,
+        "seconds_saved": 9.383333333333333
+      },
+      {
+        "distance": 127981.5670354894,
+        "baseline": {
+          "frame": 4098,
+          "previous": 127932.90036882272,
+          "actual": 127981.5670354894,
+          "seconds": 68.3
+        },
+        "best": {
+          "frame": 791,
+          "previous": 127900,
+          "actual": 128100,
+          "seconds": 13.183333333333334
+        },
+        "frames_saved": 3307,
+        "seconds_saved": 55.11666666666667
+      }
+    ],
+    "baseline_note": "300 s is the 18,000-tick cap, not a lap. No lap-time delta.",
+    "principal_checkpoint": {
+      "distance": 120000,
+      "baseline": {
+        "frame": 1314,
+        "previous": 119998.10458674206,
+        "actual": 120119.91232568893,
+        "seconds": 21.9
+      },
+      "best": {
+        "frame": 751,
+        "previous": 119900,
+        "actual": 120100,
+        "seconds": 12.516666666666667
+      },
+      "frames_saved": 563,
+      "seconds_saved": 9.383333333333333
+    },
+    "timing": "Elapsed simulation time from reset at 60 ticks/s, independent of the lap timer. Both cross 120000 on the indicated first tick. The last checkpoint is the maximum distance reached by the baseline, slightly beyond its eventual stuck position."
+  },
+  "speed_drop_frames_over_100": [
+    945,
+    1469,
+    2839,
+    3368,
+    3518,
+    3660,
+    4163,
+    4303,
+    4815,
+    7531
+  ],
+  "browser": {
+    "shell": "/Users/guoshaoyang/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+    "version": "161.0.8219.4",
+    "nice": 18,
+    "offline": true,
+    "audio": "media URLs blocked, HTMLMediaElement.play suppressed, muted + audio output disabled",
+    "requested": [
+      "v4.final.html",
+      "common.css",
+      "stats.js",
+      "common.js",
+      "music/racer.ogg",
+      "images/mute.png",
+      "images/background.png",
+      "images/sprites.png",
+      "music/racer.mp3"
+    ],
+    "loaded": [
+      "v4.final.html",
+      "common.css",
+      "stats.js",
+      "common.js",
+      "images/mute.png",
+      "images/background.png",
+      "images/sprites.png"
+    ],
+    "page_errors": [],
+    "url": "file:///private/tmp/open-tas-ext-batch3/javascript-racer/v4.final.html",
+    "view": {
+      "canvas": [
+        1024,
+        768
+      ],
+      "roadWidth": 2000,
+      "lanes": 3,
+      "cameraHeight": 1000,
+      "drawDistance": 300,
+      "fieldOfView": 100,
+      "fogDensity": 5,
+      "cars": 200,
+      "segmentLength": 200,
+      "trackLength": 1341000
+    },
+    "clip_css": {
+      "x": 330,
+      "y": 10,
+      "width": 640,
+      "height": 480
+    },
+    "device_scale_factor": 1.6,
+    "method": "One headless shell, one page. Native unedited file URL. Mulberry32 seed 42, fixed game clock, automatic animation paused after original initial render. Original update(1/60) and render() once per input. Native CSS and DOM HUD included by screenshot of original canvas rectangle. Raw browser PNG bytes.",
+    "frame_index": "1-based after update and render",
+    "initial_hash": "sha256:70dc0eba08ffff1e7b0016ce0b3a022594013c2e0ec88b934fcac336eba658cc",
+    "final_hash": "sha256:cda240ba765a935a12c501a3f41342c69a507c9fd25c665019f10d0481de5726",
+    "exact_hash_match": true,
+    "ticks_checked": 7744,
+    "exact_per_tick_fields": [
+      "position",
+      "speed",
+      "currentLapTime",
+      "lastLapTime",
+      "cumulativeDistance",
+      "lapCount"
+    ],
+    "playerX_per_tick": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "first_difference": 3066,
+      "different_ticks": 1,
+      "matches_at_6_decimals": true
+    },
+    "rechecked_identical_pngs": [
+      320,
+      751,
+      1462
+    ],
+    "nearby_traffic": "Zero-based cars[] id, z signed ahead of player in game units, x lateral offset relative to player, v speed. Compared with VM at each capture within 6000 units. clearance is lateral distance beyond the 0.8 overlap threshold, in road half-widths.",
+    "capture_notes": "Only one low-priority headless instance at a time. Two preliminary checks stopped on floating-point comparison assertions. The completed pass rechecked the first three existing PNGs byte-for-byte and captured the remaining nine. No game or asset changes."
+  },
+  "screenshots": [
+    {
+      "file": "racer-0320.png",
+      "sha256": "8a6e67c21cd87b8fd7d965f42d138fadfd5fc880a1e6ae725d864b6d322f0fc6",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "First traffic by the palms, approaching car 131",
+      "state_hash": "sha256:a1c3a3707fb93db609170484219c82ac534e0dce531c4e44178452bf8d3b926a",
+      "frame": 320,
+      "lateral": {
+        "max_abs_error": 0,
+        "first_difference": null,
+        "different_ticks": 0
+      },
+      "action": "U",
+      "position": 33900,
+      "playerX": -0.609,
+      "speed": 12000,
+      "distance": 33900,
+      "currentLapTime": 4.499999999999989,
+      "lastLapTime": null,
+      "curve": 0,
+      "offRoad": 0,
+      "hits": 0,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 131,
+          "sprite": "CAR01",
+          "z": 1051.0494838487139,
+          "x": 0.6433821566551924,
+          "v": 3898.1529590673745,
+          "clearance": 0.4033821566551924
+        },
+        {
+          "id": 176,
+          "sprite": "CAR04",
+          "z": 4480.729172660016,
+          "x": 1.2045417009070516,
+          "v": 6003.717900719494,
+          "clearance": 0.9645417009070516
+        }
+      ],
+      "hud": "120 mph | Time: 4.4 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-0751.png",
+      "sha256": "4ecb029649e20f180f2deadd3c55cece2ed4403b68cf315b87984b3711fec332",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "First tick past 120000 cumulative distance",
+      "state_hash": "sha256:462c52088a325ba434e9ee0c7a33df2ebcda02a73987251595e0535ce885deeb",
+      "frame": 751,
+      "lateral": {
+        "max_abs_error": 0,
+        "first_difference": null,
+        "different_ticks": 0
+      },
+      "action": "U",
+      "position": 120100,
+      "playerX": -0.8055999999999991,
+      "speed": 12000,
+      "distance": 120100,
+      "currentLapTime": 11.683333333333493,
+      "lastLapTime": null,
+      "curve": -2,
+      "offRoad": 0,
+      "hits": 0,
+      "treeHits": 0,
+      "traffic": [],
+      "hud": "120 mph | Time: 11.6 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-1462.png",
+      "sha256": "4549a0a0b351fe33198676ab245bf46d7f170cde1a14d77f5f988d871579f423",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Busy left bend before contact at frame 1469",
+      "state_hash": "sha256:75a2aed8cbe61037ffcb9742732bcb363c5936c3c2b3130203f8b52d98ab55d7",
+      "frame": 1462,
+      "lateral": {
+        "max_abs_error": 0,
+        "first_difference": null,
+        "different_ticks": 0
+      },
+      "action": "UL",
+      "position": 240548.71409564576,
+      "playerX": 0.20226155154486009,
+      "speed": 12000,
+      "distance": 240548.71409564576,
+      "currentLapTime": 23.533333333333278,
+      "lastLapTime": null,
+      "curve": -4,
+      "offRoad": 0,
+      "hits": 1,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 3,
+          "sprite": "CAR04",
+          "z": 4193.809959747625,
+          "x": 0.5609158981794338,
+          "v": 6549.177442677319,
+          "clearance": 0.3209158981794338
+        },
+        {
+          "id": 9,
+          "sprite": "SEMI",
+          "z": 3461.4719043847,
+          "x": -0.5070647287586221,
+          "v": 4220.900915097445,
+          "clearance": 0.20406472875862208
+        },
+        {
+          "id": 37,
+          "sprite": "SEMI",
+          "z": 2208.7533108785574,
+          "x": -0.29485345698462956,
+          "v": 4062.7866089344025,
+          "clearance": -0.008146543015370433
+        },
+        {
+          "id": 139,
+          "sprite": "CAR03",
+          "z": 830.4141985613678,
+          "x": 0.1784643939874619,
+          "v": 3160.8027876354754,
+          "clearance": -0.07353560601253811
+        }
+      ],
+      "hud": "120 mph | Time: 23.5 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-3935.png",
+      "sha256": "fb4dd536b3348e9458dc307c73b6fdb35cc37b6cbffb7a28a62518079adb2aff",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Truck 117 on right and semi 6 ahead on left",
+      "state_hash": "sha256:c18f7b496227e327114d8b4f0d06c13587d881d6b79cac1e3d25ce743ad95d40",
+      "frame": 3935,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "UR",
+      "position": 637600.0273335596,
+      "playerX": -0.0892634596001113,
+      "speed": 12000,
+      "distance": 637600.0273335596,
+      "currentLapTime": 64.74999999999761,
+      "lastLapTime": null,
+      "curve": 1.1664,
+      "offRoad": 0,
+      "hits": 6,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 6,
+          "sprite": "SEMI",
+          "z": 3452.733364285319,
+          "x": -0.46922940278093905,
+          "v": 5548.541707685217,
+          "clearance": 0.16622940278093906
+        },
+        {
+          "id": 117,
+          "sprite": "TRUCK",
+          "z": 346.8034538588254,
+          "x": 0.6818289163222209,
+          "v": 6968.0192694067955,
+          "clearance": 0.4118289163222209
+        }
+      ],
+      "hud": "120 mph | Time: 1.04.7 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-3963.png",
+      "sha256": "6e5effc59b332ac031c5c9ce082329dc81fa87c3837c079c5045082df454f0ce",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Alongside semi 6 on the right bend",
+      "state_hash": "sha256:c1821f1e7528f2aae9ed648fc4d4174fd2b636a94725ca2e6e8b0627073d9611",
+      "frame": 3963,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "UR",
+      "position": 643200.0273335596,
+      "playerX": -0.036847459600111265,
+      "speed": 12000,
+      "distance": 643200.0273335596,
+      "currentLapTime": 65.21666666666425,
+      "lastLapTime": null,
+      "curve": 4,
+      "offRoad": 0,
+      "hits": 6,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 6,
+          "sprite": "SEMI",
+          "z": 442.05282787175383,
+          "x": -0.5216454027809391,
+          "v": 5548.541707685217,
+          "clearance": 0.21864540278093908
+        },
+        {
+          "id": 117,
+          "sprite": "TRUCK",
+          "z": -2001.4542204180034,
+          "x": 0.6294129163222209,
+          "v": 6968.0192694067955,
+          "clearance": 0.3594129163222209
+        }
+      ],
+      "hud": "120 mph | Time: 1.05.2 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-4689.png",
+      "sha256": "0136ae20fb6490dc6e33416de5a240cd447406a4cd59b94adc7011d32cfcaab9",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Approach to semi 47 and car 36 in the left bend",
+      "state_hash": "sha256:d1f08d29af32a269cd9cbb5e124a66328d08c7237806eff2c0032615e3055522",
+      "frame": 4689,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "UL",
+      "position": 770253.7254089321,
+      "playerX": -0.3413559167301236,
+      "speed": 12000,
+      "distance": 770253.7254089321,
+      "currentLapTime": 77.31666666666356,
+      "lastLapTime": null,
+      "curve": -3.24,
+      "offRoad": 0,
+      "hits": 8,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 31,
+          "sprite": "CAR03",
+          "z": -4518.696062574047,
+          "x": -0.37938311634306326,
+          "v": 5545.414318330586,
+          "clearance": 0.12738311634306326
+        },
+        {
+          "id": 36,
+          "sprite": "CAR04",
+          "z": 2694.90043958195,
+          "x": 0.45188067775681995,
+          "v": 6413.150677923113,
+          "clearance": 0.21188067775681996
+        },
+        {
+          "id": 47,
+          "sprite": "SEMI",
+          "z": 947.1696285951184,
+          "x": 0.9135134857734619,
+          "v": 3834.16499895975,
+          "clearance": 0.610513485773462
+        },
+        {
+          "id": 75,
+          "sprite": "CAR01",
+          "z": -5264.817263912293,
+          "x": 0.9323841580938506,
+          "v": 7790.505537763238,
+          "clearance": 0.6923841580938506
+        }
+      ],
+      "hud": "120 mph | Time: 1.17.3 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-4718.png",
+      "sha256": "13e885e2ed8b4c0b04e5706659a8ad67cc8301a921b036ba39657d6045fc9fb7",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Closest full-speed clean pass, car 36",
+      "state_hash": "sha256:d4821c6a67c983e927c4e5457880298a9669c860226417f26a496704efbbeb1e",
+      "frame": 4718,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "UL",
+      "position": 776053.7254089321,
+      "playerX": -0.1904825833967903,
+      "speed": 12000,
+      "distance": 776053.7254089321,
+      "currentLapTime": 77.79999999999687,
+      "lastLapTime": null,
+      "curve": -4,
+      "offRoad": 0,
+      "hits": 8,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 36,
+          "sprite": "CAR04",
+          "z": -5.410066088545136,
+          "x": 0.30100734442348664,
+          "v": 6413.150677923113,
+          "clearance": 0.061007344423486654
+        },
+        {
+          "id": 47,
+          "sprite": "SEMI",
+          "z": -2999.650621907669,
+          "x": 0.7626401524401287,
+          "v": 3834.16499895975,
+          "clearance": 0.45964015244012874
+        }
+      ],
+      "hud": "120 mph | Time: 1.17.7 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-5650.png",
+      "sha256": "d66e872dd4c62753a0e6a0ebed92d64b63b7f124229729f18ff36eef7fdcb303",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Between semi 7 on the left and car 184 on the right",
+      "state_hash": "sha256:fd1dd0dcd5699c6cf359851e679be4c39ff78e087a983d0b5d6e9a99c1fb963c",
+      "frame": 5650,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "U",
+      "position": 933922.6511320644,
+      "playerX": 0.08607813646601227,
+      "speed": 12000,
+      "distance": 933922.6511320644,
+      "currentLapTime": 93.33333333332932,
+      "lastLapTime": null,
+      "curve": 0,
+      "offRoad": 70,
+      "hits": 9,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 7,
+          "sprite": "SEMI",
+          "z": 448.72597434418276,
+          "x": -0.6512253169487574,
+          "v": 5609.314797213301,
+          "clearance": 0.3482253169487574
+        },
+        {
+          "id": 184,
+          "sprite": "CAR04",
+          "z": 1436.748487868812,
+          "x": 0.7099548162375233,
+          "v": 3922.8159212507308,
+          "clearance": 0.46995481623752333
+        }
+      ],
+      "hud": "120 mph | Time: 1.33.3 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-5703.png",
+      "sha256": "4047926ae6ef36b7286831b1e3ae85ed7af6d6b868517db05cff626bbb1cb50b",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Approach to paired cars 64 and 136",
+      "state_hash": "sha256:9807730fb3a5f089d349171d27cda323b73f3dbedfdbe0b52f290e11a7f58699",
+      "frame": 5703,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "U",
+      "position": 944522.6511320644,
+      "playerX": 0.08607813646601227,
+      "speed": 12000,
+      "distance": 944522.6511320644,
+      "currentLapTime": 94.2166666666626,
+      "lastLapTime": null,
+      "curve": 0,
+      "offRoad": 70,
+      "hits": 9,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 7,
+          "sprite": "SEMI",
+          "z": -5196.379288117401,
+          "x": -0.6512253169487574,
+          "v": 5609.314797213301,
+          "clearance": 0.3482253169487574
+        },
+        {
+          "id": 64,
+          "sprite": "CAR03",
+          "z": 1423.5675804489292,
+          "x": -0.8221222036104062,
+          "v": 3616.8891987763345,
+          "clearance": 0.5701222036104062
+        },
+        {
+          "id": 136,
+          "sprite": "CAR02",
+          "z": 1499.141214595642,
+          "x": 0.5513802973036311,
+          "v": 4219.472824595869,
+          "clearance": 0.31138029730363115
+        },
+        {
+          "id": 184,
+          "sprite": "CAR04",
+          "z": -5698.097448359709,
+          "x": 0.7099548162375233,
+          "v": 3922.8159212507308,
+          "clearance": 0.46995481623752333
+        }
+      ],
+      "hud": "120 mph | Time: 1.34.2 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-5707.png",
+      "sha256": "02b7801263b07c6555262c00b00a8b56aa19b62ff2bf1246a054581059984db0",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Into the gap at full speed",
+      "state_hash": "sha256:df0d4e52a7ca2120ee8d8db4cb435f90c92aa6369554986407c0a3ca2b74d669",
+      "frame": 5707,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "U",
+      "position": 945322.6511320644,
+      "playerX": 0.08607813646601227,
+      "speed": 12000,
+      "distance": 945322.6511320644,
+      "currentLapTime": 94.28333333332927,
+      "lastLapTime": null,
+      "curve": 0,
+      "offRoad": 70,
+      "hits": 9,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 7,
+          "sprite": "SEMI",
+          "z": -5622.424968303181,
+          "x": -0.6512253169487574,
+          "v": 5609.314797213301,
+          "clearance": 0.3482253169487574
+        },
+        {
+          "id": 64,
+          "sprite": "CAR03",
+          "z": 864.6935270340182,
+          "x": -0.8221222036104062,
+          "v": 3616.8891987763345,
+          "clearance": 0.5701222036104062
+        },
+        {
+          "id": 136,
+          "sprite": "CAR02",
+          "z": 980.4394029020332,
+          "x": 0.5513802973036311,
+          "v": 4219.472824595869,
+          "clearance": 0.31138029730363115
+        }
+      ],
+      "hud": "120 mph | Time: 1.34.2 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-5715.png",
+      "sha256": "60f5f81b12cc9ca13fc199eaeea8e3d4320d881b05c6c5c7a77a8d0be784de90",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "Both cars now behind the player, passes on 5714 and 5715",
+      "state_hash": "sha256:0abbdab349b273642dfa86c410d8c26a6b732604531435d4f58f80f7f8ddd294",
+      "frame": 5715,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "U",
+      "position": 946922.6511320644,
+      "playerX": 0.08607813646601227,
+      "speed": 12000,
+      "distance": 946922.6511320644,
+      "currentLapTime": 94.41666666666259,
+      "lastLapTime": null,
+      "curve": 0,
+      "offRoad": 70,
+      "hits": 9,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 64,
+          "sprite": "CAR03",
+          "z": -253.05457979580387,
+          "x": -0.8221222036104062,
+          "v": 3616.8891987763345,
+          "clearance": 0.5701222036104062
+        },
+        {
+          "id": 136,
+          "sprite": "CAR02",
+          "z": -56.96422048518434,
+          "x": 0.5513802973036311,
+          "v": 4219.472824595869,
+          "clearance": 0.31138029730363115
+        }
+      ],
+      "hud": "120 mph | Time: 1.34.4 | Fastest Lap: 3.00.0",
+      "music_paused": true
+    },
+    {
+      "file": "racer-7744.png",
+      "sha256": "fdc994d237b1ed6944548012941cb7c1d8053a2856c3ac99f0d13b456aa6c3e8",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "scene": "First completed lap, original Last Lap and Fastest Lap HUD",
+      "state_hash": "sha256:cda240ba765a935a12c501a3f41342c69a507c9fd25c665019f10d0481de5726",
+      "frame": 7744,
+      "lateral": {
+        "max_abs_error": 1.3877787807814457e-17,
+        "first_difference": 3066,
+        "different_ticks": 1
+      },
+      "action": "U",
+      "position": 854.5421150794718,
+      "playerX": -0.8116796654499003,
+      "speed": 12000,
+      "distance": 1341854.5421150795,
+      "currentLapTime": 0,
+      "lastLapTime": 128.14999999999412,
+      "curve": 0,
+      "offRoad": 70,
+      "hits": 10,
+      "treeHits": 0,
+      "traffic": [
+        {
+          "id": 34,
+          "sprite": "CAR04",
+          "z": 3229.357559766369,
+          "x": 1.223595346588535,
+          "v": 4099.61001528427,
+          "clearance": 0.983595346588535
+        },
+        {
+          "id": 51,
+          "sprite": "TRUCK",
+          "z": -4764.1168089846615,
+          "x": 0.510179475076451,
+          "v": 7649.763881228864,
+          "clearance": 0.24017947507645104
+        }
+      ],
+      "hud": "120 mph | Time: 0.0 | Last Lap: 2.08.1 | Fastest Lap: 2.08.1",
+      "music_paused": true
+    }
+  ],
+  "highlights": {
+    "cover": "racer-4718.png",
+    "finish": "racer-7744.png",
+    "selection": "Full-speed on-road forward crossings with positive lateral clearance and no single-tick speed drop over 100 game units within 25 frames either side. Car indices are zero-based. Distances are in native game units.",
+    "eligible_passes": 62,
+    "closest_at_crossing": {
+      "frame": 4718,
+      "car_id": 36,
+      "sprite": "CAR04",
+      "relative_z_before": 87.70408927940298,
+      "relative_z_at": -5.410066088545136,
+      "relative_z_after": -98.52422145649325,
+      "relative_x": 0.30100734442348664,
+      "clearance": 0.061007344423486654,
+      "player_speed": 12000,
+      "traffic_speed": 6413.150677923113,
+      "action": "UL"
+    },
+    "double_pass": {
+      "frames": [
+        5703,
+        5707,
+        5715
+      ],
+      "events": [
+        {
+          "frame": 5714,
+          "car_id": 64,
+          "sprite": "CAR03",
+          "relative_z_before": 26.38244691165164,
+          "relative_z_at": -113.33606644207612,
+          "relative_z_after": -253.05457979580387,
+          "relative_x": -0.8221222036104062,
+          "clearance": 0.5701222036104062,
+          "player_speed": 12000,
+          "traffic_speed": 3616.8891987763345,
+          "action": "U"
+        },
+        {
+          "frame": 5715,
+          "car_id": 136,
+          "sprite": "CAR02",
+          "relative_z_before": 72.71123243821785,
+          "relative_z_at": -56.96422048518434,
+          "relative_z_after": -186.63967340858653,
+          "relative_x": 0.5513802973036311,
+          "clearance": 0.31138029730363115,
+          "player_speed": 12000,
+          "traffic_speed": 4219.472824595869,
+          "action": "U"
+        }
+      ],
+      "note": "Pink car left, blue car right. Player held 120 mph from before the first pass through the second."
+    },
+    "other_passes": [
+      {
+        "frame": 3940,
+        "car_id": 117,
+        "sprite": "TRUCK",
+        "relative_z_before": 11.338071819278412,
+        "relative_z_at": -72.52827369060833,
+        "relative_z_after": -156.39461920049507,
+        "relative_x": 0.6826022496555542,
+        "clearance": 0.4126022496555542,
+        "player_speed": 12000,
+        "traffic_speed": 6968.0192694067955,
+        "action": "UR"
+      },
+      {
+        "frame": 3968,
+        "car_id": 6,
+        "sprite": "SEMI",
+        "relative_z_before": 11.955608384101652,
+        "relative_z_at": -95.5686964878114,
+        "relative_z_after": -203.09300135972444,
+        "relative_x": -0.48831206944760575,
+        "clearance": 0.18531206944760575,
+        "player_speed": 12000,
+        "traffic_speed": 5548.541707685217,
+        "action": "UR"
+      },
+      {
+        "frame": 4696,
+        "car_id": 47,
+        "sprite": "SEMI",
+        "relative_z_before": 130.5861284910934,
+        "relative_z_at": -5.5111215262440965,
+        "relative_z_after": -141.6083715435816,
+        "relative_x": 0.9045628191067953,
+        "clearance": 0.6015628191067952,
+        "player_speed": 12000,
+        "traffic_speed": 3834.16499895975,
+        "action": "UL"
+      },
+      {
+        "frame": 5655,
+        "car_id": 7,
+        "sprite": "SEMI",
+        "relative_z_before": 22.68029415840283,
+        "relative_z_at": -83.83112588804215,
+        "relative_z_after": -190.34254593448713,
+        "relative_x": -0.6512253169487574,
+        "clearance": 0.3482253169487574,
+        "player_speed": 12000,
+        "traffic_speed": 5609.314797213301,
+        "action": "U"
+      },
+      {
+        "frame": 5661,
+        "car_id": 184,
+        "sprite": "CAR04",
+        "relative_z_before": 90.5511414106004,
+        "relative_z_at": -44.06859323522076,
+        "relative_z_after": -178.68832788104191,
+        "relative_x": 0.7099548162375233,
+        "clearance": 0.46995481623752333,
+        "player_speed": 12000,
+        "traffic_speed": 3922.8159212507308,
+        "action": "U"
+      }
+    ]
+  },
+  "precision": {
+    "score_seconds": 128.15,
+    "difference_to_leaderboard_seconds": 0,
+    "total_input_seconds": 129.06666666666666,
+    "hud": "2.08.1",
+    "explanation": "Original HUD floors to tenths. The lap clock advances on frames 51–7739 inclusive (7689 ticks), pauses during wrap, and records the first lap on frame 7744. The adapter counts two line crossings including the initial start. The board uses lastLapTime rounded to six decimals.",
+    "hash_scope": "Adapter canonical SHA-256 includes 12 sampled traffic cars and rounded state values. Both VM hashes and the browser winner hash match. See browser.playerX_per_tick for a one-frame floating point difference."
+  },
+  "artifact_sha256": {
+    "audit.cjs": "2bb8e4e5e7aae1e325519c184ad209506a88f225bf4eea97d2cae320800ab778",
+    "audit.json": "15049e9762ff059b9c8db615014461338d876e1e68e5de682ae907f3935c4827",
+    "capture.py": "cf500077bdd6ae91e61d33662b0f3751db4aa99d90a102376cfe8baf0beff39e",
+    "clock.js": "0018ac5433a0d4af9c3318568782872f203976ad86f69376ba80cebbbb607b80",
+    "events.py": "6c3401b39c53afa74d2897bba446e6a90b9d62e8fa735d76d5f07d347d174a42",
+    "frames.json": "133168a2ad43247e9679e42ddfcf554002304c923ac65b1762f7f5f7a1452414",
+    "passes.json": "0ee13fd442cf4191cad60e73554572f221732d9c7ebb0d2d45481f03d623cb40",
+    "replay.js": "aa7f858ccf30b6d3ef057cdcc7dd8488a8fc76458470f22dc3c126cded0a12e5",
+    "screens.json": "136217bbedefae4ab4364bb7d65e4eaa2b166e006dbcbe867c5f3d18843a85c7",
+    "trace.json": "69c232194f1231b8be96fed1d5453e3b22e810ec5e42929df56e01cf27eb63f6",
+    "verify.py": "efc8395ad8df5b54e5bb518f86a5b60c8e99fdb601415d15426e52b4c66d5787"
+  }
+}

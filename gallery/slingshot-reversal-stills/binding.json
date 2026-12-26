@@ -1,0 +1,135 @@
+{
+  "id": "slingshot-reversal-stills",
+  "mode": "column",
+  "source_id": "slingshot-reversal",
+  "source_receipt_sha256": "69c9bb7487e6afa111eb1741b996e20df25165d6fde686384f166a0ab6be38cb",
+  "select": [
+    5,
+    8,
+    11,
+    21,
+    22,
+    25,
+    30,
+    34,
+    37,
+    39
+  ],
+  "pin": {
+    "repo": "fuboki10/AngryBirds",
+    "commit": "d8b75cb1db52a90449793d30c707f834d0bc0351",
+    "files": {
+      "LICENSE": "70245116aee66d8646441d1af1786bd4aa83ae04487b5fc7583ea63a1f94b26e",
+      "index.html": "cd14e91f3c4b1a9cf2beaf9e5cfe6f3370ab292af49c769c3c45dcb5191d7b75",
+      "static/style.css": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "js/bird.js": "e9275fd3a278d47777bdca306834058edd3b7fb382d15ecefc9cc9b6be2dfeda",
+      "js/box.js": "81f905e1bce2328407c956cbb0156575b29f3ab583bb372530963acc72f14a9a",
+      "js/ground.js": "527939c97e83dbf1e45aedf8ba4b28aee94e75c9d7c72225137aeb444a6ba2a7",
+      "js/slingshot.js": "70be82795d52f74bb5c02b3870efcb3cfba1439d34e97ae51e13b9e77d518b09",
+      "game.js": "f7edab752ed8927860850c5498b45267ff3aff3caf6c9c2528665d76138f7799",
+      "assets/Background.jpg": "6821f27552a737eb00df909b971fa30e72875d47fbc7ac927f56d9390a845aea",
+      "assets/box.png": "285c2a6d5fcf1c4259bfc55e6461c91c6482fc4f74226316b74ccddad3ad98ad",
+      "assets/bird1.png": "1490a12d8bba79051290ec07bd50a03f1d00f04ba4e7e65d3eaeb875edaf2261"
+    },
+    "libs": {
+      "https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/p5.js": "9dddc92ce4253468b19573630f8acf13004db485c272c3d6ee3416d82f0733fc",
+      "https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.sound.min.js": "19d96ba1a9c25c582fd082da4d0d6fd2a9cdc5cf8540d8e35c00d6c66b6becf3",
+      "https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.dom.min.js": "dbfdd1dcd579cebca3d1f0e30f770387e48d89643f4c988c559cc0a3916b8625",
+      "https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.14.2/matter.min.js": "066bdbe292568a7f2baaadc69f03f3fe1c41b6a5da31d6472671d89694542dae"
+    }
+  },
+  "trace_sha256": "fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491",
+  "expected": {
+    "result": {
+      "hit": 15,
+      "clearedAt": [
+        20,
+        21,
+        20,
+        22
+      ],
+      "clearCount": 4,
+      "stableAt": 22,
+      "exitedAt": [
+        34,
+        38,
+        38,
+        39
+      ],
+      "exitCount": 4,
+      "exitStableAt": 39,
+      "score": 702,
+      "edgeScore": 685
+    },
+    "actions_sha256": "sha256:64aebf0e12680d2d62f5b9fc18aef27e61672596630721378d467bf46beb4e81",
+    "determinism_hash": "sha256:fa6983852733d47e824d2123fa042fd9bcff8bdb2211580f19da63b8528b6491",
+    "events": [
+      [
+        0,
+        "mousedown",
+        168,
+        246
+      ],
+      [
+        1,
+        "mousemove",
+        150,
+        18
+      ],
+      [
+        2,
+        "mousemove",
+        6,
+        432
+      ],
+      [
+        3,
+        "mousemove",
+        24,
+        493
+      ],
+      [
+        4,
+        "mouseup",
+        24,
+        493
+      ]
+    ],
+    "detached": 11,
+    "preimpact": {
+      "minX": -71.1132547966375,
+      "maxX": 383.3431412366098,
+      "minY": 178.1166915468029,
+      "maxY": 865.2218584784586,
+      "ground_contacts": [
+        13
+      ]
+    },
+    "impacts": [
+      [
+        15,
+        "box0",
+        "box1"
+      ],
+      [
+        16,
+        "box1",
+        "box2"
+      ],
+      [
+        17,
+        "box3"
+      ]
+    ],
+    "search_pass": "quick",
+    "trial": 16880
+  },
+  "runtime_sha256": {
+    "observe.js": "0162ec51e67a5140a8b43a77c4dc3acb693304ecb58865513edf93eb06c4621a",
+    "benchmark.mjs": "2659172bd78734d68fd07063161416019f8fa4427f78b91ce855d4845984fd28",
+    "pin.json": "6c84ddff4e6724360d1708c08bc56793dd766ddff04bdbd092adfaaeb889c26f",
+    "source.mjs": "495d5729482801b6d15fa52e0b0a3197e61998e71c9c9ce42f20c1263b24d27c",
+    "native.mjs": "1f0ee209dcf3d4f3d596e178afbcd4bd8c61e7a4d55e403831fb12ea365469f9"
+  },
+  "input_sha256": "4c81c0fb9629631ac22cb47e4ad8d5cfa930d2746727a16b762b80ff115e3d1c"
+}

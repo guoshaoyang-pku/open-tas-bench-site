@@ -1,0 +1,244 @@
+{
+  "game_id": "ext_js_kaios_frogger",
+  "run_file": "submissions/runs/ext_js_kaios_frogger_tas_spacetime_bfs_seed42.json",
+  "run_sha256": "sha256:24dfc769acff69a9d2c84e89749cf8fdf1f2c079363c270c33eadcba043299fc",
+  "source": "b8bce62cbeea05727a754d8daa22e21342079fbc",
+  "determinism_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+  "observed_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+  "level_id": "classic_5homes_0death_speedrun",
+  "agent_id": "tas_spacetime_bfs",
+  "rng_seed": 42,
+  "tick_rate_hz": 30,
+  "actions_sha256": "sha256:3832d983c088b7532c40f4bd302e963691d296b8d9386b590551e1d072255e02",
+  "category": "arcade",
+  "category_map_sha256": "sha256:aa1dea456e25d924761e51fa4d3ef5e457d1605a701db4007ddae19475b6883d",
+  "repository": "Tombarr/kaios-frogger",
+  "source_files_checked_against_git_blobs": {
+    "scripts/main.js": "sha256:33dfb78b6c07fedcac51b6a9f0672b35fd14a8240673a95780a9a810f8a16a6a",
+    "index.html": "sha256:92c3cab8fe18cf318b35027fda6e765de3a522508af549c1b6c725f86c16d1df",
+    "main.css": "sha256:5ba1679bd54a925c78fd824f36c44001238a939bb947e519cceaa9d47d75b99a",
+    "fonts/arcadeclassic.woff": "sha256:ff6348db4d9e087cadb160643ded5e41e501d11316f6ac0668f172429c01a294",
+    "LICENSE.md": "sha256:d5a117266ca57f74f51f5ed20e80cfabb9a2a4d6a7ed9b88dc925f13b7395089",
+    "images/spritemap.png": "sha256:22e5ceabb322a30355362102b1760f7af7355186de2b450fb148f0437bb7869d",
+    "images/gameboard.gif": "sha256:328f19d11d4a17a266b26390dcfab6f27f501363a2d4bd6013e1855d8a166368"
+  },
+  "license": "The MIT License (MIT)\n\nCopyright (c) 2021 Thomas Barrasso\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+  "adapter": "harness/adapters/ext_js_kaios_frogger/adapter.js",
+  "adapter_sha256": "sha256:c9c2250b93a6413d0070cda4241f257f778a5f58b34884b2ee65cc79c53d7e83",
+  "capture_script_sha256": "sha256:7d94258e0ee9322e8bceb009c12f52238892fe4635921ba51261c91489090b9a",
+  "runtime": {
+    "node": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "canvas": "0.1.100"
+  },
+  "renderer": "scripts/main.js gameLoop → render-base-layer + render-character, background-canvas then canvas at intrinsic size",
+  "size": [
+    960,
+    1280
+  ],
+  "font_fallback": "Arial for missing U+002D in Arcade Classic",
+  "draw_image_calls": {
+    "images/gameboard.gif": 1,
+    "images/spritemap.png": 12413
+  },
+  "step_origin": 1,
+  "trace_definition": "SHA-256 over one JSON.stringify(adapter snapshot) + LF per input, in order. Frogger render callback precedes tick++ so snapshot.tick is reported as completed input count.",
+  "control": {
+    "observed_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+    "ticks": 321,
+    "score": 6200,
+    "trace_sha256": "sha256:f0331c6de2d782e5f9983043906a66df132398cad6e7d1bee7381bc07e39dcee"
+  },
+  "render_A": {
+    "observed_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+    "ticks": 321,
+    "score": 6200,
+    "trace_sha256": "sha256:f0331c6de2d782e5f9983043906a66df132398cad6e7d1bee7381bc07e39dcee"
+  },
+  "render_B": {
+    "observed_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+    "ticks": 321,
+    "score": 6200,
+    "trace_sha256": "sha256:f0331c6de2d782e5f9983043906a66df132398cad6e7d1bee7381bc07e39dcee"
+  },
+  "png_byte_identity": true,
+  "terminal": {
+    "tick": 321,
+    "score": 6200,
+    "highScore": 6200,
+    "lives": 5,
+    "deaths": 0,
+    "goalsReached": 5,
+    "won": true,
+    "gameOver": false,
+    "frozen": true,
+    "paused": false,
+    "firstDeathTick": null,
+    "goalTicks": [
+      16,
+      90,
+      165,
+      241,
+      320
+    ],
+    "resetTicks": [
+      75,
+      149,
+      224,
+      300
+    ],
+    "x": 824,
+    "y": 160,
+    "row": 2,
+    "rngCalls": 0,
+    "endReason": "all_homes_cleared"
+  },
+  "frames": [
+    {
+      "n": 17,
+      "action": "U",
+      "score_after": 1240,
+      "left_after": 89,
+      "top": 160,
+      "row": 2,
+      "goals": 1,
+      "contacts_before_render": [
+        {
+          "obstacle": [
+            33,
+            113
+          ],
+          "player": [
+            89,
+            169
+          ],
+          "overlap": 24
+        }
+      ],
+      "sha256": "sha256:100e0d6a6547e0a6c230c156b02fd0512bd89d45dc7613ad6dc3a70209190fe3"
+    },
+    {
+      "n": 307,
+      "action": "U",
+      "score_after": 5040,
+      "left_after": 320,
+      "top": 800,
+      "row": 10,
+      "goals": 4,
+      "contacts_before_render": [],
+      "sha256": "sha256:2692517e6ace24d832a8f597ece3d08ca852d8955c97df03b38bf4579f7e3c75"
+    },
+    {
+      "n": 312,
+      "action": "U",
+      "score_after": 5100,
+      "left_after": 475,
+      "top": 560,
+      "row": 7,
+      "goals": 4,
+      "contacts_before_render": [
+        {
+          "obstacle": [
+            505,
+            705
+          ],
+          "player": [
+            480,
+            560
+          ],
+          "overlap": 55
+        }
+      ],
+      "sha256": "sha256:69e4205c05f8b6f17b19271e936949f6a8930e9a15f459b39923d538a3f4665f"
+    },
+    {
+      "n": 316,
+      "action": "U",
+      "score_after": 5180,
+      "left_after": 484,
+      "top": 240,
+      "row": 3,
+      "goals": 4,
+      "contacts_before_render": [
+        {
+          "obstacle": [
+            555,
+            809
+          ],
+          "player": [
+            479,
+            559
+          ],
+          "overlap": 4
+        }
+      ],
+      "sha256": "sha256:267cee1ef605113997d2ded3b0b2af5693d945719b65f8aa8c61d0624540e2bd"
+    },
+    {
+      "n": 320,
+      "action": "R",
+      "score_after": 5180,
+      "left_after": 824,
+      "top": 240,
+      "row": 3,
+      "goals": 4,
+      "contacts_before_render": [
+        {
+          "obstacle": [
+            575,
+            829
+          ],
+          "player": [
+            819,
+            899
+          ],
+          "overlap": 10
+        },
+        {
+          "obstacle": [
+            895,
+            1149
+          ],
+          "player": [
+            819,
+            899
+          ],
+          "overlap": 4
+        }
+      ],
+      "sha256": "sha256:2691ab638dc9fda1e216dcd229cb65dfab96dab123a78e1a2617a4912da87790"
+    },
+    {
+      "n": 321,
+      "action": "U",
+      "score_after": 6200,
+      "left_after": 824,
+      "top": 160,
+      "row": 2,
+      "goals": 5,
+      "contacts_before_render": [
+        {
+          "obstacle": [
+            849,
+            929
+          ],
+          "player": [
+            824,
+            904
+          ],
+          "overlap": 55
+        }
+      ],
+      "sha256": "sha256:ccfcfac39f15ac74d8599b71c63bb5a844e2f8301cdcb02d498af6817d8ed78e"
+    }
+  ],
+  "input_numbers_at_goals": [
+    17,
+    91,
+    166,
+    242,
+    321
+  ],
+  "virtual_step_ms": 34
+}

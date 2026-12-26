@@ -1,0 +1,1376 @@
+{
+  "run_file": "submissions/runs/ext_js_reversai_tiger_tas_solver.json",
+  "run_sha256": "sha256:0385fb120d6c88c7da4ee4bd13d5f671ca98e737870a6f1418802f69c5485b3c",
+  "game_id": "ext_js_reversai",
+  "source": "92c73750a82f740eac780f95c2f91a7d58001098",
+  "determinism_hash": "sha256:749a4f4407d67f6848b9bb75e8b915b252dd2fa64fa8af638de28684b6949a18",
+  "observed_hash": "sha256:749a4f4407d67f6848b9bb75e8b915b252dd2fa64fa8af638de28684b6949a18",
+  "ranked_units": 53,
+  "agent_id": "tas_solver",
+  "level_id": "tiger",
+  "rng_seed": 20260681,
+  "score": 59,
+  "inputs": [
+    "B:d3",
+    "W:c3",
+    "B:c4",
+    "W:c5",
+    "B:b4",
+    "W:d2",
+    "B:e6",
+    "W:f5",
+    "B:d6",
+    "W:c6",
+    "B:b3",
+    "W:b5",
+    "B:a5",
+    "W:a4",
+    "B:a3",
+    "W:b6",
+    "B:a6",
+    "W:b7",
+    "B:f4",
+    "W:e3",
+    "B:a8",
+    "W:e7",
+    "B:d1",
+    "W:a2",
+    "B:a7",
+    "W:c2",
+    "B:e2",
+    "W:c7",
+    "B:f3",
+    "W:e1",
+    "B:f1",
+    "W:b8",
+    "B:a1",
+    "W:d7",
+    "B:c1",
+    "W:g4",
+    "B:b1",
+    "W:f2",
+    "B:g1",
+    "B:b2",
+    "B:g3",
+    "W:h2",
+    "B:c8",
+    "W:g2",
+    "B:d8",
+    "B:f7",
+    "W:e8",
+    "B:f8",
+    "W:g8",
+    "B:g7",
+    "W:g6",
+    "B:f6",
+    "B:h4",
+    "W:g5",
+    "B:h1",
+    "B:h3",
+    "B:h7",
+    "B:h5",
+    "B:h8"
+  ],
+  "upstream": {
+    "repo": "Luunynliny/ReversAi",
+    "commit": "92c73750a82f740eac780f95c2f91a7d58001098",
+    "files": {
+      "LICENSE": "sha256:0e9026922b12caf0d03978b2808ab8990fe7b4cf6705d1d18e9f5537aef337a4",
+      "README.md": "sha256:5c5369da600885f61d948f75226c17ce12133d9e97b6aec5343f485070aeea20",
+      "css/style.css": "sha256:46f5c0db66a9a4c7bf8f56c65d3b2f46c01b1ece57a7aff5a2b23945a4cd851a",
+      "img/reversai_icon.ico": "sha256:80467e5455e7c4f5541d0af963faf518230d9dddbbc591dee3e73f27f006cf36",
+      "img/reversai_logo.png": "sha256:827d6ed94a6b43365a18aec409600f85d595481ef7fddd9389995ecdd5bc4ad0",
+      "index.html": "sha256:82ac52572da127c8d6c81414dbe97936a0fa149a1a2633913817db73cf101f3b",
+      "package.json": "sha256:db618c44bb5a2b73b742fc5acd5d324a90b2ff2774098e6a4ad721518da552ed",
+      "src/game.graphics.js": "sha256:62fb5fce26d7b684b52ad6c1303735fdd607ebc4338259356b82ffcde0ce54e6",
+      "src/game.js": "sha256:32f44bb1c137a2611dd9b89ca919ae8a435e86ad80695498e0f59f08dcd7f98f",
+      "src/game.minimax.js": "sha256:9fb0254a91ec03d5002d36623397894e399401bcf887f7b3c093ce14981f3070",
+      "src/main.js": "sha256:ff32eb7f39c135412f0af2b1478f4d89bebc2bed694bf917957a4d7e72ad09d2",
+      "src/minimax.js": "sha256:4dcf586c76c2e9e77687ddff1dba5b17ad643c9418c385751283b18eb73f2ce5",
+      "src/minimax.worker.js": "sha256:47a621249c84ea963086a3b32d13997c4704b9ab1b316b039c4af1e72bd60961",
+      "src/static.evaluation.js": "sha256:904e114f2cfdf710452050ac03feb6d549b86319a07bea419f3659ac8143e202"
+    },
+    "adapter": {
+      "UPSTREAM.md": "sha256:a554ed307dc1faa88056b080c86409d89090a20068f0edec2632269521dfb6d4",
+      "run_and_verify.mjs": "sha256:db4caf3cadb6e0da6e4c6ca9222f3618e029ef9f2024a542e23994f2bd9ce835",
+      "scenarios.mjs": "sha256:c7b70b68fdb0012ab98d6d56b0327c0b43209e8372b648c5c7629c0b387dcac1",
+      "solver.mjs": "sha256:9e516bddb859c887747cec2f119fee24c28afb52f1ea83315ab0ad3e4cefeb2a"
+    }
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2021 Thomas Mattone\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "method": "Original board HTML, CSS and GameGraphics with the multiplayer entry instead of the default built-in minimax player. Events use each legal cell’s upstream mousedown handler.",
+  "scripts": {
+    "agents.mjs": "sha256:0200563844183b42ae0fe9e3d15ef2241277d57d598958134850dd97d4d2eff9",
+    "replay.py": "sha256:f5dd8a1d6dc2abc1e0c49dfa82b75697edc8005440701ee15e86be379364ab2a",
+    "build.sh": "sha256:7033735b39335d6ffba7318d54e6f1e7b35bdcafb9e0c8f501050b9da370608d",
+    "package.py": "sha256:d0eb65f6806efc8941e9b7b3e6a3a68d2f6001615b65bec0fca119ff0be4b0e3",
+    "captions.py": "sha256:1831c9f87cc9b9f2a6220da9af26a6fedf0e358efe4f1ea88a51034fcc34cabe"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "actions_sha256": "sha256:92524ca5621fcffcc6f39813225e18cae36535629369e254de30c071e303b344",
+    "state_sha256": "sha256:c2aa643e181daf60fe5fd778822bd0d1086089305d86cfba1b327c40c8293cfe",
+    "observed_hash": "sha256:749a4f4407d67f6848b9bb75e8b915b252dd2fa64fa8af638de28684b6949a18",
+    "payload": {
+      "game_id": "ext_js_reversai",
+      "commit_sha": "92c73750a82f740eac780f95c2f91a7d58001098",
+      "level_id": "tiger",
+      "agent_id": "tas_solver",
+      "opponent": "opp_static_d1",
+      "rng_seed": 20260681,
+      "actions_sha256": "sha256:92524ca5621fcffcc6f39813225e18cae36535629369e254de30c071e303b344",
+      "state_sha256": "sha256:c2aa643e181daf60fe5fd778822bd0d1086089305d86cfba1b327c40c8293cfe"
+    },
+    "state": {
+      "level_id": "tiger",
+      "prefix": [
+        "d3",
+        "c3",
+        "c4",
+        "c5",
+        "b4",
+        "d2"
+      ],
+      "outcome": "win",
+      "black_discs": 61,
+      "white_discs": 2,
+      "disc_diff": 59,
+      "plies": 53,
+      "final_board": "11111111/11111111/11111111/11212111/11111111/11111110/11111111/11111111"
+    },
+    "nodes": 18841
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "board": "00000000/00000000/00000000/00021000/00012000/00000000/00000000/00000000",
+        "state": 0,
+        "black": 2,
+        "white": 2,
+        "legal": [
+          "c4",
+          "d3",
+          "e6",
+          "f5"
+        ]
+      },
+      {
+        "n": 1,
+        "move": "B:d3",
+        "board": "00000000/00000000/00010000/00011000/00012000/00000000/00000000/00000000",
+        "state": 1,
+        "black": 4,
+        "white": 1,
+        "legal": [
+          "c3",
+          "c5",
+          "e3"
+        ]
+      },
+      {
+        "n": 2,
+        "move": "W:c3",
+        "board": "00000000/00000000/00210000/00021000/00012000/00000000/00000000/00000000",
+        "state": 0,
+        "black": 3,
+        "white": 3,
+        "legal": [
+          "b3",
+          "c4",
+          "e6",
+          "f5"
+        ]
+      },
+      {
+        "n": 3,
+        "move": "B:c4",
+        "board": "00000000/00000000/00210000/00111000/00012000/00000000/00000000/00000000",
+        "state": 1,
+        "black": 5,
+        "white": 2,
+        "legal": [
+          "c5",
+          "e3"
+        ]
+      },
+      {
+        "n": 4,
+        "move": "W:c5",
+        "board": "00000000/00000000/00210000/00211000/00222000/00000000/00000000/00000000",
+        "state": 0,
+        "black": 3,
+        "white": 5,
+        "legal": [
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "c6",
+          "d6",
+          "e6",
+          "f6"
+        ]
+      },
+      {
+        "n": 5,
+        "move": "B:b4",
+        "board": "00000000/00000000/00210000/01111000/00222000/00000000/00000000/00000000",
+        "state": 1,
+        "black": 5,
+        "white": 4,
+        "legal": [
+          "a3",
+          "a5",
+          "b3",
+          "d2",
+          "e3",
+          "f3"
+        ]
+      },
+      {
+        "n": 6,
+        "move": "W:d2",
+        "board": "00000000/00020000/00220000/01121000/00222000/00000000/00000000/00000000",
+        "state": 0,
+        "black": 3,
+        "white": 7,
+        "legal": [
+          "c2",
+          "c6",
+          "d6",
+          "e1",
+          "e2",
+          "e6"
+        ]
+      },
+      {
+        "n": 7,
+        "move": "B:e6",
+        "board": "00000000/00020000/00220000/01121000/00211000/00001000/00000000/00000000",
+        "state": 1,
+        "black": 6,
+        "white": 5,
+        "legal": [
+          "a3",
+          "a4",
+          "a5",
+          "b5",
+          "d6",
+          "f4",
+          "f5",
+          "f6"
+        ]
+      },
+      {
+        "n": 8,
+        "move": "W:f5",
+        "board": "00000000/00020000/00220000/01122000/00222200/00001000/00000000/00000000",
+        "state": 0,
+        "black": 3,
+        "white": 9,
+        "legal": [
+          "c2",
+          "c6",
+          "d6",
+          "e1",
+          "e2",
+          "e3",
+          "f4",
+          "g4"
+        ]
+      },
+      {
+        "n": 9,
+        "move": "B:d6",
+        "board": "00000000/00020000/00220000/01122000/00122200/00011000/00000000/00000000",
+        "state": 1,
+        "black": 5,
+        "white": 8,
+        "legal": [
+          "a4",
+          "a5",
+          "b3",
+          "b5",
+          "b6",
+          "c6",
+          "c7",
+          "d7",
+          "e7",
+          "f7"
+        ]
+      },
+      {
+        "n": 10,
+        "move": "W:c6",
+        "board": "00000000/00020000/00220000/01222000/00222200/00211000/00000000/00000000",
+        "state": 0,
+        "black": 3,
+        "white": 11,
+        "legal": [
+          "b3",
+          "b6",
+          "d1",
+          "e1",
+          "e3",
+          "f4",
+          "g4"
+        ]
+      },
+      {
+        "n": 11,
+        "move": "B:b3",
+        "board": "00000000/00020000/01220000/01122000/00212200/00211000/00000000/00000000",
+        "state": 1,
+        "black": 6,
+        "white": 9,
+        "legal": [
+          "a3",
+          "a4",
+          "a5",
+          "b5",
+          "c7",
+          "d7",
+          "e7",
+          "f6"
+        ]
+      },
+      {
+        "n": 12,
+        "move": "W:b5",
+        "board": "00000000/00020000/01220000/01222000/02212200/00211000/00000000/00000000",
+        "state": 0,
+        "black": 5,
+        "white": 11,
+        "legal": [
+          "a5",
+          "b6",
+          "b7",
+          "d1",
+          "e1",
+          "e3",
+          "f3",
+          "f4",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 13,
+        "move": "B:a5",
+        "board": "00000000/00020000/01220000/01222000/11112200/00211000/00000000/00000000",
+        "state": 1,
+        "black": 8,
+        "white": 9,
+        "legal": [
+          "a2",
+          "a3",
+          "a4",
+          "a6",
+          "b6",
+          "c7",
+          "d7",
+          "e7",
+          "f6",
+          "f7"
+        ]
+      },
+      {
+        "n": 14,
+        "move": "W:a4",
+        "board": "00000000/00020000/01220000/22222000/12112200/00211000/00000000/00000000",
+        "state": 0,
+        "black": 6,
+        "white": 12,
+        "legal": [
+          "a3",
+          "b6",
+          "b7",
+          "c2",
+          "c7",
+          "d1",
+          "e1",
+          "e3",
+          "f3",
+          "f4",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 15,
+        "move": "B:a3",
+        "board": "00000000/00020000/11220000/11222000/12112200/00211000/00000000/00000000",
+        "state": 1,
+        "black": 9,
+        "white": 10,
+        "legal": [
+          "a2",
+          "b2",
+          "b6",
+          "c7",
+          "d7",
+          "e7",
+          "f6",
+          "f7"
+        ]
+      },
+      {
+        "n": 16,
+        "move": "W:b6",
+        "board": "00000000/00020000/11220000/11222000/12212200/02211000/00000000/00000000",
+        "state": 0,
+        "black": 8,
+        "white": 12,
+        "legal": [
+          "a6",
+          "b7",
+          "c7",
+          "d1",
+          "d7",
+          "e1",
+          "e3",
+          "f3",
+          "f4",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 17,
+        "move": "B:a6",
+        "board": "00000000/00020000/11220000/11222000/12212200/11111000/00000000/00000000",
+        "state": 1,
+        "black": 11,
+        "white": 10,
+        "legal": [
+          "a2",
+          "a7",
+          "b2",
+          "b7",
+          "c7",
+          "d7",
+          "e7",
+          "f7"
+        ]
+      },
+      {
+        "n": 18,
+        "move": "W:b7",
+        "board": "00000000/00020000/11220000/11222000/12222200/12211000/02000000/00000000",
+        "state": 0,
+        "black": 8,
+        "white": 14,
+        "legal": [
+          "b8",
+          "c7",
+          "c8",
+          "d1",
+          "d7",
+          "e1",
+          "e2",
+          "e3",
+          "f4",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 19,
+        "move": "B:f4",
+        "board": "00000000/00020000/11220000/11111100/12221200/12211000/02000000/00000000",
+        "state": 1,
+        "black": 13,
+        "white": 10,
+        "legal": [
+          "a2",
+          "b2",
+          "d7",
+          "e3",
+          "e7",
+          "f3",
+          "f6",
+          "f7"
+        ]
+      },
+      {
+        "n": 20,
+        "move": "W:e3",
+        "board": "00000000/00020000/11222000/11121100/12221200/12211000/02000000/00000000",
+        "state": 0,
+        "black": 12,
+        "white": 12,
+        "legal": [
+          "a8",
+          "b2",
+          "b8",
+          "c1",
+          "c2",
+          "c7",
+          "c8",
+          "d1",
+          "d7",
+          "e1",
+          "e2",
+          "f3",
+          "f6",
+          "g4",
+          "g5",
+          "g6"
+        ]
+      },
+      {
+        "n": 21,
+        "move": "B:a8",
+        "board": "00000000/00020000/11222000/11121100/12211200/12111000/01000000/10000000",
+        "state": 1,
+        "black": 16,
+        "white": 9,
+        "legal": [
+          "b2",
+          "b8",
+          "c7",
+          "d7",
+          "e7",
+          "f3",
+          "f6",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 22,
+        "move": "W:e7",
+        "board": "00000000/00020000/11222000/11122100/12212200/12122000/01002000/10000000",
+        "state": 0,
+        "black": 12,
+        "white": 14,
+        "legal": [
+          "c1",
+          "c2",
+          "c7",
+          "d1",
+          "d7",
+          "e1",
+          "e2",
+          "f3",
+          "f6",
+          "f7",
+          "f8",
+          "g5"
+        ]
+      },
+      {
+        "n": 23,
+        "move": "B:d1",
+        "board": "00010000/00010000/11212000/11112100/12212200/12122000/01002000/10000000",
+        "state": 1,
+        "black": 16,
+        "white": 11,
+        "legal": [
+          "a2",
+          "b2",
+          "b8",
+          "c1",
+          "c2",
+          "c7",
+          "d7",
+          "e1",
+          "e2",
+          "f3",
+          "g3",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 24,
+        "move": "W:a2",
+        "board": "00010000/20010000/12212000/11212100/12222200/12122000/01002000/10000000",
+        "state": 0,
+        "black": 13,
+        "white": 15,
+        "legal": [
+          "a1",
+          "a7",
+          "b2",
+          "c2",
+          "c7",
+          "d7",
+          "f2",
+          "f3",
+          "f6",
+          "f8",
+          "g5",
+          "g6"
+        ]
+      },
+      {
+        "n": 25,
+        "move": "B:a7",
+        "board": "00010000/20010000/12212000/11212100/12122200/11122000/11002000/10000000",
+        "state": 1,
+        "black": 16,
+        "white": 13,
+        "legal": [
+          "b8",
+          "c1",
+          "c2",
+          "c7",
+          "d7",
+          "e1",
+          "e2",
+          "f3",
+          "g3",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 26,
+        "move": "W:c2",
+        "board": "00010000/20210000/12222000/11212100/12122200/11122000/11002000/10000000",
+        "state": 0,
+        "black": 15,
+        "white": 15,
+        "legal": [
+          "a1",
+          "b2",
+          "c1",
+          "c7",
+          "d7",
+          "e2",
+          "f2",
+          "f3",
+          "f6",
+          "f8",
+          "g5"
+        ]
+      },
+      {
+        "n": 27,
+        "move": "B:e2",
+        "board": "00010000/20211000/12212000/11112100/11122200/11122000/11002000/10000000",
+        "state": 1,
+        "black": 19,
+        "white": 12,
+        "legal": [
+          "b8",
+          "c1",
+          "c7",
+          "e1",
+          "f2",
+          "f3",
+          "g3",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 28,
+        "move": "W:c7",
+        "board": "00010000/20211000/12212000/11212100/11222200/11222000/11202000/10000000",
+        "state": 0,
+        "black": 16,
+        "white": 16,
+        "legal": [
+          "a1",
+          "b1",
+          "b2",
+          "b8",
+          "d7",
+          "d8",
+          "e8",
+          "f2",
+          "f3",
+          "f6",
+          "f8",
+          "g5",
+          "g6"
+        ]
+      },
+      {
+        "n": 29,
+        "move": "B:f3",
+        "board": "00010000/20211000/12211100/11211100/11212200/11122000/11202000/10000000",
+        "state": 1,
+        "black": 21,
+        "white": 12,
+        "legal": [
+          "b8",
+          "e1",
+          "f1",
+          "f2",
+          "g3",
+          "g4"
+        ]
+      },
+      {
+        "n": 30,
+        "move": "W:e1",
+        "board": "00012000/20222000/12212100/11212100/11212200/11122000/11202000/10000000",
+        "state": 0,
+        "black": 17,
+        "white": 17,
+        "legal": [
+          "a1",
+          "b1",
+          "b2",
+          "b8",
+          "c1",
+          "c8",
+          "d7",
+          "d8",
+          "f1",
+          "f2",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6"
+        ]
+      },
+      {
+        "n": 31,
+        "move": "B:f1",
+        "board": "00011100/20221000/12212100/11212100/11212200/11122000/11202000/10000000",
+        "state": 1,
+        "black": 20,
+        "white": 15,
+        "legal": [
+          "b8",
+          "f2",
+          "g2",
+          "g3",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 32,
+        "move": "W:b8",
+        "board": "00011100/20221000/12212100/12212100/12212200/12122000/12202000/12000000",
+        "state": 0,
+        "black": 16,
+        "white": 20,
+        "legal": [
+          "a1",
+          "b1",
+          "b2",
+          "c1",
+          "c8",
+          "d7",
+          "d8",
+          "e8",
+          "f2",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6"
+        ]
+      },
+      {
+        "n": 33,
+        "move": "B:a1",
+        "board": "10011100/10221000/12212100/12212100/12212200/12122000/12202000/12000000",
+        "state": 1,
+        "black": 18,
+        "white": 19,
+        "legal": [
+          "d7",
+          "f2",
+          "g2",
+          "g3",
+          "g4",
+          "g5"
+        ]
+      },
+      {
+        "n": 34,
+        "move": "W:d7",
+        "board": "10011100/10221000/12212100/12212100/12212200/12222000/12222000/12000000",
+        "state": 0,
+        "black": 17,
+        "white": 21,
+        "legal": [
+          "b1",
+          "b2",
+          "c1",
+          "c8",
+          "d8",
+          "e8",
+          "f2",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6"
+        ]
+      },
+      {
+        "n": 35,
+        "move": "B:c1",
+        "board": "10111100/10211000/12211100/12212100/12212200/12222000/12222000/12000000",
+        "state": 1,
+        "black": 20,
+        "white": 19,
+        "legal": [
+          "f2",
+          "g2",
+          "g3",
+          "g4"
+        ]
+      },
+      {
+        "n": 36,
+        "move": "W:g4",
+        "board": "10111100/10211000/12211100/12212220/12212200/12222000/12222000/12000000",
+        "state": 0,
+        "black": 19,
+        "white": 21,
+        "legal": [
+          "b1",
+          "b2",
+          "c8",
+          "d8",
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 37,
+        "move": "B:b1",
+        "board": "11111100/10111000/12211100/12212220/12212200/12222000/12222000/12000000",
+        "state": 1,
+        "black": 21,
+        "white": 20,
+        "legal": [
+          "f2",
+          "g2",
+          "g3"
+        ]
+      },
+      {
+        "n": 38,
+        "move": "W:f2",
+        "board": "11111100/10111200/12212200/12222220/12212200/12222000/12222000/12000000",
+        "state": 0,
+        "black": 18,
+        "white": 24,
+        "legal": [
+          "c8",
+          "d8",
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g1",
+          "g2",
+          "g3",
+          "g5",
+          "g6",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 39,
+        "move": "B:g1",
+        "board": "11111110/10111100/12211200/12212220/12112200/11222000/12222000/12000000",
+        "state": 0,
+        "black": 24,
+        "white": 19,
+        "legal": [
+          "b2",
+          "c8",
+          "d8",
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g2",
+          "g3",
+          "g5",
+          "g6",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 40,
+        "move": "B:b2",
+        "board": "11111110/11111100/11111200/11212220/11112200/11222000/12222000/12000000",
+        "state": 0,
+        "black": 29,
+        "white": 15,
+        "legal": [
+          "c8",
+          "d8",
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g2",
+          "g3",
+          "g5",
+          "g6",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 41,
+        "move": "B:g3",
+        "board": "11111110/11111100/11111110/11212220/11112200/11222000/12222000/12000000",
+        "state": 1,
+        "black": 31,
+        "white": 14,
+        "legal": [
+          "g2",
+          "h2"
+        ]
+      },
+      {
+        "n": 42,
+        "move": "W:h2",
+        "board": "11111110/11111102/11111120/11212220/11112200/11222000/12222000/12000000",
+        "state": 0,
+        "black": 30,
+        "white": 16,
+        "legal": [
+          "c8",
+          "d8",
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6",
+          "h3",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 43,
+        "move": "B:c8",
+        "board": "11111110/11111102/11111120/11212220/11112200/11122000/11122000/11100000",
+        "state": 1,
+        "black": 35,
+        "white": 12,
+        "legal": [
+          "g2"
+        ]
+      },
+      {
+        "n": 44,
+        "move": "W:g2",
+        "board": "11111110/11111122/11111220/11212220/11112200/11122000/11122000/11100000",
+        "state": 0,
+        "black": 34,
+        "white": 14,
+        "legal": [
+          "d8",
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6",
+          "h1",
+          "h3",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 45,
+        "move": "B:d8",
+        "board": "11111110/11111122/11111220/11212220/11112200/11112000/11112000/11110000",
+        "state": 0,
+        "black": 37,
+        "white": 12,
+        "legal": [
+          "e8",
+          "f6",
+          "f7",
+          "f8",
+          "g5",
+          "g6",
+          "h1",
+          "h3",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 46,
+        "move": "B:f7",
+        "board": "11111110/11111122/11111220/11212220/11112200/11111000/11111100/11110000",
+        "state": 1,
+        "black": 40,
+        "white": 10,
+        "legal": [
+          "e8",
+          "g8"
+        ]
+      },
+      {
+        "n": 47,
+        "move": "W:e8",
+        "board": "11111110/11111122/11111220/11212220/11112200/11112000/11112100/11112000",
+        "state": 0,
+        "black": 38,
+        "white": 13,
+        "legal": [
+          "f6",
+          "f8",
+          "g5",
+          "g6",
+          "h1",
+          "h3",
+          "h4",
+          "h5"
+        ]
+      },
+      {
+        "n": 48,
+        "move": "B:f8",
+        "board": "11111110/11111122/11111220/11212220/11112200/11112000/11111100/11111100",
+        "state": 1,
+        "black": 41,
+        "white": 11,
+        "legal": [
+          "g8"
+        ]
+      },
+      {
+        "n": 49,
+        "move": "W:g8",
+        "board": "11111110/11111122/11111220/11212220/11112200/11112000/11111200/11111120",
+        "state": 0,
+        "black": 40,
+        "white": 13,
+        "legal": [
+          "f6",
+          "g5",
+          "g6",
+          "g7",
+          "h1",
+          "h3",
+          "h4",
+          "h5",
+          "h8"
+        ]
+      },
+      {
+        "n": 50,
+        "move": "B:g7",
+        "board": "11111110/11111122/11111220/11212220/11112200/11112000/11111110/11111120",
+        "state": 1,
+        "black": 42,
+        "white": 12,
+        "legal": [
+          "g6"
+        ]
+      },
+      {
+        "n": 51,
+        "move": "W:g6",
+        "board": "11111110/11111122/11111220/11212220/11112200/11112020/11111120/11111120",
+        "state": 0,
+        "black": 41,
+        "white": 14,
+        "legal": [
+          "f6",
+          "g5",
+          "h1",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8"
+        ]
+      },
+      {
+        "n": 52,
+        "move": "B:f6",
+        "board": "11111110/11111122/11111120/11212120/11111100/11111120/11111120/11111120",
+        "state": 0,
+        "black": 47,
+        "white": 9,
+        "legal": [
+          "g5",
+          "h1",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8"
+        ]
+      },
+      {
+        "n": 53,
+        "move": "B:h4",
+        "board": "11111110/11111122/11111110/11212111/11111100/11111120/11111120/11111120",
+        "state": 1,
+        "black": 50,
+        "white": 7,
+        "legal": [
+          "g5"
+        ]
+      },
+      {
+        "n": 54,
+        "move": "W:g5",
+        "board": "11111110/11111122/11111120/11212121/11111120/11111120/11111120/11111120",
+        "state": 0,
+        "black": 48,
+        "white": 10,
+        "legal": [
+          "h1",
+          "h3",
+          "h5",
+          "h6",
+          "h7",
+          "h8"
+        ]
+      },
+      {
+        "n": 55,
+        "move": "B:h1",
+        "board": "11111111/11111112/11111120/11212121/11111120/11111120/11111120/11111120",
+        "state": 0,
+        "black": 50,
+        "white": 9,
+        "legal": [
+          "h3",
+          "h5",
+          "h6",
+          "h7",
+          "h8"
+        ]
+      },
+      {
+        "n": 56,
+        "move": "B:h3",
+        "board": "11111111/11111111/11111111/11212111/11111120/11111120/11111120/11111120",
+        "state": 0,
+        "black": 54,
+        "white": 6,
+        "legal": [
+          "h5",
+          "h6",
+          "h7",
+          "h8"
+        ]
+      },
+      {
+        "n": 57,
+        "move": "B:h7",
+        "board": "11111111/11111111/11111111/11212111/11111120/11111110/11111111/11111120",
+        "state": 0,
+        "black": 57,
+        "white": 4,
+        "legal": [
+          "h5",
+          "h6",
+          "h8"
+        ]
+      },
+      {
+        "n": 58,
+        "move": "B:h5",
+        "board": "11111111/11111111/11111111/11212111/11111111/11111110/11111111/11111120",
+        "state": 0,
+        "black": 59,
+        "white": 3,
+        "legal": [
+          "h8"
+        ]
+      },
+      {
+        "n": 59,
+        "move": "B:h8",
+        "board": "11111111/11111111/11111111/11212111/11111111/11111110/11111111/11111111",
+        "state": 2,
+        "black": 61,
+        "white": 2,
+        "legal": []
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:a35295cace463464cdcb7452e5bb3cf362cef924e6926d98abd3e58ab84c1079",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 6,
+        "name": "ply-006.png",
+        "sha256": "sha256:3ec80be3fbc6867eed3b604ef163d8e19ce8491286d4d2792248fdd11bfe4edd",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 12,
+        "name": "ply-012.png",
+        "sha256": "sha256:328ca9aa16ea4a736940e17d127f89c150bf11679f805808fa42e962e205221d",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 21,
+        "name": "ply-021.png",
+        "sha256": "sha256:05f0e346e5248257e2e302be7f86e0cd2c33cb34a6619ebaa42f3b8fe5b2d86a",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 32,
+        "name": "ply-032.png",
+        "sha256": "sha256:271f327f264eb648fe6a167500ec62646bb9b2f2191883c0fb13673569630a24",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 33,
+        "name": "ply-033.png",
+        "sha256": "sha256:ef35d2d6eecd52d8367f8cd84532e85f0d85c907b78f90f1c05053efe02d9694",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 38,
+        "name": "ply-038.png",
+        "sha256": "sha256:3d4193c9510c1dc27a793107d689a7b53acae88e067a94116e4f8ce7eee77434",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 41,
+        "name": "ply-041.png",
+        "sha256": "sha256:ccba93f6170a5d600a47aaee0d14cab241c4cc6f0a9bbecebfff0f998c666280",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 48,
+        "name": "ply-048.png",
+        "sha256": "sha256:6388298280ff91d9e27471b132a87c115c3cf75bcb219eba4e2f06390e9346b3",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 54,
+        "name": "ply-054.png",
+        "sha256": "sha256:6689176672a91c7b02979b0f43509c61823a9a71156e24b3e69ff30f10b5f4fe",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 58,
+        "name": "ply-058.png",
+        "sha256": "sha256:f45160bbe4e0e4567bdfa7f44bfd547115913f317a19310fe7d7a9733c2416f7",
+        "size": [
+          516,
+          516
+        ]
+      },
+      {
+        "n": 59,
+        "name": "ply-059.png",
+        "sha256": "sha256:74a74f35f0079ae2629ed46a068e210058908a9e0dd48ca56f73212120834cb3",
+        "size": [
+          516,
+          516
+        ]
+      }
+    ],
+    "routed_files": {
+      "css/style.css": "sha256:46f5c0db66a9a4c7bf8f56c65d3b2f46c01b1ece57a7aff5a2b23945a4cd851a",
+      "index.html": "sha256:82ac52572da127c8d6c81414dbe97936a0fa149a1a2633913817db73cf101f3b",
+      "src/game.graphics.js": "sha256:62fb5fce26d7b684b52ad6c1303735fdd607ebc4338259356b82ffcde0ce54e6",
+      "src/game.js": "sha256:32f44bb1c137a2611dd9b89ca919ae8a435e86ad80695498e0f59f08dcd7f98f",
+      "src/main.js": "sha256:2d080b397c95af95f8cb5db6d4b724dac3dba62cb2e161c87b6610153e484ab8"
+    },
+    "selector": "#reversi-board",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:f62a1a836eb9bc0dc4efd008399ffb7c41a987d2caddb3916a1bcf6c5b5c2c85",
+      "state_trace_sha256": "sha256:b2ad45954035bd526d194784e47f99ba7db72d4e0765946ddc44c0494b5e8ea1",
+      "observed_hash": "sha256:749a4f4407d67f6848b9bb75e8b915b252dd2fa64fa8af638de28684b6949a18",
+      "png_sha256": [
+        "sha256:a35295cace463464cdcb7452e5bb3cf362cef924e6926d98abd3e58ab84c1079",
+        "sha256:3ec80be3fbc6867eed3b604ef163d8e19ce8491286d4d2792248fdd11bfe4edd",
+        "sha256:328ca9aa16ea4a736940e17d127f89c150bf11679f805808fa42e962e205221d",
+        "sha256:05f0e346e5248257e2e302be7f86e0cd2c33cb34a6619ebaa42f3b8fe5b2d86a",
+        "sha256:271f327f264eb648fe6a167500ec62646bb9b2f2191883c0fb13673569630a24",
+        "sha256:ef35d2d6eecd52d8367f8cd84532e85f0d85c907b78f90f1c05053efe02d9694",
+        "sha256:3d4193c9510c1dc27a793107d689a7b53acae88e067a94116e4f8ce7eee77434",
+        "sha256:ccba93f6170a5d600a47aaee0d14cab241c4cc6f0a9bbecebfff0f998c666280",
+        "sha256:6388298280ff91d9e27471b132a87c115c3cf75bcb219eba4e2f06390e9346b3",
+        "sha256:6689176672a91c7b02979b0f43509c61823a9a71156e24b3e69ff30f10b5f4fe",
+        "sha256:f45160bbe4e0e4567bdfa7f44bfd547115913f317a19310fe7d7a9733c2416f7",
+        "sha256:74a74f35f0079ae2629ed46a068e210058908a9e0dd48ca56f73212120834cb3"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:f62a1a836eb9bc0dc4efd008399ffb7c41a987d2caddb3916a1bcf6c5b5c2c85",
+      "state_trace_sha256": "sha256:b2ad45954035bd526d194784e47f99ba7db72d4e0765946ddc44c0494b5e8ea1",
+      "observed_hash": "sha256:749a4f4407d67f6848b9bb75e8b915b252dd2fa64fa8af638de28684b6949a18",
+      "png_sha256": [
+        "sha256:a35295cace463464cdcb7452e5bb3cf362cef924e6926d98abd3e58ab84c1079",
+        "sha256:3ec80be3fbc6867eed3b604ef163d8e19ce8491286d4d2792248fdd11bfe4edd",
+        "sha256:328ca9aa16ea4a736940e17d127f89c150bf11679f805808fa42e962e205221d",
+        "sha256:05f0e346e5248257e2e302be7f86e0cd2c33cb34a6619ebaa42f3b8fe5b2d86a",
+        "sha256:271f327f264eb648fe6a167500ec62646bb9b2f2191883c0fb13673569630a24",
+        "sha256:ef35d2d6eecd52d8367f8cd84532e85f0d85c907b78f90f1c05053efe02d9694",
+        "sha256:3d4193c9510c1dc27a793107d689a7b53acae88e067a94116e4f8ce7eee77434",
+        "sha256:ccba93f6170a5d600a47aaee0d14cab241c4cc6f0a9bbecebfff0f998c666280",
+        "sha256:6388298280ff91d9e27471b132a87c115c3cf75bcb219eba4e2f06390e9346b3",
+        "sha256:6689176672a91c7b02979b0f43509c61823a9a71156e24b3e69ff30f10b5f4fe",
+        "sha256:f45160bbe4e0e4567bdfa7f44bfd547115913f317a19310fe7d7a9733c2416f7",
+        "sha256:74a74f35f0079ae2629ed46a068e210058908a9e0dd48ca56f73212120834cb3"
+      ]
+    }
+  ]
+}

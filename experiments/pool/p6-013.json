@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "game_id": "pvz_rhythm_micro",
+  "commit_sha": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "level_id": "pe_p6_cycle",
+  "rng_seed": 42,
+  "tick_rate_hz": 100,
+  "actions": [
+    {
+      "tick_cs": 107,
+      "action": "cob",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 0,
+      "slot": 0
+    },
+    {
+      "tick_cs": 107,
+      "action": "cob",
+      "row": 4,
+      "col": 7.4,
+      "wave_index": 0,
+      "slot": 1
+    },
+    {
+      "tick_cs": 708,
+      "action": "cob",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 1,
+      "slot": 2
+    },
+    {
+      "tick_cs": 708,
+      "action": "cob",
+      "row": 4,
+      "col": 7.4,
+      "wave_index": 1,
+      "slot": 3
+    },
+    {
+      "tick_cs": 1384,
+      "action": "ice_shroom",
+      "row": 2,
+      "col": 6.5,
+      "wave_index": 2
+    },
+    {
+      "tick_cs": 3713,
+      "action": "cob",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 6,
+      "slot": 0
+    },
+    {
+      "tick_cs": 3713,
+      "action": "cob",
+      "row": 4,
+      "col": 7.4,
+      "wave_index": 6,
+      "slot": 1
+    },
+    {
+      "tick_cs": 3988,
+      "action": "cherry_bomb",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 6
+    },
+    {
+      "tick_cs": 3988,
+      "action": "jalapeno",
+      "row": 5,
+      "col": 7.4,
+      "wave_index": 6
+    },
+    {
+      "tick_cs": 4314,
+      "action": "cob",
+      "row": 1,
+      "col": 6.85,
+      "wave_index": 7,
+      "slot": 2
+    },
+    {
+      "tick_cs": 4314,
+      "action": "cob",
+      "row": 4,
+      "col": 6.85,
+      "wave_index": 7,
+      "slot": 3
+    },
+    {
+      "tick_cs": 4314,
+      "action": "cob",
+      "row": 1,
+      "col": 7.4,
+      "wave_index": 7,
+      "slot": 4
+    },
+    {
+      "tick_cs": 4314,
+      "action": "cob",
+      "row": 4,
+      "col": 7.4,
+      "wave_index": 7,
+      "slot": 5
+    }
+  ],
+  "final_score": 4872.5,
+  "frames_or_moves": 4688,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:644bd79485c230806d89361cd0795c3b9bb13cb96888f6abca8825b99d8615c1",
+  "agent_id": "poolbest_p6_013",
+  "verified_at": "2026-12-26T08:16:03.793373Z",
+  "verified_double_run": true,
+  "notes": "Double-run SHA-256 verified pvz_rhythm_micro run (pe_p6_cycle, poolbest_p6_013, rhythm=P6, zero_loss=True).",
+  "extra": {
+    "level_id": "pe_p6_cycle",
+    "rhythm_label": "P6",
+    "proposition_ids": [
+      "prop_pe_6_cob",
+      "prop_rhythm_p6_p5_p4",
+      "prop_zero_loss"
+    ],
+    "won": true,
+    "zero_loss": true,
+    "tick_cs": 4688,
+    "kills": 54,
+    "total_spawned": 54,
+    "window_hits": 13,
+    "sun_remaining": 925,
+    "sun_spent": 425,
+    "cob_shots": 10,
+    "ice_activations": 1,
+    "instant_uses": 3,
+    "plants_lost": 0,
+    "lawnmowers_lost": 0,
+    "score": 4872.5,
+    "solver_meta": {
+      "search_family": {
+        "shots": 10,
+        "tools": "cheap",
+        "mode": "window",
+        "aim": 7.4
+      },
+      "trial": 13,
+      "offline": true
+    }
+  },
+  "ranked": false,
+  "scope": "pvz_rhythm_micro only / offline candidate / unlisted"
+}

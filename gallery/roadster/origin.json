@@ -1,0 +1,68 @@
+{
+  "game_id": "ext_js_roadster",
+  "run_file": "submissions/runs/ext_js_roadster_backflip_tas_v2_seed0.json",
+  "run_sha256": "sha256:a9a352402d22ab0b309181ed46f435580ed7aa4eed879ec6de85bf7b86b0ff7b",
+  "source": "8486687c6c88",
+  "actions_sha256": "sha256:7010817ad5ef9ad3fb51ff94f5abfa45a5b64d009f78753af6cf3751662724c1",
+  "rng_seed": 0,
+  "level_id": "backflip",
+  "agent_id": "tas_v2",
+  "final_score": 34380,
+  "metric_label": "stunt_score",
+  "frames_or_moves": 9814,
+  "tick_rate_hz": 240,
+  "determinism_hash": "sha256:e1c3e065708da673033b67df731494c3c2d3ece3abcf58d93f337a36c9b5571a",
+  "receipt_sha256": "sha256:0840b1bd20a3aab9485825407296124efc43e5a4e2e7633533ed602224c25a9d",
+  "version": "8486687c6c885d49231744d5d9434ac4fe21f951",
+  "capture": "Upstream App.tick, original camera, low-quality WebGL2 canvas only. No DOM HUD.",
+  "limitations": "本关按特技得分排名。原版低画质 WebGL 画布未含界面。最后一张为落地前画面，落地判定发生在第 9,814 步。",
+  "frame_indexing": "240 Hz, after n actions",
+  "frames": [
+    {
+      "n": 7660,
+      "text": "沿直线接近卷坡",
+      "path": "gallery/roadster/007660.png",
+      "sha256": "sha256:2f35022f47d7c7232a591f4dedc8094658560576ec4fa69579ade8d55fbbd62b"
+    },
+    {
+      "n": 7920,
+      "text": "车身仰角超过 100°",
+      "path": "gallery/roadster/007920.png",
+      "sha256": "sha256:1b7996cef0e496f4e124e4b16de99bc83a1c589f6ccaba4aa375ce8185c4aadf"
+    },
+    {
+      "n": 8016,
+      "text": "倒悬离坡",
+      "path": "gallery/roadster/008016.png",
+      "sha256": "sha256:2ef88a16cbc97f5408617e677bff252387ad72bb4775abd86383c26283de8f49"
+    },
+    {
+      "n": 8151,
+      "text": "第一周翻转完成",
+      "path": "gallery/roadster/008151.png",
+      "sha256": "sha256:fdbc52cac2748b2dda2e2829d43f9b55880c6d3ae06e2c70768fb566778f959e"
+    },
+    {
+      "n": 9756,
+      "text": "落地前开始短促点火",
+      "path": "gallery/roadster/009756.png",
+      "sha256": "sha256:4961143fff408fc2da13efc7a6a98d690fc446407a9060b2f3a38a46534ef590"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_roadster_backflip_tas_v2_seed0.json",
+    "run_sha256": "sha256:a9a352402d22ab0b309181ed46f435580ed7aa4eed879ec6de85bf7b86b0ff7b",
+    "sources": [
+      "harness/adapters/ext_js_roadster/adapter.mjs",
+      "harness/adapters/ext_js_roadster/roadster_engine.mjs"
+    ],
+    "observed_hash": "sha256:e1c3e065708da673033b67df731494c3c2d3ece3abcf58d93f337a36c9b5571a",
+    "steps": 9814,
+    "score": 34380,
+    "finished": true,
+    "actions_sha256": "sha256:7010817ad5ef9ad3fb51ff94f5abfa45a5b64d009f78753af6cf3751662724c1",
+    "stable": true,
+    "exact": true
+  },
+  "scope": "A replay hash measures the benchmark simulation, not rendered pixels."
+}

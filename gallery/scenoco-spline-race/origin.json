@@ -1,0 +1,867 @@
+{
+  "scope": "upstream_scene_on_read_only_adapter_states",
+  "native_gameplay_verified": false,
+  "observed_hash": null,
+  "renderer": "Race 场景移除原三车发车、规则、驾驶员与物理组件。单独实例化原红车视觉组件。XZ、yaw 取完整状态，原 TrackPosition 和 surfaceHeight 读取路高，ArcadeCar.update 读取速度与转向。ChaseCamera 使用原跟随和全景模式。HUD 仅保留原版圈数和速度。",
+  "limitations": "榜单 RaceSim 单车轨迹，原版场景选帧。平面位置、朝向、速度和圈数来自模拟器，高度取自原赛道。原客户端为三车固定发车，采用 Rapier 物理。未跑原版对战，不显示排名或结算。",
+  "upstream_commit": "b3e893a7687a77308e328b6ab616201576b7a67d",
+  "upstream_tree": "7e49a2b30ebeedcdd3b02ab5794905722389f6b5",
+  "source": "b3e893a7",
+  "url": "https://github.com/RomaRogov/scenoco-three/commit/b3e893a7687a77308e328b6ab616201576b7a67d",
+  "license": "MIT License\n\nCopyright (c) 2026 SceNoCo contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "bad_adapter_doc_id": "b3e893a7687a77308e328b6ab6162015699a46e05f37c",
+  "batch36_smoke_sha256": "sha256:3d8bc9002cbfc2f7ee3a2b526d3dd71d68f71dcbbf8d853db5e2c000f1be4a9f",
+  "game_id": "ext_js_scenoco_three_race",
+  "run_file": "submissions/runs/ext_js_scenoco_three_race_tas_s99.json",
+  "run_sha256": "sha256:ac258f004634db9df0c886709c7bdffc79309031db92fd6bc9363b82e5f9eded",
+  "actions_sha256": "sha256:4f3c330b6302e1e021b8b6026ce6f9a659492bc8ad2b6a1d0f919e0f7538f666",
+  "rng_seed": 99,
+  "rate": 60,
+  "determinism_hash": "sha256:4499d3c303c4d39eeac8a1bf5772f86826e24272e3695387a557bf9646241605",
+  "adapter_passes": [
+    {
+      "initial": {
+        "seed": 99,
+        "frame": 0,
+        "time": 0,
+        "startLane": -1.1976709379814565,
+        "startS": 1.2072341482853517,
+        "x": 1.2545341284703784,
+        "z": 1.1328197448714854,
+        "yaw": 1.6117349566348105,
+        "vx": 0,
+        "vz": 0,
+        "closestIdx": 2,
+        "s": 1.2789221259427346,
+        "prevS": 1.2072341482853517,
+        "offset": -1.1981215457722687,
+        "laps": 0,
+        "totalProgress": 0.07168797765738288,
+        "offRoadFrames": 0,
+        "finished": false,
+        "endReason": null
+      },
+      "initial_state_sha256": "sha256:9d37530c0e541752ceee39880de55eceb3e618ac13eb0e8563ade1730ec9940a",
+      "terminal": {
+        "frame": 2032,
+        "timeS": 33.8667,
+        "laps": 3,
+        "progress": 1108.083,
+        "offRoadFrames": 0,
+        "finished": true,
+        "endReason": "finished",
+        "x": -0.1535,
+        "z": 1.5539
+      },
+      "final_state_sha256": "sha256:b80b21d343ca8af447826eef291f9025dcc9f179f603a3aef18600af7a16498b",
+      "observed_hash": "sha256:4499d3c303c4d39eeac8a1bf5772f86826e24272e3695387a557bf9646241605",
+      "steps": 2032,
+      "consumed": 2032,
+      "changes": [
+        [
+          0,
+          0
+        ],
+        [
+          724,
+          1
+        ],
+        [
+          1378,
+          2
+        ],
+        [
+          2032,
+          3
+        ]
+      ],
+      "states": 2033,
+      "trace_sha256": "sha256:f8ea3047ab10fdb479c7ee0f845ee5dab62a5f77d34439d27c07ee39c21feafd",
+      "excluding_seed_rng_and_queued_lane_sha256": "sha256:e752e855982741132aefdff6fe1981c48e82a8c350606de641385e7de8ab5544",
+      "distance_from_native_grid_m": 4.8788038403099465
+    },
+    {
+      "initial": {
+        "seed": 99,
+        "frame": 0,
+        "time": 0,
+        "startLane": -1.1976709379814565,
+        "startS": 1.2072341482853517,
+        "x": 1.2545341284703784,
+        "z": 1.1328197448714854,
+        "yaw": 1.6117349566348105,
+        "vx": 0,
+        "vz": 0,
+        "closestIdx": 2,
+        "s": 1.2789221259427346,
+        "prevS": 1.2072341482853517,
+        "offset": -1.1981215457722687,
+        "laps": 0,
+        "totalProgress": 0.07168797765738288,
+        "offRoadFrames": 0,
+        "finished": false,
+        "endReason": null
+      },
+      "initial_state_sha256": "sha256:9d37530c0e541752ceee39880de55eceb3e618ac13eb0e8563ade1730ec9940a",
+      "terminal": {
+        "frame": 2032,
+        "timeS": 33.8667,
+        "laps": 3,
+        "progress": 1108.083,
+        "offRoadFrames": 0,
+        "finished": true,
+        "endReason": "finished",
+        "x": -0.1535,
+        "z": 1.5539
+      },
+      "final_state_sha256": "sha256:b80b21d343ca8af447826eef291f9025dcc9f179f603a3aef18600af7a16498b",
+      "observed_hash": "sha256:4499d3c303c4d39eeac8a1bf5772f86826e24272e3695387a557bf9646241605",
+      "steps": 2032,
+      "consumed": 2032,
+      "changes": [
+        [
+          0,
+          0
+        ],
+        [
+          724,
+          1
+        ],
+        [
+          1378,
+          2
+        ],
+        [
+          2032,
+          3
+        ]
+      ],
+      "states": 2033,
+      "trace_sha256": "sha256:f8ea3047ab10fdb479c7ee0f845ee5dab62a5f77d34439d27c07ee39c21feafd",
+      "excluding_seed_rng_and_queued_lane_sha256": "sha256:e752e855982741132aefdff6fe1981c48e82a8c350606de641385e7de8ab5544",
+      "distance_from_native_grid_m": 4.8788038403099465
+    }
+  ],
+  "adapter_files": {
+    "harness/adapters/ext_js_scenoco_three/core/race.mjs": "sha256:34a2991ae9787a7fdd4e2286548d95f02c38b950b8827fce9a921bc8a7464963",
+    "harness/adapters/ext_js_scenoco_three/core/td.mjs": "sha256:699ac576f1083227acc574d699449bc7a39259da47a7b17b16af3846f77de522",
+    "harness/adapters/ext_js_scenoco_three/core/rng.mjs": "sha256:de0687942e032c48d0905675ce954f5353a2bf3a45edff3621ede5983dfa41f2",
+    "harness/adapters/ext_js_scenoco_three/run_and_verify.mjs": "sha256:a1aef8ffaa43afd0e07d97dd2d25e754a68af024e4cd5891bffb9bca2de98408",
+    "harness/adapters/ext_js_scenoco_three/UPSTREAM.md": "sha256:cc7453f55ea4d2fcc47b581973bdee83381c68271ce040172efdaec7b1fb0bf2"
+  },
+  "adapter_hash_basis": "sha256(JSON.stringify({game,snap})) on the unmodified leaderboard adapter only",
+  "state_hash_basis": "JSON.stringify enumerable own data, rng represented by seed and draw count, trace includes initial state and LF per state",
+  "comparison": {
+    "native_grid": [
+      {
+        "xyz": [
+          22,
+          7.08,
+          -2.5
+        ],
+        "human": false
+      },
+      {
+        "xyz": [
+          14,
+          7.08,
+          2.5
+        ],
+        "human": false
+      },
+      {
+        "xyz": [
+          6,
+          7.06,
+          0
+        ],
+        "human": true
+      }
+    ],
+    "adapter_length": 369.76349591847793,
+    "upstream_length": 371.0779736505118,
+    "start_delta_m": 4.8788038403099465,
+    "max_abs_observer_road_offset": 2.9587189200218527,
+    "max_abs_offset_discrepancy": 0.8456100999054779,
+    "sources": [
+      "src/examples/race/src/scenes/Race.tsx:96",
+      "src/examples/race/src/ArcadeCar.ts:102",
+      "harness/adapters/ext_js_scenoco_three/core/race.mjs:114"
+    ],
+    "details": "上游三车有高度与 Rapier 碰撞。榜单随机单车平面起点。两种样条只有平面节点相同。原版 TrackPosition 只用于观察路面，换圈始终取自 RaceSim。"
+  },
+  "upstream_files": {
+    "LICENSE": "sha256:11c2a9cd311243b9e7e96d2d00b74712ec3512241e0bb11d23c2a22b4b7c9757",
+    "examples/race/index.html": "sha256:e84cae02b656eaf03c73391d7d2968d7cef53bc163ee3ecbebfdb040ae01d555",
+    "examples/race/package.json": "sha256:7e06abee4126cb4ea1c40a7d6a4c32c8c93efb0d59a2fc12aa5cc62d28194e2e",
+    "examples/race/public/ui/card-shadow.png": "sha256:3c751f309f581a4cc3bcae591385009c2680e705bee0db8862d8f1350d49ecee",
+    "examples/race/src/ArcadeCar.ts": "sha256:1083456530b0bc6c2be6d6698bd43e24f43e4604b7c73f95b24e00ac99c62956",
+    "examples/race/src/CarDriver.ts": "sha256:f09079fe4e9bb74edaeae8b594d173f87626d3b2daffae69cde86dea1073bf39",
+    "examples/race/src/CarModel.ts": "sha256:6746c4dceca9515f563eb72400b72fd39a372a6169556a677a5f55867c2fbe9a",
+    "examples/race/src/ChaseCamera.ts": "sha256:3b21978593a3b54b69905acd57b3f2fe88b292c97ddcd31197016f6ad36397de",
+    "examples/race/src/QualityMenu.ts": "sha256:f68e53663aa50db11fa30bd7bef9e3a7a396dc53d08184f03a5a2e8434a2ab5d",
+    "examples/race/src/RaceControl.ts": "sha256:5048d8244300ace8b0fc5a34df9406d8dd9594c994dbed80186498d393430ac9",
+    "examples/race/src/Scatter.ts": "sha256:d6962a425707cc1e91517ad52770165bce4247e838d191a9e2c4d3bf585e92bd",
+    "examples/race/src/SpeedLook.ts": "sha256:08dbec3a95846997901928e425b49b28bcffe55a649c92d8f8171336efa95b4b",
+    "examples/race/src/SunFollow.ts": "sha256:b1afc1cf6ee276db3d4081d7a7358ec7adf841e473d1a29225cd716613a5270a",
+    "examples/race/src/TouchStick.ts": "sha256:84320394ba0471b143b9180e4943e45ab546229e039d38ab21aaf8d6988d78ce",
+    "examples/race/src/TrackPosition.ts": "sha256:233ec6455f022d820c21d1709a90e51c6bcc916e183f2752636ec4978e25e63f",
+    "examples/race/src/assets.ts": "sha256:44c117fb4702f5043ce68847f1e7b8ec7af4a58a91b67ca4271e9ec01c043b23",
+    "examples/race/src/main.ts": "sha256:4274d6621a79699c589de1cad797413a8a519863f05621156b972f1047b5dde0",
+    "examples/race/src/models/car.glb": "sha256:bb6d7895117a481a9f0da8783408da087a45b341571e19b07e470cb0fe5f8c04",
+    "examples/race/src/models/pine.glb": "sha256:13ba99f586f2c81e25b37337833aa0783e5c6e217c23cf766b5cd14181fdc156",
+    "examples/race/src/models/road.glb": "sha256:4ae85eee6aae95ceff26f476eb24e18316ac6df85dcd5bb7a8608fa827bcd665",
+    "examples/race/src/models/rock.glb": "sha256:cffd7f278dfcfcc064fefcee2f75fe0e323907ec35b14d5da5d0dbca8ac7a6ef",
+    "examples/race/src/models/tree.glb": "sha256:46bf720696e9da4e4fb643bb78207571ae37cb3d172ab21acebdcf4edff508ed",
+    "examples/race/src/prefabs.tsx": "sha256:4e5fa1f768afec28e484828e9959385d2bd58e1a25c07be3d8afdb346418eb13",
+    "examples/race/src/scenes/Race.tsx": "sha256:2da42acb21dd45b72cea503f5d8f1dd32df4f8b9641620c73de4ad6af14c31df",
+    "examples/race/src/terrain/layers/dirt.jpg": "sha256:fcc90065c558cb0762f0bb25018b664c7cfa7a08abe23b965505eaa5a8de5e30",
+    "examples/race/src/terrain/layers/dirt.normal.jpg": "sha256:c6d56e53b970ee867b63ce6d646b87fa6b10df1709468a00708b41ec1e3eed3c",
+    "examples/race/src/terrain/layers/grass.jpg": "sha256:ffce3b63c84241202c10ba920ee82601d4c92ceea690a67b8212c2160f7c5042",
+    "examples/race/src/terrain/layers/grass.normal.jpg": "sha256:14ba10c60886cf2c4ac6116f07865131e1336cf73c84d0cdfab729d02ad47d20",
+    "examples/race/src/terrain/layers/rock.jpg": "sha256:9cc3f77abe973957a52a3703675959b0a3b5408781da06daa5e8299473fe8b41",
+    "examples/race/src/terrain/layers/rock.normal.jpg": "sha256:3050015fa9707c7eea0a37e58bcec1e953a6187f6984fa22bf38d05714d8b804",
+    "examples/race/src/terrain/layers/snow.jpg": "sha256:9e05497da4a5d06453bbe7ecb3a4e72e8cd17963f3e07c54622ed3b873e1ead1",
+    "examples/race/src/terrain/layers/snow.normal.jpg": "sha256:4f6c51a23ed6190cf9a1060df1c55c243b9934f2b7497e80c5089c31208f90f5",
+    "examples/race/src/terrain/race.terrain": "sha256:df4617d374fc753eaadabca70b00088782d982766a528cfdf40f2abf94466f34",
+    "examples/race/tsconfig.json": "sha256:f9658e1cd99665a96bd96bd476bcea282a3471ee071e56a78e2665d91c42c73a",
+    "package-lock.json": "sha256:7ac6515f98afa7fd3eb186938d75e1b3d3173eef8d8936582e97f76b742e9677",
+    "package.json": "sha256:5c3e55450a518b8ebaf8e64e6ca300e5d0b9e9989b440fb454bcd455f9dc9b60",
+    "packages/core/package.json": "sha256:e7e8341c5d044d62a0f97950932cb7eeb3d24999ce31fa5b210a2e5a99fac447",
+    "packages/core/src/animation/Animator.ts": "sha256:b9729d88a3279c01d1265f4d8f225fd2da2554a4c0415e65a73339f386764e57",
+    "packages/core/src/assets/Model.ts": "sha256:5a8cce36944bc00f212c55d584470d460ac4f803ce0328cf762ecebd30f0db57",
+    "packages/core/src/assets/textures.ts": "sha256:5773f81b59ec002eaabcdfbcdca42bde633e68dc59af2f00412a31d630805267",
+    "packages/core/src/augment.ts": "sha256:1ea4494017ae66a594fed7a9e26131f9f69bf6b11c58143ae8da835f449119e7",
+    "packages/core/src/dispose.ts": "sha256:21ff4283725eb613bb647c3ddf0efc0192dbbedebd65e2668dc040304c796c38",
+    "packages/core/src/env.d.ts": "sha256:b6bedab8620f601f180f2de46278db56513241df1f471a77467fe1b6a637d590",
+    "packages/core/src/index.ts": "sha256:562dc21465d01d9dd0b7334e098c71916a30a0e3616b54a8c00c2166911ae7c7",
+    "packages/core/src/jsx-dev-runtime.ts": "sha256:32c93a91223648b8c5d2cdd542df03c0b20b595010663f18ca1c14c2f7c1680a",
+    "packages/core/src/jsx-runtime.ts": "sha256:e3328921a13c859d7e4ce180e1524c54def18838baf7790484d946e604021662",
+    "packages/core/src/jsx.ts": "sha256:b8536d6ecdb9608a2a6627a02daa4aea2af9b93bb6b56b32f573f4e25c26b425",
+    "packages/core/src/port.ts": "sha256:d1341b8cc2dc32cd8d587f66b7f5ca74cf76a4dde198098f79f724828a921e3d",
+    "packages/core/src/renderer.ts": "sha256:cc58e92e88820b33cb2343e380d500adf2f9f73109d80907f32ae832b6f108ab",
+    "packages/core/src/snapshot.ts": "sha256:8321c94e1562a2486e804cbb718cd0d1cb7ce9b345bdf968234bbd6ab305597b",
+    "packages/core/src/tween/shortcuts.ts": "sha256:f43b23c4754da2559540cabd21bb0d2a24e76bdd1b85c2e5e0275b70ef4a7328",
+    "packages/particles/package.json": "sha256:a9e557d0c37f7f3922c0f278e4f3aa2dc920eebcb9c3b23fbfa69c04fcd3d621",
+    "packages/particles/src/ParticleRenderer.ts": "sha256:98f3b8a8cd4a21e16d366f75acf79508ad51d6b727c762571fb5c5f5f144d719",
+    "packages/particles/src/ParticleSystem.ts": "sha256:a4d0944ac6572484017bac9a33d2190edd814cdbfd018b8acbdac9dae7e445cd",
+    "packages/particles/src/batch.ts": "sha256:03b39fad766d5179cb7b99c69b96a0e9517ecb936a7b8ceb420b6ec3139a92d7",
+    "packages/particles/src/config.ts": "sha256:2c8d2b0614902a93e8e030bfd3920dc5b2cfde0abd5c614bea234e205a2c70a0",
+    "packages/particles/src/index.ts": "sha256:262ef0158d20f369526f07d2635f4e2e81cf5cff23d243d83a93682e8d3409d5",
+    "packages/particles/src/particleTexture.ts": "sha256:288b77004b104ab1b14c00f00e77dc3ed36103169feb05172856aa5ed6ec72a9",
+    "packages/postprocessing/package.json": "sha256:b575520837bb1afa2be0b8b113b52fe1404d4e549123b2929a2c98f33113484c",
+    "packages/postprocessing/src/Effects.ts": "sha256:90c6fcfa0204a3e504885d0dc6d79f107b625f09bc856baf6b6acfcd17d978f3",
+    "packages/postprocessing/src/Volume.ts": "sha256:15455945a16889130774d60fe64ce04b45a749668895c448e8084379ec8a3d67",
+    "packages/postprocessing/src/index.ts": "sha256:11c235c366cdc8583d2881b0dadb94875e266904c48850aac0bebc08128d0dbb",
+    "packages/rapier/package.json": "sha256:9807838c1ee417e268df9dfa8ec24c334fb50bf66536fa096d784113718f5b1d",
+    "packages/rapier/src/CharacterController.ts": "sha256:87fbe74a72eb652ff5a14496151d605f013975f12ae1e276991714769814d5d9",
+    "packages/rapier/src/Physics.ts": "sha256:b6c9567495fd98bb4e00d22b742f21aa5758d0b842ecb3b3607acbf8f05a3c4c",
+    "packages/rapier/src/PhysicsMaterial.ts": "sha256:626a53c112466df8c6b10147d904907c6e10d8c95d4f86c8fe8113c974bf7c44",
+    "packages/rapier/src/Rigidbody.ts": "sha256:4650e4af78f53dcdd21da5a5ab260cb050faf93ec5833dfb21ee94db1f32936e",
+    "packages/rapier/src/colliders.ts": "sha256:6797a5b643f378adbf53882d35ab4bf76fb932aa87fbd46f2fd0d4ce6f3dcd13",
+    "packages/rapier/src/index.ts": "sha256:0b6865768c6ea194dd3fae126e5e5c7a9dc180c090a566858a3c8c6cbec9594d",
+    "packages/rapier/src/joints.ts": "sha256:e9e6e9df70cac592f42e38f9ebf87610926729ee93627ce806d9b972ee5ba408",
+    "packages/splines/package.json": "sha256:8ee095e686d23199bcdf654f13c494ca7230194fb88e8b7e2c5fabfcbce17687",
+    "packages/splines/src/Spline.ts": "sha256:5d3fc39504eb9e268de13c6f60716700ccad9dd7e38d3b4547486fc3e6943bf3",
+    "packages/splines/src/SplineAnimate.ts": "sha256:9f04570aa7910292c3f9ec89e7660bd851f9ca7a0a15056a3d9ad8002576ddde",
+    "packages/splines/src/SplineContainer.ts": "sha256:d3acf2792cdadd11701ccaee0d6ec5b64f15af47b2885855a5704e775f60172f",
+    "packages/splines/src/SplineExtrude.ts": "sha256:ce35694eeb4633141f1a11246cfa9cdec71c013779aa6a96fa58157408c44e75",
+    "packages/splines/src/SplineInstantiate.ts": "sha256:d214e4b0d2e389c433601951bdace80f4a99de2b1a34eea48575db1cbe01a034",
+    "packages/splines/src/SplineMesh.ts": "sha256:7d9248f9f0acb03b07ba9f0651d4033359494af2f83c6198835e60298b8e96ae",
+    "packages/splines/src/frames.ts": "sha256:6f3faa9a347d4c827f84f0c297de7d600ee614f75cd3448a66c3a9c0d2fb20e3",
+    "packages/splines/src/index.ts": "sha256:6c46cee62ee1701deeafb136b01207f75e7c736f9bfbbb1fb5c1361ac5379ce2",
+    "packages/terrain/package.json": "sha256:1af2b715088c4916f09f65d2a10b20d8d6b1b6769a5b9471e415dad4cdb379b9",
+    "packages/terrain/src/Terrain.ts": "sha256:13663d24b6322ea925076cb199d991c64c4c0b7515e474f790e3878876a260c7",
+    "packages/terrain/src/TerrainData.ts": "sha256:c69ac11c39fcfbdc2ef21ce1ae18ca3b4bbd7e649e8e4f3bb0acd8b4c4ce3dd3",
+    "packages/terrain/src/TerrainMaterial.ts": "sha256:65c7151ec01e1502ed7d8d6ea29641355b5234647629a84db445454d5f509ced",
+    "packages/terrain/src/index.ts": "sha256:ffe8a44b1f12bffd55e3a6750b916257f3f0de15ccb8e51f140a61eb5093c2fa",
+    "packages/terrain/src/martini.d.ts": "sha256:82b9012740c3caa566c591ea1eeffc10f44ebe527bd74f3099fcc517b740731c",
+    "tsconfig.base.json": "sha256:88437f708961b9cb3a543b62e04a28e20c4d4d7f7802c1c2cdd88b3bec53b52e"
+  },
+  "dependencies": {
+    "@scenoco/kernel": {
+      "version": "1.8.0",
+      "integrity": "sha512-m16xT6M/tFEsenPEAPRLsDWh8B9A3VFgGlJqY5QjJK/AmXta3D5kAVYUBtmts9ax3D+iu+2XDj+hH9t4gsyY4A==",
+      "integrity_source": "lock"
+    },
+    "@mapbox/martini": {
+      "version": "0.2.0",
+      "integrity": "sha512-7hFhtkb0KTLEls+TRw/rWayq5EeHtTaErgm/NskVoXmtgAQu/9D299aeyj6mzAR/6XUnYRp2lU+4IcrYRFjVsQ==",
+      "integrity_source": "lock"
+    },
+    "three": {
+      "version": "0.184.0",
+      "integrity": "sha512-wtTRjG92pM5eUg/KuUnHsqSAlPM296brTOcLgMRqEeylYTh/CdtvKUvCyyCQTzFuStieWxvZb8mVTMvdPyUpxg==",
+      "integrity_source": "npm"
+    }
+  },
+  "bundle": "sha256:c313cc91add592e6acd435cedb79ade4f94a2d08d7e6ec19708667b208bef4c0",
+  "capture_implementation": {
+    "audit.mjs": "sha256:8fb23b11db46f5994f029e8ce22fd6f87e1baeb4080f37862336b22ec27fb1a9",
+    "build.py": "sha256:68652e00248cc21e3b29732a47959d114bfb1a6a2142d1a3c86d460da5dbe745",
+    "capture.py": "sha256:d56fc72f66a7a7657cf1ad9dc4d40d84ef17eed1a3d0042e64ed0f398ba2f40e",
+    "selection.json": "sha256:f8f8edc04e8f44adae88b571687f72483f8792fd92463a68a716a50992fd9556",
+    "common.ts": "sha256:9e9cc6f93c86e0105ea9d5a414c2d6d8c394efd61052cf932a460aaec6ba01d0",
+    "race.ts": "sha256:c8d5c182378e71a94df0bcb3cfc5ee8c5eafe1d1bdb6e0253865fbc8373be934"
+  },
+  "browser_passes": [
+    "sha256:ee401b30f52636cb28e719273613da72f8272078085adbe441fb596771dbb622",
+    "sha256:ee401b30f52636cb28e719273613da72f8272078085adbe441fb596771dbb622"
+  ],
+  "identical_png_pairs": 12,
+  "capture": {
+    "frames": [
+      {
+        "n": 20,
+        "sha256": "sha256:908068069866cff92cecc183831fe0c0a7982e04f870b337ebbca4c3ec6529a7",
+        "rgb_sha256": "sha256:3ead64295034dc1a3b75d01f119dc7545774e54dc06c670a24bc757db7fb3fbd",
+        "info": {
+          "ndc": [
+            -0.08635724471009498,
+            -0.40659560451753984,
+            0.987532503405835
+          ],
+          "xyz": [
+            2.0697187379400006,
+            7.058272041093171,
+            1.0855122064901341
+          ],
+          "yaw": 1.658940356656189,
+          "speed": 4.665141352981131,
+          "kmh": 17,
+          "laps": 0,
+          "act": {
+            "f": 19,
+            "t": 1,
+            "s": -0.181
+          },
+          "offset": -1.1778280661670213,
+          "roadOffset": -1.185301299740196,
+          "roadHeight": 7.058272041093171,
+          "trackLength": 371.0779736505118,
+          "poses": 21,
+          "peak": 0.007473233573174642,
+          "peakFrame": 20,
+          "edge": 1.2013684972774183,
+          "off": [],
+          "frame": 20,
+          "observed_state_sha256": "sha256:265460e72639c5bcd500fc2175dc6b559abebe5ff7045edb644ecea2e65653b4",
+          "cam": [
+            -6.2966174764911775,
+            19.954773247497908,
+            5.566125011098863
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 166,
+        "sha256": "sha256:cfc33be03aa8d38f6984663bd60caddc7f831cb16b9e314781a214c21d8a60de",
+        "rgb_sha256": "sha256:0712ef6399076fb2fe12a01dd810459cf0c9e71eb5797fccd3fe335edc7cfe11",
+        "info": {
+          "ndc": [
+            0.0444157684739545,
+            -0.20071265175939032,
+            0.9866081259840379
+          ],
+          "xyz": [
+            53.699125128244425,
+            7.120445265851163,
+            -2.9160045577894502
+          ],
+          "yaw": 2.104743243816902,
+          "speed": 33.937390120391065,
+          "kmh": 122,
+          "laps": 0,
+          "act": {
+            "f": 165,
+            "t": 1,
+            "s": -0.538
+          },
+          "offset": -0.33460055169121283,
+          "roadOffset": -0.4310780359891894,
+          "roadHeight": 7.120445265851163,
+          "trackLength": 371.0779736505118,
+          "poses": 167,
+          "peak": 0.3269981872330774,
+          "peakFrame": 121,
+          "edge": 1.2013684972774183,
+          "off": [],
+          "frame": 166,
+          "observed_state_sha256": "sha256:403f5eb2fbd902c673eea04ba0dbcaad5dc2a2ccac6dd1d11b95cf4650552e86",
+          "cam": [
+            40.37131062408524,
+            10.596171274615513,
+            2.114159859561062
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 224,
+        "sha256": "sha256:b0ae61b38ccccaf128b01e31a0be14055022c11a3d8263578006620bd9363537",
+        "rgb_sha256": "sha256:6a7134cd8ab4a5a81777592ac82e60974fd2dc24312108cb9208297953bead1b",
+        "info": {
+          "ndc": [
+            0.052769186623721535,
+            -0.20148339505820423,
+            0.986538669743643
+          ],
+          "xyz": [
+            72.89823641930751,
+            7.341578334425845,
+            -28.049119927873903
+          ],
+          "yaw": 3.148033243816902,
+          "speed": 33.941418395376495,
+          "kmh": 122,
+          "laps": 0,
+          "act": {
+            "f": 223,
+            "t": 1,
+            "s": -0.46
+          },
+          "offset": -1.4093096801748635,
+          "roadOffset": -1.0126863276931617,
+          "roadHeight": 7.341578334425845,
+          "trackLength": 371.0779736505118,
+          "poses": 225,
+          "peak": 0.3966233524817018,
+          "peakFrame": 224,
+          "edge": 1.2013684972774183,
+          "off": [],
+          "frame": 224,
+          "observed_state_sha256": "sha256:a248fecf47c5651cff4c650a24301e6aee978d023cde983cc6d6e8c4aa1a5d46",
+          "cam": [
+            70.10188109241838,
+            10.805153785619689,
+            -14.150405604738106
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 417,
+        "sha256": "sha256:b55bcfadd8e0d1f2c6760b726aab262f75db8944874ff774df0b6cbd1c265b7b",
+        "rgb_sha256": "sha256:ab4beecf01e6af8cb820b6020656225772dc5ba64d54ff57324402a3cb68ce33",
+        "info": {
+          "ndc": [
+            -0.05119138454435237,
+            0.4050297488368831,
+            0.9986304004570887
+          ],
+          "xyz": [
+            -5.010878375068807,
+            8.736022941515124,
+            -66.61385161518143
+          ],
+          "yaw": 4.801906577150239,
+          "speed": 33.919935714552565,
+          "kmh": 122,
+          "laps": 0,
+          "act": {
+            "f": 416,
+            "t": 1,
+            "s": 0.701
+          },
+          "offset": -1.045780590234152,
+          "roadOffset": -1.148841141258816,
+          "roadHeight": 8.736022941515124,
+          "trackLength": 371.0779736505118,
+          "poses": 418,
+          "peak": 0.8455746266986056,
+          "peakFrame": 247,
+          "edge": 1.2778952051086172,
+          "off": [],
+          "frame": 417,
+          "observed_state_sha256": "sha256:4e9cb24870caac488a31d1a3982cd86c1f95c8da2945b98d0c965720f72ae05c",
+          "cam": [
+            0.00544555113195388,
+            79.99372526648256,
+            29.99103576447341
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 615,
+        "sha256": "sha256:c7d0490897c2fe5d9c139f54a24bb7db71574b4d0e533ed0e33acd29fd3ab9dd",
+        "rgb_sha256": "sha256:93e82f2ec7639c207b17ebb48c3a3287eef7d02722446b08cc2e8957d1dc2b6b",
+        "info": {
+          "ndc": [
+            0.02738158009028109,
+            -0.2023706020003403,
+            0.986713404505979
+          ],
+          "xyz": [
+            -54.8607640219535,
+            6.490451889419392,
+            -13.634723572826278
+          ],
+          "yaw": 6.990939910483571,
+          "speed": 33.97957671296765,
+          "kmh": 122,
+          "laps": 0,
+          "act": {
+            "f": 614,
+            "t": 1,
+            "s": -0.3
+          },
+          "offset": -0.6317225705504784,
+          "roadOffset": -0.6292860976824602,
+          "roadHeight": 6.490451889419392,
+          "trackLength": 371.0779736505118,
+          "poses": 616,
+          "peak": 0.8455746266986056,
+          "peakFrame": 247,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 615,
+          "observed_state_sha256": "sha256:80fb4220250d0b477390b1821b02b86efe91d371b7614329e6491096aa5b9885",
+          "cam": [
+            -62.96090963325258,
+            10.059759031359102,
+            -25.460730595229297
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 724,
+        "sha256": "sha256:a53a50906ae29d7c6d3eaaffa35e09ccfec8aa6df4bfef40222caee2b54c3e51",
+        "rgb_sha256": "sha256:60bcc987c811ff858974ca68765d245201499b55165523da55e3647ebcad2298",
+        "info": {
+          "ndc": [
+            -0.01567432676439152,
+            -0.19836927820629957,
+            0.9867235591956446
+          ],
+          "xyz": [
+            -0.19505497961853535,
+            7.048519618510774,
+            1.5669171266692987
+          ],
+          "yaw": 8.00224157715024,
+          "speed": 33.983609691354715,
+          "kmh": 122,
+          "laps": 1,
+          "act": {
+            "f": 723,
+            "t": 1,
+            "s": 0.313
+          },
+          "offset": -1.550363624937939,
+          "roadOffset": -1.5485420399111256,
+          "roadHeight": 7.048519618510774,
+          "trackLength": 371.0779736505118,
+          "poses": 725,
+          "peak": 0.8455746266986056,
+          "peakFrame": 247,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 724,
+          "observed_state_sha256": "sha256:d3a403c2ac48b29910045445d9743b6870c53a7216735f1c1763c69d29a7967e",
+          "cam": [
+            -14.248751271333967,
+            10.500890663610509,
+            4.5565396061220795
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 1079,
+        "sha256": "sha256:06c87ab3048cb97eb7b47a919f1dcfdfbe25bd835874632416069242ed814866",
+        "rgb_sha256": "sha256:88510c4df1f7b01ca38713fc1489f2d977a0ac9ef426c3b2490eb1d42556f855",
+        "info": {
+          "ndc": [
+            -0.05302511093654209,
+            -0.1986699853408385,
+            0.9866475468026584
+          ],
+          "xyz": [
+            -9.564611439855412,
+            8.776547040356037,
+            -65.93619081235694
+          ],
+          "yaw": 10.92088657715023,
+          "speed": 33.89030348490306,
+          "kmh": 122,
+          "laps": 1,
+          "act": {
+            "f": 1078,
+            "t": 1,
+            "s": 0.743
+          },
+          "offset": -0.9313759830939297,
+          "roadOffset": -0.9324266269149225,
+          "roadHeight": 8.776547040356037,
+          "trackLength": 371.0779736505118,
+          "poses": 1080,
+          "peak": 0.8456005133619077,
+          "peakFrame": 901,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 1079,
+          "observed_state_sha256": "sha256:38ab49a2d9e1c4454ade124f7a4d86f7f06ea493910344b3ae015be656ed594a",
+          "cam": [
+            4.609639835534357,
+            12.218916677905563,
+            -67.82618959169392
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 1139,
+        "sha256": "sha256:08c3a15398ac96e5bb88798d8ce829c26d62befe4663192111c0745971d81130",
+        "rgb_sha256": "sha256:3330a7da92aef5939c713e2c12beaa52a7f71343363a81693f63cff4a05a335e",
+        "info": {
+          "ndc": [
+            0.07817116480153212,
+            -0.20679200431651718,
+            0.9865532861334331
+          ],
+          "xyz": [
+            -42.74661784762696,
+            8.698461540435053,
+            -73.13776181724025
+          ],
+          "yaw": 11.270888243816906,
+          "speed": 33.78521974895419,
+          "kmh": 122,
+          "laps": 1,
+          "act": {
+            "f": 1138,
+            "t": 1,
+            "s": -1
+          },
+          "offset": 0.7997691889044626,
+          "roadOffset": 0.90294931769459,
+          "roadHeight": 8.698461540435053,
+          "trackLength": 371.0779736505118,
+          "poses": 1140,
+          "peak": 0.8456005133619077,
+          "peakFrame": 901,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 1139,
+          "observed_state_sha256": "sha256:16946edb528babece1f9303219895820f4b2968ac35072fae665ed11e309abcb",
+          "cam": [
+            -28.578039509562423,
+            12.321094361862167,
+            -72.71327075175608
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 1378,
+        "sha256": "sha256:3d8e0f2d44ffae9319c14db71ba697ca80fc9584d35a3d04f9fdd8228c893e46",
+        "rgb_sha256": "sha256:37897b2403eecec04176ddca907f82810e4ddd7b2b0d3a02bc8b85bda351c181",
+        "info": {
+          "ndc": [
+            -0.0814027951896396,
+            -0.3295972981472869,
+            0.9896779555141128
+          ],
+          "xyz": [
+            -0.17129837020474425,
+            7.04864103718771,
+            1.559938073484307
+          ],
+          "yaw": 14.285271577150242,
+          "speed": 33.983560695663506,
+          "kmh": 122,
+          "laps": 2,
+          "act": {
+            "f": 1377,
+            "t": 1,
+            "s": 0.313
+          },
+          "offset": -1.5449890347388804,
+          "roadOffset": -1.5434571972068898,
+          "roadHeight": 7.04864103718771,
+          "trackLength": 371.0779736505118,
+          "poses": 1379,
+          "peak": 0.8456005133619077,
+          "peakFrame": 901,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 1378,
+          "observed_state_sha256": "sha256:13868a6dac37a14d0f250c3b47e76b08f35600a143913bb04b8099fbb2f4f7a8",
+          "cam": [
+            -10.443431621834025,
+            21.690497184865094,
+            8.231961179751382
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 1815,
+        "sha256": "sha256:9778fa1d1359e7d9f34b9dde3e0fe3460114682f58b836e012acd8236b3fcd06",
+        "rgb_sha256": "sha256:c5454bfa3670dd66c4a164a015b8cac1105bc615f8986776ab0c4e8f2111e8cf",
+        "info": {
+          "ndc": [
+            0.0785305804101245,
+            -0.2129338966973981,
+            0.9864068246463189
+          ],
+          "xyz": [
+            -54.58319096618214,
+            8.23707493816266,
+            -68.8422029503426
+          ],
+          "yaw": 18.10851491048356,
+          "speed": 33.863809177192564,
+          "kmh": 122,
+          "laps": 2,
+          "act": {
+            "f": 1814,
+            "t": 1,
+            "s": -0.702
+          },
+          "offset": -2.299869296832081,
+          "roadOffset": -1.6149190967637543,
+          "roadHeight": 8.23707493816266,
+          "trackLength": 371.0779736505118,
+          "poses": 1816,
+          "peak": 0.8456100999054779,
+          "peakFrame": 1555,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 1815,
+          "observed_state_sha256": "sha256:70c7c3fca927224275173d078b7cc99c924c8efb596ce48775e0970325e96f1b",
+          "cam": [
+            -42.47516736251551,
+            11.95522624605968,
+            -75.86338530845076
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 1980,
+        "sha256": "sha256:0a83f5f7268a44c1e1ef7dbee2b191eca11f9d3d5821c4ab232c3904f0077ac4",
+        "rgb_sha256": "sha256:1cd38a1c744a0dd3164d9340f90e837dc10306f8a4017e4ee0a14589ce60dc03",
+        "info": {
+          "ndc": [
+            0.0629918533231987,
+            -0.19979520778807972,
+            0.9865522830797585
+          ],
+          "xyz": [
+            -29.234746846637393,
+            6.748016318435208,
+            5.298178627153413
+          ],
+          "yaw": 20.377334910483558,
+          "speed": 33.88146189672294,
+          "kmh": 122,
+          "laps": 2,
+          "act": {
+            "f": 1979,
+            "t": 1,
+            "s": -0.722
+          },
+          "offset": -0.10699082763699229,
+          "roadOffset": -0.10647263972921302,
+          "roadHeight": 6.748016318435208,
+          "trackLength": 371.0779736505118,
+          "poses": 1981,
+          "peak": 0.8456100999054779,
+          "peakFrame": 1555,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 1980,
+          "observed_state_sha256": "sha256:22c4260d21d24197122f5c209426177d930c6075323669d8bbbeb928ab832fd4",
+          "cam": [
+            -42.85287492269315,
+            10.181922323617968,
+            1.2608051569786092
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      },
+      {
+        "n": 2032,
+        "sha256": "sha256:05697d6085357c30974c43d587ce1bae0bb6cc4a2e8587ac122b615c0a34be8a",
+        "rgb_sha256": "sha256:e09c4c47bb71bf78cf7bc8630aa073b6263f84f2dce439058f3f3e9a4a9b27e7",
+        "info": {
+          "ndc": [
+            -0.01577865695430083,
+            -0.1983735815017824,
+            0.9867236002761209
+          ],
+          "xyz": [
+            -0.15351483152236922,
+            7.0487342606790575,
+            1.5538516575965517
+          ],
+          "yaw": 20.568046577150227,
+          "speed": 33.98354577234435,
+          "kmh": 122,
+          "laps": 3,
+          "act": {
+            "f": 2031,
+            "t": 1,
+            "s": 0.313
+          },
+          "offset": -1.5401056055124005,
+          "roadOffset": -1.5387750358198191,
+          "roadHeight": 7.0487342606790575,
+          "trackLength": 371.0779736505118,
+          "poses": 2033,
+          "peak": 0.8456100999054779,
+          "peakFrame": 1555,
+          "edge": 2.9587189200218527,
+          "off": [],
+          "frame": 2032,
+          "observed_state_sha256": "sha256:b80b21d343ca8af447826eef291f9025dcc9f179f603a3aef18600af7a16498b",
+          "cam": [
+            -14.207712528761284,
+            10.501243506452354,
+            4.541276103092754
+          ],
+          "fov": 55,
+          "drawCalls": 1
+        }
+      }
+    ],
+    "browser": "161.0.8219.4",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b",
+    "resources": {
+      "src/examples/race/public/ui/card-shadow.png": "sha256:3c751f309f581a4cc3bcae591385009c2680e705bee0db8862d8f1350d49ecee",
+      "src/examples/race/src/terrain/race.terrain": "sha256:df4617d374fc753eaadabca70b00088782d982766a528cfdf40f2abf94466f34",
+      "src/examples/race/src/models/road.glb": "sha256:4ae85eee6aae95ceff26f476eb24e18316ac6df85dcd5bb7a8608fa827bcd665",
+      "src/examples/race/src/models/car.glb": "sha256:bb6d7895117a481a9f0da8783408da087a45b341571e19b07e470cb0fe5f8c04",
+      "src/examples/race/src/models/pine.glb": "sha256:13ba99f586f2c81e25b37337833aa0783e5c6e217c23cf766b5cd14181fdc156",
+      "src/examples/race/src/models/tree.glb": "sha256:46bf720696e9da4e4fb643bb78207571ae37cb3d172ab21acebdcf4edff508ed",
+      "src/examples/race/src/models/rock.glb": "sha256:cffd7f278dfcfcc064fefcee2f75fe0e323907ec35b14d5da5d0dbca8ac7a6ef",
+      "src/examples/race/src/terrain/layers/grass.jpg": "sha256:ffce3b63c84241202c10ba920ee82601d4c92ceea690a67b8212c2160f7c5042",
+      "src/examples/race/src/terrain/layers/rock.jpg": "sha256:9cc3f77abe973957a52a3703675959b0a3b5408781da06daa5e8299473fe8b41",
+      "src/examples/race/src/terrain/layers/dirt.jpg": "sha256:fcc90065c558cb0762f0bb25018b664c7cfa7a08abe23b965505eaa5a8de5e30",
+      "src/examples/race/src/terrain/layers/snow.jpg": "sha256:9e05497da4a5d06453bbe7ecb3a4e72e8cd17963f3e07c54622ed3b873e1ead1",
+      "src/examples/race/src/terrain/layers/grass.normal.jpg": "sha256:14ba10c60886cf2c4ac6116f07865131e1336cf73c84d0cdfab729d02ad47d20",
+      "src/examples/race/src/terrain/layers/rock.normal.jpg": "sha256:3050015fa9707c7eea0a37e58bcec1e953a6187f6984fa22bf38d05714d8b804",
+      "src/examples/race/src/terrain/layers/dirt.normal.jpg": "sha256:c6d56e53b970ee867b63ce6d646b87fa6b10df1709468a00708b41ec1e3eed3c",
+      "src/examples/race/src/terrain/layers/snow.normal.jpg": "sha256:4f6c51a23ed6190cf9a1060df1c55c243b9934f2b7497e80c5089c31208f90f5"
+    },
+    "errors": [],
+    "states": 2033
+  },
+  "frame_basis": "n completed steps from the recorded initial state. Action f is consumed before step f+1.",
+  "audio": false
+}

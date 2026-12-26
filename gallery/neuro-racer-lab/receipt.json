@@ -1,0 +1,1104 @@
+{
+  "id": "neuro-racer-lab",
+  "game_id": "ext_js_neuro_racer_lab",
+  "run_file": "submissions/runs/ext_js_neuro_racer_lab_tas_technical_seed0.json",
+  "source": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "run_sha256": "sha256:ff7d196c1101523206c318ea8db49a9c45af5342ea26ca820469f4e454510d24",
+  "determinism_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+  "observed_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+  "source_verification": {
+    "repository": "Blizzeq/neuro-racer-lab",
+    "commit": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+    "tree_response_sha256": "sha256:b45b4de4cc7482a0f00ad632324e65aaaa8735ddfd1d1137aae2773b5955b966",
+    "files": {
+      "LICENSE": {
+        "git_blob": "a724a92746c39cbd612494f312b5591a8f7d242a",
+        "sha256": "sha256:55c542e99433159c2dbf1750bfde4faa83a1c3d45c7769d8f7b6254940cf0143"
+      },
+      "index.html": {
+        "git_blob": "77fc73712c2273a9cc8c811108827593a000cda4",
+        "sha256": "sha256:2f99f17a89e7beef035a604bfa1db0b5af6260de8b88b0aa4cd1eb4b7a3f3910"
+      },
+      "package-lock.json": {
+        "git_blob": "9708bfeeb0ee429284bde1a44da785f47739676b",
+        "sha256": "sha256:636d7c84c96c59f0b71d2b342239bb3cb8687e9fdfa956fa4b68f4533c861b4f"
+      },
+      "package.json": {
+        "git_blob": "6741558978c8368e49d21c32ef62526f20c82390",
+        "sha256": "sha256:eb49b0e6d77cd4b06d72e6ea85a440a8faaa87afa5cf99b49b7d0354c3d7065c"
+      },
+      "public/assets/cars/car-amber.png": {
+        "git_blob": "158a46209bcb04cbb898deeb18231b3763ce6422",
+        "sha256": "sha256:61cb6708fd03368ad11929d10ef3cbba9fdc783c03af5e924bab41ad23ff625b"
+      },
+      "public/assets/cars/car-blue.png": {
+        "git_blob": "4f27a3367ce3079196779e941a81c669428bcc91",
+        "sha256": "sha256:898381567c064703148147e254ffc8aeda6dc7b37f676ae49705fb8ab6dbd14b"
+      },
+      "public/assets/cars/car-cyan.png": {
+        "git_blob": "7b23adf18ab50ea496149da716adc5f4ab662c93",
+        "sha256": "sha256:2677d370e9deebc874714c1e2414eb43e45abae3bd03d01285c90d763960de74"
+      },
+      "public/assets/cars/car-gold.png": {
+        "git_blob": "5f467e3e36135aa2f8d94d46480ad74eb53140c3",
+        "sha256": "sha256:4740f92d74a94d01fdfab779b8ba3d9f1c9c5de09300e5784011db4642d4342f"
+      },
+      "public/assets/cars/car-lime.png": {
+        "git_blob": "422b42a6fdb84c27e873a7e773550e576eb95e47",
+        "sha256": "sha256:a21eb1e0aacf316380f9ee6eff5ccc7d7877d3bd2e6f9c7197eef620e6ebc780"
+      },
+      "public/assets/cars/car-pink.png": {
+        "git_blob": "b5ec8f22673b84a7a74502715d7cb268333cdc9e",
+        "sha256": "sha256:8ded5822aca14819f661f81d029d22f34641ab421006933e572ec6bc06a0a70c"
+      },
+      "public/assets/cars/car-purple.png": {
+        "git_blob": "70c0e3c9a02ff3913ff34f976e1c98c1769243ee",
+        "sha256": "sha256:38bba58e5cb76aa938eea4a1ae4a7ed3cdd0f6afdfa3879018632481bc134f55"
+      },
+      "public/assets/cars/car-red.png": {
+        "git_blob": "985fb99a54662e45e1d2f41c50c37822bcfbfef9",
+        "sha256": "sha256:5214ecee499285b691cc740aa7524b86824d2d11fac20ad42644c358dd05cbe3"
+      },
+      "public/assets/effects/checkpoint-finish.png": {
+        "git_blob": "5c6554a303519d164b4e0aaf3ebe9d4e5af1fe21",
+        "sha256": "sha256:0450cd6a8aedcd9f453e0db2744a48965f15002c21d79df827b8a6429c6d3a06"
+      },
+      "public/assets/effects/ring-cyan.png": {
+        "git_blob": "91c028507dc5511d228e3b4a2e6743f23dac4cc6",
+        "sha256": "sha256:db38a00f3e9e79458bd5edb3c3a59cf774eb7947dcff01bcc42f5688835978aa"
+      },
+      "public/assets/manifest.json": {
+        "git_blob": "17851c8c56d3d65787ab440e57e499ec1f9fe4ec",
+        "sha256": "sha256:181a045122c14a9e20f1f7db736f2ca984ee95dc687a7f98021858f5e8b6444a"
+      },
+      "src/App.tsx": {
+        "git_blob": "488307724bf7a868e4d85133bc2b5e415d04d19f",
+        "sha256": "sha256:bad824b6383362ec282ca91f35b4ad438148808fda6fcd426ba224489dbb9a78"
+      },
+      "src/components/RacerStage.tsx": {
+        "git_blob": "d7d66504b588430032801b9a7c987cbe63651b67",
+        "sha256": "sha256:49994728f1da345f42c9db82cbdafc0c76086417428d6d125966fcdaa78e41d5"
+      },
+      "src/lib/benchmarkTracks.ts": {
+        "git_blob": "e37f4b73d6e9e8e36838cc7bf7b81111a249eb0f",
+        "sha256": "sha256:ddd56aef5beee657991da757f41d00cfad891f0f6b94dc1cb9628f1b6858335a"
+      },
+      "src/lib/curriculum.ts": {
+        "git_blob": "c5e1b0be677592c80e9eb1cb306d90250817d388",
+        "sha256": "sha256:b6bb53c410ee566d7c1c09f2d637716194e0558aefb41efc5f152c4d841a4e7d"
+      },
+      "src/lib/evolution.ts": {
+        "git_blob": "39ec50d938156edd1a008e0179c7272b7f7f82ac",
+        "sha256": "sha256:77205bb412df8fcafc15a99094669e86a184a22cdb10ecc8c6e812443fbaec16"
+      },
+      "src/lib/geometry.ts": {
+        "git_blob": "687f766f1aa65ed0ef6567b4458a2482bb9501f7",
+        "sha256": "sha256:aa47f136f3ba71310a7c6da0bafafcc8d9b18b30fa36d90040568f48c30f026f"
+      },
+      "src/lib/neural.ts": {
+        "git_blob": "5aabb62b1a55c70bcb3a10294c73bf78b5b99d29",
+        "sha256": "sha256:081173b504c9e3c2249c037cf967e40d1b5560b88a4cbe9a46f36afb9feb3436"
+      },
+      "src/lib/simulation.ts": {
+        "git_blob": "e9c40f49b834a8f4093ccfb704d724cf63b2133f",
+        "sha256": "sha256:4598cd4eda12ef024f8d9cbe0d0ab8186aa63dc3c8c8c45de898df08d846e1de"
+      },
+      "src/lib/storage.ts": {
+        "git_blob": "0bd41831ad84075db8354439ac9cd22328667c76",
+        "sha256": "sha256:5d7c56352905d96e83c27ef951d8ceaa200843203b3d3e80877b9ce70a975b75"
+      },
+      "src/lib/trackIndex.ts": {
+        "git_blob": "18fb9f1b10b443be08bd9e9e16eb29dea0b24498",
+        "sha256": "sha256:89fdde7bac1d0b6f7f5e681420a111179de21955ba230741a4edd229d931546b"
+      },
+      "src/lib/trainingGoal.ts": {
+        "git_blob": "6fbd6c622962b59a2fca9a3b371075a802449b2b",
+        "sha256": "sha256:e6a1643014657ac05e7705a794cf64124d125623794a0dda10d1e499e9c79255"
+      },
+      "src/lib/trainingSession.ts": {
+        "git_blob": "d5c2dae1b4c02badd1d694bc3f8505ae6edeb43e",
+        "sha256": "sha256:1e0bdf5ff0b10f7e9956602c11facf5f78536b98ed156d5494f9cc535da1b4e6"
+      },
+      "src/main.tsx": {
+        "git_blob": "d38f83b276712cb9b960f77807ac6f3b6f7144de",
+        "sha256": "sha256:d6172eb69dafae15ee817f00d4c7991a333e198aad2237b797d5b4dbce995389"
+      },
+      "src/sim/RacerScene.ts": {
+        "git_blob": "ee37c464e58c799784c2fefa6b9da9061beb8b9a",
+        "sha256": "sha256:49af38022257f1276bd5d6af87e13df134bb25089030b4aeaf59abe5d75c59bf"
+      },
+      "src/styles.css": {
+        "git_blob": "e63f9d6ae6f884e63216fa4fd1f8cba787d70c46",
+        "sha256": "sha256:83b17a4600b869f5fa812a682d59847ece71d8341c97769579e96d702942fe44"
+      },
+      "src/types.ts": {
+        "git_blob": "b91a242827cb24228446f190f8a86638eda8fb85",
+        "sha256": "sha256:07b2a2c2f71ee40e79a317d609a0e1051626f03a615497c374517166cc471bae"
+      }
+    },
+    "adapter_files": {
+      "adapter.mjs": "sha256:ebabf0ad8176392b7d7d867826f046657ac652cd74b17d87a8e744cd608c71f4",
+      "UPSTREAM.md": "sha256:d66217fc5cf6d823b8c5f95768a68eebae5c66617095ae6e131a911a635da884"
+    },
+    "license": "MIT License\n\nCopyright (c) 2026 Jakub Krasuski\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "phaser": {
+      "package_lock": {
+        "version": "3.90.0",
+        "resolved": "https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz",
+        "integrity": "sha512-/cziz/5ZIn02uDkC9RzN8VF9x3Gs3XdFFf9nkiMEQT3p7hQlWuyjy4QWosU802qqno2YSLn2BfqwOKLv/sSVfQ==",
+        "license": "MIT",
+        "dependencies": {
+          "eventemitter3": "^5.0.1"
+        }
+      },
+      "files": {
+        "LICENSE.md": "sha256:080f3d5539e766bb556df5b8e86c4f5d581ece35c692b80956ca352b84d29134",
+        "dist/phaser.min.js": "sha256:e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7"
+      },
+      "license": "The MIT License (MIT)\n\nCopyright (c) 2024 Richard Davey, Phaser Studio Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+    }
+  },
+  "leaderboard_level": "technical",
+  "seed": 0,
+  "tick_rate_hz": 60,
+  "steps": 626,
+  "actions_sha256": "sha256:8bf12360c5080b7ef77e1844623e36d29c76a2589bcfc8d951d05d325632c22f",
+  "expanded_actions_sha256": "sha256:3c78940dfd3022e5a05e5617ae2b67e3db235b8439aef7379ae7c37076294e12",
+  "node": "v24.16.0",
+  "browser": {
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "binary_sha256": "sha256:b2385885acf7cf1ce8623b8e47eb8512b148a5ba48faa821f2da0bbaad70fb3b"
+  },
+  "browser_requested_network": false,
+  "compiled_modules": {
+    "src/lib/benchmarkTracks": "sha256:30e30d0dd4f39de6fa02fb11a96ce1e5c4e0b0f2ca81c71326a5ca16ee6cbb93",
+    "src/lib/control_shim": "sha256:d9a6edc1870cda9296fb04c715d565d56b83ad58675dcc77a9b985ef24239835",
+    "src/lib/curriculum": "sha256:cd1b9e5dfce32d542752651a7aca1708b3c111e4772ff5239591f529322192ab",
+    "src/lib/geometry": "sha256:e9ece8efd9ffb6de593db8211cb2db9cb7beebc91b493c2318a001332873b4a7",
+    "src/lib/neural": "sha256:6ee3c98585027c0a3849f3fa481fb9d6df717a28009fe7a51bce68915cbac8ce",
+    "src/lib/simulation": "sha256:8ff994172c631a7807802a7b33ac59c601ce874b48c33a3806edac3313f204be",
+    "src/lib/trackIndex": "sha256:65d0a4052474bcd48718fded2eba5a0d79f52fddcf1b45481293e3f16b983865",
+    "src/types": "sha256:4818d70c7b2a933d8ba612fcd243dc16708c7022fcb521829ab6c34d367db5ac",
+    "src/lib/storage": "sha256:4aecb55872cf4ae39f68bb4d4d29ce71a703c301950f65f17399eae47139d5bb",
+    "src/lib/trainingGoal": "sha256:bedc09ea7e45dc3a7dfca7e3cabb9fcad58dcae180c58f9a76158ea08d7c9b01",
+    "src/lib/trainingSession": "sha256:1306e1471d82ebb51108aff6f64a5f5ff1ae37a09559930b051713a14e7b8b66",
+    "src/lib/evolution": "sha256:1ff2d0bc8481d44dfbc3f31723a04b03dba297cc0d279a4797c1b028e7f68615",
+    "src/sim/RacerScene": "sha256:c5ef2be148225b11056a9d36008dbd807e65cf0eae679cb16b01abf6d35d280c",
+    "phaser": "sha256:7eec8388d1bcdfc1d283d66c43c0ee7744caed2c5d9e9adeffb06cbe55989a0c"
+  },
+  "renderer": "RacerScene.renderFrame + Phaser.CANVAS",
+  "adapter_result": {
+    "track": "technical",
+    "trackLength": 6122.782730718264,
+    "trackWidth": 124,
+    "outcome": "lap",
+    "completed": true,
+    "crashes": 0,
+    "ticks": 626,
+    "lapTicks": 626,
+    "lapTimeS": 10.433333333333334,
+    "refLapTicks": 650,
+    "progress": 6126.930347219517,
+    "progressRatio": 1,
+    "x": 397.897616501253,
+    "y": 32.058096933648244,
+    "angle": -0.026404537051600892,
+    "vx": 0,
+    "vy": 0,
+    "avgSpeed": 9.17020874265478,
+    "maxSpeed": 9.8,
+    "minClearance": 6.998645662856153,
+    "wallProximityTicks": 265,
+    "wallPenalty": 47.899492069848684,
+    "fitness": 25887.895501209954,
+    "inputCount": 626
+  },
+  "renderer_hash_preimage": "{\"canonical\":{\"track\":\"technical\",\"trackLength\":6122.782730718264,\"trackWidth\":124,\"outcome\":\"lap\",\"completed\":true,\"crashes\":0,\"ticks\":626,\"lapTicks\":626,\"lapTimeS\":10.433333333333334,\"refLapTicks\":650,\"progress\":6126.930347219517,\"progressRatio\":1,\"x\":397.897616501253,\"y\":32.058096933648244,\"angle\":-0.026404537051600892,\"vx\":0,\"vy\":0,\"avgSpeed\":9.17020874265478,\"maxSpeed\":9.8,\"minClearance\":6.998645662856153,\"wallProximityTicks\":265,\"wallPenalty\":47.899492069848684,\"fitness\":25887.895501209954,\"inputCount\":626},\"actions\":[[4,32,127],[8,0,127],[4,127,48],[4,-32,48],[4,0,127],[4,127,48],[4,0,48],[4,-64,127],[4,-96,127],[4,0,127],[4,-96,127],[4,127,127],[4,-127,127],[4,0,48],[4,64,127],[4,127,127],[4,127,48],[12,127,127],[4,0,48],[4,-32,48],[4,96,127],[4,64,-32],[8,127,48],[4,127,127],[4,127,-127],[4,127,127],[4,127,-32],[4,127,48],[4,127,-32],[4,127,-127],[4,127,127],[4,127,48],[12,127,0],[4,96,127],[4,0,127],[4,32,48],[4,-127,48],[4,96,127],[4,127,127],[4,96,-32],[4,32,127],[4,-32,127],[4,-104,127],[4,-127,-32],[4,-126,-127],[4,-127,127],[4,-127,-127],[4,-96,-127],[4,-127,-127],[4,127,127],[4,-127,48],[8,-127,-32],[4,-127,-127],[16,-127,127],[4,-122,25],[4,-127,127],[4,-127,48],[4,-127,127],[4,-96,48],[4,127,48],[4,-96,127],[4,127,48],[4,0,48],[4,-32,127],[4,0,48],[4,-32,127],[4,-127,127],[4,127,-127],[4,96,-32],[8,127,-32],[4,127,127],[4,127,-127],[12,127,-32],[40,127,127],[12,0,48],[4,127,48],[4,0,48],[4,-64,127],[4,-127,127],[4,0,127],[4,127,48],[4,-127,25],[4,127,127],[8,0,48],[4,127,48],[4,-32,48],[4,0,127],[4,127,48],[4,0,48],[4,127,48],[8,0,48],[8,127,127],[4,0,48],[4,127,127],[4,0,48],[4,127,127],[4,0,48],[4,127,127],[8,0,48],[4,127,48],[4,0,48],[4,127,48],[4,-96,48],[4,127,48],[4,0,48],[4,127,48],[4,-32,48],[4,127,48],[4,-127,25],[4,127,48],[4,0,48],[4,0,127],[4,127,48],[4,48,127],[8,127,127],[4,0,127],[4,-32,48],[4,102,127],[4,127,127],[4,111,127],[4,113,127],[4,127,48],[4,64,127],[4,118,25],[4,0,48],[4,64,48],[4,13,127],[2,66,25]]}",
+  "states_including_initial": 627,
+  "adapter_trace_sha256": "sha256:39258b3caf78afc14bd8a68491d88f049694f9cc2f9e024c86e9f648d23325d6",
+  "renderer_trace_sha256": "sha256:39258b3caf78afc14bd8a68491d88f049694f9cc2f9e024c86e9f648d23325d6",
+  "every_step_equal": true,
+  "comparison": "SimCar physics, controls, sensors, progress, penalties, outcome, trail and replay lengths and endpoints. Native history retained.",
+  "default_comparison": {
+    "default_state_sha256": "sha256:11545149eee21f0f8aa7ffabd2323c588b955f6f378b535bc1faaa01eeb025bf",
+    "first_difference": 14,
+    "different_states": 133,
+    "default_terminal": {
+      "slot": 0,
+      "x": 397.897616501253,
+      "y": 32.058096933648244,
+      "angle": -0.026404537051600892,
+      "vx": 0,
+      "vy": 0,
+      "speed": 0,
+      "steer": 0.5196850393700787,
+      "throttle": 0.1968503937007874,
+      "alive": false,
+      "outcome": "lap",
+      "age": 626,
+      "segmentHint": 0,
+      "rawProgress": 4.147616501253025,
+      "progress": 6126.930347219517,
+      "bestProgress": 6126.930347219517,
+      "progressMark": 6064.718733731592,
+      "lastImprovementAge": 620,
+      "reverseDistance": 0,
+      "wallPenalty": 47.899492069848684,
+      "speedScore": 103.34124835486557,
+      "lapTicks": 626,
+      "sensors": [
+        96.06140790780901,
+        136.81108267287516,
+        260,
+        46.97398581051736,
+        30.494323828645605
+      ],
+      "trailEnd": {
+        "x": 397.897616501253,
+        "y": 32.058096933648244
+      },
+      "trailLength": 28,
+      "replayEnd": {
+        "x": 397.897616501253,
+        "y": 32.058096933648244,
+        "angle": -0.026404537051600892,
+        "tick": 626,
+        "score": 0
+      },
+      "replayLength": 157
+    },
+    "png_differences": [],
+    "max_abs_scalar_error": 8.526512829121202e-14,
+    "default_canonical_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+    "math_calls": {
+      "sin": 3756,
+      "cos": 3756,
+      "atan2": 1252
+    },
+    "math_table_sha256": "sha256:7f784b482c59f70be79f07eaa117b33bdba519f8d40da9e9169dc06c3054b60b",
+    "track_sha256": "sha256:e6f948916bd57e757d4f8312ce56b3387e2b3ee7b36f337c52d33283e178ff40",
+    "note": "Default Chromium Math control run. Capture uses unrounded Node sin/cos/atan2 by argument only during stepCar."
+  },
+  "frames": [
+    {
+      "n": 0,
+      "text": "从赛道上方的格纹线出发",
+      "path": "gallery/neuro-racer-lab/0000.png",
+      "sha256": "sha256:1770e48298a974741fd2daec2a07341f0969342a7f105225da205324cf922ceb",
+      "default_png_sha256": "sha256:1770e48298a974741fd2daec2a07341f0969342a7f105225da205324cf922ceb",
+      "view": {
+        "camera": {
+          "zoom": 0.3436779196415763,
+          "scrollX": 23.827502084117555,
+          "scrollY": 416.74313676567147,
+          "followBest": false
+        },
+        "sprite": [
+          393.75,
+          0,
+          0,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 393.75,
+        "y": 0,
+        "angle": 0,
+        "vx": 0,
+        "vy": 0,
+        "speed": 0,
+        "steer": 0,
+        "throttle": 0,
+        "alive": true,
+        "outcome": "running",
+        "age": 0,
+        "segmentHint": 0,
+        "rawProgress": 0,
+        "progress": 0,
+        "bestProgress": 0,
+        "progressMark": 0,
+        "lastImprovementAge": 0,
+        "reverseDistance": 0,
+        "wallPenalty": 0,
+        "speedScore": 0,
+        "lapTicks": null,
+        "sensors": [
+          260,
+          260,
+          260,
+          260,
+          260
+        ],
+        "trailEnd": {
+          "x": 393.75,
+          "y": 0
+        },
+        "trailLength": 1,
+        "replayEnd": null,
+        "replayLength": 0
+      },
+      "input": null
+    },
+    {
+      "n": 15,
+      "text": "加速驶离起点，车头略向右偏",
+      "path": "gallery/neuro-racer-lab/0015.png",
+      "sha256": "sha256:d2f31e9c82337cd025cd47af2bdc7e0026e484a3cb6e05542a0df7062941986a",
+      "default_png_sha256": "sha256:d2f31e9c82337cd025cd47af2bdc7e0026e484a3cb6e05542a0df7062941986a",
+      "view": {
+        "camera": {
+          "zoom": 1.4777521476523663,
+          "scrollX": -99.66936641217742,
+          "scrollY": -282.07755595064936,
+          "followBest": true
+        },
+        "sprite": [
+          505.05450611652464,
+          7.200434988424528,
+          0.16195577608343115,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 505.05450611652464,
+        "y": 7.200434988424528,
+        "angle": 0.1619557760834316,
+        "vx": 9.74016223836113,
+        "vy": 1.081313816800614,
+        "speed": 9.8,
+        "steer": 1,
+        "throttle": 0.3779527559055118,
+        "alive": true,
+        "outcome": "running",
+        "age": 15,
+        "segmentHint": 5,
+        "rawProgress": 111.36546316660286,
+        "progress": 111.36546316660286,
+        "bestProgress": 111.36546316660286,
+        "progressMark": 91.80349757004376,
+        "lastImprovementAge": 13,
+        "reverseDistance": 0,
+        "wallPenalty": 0,
+        "speedScore": 2.008117149740335,
+        "lapTicks": null,
+        "sensors": [
+          72.20391156902116,
+          118.81015988295985,
+          260,
+          75.6102240645872,
+          56.17339406080898
+        ],
+        "trailEnd": {
+          "x": 505.05450611652464,
+          "y": 7.200434988424528
+        },
+        "trailLength": 4,
+        "replayEnd": {
+          "x": 475.7795959820239,
+          "y": 4.5292397027383,
+          "angle": 0.0639965924099622,
+          "tick": 12,
+          "score": 0
+        },
+        "replayLength": 3
+      },
+      "input": [
+        127,
+        48
+      ]
+    },
+    {
+      "n": 87,
+      "text": "贴近青色内沿进入右弯",
+      "path": "gallery/neuro-racer-lab/0087.png",
+      "sha256": "sha256:5363162065c48a18680bcfa56dcf58210bddbc7a60cbfba50b907dea9d9877e1",
+      "default_png_sha256": "sha256:5363162065c48a18680bcfa56dcf58210bddbc7a60cbfba50b907dea9d9877e1",
+      "view": {
+        "camera": {
+          "zoom": 3,
+          "scrollX": 568.5102083201513,
+          "scrollY": -182.00269145052698,
+          "followBest": true
+        },
+        "sprite": [
+          1180.629615006159,
+          167.463724676997,
+          0.7479111030961256,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 1180.629615006159,
+        "y": 167.463724676997,
+        "angle": 0.7479111030961261,
+        "vx": 7.349217916165667,
+        "vy": 6.482977403994987,
+        "speed": 9.8,
+        "steer": 0,
+        "throttle": 0.3779527559055118,
+        "alive": true,
+        "outcome": "running",
+        "age": 87,
+        "segmentHint": 41,
+        "rawProgress": 832.0929528472717,
+        "progress": 832.0929528472717,
+        "bestProgress": 832.0929528472717,
+        "progressMark": 769.2589783386192,
+        "lastImprovementAge": 81,
+        "reverseDistance": 0,
+        "wallPenalty": 3.4346404004702773,
+        "speedScore": 14.708917149740309,
+        "lapTicks": null,
+        "sensors": [
+          113.86413924743556,
+          163.86492092321143,
+          260,
+          21.53470006950856,
+          16.96523575160168
+        ],
+        "trailEnd": {
+          "x": 1165.8646320643795,
+          "y": 154.57399855895966
+        },
+        "trailLength": 18,
+        "replayEnd": {
+          "x": 1158.3562913949656,
+          "y": 148.27599725759234,
+          "angle": 0.7479111030961261,
+          "tick": 84,
+          "score": 0
+        },
+        "replayLength": 21
+      },
+      "input": [
+        0,
+        48
+      ]
+    },
+    {
+      "n": 135,
+      "text": "制动右转，车速降至每步 5.65 像素",
+      "path": "gallery/neuro-racer-lab/0135.png",
+      "sha256": "sha256:0156985e82f4eed0b030703aa664f988088f960e6f6847c2421c63c1575d5476",
+      "default_png_sha256": "sha256:0156985e82f4eed0b030703aa664f988088f960e6f6847c2421c63c1575d5476",
+      "view": {
+        "camera": {
+          "zoom": 1.7361111111111114,
+          "scrollX": 746.7006851537559,
+          "scrollY": 177.3871112901337,
+          "followBest": true
+        },
+        "sprite": [
+          1311.3525812142443,
+          535.3128835724063,
+          2.1824934353038294,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 1311.3525812142443,
+        "y": 535.3128835724063,
+        "angle": 2.1824934353038294,
+        "vx": -2.662072569200005,
+        "vy": 4.978818639179287,
+        "speed": 5.64581839997765,
+        "steer": 1,
+        "throttle": -1,
+        "alive": true,
+        "outcome": "running",
+        "age": 135,
+        "segmentHint": 65,
+        "rawProgress": 1311.468784579036,
+        "progress": 1311.468784579036,
+        "bestProgress": 1311.468784579036,
+        "progressMark": 1247.9867662088695,
+        "lastImprovementAge": 128,
+        "reverseDistance": 0,
+        "wallPenalty": 5.299945908851072,
+        "speedScore": 22.469426254677018,
+        "lapTicks": null,
+        "sensors": [
+          82.13206112163412,
+          105.16804511262545,
+          209.9288348061949,
+          84.56877253867292,
+          44.59175543450267
+        ],
+        "trailEnd": {
+          "x": 1311.3525812142443,
+          "y": 535.3128835724063
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 1320.082054535429,
+          "y": 517.3757183686346,
+          "angle": 2.0570761657772714,
+          "tick": 132,
+          "score": 0
+        },
+        "replayLength": 33
+      },
+      "input": [
+        127,
+        -127
+      ]
+    },
+    {
+      "n": 210,
+      "text": "制动进入反向左弯",
+      "path": "gallery/neuro-racer-lab/0210.png",
+      "sha256": "sha256:795036bb4edf5310b0e31439b7a96a96575f4937a20713de2fa91df6a7a7a16a",
+      "default_png_sha256": "sha256:795036bb4edf5310b0e31439b7a96a96575f4937a20713de2fa91df6a7a7a16a",
+      "view": {
+        "camera": {
+          "zoom": 1.205632716049383,
+          "scrollX": 119.67436475564477,
+          "scrollY": 319.26212832517894,
+          "followBest": true
+        },
+        "sprite": [
+          663.6088305472538,
+          651.1383457819442,
+          2.6010411955479444,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 663.6088305472538,
+        "y": 651.1383457819442,
+        "angle": 2.601041195547944,
+        "vx": -5.8441822864710735,
+        "vy": 2.6782936284903314,
+        "speed": 6.4286641970096845,
+        "steer": -1,
+        "throttle": -1,
+        "alive": true,
+        "outcome": "running",
+        "age": 210,
+        "segmentHint": 101,
+        "rawProgress": 2033.8733495572171,
+        "progress": 2033.8733495572171,
+        "bestProgress": 2033.8733495572171,
+        "progressMark": 1994.9412563366084,
+        "lastImprovementAge": 205,
+        "reverseDistance": 0,
+        "wallPenalty": 7.4224068088406545,
+        "speedScore": 34.82311232731863,
+        "lapTicks": null,
+        "sensors": [
+          51.46359540591207,
+          91.90576865569113,
+          196.3581136964782,
+          99.92960650559704,
+          75.50950324250732
+        ],
+        "trailEnd": {
+          "x": 663.6088305472538,
+          "y": 651.1383457819442
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 676.3866568927301,
+          "y": 645.5534128497968,
+          "angle": 2.6799546127325518,
+          "tick": 208,
+          "score": 0
+        },
+        "replayLength": 52
+      },
+      "input": [
+        -127,
+        -127
+      ]
+    },
+    {
+      "n": 240,
+      "text": "继续制动，沿黄色内沿绕过弯心",
+      "path": "gallery/neuro-racer-lab/0240.png",
+      "sha256": "sha256:613a0c89fa477345844abdf4c62edb6b6c2e0de918469957126a246769d759af",
+      "default_png_sha256": "sha256:613a0c89fa477345844abdf4c62edb6b6c2e0de918469957126a246769d759af",
+      "view": {
+        "camera": {
+          "zoom": 3,
+          "scrollX": 18.689740412429316,
+          "scrollY": 441.3132404528229,
+          "followBest": true
+        },
+        "sprite": [
+          586.9317813399908,
+          792.5360636302867,
+          1.5057932313519746,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 586.9317813399908,
+        "y": 792.5360636302867,
+        "angle": 1.5057932313519748,
+        "vx": -0.38076248336478175,
+        "vy": 4.182609148305635,
+        "speed": 4.19990468418369,
+        "steer": -1,
+        "throttle": -1,
+        "alive": true,
+        "outcome": "running",
+        "age": 240,
+        "segmentHint": 111,
+        "rawProgress": 2226.308880067826,
+        "progress": 2226.308880067826,
+        "bestProgress": 2226.308880067826,
+        "progressMark": 2189.43711313358,
+        "lastImprovementAge": 235,
+        "reverseDistance": 0,
+        "wallPenalty": 7.4224068088406545,
+        "speedScore": 37.81159269786082,
+        "lapTicks": null,
+        "sensors": [
+          26.501190634513055,
+          41.26282104309041,
+          211.90776680046096,
+          128.26320591010705,
+          100.69860967752946
+        ],
+        "trailEnd": {
+          "x": 586.9317813399908,
+          "y": 792.5360636302867
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 586.9317813399908,
+          "y": 792.5360636302867,
+          "angle": 1.5057932313519748,
+          "tick": 240,
+          "score": 0
+        },
+        "replayLength": 60
+      },
+      "input": [
+        -127,
+        -127
+      ]
+    },
+    {
+      "n": 270,
+      "text": "重新加速，驶出左弯",
+      "path": "gallery/neuro-racer-lab/0270.png",
+      "sha256": "sha256:fef810effbe3f7558e8a6a55c256e35403c66ad9f141b4c17654e6f618cc29d9",
+      "default_png_sha256": "sha256:fef810effbe3f7558e8a6a55c256e35403c66ad9f141b4c17654e6f618cc29d9",
+      "view": {
+        "camera": {
+          "zoom": 1.7361111111111114,
+          "scrollX": 131.80322231868612,
+          "scrollY": 662.4931809838575,
+          "followBest": true
+        },
+        "sprite": [
+          743.0210490288882,
+          1012.850874136055,
+          0.421774775225062,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 743.0210490288882,
+        "y": 1012.850874136055,
+        "angle": 0.4217747752250616,
+        "vx": 8.620849556113036,
+        "vy": 4.660574313415211,
+        "speed": 9.8,
+        "steer": -1,
+        "throttle": 1,
+        "alive": true,
+        "outcome": "running",
+        "age": 270,
+        "segmentHint": 127,
+        "rawProgress": 2543.7982658905116,
+        "progress": 2543.7982658905116,
+        "bestProgress": 2543.7982658905116,
+        "progressMark": 2475.2176971382037,
+        "lastImprovementAge": 263,
+        "reverseDistance": 0,
+        "wallPenalty": 7.4224068088406545,
+        "speedScore": 42.873639862410826,
+        "lapTicks": null,
+        "sensors": [
+          65.25273525218536,
+          118.69122655119246,
+          260,
+          82.3805916180509,
+          63.37641003296421
+        ],
+        "trailEnd": {
+          "x": 743.0210490288882,
+          "y": 1012.850874136055
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 725.9437647903623,
+          "y": 1003.2376528069436,
+          "angle": 0.4870808976740412,
+          "tick": 268,
+          "score": 0
+        },
+        "replayLength": 67
+      },
+      "input": [
+        -127,
+        127
+      ]
+    },
+    {
+      "n": 335,
+      "text": "贴近青色边线通过下方急弯",
+      "path": "gallery/neuro-racer-lab/0335.png",
+      "sha256": "sha256:62bdb4108e587a3e8f1008ba677f6c1bef449a40253e3313070a6cfce18032e3",
+      "default_png_sha256": "sha256:62bdb4108e587a3e8f1008ba677f6c1bef449a40253e3313070a6cfce18032e3",
+      "view": {
+        "camera": {
+          "zoom": 2.5,
+          "scrollX": 619.7593257533443,
+          "scrollY": 913.2316942090433,
+          "followBest": true
+        },
+        "sprite": [
+          1207.4052746064713,
+          1262.7559246430792,
+          1.5115631566658507,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 1207.4052746064713,
+        "y": 1262.7559246430792,
+        "angle": 1.5115631566658516,
+        "vx": 1.0860967109249073,
+        "vy": 5.440784283915001,
+        "speed": 5.548129386521042,
+        "steer": 1,
+        "throttle": -0.25196850393700787,
+        "alive": true,
+        "outcome": "running",
+        "age": 335,
+        "segmentHint": 156,
+        "rawProgress": 3126.6028965202395,
+        "progress": 3126.6028965202395,
+        "bestProgress": 3126.6028965202395,
+        "progressMark": 3048.214854277778,
+        "lastImprovementAge": 326,
+        "reverseDistance": 0,
+        "wallPenalty": 7.822545764665151,
+        "speedScore": 52.73505602484633,
+        "lapTicks": null,
+        "sensors": [
+          111.75236701257153,
+          136.96088630346395,
+          187.01539785302958,
+          22.552851039963066,
+          18.34425224244602
+        ],
+        "trailEnd": {
+          "x": 1207.4052746064713,
+          "y": 1262.7559246430792
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 1203.3130804947646,
+          "y": 1246.9413898533146,
+          "angle": 1.3319778414292855,
+          "tick": 332,
+          "score": 0
+        },
+        "replayLength": 83
+      },
+      "input": [
+        127,
+        -32
+      ]
+    },
+    {
+      "n": 445,
+      "text": "保持最高车速绕过长弧",
+      "path": "gallery/neuro-racer-lab/0445.png",
+      "sha256": "sha256:a517b3a62489b6005bd0f0140d02454be6c247936804fb3ff15b8fec23246832",
+      "default_png_sha256": "sha256:a517b3a62489b6005bd0f0140d02454be6c247936804fb3ff15b8fec23246832",
+      "view": {
+        "camera": {
+          "zoom": 3,
+          "scrollX": -226.3485203042358,
+          "scrollY": 1028.1590078119377,
+          "followBest": true
+        },
+        "sprite": [
+          307.6353650144717,
+          1337.211215623404,
+          -2.767204794162316,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 307.6353650144717,
+        "y": 1337.211215623404,
+        "angle": -2.767204794162316,
+        "vx": -9.121586181343156,
+        "vy": -3.5828292641890704,
+        "speed": 9.8,
+        "steer": 0,
+        "throttle": 1,
+        "alive": true,
+        "outcome": "running",
+        "age": 445,
+        "segmentHint": 211,
+        "rawProgress": 4227.604755187152,
+        "progress": 4227.604755187152,
+        "bestProgress": 4227.604755187152,
+        "progressMark": 4183.402903830489,
+        "lastImprovementAge": 441,
+        "reverseDistance": 0,
+        "wallPenalty": 19.416265763896945,
+        "speedScore": 71.41284835486539,
+        "lapTicks": null,
+        "sensors": [
+          119.58507773641595,
+          166.78426237663263,
+          260,
+          10.54150789231139,
+          7.034308243306155
+        ],
+        "trailEnd": {
+          "x": 307.6353650144717,
+          "y": 1337.211215623404
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 316.75695119581485,
+          "y": 1340.7940448875931,
+          "angle": -2.767204794162316,
+          "tick": 444,
+          "score": 0
+        },
+        "replayLength": 111
+      },
+      "input": [
+        0,
+        127
+      ]
+    },
+    {
+      "n": 565,
+      "text": "沿赛道左侧向终点回转",
+      "path": "gallery/neuro-racer-lab/0565.png",
+      "sha256": "sha256:f8d3a2c0b36a1b29c1722c1730d486f7827575371e084662807e8a84494ad488",
+      "default_png_sha256": "sha256:f8d3a2c0b36a1b29c1722c1730d486f7827575371e084662807e8a84494ad488",
+      "view": {
+        "camera": {
+          "zoom": 1.4467592592592595,
+          "scrollX": -648.5102633947986,
+          "scrollY": 68.4231778613353,
+          "followBest": true
+        },
+        "sprite": [
+          -60.77727611872904,
+          349.40744005400296,
+          -1.1885449837814726,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": -60.77727611872904,
+        "y": 349.40744005400296,
+        "angle": -1.1885449837814734,
+        "vx": 3.20180642463914,
+        "vy": -9.262204684584527,
+        "speed": 9.8,
+        "steer": 0.3779527559055118,
+        "throttle": 1,
+        "alive": true,
+        "outcome": "running",
+        "age": 565,
+        "segmentHint": 273,
+        "rawProgress": 5478.719173812026,
+        "progress": 5478.719173812026,
+        "bestProgress": 5478.719173812026,
+        "progressMark": 5407.663210757573,
+        "lastImprovementAge": 558,
+        "reverseDistance": 0,
+        "wallPenalty": 43.72927539622581,
+        "speedScore": 92.58084835486551,
+        "lapTicks": null,
+        "sensors": [
+          113.03416675636929,
+          157.35719930727169,
+          260,
+          21.90234338844118,
+          15.685957478829595
+        ],
+        "trailEnd": {
+          "x": -60.77727611872904,
+          "y": 349.40744005400296
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": -63.97908254336818,
+          "y": 358.66964473858746,
+          "angle": -1.2008862982600208,
+          "tick": 564,
+          "score": 0
+        },
+        "replayLength": 141
+      },
+      "input": [
+        48,
+        127
+      ]
+    },
+    {
+      "n": 619,
+      "text": "格纹终点线就在前方",
+      "path": "gallery/neuro-racer-lab/0619.png",
+      "sha256": "sha256:312c22c8e066ace48b760d2eee09221e7cb0840d102a5aef075c57adcc9f1dd2",
+      "default_png_sha256": "sha256:312c22c8e066ace48b760d2eee09221e7cb0840d102a5aef075c57adcc9f1dd2",
+      "view": {
+        "camera": {
+          "zoom": 2.5,
+          "scrollX": -290.08697109484507,
+          "scrollY": -278.03352681873076,
+          "followBest": true
+        },
+        "sprite": [
+          329.52882343634985,
+          37.562795635674796,
+          -0.09016799519076102,
+          1
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 329.52882343634985,
+        "y": 37.562795635674796,
+        "angle": -0.09016799519076206,
+        "vx": 9.72715060764806,
+        "vy": -1.1927032556893578,
+        "speed": 9.8,
+        "steer": 0.5039370078740157,
+        "throttle": 0.3779527559055118,
+        "alive": true,
+        "outcome": "running",
+        "age": 619,
+        "segmentHint": 302,
+        "rawProgress": 6054.918738297566,
+        "progress": 6054.918738297566,
+        "bestProgress": 6054.918738297566,
+        "progressMark": 5972.587784473397,
+        "lastImprovementAge": 611,
+        "reverseDistance": 0,
+        "wallPenalty": 47.899492069848684,
+        "speedScore": 102.10644835486556,
+        "lapTicks": null,
+        "sensors": [
+          94.95214911206662,
+          136.95533401540905,
+          260,
+          47.54137871035802,
+          32.13770124148396
+        ],
+        "trailEnd": {
+          "x": 290.7165311491698,
+          "y": 43.0388941411147
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 300.3965043503698,
+          "y": 41.50980329226053,
+          "angle": -0.13953325310495135,
+          "tick": 616,
+          "score": 0
+        },
+        "replayLength": 154
+      },
+      "input": [
+        64,
+        48
+      ]
+    },
+    {
+      "n": 626,
+      "text": "越过终点，完成 Technical 单圈",
+      "path": "gallery/neuro-racer-lab/0626.png",
+      "sha256": "sha256:2a6515f3a08a4c4dd7be36691d0746085b63e8072d7aa595306849059263c7f7",
+      "default_png_sha256": "sha256:2a6515f3a08a4c4dd7be36691d0746085b63e8072d7aa595306849059263c7f7",
+      "view": {
+        "camera": {
+          "zoom": 2.5,
+          "scrollX": -222.3947145371954,
+          "scrollY": -287.37493855816723,
+          "followBest": true
+        },
+        "sprite": [
+          397.897616501253,
+          32.058096933648244,
+          -0.02640453705160084,
+          0.16
+        ]
+      },
+      "state": {
+        "slot": 0,
+        "x": 397.897616501253,
+        "y": 32.058096933648244,
+        "angle": -0.026404537051600892,
+        "vx": 0,
+        "vy": 0,
+        "speed": 0,
+        "steer": 0.5196850393700787,
+        "throttle": 0.1968503937007874,
+        "alive": false,
+        "outcome": "lap",
+        "age": 626,
+        "segmentHint": 0,
+        "rawProgress": 4.147616501253025,
+        "progress": 6126.930347219517,
+        "bestProgress": 6126.930347219517,
+        "progressMark": 6064.718733731592,
+        "lastImprovementAge": 620,
+        "reverseDistance": 0,
+        "wallPenalty": 47.899492069848684,
+        "speedScore": 103.34124835486557,
+        "lapTicks": 626,
+        "sensors": [
+          96.06140790780901,
+          136.81108267287516,
+          260,
+          46.97398581051736,
+          30.494323828645605
+        ],
+        "trailEnd": {
+          "x": 397.897616501253,
+          "y": 32.058096933648244
+        },
+        "trailLength": 28,
+        "replayEnd": {
+          "x": 397.897616501253,
+          "y": 32.058096933648244,
+          "angle": -0.026404537051600892,
+          "tick": 626,
+          "score": 0
+        },
+        "replayLength": 157
+      },
+      "input": [
+        66,
+        25
+      ]
+    }
+  ]
+}

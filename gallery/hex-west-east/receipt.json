@@ -1,0 +1,867 @@
+{
+  "run_file": "submissions/runs/ext_cpp_hex_game_ai_mcts_tas_s11_opening_p1.json",
+  "run_sha256": "sha256:eeeddeb57e81af608777b84c316df83c4100001b46a8f178a82488808b5f193f",
+  "game_id": "ext_cpp_hex_game_ai",
+  "source": "bd4513fb9d28ae7cd169b0dab8cd5c93b6e47160",
+  "determinism_hash": "sha256:68b626303972895227604a91d82129b8e76ce78e6509143556e7404689698a81",
+  "observed_hash": "sha256:68b626303972895227604a91d82129b8e76ce78e6509143556e7404689698a81",
+  "ranked_units": 43,
+  "agent_id": "mcts_tas",
+  "level_id": "s11_opening_p1",
+  "rng_seed": 107,
+  "score": 1,
+  "inputs": [
+    87,
+    28,
+    62,
+    75,
+    27,
+    54,
+    68,
+    53,
+    42,
+    32,
+    10,
+    64,
+    108,
+    79,
+    84,
+    86,
+    39,
+    95,
+    8,
+    59,
+    23,
+    67,
+    17,
+    14,
+    19,
+    78,
+    6,
+    85,
+    46,
+    38,
+    37,
+    48,
+    20,
+    112,
+    7,
+    45,
+    52,
+    70,
+    47,
+    34,
+    56,
+    66,
+    55
+  ],
+  "upstream": {
+    "repo": "CL-BZH/hex-ai",
+    "commit": "bd4513fb9d28ae7cd169b0dab8cd5c93b6e47160",
+    "files": {
+      "LICENSE": "sha256:77e80d475c4910994f004328ccfebf5fd16306d025797b3fda4ce8758772e92a",
+      "README.md": "sha256:49ca9b2ea96c6a314ce7a423ee003da2ed2cab29570892d2fa67428501b19471",
+      "Tests/hex_solver.h": "sha256:16e4a4728a1afbba7c401bdc8ead2fde540249ea51b99f4e720a31d73c676a20",
+      "Web/analysis.mjs": "sha256:3100c4a6d7acdbda839095d824844d942e41fc3fa5d7ea466ba5f14659125a8b",
+      "Web/app.mjs": "sha256:9332d513fe059e3125eec6982001be83b552652868f7a20fe3003f68047f6bcd",
+      "Web/build.sh": "sha256:7dc97794e3010753fc65dcd3107413afb2223c8b417e7dbda37a6b3bb4069509",
+      "Web/hex_engine.mjs": "sha256:8585abdc1b2ccd019040a439cac6679b6206e5edc9ec1c5ec89a866f0b8b1ba2",
+      "Web/hex_web.cpp": "sha256:1693c42a2780e0829920b976f4bd3b785454b8ddc4c7c13a3d424c0af36e921f",
+      "Web/index.html": "sha256:54e762e492a389eb78edc6a39b2c28a8301ca753b83c706eb41244e158718dac",
+      "Web/style.css": "sha256:b08579cd55bc987ca908ea169448d3e3bbc4797f8173ecf2d4b9682d3f8fc734",
+      "Web/test_wasm.mjs": "sha256:082eacd7b7c14c8dc26034b303534a3aa4c273df3b26df4d0b39972bb716277c",
+      "Web/test_web.cpp": "sha256:cefa00b7fc04eb85228458e324aaf11de9d29fe87cfc1ef34be0c3d8de550011",
+      "Web/wasm_runtime.cpp": "sha256:c7ba0a5f679a7f2603808cf7921bd7dab73568dac94a6fa331d929c92a769b92",
+      "Web/worker.mjs": "sha256:7f8e342ebd2fefa5f3efb8d6ff1a20ed99eb0bbbd49314f1d846c9509d145699",
+      "dfs.h": "sha256:b00c710f0fc1946cc5586a00bd9fdb71a17607b7262f01035a7aeaf4583ac1f8",
+      "graph.h": "sha256:dcaf4997a918cbf298c1cfd2eb099adf8099d4132305432d3ac707d5417f00f6",
+      "hex.h": "sha256:53ccedf7ce205a24704eec5c64ab7b812e9f71486ace381d2e1d52ac9cb9945f",
+      "hex_alphazero.h": "sha256:c9c590f37a27045cf35418ea4f3b33cd2f188a140cb56a0f9617aca6b8387d17",
+      "hex_alphazero_trainer.h": "sha256:02db9b425b4bd8ba8dc9b99caed79dfac827aaee0689286d46660ad8c611b7eb",
+      "hex_board.h": "sha256:e15077a5411986044ed066fc0942bd4bbdea985bebc03ff0bc495910c3471229",
+      "hex_machine_alphazero.h": "sha256:3a10a10488635516ce1747e353256d8c82a341c9d3449e192e64712c6449991e",
+      "hex_machine_bf.h": "sha256:7234a0386b1a291fbf87c316803ddf95b7d7412decf118a830a9636fe65e3fa2",
+      "hex_machine_engine.h": "sha256:e16a3ed5ec55163a178c3158951ac9e7c73af24c2b69a6eaba4480198a401aaa",
+      "hex_machine_mc.h": "sha256:aeb05e80898a73aec99b88d67dd08c32f3c1b43dc9320af07b511293711fc223",
+      "hex_machine_mcts.h": "sha256:e4e7ca54c8b2985e674b6833d75fe71e287ebc9aa8327e9a247f6a8c1c761054",
+      "hex_neural_network.h": "sha256:2129b1be25537e58ed2df3294e615799dc1b9d62ed5c9aba218267d781766483",
+      "hex_statistics.h": "sha256:0c1014020097627e8f0bd22e9c1564d56aca313ae556940923788c4705346189",
+      "hex_threads.h": "sha256:a65613784d819bd615b1112b30cdd0e0c1be8416bcb8c92e94bb4350f06f8930",
+      "hex_torch_network.h": "sha256:d28e5bed7f8ebc713ef55dfe8daec7d88e41932a0aa1e237e1a2734db892d7a6",
+      "hex_ui.h": "sha256:7206f8c0aa3aa5112e343002628b780005b620ee50a77f4dad463e9638c639ec",
+      "objectcounter.h": "sha256:35827fddbcd21b8fb8a48e35be84f7dcc9f304031ef4ac5ec54af4f7329e1717",
+      "shortestpath.h": "sha256:36c6c80189e0f2663481fc73d23a3ba7ea147b27af995c2aa3ac973fbc45fc44",
+      "trace.h": "sha256:a32a485a5738001b804bacd922386b4e26d08e40d5eb67f9d74ca0d8bb82a813",
+      "unionfind.h": "sha256:ea3559c3298a252f56dcad94a678091d0290666979764f985e67edd5a2c28777"
+    },
+    "adapter": {
+      "UPSTREAM.md": "sha256:90e4bf96f5102afe64b231cbb5d0c6e43d888e0e466b76162696a705c29ed1a5",
+      "driver.cpp": "sha256:fcdb95f213b6662efb2f68f81b09d211ee7956c015fb59067d7c2d01cd25f500",
+      "run_and_verify.py": "sha256:0e398d40b921bc107a2d6de0ba5b599cbfb2e765f922ca9d439aafa39e2fda3f"
+    }
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2021 Christophe Louargant\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "method": "Upstream Web/index.html + app.mjs. A one-worker transport calls the same Web/hex_web.cpp exports compiled for native CPU instead of WASM. Both players use the human input path. The benchmark MCTS runs separately.",
+  "scripts": {
+    "agents.mjs": "sha256:0200563844183b42ae0fe9e3d15ef2241277d57d598958134850dd97d4d2eff9",
+    "replay.py": "sha256:f5dd8a1d6dc2abc1e0c49dfa82b75697edc8005440701ee15e86be379364ab2a",
+    "build.sh": "sha256:7033735b39335d6ffba7318d54e6f1e7b35bdcafb9e0c8f501050b9da370608d",
+    "package.py": "sha256:d0eb65f6806efc8941e9b7b3e6a3a68d2f6001615b65bec0fca119ff0be4b0e3",
+    "captions.py": "sha256:1831c9f87cc9b9f2a6220da9af26a6fedf0e358efe4f1ea88a51034fcc34cabe"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "payload": {
+      "board_size": 11,
+      "agent": "mcts_tas",
+      "opp": "mcts_opp",
+      "agent_player": 0,
+      "start_player": 0,
+      "agent_factor": 32,
+      "opp_factor": 12,
+      "seed": 107,
+      "preset": "5,5,0;4,5,1;5,3,0;6,5,1",
+      "winner": 0,
+      "agent_won": true,
+      "total_plies": 43,
+      "actions": [
+        87,
+        28,
+        62,
+        75,
+        27,
+        54,
+        68,
+        53,
+        42,
+        32,
+        10,
+        64,
+        108,
+        79,
+        84,
+        86,
+        39,
+        95,
+        8,
+        59,
+        23,
+        67,
+        17,
+        14,
+        19,
+        78,
+        6,
+        85,
+        46,
+        38,
+        37,
+        48,
+        20,
+        112,
+        7,
+        45,
+        52,
+        70,
+        47,
+        34,
+        56,
+        66,
+        55
+      ],
+      "final_board": "......BBB.B/...R..B.BB./.B...BR...R/.R..BRB..B./.RBBRR..BRR/BB.BRB.B.R./RRB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+      "move_players": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "move_sims": [
+        3808,
+        1422,
+        3776,
+        1410,
+        3744,
+        1398,
+        3712,
+        1386,
+        3680,
+        1374,
+        3648,
+        1362,
+        3616,
+        1350,
+        3584,
+        1338,
+        3552,
+        1326,
+        3520,
+        1314,
+        3488,
+        1302,
+        3456,
+        1290,
+        3424,
+        1278,
+        3392,
+        1266,
+        3360,
+        1254,
+        3328,
+        1242,
+        3296,
+        1230,
+        3264,
+        1218,
+        3232,
+        1206,
+        3200,
+        1194,
+        3167,
+        1182,
+        0
+      ]
+    },
+    "observed_hash": "sha256:68b626303972895227604a91d82129b8e76ce78e6509143556e7404689698a81",
+    "actions_sha256": "sha256:a83ab4aecdc84731e61fc285f7a0d439672bae57ce87ecafb5eba1e1cf898a57",
+    "state_sha256": "sha256:d2acc0d815ddf8d5cc7eb154bdf16145e37af960af1f12ab14783888c26a3341"
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "board": ".........../.........../.........../.........../.........../.........../.........../.........../.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 1,
+        "move": 60,
+        "board": ".........../.........../.........../.........../.........../.....B...../.........../.........../.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 2,
+        "move": 49,
+        "board": ".........../.........../.........../.........../.....R...../.....B...../.........../.........../.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 3,
+        "move": 58,
+        "board": ".........../.........../.........../.........../.....R...../...B.B...../.........../.........../.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 4,
+        "move": 71,
+        "board": ".........../.........../.........../.........../.....R...../...B.B...../.....R...../.........../.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 5,
+        "move": 87,
+        "board": ".........../.........../.........../.........../.....R...../...B.B...../.....R...../..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 6,
+        "move": 28,
+        "board": ".........../.........../......R..../.........../.....R...../...B.B...../.....R...../..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 7,
+        "move": 62,
+        "board": ".........../.........../......R..../.........../.....R...../...B.B.B.../.....R...../..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 8,
+        "move": 75,
+        "board": ".........../.........../......R..../.........../.....R...../...B.B.B.../.....R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 9,
+        "move": 27,
+        "board": ".........../.........../.....BR..../.........../.....R...../...B.B.B.../.....R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 10,
+        "move": 54,
+        "board": ".........../.........../.....BR..../.........../.....R....R/...B.B.B.../.....R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 11,
+        "move": 68,
+        "board": ".........../.........../.....BR..../.........../.....R....R/...B.B.B.../..B..R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 12,
+        "move": 53,
+        "board": ".........../.........../.....BR..../.........../.....R...RR/...B.B.B.../..B..R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 13,
+        "move": 42,
+        "board": ".........../.........../.....BR..../.........B./.....R...RR/...B.B.B.../..B..R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 14,
+        "move": 32,
+        "board": ".........../.........../.....BR...R/.........B./.....R...RR/...B.B.B.../..B..R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 15,
+        "move": 10,
+        "board": "..........B/.........../.....BR...R/.........B./.....R...RR/...B.B.B.../..B..R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 16,
+        "move": 64,
+        "board": "..........B/.........../.....BR...R/.........B./.....R...RR/...B.B.B.R./..B..R...R./..........B/.........../.........../...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 17,
+        "move": 108,
+        "board": "..........B/.........../.....BR...R/.........B./.....R...RR/...B.B.B.R./..B..R...R./..........B/.........../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 18,
+        "move": 79,
+        "board": "..........B/.........../.....BR...R/.........B./.....R...RR/...B.B.B.R./..B..R...R./..R.......B/.........../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 19,
+        "move": 84,
+        "board": "..........B/.........../.....BR...R/.........B./.....R...RR/...B.B.B.R./..B..R...R./..R....B..B/.........../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 20,
+        "move": 86,
+        "board": "..........B/.........../.....BR...R/.........B./.....R...RR/...B.B.B.R./..B..R...R./..R....B.RB/.........../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 21,
+        "move": 39,
+        "board": "..........B/.........../.....BR...R/......B..B./.....R...RR/...B.B.B.R./..B..R...R./..R....B.RB/.........../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 22,
+        "move": 95,
+        "board": "..........B/.........../.....BR...R/......B..B./.....R...RR/...B.B.B.R./..B..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 23,
+        "move": 8,
+        "board": "........B.B/.........../.....BR...R/......B..B./.....R...RR/...B.B.B.R./..B..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 24,
+        "move": 59,
+        "board": "........B.B/.........../.....BR...R/......B..B./.....R...RR/...BRB.B.R./..B..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 25,
+        "move": 23,
+        "board": "........B.B/.........../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./..B..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 26,
+        "move": 67,
+        "board": "........B.B/.........../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 27,
+        "move": 17,
+        "board": "........B.B/......B..../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 28,
+        "move": 14,
+        "board": "........B.B/...R..B..../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 29,
+        "move": 19,
+        "board": "........B.B/...R..B.B../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./..R....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 30,
+        "move": 78,
+        "board": "........B.B/...R..B.B../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./.RR....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 31,
+        "move": 6,
+        "board": "......B.B.B/...R..B.B../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./.RR....B.RB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 32,
+        "move": 85,
+        "board": "......B.B.B/...R..B.B../.B...BR...R/......B..B./.....R...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 33,
+        "move": 46,
+        "board": "......B.B.B/...R..B.B../.B...BR...R/......B..B./..B..R...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 34,
+        "move": 38,
+        "board": "......B.B.B/...R..B.B../.B...BR...R/.....RB..B./..B..R...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 35,
+        "move": 37,
+        "board": "......B.B.B/...R..B.B../.B...BR...R/....BRB..B./..B..R...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 36,
+        "move": 48,
+        "board": "......B.B.B/...R..B.B../.B...BR...R/....BRB..B./..B.RR...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 37,
+        "move": 20,
+        "board": "......B.B.B/...R..B.BB./.B...BR...R/....BRB..B./..B.RR...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./...........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 38,
+        "move": 112,
+        "board": "......B.B.B/...R..B.BB./.B...BR...R/....BRB..B./..B.RR...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 39,
+        "move": 7,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/....BRB..B./..B.RR...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 40,
+        "move": 45,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/....BRB..B./.RB.RR...RR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 41,
+        "move": 52,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/....BRB..B./.RB.RR..BRR/...BRB.B.R./.RB..R...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 42,
+        "move": 70,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/....BRB..B./.RB.RR..BRR/...BRB.B.R./.RB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 43,
+        "move": 47,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/....BRB..B./.RBBRR..BRR/...BRB.B.R./.RB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 44,
+        "move": 34,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/.R..BRB..B./.RBBRR..BRR/...BRB.B.R./.RB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 45,
+        "move": 56,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/.R..BRB..B./.RBBRR..BRR/.B.BRB.B.R./.RB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 1,
+        "path": [],
+        "status": "Red to play"
+      },
+      {
+        "n": 46,
+        "move": 66,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/.R..BRB..B./.RBBRR..BRR/.B.BRB.B.R./RRB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": -1,
+        "turn": 0,
+        "path": [],
+        "status": "Blue to play"
+      },
+      {
+        "n": 47,
+        "move": 55,
+        "board": "......BBB.B/...R..B.BB./.B...BR...R/.R..BRB..B./.RBBRR..BRR/BB.BRB.B.R./RRB.RR...R./.RR....BRRB/.......R.../.........B./..R........",
+        "winner": 0,
+        "turn": 1,
+        "path": [
+          7,
+          8,
+          10,
+          17,
+          19,
+          20,
+          27,
+          37,
+          46,
+          47,
+          55,
+          56
+        ],
+        "status": "Blue wins!"
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:6c084c2535dd76e26c55888d68ce88aabfb75c55b0617be7485643bf20d1fed1",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 4,
+        "name": "ply-004.png",
+        "sha256": "sha256:8350f8f8ff765ab9852090d76a190c5885a9654955cbfbcb9835fca55c40495e",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 10,
+        "name": "ply-010.png",
+        "sha256": "sha256:209bdb9bf83bb2b2c146f76ce4f37cb77b318a05d2e5a2464d9d6d3e928b263c",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 16,
+        "name": "ply-016.png",
+        "sha256": "sha256:7fcb5a10cd068965a322cbe31644d922210ae8d5fc7e1ac7a86d58b503ed3ed0",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 23,
+        "name": "ply-023.png",
+        "sha256": "sha256:f33f52bc6d7e16cc3cadb8d02043f8b7fa80ffd448029f14ef95841266dd077d",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 30,
+        "name": "ply-030.png",
+        "sha256": "sha256:17f5c5b7a6b077d4eba22556c6307681431d1a6aaafbed75de29ed8b6ea28771",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 36,
+        "name": "ply-036.png",
+        "sha256": "sha256:3d458ec3e150c4accd6fa1bcd06a58802292780348c961561d0d179030084742",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 41,
+        "name": "ply-041.png",
+        "sha256": "sha256:0f1a75db04d1da0d0cd9e308bf36bb6981d5ce71bbcc22133024df2ff09b8043",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 45,
+        "name": "ply-045.png",
+        "sha256": "sha256:37cbd5025e4630b42ca6f345f1b45bdc69186b94cc4580c6185ca3cc4a25f8a0",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 46,
+        "name": "ply-046.png",
+        "sha256": "sha256:ec00e9c121b4e38e5047e4f9d30697ebdb3d70f3e2649c9d619b41de18d85f81",
+        "size": [
+          940,
+          638
+        ]
+      },
+      {
+        "n": 47,
+        "name": "ply-047.png",
+        "sha256": "sha256:9ecda766a759cdc042850732160abad6d6f238af34b3e11d28b1006c7baae76b",
+        "size": [
+          940,
+          638
+        ]
+      }
+    ],
+    "routed_files": {
+      "analysis.mjs": "sha256:3100c4a6d7acdbda839095d824844d942e41fc3fa5d7ea466ba5f14659125a8b",
+      "app.mjs": "sha256:9332d513fe059e3125eec6982001be83b552652868f7a20fe3003f68047f6bcd",
+      "index.html": "sha256:54e762e492a389eb78edc6a39b2c28a8301ca753b83c706eb41244e158718dac",
+      "style.css": "sha256:b08579cd55bc987ca908ea169448d3e3bbc4797f8173ecf2d4b9682d3f8fc734"
+    },
+    "selector": ".board-area",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:1bcaea935017f8388288a40285f1112201d57400ad2d4a6c5af3c03e1de2234f",
+      "state_trace_sha256": "sha256:1bbbf52aa512f3e4e5255d17bff188bc9e2abf030db720a7af65110d0c7c203e",
+      "observed_hash": "sha256:68b626303972895227604a91d82129b8e76ce78e6509143556e7404689698a81",
+      "png_sha256": [
+        "sha256:6c084c2535dd76e26c55888d68ce88aabfb75c55b0617be7485643bf20d1fed1",
+        "sha256:8350f8f8ff765ab9852090d76a190c5885a9654955cbfbcb9835fca55c40495e",
+        "sha256:209bdb9bf83bb2b2c146f76ce4f37cb77b318a05d2e5a2464d9d6d3e928b263c",
+        "sha256:7fcb5a10cd068965a322cbe31644d922210ae8d5fc7e1ac7a86d58b503ed3ed0",
+        "sha256:f33f52bc6d7e16cc3cadb8d02043f8b7fa80ffd448029f14ef95841266dd077d",
+        "sha256:17f5c5b7a6b077d4eba22556c6307681431d1a6aaafbed75de29ed8b6ea28771",
+        "sha256:3d458ec3e150c4accd6fa1bcd06a58802292780348c961561d0d179030084742",
+        "sha256:0f1a75db04d1da0d0cd9e308bf36bb6981d5ce71bbcc22133024df2ff09b8043",
+        "sha256:37cbd5025e4630b42ca6f345f1b45bdc69186b94cc4580c6185ca3cc4a25f8a0",
+        "sha256:ec00e9c121b4e38e5047e4f9d30697ebdb3d70f3e2649c9d619b41de18d85f81",
+        "sha256:9ecda766a759cdc042850732160abad6d6f238af34b3e11d28b1006c7baae76b"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:1bcaea935017f8388288a40285f1112201d57400ad2d4a6c5af3c03e1de2234f",
+      "state_trace_sha256": "sha256:1bbbf52aa512f3e4e5255d17bff188bc9e2abf030db720a7af65110d0c7c203e",
+      "observed_hash": "sha256:68b626303972895227604a91d82129b8e76ce78e6509143556e7404689698a81",
+      "png_sha256": [
+        "sha256:6c084c2535dd76e26c55888d68ce88aabfb75c55b0617be7485643bf20d1fed1",
+        "sha256:8350f8f8ff765ab9852090d76a190c5885a9654955cbfbcb9835fca55c40495e",
+        "sha256:209bdb9bf83bb2b2c146f76ce4f37cb77b318a05d2e5a2464d9d6d3e928b263c",
+        "sha256:7fcb5a10cd068965a322cbe31644d922210ae8d5fc7e1ac7a86d58b503ed3ed0",
+        "sha256:f33f52bc6d7e16cc3cadb8d02043f8b7fa80ffd448029f14ef95841266dd077d",
+        "sha256:17f5c5b7a6b077d4eba22556c6307681431d1a6aaafbed75de29ed8b6ea28771",
+        "sha256:3d458ec3e150c4accd6fa1bcd06a58802292780348c961561d0d179030084742",
+        "sha256:0f1a75db04d1da0d0cd9e308bf36bb6981d5ce71bbcc22133024df2ff09b8043",
+        "sha256:37cbd5025e4630b42ca6f345f1b45bdc69186b94cc4580c6185ca3cc4a25f8a0",
+        "sha256:ec00e9c121b4e38e5047e4f9d30697ebdb3d70f3e2649c9d619b41de18d85f81",
+        "sha256:9ecda766a759cdc042850732160abad6d6f238af34b3e11d28b1006c7baae76b"
+      ]
+    }
+  ]
+}

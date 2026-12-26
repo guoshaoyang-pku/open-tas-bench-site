@@ -1,0 +1,415 @@
+{
+  "id": "garage-w77-drag-visible-108",
+  "title": "Contraption Garage · 连续拖动 · 圈内停留 10 秒",
+  "scope": "Contraption Garage · 独立物理试炼 · 60 Hz · 未入榜",
+  "status": "independent_unranked",
+  "leaderboard": false,
+  "mode": "drag",
+  "Hz": 60,
+  "input": "按 Space 后在 (170,204) 抓轮。按已走步数 0、1、37、56 切换到 (480,204)、(899,204)、(899,334)、(775,307)。按住期间每步发送一次屏幕坐标，走完 81 步松手。",
+  "description": "紫轮带着两根杆越过断崖，碰球后收回拖点，第 81 步后松手。货球第 108 步进入镜头内的终点圈，胜利后再走 600 步也没出圈。旧速度纪录为 68 步。",
+  "source": {
+    "repository": "https://github.com/NewKrok/nape-js",
+    "commit": "b6b0e867a670ed8678446a91bc281c66500d8a9d",
+    "license": "MIT plus original Nape notice (upstream/LICENSE)",
+    "files": {
+      "LICENSE": "90bf8f7d5ccbe1ca761e8a8746a31f9097647dd2fcc7dd94e6b0b6d8915fd179",
+      "docs/demo-page.js": "21d6005a9afc5f9b30bd65976dad824290addcb9aadf2b5b23709c3eb64610b7",
+      "docs/demo-runner.js": "ab5bf3cca832a223d83c1c90753fbc142a1f50ac7197bfdc636c103e817c204a",
+      "docs/demos/contraption-garage.js": "f1ff81fcc5546824d2f1aabc54c362bfdbb7e8d1a6dd1c898ef821a47233ee31",
+      "docs/renderer.js": "102412702be6c0adae379519c3fdbf693415b9c92f36d89d2ee88dc35f0ffd4c",
+      "docs/renderers/canvas2d-adapter.js": "ef4449ed9fb8678a48d4efa11efaa5122ce0bcb02ba4379ce7d6967544d33cf7",
+      "docs/renderers/shared-colors.js": "2d0377a48b594cc1a5d82cb133a1e27184367be36d44ba16e4c01034fb5ec4e8",
+      "docs/style.css": "c43ed69607cdf2d77751cb5459dfc5ebc5d2c906c0739cf7fc4bbba7ea6a3542",
+      "docs/walls.js": "ba51dafa71947ee8b51014ed72259ef72a4592ea4bed2de3182adc4c1783848f",
+      "docs/worker-bridge.js": "09b86732b5169eb9e851a6b68c3c48a8387b9426f91a601c1e6eff6a2ae8f4bf",
+      "packages/nape-js/package.json": "3a9fd6e74cc80abbb17034c9a088ec110f99f1771510bc9cf96d8ec9323970ec"
+    }
+  },
+  "provenance": "本机 NewKrok/nape-js 固定快照，核对 11 个文件的 SHA-256 和旧收据，未另验 Git 对象。原 DemoRunner 接受键盘和指针事件，原 Canvas2DAdapter 离屏绘制，ESM 转发接入本地 Nape 3.43.5。",
+  "media": "900 × 500 原始透明 PNG 选帧。沿用跟随镜头，无裁切、叠加、视频或音轨。",
+  "criterion": "组装不计时。货球中心首次距 (3194,326) 不超过 48 像素，上游下一步确认 won。胜利后另观察 600 步，不改变成绩。",
+  "previous": {
+    "id": "garage-w77-drag-stills",
+    "tick": 68,
+    "trace_sha256": "39d665e87daa5fb222f321286b4b38867533c6ce3eb5814782515b3195fddc90",
+    "input_sha256": "36aea7ee5f9008c933ca5772346f4faed1ed54d50f66c116ef2a3a1470161a9d",
+    "receipt_sha256": "cf51eb97616ad0d65b9db4f927f582419c638c552014ffe71773a95ac83eacad"
+  },
+  "observed": {
+    "id": "garage-w77-drag-visible-108",
+    "input_sha256": "85703c0230142a942c7e743435a6c17ee56788715ffaddf5f70d6640ea738fb0",
+    "trace_sha256": "b284d270fea6f362558bbfadb92cb258b62b7cbef2406e23870509118e85d400",
+    "rows": 109,
+    "hold_sha256": "5fccac927d123363ffa62fb41cff3c4e0f20f9787d4dfb4e2f4f95d246ee415d",
+    "extraSteps": 600,
+    "node": "v26.3.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "client": "DemoRunner + Canvas2DAdapter",
+    "canvasVersion": "1.2.1",
+    "engine": "3.43.5",
+    "size": [
+      900,
+      500
+    ],
+    "phase": "won",
+    "winTime": 1.7999999999999985,
+    "goal": {
+      "x": 3194,
+      "y": 326
+    },
+    "radius": 48,
+    "firstMotion": 53,
+    "decision": {
+      "tick": 108,
+      "previous": [
+        3146.119797446357,
+        320.35806790752116
+      ],
+      "previousDistance": 48.21146330815956,
+      "cargo": [
+        3150.573341687339,
+        322.000217228273
+      ],
+      "decisionDistance": 43.61046794550143,
+      "bodies": [
+        [
+          3215.9067677735197,
+          305.9188104698645,
+          315.8151548271465,
+          120.08357008218704,
+          -14.874599158164386,
+          -8.964429070749622
+        ],
+        [
+          3053.882523975876,
+          271.49823309068995,
+          194.17967922962814,
+          653.7356991794362,
+          0.20213046849666147,
+          0.03557092925037739
+        ],
+        [
+          2933.4561663387476,
+          156.47313356599585,
+          678.9861092281564,
+          124.23036108947692,
+          0.03779144825413186,
+          0.0015651303571715732
+        ]
+      ]
+    },
+    "after": [
+      3155.025772542261,
+      323.8086226783613
+    ],
+    "motors": [
+      [
+        0,
+        1
+      ]
+    ],
+    "broken": 0,
+    "lost": 0,
+    "setupEvents": 28,
+    "timedEvents": 83,
+    "displayedSeconds": "1.8",
+    "frames": [
+      {
+        "frame": 0,
+        "file": "frame-000.png",
+        "sha256": "c9619aa8fcb48e442b5d7f42d909ea21152f37d966833d795e193c504d46eae4"
+      },
+      {
+        "frame": 1,
+        "file": "frame-001.png",
+        "sha256": "46f2781a4a2ba0f295f0844831c2fc9351862b2bd97fa07f3cfb5cc492de319c"
+      },
+      {
+        "frame": 4,
+        "file": "frame-004.png",
+        "sha256": "22dd77f8017735da749a8ea90d80b57a5ce4115acb4586b745df896aee24d142"
+      },
+      {
+        "frame": 38,
+        "file": "frame-038.png",
+        "sha256": "69886441594055e19d38902550b4fcd1d45debcf99b8c1b436030c0fa850ca8d"
+      },
+      {
+        "frame": 52,
+        "file": "frame-052.png",
+        "sha256": "a4e8c5a763b356fc3b4644fd6ca4ca39f9056f2661189fa9d214ddd492b25966"
+      },
+      {
+        "frame": 53,
+        "file": "frame-053.png",
+        "sha256": "0dea28da2399d527d84984942686c461c357af654211c60b17b5e27e84a15577"
+      },
+      {
+        "frame": 57,
+        "file": "frame-057.png",
+        "sha256": "dbce470aeee483abba93813154f6e87e011f89a5c8649d2cb858e9358b889e62"
+      },
+      {
+        "frame": 82,
+        "file": "frame-082.png",
+        "sha256": "b1e31d6e72e51d7fbf044be9a8349a572ce84aefaecfad9fffe8dddf4d51b000"
+      },
+      {
+        "frame": 103,
+        "file": "frame-103.png",
+        "sha256": "67f5cb14cbc681aab50364f19e4d8e9750cbeb623ff7a7b628d952f14cd97b8b"
+      },
+      {
+        "frame": 108,
+        "file": "frame-108.png",
+        "sha256": "1946463a98b77b5ee1497d4a373cd0c91d8b5350ec1694715a2e90ee9706d60d"
+      },
+      {
+        "frame": 109,
+        "file": "frame-109.png",
+        "sha256": "06d38ddeb562bc390259ae67167074f9b04ddbdf014060793dd9445c62ab1610"
+      },
+      {
+        "frame": 709,
+        "file": "frame-709.png",
+        "sha256": "1fa4918b17079a61b45390f8aa378174b2e5d0f36a2f059731e739058c706f1a"
+      }
+    ]
+  },
+  "repeated": {
+    "fresh_processes": 2,
+    "byte_identical": true,
+    "runs": [
+      {
+        "pass_id": "A",
+        "observation_sha256": "b284d270fea6f362558bbfadb92cb258b62b7cbef2406e23870509118e85d400",
+        "hold_sha256": "5fccac927d123363ffa62fb41cff3c4e0f20f9787d4dfb4e2f4f95d246ee415d",
+        "capture_sha256": "0f4a62f83353ec3569747313a9673323e493ac3749c5c39c34637cd576567e9f",
+        "png_sha256": [
+          "c9619aa8fcb48e442b5d7f42d909ea21152f37d966833d795e193c504d46eae4",
+          "46f2781a4a2ba0f295f0844831c2fc9351862b2bd97fa07f3cfb5cc492de319c",
+          "22dd77f8017735da749a8ea90d80b57a5ce4115acb4586b745df896aee24d142",
+          "69886441594055e19d38902550b4fcd1d45debcf99b8c1b436030c0fa850ca8d",
+          "a4e8c5a763b356fc3b4644fd6ca4ca39f9056f2661189fa9d214ddd492b25966",
+          "0dea28da2399d527d84984942686c461c357af654211c60b17b5e27e84a15577",
+          "dbce470aeee483abba93813154f6e87e011f89a5c8649d2cb858e9358b889e62",
+          "b1e31d6e72e51d7fbf044be9a8349a572ce84aefaecfad9fffe8dddf4d51b000",
+          "67f5cb14cbc681aab50364f19e4d8e9750cbeb623ff7a7b628d952f14cd97b8b",
+          "1946463a98b77b5ee1497d4a373cd0c91d8b5350ec1694715a2e90ee9706d60d",
+          "06d38ddeb562bc390259ae67167074f9b04ddbdf014060793dd9445c62ab1610",
+          "1fa4918b17079a61b45390f8aa378174b2e5d0f36a2f059731e739058c706f1a"
+        ]
+      },
+      {
+        "pass_id": "B",
+        "observation_sha256": "b284d270fea6f362558bbfadb92cb258b62b7cbef2406e23870509118e85d400",
+        "hold_sha256": "5fccac927d123363ffa62fb41cff3c4e0f20f9787d4dfb4e2f4f95d246ee415d",
+        "capture_sha256": "0f4a62f83353ec3569747313a9673323e493ac3749c5c39c34637cd576567e9f",
+        "png_sha256": [
+          "c9619aa8fcb48e442b5d7f42d909ea21152f37d966833d795e193c504d46eae4",
+          "46f2781a4a2ba0f295f0844831c2fc9351862b2bd97fa07f3cfb5cc492de319c",
+          "22dd77f8017735da749a8ea90d80b57a5ce4115acb4586b745df896aee24d142",
+          "69886441594055e19d38902550b4fcd1d45debcf99b8c1b436030c0fa850ca8d",
+          "a4e8c5a763b356fc3b4644fd6ca4ca39f9056f2661189fa9d214ddd492b25966",
+          "0dea28da2399d527d84984942686c461c357af654211c60b17b5e27e84a15577",
+          "dbce470aeee483abba93813154f6e87e011f89a5c8649d2cb858e9358b889e62",
+          "b1e31d6e72e51d7fbf044be9a8349a572ce84aefaecfad9fffe8dddf4d51b000",
+          "67f5cb14cbc681aab50364f19e4d8e9750cbeb623ff7a7b628d952f14cd97b8b",
+          "1946463a98b77b5ee1497d4a373cd0c91d8b5350ec1694715a2e90ee9706d60d",
+          "06d38ddeb562bc390259ae67167074f9b04ddbdf014060793dd9445c62ab1610",
+          "1fa4918b17079a61b45390f8aa378174b2e5d0f36a2f059731e739058c706f1a"
+        ]
+      }
+    ],
+    "numeric_processes": 2,
+    "numeric_sha256": "ad06e889b675de7f94c70480874f5ae470855aed399bbd159aa30bdde8129ee1"
+  },
+  "independent_check": {
+    "tick": 108,
+    "seconds": 1.8,
+    "mode": "drag",
+    "first_motion": 53,
+    "timed_events": 83,
+    "prior_tick": 68,
+    "prior_entry_screen_x": 980.164574585559,
+    "finish_distances": [
+      48.21146330815955,
+      43.61046794550143,
+      39.03578538332944
+    ],
+    "entry_screen_x": 802.5860201551509,
+    "entry_goal_screen_x": 846.0126784678118,
+    "cargo_body_within_frame_from": 52,
+    "cargo_body_within_frame_through": 109,
+    "screen_center_x_range": [
+      635.7281136236693,
+      806.5574367326481
+    ],
+    "full_target_bounds_at_entry": true,
+    "camera_check": "Recomputed original mean part x, clamp to [0,2354] after subtracting 450, lerp 0.08. Target freezes at won. Error < 1e-8 through extra 600 updates.",
+    "after_win": {
+      "extra_steps": 600,
+      "phase_held": true,
+      "inside_every_step": true,
+      "first_outside": null,
+      "max_distance_since_entry": 43.61046794550143,
+      "final_xy": [
+        3212.903183928625,
+        328.20000000000005
+      ],
+      "final_speed": 0.0009894975575400293
+    },
+    "trace_schema": "trace.jsonl [i,phase,time,cameraX,cargo,parts,rods,snaps,pointerHeld] after update i+1. Body [x,y,vx,vy,angle,angularRate]. Rod [strain,over,broken]. hold.jsonl [completedUpdates,phase,winTime,cameraX,cargo] starts at tick+2."
+  },
+  "files": {
+    "actions.json": {
+      "path": "gallery/garage-w77-drag-visible-108/actions.json",
+      "sha256": "sha256:85703c0230142a942c7e743435a6c17ee56788715ffaddf5f70d6640ea738fb0"
+    },
+    "binding.json": {
+      "path": "gallery/garage-w77-drag-visible-108/binding.json",
+      "sha256": "sha256:692d63d07b1540400668045a80c99feff225ad4ad42e5458af768f2cbf397607"
+    },
+    "observe.mjs": {
+      "path": "gallery/garage-w77-drag-visible-108/observe.mjs",
+      "sha256": "sha256:c6a4e3fda9dc7dd3a9e6d1663fbe3744ba9ec8d12dbd9a957aed653d75e48b85"
+    },
+    "replay.mjs": {
+      "path": "gallery/garage-w77-drag-visible-108/replay.mjs",
+      "sha256": "sha256:b4db423ed0dbc7e3eb66e51513bdcf33dcf4910d9b11a5d2d86ec62572e66da5"
+    },
+    "run.sh": {
+      "path": "gallery/garage-w77-drag-visible-108/run.sh",
+      "sha256": "sha256:4cf173e8d1bc65effc29fdc06b19820f5538dd50cc9bb4e313706b45f5360560"
+    },
+    "capture.json": {
+      "path": "gallery/garage-w77-drag-visible-108/capture.json",
+      "sha256": "sha256:0f4a62f83353ec3569747313a9673323e493ac3749c5c39c34637cd576567e9f"
+    },
+    "trace.jsonl": {
+      "path": "gallery/garage-w77-drag-visible-108/trace.jsonl",
+      "sha256": "sha256:b284d270fea6f362558bbfadb92cb258b62b7cbef2406e23870509118e85d400"
+    },
+    "hold.jsonl": {
+      "path": "gallery/garage-w77-drag-visible-108/hold.jsonl",
+      "sha256": "sha256:5fccac927d123363ffa62fb41cff3c4e0f20f9787d4dfb4e2f4f95d246ee415d"
+    },
+    "numeric.json": {
+      "path": "gallery/garage-w77-drag-visible-108/numeric.json",
+      "sha256": "sha256:ad06e889b675de7f94c70480874f5ae470855aed399bbd159aa30bdde8129ee1"
+    }
+  },
+  "frames": [
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-000.png",
+      "sha256": "sha256:c9619aa8fcb48e442b5d7f42d909ea21152f37d966833d795e193c504d46eae4",
+      "text": "组装完成 · 紫色反向轮带着两个节点，两根杆几乎排成直线。",
+      "frame": 0,
+      "rgba_sha256": "86f9701224a8d2c6d0c2ec53eb4ebdf5f551a341fe18cdcfc33fd56b7d8c1720",
+      "trace_line": null,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-001.png",
+      "sha256": "sha256:46f2781a4a2ba0f295f0844831c2fc9351862b2bd97fa07f3cfb5cc492de319c",
+      "text": "第 1 步后 · 抓住紫轮，第一步把拖点移到 (480,204)。",
+      "frame": 1,
+      "rgba_sha256": "e651bc3debd8a44607805c42089a96b07ea76cb4b500d9e568d29d4377bc577c",
+      "trace_line": 1,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-004.png",
+      "sha256": "sha256:22dd77f8017735da749a8ea90d80b57a5ce4115acb4586b745df896aee24d142",
+      "text": "第 4 步后 · 拖点已移到屏幕右缘。车杆变红，仍然连接。",
+      "frame": 4,
+      "rgba_sha256": "0dbff2fece170edb3672868c97e6a6b4159bcaffe9ce2a1c26bccf926b35a878",
+      "trace_line": 4,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-038.png",
+      "sha256": "sha256:69886441594055e19d38902550b4fcd1d45debcf99b8c1b436030c0fa850ca8d",
+      "text": "第 38 步后 · 越过断崖，把拖点下移到 (899,334)。",
+      "frame": 38,
+      "rgba_sha256": "973e7227b1c78e63f65a244a0bdf54cff9d5d1d1e31c578ce4b2647ff336a83b",
+      "trace_line": 38,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-052.png",
+      "sha256": "sha256:a4e8c5a763b356fc3b4644fd6ca4ca39f9056f2661189fa9d214ddd492b25966",
+      "text": "第 52 步后 · 紫轮靠上货球左侧，白色虚线表示仍在拖动。",
+      "frame": 52,
+      "rgba_sha256": "f346e4c170457c71b26b6363554e92ab689fecc9c0ef227299f36d431868146c",
+      "trace_line": 52,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-053.png",
+      "sha256": "sha256:0dea28da2399d527d84984942686c461c357af654211c60b17b5e27e84a15577",
+      "text": "第 53 步后 · 货球开始右移，紫轮仍由手柄牵引。",
+      "frame": 53,
+      "rgba_sha256": "beca64c48d9cbfa142aacf4c013d4efc831e2280c2ebbf4455200d22cbdf17c8",
+      "trace_line": 53,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-057.png",
+      "sha256": "sha256:dbce470aeee483abba93813154f6e87e011f89a5c8649d2cb858e9358b889e62",
+      "text": "第 57 步后 · 拖点收回到 (775,307)，货球正离开平台。",
+      "frame": 57,
+      "rgba_sha256": "e3c5c29285577f5dae88ede053f825c13cb09bb746a28033c5952f31a77012f9",
+      "trace_line": 57,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-082.png",
+      "sha256": "sha256:b1e31d6e72e51d7fbf044be9a8349a572ce84aefaecfad9fffe8dddf4d51b000",
+      "text": "第 82 步后 · 走完 81 步后已松手，双杆折起，球越过坡顶。",
+      "frame": 82,
+      "rgba_sha256": "8f610e718d90dee815652e58ba9924f64c97159909efbf0d41bda5b9929411a0",
+      "trace_line": 82,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-103.png",
+      "sha256": "sha256:67f5cb14cbc681aab50364f19e4d8e9750cbeb623ff7a7b628d952f14cd97b8b",
+      "text": "第 103 步后 · 货球贴近终点，球心仍在圈外。",
+      "frame": 103,
+      "rgba_sha256": "4345409790580dc812db20fb0ae85bc1c7f737756b5313a26b2e56b3286c423c",
+      "trace_line": 103,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-108.png",
+      "sha256": "sha256:1946463a98b77b5ee1497d4a373cd0c91d8b5350ec1694715a2e90ee9706d60d",
+      "text": "第 108 步后 · 球心到目标中心的距离从 48.21 降至 43.61 像素，首次入圈。",
+      "frame": 108,
+      "rgba_sha256": "954d0a30f23e19af2121de52cc9a1ad848ba04118395a9f8febe1ac70b4fd8f2",
+      "trace_line": 108,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-109.png",
+      "sha256": "sha256:06d38ddeb562bc390259ae67167074f9b04ddbdf014060793dd9445c62ab1610",
+      "text": "第 109 步后 · 绿旗和交付提示出现，1.8 秒送达，零断杆。",
+      "frame": 109,
+      "rgba_sha256": "042bedb435b21e5564b5809c3b97d6fe0ca62517536247015ecdb1f09ebf8148",
+      "trace_line": 109,
+      "hold_line": null
+    },
+    {
+      "path": "gallery/garage-w77-drag-visible-108/frame-709.png",
+      "sha256": "sha256:1fa4918b17079a61b45390f8aa378174b2e5d0f36a2f059731e739058c706f1a",
+      "text": "第 709 步后 · 胜利后再走 10 秒，球心始终在圈内。",
+      "frame": 709,
+      "rgba_sha256": "7d1eefb944892f457fc6b91da1f8ed9b0f47ac39b6a044eda0dd84dae149f342",
+      "trace_line": null,
+      "hold_line": 600
+    }
+  ],
+  "replay": "sh run.sh with the pinned local client and runtime. Input at index i precedes update i+1."
+}

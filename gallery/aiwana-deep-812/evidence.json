@@ -1,0 +1,66 @@
+{
+  "schema": "otb-deep-capture-v1",
+  "status": "offline_candidate_not_submitted",
+  "video_sha256": "sha256:f7c2db77157348ec147606488d06d7f6b401af5f363a2c3651d083ea04b629fa",
+  "files": {
+    "run": {
+      "path": "gallery/aiwana-deep-812/final.json",
+      "sha256": "sha256:f7d222311301c51b25dc6b28487c1b676b53b140e1c7667aacd408f1663f9474"
+    },
+    "proof": {
+      "path": "gallery/aiwana-deep-812/final.receipt.json",
+      "sha256": "sha256:adcfae53a40d4c12546c39b4e1ba8b8fbdd970aee94d8418e31025a8f8355bd3"
+    },
+    "trace": {
+      "path": "gallery/aiwana-deep-812/inputs.jsonl",
+      "sha256": "sha256:23e9cb58a78a52c3ca284ff1e265caa368fbe7c2570717f0a00a4570d0228236"
+    },
+    "hashes": {
+      "path": "gallery/aiwana-deep-812/pixel-hashes.json",
+      "sha256": "sha256:e1ceffb1c0250e7fcde39c0d5ea14e282e308fd57ff4302ec8dd55fdadf8dbfc"
+    }
+  },
+  "trace_sha256": "34f5d089370c83179b6dcb2561e323e6e0c695903ee6633a08aad775444a6cfd",
+  "upstream": "ab9315958e7963cc468b41358bbb4dd08569366376a2f22dafba8d1a5e86a53b",
+  "independent": [
+    {
+      "pid": 54676,
+      "replay": {
+        "file": "final.json",
+        "sha256": "f7d222311301c51b25dc6b28487c1b676b53b140e1c7667aacd408f1663f9474",
+        "ticks": 812,
+        "clear": true,
+        "deaths": 0,
+        "alerts": [
+          "clear"
+        ],
+        "determinism_hash": "sha256:6833dce1c40e41462ea63b5178657f1ef8e86a43d026b5bcefa338297e679e9e",
+        "trace_sha256": "34f5d089370c83179b6dcb2561e323e6e0c695903ee6633a08aad775444a6cfd"
+      }
+    },
+    {
+      "pid": 54747,
+      "replay": {
+        "file": "final.json",
+        "sha256": "f7d222311301c51b25dc6b28487c1b676b53b140e1c7667aacd408f1663f9474",
+        "ticks": 812,
+        "clear": true,
+        "deaths": 0,
+        "alerts": [
+          "clear"
+        ],
+        "determinism_hash": "sha256:6833dce1c40e41462ea63b5178657f1ef8e86a43d026b5bcefa338297e679e9e",
+        "trace_sha256": "34f5d089370c83179b6dcb2561e323e6e0c695903ee6633a08aad775444a6cfd"
+      }
+    }
+  ],
+  "media": {
+    "frames": 812,
+    "fps": 50.0,
+    "width": 800,
+    "height": 608
+  },
+  "render_runs": 2,
+  "rgba_comparison": "All per-frame hashes identical before encoding. H.264 YUV420P is lossy.",
+  "capture_command": "See evidence/iwanna-deep/deep812/run.sh"
+}

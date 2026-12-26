@@ -1,0 +1,1122 @@
+{
+  "run_file": "submissions/runs/ext_retro_3d_tas_seed42.json",
+  "game_id": "ext_retro_3d",
+  "run_sha256": "sha256:aaf84079f92835982f2ee6589805fe0b9774b7022d27d001e188c3b6b91994f0",
+  "source": "42542436a6e7a135725e159adb4c6e6032dce976",
+  "commit": "42542436a6e7a135725e159adb4c6e6032dce976",
+  "repo": "Sourdface/example-retro-3d",
+  "adapter": "harness/adapters/ext_retro_3d/adapter.mjs",
+  "adapter_sha256": "sha256:0149956eb832e70b5cdeb0382205edb58b9b3f1440eebc2d6d56987a54fad847",
+  "actions_sha256": "sha256:af93e90245704568d6efd0c5fb9f2e25c00afe064ccd5df217801886f186067f",
+  "rng_seed": 42,
+  "steps": 485,
+  "tick_rate_hz": 60,
+  "score": 1600,
+  "observed_hash": "sha256:f34589ccfe7189c1831fe7d99725c6319e5a75c074a4c83b395c21f2a2becaff",
+  "independent_replays": [
+    {
+      "trace_sha256": "sha256:de93f49f94d66a8d770be3cfc15da2c55924120283f8b2a9526e2a11544db1b0",
+      "observed_hash": "sha256:f34589ccfe7189c1831fe7d99725c6319e5a75c074a4c83b395c21f2a2becaff"
+    },
+    {
+      "trace_sha256": "sha256:de93f49f94d66a8d770be3cfc15da2c55924120283f8b2a9526e2a11544db1b0",
+      "observed_hash": "sha256:f34589ccfe7189c1831fe7d99725c6319e5a75c074a4c83b395c21f2a2becaff"
+    }
+  ],
+  "summary": {
+    "tick": 485,
+    "x": 25.375,
+    "y": 11,
+    "z": 9.375,
+    "vy": 0,
+    "w": 1.25,
+    "h": 3,
+    "d": 1.25,
+    "coinsCollected": 11,
+    "totalCoins": 12,
+    "activeCoins": [
+      {
+        "index": 5,
+        "x": 26,
+        "y": 6,
+        "z": 12
+      }
+    ],
+    "reachedGoal": true,
+    "firstGoalTick": 485,
+    "fellOutOfBounds": false,
+    "maxAltitudeY": 1,
+    "distToGoal": 2,
+    "grounded": true,
+    "solved": true
+  },
+  "events": [
+    [
+      49,
+      0,
+      false,
+      false
+    ],
+    [
+      56,
+      1,
+      false,
+      false
+    ],
+    [
+      80,
+      1,
+      true,
+      false
+    ],
+    [
+      95,
+      2,
+      true,
+      false
+    ],
+    [
+      119,
+      3,
+      true,
+      false
+    ],
+    [
+      122,
+      3,
+      false,
+      false
+    ],
+    [
+      146,
+      4,
+      false,
+      false
+    ],
+    [
+      148,
+      5,
+      false,
+      false
+    ],
+    [
+      149,
+      5,
+      true,
+      false
+    ],
+    [
+      156,
+      5,
+      false,
+      false
+    ],
+    [
+      174,
+      6,
+      false,
+      false
+    ],
+    [
+      183,
+      6,
+      true,
+      false
+    ],
+    [
+      206,
+      6,
+      false,
+      false
+    ],
+    [
+      210,
+      6,
+      true,
+      false
+    ],
+    [
+      211,
+      6,
+      false,
+      false
+    ],
+    [
+      220,
+      7,
+      false,
+      false
+    ],
+    [
+      246,
+      7,
+      true,
+      false
+    ],
+    [
+      267,
+      7,
+      false,
+      false
+    ],
+    [
+      298,
+      7,
+      true,
+      false
+    ],
+    [
+      315,
+      7,
+      false,
+      false
+    ],
+    [
+      329,
+      7,
+      true,
+      false
+    ],
+    [
+      337,
+      8,
+      true,
+      false
+    ],
+    [
+      357,
+      8,
+      false,
+      false
+    ],
+    [
+      366,
+      9,
+      false,
+      false
+    ],
+    [
+      395,
+      9,
+      true,
+      false
+    ],
+    [
+      402,
+      9,
+      false,
+      false
+    ],
+    [
+      418,
+      10,
+      false,
+      false
+    ],
+    [
+      440,
+      10,
+      true,
+      false
+    ],
+    [
+      454,
+      10,
+      false,
+      false
+    ],
+    [
+      482,
+      11,
+      false,
+      false
+    ],
+    [
+      485,
+      11,
+      true,
+      true
+    ]
+  ],
+  "render_method": "上游 Draw2D、Draw3D 和原版输入、墙体、角色、金币、关卡模块。按适配器初始坐标和额外金币启动，按原版顺序更新，每步比较角色位置、垂直速度、尺寸、金币数与所有剩余金币。未加载编辑器。",
+  "scope": "原版离屏选帧，无视频、无音轨。两轮独立启动 Chromium。",
+  "source_verification": {
+    "repo": "Sourdface/example-retro-3d",
+    "commit": "42542436a6e7a135725e159adb4c6e6032dce976",
+    "files": {
+      "LICENSE.md": "sha256:8f24b9bf2578e44b59323f91b7923491ef811c09288a9739bec3b7d96414dda9",
+      "index.html": "sha256:746b53c9587dfa4897cac3d9138d66de4b8e9ea5ec972fe4881ea6d3a571b7d8",
+      "src/coin.js": "sha256:6444ed7c6476440ad27c713bce0365b79f54cfb29e669ada4a11b4d729bc35af",
+      "src/collision.js": "sha256:610465e8247ae119b385140015714c7d201e6869072bf4ac21ffbfdd1c74b616",
+      "src/color.js": "sha256:c95ee38d60b38bce7a77d75f4844e753c27e125cf8db3fdb01bad2b80bbe0aa7",
+      "src/debug.js": "sha256:5a97dead64da88c1745378afa1c9e402cb83af1fe3cc743dde03a4c20828b41d",
+      "src/draw2d.js": "sha256:7053aafed53630e4269d5d728d2e0c516d744ef9d3de8771817b7dea3e52e56c",
+      "src/draw3d.js": "sha256:a3a005126ca4e05e25cf9c939b18c7f54e95ecc9b0d7f39b83157ab1a1d1a398",
+      "src/editor.js": "sha256:c280816aef974cc66e9ec21ec9fd7b954dc6228bb7c47e20eb7671a71ef6bf2e",
+      "src/geom.js": "sha256:19ef72684fa8b323828f7c682941e353d07906b5ca95d9316a7b0ee7069367f0",
+      "src/input.js": "sha256:6c6946e92386b63391966180f5affa65c76a799289e7cd8b92b8f2270309823e",
+      "src/level.js": "sha256:4469a2d9f37588a16ee7356f30f66a5778e7949c1382c3d01818d59bce3612c7",
+      "src/main.js": "sha256:78dcb66f8d81f3246b2bb97ef5309ed6c1ab7f79d40810b14519b9bbb292b8e1",
+      "src/player.js": "sha256:28d597ee492dd7a952a0615e0201bea315de210741a16878cdbfd2703ada5322",
+      "src/rand.js": "sha256:e267e415068232d537c0f9c9a0972902bbc7838ecb4de230d18dee7cda6191e0",
+      "src/util.js": "sha256:7bef2c202ed643dab279b9398baf8da4b5008ce03b21d0645b03558f869120d0",
+      "src/wall.js": "sha256:f46015cac2467d5f49c8399e7081cdb71e7a63608159b74e37cf586989e79e3b"
+    }
+  },
+  "client_capture": {
+    "runs": [
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 485,
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:de93f49f94d66a8d770be3cfc15da2c55924120283f8b2a9526e2a11544db1b0",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 12,
+            "sha256": "sha256:524e7cc0a1dd7debd90d601b5aa44626679a678453f89fd42ea324037b9b201b",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:94dba3a0805483a4f731a1b65af4ea7560e14d0e8365488dc45dbb6defe18ee1"
+          },
+          {
+            "n": 57,
+            "sha256": "sha256:75fe6ae351ca59e6422dfdcbada7cc060eba4c66e97782c91c0a8ad8bde782a7",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:09cd4ccec48a8f6cc7a465218050ac28df0fda8a752471b9025f525528adf610"
+          },
+          {
+            "n": 117,
+            "sha256": "sha256:16d4a075f7065f3dd7e78d161f1d149b5273846106e4320854391556b88985ad",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:c353e1163667aad92a1e38413d21a7c3e71dd2e39f5a8df167f8765b74ecdd56"
+          },
+          {
+            "n": 150,
+            "sha256": "sha256:9fd67ec2376fce813c94f9b764da71737d5df3e0d3c59f23a4037b56fce89a97",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:5fd922c1655ffb793ea24d2ab267bd4db6fda0f42da2286cf48326e7e8f63662"
+          },
+          {
+            "n": 176,
+            "sha256": "sha256:dea112144f49a612add720c9ac59675e6669cf584ebff08b24bb1c3122e7be87",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:b4e6760adaff1fed9eee6e12f269ded78561f65e59cddf15afe95675d1e16bde"
+          },
+          {
+            "n": 223,
+            "sha256": "sha256:4ce9e95e02a51dcf18cd9816384b2c7119b6b85112eea2c14a567edc43dc0e57",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:ab809c1e8505d3f6c69d2d35b1ee73b412c4a863f9412fcbbabe10ec0e3cd47c"
+          },
+          {
+            "n": 287,
+            "sha256": "sha256:dfcd69353ec2484b1827d8aebfdc6485de06cec8d0a6dbfafeeaabf652cc221d",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:5d4bac4ae2f1927d535bd666f1fd93a0dcec369b95c2babd1b54a17ab8359cfd"
+          },
+          {
+            "n": 340,
+            "sha256": "sha256:3df259c3456e654bb9fc5e2360e6ec5bdb39880c4343c4610edac8e80c6561cc",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:80b572e2a01b9282dda2b874b8d5648e8b6ded451a5136254ecf4e08051bb8e6"
+          },
+          {
+            "n": 372,
+            "sha256": "sha256:601bd409e6f8a1274e6c94d226a9ba31b6e8ddd9f3925a5effa4426a2b9dccff",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:6d10da397279b65b0ceb0f58ce881b92c60914aaef4c360911c5b8628906f0d6"
+          },
+          {
+            "n": 423,
+            "sha256": "sha256:2ebd44eea662017e4d2707406f45f9deae934f2db811b7eda3bf5550fd0b059b",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:8fe79a676681346fbbf0d9d1a1b3056b1fef35d199242b540585a81b5f182a78"
+          },
+          {
+            "n": 485,
+            "sha256": "sha256:80ed11b8eb35510dacb36d8342ae712ee34dd3f7491204c5e838049eaadd4e01",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:3a785593a2e22d60bf7318932d814bf75e7bc494b59726c5ae4e124be5c534c5"
+          }
+        ]
+      },
+      {
+        "chromium": "161.0.8219.4",
+        "steps": 485,
+        "all_steps_matched_reference": true,
+        "reference_trace_sha256": "sha256:de93f49f94d66a8d770be3cfc15da2c55924120283f8b2a9526e2a11544db1b0",
+        "warnings": [],
+        "requests": [],
+        "images": [
+          {
+            "n": 12,
+            "sha256": "sha256:524e7cc0a1dd7debd90d601b5aa44626679a678453f89fd42ea324037b9b201b",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:94dba3a0805483a4f731a1b65af4ea7560e14d0e8365488dc45dbb6defe18ee1"
+          },
+          {
+            "n": 57,
+            "sha256": "sha256:75fe6ae351ca59e6422dfdcbada7cc060eba4c66e97782c91c0a8ad8bde782a7",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:09cd4ccec48a8f6cc7a465218050ac28df0fda8a752471b9025f525528adf610"
+          },
+          {
+            "n": 117,
+            "sha256": "sha256:16d4a075f7065f3dd7e78d161f1d149b5273846106e4320854391556b88985ad",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:c353e1163667aad92a1e38413d21a7c3e71dd2e39f5a8df167f8765b74ecdd56"
+          },
+          {
+            "n": 150,
+            "sha256": "sha256:9fd67ec2376fce813c94f9b764da71737d5df3e0d3c59f23a4037b56fce89a97",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:5fd922c1655ffb793ea24d2ab267bd4db6fda0f42da2286cf48326e7e8f63662"
+          },
+          {
+            "n": 176,
+            "sha256": "sha256:dea112144f49a612add720c9ac59675e6669cf584ebff08b24bb1c3122e7be87",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:b4e6760adaff1fed9eee6e12f269ded78561f65e59cddf15afe95675d1e16bde"
+          },
+          {
+            "n": 223,
+            "sha256": "sha256:4ce9e95e02a51dcf18cd9816384b2c7119b6b85112eea2c14a567edc43dc0e57",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:ab809c1e8505d3f6c69d2d35b1ee73b412c4a863f9412fcbbabe10ec0e3cd47c"
+          },
+          {
+            "n": 287,
+            "sha256": "sha256:dfcd69353ec2484b1827d8aebfdc6485de06cec8d0a6dbfafeeaabf652cc221d",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:5d4bac4ae2f1927d535bd666f1fd93a0dcec369b95c2babd1b54a17ab8359cfd"
+          },
+          {
+            "n": 340,
+            "sha256": "sha256:3df259c3456e654bb9fc5e2360e6ec5bdb39880c4343c4610edac8e80c6561cc",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:80b572e2a01b9282dda2b874b8d5648e8b6ded451a5136254ecf4e08051bb8e6"
+          },
+          {
+            "n": 372,
+            "sha256": "sha256:601bd409e6f8a1274e6c94d226a9ba31b6e8ddd9f3925a5effa4426a2b9dccff",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:6d10da397279b65b0ceb0f58ce881b92c60914aaef4c360911c5b8628906f0d6"
+          },
+          {
+            "n": 423,
+            "sha256": "sha256:2ebd44eea662017e4d2707406f45f9deae934f2db811b7eda3bf5550fd0b059b",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:8fe79a676681346fbbf0d9d1a1b3056b1fef35d199242b540585a81b5f182a78"
+          },
+          {
+            "n": 485,
+            "sha256": "sha256:80ed11b8eb35510dacb36d8342ae712ee34dd3f7491204c5e838049eaadd4e01",
+            "size": [
+              128,
+              72
+            ],
+            "rgba_sha256": "sha256:3a785593a2e22d60bf7318932d814bf75e7bc494b59726c5ae4e124be5c534c5"
+          }
+        ]
+      }
+    ],
+    "bundle_sha256": "sha256:6c6b2eb8ddb2e1ef37b99129b6a2139bf17a80cdc652e1aac79274e08c7fb81d",
+    "driver_sha256": "sha256:3ece59de7746a0d51c6a51e9fdcadf56cecf5f703b0a96658ac3cc48866271a5"
+  },
+  "samples": {
+    "12": {
+      "tick": 12,
+      "x": 5.75,
+      "y": 14,
+      "z": 2.75,
+      "vy": 0,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 0,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 0,
+          "x": 9,
+          "y": 10,
+          "z": 9
+        },
+        {
+          "index": 1,
+          "x": 5,
+          "y": 2,
+          "z": 0
+        },
+        {
+          "index": 2,
+          "x": 16,
+          "y": 8,
+          "z": 0
+        },
+        {
+          "index": 3,
+          "x": 12,
+          "y": 12,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 7,
+          "x": 10.75,
+          "y": 4.75,
+          "z": 0.5
+        },
+        {
+          "index": 8,
+          "x": 15.75,
+          "y": 7.25,
+          "z": 1.25
+        },
+        {
+          "index": 9,
+          "x": 12.75,
+          "y": 11.5,
+          "z": 3
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 14,
+      "distToGoal": 21.436680013472234,
+      "grounded": true,
+      "solved": false
+    },
+    "57": {
+      "tick": 57,
+      "x": 8.875,
+      "y": 10.625000000000002,
+      "z": 8.25,
+      "vy": -0.2749999999999998,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 1,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 1,
+          "x": 5,
+          "y": 2,
+          "z": 0
+        },
+        {
+          "index": 2,
+          "x": 16,
+          "y": 8,
+          "z": 0
+        },
+        {
+          "index": 3,
+          "x": 12,
+          "y": 12,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 7,
+          "x": 10.75,
+          "y": 4.75,
+          "z": 0.5
+        },
+        {
+          "index": 8,
+          "x": 15.75,
+          "y": 7.25,
+          "z": 1.25
+        },
+        {
+          "index": 9,
+          "x": 12.75,
+          "y": 11.5,
+          "z": 3
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 10.625000000000002,
+      "distToGoal": 16.793320844907356,
+      "grounded": false,
+      "solved": false
+    },
+    "117": {
+      "tick": 117,
+      "x": 11.875,
+      "y": 11,
+      "z": 1.25,
+      "vy": 0,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 2,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 1,
+          "x": 5,
+          "y": 2,
+          "z": 0
+        },
+        {
+          "index": 2,
+          "x": 16,
+          "y": 8,
+          "z": 0
+        },
+        {
+          "index": 3,
+          "x": 12,
+          "y": 12,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 7,
+          "x": 10.75,
+          "y": 4.75,
+          "z": 0.5
+        },
+        {
+          "index": 8,
+          "x": 15.75,
+          "y": 7.25,
+          "z": 1.25
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 9.250000000000002,
+      "distToGoal": 16.875,
+      "grounded": true,
+      "solved": false
+    },
+    "150": {
+      "tick": 150,
+      "x": 14.75,
+      "y": 7,
+      "z": 0.875,
+      "vy": 0,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 5,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 1,
+          "x": 5,
+          "y": 2,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 7,
+          "x": 10.75,
+          "y": 4.75,
+          "z": 0.5
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 6.2500000000000036,
+      "distToGoal": 14.937892254263987,
+      "grounded": true,
+      "solved": false
+    },
+    "176": {
+      "tick": 176,
+      "x": 11.5,
+      "y": 2.2750000000000026,
+      "z": 0.875,
+      "vy": 0.02500000000000016,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 6,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 1,
+          "x": 5,
+          "y": 2,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 2.250000000000002,
+      "distToGoal": 17.400161637180272,
+      "grounded": false,
+      "solved": false
+    },
+    "223": {
+      "tick": 223,
+      "x": 6.375,
+      "y": 3.275,
+      "z": 0.375,
+      "vy": 0.325,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 7,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 1,
+      "distToGoal": 21.95449840010015,
+      "grounded": false,
+      "solved": false
+    },
+    "287": {
+      "tick": 287,
+      "x": 10.5,
+      "y": 9.275000000000002,
+      "z": 3.875,
+      "vy": 0.02500000000000016,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 7,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 6,
+          "x": 18,
+          "y": 14,
+          "z": 4
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 1,
+      "distToGoal": 16.658800226907097,
+      "grounded": false,
+      "solved": false
+    },
+    "340": {
+      "tick": 340,
+      "x": 17.125,
+      "y": 14,
+      "z": 4.25,
+      "vy": 0,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 8,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        },
+        {
+          "index": 11,
+          "x": 19.75,
+          "y": 9.5,
+          "z": 8
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 1,
+      "distToGoal": 10.900831390311476,
+      "grounded": true,
+      "solved": false
+    },
+    "372": {
+      "tick": 372,
+      "x": 20.375,
+      "y": 9.400000000000002,
+      "z": 6.75,
+      "vy": -0.09999999999999984,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 9,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 4,
+          "x": 24,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 1,
+      "distToGoal": 6.811066362912639,
+      "grounded": false,
+      "solved": false
+    },
+    "423": {
+      "tick": 423,
+      "x": 24.5,
+      "y": 9.325000000000003,
+      "z": 1.625,
+      "vy": 0.05000000000000016,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 10,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 10,
+          "x": 26.75,
+          "y": 12.25,
+          "z": 10.25
+        }
+      ],
+      "reachedGoal": false,
+      "firstGoalTick": null,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 1,
+      "distToGoal": 9.789184082445278,
+      "grounded": false,
+      "solved": false
+    },
+    "485": {
+      "tick": 485,
+      "x": 25.375,
+      "y": 11,
+      "z": 9.375,
+      "vy": 0,
+      "w": 1.25,
+      "h": 3,
+      "d": 1.25,
+      "coinsCollected": 11,
+      "totalCoins": 12,
+      "activeCoins": [
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        }
+      ],
+      "reachedGoal": true,
+      "firstGoalTick": 485,
+      "fellOutOfBounds": false,
+      "maxAltitudeY": 1,
+      "distToGoal": 2,
+      "grounded": true,
+      "solved": true
+    }
+  },
+  "verifier_sha256": "sha256:6348eeca83e6b421cd016ffb9933c6498f44143f815c17a36929ae31939cc6e2",
+  "render_entry_sha256": "sha256:b1cf3f467270f392dfd6adc463d4fd1a3be68238ebcd975bb6135a7baf3d92b0",
+  "license_text": "# The MIT License (MIT)\n\nCopyright © 2022 Brad K. Harms\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"
+}

@@ -1,0 +1,349 @@
+{
+  "id": "star-defender-alpha",
+  "game_id": "ext_js_star_defender",
+  "run_file": "submissions/runs/ext_js_star_defender_tas_high_score_seed99.json",
+  "run_sha256": "sha256:0d0d75a287ecdbd578f1cde44e68e826509ec13f9d52965dfbacc512179cbd85",
+  "source": "c4745992c071",
+  "full_commit": "c4745992c071a376ac28dedf9df85ebd9887efed",
+  "repo": "Mansour-ElCheikh/StarDefender-Alpha",
+  "license": "MIT",
+  "determinism_hash": "sha256:260538f5cba26b08fef47c7342b41857b45214897deb49bbe71e47eb318843de",
+  "observed_hash": "sha256:260538f5cba26b08fef47c7342b41857b45214897deb49bbe71e47eb318843de",
+  "dual_run_verified": true,
+  "passes": 2,
+  "identical_pngs": 10,
+  "total_pngs": 10,
+  "blocked_requests": 0,
+  "page_errors": 0,
+  "chromium": "161.0.8219.4",
+  "upstream_files": {
+    "LICENSE": "sha256:dd43b21060f42cde40aeb57b80b99ecd857722f3097a880b241f79410ad42e9a",
+    "types.ts": "sha256:7ea0dd362dca1946499ef48440965b1ae6a2654ef144569cce992161b561066f",
+    "constants.ts": "sha256:a6768c2a94b4bd5a4208e523a644b659a5ba814b201a232861a51180ac243b4f",
+    "public/gameConfig.json": "sha256:62361cfff179442bf08228ec54fbecd45980c9709afa64df202345e167f41830",
+    "public/levels.json": "sha256:76acd8fef9ef9d670a975be07f96faef87bd276590bb2dfb1d481b5636054898",
+    "src/config.ts": "sha256:3cc0b5239497f12639f4a64d74f66a2033db51f11e9fc8de9c3980618e2dc865",
+    "src/engine/Quadtree.ts": "sha256:74e0fb00f231c3edce44b37d4c214186adcaa81f306491d8e08beeb594e2f3c7",
+    "src/engine/objectPool.ts": "sha256:7cdd01507efa76aa697e0532a08934754ba1411a7348ba513e50585e78926ebf",
+    "engine/aiSystem.ts": "sha256:b30e1f997972955abdf8577311322c7442e5bf416b263156fe51b9a587c86478",
+    "engine/alienSystem.ts": "sha256:bc59b17e757b6332bc7bbeda025e4ff44af17567fec717c81f9a7318f676a6f1",
+    "engine/bossSystem.ts": "sha256:b4f3dcf83781860eb240a68062c45a9b86034a8bb21139d33d166ce8b0df451c",
+    "engine/bulletSystem.ts": "sha256:0dc63e511b10eb12ccc15c9da968d1c53ccda22b5aed4d2238568c270ac6fd9e",
+    "engine/collisionSystem.ts": "sha256:3d1390487f32ffa0a26cb0b4c5515f29b0bb248ea07216a1ef761ec7995e6d4c",
+    "engine/gameStateSystem.ts": "sha256:2a0b1abb4b26bd7c1d6dc87e5cd48142d6d34cceabcbee39d710b4b00326a676",
+    "engine/laserSystem.ts": "sha256:ed9da1a1610157ce9354af07c2d8abb1aa5dfd993a5697a84bfd6638d817a797",
+    "engine/particleSystem.ts": "sha256:533c9cbb99a957c3f7d8daa56bc56d7b2197cad706163a4ee468ae84f5685049",
+    "engine/playerSystem.ts": "sha256:d1040d1467d9e27a0728a573395942d655dd4cc247341ab034c15851867bc3aa",
+    "engine/powerUpSystem.ts": "sha256:62d708718645301f3032b34f6903c8815029a51c7350eeb900ce7a56fbf8fff5",
+    "engine/renderSystem.ts": "sha256:ad517e90996a05503afa0a48e614b618235886a3e1cbee9bb656ef96e141032c",
+    "engine/spawnerSystem.ts": "sha256:0473a180f4e19ca579e607435d804d7918a5ba6877ea0301216c82e37e4c7387",
+    "engine/ufoSystem.ts": "sha256:dc7808227d0f8b2dd6b6e85fa4036114475ef2b2e09671315ec7f03859d87d58"
+  },
+  "final_summary": {
+    "tick": 3780,
+    "score": 18000,
+    "lives": 4,
+    "waves_cleared": 3,
+    "wave_clear_ticks": {
+      "1": 1305,
+      "2": 2440,
+      "3": 3780
+    },
+    "kills": 150,
+    "ufos_killed": 2,
+    "shots_fired": 189,
+    "hits": 152,
+    "deaths": 0,
+    "powerups_collected": {
+      "shield": 0,
+      "rapidFire": 1,
+      "spreadShot": 0,
+      "tripleShot": 1,
+      "laser": 0,
+      "specialCrate": 0
+    },
+    "ptr": 3780
+  },
+  "stills": [
+    {
+      "n": 140,
+      "path": "gallery/star-defender-alpha/000140.png",
+      "sha256": "sha256:4a5cffdeb86bbe5cc2caee55687257f38040728d2f8a090ba7f46b3d6df69082",
+      "pixel_sha256": "sha256:03c7550592e36f1653e747704cc14ac00486dcef96c08797f0ea9344d3b6cc7e",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 25.67,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 140,
+        "level": 1,
+        "status": "playing",
+        "score": 0,
+        "lives": 4,
+        "aliens": 50,
+        "playerBullets": 2,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 0,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 0
+      }
+    },
+    {
+      "n": 320,
+      "path": "gallery/star-defender-alpha/000320.png",
+      "sha256": "sha256:6805e7f5ac6a79fc4746818e4af0d16669cd8ee1c22d03c44648f279b74c222c",
+      "pixel_sha256": "sha256:8746291dae73901d8cd15ac08a2b5ded76d64768a50ce5123cbdb601f554a2e2",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 23.54,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 320,
+        "level": 1,
+        "status": "playing",
+        "score": 1200,
+        "lives": 4,
+        "aliens": 39,
+        "playerBullets": 1,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 83,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 0
+      }
+    },
+    {
+      "n": 915,
+      "path": "gallery/star-defender-alpha/000915.png",
+      "sha256": "sha256:7f5956da42bbd99cbaeb090642165b72cd3ba7f25e0227b667ca57821f453971",
+      "pixel_sha256": "sha256:335b02ae5bee57f6cbee6b83b91e58a6be1b62a784447d3a1f9fa3bc7fa6601e",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 14.39,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 915,
+        "level": 1,
+        "status": "playing",
+        "score": 4450,
+        "lives": 4,
+        "aliens": 13,
+        "playerBullets": 1,
+        "alienBullets": 1,
+        "ufos": 1,
+        "powerUps": 0,
+        "particles": 33,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 0
+      }
+    },
+    {
+      "n": 1020,
+      "path": "gallery/star-defender-alpha/001020.png",
+      "sha256": "sha256:e88d885700bcd48ca80f53e9a30056194b5e7da604e0cf93466d3a65c2be433e",
+      "pixel_sha256": "sha256:61c97dfd4ce86c2fa78bf948421da627e38566e0ad8233a6ea9b3a0fc0bfd374",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 13.5,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 1020,
+        "level": 1,
+        "status": "playing",
+        "score": 5350,
+        "lives": 4,
+        "aliens": 9,
+        "playerBullets": 0,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 1,
+        "particles": 45,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 0
+      }
+    },
+    {
+      "n": 1180,
+      "path": "gallery/star-defender-alpha/001180.png",
+      "sha256": "sha256:56c45d8bf6266c7bb1fc5184c0693f7578f4b883270ae3ad12c0dd063221cfed",
+      "pixel_sha256": "sha256:fc6cc8f0b1c4f118696d4deea1fb91e77332634696ca5fd254d4c04cbca717bf",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 12.13,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 1180,
+        "level": 1,
+        "status": "playing",
+        "score": 5800,
+        "lives": 4,
+        "aliens": 6,
+        "playerBullets": 6,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 60,
+        "tripleShot": true,
+        "rapidFire": false,
+        "wavesCleared": 0
+      }
+    },
+    {
+      "n": 1850,
+      "path": "gallery/star-defender-alpha/001850.png",
+      "sha256": "sha256:52cf7da6da4acb0001fa6b8b3b269cdf0348168bcda31adab39484369e7bba6f",
+      "pixel_sha256": "sha256:6ddab4c329766302d17b659a4bd6c27fffd1b0334efcddb894589bd9c5128e4d",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 21.0,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 1850,
+        "level": 2,
+        "status": "playing",
+        "score": 9000,
+        "lives": 4,
+        "aliens": 28,
+        "playerBullets": 2,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 39,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 1
+      }
+    },
+    {
+      "n": 2900,
+      "path": "gallery/star-defender-alpha/002900.png",
+      "sha256": "sha256:d4775b1bcd94279bda9c469c45074b4d745bfc0c40b339ee9fbe2e99479c6c25",
+      "pixel_sha256": "sha256:a48369cbe3804a208866ff8e15b12a01e4385738b3dc6086b96b194122e8c8b4",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 25.18,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 2900,
+        "level": 3,
+        "status": "playing",
+        "score": 13350,
+        "lives": 4,
+        "aliens": 39,
+        "playerBullets": 1,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 67,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 2
+      }
+    },
+    {
+      "n": 3360,
+      "path": "gallery/star-defender-alpha/003360.png",
+      "sha256": "sha256:a7ad429aa7acd42520787049d36f80e717c7b6841b3107374ae4b350c5dbc40a",
+      "pixel_sha256": "sha256:cf041fc8c6b3ffa2802322bce4ae733327a4b724e6d98fc4fa46a95685fd7c3c",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 18.13,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 3360,
+        "level": 3,
+        "status": "playing",
+        "score": 15800,
+        "lives": 4,
+        "aliens": 16,
+        "playerBullets": 2,
+        "alienBullets": 1,
+        "ufos": 1,
+        "powerUps": 0,
+        "particles": 40,
+        "tripleShot": false,
+        "rapidFire": false,
+        "wavesCleared": 2
+      }
+    },
+    {
+      "n": 3775,
+      "path": "gallery/star-defender-alpha/003775.png",
+      "sha256": "sha256:5a9d0c162e557ed955020ac39a30086fabc5ad1284c54ede1881aae701044854",
+      "pixel_sha256": "sha256:4deaa9aa14f7dd3d911481d8c42deed7719ea24c1ae76d229542c56b902cbab0",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 8.8,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 3775,
+        "level": 3,
+        "status": "playing",
+        "score": 18000,
+        "lives": 4,
+        "aliens": 1,
+        "playerBullets": 2,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 72,
+        "tripleShot": false,
+        "rapidFire": true,
+        "wavesCleared": 2
+      }
+    },
+    {
+      "n": 3780,
+      "path": "gallery/star-defender-alpha/003780.png",
+      "sha256": "sha256:e5f4f758f1121027146cd014b2618001397dd9d05c249750a241177c42e3ba63",
+      "pixel_sha256": "sha256:d3e5b2fb70572e0b0fcf10fcab2be3782c5d7b00ea0edaf023d29131766e7282",
+      "size": [
+        800,
+        600
+      ],
+      "stddev": 8.11,
+      "pass0_eq_pass1": true,
+      "facts": {
+        "tick": 3780,
+        "level": 3,
+        "status": "levelComplete",
+        "score": 18000,
+        "lives": 4,
+        "aliens": 0,
+        "playerBullets": 2,
+        "alienBullets": 1,
+        "ufos": 0,
+        "powerUps": 0,
+        "particles": 83,
+        "tripleShot": false,
+        "rapidFire": true,
+        "wavesCleared": 3
+      }
+    }
+  ]
+}

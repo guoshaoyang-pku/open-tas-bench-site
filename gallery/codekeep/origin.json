@@ -1,0 +1,663 @@
+{
+  "run_file": "submissions/runs/ext_js_codekeep_act1_s99_tas.json",
+  "run_sha256": "sha256:730384a894b82ce53a2266f84d10531660f2cd4ba6f0dca722ca5148b4ff97e7",
+  "game_id": "ext_js_codekeep",
+  "source": "e3407129459d120c73becce13536aa4be405e0f5",
+  "actions_sha256": "sha256:a4f7adb286e4bea2c66433713887896ea9c986c3c39735dc85caa7c0d0aea2c7",
+  "determinism_hash": "sha256:0ad6efd18ef40eb5d85f2f93adb615d7f1938903cbea9d59149b40659f5a9c53",
+  "trace_sha256": "sha256:0a3bfbfe2f88d9b094f04b9e74280cd7f1c814e65be109007bd891de8a499165",
+  "observed_hash": "sha256:0ad6efd18ef40eb5d85f2f93adb615d7f1938903cbea9d59149b40659f5a9c53",
+  "terminal": {
+    "cleared": true,
+    "termination_reason": "boss_defeated",
+    "nodes_cleared": 12,
+    "elites_defeated": 2,
+    "total_kills": 33,
+    "total_turns": 47,
+    "cards_played": 154,
+    "emplacements_placed": 13,
+    "final_gate_hp": 58,
+    "gate_max_hp": 70,
+    "deck_size": 20,
+    "relics_count": 2,
+    "relics": [
+      "living_wall",
+      "watchers_eye"
+    ],
+    "fragments": 165
+  },
+  "runId": "run-1700000000000-741823787",
+  "repository": "https://github.com/tooyipjee/codekeep",
+  "upstream_commit": "e3407129459d120c73becce13536aa4be405e0f5",
+  "tree_sha256": "sha256:c7d977811afac9258a64b2c6952587a4b89a20d9f1d4c7ebad5aa2c27fcc81d3",
+  "verified_blob_count": 90,
+  "source_files": {
+    "packages/cli/src/components/CardHand.tsx": "sha256:28585b53b52e1a18a649b60de410f2baeb2e11a34762b8b154336f81cf51d781",
+    "packages/cli/src/components/CardReward.tsx": "sha256:61ffc07da691593c2988de7bf9f071829a5a8f7c6f2d15f0ad4335dbe9f1ba76",
+    "packages/cli/src/components/CombatGrid.tsx": "sha256:66347450893695b9f9f6b2b8896b253884149ff966c62ca3123f8fc1e6c9d929",
+    "packages/cli/src/components/CombatView.tsx": "sha256:ec674bb4d4bc06fae4a3b9a9b4aa23d072adbfdc53740ff2a9831ce53343d523",
+    "packages/cli/src/components/MapView.tsx": "sha256:a86bd43a95dd1e1111d098a432322e1ff127d7f83316e41a2aa9b74c8f78503f",
+    "packages/cli/src/components/ShopView.tsx": "sha256:d3bc24d76d2c6c57084c92b603e28a6440375b096ca7574a868ae52f8f2c03f5",
+    "packages/server/src/engine/bosses.ts": "sha256:3f5fa883aab8a43d6f5b1117fc8ad49a0c358f81b9d23f62ec18450158a0b272",
+    "packages/server/src/engine/combat.ts": "sha256:215b3bd59051713071c1c87bb2c3c626b7fc1ab0fc0638eb5f9b6072cf4856d4",
+    "packages/server/src/engine/deck.ts": "sha256:cf625bb52fe1ed51bced1402a0e2ce0380303d52c8823785283d547252de1870",
+    "packages/server/src/engine/difficulty.ts": "sha256:28a2670d57ac7532696dbc50f63031ba3cb1ab5ed64965cb8a132f301cc5162f",
+    "packages/server/src/engine/emplacements.ts": "sha256:4f9caad24d537831d8ef26a9e356c171896dab76d32c9ea7b095f8cefe0ba7f2",
+    "packages/server/src/engine/encounters.ts": "sha256:a0edb5811f47ff063c65b6a7c5dffdeedcbdd4d1ed210f655a7e7fb6d25ee065",
+    "packages/server/src/engine/enemies.ts": "sha256:41f3ba19b4b2235d46771d763477875ead7a3bfbfca0659a8fb07c81e6a8ef09",
+    "packages/server/src/engine/map.ts": "sha256:74ac90e2e3b0472c420416caca59c7daea75443c60ad8b773700ee64815f66dc",
+    "packages/server/src/engine/relics.ts": "sha256:7f68f49a4382a71d1d040d49716ce6d62a5c426c330ba633574f7c3b3e796106",
+    "packages/server/src/engine/rewards.ts": "sha256:38b724e1f40ab63ee94ba3b3754eeb67be8bc8557090c4a402904c8c38701d4b",
+    "packages/server/src/engine/rng.ts": "sha256:8ed2f578471eee6acd860715cd65b6bd4f54494e7684e597fcc01e789d500613",
+    "packages/server/src/engine/run.ts": "sha256:c55231b2c03892e0baefb8dca59b20d70e80550b2a3ce5a6c01183b8dad004be",
+    "packages/server/src/engine/shop.ts": "sha256:097f64c62d5a151b49f48b2c9e5311e37c275d8ff06870656e00f814be55c63e",
+    "packages/server/src/engine/status.ts": "sha256:5eb669762fd53317aa425b99d1c1a3327bc80723511f104a2e566155ec0a3afa",
+    "packages/shared/src/constants.ts": "sha256:0e0e2623578f5fce19111a13b8fa9b5bed473ca07c03e5dbcba3309d3ca2ce7b",
+    "packages/shared/src/index.ts": "sha256:b424dde08bf00694a56e27b81609591ffec256527e3008876c73c8f60bf7b739",
+    "packages/shared/src/narrative/dialogue.ts": "sha256:dcb64b83e4fb0b6b59b8d7c889ea1a0f6d70fefa2e942d423ee8d53243fd387a",
+    "packages/shared/src/narrative/lore.ts": "sha256:c06fded9f7cbcbd05e7377c051e58a1d6b87b6c810d9dce76914ba651be699cb",
+    "packages/shared/src/types.ts": "sha256:df5b885e810172ccb2df4800699590fe73d6bcbdab18762a9282b4518911e707"
+  },
+  "adapter_files": {
+    "adapter.mjs": "sha256:f0b862110fba77ba3d0f12cea910aa53ede16836260049220cce1601532fa16d"
+  },
+  "dependencies": {
+    "@xterm/xterm": "5.5.0",
+    "chalk": "5.6.2",
+    "ink": "6.8.0",
+    "react": "19.2.4"
+  },
+  "build_files": {
+    "keep.html": "sha256:e9ec3002dea3e7bc2f71e213c49dc21bc457ecee084cb8e2285f9d110c9a5941",
+    "xterm.css": "sha256:ba8e6985669488981ccf40c0cefe3aba80722cb6c92de7ad628b0bd717faf2b6",
+    "xterm.js": "sha256:1f991ac3b4b283ebf96e60ae23a00a52765dd3a2e46fa6fdda9f1aab032f7495"
+  },
+  "license": "MIT License\n\nCopyright (c) 2025 Jason Too\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "renderer": "MapView / CombatView / CardReward / ShopView · Ink 6.8.0 · xterm.js 5.5.0",
+  "method": "按提交顺序驱动同版引擎，固定创建时间并重置卡牌和敌人计数器。核对节点可达性、手牌位置、奖励候选、购物、城门、击杀及全部终局指标。Ink renderToString 的 ANSI 输出交给 xterm.js，逐行回读核对可见文本。没有调用服务端连接、重画棋盘或拼接图片。",
+  "frames": [
+    {
+      "n": 0,
+      "sha256": "sha256:f5e308ce23ebd36a6160fc2eb7e717d7aa9e107a752db9c743668954fade2574",
+      "size": [
+        532,
+        693
+      ],
+      "view": "MapView",
+      "ansi_sha256": "sha256:f72d8f1d895c9eb23a79ce97d8988d4204d584b6193b635a9abb2921a2664366",
+      "rgb_sha256": "sha256:ca40ae8be648059b1469be055fad57d792791162e44ead60525c9c3d7e05e86e",
+      "state": {
+        "n": 0,
+        "hash": "sha256:7e8d39c3907a96719d1bac18475b8d2b9daa0e111cc5e72913285a0ad54434be",
+        "node": null,
+        "gate": 70,
+        "max": 70,
+        "fragments": 0,
+        "deck": 10,
+        "relics": [],
+        "cleared": false,
+        "nodes": 0,
+        "elites": 0,
+        "kills": 0
+      },
+      "display_text_sha256": "sha256:2c761b4efcc280ac12f9d97491acb16a4b6271224b786e0ec09e4f2cf163b08a"
+    },
+    {
+      "n": 1,
+      "sha256": "sha256:1ea7288724cddb6f3bb41bc53e951a39f651a62a2a43b47df9d36fe3c2be1963",
+      "size": [
+        1044,
+        588
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:80651a5ba7ad824d5f07dc5bbdaf9108a0101a77e5432108a5f1b1ed8ec4b838",
+      "rgb_sha256": "sha256:778af5b41af58ae84181db2fe9d99fffae6e6259d2ac84e446cd8681766f1e95",
+      "state": {
+        "n": 1,
+        "hash": "sha256:642e50cd32d9c0f948bbe9d5ec564b57982bc7f6ec47dac65a1fc62b2b3c75ad",
+        "node": "node-1-0-1",
+        "gate": 70,
+        "max": 70,
+        "turn": 1,
+        "resolve": 3,
+        "block": 0,
+        "fragments": 0,
+        "deck": 10,
+        "relics": [],
+        "enemies": [
+          [
+            0,
+            "wisp",
+            8
+          ],
+          [
+            1,
+            "wisp",
+            8
+          ],
+          [
+            2,
+            "hollow",
+            18
+          ],
+          [
+            3,
+            "wisp",
+            8
+          ],
+          [
+            4,
+            "wisp",
+            8
+          ]
+        ],
+        "action": {
+          "i": 0,
+          "kind": "node",
+          "nodeId": "node-1-0-1",
+          "nodeType": "combat"
+        },
+        "cleared": false,
+        "nodes": 0,
+        "elites": 0,
+        "kills": 0,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:cda64623c25a20bd0120abcffbfaf077aac823ff36d52bf3e1c2c8bd9adafe38"
+    },
+    {
+      "n": 37,
+      "sha256": "sha256:ef80d2805a5d19749f5fcac1cb14245bb09b718a984094bfa5f6b2a9b96f3c17",
+      "size": [
+        1044,
+        315
+      ],
+      "view": "CardReward",
+      "ansi_sha256": "sha256:2dc0a1c93578eff6da667eecb8ccef88a85c0ffcb50d6a6b14c7e9e35822c0cd",
+      "rgb_sha256": "sha256:f83d9d5b2b975c7aad1395547c225e09ee88c0ad921429f62b672aa0db380cbd",
+      "state": {
+        "n": 37,
+        "hash": "sha256:f5da2945579305dc02c08ab89eb4474f9f10443187a318d2c5c591dc54cd8b13",
+        "node": "node-1-1-1",
+        "gate": 70,
+        "max": 70,
+        "fragments": 30,
+        "deck": 11,
+        "relics": [],
+        "action": {
+          "i": 36,
+          "kind": "end_turn"
+        },
+        "cleared": false,
+        "nodes": 2,
+        "elites": 0,
+        "kills": 7
+      },
+      "display_text_sha256": "sha256:8e71c9facd31356cdbe134fd27997b2531efafabc596691e6c3bd2e51adcf6e2"
+    },
+    {
+      "n": 49,
+      "sha256": "sha256:a6f39d6f3680dd8693874e5b86666e9f109dc8035cf866bf007c40b7d65ed143",
+      "size": [
+        1044,
+        672
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:fe44ccf51c30e49e8b314119e1cc536fddf7e5bee34188194709a3c9fd3f0ec0",
+      "rgb_sha256": "sha256:017104413f10ae890a58aeaef5ea1589c4c75632c41475a17ec54d108b090aa8",
+      "state": {
+        "n": 49,
+        "hash": "sha256:9df3319e6f505d0cbdf46194a261804192d2b03118208f6861d8d62b954e56b2",
+        "node": "node-1-2-0",
+        "gate": 68,
+        "max": 70,
+        "turn": 3,
+        "resolve": 2,
+        "block": 0,
+        "fragments": 30,
+        "deck": 12,
+        "relics": [],
+        "enemies": [
+          [
+            1,
+            "wisp",
+            8
+          ],
+          [
+            2,
+            "wisp",
+            8
+          ]
+        ],
+        "action": {
+          "i": 48,
+          "kind": "play",
+          "cardIndex": 4,
+          "cardId": "watchtower",
+          "targetColumn": 1,
+          "asEmplace": true
+        },
+        "cleared": false,
+        "nodes": 2,
+        "elites": 0,
+        "kills": 10,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:aaec71fa6156e5295bbca03eafffcf26faba375571cf057f1c7418e42342876f"
+    },
+    {
+      "n": 72,
+      "sha256": "sha256:42d6ee1924e99beb30a69cc507e81c62778964c82d1eacfb8f294617d2a5b059",
+      "size": [
+        1044,
+        630
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:577592d40a8a8eb2443db06033f994753549f26753db592c88df1fff0fd18d38",
+      "rgb_sha256": "sha256:80b979fbd9f38847f936b0f5ac13c1d77efd6edd4cd453fff81decb3df9f04fe",
+      "state": {
+        "n": 72,
+        "hash": "sha256:9e3d9d0e269eb89e21738999860dfc252246d0b0c143386ad9c147ee177606c2",
+        "node": "node-1-4-1",
+        "gate": 70,
+        "max": 70,
+        "turn": 1,
+        "resolve": 2,
+        "block": 0,
+        "fragments": 60,
+        "deck": 14,
+        "relics": [],
+        "enemies": [
+          [
+            0,
+            "hollow",
+            18
+          ],
+          [
+            1,
+            "hollow",
+            18
+          ],
+          [
+            3,
+            "hollow",
+            18
+          ],
+          [
+            4,
+            "hollow",
+            18
+          ]
+        ],
+        "action": {
+          "i": 71,
+          "kind": "play",
+          "cardIndex": 3,
+          "cardId": "watchtower",
+          "targetColumn": 0,
+          "asEmplace": true
+        },
+        "cleared": false,
+        "nodes": 4,
+        "elites": 0,
+        "kills": 15,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:59ea9940956aaf8e3a6fa244e888362840a0176d97efa4dacaee653a89e97ce1"
+    },
+    {
+      "n": 108,
+      "sha256": "sha256:4acab07f96971849662a6d4135ed18fde9ca17e4e4b7d8d4eaa38fb667791acf",
+      "size": [
+        1044,
+        336
+      ],
+      "view": "ShopView",
+      "ansi_sha256": "sha256:0ae418175c0257ff1ad51607a896f7b3f5774fe46f53b780974f18ffcf83ff2c",
+      "rgb_sha256": "sha256:a9e07e45e2965be4e53e3d76f9054cf934727f871de15a4ee9e6829023064d7d",
+      "state": {
+        "n": 108,
+        "hash": "sha256:646515bbec103a5544a50179dd97831f5c380be877c9ce20be3bf6939af4ce40",
+        "node": "node-1-5-1",
+        "gate": 68,
+        "max": 70,
+        "fragments": 90,
+        "deck": 15,
+        "relics": [
+          "living_wall"
+        ],
+        "action": {
+          "i": 107,
+          "kind": "node",
+          "nodeId": "node-1-5-1",
+          "nodeType": "shop"
+        },
+        "cleared": false,
+        "nodes": 6,
+        "elites": 1,
+        "kills": 19
+      },
+      "display_text_sha256": "sha256:94eab112a0caa203979c2cc782ef4b9780d13d58ddf34089b2061d241ebefb85"
+    },
+    {
+      "n": 110,
+      "sha256": "sha256:2133bf8b71b4cc45df39eb22545b1404a0009f99aa712d467869d36468c8dd41",
+      "size": [
+        1044,
+        336
+      ],
+      "view": "ShopView",
+      "ansi_sha256": "sha256:1ae6332c756b9b0e49b777512d8420f9aaabf2e00c4e2468764e0af6f8f54cf0",
+      "rgb_sha256": "sha256:fbfc9c1129c6fcd94c8f8847eb2928d7f6cb097b5063037ef446dd1f82544d05",
+      "state": {
+        "n": 110,
+        "hash": "sha256:af7e7d74b663b38a2b019fdc375e14180422718ed950d260d6c6244a9bf2867c",
+        "node": "node-1-6-1",
+        "gate": 68,
+        "max": 70,
+        "fragments": 40,
+        "deck": 16,
+        "relics": [
+          "living_wall"
+        ],
+        "action": {
+          "i": 109,
+          "kind": "node",
+          "nodeId": "node-1-6-1",
+          "nodeType": "shop"
+        },
+        "cleared": false,
+        "nodes": 7,
+        "elites": 1,
+        "kills": 19
+      },
+      "display_text_sha256": "sha256:a29588a7c1e57cf7f235b4d055031e571338e04f4d724e7b29926fa2b7d7bf47"
+    },
+    {
+      "n": 142,
+      "sha256": "sha256:194bd9b96280f938151a8849f79596217e02ea08470f1d3263ee696c6385d750",
+      "size": [
+        1044,
+        651
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:b6a27979e2f9b9b7282eb11a39cafa47dd956ff430819ac1739322f59dfe6465",
+      "rgb_sha256": "sha256:8000538aa561c2836e9a9047715695755c85ea66225959f5f7af9fc41a330d6f",
+      "state": {
+        "n": 142,
+        "hash": "sha256:6b37bbbf683e4b687f0dafe09f816f81f7eb6c749b602e196f2ba52ceba300f1",
+        "node": "node-1-8-1",
+        "gate": 70,
+        "max": 70,
+        "turn": 3,
+        "resolve": 2,
+        "block": 0,
+        "fragments": 55,
+        "deck": 17,
+        "relics": [
+          "living_wall"
+        ],
+        "enemies": [
+          [
+            2,
+            "shade",
+            22
+          ],
+          [
+            4,
+            "shade",
+            22
+          ]
+        ],
+        "action": {
+          "i": 141,
+          "kind": "play",
+          "cardIndex": 5,
+          "cardId": "spike_trap",
+          "targetColumn": 2,
+          "asEmplace": true
+        },
+        "cleared": false,
+        "nodes": 8,
+        "elites": 1,
+        "kills": 22,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:7f85d62e4830fc5c976ff1532b40079515f159f6cbb75e70bad24ed336e5035f"
+    },
+    {
+      "n": 196,
+      "sha256": "sha256:3487ac514c8d21041301d748d34e7c8afe5add9eb02ba03db87cb1de13e96b46",
+      "size": [
+        1044,
+        630
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:270591f5682b072335475a9d68588350bfaa03fd1aa5860cd164d5cef8ad5e9f",
+      "rgb_sha256": "sha256:e4acdfc10a5b69609b976d80c061bf94becf549fdfe6aa16358c8c91c537a3fb",
+      "state": {
+        "n": 196,
+        "hash": "sha256:bfe2339dd1ad191f05dd5ab1b0de9a4fd949cf8676930f25c98cfb8ed85b4785",
+        "node": "node-1-11-3",
+        "gate": 66,
+        "max": 70,
+        "turn": 1,
+        "resolve": 0,
+        "block": 8,
+        "fragments": 115,
+        "deck": 20,
+        "relics": [
+          "living_wall",
+          "watchers_eye"
+        ],
+        "enemies": [
+          [
+            2,
+            "boss_suture",
+            60
+          ]
+        ],
+        "action": {
+          "i": 195,
+          "kind": "play",
+          "cardIndex": 4,
+          "cardId": "watchtower",
+          "targetColumn": 1,
+          "asEmplace": true
+        },
+        "cleared": false,
+        "nodes": 11,
+        "elites": 2,
+        "kills": 29,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:f748dc3af4180f4210d01c23e3b63bb8598a19516cd135b133edc8fd24d9c898"
+    },
+    {
+      "n": 218,
+      "sha256": "sha256:c2734c711a55145f433da1a8d045423596857538d3a89724eacfb27843f315e3",
+      "size": [
+        1044,
+        672
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:fa9fee8c240a6810f3b31150cecf1fdc3e2064079f795c57d1de3b0820e861c8",
+      "rgb_sha256": "sha256:09f058838f2ba2ed301886e2bf212fd83a98f401a9ca6666787b1aa909fbc395",
+      "state": {
+        "n": 218,
+        "hash": "sha256:6091322df6c347ee8b4185540b6672ca56fe7a6b7b5d69098e61cb27c8db7732",
+        "node": "node-1-11-3",
+        "gate": 70,
+        "max": 70,
+        "turn": 6,
+        "resolve": 2,
+        "block": 0,
+        "fragments": 115,
+        "deck": 20,
+        "relics": [
+          "living_wall",
+          "watchers_eye"
+        ],
+        "enemies": [
+          [
+            0,
+            "wisp",
+            8
+          ],
+          [
+            1,
+            "wisp",
+            8
+          ],
+          [
+            2,
+            "boss_suture",
+            11
+          ]
+        ],
+        "action": {
+          "i": 217,
+          "kind": "play",
+          "cardIndex": 2,
+          "cardId": "watchtower",
+          "targetColumn": 0,
+          "asEmplace": true
+        },
+        "cleared": false,
+        "nodes": 11,
+        "elites": 2,
+        "kills": 30,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:db20e5fde0b471117b6aded1109c2bf709d597d4c5b0d1bd28227b02fdfc637d"
+    },
+    {
+      "n": 223,
+      "sha256": "sha256:087832dd94a80b45cc5cbbc9d66a93d2cafb307e19fb37baa9c7e90084a3c910",
+      "size": [
+        1044,
+        672
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:4340f4e974475008669986dc8fecbdfb58c8f783b1634670d25479f597fbb39e",
+      "rgb_sha256": "sha256:6629412f2b543a34954e60d48e1c6f1bd30e99d0cbccf8b9fcce1589dece72ae",
+      "state": {
+        "n": 223,
+        "hash": "sha256:30c976e968596ff846a7c9e35b1c594279c089e79c3ba6ad5ca5c926e9948db6",
+        "node": "node-1-11-3",
+        "gate": 70,
+        "max": 70,
+        "turn": 7,
+        "resolve": 1,
+        "block": 3,
+        "fragments": 115,
+        "deck": 20,
+        "relics": [
+          "living_wall",
+          "watchers_eye"
+        ],
+        "enemies": [
+          [
+            2,
+            "boss_suture",
+            8
+          ]
+        ],
+        "action": {
+          "i": 222,
+          "kind": "play",
+          "cardIndex": 4,
+          "cardId": "ember",
+          "targetColumn": 0,
+          "asEmplace": false
+        },
+        "cleared": false,
+        "nodes": 11,
+        "elites": 2,
+        "kills": 32,
+        "outcome": "undecided"
+      },
+      "display_text_sha256": "sha256:cac17212813c95d835ba7e8511e3c3bb25c19c5da9778e0b137285423a47cae4"
+    },
+    {
+      "n": 225,
+      "sha256": "sha256:19713cdef051854ee8e7541e70910c26a444e0b79085f639957a1a9b4ff52729",
+      "size": [
+        1044,
+        588
+      ],
+      "view": "CombatView",
+      "ansi_sha256": "sha256:a1143739d03d47f6cd94ff1a53f54a1fefd483710e13457caffe5c9e0c0e5798",
+      "rgb_sha256": "sha256:9ea055d54e2b5c4c5e647044567b7e83ad0832d31152c4a16ddc3b37b8e9b66b",
+      "state": {
+        "n": 225,
+        "hash": "sha256:b50d633efb1d7e928080b4aa4b619d2f7699e57803d52e1d57f5c3a8113770c9",
+        "node": "node-1-11-3",
+        "gate": 58,
+        "max": 70,
+        "turn": 8,
+        "resolve": 0,
+        "block": 3,
+        "fragments": 165,
+        "deck": 20,
+        "relics": [
+          "living_wall",
+          "watchers_eye"
+        ],
+        "enemies": [],
+        "action": {
+          "i": 224,
+          "kind": "end_turn"
+        },
+        "cleared": true,
+        "nodes": 12,
+        "elites": 2,
+        "kills": 33,
+        "outcome": "win"
+      },
+      "display_text_sha256": "sha256:a5239a8150826c43e84ffc35f2fac8f3db9e1503222070f5b246bb35dc9af1d0"
+    }
+  ],
+  "frame_index": "completed input count",
+  "coverage": "game",
+  "capture": "selected stills",
+  "score": 3765,
+  "actions": 225,
+  "seed": 99,
+  "steps": 225,
+  "runs": [
+    {
+      "browser": "161.0.8219.4",
+      "viewport": [
+        1120,
+        850
+      ],
+      "steps": 226,
+      "state_sha256": "sha256:a455a28f27a276fe2b5b4f84af94c41c868595d10d06538f7b61a8196d13f0ad",
+      "screens_sha256": "sha256:948191635a5eaf11e44171c450088dd03aea2634f3778e14dc61e50a3283bcf8",
+      "errors": [],
+      "external": []
+    },
+    {
+      "browser": "161.0.8219.4",
+      "viewport": [
+        1120,
+        850
+      ],
+      "steps": 226,
+      "state_sha256": "sha256:a455a28f27a276fe2b5b4f84af94c41c868595d10d06538f7b61a8196d13f0ad",
+      "screens_sha256": "sha256:948191635a5eaf11e44171c450088dd03aea2634f3778e14dc61e50a3283bcf8",
+      "errors": [],
+      "external": []
+    }
+  ],
+  "verification": {
+    "all_states_equal": true,
+    "all_selected_png_equal": true,
+    "matching_leaderboard_digest": true,
+    "unique_rgb": true,
+    "hash_basis": "sha256(JSON.stringify({runId,metrics,finalScore,actionsSha}))",
+    "unmodified_adapter_replay_identical": true,
+    "terminal_text_readback": true
+  }
+}

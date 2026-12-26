@@ -1,0 +1,626 @@
+{
+  "id": "triqui-walljump",
+  "title": "Triqui · Wall Jumps",
+  "genre": "平台跳跃 · 蹬墙",
+  "description": "蓝框先落到井底，再在两壁间来回蹬跳。最后一次先沿右墙滑落，离墙后才向左起跳，刚好踩住左墙边缘。",
+  "result": "305 步登顶　·　蹬墙 6 次　·　零死亡",
+  "limitations": "原版 Wall jumps 示例的画布选帧。登顶由榜单判定，示例没有过关画面。蓝框表示腾空，落地时填成蓝色。",
+  "game_id": "ext_js_triqui_engine",
+  "run_file": "submissions/runs/ext_js_triqui_engine_walljump_tas_beam_astar_seed42.json",
+  "run_sha256": "sha256:1feba29ae69250b366b8d19867d60cae02c58d6d36ca4a7fc811f2e2d328b6e5",
+  "source": "24450a1cc3ce3926acf2dd22c6d579a55df250c7",
+  "determinism_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+  "observed_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+  "coverage": "game",
+  "poster": 11,
+  "score": 305,
+  "terminal": {
+    "ticks": 305,
+    "deaths": 0,
+    "x": 190.833333,
+    "y": 36,
+    "vx": -220,
+    "vy": 0,
+    "grounded": true,
+    "wallSide": 1,
+    "sliding": false,
+    "jumpsLeft": 0,
+    "dashesLeft": 0,
+    "dashing": 0,
+    "facing": -1,
+    "state": "standing"
+  },
+  "events": {
+    "first_goal": 305,
+    "wall_jumps": [
+      47,
+      89,
+      129,
+      170,
+      209,
+      268
+    ],
+    "overlap_left_wall_px": 1.1666666666667709,
+    "slide_ticks": [
+      258,
+      259
+    ]
+  },
+  "upstream_repo": "https://github.com/triqui/triqui-engine",
+  "upstream_commit": "24450a1cc3ce3926acf2dd22c6d579a55df250c7",
+  "source_files": {
+    "LICENSE": "sha256:15ac59e138ec4c50e0760b9bb44a0e276838ea02829ba38e18d4c869886f703f",
+    "examples/examples.css": "sha256:f05901eb1d4d28dca167ae2d1cf88a68f709de2db2dc99187b92c942b7ada612",
+    "examples/walljump.html": "sha256:b39fa4769c6f4551f5d881cfe83c6840122c91017b72b1080f6afff80a21e1d8",
+    "examples/walljump.js": "sha256:5a6b49e742fd645dcde8aad30d0df03ef1edefef805c8981bcd385ea64486d63"
+  },
+  "license": "MIT License\n\nCopyright (c) 2026 Emanuele Feronato\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "adapter_files": {
+    "adapter.mjs": "sha256:c15442df07c9a726cdac3634158202c4126ebcbc5cdc5c837eecb405fcdefa54",
+    "upstream/LICENSE": "sha256:15ac59e138ec4c50e0760b9bb44a0e276838ea02829ba38e18d4c869886f703f",
+    "upstream/raycast.js": "sha256:6b0d8399fa50d7eb6c8b66d58ef27bd824636312c4579a389997362991fc36b5",
+    "upstream/triqui.js": "sha256:883af6847aae4caa7e619fdce6aa09c9a65f29a1bd5fb05088ae17302da01392"
+  },
+  "verified_at": "2026-12-25T16:44:17Z",
+  "level_id": "triqui_walljump",
+  "agent_id": "tas_beam_astar",
+  "rng_seed": 42,
+  "tick_rate_hz": 120,
+  "steps": 305,
+  "actions_sha256": "sha256:ff77a44bf37581b9199d69456b3c9526e184316b0ba324111686d0ac39bea5f3",
+  "chromium": "161.0.8219.4",
+  "node": "v24.16.0",
+  "dimensions": [
+    960,
+    960
+  ],
+  "network_requests": 0,
+  "audio_loaded": false,
+  "verification": {
+    "passes": [
+      {
+        "observed_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+        "trace_sha256": "sha256:6b9b7a26df2c1f0ddc44d0daedc1c3d674f83529da50012c7189b58715a1000b",
+        "adapter_trace_sha256": "sha256:6b9b7a26df2c1f0ddc44d0daedc1c3d674f83529da50012c7189b58715a1000b",
+        "visual_trace_sha256": "sha256:dffc9eaf2fcb98cfb6f1a675f000ee0286a743b68ab8021b4e34219495d8e633",
+        "states": 306,
+        "client_file_sha256": "sha256:b9be399ff2b74cf3aee817379c9254cf005751848107847318132a728b757d3f",
+        "adapter_file_sha256": "sha256:19c3127b7580316e1af4ef73f848d4fbd19cb5624b66299735758d37489e6e94",
+        "simulation_random_calls": 0,
+        "client_visual_random_calls": 0,
+        "png": {
+          "0": "sha256:bfc8e92d74bcd7d357a5e2f0f1df37901c888da5c4f3deada9183dbdb7ccd7ad",
+          "21": "sha256:24e1dc93c3ce0a6df4629384146a83fc19adf779ba9d49e4ba232e970e142f18",
+          "44": "sha256:995c169455ed4a17646af44d38870d4efef480e5e4529d45420464ed4eb869f4",
+          "67": "sha256:ab1f3bfd1cc745cbf03db13e112e9746b6bace0a23b4df958cab027781664e13",
+          "88": "sha256:1cd8d119a8d0fd21ddb6d3111998c0caca24bde1be406497591a992c1f1b1ae0",
+          "128": "sha256:da609d791b9a15f4f95ed126417417cc125a6f092a28e5bce90a830ac2e67cdd",
+          "169": "sha256:86910aa34af6421d7e42dd3fccc3e54d81e75f3d29157e23aca30a3f3115b4f2",
+          "208": "sha256:4d16f123ce16f1bac8b7861894bc0088ca4cf2663b72f48e6e3bd9efe50ee847",
+          "258": "sha256:c01ffd069bafae49e17fa2157f71c7d41e8fe5f697acb9e034caa1b350074145",
+          "275": "sha256:64262fcc4b77938de84ec86ae4af3ee71db9f498a1b8743116d6396675bcf4e0",
+          "294": "sha256:a25b26143462ddc59dedfe633e8cdfdbc7c8289fc6015ffb8d9cf76fc532795b",
+          "305": "sha256:727e5d5a00167efa693688398139a02ee907ce82fd95dccb823bd2551de1fc7f"
+        },
+        "pixels_rgb": [
+          "sha256:38bd811e42b9fb4e6ded7f44c0d485f2450f29fd6717d47c250778ef6f61eb62",
+          "sha256:6ca0521000f785846983829e4bc2909460555d397f0d6d30a972ff4ad745f7a3",
+          "sha256:3b365a3cc424c3d55ca1f21f2be8343aec40dea7956e570ebc8019ef8d6fd5db",
+          "sha256:22d77306a58166835ecf9662e866acdf0d8bcb0b06ee35faee3f05f7293de916",
+          "sha256:f4725c23ff07147021aa8ba618efbc451ffa466e7a37dcd6153b0b7d8bf95662",
+          "sha256:87837426800ac5d67932c5ae01dda4f0b9c5c8194024c4a0f6f40b2e6a2a443c",
+          "sha256:a6ae8e280789621de58641b701d792f8ee8b445ec71bf0ff0a9e8f35507da1a3",
+          "sha256:8583f750ca19fb50a08dcfc0b48bad2e24f1b5226cd080421a28c10ccee76587",
+          "sha256:e9c3cf776c949a0a697b350c31aa9b2bb2ad19893386025db590e87e21baa332",
+          "sha256:901ae7ed5cab11bdbeb53e28f0831f10672feebfc3858616828c42df08daddfa",
+          "sha256:018d9858a90a6844e1e132b6a404c4bbf85f75e959a8dee84892a148b81960eb",
+          "sha256:d17a0a86f112df7baac26b3ff224ecc17f35bde177c8dca41db593338c8c54d8"
+        ]
+      },
+      {
+        "observed_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+        "trace_sha256": "sha256:6b9b7a26df2c1f0ddc44d0daedc1c3d674f83529da50012c7189b58715a1000b",
+        "adapter_trace_sha256": "sha256:6b9b7a26df2c1f0ddc44d0daedc1c3d674f83529da50012c7189b58715a1000b",
+        "visual_trace_sha256": "sha256:dffc9eaf2fcb98cfb6f1a675f000ee0286a743b68ab8021b4e34219495d8e633",
+        "states": 306,
+        "client_file_sha256": "sha256:b9be399ff2b74cf3aee817379c9254cf005751848107847318132a728b757d3f",
+        "adapter_file_sha256": "sha256:19c3127b7580316e1af4ef73f848d4fbd19cb5624b66299735758d37489e6e94",
+        "simulation_random_calls": 0,
+        "client_visual_random_calls": 0,
+        "png": {
+          "0": "sha256:bfc8e92d74bcd7d357a5e2f0f1df37901c888da5c4f3deada9183dbdb7ccd7ad",
+          "21": "sha256:24e1dc93c3ce0a6df4629384146a83fc19adf779ba9d49e4ba232e970e142f18",
+          "44": "sha256:995c169455ed4a17646af44d38870d4efef480e5e4529d45420464ed4eb869f4",
+          "67": "sha256:ab1f3bfd1cc745cbf03db13e112e9746b6bace0a23b4df958cab027781664e13",
+          "88": "sha256:1cd8d119a8d0fd21ddb6d3111998c0caca24bde1be406497591a992c1f1b1ae0",
+          "128": "sha256:da609d791b9a15f4f95ed126417417cc125a6f092a28e5bce90a830ac2e67cdd",
+          "169": "sha256:86910aa34af6421d7e42dd3fccc3e54d81e75f3d29157e23aca30a3f3115b4f2",
+          "208": "sha256:4d16f123ce16f1bac8b7861894bc0088ca4cf2663b72f48e6e3bd9efe50ee847",
+          "258": "sha256:c01ffd069bafae49e17fa2157f71c7d41e8fe5f697acb9e034caa1b350074145",
+          "275": "sha256:64262fcc4b77938de84ec86ae4af3ee71db9f498a1b8743116d6396675bcf4e0",
+          "294": "sha256:a25b26143462ddc59dedfe633e8cdfdbc7c8289fc6015ffb8d9cf76fc532795b",
+          "305": "sha256:727e5d5a00167efa693688398139a02ee907ce82fd95dccb823bd2551de1fc7f"
+        },
+        "pixels_rgb": [
+          "sha256:38bd811e42b9fb4e6ded7f44c0d485f2450f29fd6717d47c250778ef6f61eb62",
+          "sha256:6ca0521000f785846983829e4bc2909460555d397f0d6d30a972ff4ad745f7a3",
+          "sha256:3b365a3cc424c3d55ca1f21f2be8343aec40dea7956e570ebc8019ef8d6fd5db",
+          "sha256:22d77306a58166835ecf9662e866acdf0d8bcb0b06ee35faee3f05f7293de916",
+          "sha256:f4725c23ff07147021aa8ba618efbc451ffa466e7a37dcd6153b0b7d8bf95662",
+          "sha256:87837426800ac5d67932c5ae01dda4f0b9c5c8194024c4a0f6f40b2e6a2a443c",
+          "sha256:a6ae8e280789621de58641b701d792f8ee8b445ec71bf0ff0a9e8f35507da1a3",
+          "sha256:8583f750ca19fb50a08dcfc0b48bad2e24f1b5226cd080421a28c10ccee76587",
+          "sha256:e9c3cf776c949a0a697b350c31aa9b2bb2ad19893386025db590e87e21baa332",
+          "sha256:901ae7ed5cab11bdbeb53e28f0831f10672feebfc3858616828c42df08daddfa",
+          "sha256:018d9858a90a6844e1e132b6a404c4bbf85f75e959a8dee84892a148b81960eb",
+          "sha256:d17a0a86f112df7baac26b3ff224ecc17f35bde177c8dca41db593338c8c54d8"
+        ]
+      }
+    ],
+    "adapter_client_all_samples_equal": true,
+    "png_byte_identical": true,
+    "both_passes_equal": true,
+    "determinism_basis": "per-action trajectory + final state and goal"
+  },
+  "frames": [
+    {
+      "n": 0,
+      "text": "从两道高墙之间落下",
+      "path": "gallery/triqui-walljump/000000.png",
+      "sha256": "sha256:bfc8e92d74bcd7d357a5e2f0f1df37901c888da5c4f3deada9183dbdb7ccd7ad",
+      "rgb_sha256": "sha256:38bd811e42b9fb4e6ded7f44c0d485f2450f29fd6717d47c250778ef6f61eb62",
+      "state": {
+        "n": 0,
+        "a": null,
+        "x": 224,
+        "y": 388,
+        "vx": 0,
+        "vy": 0,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": 1,
+        "wallSide": 0,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "falling",
+        "crushed": false
+      },
+      "view": {
+        "n": 0,
+        "alpha": 0.9999999989999999,
+        "px": 224,
+        "py": 388,
+        "readout": "on a wallnosteeringyoursclimbed   0 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 21,
+      "text": "落到井底，下一步向左起跳",
+      "path": "gallery/triqui-walljump/000021.png",
+      "sha256": "sha256:24e1dc93c3ce0a6df4629384146a83fc19adf779ba9d49e4ba232e970e142f18",
+      "rgb_sha256": "sha256:6ca0521000f785846983829e4bc2909460555d397f0d6d30a972ff4ad745f7a3",
+      "state": {
+        "n": 21,
+        "a": "LJ",
+        "x": 196.6944444444444,
+        "y": 420,
+        "vx": -220,
+        "vy": 0,
+        "grounded": true,
+        "touching": {
+          "left": false,
+          "right": false,
+          "top": false,
+          "bottom": true
+        },
+        "facing": -1,
+        "wallSide": 0,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "standing",
+        "crushed": false
+      },
+      "view": {
+        "n": 21,
+        "alpha": 0.999999998999997,
+        "px": 196.69444444627774,
+        "py": 419.99999999716664,
+        "readout": "on a wallnosteeringyoursclimbed   0 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 44,
+      "text": "贴着左墙继续上升",
+      "path": "gallery/triqui-walljump/000044.png",
+      "sha256": "sha256:995c169455ed4a17646af44d38870d4efef480e5e4529d45420464ed4eb869f4",
+      "rgb_sha256": "sha256:3b365a3cc424c3d55ca1f21f2be8343aec40dea7956e570ebc8019ef8d6fd5db",
+      "state": {
+        "n": 44,
+        "a": "LJ",
+        "x": 192,
+        "y": 351,
+        "vx": 0,
+        "vy": -176.6666666666665,
+        "grounded": false,
+        "touching": {
+          "left": true,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": -1,
+        "wallSide": -1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "rising",
+        "crushed": false
+      },
+      "view": {
+        "n": 44,
+        "alpha": 0.9999999990000028,
+        "px": 192,
+        "py": 351.00000000147224,
+        "readout": "on a wallto its leftsteeringyoursclimbed  37 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 67,
+      "text": "第一次蹬墙后，向右越过井心",
+      "path": "gallery/triqui-walljump/000067.png",
+      "sha256": "sha256:ab1f3bfd1cc745cbf03db13e112e9746b6bace0a23b4df958cab027781664e13",
+      "rgb_sha256": "sha256:22d77306a58166835ecf9662e866acdf0d8bcb0b06ee35faee3f05f7293de916",
+      "state": {
+        "n": 67,
+        "a": "RJ",
+        "x": 235.29166666666666,
+        "y": 289.55555555555554,
+        "vx": 220,
+        "vy": -169.99999999999977,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": 1,
+        "wallSide": -1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "rising",
+        "crushed": false
+      },
+      "view": {
+        "n": 67,
+        "alpha": 0.9999999989999916,
+        "px": 235.29166666483331,
+        "py": 289.5555555569722,
+        "readout": "on a wallto its leftsteeringyoursclimbed  98 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 88,
+      "text": "落向右墙，准备反向蹬跳",
+      "path": "gallery/triqui-walljump/000088.png",
+      "sha256": "sha256:1cd8d119a8d0fd21ddb6d3111998c0caca24bde1be406497591a992c1f1b1ae0",
+      "rgb_sha256": "sha256:f4725c23ff07147021aa8ba618efbc451ffa466e7a37dcd6153b0b7d8bf95662",
+      "state": {
+        "n": 88,
+        "a": "LJ",
+        "x": 268,
+        "y": 291.88888888888886,
+        "vx": 0,
+        "vy": 180.00000000000023,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": true,
+          "top": false,
+          "bottom": false
+        },
+        "facing": -1,
+        "wallSide": -1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "falling",
+        "crushed": false
+      },
+      "view": {
+        "n": 88,
+        "alpha": 0.9999999989999916,
+        "px": 267.999999999625,
+        "py": 291.8888888873888,
+        "readout": "on a wallto its leftsteeringyoursclimbed 105 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 128,
+      "text": "回到左墙，比上一次贴右墙高了约 52 像素",
+      "path": "gallery/triqui-walljump/000128.png",
+      "sha256": "sha256:da609d791b9a15f4f95ed126417417cc125a6f092a28e5bce90a830ac2e67cdd",
+      "rgb_sha256": "sha256:87837426800ac5d67932c5ae01dda4f0b9c5c8194024c4a0f6f40b2e6a2a443c",
+      "state": {
+        "n": 128,
+        "a": "LJ",
+        "x": 192,
+        "y": 239.77777777777771,
+        "vx": 0,
+        "vy": 186.66666666666666,
+        "grounded": false,
+        "touching": {
+          "left": true,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": -1,
+        "wallSide": 1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "falling",
+        "crushed": false
+      },
+      "view": {
+        "n": 128,
+        "alpha": 0.9999999990000095,
+        "px": 192.00000000109722,
+        "py": 239.77777777622217,
+        "readout": "on a wallto its rightsteeringyoursclimbed 158 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 169,
+      "text": "第三次蹬跳后再触右墙",
+      "path": "gallery/triqui-walljump/000169.png",
+      "sha256": "sha256:86910aa34af6421d7e42dd3fccc3e54d81e75f3d29157e23aca30a3f3115b4f2",
+      "rgb_sha256": "sha256:a6ae8e280789621de58641b701d792f8ee8b445ec71bf0ff0a9e8f35507da1a3",
+      "state": {
+        "n": 169,
+        "a": "RJ",
+        "x": 268,
+        "y": 181.69444444444449,
+        "vx": 0,
+        "vy": 163.33333333333357,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": true,
+          "top": false,
+          "bottom": false
+        },
+        "facing": 1,
+        "wallSide": -1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "falling",
+        "crushed": false
+      },
+      "view": {
+        "n": 169,
+        "alpha": 0.9999999990000187,
+        "px": 267.9999999985556,
+        "py": 181.6944444430834,
+        "readout": "on a wallto its leftsteeringyoursclimbed 214 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 208,
+      "text": "向左横穿，贴到左墙上段",
+      "path": "gallery/triqui-walljump/000208.png",
+      "sha256": "sha256:4d16f123ce16f1bac8b7861894bc0088ca4cf2663b72f48e6e3bd9efe50ee847",
+      "rgb_sha256": "sha256:8583f750ca19fb50a08dcfc0b48bad2e24f1b5226cd080421a28c10ccee76587",
+      "state": {
+        "n": 208,
+        "a": "LJ",
+        "x": 192,
+        "y": 122.08333333333341,
+        "vx": 0,
+        "vy": 136.66666666666669,
+        "grounded": false,
+        "touching": {
+          "left": true,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": -1,
+        "wallSide": 1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "falling",
+        "crushed": false
+      },
+      "view": {
+        "n": 208,
+        "alpha": 0.9999999990000187,
+        "px": 192.00000000070833,
+        "py": 122.08333333219454,
+        "readout": "on a wallto its rightsteeringyoursclimbed 271 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 258,
+      "text": "沿右墙下滑，下降速度降到每秒 90 像素",
+      "path": "gallery/triqui-walljump/000258.png",
+      "sha256": "sha256:c01ffd069bafae49e17fa2157f71c7d41e8fe5f697acb9e034caa1b350074145",
+      "rgb_sha256": "sha256:e9c3cf776c949a0a697b350c31aa9b2bb2ad19893386025db590e87e21baa332",
+      "state": {
+        "n": 258,
+        "a": "R",
+        "x": 268,
+        "y": 86.47222222222233,
+        "vx": 0,
+        "vy": 90,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": true,
+          "top": false,
+          "bottom": false
+        },
+        "facing": 1,
+        "wallSide": 1,
+        "sliding": true,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "sliding",
+        "crushed": false
+      },
+      "view": {
+        "n": 258,
+        "alpha": 0.9999999990000278,
+        "px": 268,
+        "py": 86.47222222147235,
+        "readout": "on a wallto its right, slidingsteeringyoursclimbed 329 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 275,
+      "text": "第六次蹬跳，向左上方冲出井口",
+      "path": "gallery/triqui-walljump/000275.png",
+      "sha256": "sha256:64262fcc4b77938de84ec86ae4af3ee71db9f498a1b8743116d6396675bcf4e0",
+      "rgb_sha256": "sha256:901ae7ed5cab11bdbeb53e28f0831f10672feebfc3858616828c42df08daddfa",
+      "state": {
+        "n": 275,
+        "a": "LJ",
+        "x": 244.16666666666669,
+        "y": 68.55555555555567,
+        "vx": -265,
+        "vy": -386.6666666666665,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": -1,
+        "wallSide": 1,
+        "sliding": false,
+        "lockedFor": 0.061666666666666675,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "rising",
+        "crushed": false
+      },
+      "view": {
+        "n": 275,
+        "alpha": 0.9999999990000095,
+        "px": 244.166666668875,
+        "py": 68.55555555877787,
+        "readout": "on a wallto its rightsteeringignored for 0.06sclimbed 329 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 294,
+      "text": "脚底已高过墙顶，继续向左移",
+      "path": "gallery/triqui-walljump/000294.png",
+      "sha256": "sha256:a25b26143462ddc59dedfe633e8cdfdbc7c8289fc6015ffb8d9cf76fc532795b",
+      "rgb_sha256": "sha256:018d9858a90a6844e1e132b6a404c4bbf85f75e959a8dee84892a148b81960eb",
+      "state": {
+        "n": 294,
+        "a": "J",
+        "x": 210.20833333333331,
+        "y": 33.72222222222237,
+        "vx": -155.00000000000003,
+        "vy": -69.99999999999977,
+        "grounded": false,
+        "touching": {
+          "left": false,
+          "right": false,
+          "top": false,
+          "bottom": false
+        },
+        "facing": 1,
+        "wallSide": 1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "rising",
+        "crushed": false
+      },
+      "view": {
+        "n": 294,
+        "alpha": 0.9999999989999728,
+        "px": 210.20833333462502,
+        "py": 33.72222222280572,
+        "readout": "on a wallto its rightsteeringyoursclimbed 354 px   (R to drop back down)"
+      }
+    },
+    {
+      "n": 305,
+      "text": "左下角压住墙顶约 1.17 像素，蓝框变为实心",
+      "path": "gallery/triqui-walljump/000305.png",
+      "sha256": "sha256:727e5d5a00167efa693688398139a02ee907ce82fd95dccb823bd2551de1fc7f",
+      "rgb_sha256": "sha256:d17a0a86f112df7baac26b3ff224ecc17f35bde177c8dca41db593338c8c54d8",
+      "state": {
+        "n": 305,
+        "a": "L",
+        "x": 190.83333333333323,
+        "y": 36,
+        "vx": -220,
+        "vy": 0,
+        "grounded": true,
+        "touching": {
+          "left": false,
+          "right": false,
+          "top": false,
+          "bottom": true
+        },
+        "facing": -1,
+        "wallSide": 1,
+        "sliding": false,
+        "lockedFor": 0,
+        "jumpsLeft": 0,
+        "dashesLeft": 0,
+        "dashing": 0,
+        "state": "standing",
+        "crushed": false
+      },
+      "view": {
+        "n": 305,
+        "alpha": 0.9999999990000095,
+        "px": 190.83333333516654,
+        "py": 35.99999999952778,
+        "readout": "on a wallto its rightsteeringyoursclimbed 355 px   (R to drop back down)"
+      }
+    }
+  ],
+  "renderer": "examples/walljump.js frame() → draw(), original keyboard event listeners, DPR 2, RAF phase 1 − 10⁻⁹",
+  "source_proof": "GitHub commit tree blob IDs verified for both local engine modules and all downloaded example files.",
+  "max_render_offset_px": 4.527805685938802e-09
+}

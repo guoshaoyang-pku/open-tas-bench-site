@@ -1,0 +1,305 @@
+{
+  "game_id": "ext_js_danmaku_tas",
+  "upstream_game_id": "ext_js_danmaku",
+  "run_file": "submissions/runs/ext_js_danmaku_tas_safe_corridor_seed42.json",
+  "run_file_sha256": "sha256:9e2eac3469c515ab996f5d227a06fff89613379a773b1db05cb1e9c1d590a08d",
+  "level_id": "stage1_sentinel_clear_0hit_0death",
+  "agent_id": "safe_corridor_tas",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "frames_or_moves": 7345,
+  "final_score": 183770,
+  "outcome": "cleared",
+  "deaths": 0,
+  "graze": 267,
+  "lives_remaining": 4,
+  "bombs_remaining": 3,
+  "bomb_inputs": 0,
+  "actions_sha256": "sha256:e4ec2629782ab7c69a1e6c11402e63bf6c62069683ee04ff498b4a2410960db3",
+  "determinism_hash": "sha256:b3449b361b5c586ac42ff86f083c84b961ce165c480e71c64867f1f70f3e7196",
+  "content_fingerprint": "611826dd8015",
+  "matched": true,
+  "source": {
+    "repo": "https://github.com/aaajiao/Danmaku",
+    "checkout": "/private/tmp/open-tas-ext-danmaku/Danmaku",
+    "commit_sha": "b875178e749ad289fc1b09343ace8738e2cf83c9",
+    "adapter": "harness/adapters/ext_js_danmaku/adapter.mjs",
+    "adapter_sha256": "sha256:0eec363e8d181cb4f1735c48a0eaef00b9d6781148bec433a11baaff12c586db",
+    "source_manifest": "sources.json",
+    "source_manifest_sha256": "sha256:36361494fd0ef61f7d71a1dafb93b46d65800df950c60fa5472a74735224a12d",
+    "node": "v26.3.0",
+    "headless_shell": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36",
+    "three": "0.185.1",
+    "three_integrity": "sha512-5aojFCXKwnjBRZvUnt3WFfEcvUJgkN5LlijRFN95hMy8WVkG4I0QNcJE+OuWvuJ0bOdStrbfXn0pkd6/QyiAlg==",
+    "renderer": "upstream Stage + Background + V4StageStructure + SpriteBatch + createRunView + PostProcessing + createOverlayView + FrameCapture.compose, WebGL2/SwiftShader and Canvas2D",
+    "visual_pack": "packs/v4/pack.json",
+    "loaded_pack_pngs": 12,
+    "bloom": true,
+    "width": 960,
+    "height": 1280,
+    "logical_size": [
+      480,
+      640
+    ],
+    "device_scale_factor": 2,
+    "audio_files_loaded": 0,
+    "input": "Run.tick(doc.actions[i]) from seed 42, stage-1, scout, normal. One-based post-tick capture.",
+    "render_shell": "src/main.ts excerpts assembled by build.mjs. Original scene and FX queues advanced on every tick. Rendered selected ticks only."
+  },
+  "frames": [
+    {
+      "tick": 2300,
+      "scene": "expanse",
+      "score": 3210,
+      "graze": 211,
+      "deaths": 0,
+      "phase": null,
+      "hp": null,
+      "bullets": 170,
+      "enemy_bullets": 142,
+      "file": "frames/tick-2300.png",
+      "sha256": "sha256:c7d7f2361f5b05be3b308cff7a9adfadb6ebd0277ee5694612764209dccd4f5a",
+      "state_sha256": "sha256:86463f4efbb248eadaa5520613320f1e9f89bc49a6ad0c75e369259d22000ae3",
+      "seconds": 38.333,
+      "repeat_sha256": "sha256:c7d7f2361f5b05be3b308cff7a9adfadb6ebd0277ee5694612764209dccd4f5a"
+    },
+    {
+      "tick": 2394,
+      "scene": "expanse",
+      "score": 3240,
+      "graze": 214,
+      "deaths": 0,
+      "phase": null,
+      "hp": null,
+      "bullets": 164,
+      "enemy_bullets": 138,
+      "file": "frames/tick-2394.png",
+      "sha256": "sha256:abce524004095ab4c0edcb439121be7efe5642bfabb2430081ff79c726ae750e",
+      "state_sha256": "sha256:4726aafd4a2c101d8245dd5a748f3845fdf51039547d1bd3d4d8a3a0e6188e42",
+      "seconds": 39.9,
+      "repeat_sha256": "sha256:abce524004095ab4c0edcb439121be7efe5642bfabb2430081ff79c726ae750e"
+    },
+    {
+      "tick": 3810,
+      "scene": "expanse",
+      "score": 4320,
+      "graze": 222,
+      "deaths": 0,
+      "phase": 0,
+      "hp": 372,
+      "bullets": 66,
+      "enemy_bullets": 49,
+      "file": "frames/tick-3810.png",
+      "sha256": "sha256:68ff1a84f77dad728d2a9bb5fe577ead9823dc8ccc8756a45dbd428da1540f2a",
+      "state_sha256": "sha256:20bde42279f5fa05bc219149b0563d300cc9a81794bc89519d7e61c8b9a826ab",
+      "seconds": 63.5,
+      "repeat_sha256": "sha256:68ff1a84f77dad728d2a9bb5fe577ead9823dc8ccc8756a45dbd428da1540f2a"
+    },
+    {
+      "tick": 4335,
+      "scene": "signet",
+      "score": 4400,
+      "graze": 230,
+      "deaths": 0,
+      "phase": 1,
+      "hp": 680,
+      "bullets": 93,
+      "enemy_bullets": 69,
+      "file": "frames/tick-4335.png",
+      "sha256": "sha256:6b058dbc6bdad7b95ac4e04ba3eeb19a7894096cc38ebafaeb37300af78d9c3f",
+      "state_sha256": "sha256:1d9bda2bc199cc775ebf77da17eb15e4e1e2c572cead9a7c5b8da2d033791c7d",
+      "seconds": 72.25,
+      "repeat_sha256": "sha256:6b058dbc6bdad7b95ac4e04ba3eeb19a7894096cc38ebafaeb37300af78d9c3f"
+    },
+    {
+      "tick": 5272,
+      "scene": "signet",
+      "score": 4440,
+      "graze": 234,
+      "deaths": 0,
+      "phase": 1,
+      "hp": 599,
+      "bullets": 171,
+      "enemy_bullets": 147,
+      "file": "frames/tick-5272.png",
+      "sha256": "sha256:7be91fbf106e61dd8018d1134426072faa3942ee694e0b84d2d2771f0782fe1b",
+      "state_sha256": "sha256:7acf9789ef3707014888530233ddf8e228d1518b08f3fdb1343d6253cc12d2bc",
+      "seconds": 87.867,
+      "repeat_sha256": "sha256:7be91fbf106e61dd8018d1134426072faa3942ee694e0b84d2d2771f0782fe1b"
+    },
+    {
+      "tick": 5541,
+      "scene": "signet",
+      "score": 54470,
+      "graze": 237,
+      "deaths": 0,
+      "phase": 2,
+      "hp": 810,
+      "bullets": 175,
+      "enemy_bullets": 147,
+      "file": "frames/tick-5541.png",
+      "sha256": "sha256:b07452d92994d15e7ce10c24b40c3cbcceafd0cccc7902c49c403cdfa7e4c0ee",
+      "state_sha256": "sha256:0a01547f8fea4ad47b2784df5e2920a420758ee597a26c0f9977216798b6f6c7",
+      "seconds": 92.35,
+      "repeat_sha256": "sha256:b07452d92994d15e7ce10c24b40c3cbcceafd0cccc7902c49c403cdfa7e4c0ee"
+    },
+    {
+      "tick": 6186,
+      "scene": "signet",
+      "score": 54540,
+      "graze": 244,
+      "deaths": 0,
+      "phase": 2,
+      "hp": 794,
+      "bullets": 221,
+      "enemy_bullets": 195,
+      "file": "frames/tick-6186.png",
+      "sha256": "sha256:dd25935830bf80136ad8d8b0116215ad7dc9328897fa951495bf014d58d361fe",
+      "state_sha256": "sha256:5b4b15d1e676a3e29aa91868518216bd235fc78e584d3300eddb671c7a415296",
+      "seconds": 103.1,
+      "repeat_sha256": "sha256:dd25935830bf80136ad8d8b0116215ad7dc9328897fa951495bf014d58d361fe"
+    },
+    {
+      "tick": 6734,
+      "scene": "signet",
+      "score": 54650,
+      "graze": 255,
+      "deaths": 0,
+      "phase": 2,
+      "hp": 763,
+      "bullets": 217,
+      "enemy_bullets": 193,
+      "file": "frames/tick-6734.png",
+      "sha256": "sha256:7352c82c6d5a2aeebc98d6783d08a88cdbbbf583065b4ee493b5e2289174e55d",
+      "state_sha256": "sha256:7c7201eefd0d4ee142bac79db5ec064687035c101bdfabed7a8aa1c45a00f2e5",
+      "seconds": 112.233,
+      "repeat_sha256": "sha256:7352c82c6d5a2aeebc98d6783d08a88cdbbbf583065b4ee493b5e2289174e55d"
+    },
+    {
+      "tick": 6979,
+      "scene": "expanse",
+      "score": 179710,
+      "graze": 261,
+      "deaths": 0,
+      "phase": null,
+      "hp": null,
+      "bullets": 182,
+      "enemy_bullets": 158,
+      "file": "frames/tick-6979.png",
+      "sha256": "sha256:cf8d350ba211ccd54e00189ea9bdc622a5de6ca00c136293a2d59bf7dedfd90e",
+      "state_sha256": "sha256:19c6cd125a438d72198cd71d21e795bf37c8380767f641513acc5a410549e9fb",
+      "seconds": 116.317,
+      "repeat_sha256": "sha256:cf8d350ba211ccd54e00189ea9bdc622a5de6ca00c136293a2d59bf7dedfd90e"
+    },
+    {
+      "tick": 7004,
+      "scene": "expanse",
+      "score": 179720,
+      "graze": 262,
+      "deaths": 0,
+      "phase": null,
+      "hp": null,
+      "bullets": 151,
+      "enemy_bullets": 127,
+      "file": "frames/tick-7004.png",
+      "sha256": "sha256:3c4f45b7f652950be0669a63ead66db34ab76b0793a451aac37cfaad4ec604f8",
+      "state_sha256": "sha256:ec5a62acd99d836d34277fdf4c5a2576b063876b94a2d7d607e1dc37593a8659",
+      "seconds": 116.733,
+      "repeat_sha256": "sha256:3c4f45b7f652950be0669a63ead66db34ab76b0793a451aac37cfaad4ec604f8"
+    },
+    {
+      "tick": 7345,
+      "scene": "expanse",
+      "score": 183770,
+      "graze": 267,
+      "deaths": 0,
+      "phase": null,
+      "hp": null,
+      "bullets": 45,
+      "enemy_bullets": 19,
+      "file": "frames/tick-7345.png",
+      "sha256": "sha256:e5a5741d0553713a5405987010734fc3838db3ffb21708c0980545a94d6ac242",
+      "state_sha256": "sha256:d27448a495d30948259f3502c47697276a402619e730f8a99b2effb7346ef49c",
+      "seconds": 122.417,
+      "repeat_sha256": "sha256:e5a5741d0553713a5405987010734fc3838db3ffb21708c0980545a94d6ac242"
+    }
+  ],
+  "recommended": [
+    6734,
+    6979,
+    4335,
+    2394,
+    6186
+  ],
+  "score_proof": 7345,
+  "verification": {
+    "adapter": "verified.json",
+    "renders": [
+      "frames.json",
+      "repeat.json"
+    ],
+    "complete_render_replays": 2,
+    "matching_png_pairs": 11,
+    "matching_frame_state_digests": 11,
+    "trace_samples_including_final": 247,
+    "events": [
+      [
+        3499,
+        "boss-arriving",
+        "sentinel"
+      ],
+      [
+        3589,
+        "boss-entered",
+        "sentinel"
+      ],
+      [
+        3589,
+        "boss-phase",
+        "Approach"
+      ],
+      [
+        4319,
+        "boss-cleared",
+        "Approach"
+      ],
+      [
+        4319,
+        "boss-phase",
+        "Sign \"Tidal Corolla\""
+      ],
+      [
+        5529,
+        "boss-break",
+        "Sign \"Tidal Corolla\""
+      ],
+      [
+        5529,
+        "boss-cleared",
+        "Sign \"Tidal Corolla\""
+      ],
+      [
+        5529,
+        "boss-phase",
+        "Last Sign \"Vigil Unbroken\""
+      ],
+      [
+        6969,
+        "boss-cleared",
+        "Last Sign \"Vigil Unbroken\""
+      ],
+      [
+        6969,
+        "boss-defeated",
+        "sentinel"
+      ]
+    ],
+    "method": "Upstream Run and adapter stateFingerprint in Node and two independent headless shell processes, run serially. Compared actions, sampled state trace (i % 30 === 0, finish, FINAL), score and results with the submitted replay. Compared both PNG byte hashes at every exported tick."
+  },
+  "limitations": [
+    "The shell drives the submitted button masks directly. No menu, input sampling, recording badge, audio asset loading, playback or haptics. The local pack manifest excludes sounds and music.",
+    "The upstream 480x640 logical frame is rendered to a 960x1280 field, HUD and capture canvas. No resizing of exported PNGs. The original screenshot helper normally targets 480x640.",
+    "Pixel hashes are local to the tested fonts and rendering stack. The leaderboard hash samples simulation state and does not cover pixels.",
+    "Tick 7345 shows the terminal Run HUD before menu transitions. The adapter reports the last active boss HP, not HP on the boss-defeated event."
+  ]
+}

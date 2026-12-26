@@ -1,0 +1,428 @@
+{
+  "game_id": "ext_js_html5_platformer",
+  "source": "4053301fe54fdf77f274f55140eb6ae000ab9037",
+  "run_file": "submissions/runs/ext_js_html5_platformer_tas_physics_waypoint_tas_seed42.json",
+  "run_sha256": "sha256:e933c1ae92dd6ee615a42d6793c967f01a2cbc7c75911c9036da906f4c213289",
+  "determinism_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+  "observed_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+  "metric_label": "score",
+  "limitations": "原版每帧先画角色和道具，再处理移动与拾取，最后更新分数。拾取当帧仍能看到道具。第 848 帧已通关，未追加结算画面。",
+  "frame_indexing": "60 Hz • F1 = first submitted input. See capture for draw order.",
+  "level_id": "platform_pillage_l0_all_items_clear_fast",
+  "agent_id": "physics_waypoint_tas",
+  "rng_seed": 42,
+  "actions_sha256": "sha256:b37bd6f6318b5addd03728862737a06d21881b33379065d4e270dd780a0647ae",
+  "tick_rate_hz": 60,
+  "frames_or_moves": 848,
+  "final_score": 10800,
+  "upstream_repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+  "source_files": {
+    "index.html": "sha256:66a9b0e983ce6f3021734d48ff4fa9031aaf45f1f4e74ac1ec9bb88cb42a299a",
+    "main.js": "sha256:e63b029cf1b1031c797720d3922ab66acdf7d922d2cdbc2bb45cecab04ee7e2a",
+    "assets/background.png": "sha256:216c03e6068c5d9bc55b659654c34b18871ffd65af1c70f7c181b7b94120bdc0",
+    "assets/parallax_mountain_pack/layers/parallax-mountain-bg.png": "sha256:dbe7e1c6fa0fe6c630797d410fc1542e229909940a08d1a63c341e894559de55",
+    "assets/parallax_mountain_pack/layers/parallax-mountain-montain-far.png": "sha256:b979acfecb27133832f475a2930c0a24cf4a4f7af27d4a93e51ec44544e63411",
+    "assets/parallax_mountain_pack/layers/parallax-mountain-mountains.png": "sha256:43ab010e08cda6ec0aa448c57e4ac8368dcfc9c0353964c1f57ef562f8fe30cc",
+    "assets/parallax_mountain_pack/layers/parallax-mountain-trees.png": "sha256:1eee173d04338010de36cd0014e5f5e71eaabb31b6716ce2f0eeb25b0cdf0c52",
+    "assets/parallax_mountain_pack/layers/parallax-mountain-foreground-trees.png": "sha256:27c7d400bce84c0cccc05726d0a91f48adc7c33eeb537b2bcf1544530740c5d3",
+    "assets/Tileset.png": "sha256:697e8f8f6dddd4ac128a451aa7efe63faa7d336ffc8b2e1a6116f1e21499bf84",
+    "assets/hero-idle-left.png": "sha256:479e753f7440b30c06b94d40a8c0fed3d6d4e085d71a4822cc5627b9b0a80f36",
+    "assets/hero-idle-right.png": "sha256:e2b790b61b395954465ddf1d98cbc633761d3a061e1a999532cc7e588bac400a",
+    "assets/hero-run-left.png": "sha256:7226ca3c3b865067a55c30f6b90f8951362829399fc42f61148973d23b152bfd",
+    "assets/hero-run-right.png": "sha256:fa23ae6f92a496e669d1661904380b44ed2607ad9fb5949712c6f35972e2e09a",
+    "assets/hero-jump-left.png": "sha256:b3b884a75f3fcc024aa3622e589ec08e7a35236c687ebcdaf450189a6accf1e7",
+    "assets/hero-jump-right.png": "sha256:e587abc96bb5b7ee97227d2854735cb1a6d3c3198d9e56329fc4b8e625628e3c",
+    "assets/hero-attack-left.png": "sha256:da00dafb721ae91a20bdb5b17768aa97a2d033f9a5d00cc11342f8b2a411479e",
+    "assets/hero-attack-right.png": "sha256:ed294fde88f5f4810a2ce2304940ffd1ee1ff1cac507943d8f81361b9194a1f3",
+    "assets/hero-crouch-left.png": "sha256:fa2f11a31e6e234bc94e1ce166f85231707416232839d80ee20795fe737a6bc0",
+    "assets/hero-crouch-right.png": "sha256:79fa6018258213f019386fed3ed3d6a2893297d0cce10069db6c20fcea3950b2",
+    "assets/hero-hurt-left.png": "sha256:80e3c5f51989637f0f5f0ace617ac31c266a8ade7ff0b87fbfa63cb9c456b30e",
+    "assets/hero-hurt-right.png": "sha256:abf816eb9630c34f9e5d80e5769134a8643a544b7f18922b1d3160d470bda3b9"
+  },
+  "adapter": "harness/adapters/ext_js_html5_platformer/adapter.js",
+  "adapter_sha256": "sha256:e9dfbfb5853a0d913e9537aba01321e16e904d8212b5554169e5065af8c74179",
+  "renderer": "main.js • gameLoop(interval) + score HUD",
+  "capture": "All 19 local image elements loaded from the pinned index.html. Original main.js draws on every tick, before movement and pickup checks, with the score drawn afterwards. Adapter Enter bootstrap precedes tick 1. No additional level-complete tick.",
+  "backend": {
+    "width": 816,
+    "height": 480,
+    "node": "v26.3.0",
+    "canvas": "0.1.100",
+    "font": {
+      "name": "Luminari",
+      "sha256": "sha256:e564e432ed2ae168ac8f8592fb6abaa7aea4480cce9aebf13d122cf73dd6b064"
+    },
+    "audio": false
+  },
+  "verified": {
+    "same_adapter_state_every_tick": 848,
+    "trace_sha256": "sha256:100277e50165713c392084ddbb1d12915622405bdb963597cd9d85fba4e32d10",
+    "simulation_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+    "observed_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+    "matched": true,
+    "score": 10800,
+    "zero_deaths": true
+  },
+  "events": [
+    {
+      "n": 604,
+      "action": "R",
+      "x": 2556,
+      "y": 359.5,
+      "drawX": 358,
+      "drawY": 351,
+      "scrollX": 2194,
+      "vy": 8.5,
+      "hover": true,
+      "points": 800,
+      "solved": false
+    },
+    {
+      "n": 765,
+      "action": "R",
+      "x": 3192,
+      "y": 33,
+      "drawX": 546,
+      "drawY": 36,
+      "scrollX": 2642,
+      "vy": -3,
+      "hover": true,
+      "points": 10800,
+      "solved": false
+    },
+    {
+      "n": 848,
+      "action": "R",
+      "x": 3408,
+      "y": 386.5,
+      "drawX": 762,
+      "drawY": 384.5,
+      "scrollX": 2642,
+      "vy": 2,
+      "hover": true,
+      "points": 10800,
+      "solved": true
+    }
+  ],
+  "frame_checks": [
+    {
+      "n": 1,
+      "text": "从山脚出发，右侧是第一段断崖",
+      "path": "gallery/platform-pillage/000001.png",
+      "sha256": "sha256:7fad38bd7d1658378433572dbe007af1658d9e6846ce5f0e76f5c28b15a4a302",
+      "state": {
+        "n": 1,
+        "action": "R",
+        "x": 144,
+        "y": 389,
+        "drawX": 140,
+        "drawY": 389,
+        "scrollX": 0,
+        "vy": 0,
+        "hover": false,
+        "points": 0,
+        "solved": false
+      }
+    },
+    {
+      "n": 120,
+      "text": "越过第一道深坑时开始下落",
+      "path": "gallery/platform-pillage/000120.png",
+      "sha256": "sha256:c19e71e1eea7a40ce0c1c420eb2a28f55f208e5b84924fb655cd8e2dbbc7ea29",
+      "state": {
+        "n": 120,
+        "action": "R",
+        "x": 620,
+        "y": 293.5,
+        "drawX": 358,
+        "drawY": 290.5,
+        "scrollX": 258,
+        "vy": 3,
+        "hover": false,
+        "points": 0,
+        "solved": false
+      }
+    },
+    {
+      "n": 210,
+      "text": "跃到高处，准备落向右侧平台",
+      "path": "gallery/platform-pillage/000210.png",
+      "sha256": "sha256:6ed1e195d32b955ff02b3c4f07de2cd30bb974498b4ff23e07bcd844022cebcd",
+      "state": {
+        "n": 210,
+        "action": "R",
+        "x": 980,
+        "y": 187,
+        "drawX": 358,
+        "drawY": 187,
+        "scrollX": 618,
+        "vy": 0,
+        "hover": false,
+        "points": 0,
+        "solved": false
+      }
+    },
+    {
+      "n": 360,
+      "text": "离开高台，落向下方通道",
+      "path": "gallery/platform-pillage/000360.png",
+      "sha256": "sha256:8e6e6539dd2637c2175a4b4aac08a917483b36fb307a85f2043d5c7ef19ce2cd",
+      "state": {
+        "n": 360,
+        "action": "R",
+        "x": 1580,
+        "y": 239.5,
+        "drawX": 358,
+        "drawY": 232.5,
+        "scrollX": 1218,
+        "vy": 7,
+        "hover": false,
+        "points": 0,
+        "solved": false
+      }
+    },
+    {
+      "n": 540,
+      "text": "越过断崖，向翅膀靠近",
+      "path": "gallery/platform-pillage/000540.png",
+      "sha256": "sha256:785039af70572d4fb1f4e87698d2042b78e0c9e588d074d004069a9c62b1c5a1",
+      "state": {
+        "n": 540,
+        "action": "R",
+        "x": 2300,
+        "y": 286,
+        "drawX": 358,
+        "drawY": 288,
+        "scrollX": 1938,
+        "vy": -2,
+        "hover": false,
+        "points": 0,
+        "solved": false
+      }
+    },
+    {
+      "n": 604,
+      "text": "拾取翅膀，得分升至 800",
+      "path": "gallery/platform-pillage/000604.png",
+      "sha256": "sha256:9aa9a4eb5796693d07065a83562d7fe75400d1eb2b04db08ed7636b3158700c8",
+      "state": {
+        "n": 604,
+        "action": "R",
+        "x": 2556,
+        "y": 359.5,
+        "drawX": 358,
+        "drawY": 351,
+        "scrollX": 2194,
+        "vy": 8.5,
+        "hover": true,
+        "points": 800,
+        "solved": false
+      }
+    },
+    {
+      "n": 690,
+      "text": "按住向右和跳跃，持续升高",
+      "path": "gallery/platform-pillage/000690.png",
+      "sha256": "sha256:1c8ebe865a569ac02a93145168687c905677fa7831a51a1c30a3b9e5d81184eb",
+      "state": {
+        "n": 690,
+        "action": "RJ",
+        "x": 2900,
+        "y": 187.5,
+        "drawX": 358,
+        "drawY": 187.5,
+        "scrollX": 2538,
+        "vy": 0,
+        "hover": true,
+        "points": 800,
+        "solved": false
+      }
+    },
+    {
+      "n": 750,
+      "text": "接近右上方的金十字架",
+      "path": "gallery/platform-pillage/000750.png",
+      "sha256": "sha256:35db3d7403861f32f7e9fa821e3424e0fdae95b75743074b3fa52e582637f2d0",
+      "state": {
+        "n": 750,
+        "action": "RJ",
+        "x": 3140,
+        "y": 67.5,
+        "drawX": 494,
+        "drawY": 67.5,
+        "scrollX": 2642,
+        "vy": 0,
+        "hover": true,
+        "points": 800,
+        "solved": false
+      }
+    },
+    {
+      "n": 765,
+      "text": "取得金十字架，得分升至 10,800",
+      "path": "gallery/platform-pillage/000765.png",
+      "sha256": "sha256:f4c70f56034678ee61fd48f57a07e08c719927acbdab701daf6239d8bbce0f39",
+      "state": {
+        "n": 765,
+        "action": "R",
+        "x": 3192,
+        "y": 33,
+        "drawX": 546,
+        "drawY": 36,
+        "scrollX": 2642,
+        "vy": -3,
+        "hover": true,
+        "points": 10800,
+        "solved": false
+      }
+    },
+    {
+      "n": 780,
+      "text": "向左离开台沿，转入下落",
+      "path": "gallery/platform-pillage/000780.png",
+      "sha256": "sha256:255527777fa64a0e515f215d0211f6db13a10757be5bce068ec4ed04601e52a3",
+      "state": {
+        "n": 780,
+        "action": "L",
+        "x": 3188,
+        "y": 48,
+        "drawX": 550,
+        "drawY": 43.5,
+        "scrollX": 2642,
+        "vy": 4.5,
+        "hover": true,
+        "points": 10800,
+        "solved": false
+      }
+    },
+    {
+      "n": 810,
+      "text": "在窄道入口按下跳跃键，调整高度",
+      "path": "gallery/platform-pillage/000810.png",
+      "sha256": "sha256:2966b43e06a2ae5fbfcfe837bbe062d7b1daa996af6c5095e96f767d6dbe51d6",
+      "state": {
+        "n": 810,
+        "action": "RJ",
+        "x": 3256,
+        "y": 385,
+        "drawX": 610,
+        "drawY": 396,
+        "scrollX": 2642,
+        "vy": -4,
+        "hover": true,
+        "points": 10800,
+        "solved": false
+      }
+    },
+    {
+      "n": 848,
+      "text": "从右侧出口通关，保留全部得分",
+      "path": "gallery/platform-pillage/000848.png",
+      "sha256": "sha256:039cadf5fe8d8df97e10292f9ba7ef422d0191fe826b291200d20b45ff79b7fc",
+      "state": {
+        "n": 848,
+        "action": "R",
+        "x": 3408,
+        "y": 386.5,
+        "drawX": 762,
+        "drawY": 384.5,
+        "scrollX": 2642,
+        "vy": 2,
+        "hover": true,
+        "points": 10800,
+        "solved": true
+      }
+    }
+  ],
+  "frames": [
+    {
+      "n": 1,
+      "text": "从山脚出发，右侧是第一段断崖",
+      "path": "gallery/platform-pillage/000001.png",
+      "sha256": "sha256:7fad38bd7d1658378433572dbe007af1658d9e6846ce5f0e76f5c28b15a4a302"
+    },
+    {
+      "n": 120,
+      "text": "越过第一道深坑时开始下落",
+      "path": "gallery/platform-pillage/000120.png",
+      "sha256": "sha256:c19e71e1eea7a40ce0c1c420eb2a28f55f208e5b84924fb655cd8e2dbbc7ea29"
+    },
+    {
+      "n": 210,
+      "text": "跃到高处，准备落向右侧平台",
+      "path": "gallery/platform-pillage/000210.png",
+      "sha256": "sha256:6ed1e195d32b955ff02b3c4f07de2cd30bb974498b4ff23e07bcd844022cebcd"
+    },
+    {
+      "n": 360,
+      "text": "离开高台，落向下方通道",
+      "path": "gallery/platform-pillage/000360.png",
+      "sha256": "sha256:8e6e6539dd2637c2175a4b4aac08a917483b36fb307a85f2043d5c7ef19ce2cd"
+    },
+    {
+      "n": 540,
+      "text": "越过断崖，向翅膀靠近",
+      "path": "gallery/platform-pillage/000540.png",
+      "sha256": "sha256:785039af70572d4fb1f4e87698d2042b78e0c9e588d074d004069a9c62b1c5a1"
+    },
+    {
+      "n": 604,
+      "text": "拾取翅膀，得分升至 800",
+      "path": "gallery/platform-pillage/000604.png",
+      "sha256": "sha256:9aa9a4eb5796693d07065a83562d7fe75400d1eb2b04db08ed7636b3158700c8"
+    },
+    {
+      "n": 690,
+      "text": "按住向右和跳跃，持续升高",
+      "path": "gallery/platform-pillage/000690.png",
+      "sha256": "sha256:1c8ebe865a569ac02a93145168687c905677fa7831a51a1c30a3b9e5d81184eb"
+    },
+    {
+      "n": 750,
+      "text": "接近右上方的金十字架",
+      "path": "gallery/platform-pillage/000750.png",
+      "sha256": "sha256:35db3d7403861f32f7e9fa821e3424e0fdae95b75743074b3fa52e582637f2d0"
+    },
+    {
+      "n": 765,
+      "text": "取得金十字架，得分升至 10,800",
+      "path": "gallery/platform-pillage/000765.png",
+      "sha256": "sha256:f4c70f56034678ee61fd48f57a07e08c719927acbdab701daf6239d8bbce0f39"
+    },
+    {
+      "n": 780,
+      "text": "向左离开台沿，转入下落",
+      "path": "gallery/platform-pillage/000780.png",
+      "sha256": "sha256:255527777fa64a0e515f215d0211f6db13a10757be5bce068ec4ed04601e52a3"
+    },
+    {
+      "n": 810,
+      "text": "在窄道入口按下跳跃键，调整高度",
+      "path": "gallery/platform-pillage/000810.png",
+      "sha256": "sha256:2966b43e06a2ae5fbfcfe837bbe062d7b1daa996af6c5095e96f767d6dbe51d6"
+    },
+    {
+      "n": 848,
+      "text": "从右侧出口通关，保留全部得分",
+      "path": "gallery/platform-pillage/000848.png",
+      "sha256": "sha256:039cadf5fe8d8df97e10292f9ba7ef422d0191fe826b291200d20b45ff79b7fc"
+    }
+  ],
+  "receipt_sha256": "sha256:18d879931cad38e10e2cce2e4cb4686920dab8bd56d43806b5081fa5797acfc4",
+  "version": "4053301fe54fdf77f274f55140eb6ae000ab9037",
+  "scope": "逐帧比对原版绘制和无画面复跑的适配器状态。截图由本地原版客户端绘制，榜单不含历史像素基准。",
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_html5_platformer_tas_physics_waypoint_tas_seed42.json",
+    "run_sha256": "sha256:e933c1ae92dd6ee615a42d6793c967f01a2cbc7c75911c9036da906f4c213289",
+    "actions_sha256": "sha256:b37bd6f6318b5addd03728862737a06d21881b33379065d4e270dd780a0647ae",
+    "observed_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+    "sources": [
+      "harness/adapters/ext_js_html5_platformer/adapter.js"
+    ],
+    "steps": 848,
+    "score": 10800,
+    "finished": true,
+    "stable": true,
+    "exact": true
+  }
+}

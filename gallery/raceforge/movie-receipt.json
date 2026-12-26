@@ -1,0 +1,602 @@
+{
+  "game_id": "ext_js_raceforge",
+  "track_id": "harborline",
+  "car_id": "balanced",
+  "level_id": "harborline_3lap_0crash",
+  "agent_id": "tas_mpc_beam",
+  "run_file": "submissions/runs/ext_js_raceforge_harborline_tas_mpc_beam_seed42.json",
+  "run_file_sha256": "48953b42145bb3f57303ee047edb355cd3c8ba9250a5fd5612989f1f52052886",
+  "version": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+  "commit_sha": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+  "upstream": {
+    "repo": "https://github.com/fazal305/raceforge",
+    "commit_sha": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+    "license": "MIT",
+    "git_ls_remote": [
+      "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605\tHEAD",
+      "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605\trefs/heads/main"
+    ],
+    "archive_url": "https://codeload.github.com/fazal305/raceforge/tar.gz/6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+    "archive_sha256": "db45fec955653208c44b5f21900035838a4efdd118bb39963bb8048decd2d6ea",
+    "pax_commit": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+    "verified_archive_files": 77,
+    "byte_identical_vendored_files": {
+      "LICENSE": "a9a98611f4db410e19a39809239be8c97d097b5b303aa09c2bd78e0851073907",
+      "src/utils/random.js": "49d12eb1d492a0e87b5909001e71a7e74547c453fe77b2ccb714a14f9f16882a",
+      "src/utils/math.js": "6782de3b205d8ed9e6ec30030d50f2dae6a5abe1fab4051a917ca02ac525657e",
+      "src/game/tracks/trackGenerator.js": "d9eed607c063f1913a68f7263d62b514f7b586470b171dada07f156f5512a45a",
+      "src/game/ai/opponentAI.js": "e7ffc1b224e9c256fa743e3a05db0cab14df425cf7cf17e451fd74ec1bc7fe4b",
+      "src/game/physics/physics.js": "d2e9d1f12d02ca3284f7259c8ffb1c3390543119ee944dc48d49d61436acbd7e",
+      "src/game/engine/raceProgress.js": "640c73198bc85b746b4aa2afdc7c15dad104e7b59319a0f3f7bd4bd88f18a232",
+      "src/game/collision/collision.js": "f17e3f769f5cbc06c97c91b4a8e4a52e68f6264d15b06ee6d45fbbd60659ccf7",
+      "src/data/tracks.js": "3c0bec74b8332b1a336e06d23c56fba8f35d0c22e4346fd63f1463a7efe7285b",
+      "src/data/cars.js": "d57d8e36881ebd5241411ab01f68f04b7e39d393cf628fd1920802e6b5581bc1",
+      "src/data/opponents.js": "0223936433dcf2f258b4e7ff29084e81865f5a118b448e199a753bc0464cd0c9"
+    },
+    "dependencies": {
+      "react": {
+        "version": "19.2.8",
+        "integrity": "sha512-PWaYA1L/q9u2u7xYQi+Y3L3Yfnie7XyLeaJICV1MGD6LprsBxcAqGjYyr0eY3p+QdsA+x/Irkt4Qif8D63+Sbw=="
+      },
+      "react-dom": {
+        "version": "19.2.8",
+        "integrity": "sha512-rVprimfGBG3DR+Tq0IQG2DT5PxKth1WIGDmj5yPmlzr4YBe7uyE+Du4oVqTDXZSHGGGXRtTJEGSSePyQCMBglQ=="
+      },
+      "scheduler": {
+        "version": "0.27.0",
+        "integrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q=="
+      },
+      "zustand": {
+        "version": "5.0.15",
+        "integrity": "sha512-MpSEjRiBkA9crSYeOUH32rJC7SVqAbm0Fqcqge/bUi2PPoLcBWKOsG+C8mevmpr8TwXHBVkChbbJiyvkE+i/3A=="
+      }
+    },
+    "esbuild": "0.28.1",
+    "hashes_sha256": {
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/main.jsx": "26ef0ac188568363bdc4a343b410f75cc631330a454c67ca2b5cd63e4cc92d09",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/game/engine/GameEngine.js": "93b00b017763a02db9db25c5117b21dded238a14cb865b3233d17cffde2c2aea",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/game/rendering/renderer.js": "438b60392fed77bd93a6146d2a09c6f38a2b8568a2a89fc58b450b0ca65ad401",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/components/hud/HUD.jsx": "0182ae4cee26f6377f6eb783ccb03ba6ac13f227f4739839c44e56f0f56f2c90",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/components/racing/RaceScreen.jsx": "fcc86a7f6478036c9477f3a96aa2ca89251d7a9af3f13589adb06496a2fb67e1",
+      "raceforge-6a8a74989115bcafb1d14ca0e8e03a27d5dc4605/src/components/results/ResultsScreen.jsx": "ff97de30874acdff202a14408c8f7ede246a11e32bad5acdfec9a0e8c9a07543",
+      "build/main.js": "e9973ad17568adb5a1bc6150acb424918fe5ee0ca478e3f9a692e4f309e7f0ac",
+      "build/main.css": "aa1c250d786040e4decce56538cd2321156879ac63941a6210a7a209a3b637a2",
+      "build/index.html": "3ade787fd7ad75fc955c92bfc746494986cb95ae2a8b352fd7e8f00f4dc44bba",
+      "replay.py": "90d23da15e626d22ff94dfc2aca538bff25e37af7a6f1fc08085f768b611b508",
+      "capture.mjs": "6681de9a70369d4c59149328c3a374f47bde7f2d4ba4e5df4473a9d03aa6aeb1",
+      "clock.js": "726e2f2826bd6b00ee8321bfa5701c5b1e047507376995ddf4f9ffe59ed62af0",
+      "fonts/Z9XUDmZRWg6M1LvRYsHOz8mJvLuL9A.woff2": "53c9adb058b01d0143a6f23ada52a6719800bf0253edb1439285010eaaca5284",
+      "fonts/cIf6MapbsEk7TDLdtEz1BwkWn6pgar3I1A.woff2": "e592818029a919d578974df32686d415d6acd8401bc5420695de41a46eeae426",
+      "fonts/cIflMapbsEk7TDLdtEz1BwkeJI91R5_F_gUk0w.woff2": "3c2433eb167176cddcdb3eb2ea306d68c2a4ed4c6e78a0dc07b3853d8f6ae8e3",
+      "fonts/cIflMapbsEk7TDLdtEz1BwkeQI51R5_F_gUk0w.woff2": "4d6d5f0b31b3a471a843779c4ecada040e5bc291f96bca9805a94293fe8003fa",
+      "fonts/cIflMapbsEk7TDLdtEz1BwkebIl1R5_F_gUk0w.woff2": "adf007cd277ef6dac0c8cecacfb60cc5e24e7c8bcce4db98aa233bd3a88ef5a3",
+      "fonts/chakrapetch-OFL.txt": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56",
+      "fonts/russoone-OFL.txt": "3ac1301549523d9861fedca12871f24e575fbd26d520632fc00ba849b471d275"
+    }
+  },
+  "verification_level": "Full native React app, stock GameEngine including three AI racers, input replay through InputController, exact per-tick player state/progress and leaderboard hash, native FINISH and ResultsScreen",
+  "verified": true,
+  "finished": true,
+  "actual_score": 30.3,
+  "metric_label": "race_time_sec",
+  "expected_score": 30.3,
+  "ticks": 1818,
+  "tick_rate_hz": 60,
+  "track_seed": 1337,
+  "rng_seed": 42,
+  "laps_completed": 3,
+  "lap_times_sec": [
+    9.866667,
+    10.266667,
+    10.166667
+  ],
+  "lap_end_ticks": [
+    592,
+    1208,
+    1818
+  ],
+  "checkpoint_ticks": [
+    1,
+    125,
+    208,
+    284,
+    359,
+    439,
+    516,
+    592,
+    666,
+    752,
+    823,
+    901,
+    974,
+    1051,
+    1127,
+    1208,
+    1277,
+    1367,
+    1441,
+    1515,
+    1591,
+    1669,
+    1746,
+    1818
+  ],
+  "collisions": 0,
+  "off_road_ticks": 0,
+  "position": 1,
+  "racers": 4,
+  "native_results": {
+    "standings": [
+      {
+        "id": "player",
+        "name": "You",
+        "position": 1,
+        "finished": true
+      },
+      {
+        "id": "blaze",
+        "name": "Blaze",
+        "position": 2,
+        "finished": false
+      },
+      {
+        "id": "rook",
+        "name": "Rook",
+        "position": 3,
+        "finished": false
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "position": 4,
+        "finished": false
+      }
+    ],
+    "playerPosition": 1,
+    "raceTime": 30.29999999999956,
+    "lapTimes": [
+      9.866666666666736,
+      10.266666666666735,
+      10.166666666666089
+    ],
+    "bestLapTime": 9.866666666666736,
+    "collisions": 0,
+    "creditsEarned": 300,
+    "isPersonalBest": true
+  },
+  "native_config": {
+    "car": "balanced",
+    "track": "harborline",
+    "stats": {
+      "acceleration": 0.6,
+      "topSpeed": 0.6,
+      "handling": 0.6,
+      "braking": 0.6,
+      "weight": 0.5
+    },
+    "opponents": [
+      {
+        "id": "rook",
+        "name": "Rook",
+        "color": "#6fb7ff",
+        "speedFactor": 0.7585,
+        "aggressiveness": 0.3
+      },
+      {
+        "id": "blaze",
+        "name": "Blaze",
+        "color": "#e5484d",
+        "speedFactor": 0.86025,
+        "aggressiveness": 0.65
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "color": "#3ecf8e",
+        "speedFactor": 0.814,
+        "aggressiveness": 0.45
+      }
+    ],
+    "start": {
+      "x": 372.1241748492158,
+      "y": -10.875753899339193,
+      "heading": 1.4855826958974485,
+      "speed": 0,
+      "maxSpeed": 260
+    }
+  },
+  "actions_sha256": "sha256:c60e4bfd54eef7004a3b8b224bbacb5a40ec2fb86aa769e9ee1ff9210a01bf16",
+  "determinism_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+  "verification": {
+    "leaderboard_row_match": true,
+    "leaderboard_entry": {
+      "run_file": "submissions/runs/ext_js_raceforge_harborline_tas_mpc_beam_seed42.json",
+      "game_id": "ext_js_raceforge",
+      "level_id": "harborline_3lap_0crash",
+      "agent_id": "tas_mpc_beam",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 30.3,
+      "frames_or_moves": 1818,
+      "metric_label": "race_time_sec",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T17:38:00Z",
+      "notes": "Pure TRUE-TAS receding-horizon beam solver (chunk=4, beam=96) driving src/game/ directly on harborline (3 laps, 0 collisions).",
+      "extra": {
+        "track_id": "harborline",
+        "track_seed": 1337,
+        "car_id": "balanced",
+        "laps": 3,
+        "lap_times_sec": [
+          9.866667,
+          10.266667,
+          10.166667
+        ],
+        "best_lap_sec": 9.866667,
+        "ticks": 1818,
+        "race_time_sec": 30.3,
+        "collisions": 0,
+        "off_road_ticks": 0,
+        "max_speed": 222.162,
+        "avg_speed": 215.0426,
+        "track_length": 2625.972,
+        "obstacles": 0,
+        "rng_calls": 0,
+        "actions_sha256": "sha256:c60e4bfd54eef7004a3b8b224bbacb5a40ec2fb86aa769e9ee1ff9210a01bf16",
+        "baseline_agent_id": "baseline_ai_vector",
+        "baseline_race_time_sec": 34.666667,
+        "baseline_ticks": 2080,
+        "time_delta_vs_baseline_sec": -4.366667,
+        "tick_delta_vs_baseline": -262,
+        "speedup_pct": 12.6,
+        "search_elapsed_sec": 0.585,
+        "nodes_expanded": 284956,
+        "beam_width": 96,
+        "chunk_ticks": 4,
+        "upstream_repo": "https://github.com/fazal305/raceforge",
+        "upstream_license": "MIT"
+      },
+      "action_count": 1818
+    },
+    "adapter_sha256": "af95c5582c10654075fac16bead17b1316650aa7731d78d8cb660b98b875077a",
+    "adapter_fresh_reset_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+    "exact_native_state_and_progress_ticks": 1818,
+    "input_readbacks_matching": 1818,
+    "keyboard_transitions": 392,
+    "native_hash_matches": 1818,
+    "finish_callback_and_results_match": true,
+    "repeat": {
+      "prior_tick_trace_identical": true,
+      "prior_race_pngs_matched": [
+        5,
+        23,
+        48,
+        83,
+        123,
+        178,
+        243,
+        328,
+        423,
+        513,
+        593,
+        698,
+        838,
+        1003,
+        1148,
+        1213,
+        1318,
+        1443,
+        1558,
+        1673,
+        1783,
+        1813,
+        1818
+      ],
+      "prior_results_png_matched": true,
+      "prior_receipt_sha256": "9a7bc9ef7d7a0a6ff593adac589086eb5c5a1776c57647918f134a35edd95b58",
+      "catalog_sha256": "e3bd323cd6211b190ac38fada46737ae323937e4292ffe053487b729f94cb072",
+      "independent_full_png_match": 1819
+    }
+  },
+  "trace": {
+    "path": "ticks.jsonl",
+    "sha256": "b637d0f63d77c413b2e2a007b1b66ada695bba8271d02c5e5de06b3d43a95e90"
+  },
+  "observations": {
+    "path": "observations.jsonl",
+    "sha256": "f5dadd1e5b260f6b4529f62e6cca885938d6e85366fb0bd5e57f6a3d355d7759"
+  },
+  "runtime": {
+    "shell": "/Users/guoshaoyang/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+    "product": "HeadlessChrome/161.0.8219.4",
+    "revision": "@3dacba2955826493d51e29f0f3ef29a9812225af",
+    "node": "v26.3.0",
+    "nice": 15,
+    "shell_nice": 15,
+    "offline": true,
+    "web_audio_available": false,
+    "network_attempts": [],
+    "arguments": [
+      "--headless",
+      "--num-raster-threads=1",
+      "--renderer-process-limit=1",
+      "--single-process",
+      "--no-zygote",
+      "--in-process-gpu",
+      "--disable-gpu",
+      "--disable-dev-shm-usage",
+      "--disable-background-networking",
+      "--disable-extensions",
+      "--disable-sync",
+      "--disable-breakpad",
+      "--disable-crash-reporter",
+      "--no-default-browser-check",
+      "--no-first-run",
+      "--no-pings",
+      "--disable-component-update",
+      "--disable-default-apps",
+      "--disable-domain-reliability",
+      "--disable-client-side-phishing-detection",
+      "--disable-features=MediaRouter,OptimizationHints,Translate",
+      "--disable-audio-output",
+      "--mute-audio",
+      "--host-resolver-rules=MAP * ~NOTFOUND",
+      "--no-proxy-server",
+      "--remote-debugging-pipe",
+      "--user-data-dir=<temporary profile>",
+      "--disk-cache-dir=<temporary profile>/cache",
+      "about:blank"
+    ],
+    "replay": "Stock main.jsx production build. Menu selections via DOM click. External deterministic RAF and timer clock. Unmodified player physics, opponents, HUD and renderer. Observer via CDP Runtime.queryObjects. Screenshots via Page.captureScreenshot, unaltered PNG.",
+    "fonts": "Original Google Fonts Latin files for Chakra Petch and Russo One embedded from local OFL copies; no external requests.",
+    "shell_exit_code": 0
+  },
+  "movie": {
+    "path": "gallery/raceforge/raceforge.mp4",
+    "sha256": "sha256:7837c70529e7ac9a330c87c69fded6dd19c761001f4fd91ceb7ce98959d730d7",
+    "frames": 1818
+  },
+  "video_file": {
+    "path": "raceforge.mp4",
+    "bytes": 4807734,
+    "sha256": "sha256:7837c70529e7ac9a330c87c69fded6dd19c761001f4fd91ceb7ce98959d730d7"
+  },
+  "width": 1664,
+  "height": 936,
+  "frame_count": 1818,
+  "fps": 60,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "duration_ms": 30300,
+  "timing": {
+    "fps": 60,
+    "tick_rate_hz": 60,
+    "time_base": "1/60000",
+    "duration_ms": 30300,
+    "frames": 1818,
+    "first_tick": 1,
+    "last_tick": 1818,
+    "frame_index_base": 0,
+    "tick_index_base": 1,
+    "action_index_base": 0,
+    "sample": "Post-input state of tick n occupies video interval [(n-1)/60, n/60) s. ms and end_ms rounded to 6 decimals. pts is exact.",
+    "hud": "Unmodified throttled HUD. First publish tick 5, then 11, 17, 23 and every five ticks through 1818. Null hud_tick before first publish.",
+    "end": "Single native FINISH frame at PTS 1817000 (30283.333333 ms). No countdown, duplicate frames, hold, post-finish ticks or results in the MP4."
+  },
+  "video_verification": {
+    "two_native_runs": true,
+    "native_trace_identical_ticks": 1818,
+    "native_pngs_identical": 1818,
+    "native_results_png_identical": true,
+    "opponent_observations_identical": 1818,
+    "catalog_png_ticks": [
+      5,
+      23,
+      48,
+      83,
+      123,
+      178,
+      243,
+      328,
+      423,
+      513,
+      593,
+      698,
+      838,
+      1003,
+      1148,
+      1213,
+      1318,
+      1443,
+      1558,
+      1673,
+      1783,
+      1813,
+      1818
+    ],
+    "unique_raw_frames": 1818,
+    "unique_decoded_frames": 1818,
+    "decoded_pts_checked": 1818,
+    "reference": "ffmpeg SSIM All and PSNR avg per decoded frame against its original PNG after identical BT.709 limited-range YUV420P conversion. Means are arithmetic means of per-frame readings.",
+    "ssim": {
+      "minimum": 0.999451,
+      "min_tick": 1818,
+      "min_frame": 1817,
+      "mean": 0.9997583,
+      "first": 0.999926,
+      "last": 0.999451
+    },
+    "psnr_db": {
+      "minimum": 55.78,
+      "min_tick": 1818,
+      "min_frame": 1817,
+      "mean": 60.4878273,
+      "first": 65.68,
+      "last": 55.78
+    },
+    "decoded_frame_sha256": "Raw planar YUV420P bytes in display order. PNG hashes refer to unmodified CDP screenshots.",
+    "mp4_top_level_atoms": [
+      {
+        "name": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "name": "moov",
+        "offset": 32,
+        "size": 22238
+      },
+      {
+        "name": "free",
+        "offset": 22270,
+        "size": 8
+      },
+      {
+        "name": "mdat",
+        "offset": 22278,
+        "size": 4785456
+      }
+    ],
+    "faststart": true,
+    "video_streams": 1,
+    "audio_streams": 0
+  },
+  "observed_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+  "native_css_settle_ticks": [
+    128,
+    208,
+    288,
+    363,
+    443,
+    518,
+    593,
+    668,
+    753,
+    823,
+    903,
+    978,
+    1053,
+    1128,
+    1208,
+    1278,
+    1368,
+    1443,
+    1518,
+    1593,
+    1673,
+    1748,
+    1818
+  ],
+  "limits": [
+    "RaceForge ends each lap within 70 track units of the eighth checkpoint, not at the painted start line.",
+    "Replay uses the same deterministic timer/RAF driver and locally embedded fonts as the gallery. One fixed 1/60 step per input. RAF offsets range from 7 to 25 microseconds.",
+    "Capture waits for existing CSS transitions (checkpoint bar and FINISH) without advancing the simulation. Intermediate CSS animation phases are not sampled.",
+    "All gameplay pixels come from the original full viewport. H.264 YUV420P is lossy. The screenshots in proof/ remain separate from decoded movie samples.",
+    "No browser audio API exposed, audio output disabled. The source uses three AI opponents and the benchmark adapter is solo. All player states match it exactly."
+  ],
+  "viewport": {
+    "css_width": 832,
+    "css_height": 468,
+    "device_scale_factor": 2
+  },
+  "source_build_reproduced": true,
+  "command": "nice -n 15 python3 -B replay.py",
+  "ffmpeg_version": "ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers",
+  "scripts": [
+    {
+      "path": "replay.py",
+      "bytes": 7065,
+      "sha256": "sha256:7b613676c5a89954dadf913c7143c4a121237ff77990ae92ba6dabed3bc9fbe8"
+    },
+    {
+      "path": "capture.mjs",
+      "bytes": 20396,
+      "sha256": "sha256:5d5410a1910ac6ca4c7b8b23d9756fdc6ca630c45aff482a98e0efefb2f2d34c"
+    },
+    {
+      "path": "movie.py",
+      "bytes": 12919,
+      "sha256": "sha256:2edcd10ddbdb99ca2acbb216dd1dce3cb161acf2ba45222c1bd38a16c4178d3c"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 3075,
+      "sha256": "sha256:9681700ff285a68a38934967753c935a697279a1d548a62b8c196955dd430fa8"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "ffprobe.json",
+      "bytes": 2841,
+      "sha256": "sha256:74ae2b0a3eeed02f14b2e151fb51d63431f3c39129340562b76b65443381fd50"
+    },
+    {
+      "path": "commands.json",
+      "bytes": 2770,
+      "sha256": "sha256:ebe864a788a27bef111e26f814f585ae6f1080343ac6127adec059ec57785fe3"
+    },
+    {
+      "path": "timeline.json",
+      "bytes": 1965955,
+      "sha256": "sha256:ff718ab93100aa3df04916d9659869849437648f4fc27d0f7b9784f5ca50a8bd"
+    },
+    {
+      "path": "frame-input.csv",
+      "bytes": 613368,
+      "sha256": "sha256:46aa8ac766da40ace476e6dc5c8a1726527bee2033ab633415ec088be091befb"
+    },
+    {
+      "path": "ticks.jsonl",
+      "bytes": 1081437,
+      "sha256": "sha256:b637d0f63d77c413b2e2a007b1b66ada695bba8271d02c5e5de06b3d43a95e90"
+    },
+    {
+      "path": "observations.jsonl",
+      "bytes": 2103576,
+      "sha256": "sha256:f5dadd1e5b260f6b4529f62e6cca885938d6e85366fb0bd5e57f6a3d355d7759"
+    },
+    {
+      "path": "native-frames.sha256",
+      "bytes": 169074,
+      "sha256": "sha256:acaf933426daacf312fbb54535bf872973a78800d28510d52c6f0b5769beb67a"
+    },
+    {
+      "path": "movie.json",
+      "bytes": 153,
+      "sha256": "sha256:2d3c2de65b88da9f335142dbd7d9fb12b352d8d236c3ff4788a6f0e05975be5c"
+    },
+    {
+      "path": "catalog-patch.json",
+      "bytes": 401,
+      "sha256": "sha256:d7769f0ce1a7fbf55c84176dce3efcf645ecb9f93d150a2a609cd553b62a192c"
+    },
+    {
+      "path": "proof/decoded-0001.png",
+      "bytes": 58261,
+      "sha256": "sha256:1564845a9fa04dff3feab90986d5ebe2e1b4795f085f5349a9a60d3d2f13d6bf"
+    },
+    {
+      "path": "proof/decoded-1818.png",
+      "bytes": 133247,
+      "sha256": "sha256:8a65bb5c749ef291e03902b98844b12e7cb9bc0ba0d61490c4b47bf0ef02d070"
+    },
+    {
+      "path": "proof/native-0001.png",
+      "bytes": 31687,
+      "sha256": "sha256:479a01cf0a03219af17a612d78c5639a91540fb52402e7f4a0d29dcc0a23e396"
+    },
+    {
+      "path": "proof/native-1818.png",
+      "bytes": 67786,
+      "sha256": "sha256:14aa427169b76a976ae38b0f2a74b262de7acd6d7ce7802d45327ec94a5fc0af"
+    },
+    {
+      "path": "proof/results.png",
+      "bytes": 53799,
+      "sha256": "sha256:1ea7cccac07c7750851bf3c235d2041e3163a7c1af9b1febdc291a429211e482"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "game_id": "tatham-loopy",
+  "run_file": "submissions/runs/ext_tatham_hard_loopy_solver.json",
+  "run_sha256": "sha256:e7c7d08b654424584dacd15d54cf3943dc7d72c60c06eef6d00b00526a1917a9",
+  "source": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "determinism_hash": "sha256:8559c55027a5003234c9457b154251bbc5eb7c393ecdbfb8fdb842efa05ca3a2",
+  "observed_hash": "sha256:8559c55027a5003234c9457b154251bbc5eb7c393ecdbfb8fdb842efa05ca3a2",
+  "limitations": "按榜单解答顺序展开棋盘，序号按已读项计，不表示求解器的搜索过程。480 项逐边记录选中或排除，顺序是边的编号顺序。",
+  "frames": [
+    {
+      "n": 0,
+      "text": "15×15 方格中有 116 个数字，0 表示四边都不能经过",
+      "path": "gallery/tatham-loopy/000000.png",
+      "sha256": "sha256:4539390546e72fc648ac3865c9bd04d2f27226c558df5ba9fd4e3d701cf346b6"
+    },
+    {
+      "n": 58,
+      "text": "32 段黑线出现，同时排除 26 条边",
+      "path": "gallery/tatham-loopy/000058.png",
+      "sha256": "sha256:d54f773986234e90269fdf9fdcc1f06df22502c128f448fcbc35d1b4fc9bf1dc"
+    },
+    {
+      "n": 118,
+      "text": "61 条边入选，另 57 条排除",
+      "path": "gallery/tatham-loopy/000118.png",
+      "sha256": "sha256:d2c734a4c1d454f69d253d2b4d18d37f685d02a80189210f194a40df1c0818cc"
+    },
+    {
+      "n": 180,
+      "text": "已有 94 条边构成若干折线",
+      "path": "gallery/tatham-loopy/000180.png",
+      "sha256": "sha256:9b3f81105f0e8a876ef9974fac17c662bea5f37597b117115fc43003a49e08ec"
+    },
+    {
+      "n": 240,
+      "text": "读完一半，119 条入选、121 条排除",
+      "path": "gallery/tatham-loopy/000240.png",
+      "sha256": "sha256:9a61da674525f3e767611bea6bfde7eda63390bb10aea84be6f35f7c6dca1141"
+    },
+    {
+      "n": 303,
+      "text": "黑线增至 146 段，还有 177 条边待定",
+      "path": "gallery/tatham-loopy/000303.png",
+      "sha256": "sha256:61b68cdc570d5d8ffe303cdb6b26f2675278060145a2a8fd9000cb537327ebab"
+    },
+    {
+      "n": 364,
+      "text": "176 条入选，188 条排除",
+      "path": "gallery/tatham-loopy/000364.png",
+      "sha256": "sha256:1e87be83a474f762ef829d4304c565bbe1c1a44212a8c9d7ae9086c592ea008a"
+    },
+    {
+      "n": 415,
+      "text": "第 199 条入选边已出现",
+      "path": "gallery/tatham-loopy/000415.png",
+      "sha256": "sha256:bec44530a8fd1ba822f90283870c6ac456b935d1c0f2db23e48ea0984233b6e2"
+    },
+    {
+      "n": 457,
+      "text": "只剩 23 条边尚未标记",
+      "path": "gallery/tatham-loopy/000457.png",
+      "sha256": "sha256:746af5e255bce216a93c93fa62267a4806e4bace862ea2435cadd33b82e47b11"
+    },
+    {
+      "n": 480,
+      "text": "余下 15 段黑线补齐，全环经过 234 个格点",
+      "path": "gallery/tatham-loopy/000480.png",
+      "sha256": "sha256:afe9d5a07404ad4d6e073097e5e7679c4c25d1f8b9e7918e722be233b9bf9b45"
+    }
+  ],
+  "version": "wave77-tatham-1",
+  "scope": "game",
+  "category": "logic",
+  "level_id": "15x15t0dh-seed42",
+  "rng_seed": 42,
+  "final_score": 1.0,
+  "frames_or_moves": 480,
+  "metric_label": "solved (1=verified)",
+  "agent_id": "tatham_native_c_solver:loopy",
+  "tick_rate_hz": 0.0,
+  "actions_sha256": "sha256:9b9ad89fde2000067c08e45cae13ab8cad37e3c78acd771c7d86ac1c0b29634f",
+  "frame_indexing": "0 is the original board. n counts submitted items consumed, not elapsed time. Only selected static board frames are retained.",
+  "capture": {
+    "upstream": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game": "loopy.c",
+    "tile_size": 60,
+    "renderer": "thegame.redraw -> drawing.c -> unmodified osx.m osx_drawing -> NSBitmapImageRep PNG",
+    "host": "Offscreen macOS board only. No window, status bar, overlays, animation, resizing, or audio.",
+    "sources": {
+      "LICENCE": "sha256:324cba4984cf02666dec301689f11806c75cee0bdef56bc81a5bdc75667dd68b",
+      "puzzles.but": "sha256:0cbce8611cc3650c47c65893b54dfc540fdc6cb2b5f5bf6b2a0e3c687266c6fd",
+      "osx.m": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+      "puzzles.h": "sha256:cbab21a296ac9cf315a1029adaf2d8d659a4f6b49a533d7b9188a542699b8bc4",
+      "grid.h": "sha256:942b62090bffa7ce5e0bb2e8b837709d761ba556a69faa5ff8667cea7f4c0dbb",
+      "latin.h": "sha256:e13e734b6c32fe61b47bf75707f9ac40171277d2d98ae855c9546204de16f1b2",
+      "loopgen.h": "sha256:a2cad17dbd3d7ebaac08024e2c8ab25fb649126b77e73b0e0188a3bb0eb43074",
+      "maxflow.h": "sha256:1047b0753de76ea87635744407fe801db696bf9e8f00fd7600b32b70919ff1d9",
+      "penrose.h": "sha256:ce4daea205a488116cc7427f35992f30823494a482a99815fdaadad2a02fa105",
+      "tree234.h": "sha256:5e10292e64c441eb445212b162c15d8f03e5ab5839b70891837783103c36a5fb",
+      "dominosa.c": "sha256:efac04365b2af87c7e5f5ea92b338ad7e39b1d65fd72133ccdb7e5398bb59d0a",
+      "fifteen.c": "sha256:c432e60d9b510959ca14bb73de245fc92b8d29e828cab71a4d40b83e56ad9584",
+      "filling.c": "sha256:cc0e903b1057c2e02d4b49a04350d8cccd1472c60b07b99bc55a258f7c75bbe2",
+      "galaxies.c": "sha256:4eb329b3cd3d668f302273f2f28d98f0a0f7bd96e3af005b67b313bf525f20e6",
+      "keen.c": "sha256:d747955c0892dd70173638a0b23ab7ba5e5d013319cfd8d1c423f00c806d9c9a",
+      "lightup.c": "sha256:851cd01790429d70a769e860b859d142fb43abb47725fc92a616b72fe5209347",
+      "loopy.c": "sha256:03fd5c4886b65415fc5adb667378f40434d632f5ec097f8886268054f83c9336",
+      "magnets.c": "sha256:83602ecac2e5c4ce530df90ebf8fdc92463381685e0570895890b102111ed1b1",
+      "map.c": "sha256:7e1b9ff5aeeeb925af389f4d686210afe08621c16ac6500f9052f5c16eaa7749",
+      "netslide.c": "sha256:e80057cd74ee8b4e98c730ead7ede44db99362adede9753148132b6da8a49266",
+      "pattern.c": "sha256:4ec6b525708114e13f771c39a722253e7f430a9bf944eea63049b191ce193b00",
+      "range.c": "sha256:a0ca26648552c68253e0ae9bd215c54869636e9e95a655b1d43a3d008cab0aae",
+      "rect.c": "sha256:b95c463875ccec0cd245fafd91bdb6e4bd0a9a00dd2d3963ee9fbe80e29c8a73",
+      "signpost.c": "sha256:1ddcd71cae25048fb4f7c4e2db03a55cae32e17850ab54fb7e6494c8f0bc8749",
+      "singles.c": "sha256:e4f905a2b62a562fa50971cfd1bcd4ff5fb75256083fd75594eaf8c9ffc1d2b2",
+      "sixteen.c": "sha256:08690df6b7a690b92c05ad5c53620fb18db51ab3918cb9dce8c99fac399a88bb",
+      "slant.c": "sha256:a14d06a706f9844a444938048f2873bf46a3b542afa0c587bda776f85730e42b",
+      "solo.c": "sha256:d0e269ba9eb7568859391a63794748ad0e04890f6b435bd58b5bd4617c5eb7c7",
+      "tents.c": "sha256:c5bb1b7bc496987fe97180eb5eb0195590f07d53f049e9e871b62504f759c5ee",
+      "towers.c": "sha256:684f556c2d7b1ec5fd5bad3dfca93244fb4d54d389f14838059d5efd67a15f6e",
+      "twiddle.c": "sha256:046be651dbe78739029a5d06e7c31c6edc28d3f7e0fc1cbb06137cff86a049b9",
+      "undead.c": "sha256:d50bd281415d7ea3ab4efd2a394004c831358d3dedbea24fb21e74e3716c67bf",
+      "unequal.c": "sha256:f97472a4f9746539a18b8ba217881eea92569055c312345acebec29eda7355b7",
+      "unruly.c": "sha256:5ce85132a063a76f6ee518e57ef7046bca9a5fd42265a07df45d6d20a24e83a1",
+      "combi.c": "sha256:173c71a2c50039fb1b55da2cbeb8374398840c0a1e8e6bd36455069c2d45229f",
+      "divvy.c": "sha256:ae4f4cfa0016d9a76927d55a8af91c82b93b01ca1dba1865112e920ed0ad5ac5",
+      "drawing.c": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+      "dsf.c": "sha256:59b093fd40d4cf15989a9b5d40b61dcff752064b2c8e7d702538abc329ed50d7",
+      "grid.c": "sha256:d383c2a668f84ceacacf94a7669c20b086cb7ed81196075dffce1be5e633f23b",
+      "latin.c": "sha256:42b917023a1072503ec4cf9d84dbebc9f11bdd92717d0005a9a3db1b46006778",
+      "laydomino.c": "sha256:4f201decc7d723162bfbbd11b7712766284b0ab463f97be16d90f31d88f49618",
+      "loopgen.c": "sha256:8b36b795aa9a366c6dc937e10471504d2a70003a64a37b7a0badf2275cf67459",
+      "malloc.c": "sha256:9c4679518839e14b21e1dbc8c59481231f19f7b289f6a9617ff383930fd93169",
+      "maxflow.c": "sha256:dcaba4949492d92a89e3deed37ea9ed8e1de0cb243c5691c06e9f58b30dd574a",
+      "misc.c": "sha256:f072026914a0ddda8ef9d2f5ce67cd8ef823757f2176664b2bbf15f6d22de0f4",
+      "nullfe.c": "sha256:0931d3f1bdfc90ac3dde3beed1d02be894ebf5dbcfc34eca6699b7f4d431c107",
+      "penrose.c": "sha256:6bb84acaf0cd2809a6c51786cd67d481dc448325ebf0c7fe3c1110146ce97a39",
+      "random.c": "sha256:98b88773a03fdf5b02fa27ecfe96cd3383cc7d275bf58640890bfe628025e1ab",
+      "tree234.c": "sha256:25059d70746e8eb819494b551c6b76120eea86f7a62ac5770084490f09b77c49"
+    },
+    "osx_extracted_sections_sha256": "sha256:e7f1b669f086ea11c4a9cdbfd2df4e7f70f3eb12f1d08993b8c1d4c75ea1c8e2",
+    "scripts": {
+      "run.sh": "sha256:772ff12b2db76ce3086534caf4be1d4decf8c2f632b19a81d191ed813d79ec1b",
+      "core.py": "sha256:47d95ac34aa5cb887731933d51f09178d0be73ea21201e28ec3385571ffcbd79",
+      "capture.m": "sha256:b2e8acfc8e6f47415ed3b4df751396c63850849b02e5393e252ef2c3cf8a8dd9",
+      "inspect.c": "sha256:f7c2d791bb492667ee24ccbbca6a29e2e9a1173143d0aa03f143e61b16e80da9",
+      "playback.py": "sha256:55959ff099df2e509161b4e60857b95f1293a3354ba7a33db1bbe4c097bd29ec",
+      "judge.py": "sha256:2090a14e9489cc11985fef1e3657fc3919b5ae19e93f3cfcf421f1d53a9527ec",
+      "editorial.py": "sha256:577fdecb0d4bec3dc397fd0609356b26a49c5c01e9467856118e1297d2d7a3b9",
+      "picks.py": "sha256:37e03834b0187c58b8d5eb0b379fa53f3ca64013ba457c9503c7904ea6c62ea7",
+      "reproduce.py": "sha256:da013185ed185f087dc80996a4bbc79932b858eabbc5490fd13eb99f5a0bf144",
+      "visual-review.json": "sha256:fc67777fe149de2fc1604d37f9c5422554bb0f9ac509de7440cc512657559301"
+    },
+    "licence": "This software is copyright (c) 2004-2014 Simon Tatham.\n\nPortions copyright Richard Boulton, James Harvey, Mike Pinna, Jonas\nKölker, Dariusz Olszewski, Michael Schierl, Lambros Lambrou, Bernd\nSchmidt, Steffen Bauer, Lennard Sprong and Rogier Goossens.\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation files\n(the \"Software\"), to deal in the Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge,\npublish, distribute, sublicense, and/or sell copies of the Software,\nand to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS\nBE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN\nACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  "adapter_replay": {
+    "reference_solver_hash": "sha256:8559c55027a5003234c9457b154251bbc5eb7c393ecdbfb8fdb842efa05ca3a2",
+    "reference_solver_run": "submissions/runs/ext_tatham_hard_loopy_solver.json",
+    "reference_run_sha256": "sha256:e7c7d08b654424584dacd15d54cf3943dc7d72c60c06eef6d00b00526a1917a9",
+    "params": "15x15t0dh",
+    "game_id_str": "15x15t0:3a23c312a3223a3b13j2a21b21a2b2a2b2b2b3a12a2b2122c2b322222a21c1a121a32c22a12a2a2b231b1a2a1221232b13b22c2a23a3a3a0b2a1c2a2d2202b2b2a1a2a2a2a1a322a212f22a2212b31a1a1213c221a2a2a2a23",
+    "generator_sha256": "sha256:948a533cc746d88f51bd6a0206e5290d6b1ecd8729b6e86b4d0f99fa7319d365",
+    "alt_seed_99_sha256": "sha256:94ef7922229b57e7dccdcb56fcdcfe64548a6c8a72b047e94abb5d7c2138d0a9",
+    "solution_sha256": "sha256:2e64c89e5590f328ec6a247cc4907fe563269bbf6882348ebb64bb8d78607584",
+    "solution_bytes": 1811,
+    "reference_original_status": 0,
+    "reference_solution_status": 1,
+    "native_pipeline_repeats": 2,
+    "repository_binary_stdout_equal": true,
+    "adapter_files": {
+      "harness/adapters/ext_tatham_hard_budget/run_and_verify.py": "sha256:df9afee0241ead5580ea70c621144533b36622c59cae540e3dbbf9d0605af4c7",
+      "harness/adapters/ext_tatham_puzzles/headless_gen.c": "sha256:244551cdc4b87816ae37cfdb424b0d53bdd0647f322d9fc7160bbd2628d08b72",
+      "harness/adapters/ext_tatham_puzzles/bin/loopy_gen": "sha256:36e36d758db4cf4e1fd3ca8e9e470146a1c647011159cc7b61f63ac4a7d46469",
+      "harness/adapters/ext_tatham_puzzles/bin/loopysolver": "sha256:1fefd9bcd21a66babd8d35b5f258dc559224770064c40c1acab5b7ff3cce4c67"
+    },
+    "observed_hash": "sha256:8559c55027a5003234c9457b154251bbc5eb7c393ecdbfb8fdb842efa05ca3a2",
+    "hash_scope": "standalone native solver stdout for exact GAME_ID (separate from generation and solution token order)",
+    "selected_actions_match": true,
+    "replay_mode": "native_tokens",
+    "method": "Execute submitted native move tokens in order. Compare with one-shot native SOLVE_MOVE including any marker stripped by the adapter.",
+    "state_count": 481,
+    "render_repeats": 2,
+    "first_status_one": 480,
+    "final_status": 1,
+    "final_metrics": {
+      "n": 480,
+      "edges": 234,
+      "excluded": 246
+    },
+    "independent_checks": {
+      "cycle_length": 234,
+      "clues": 116
+    },
+    "native_move_count": 480,
+    "native_tsv_sha256": "sha256:27ff2c0ecb44e1fd920a057804a1e93c43405eb3f5404b47b749b08797dc49d3",
+    "state_jsonl_sha256": "sha256:c32591489c53a735b29f64e952766fce2ef171e672e89e1ab2f207e523032c24",
+    "raw_solution_status": 1,
+    "full_solution_board_and_png_equal": true,
+    "selected_pngs_and_observations_identical": true
+  },
+  "frame_checks": [
+    {
+      "n": 0,
+      "status": 0,
+      "metrics": {
+        "n": 0,
+        "edges": 0,
+        "excluded": 0
+      },
+      "board_sha256": "sha256:e0d7a9524e963ad8185b10c605d8b400047884636121a73c1cce0478e077d01a",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:58092a61e0e34b9039aefd095c5bf403345ae9927e7c59c8ae2ef9627d107ab6",
+      "last_input": null
+    },
+    {
+      "n": 58,
+      "status": 0,
+      "metrics": {
+        "n": 58,
+        "edges": 32,
+        "excluded": 26
+      },
+      "board_sha256": "sha256:a84f5e80aad8cf17b3d8febc1c87b939cfbabb6f89130adc986d6f44598dcb99",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:55cc65aeddb46d0a43ef400806ef5bb03aa623c7924a6cde654515fa182518ac",
+      "last_input": "57n"
+    },
+    {
+      "n": 118,
+      "status": 0,
+      "metrics": {
+        "n": 118,
+        "edges": 61,
+        "excluded": 57
+      },
+      "board_sha256": "sha256:1853a1cfc3e28cb0f5bf92109ff90c8f1d9d48a805716dbbea2f6f67fc54b562",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:d1cafd5c38957328485d58af0fd38890d363e310ac89f0e017f50f9c30e162d0",
+      "last_input": "117n"
+    },
+    {
+      "n": 180,
+      "status": 0,
+      "metrics": {
+        "n": 180,
+        "edges": 94,
+        "excluded": 86
+      },
+      "board_sha256": "sha256:857685396b0a7064692b68bacb1ddf830b129364f7b2e6e3852c103efaa38c6f",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:8b6d373f1b9f8fd9e599f81f53a6858f8e5e9800254a62fbd1d08c7840aa5ed3",
+      "last_input": "179y"
+    },
+    {
+      "n": 240,
+      "status": 0,
+      "metrics": {
+        "n": 240,
+        "edges": 119,
+        "excluded": 121
+      },
+      "board_sha256": "sha256:08e9669baf663da6d925ac50d4b7ae39a53d32816d44dc4148bf47f5bf0ba381",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:167ae2d45554aca0c97da42d3922966b5f93f4d97f74193f236546e735b26e5f",
+      "last_input": "239n"
+    },
+    {
+      "n": 303,
+      "status": 0,
+      "metrics": {
+        "n": 303,
+        "edges": 146,
+        "excluded": 157
+      },
+      "board_sha256": "sha256:93b287276379ae489bc3766fac9a2595a809636d46eaf6877c2a7eb2932508aa",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:307e99a56fa6ef38fb71482361ff3a32966d2f215bd2c84b562d5e8bd8df00eb",
+      "last_input": "302n"
+    },
+    {
+      "n": 364,
+      "status": 0,
+      "metrics": {
+        "n": 364,
+        "edges": 176,
+        "excluded": 188
+      },
+      "board_sha256": "sha256:5fc1d8d0b288f26d2386ef7a9b56802692a6e442fcca96b89842960537cb1811",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:2ef75b8f770c154c7cb7bb1815c09fca8c91f6b9cc59f976e1894315402444ce",
+      "last_input": "363n"
+    },
+    {
+      "n": 415,
+      "status": 0,
+      "metrics": {
+        "n": 415,
+        "edges": 199,
+        "excluded": 216
+      },
+      "board_sha256": "sha256:00def346ff23a9730528bbfd23b1881f7b97cfa7e67d156921b56d48e2f69994",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:e9739086ad0b284e68b2308b684bcd6306d49bb3c1d1391f412f833a22be7a86",
+      "last_input": "414n"
+    },
+    {
+      "n": 457,
+      "status": 0,
+      "metrics": {
+        "n": 457,
+        "edges": 219,
+        "excluded": 238
+      },
+      "board_sha256": "sha256:f41cb38a5fbc0864430400c5d8bed8f8e134276dcfbc5d5619beb9fe85d370fc",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:8a076aac4c5eedf03201b2dee8357e7077ecbbd6e165f0a8f0b388b6d3553aa8",
+      "last_input": "456n"
+    },
+    {
+      "n": 480,
+      "status": 1,
+      "metrics": {
+        "n": 480,
+        "edges": 234,
+        "excluded": 246
+      },
+      "board_sha256": "sha256:277b8a2e81a0c8a5cc198bf1432f414ac646610980d99fa2b3c9ce001d615171",
+      "width": 961,
+      "height": 961,
+      "rgba_sha256": "sha256:1b8b946c2914c023df310eba5b69fcc1ebcc2354ddf5f895b277d810123f5709",
+      "last_input": "479y"
+    }
+  ],
+  "visual_review": {
+    "n": 480,
+    "note": "黑色环线、格点和数字可区分，边缘留白完整",
+    "sha256": "sha256:afe9d5a07404ad4d6e073097e5e7679c4c25d1f8b9e7918e722be233b9bf9b45"
+  }
+}

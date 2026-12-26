@@ -1,0 +1,775 @@
+{
+  "id": "ripple-effect-10x10",
+  "title": "Ripple Effect · 10×10 涟漪数独",
+  "genre": "逻辑解谜 · 区域与间距约束",
+  "description": "sen-ltd/ripple-effect 原版网页棋盘（10×10，29 个连通区域，14 个初始提示，hidden 难度）。每个 s 格区域填 1..s，且同行或同列两个数字 k 之间至少相隔 k 格。",
+  "result": "86 次填数全盘 100/100 格满足规则 · 零冲突通关",
+  "unit": "填数",
+  "pixel": false,
+  "game_id": "ext_ts_ripple_effect",
+  "run_file": "submissions/runs/ext_ts_ripple_effect_ripple_10x10_01_tas_ripple_mrv_v1_seed5907.json",
+  "run_sha256": "sha256:918dbb307dd8965c425bc799bf2a9222e98e34d267332ae6c67bf98d5df56f15",
+  "source": "d71de600df0d4d056e43bd76ca29dafd08a8e22e",
+  "determinism_hash": "sha256:8d8cd31a657353fa85497275b7501733dd73df387bc2ffa3f94d2fc783f85c5a",
+  "observed_hash": "sha256:8d8cd31a657353fa85497275b7501733dd73df387bc2ffa3f94d2fc783f85c5a",
+  "limitations": "经本地 esbuild 无改动打包原版 TypeScript 与内置题库 puzzles.json；按榜单 TAS 求解序列逐格点击并键入数字展开解答，图中不含回溯搜索过程。",
+  "coverage": "game",
+  "poster": 9,
+  "agent_id": "tas_ripple_mrv_v1",
+  "level_id": "ripple_10x10_01",
+  "rng_seed": 5907,
+  "final_score": 100,
+  "frames_or_moves": 86,
+  "action_count": 86,
+  "basis": "solver_solution_expansion_via_native_dom_input",
+  "hash_scope": "run identity, actions digest, full step-by-step grid trace digest, score, and validation result",
+  "benchmark_commit": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+  "upstream_repo": "sen-ltd/ripple-effect",
+  "upstream_commit": "d71de600df0d4d056e43bd76ca29dafd08a8e22e",
+  "upstream_license": "MIT",
+  "upstream_git_verified": true,
+  "pinned_files": {
+    "LICENSE": "sha256:22f46816349fa9958e42b98d71b7136db97c2e8e5c319dc76c7d5a341e6bc969",
+    "index.html": "sha256:2093a8fb9e4dc9bdb3e3be7f97a2bf3ed02d85b69d77e8b6857a1383c9c3774f",
+    "src/main.ts": "sha256:d2a6a358e1791c6af9b93dd41c1f8cfb53a636e868ab6176d5c7c4e24060af6f",
+    "src/ripple.ts": "sha256:eec4bdbdec1a4710abae022e3cc3723987cda4de6440ab0b9b573f6482ee37fa",
+    "src/generate.ts": "sha256:2c9e9eee6d83132244e87a22cef240849222ae1e64746b7f17e6c029135270c3",
+    "src/puzzles.json": "sha256:c2b5985c80f0eea984cb0fbb8a74a7c1e40d53bf8ff58a0550d0d4dc7b84cca4",
+    "src/style.css": "sha256:814582effeee85553e6d54002af40a7c22e41cde36993feecb2a00f557d14456"
+  },
+  "esbuild_bundle": {
+    "main": {
+      "esbuild": "sha256:e2dc9a52440a2a34f09434a2f4843cb1e30f84e40dcf238976ec61ef8cd7f36a",
+      "js_sha256": "sha256:4a5cf67298d1e906612b60fe46d7066ba41667baac91e8f4a896b76be42b5d30",
+      "css_sha256": null,
+      "inputs": [
+        "src/generate.ts",
+        "src/main.ts",
+        "src/puzzles.json",
+        "src/ripple.ts"
+      ]
+    }
+  },
+  "chromium": "161.0.8219.4",
+  "viewport": {
+    "width": 920,
+    "height": 960
+  },
+  "device_scale_factor": 2,
+  "clip": {
+    "x": 38,
+    "y": 259,
+    "width": 844,
+    "height": 645
+  },
+  "remote_requests": [],
+  "page_errors": [],
+  "dual_run_identical": true,
+  "rounds": 2,
+  "steps": 86,
+  "states": 87,
+  "timeline_sha256": "sha256:381bacc29574618a5dd570a5f2f0d02a9da621ae0c36ae9526a56c4e50d8143d",
+  "timeline": [
+    {
+      "n": 0,
+      "action": null,
+      "filled": 14,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 1,
+      "action": "fill:0,0=2",
+      "filled": 15,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 2,
+      "action": "fill:0,1=3",
+      "filled": 16,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 3,
+      "action": "fill:0,2=1",
+      "filled": 17,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 4,
+      "action": "fill:0,3=2",
+      "filled": 18,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 5,
+      "action": "fill:0,4=4",
+      "filled": 19,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 6,
+      "action": "fill:0,5=5",
+      "filled": 20,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 7,
+      "action": "fill:0,6=2",
+      "filled": 21,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 8,
+      "action": "fill:0,7=1",
+      "filled": 22,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 9,
+      "action": "fill:0,8=3",
+      "filled": 23,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 10,
+      "action": "fill:0,9=1",
+      "filled": 24,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 11,
+      "action": "fill:1,0=1",
+      "filled": 25,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 12,
+      "action": "fill:1,2=2",
+      "filled": 26,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 13,
+      "action": "fill:1,3=3",
+      "filled": 27,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 14,
+      "action": "fill:1,4=1",
+      "filled": 28,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 15,
+      "action": "fill:1,5=4",
+      "filled": 29,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 16,
+      "action": "fill:1,6=1",
+      "filled": 30,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 17,
+      "action": "fill:1,7=5",
+      "filled": 31,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 18,
+      "action": "fill:1,8=1",
+      "filled": 32,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 19,
+      "action": "fill:1,9=2",
+      "filled": 33,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 20,
+      "action": "fill:2,0=3",
+      "filled": 34,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 21,
+      "action": "fill:2,1=1",
+      "filled": 35,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 22,
+      "action": "fill:2,3=6",
+      "filled": 36,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 23,
+      "action": "fill:2,5=2",
+      "filled": 37,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 24,
+      "action": "fill:2,6=3",
+      "filled": 38,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 25,
+      "action": "fill:2,7=1",
+      "filled": 39,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 26,
+      "action": "fill:2,8=2",
+      "filled": 40,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 27,
+      "action": "fill:2,9=4",
+      "filled": 41,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 28,
+      "action": "fill:3,2=3",
+      "filled": 42,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 29,
+      "action": "fill:3,3=1",
+      "filled": 43,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 30,
+      "action": "fill:3,4=2",
+      "filled": 44,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 31,
+      "action": "fill:3,5=1",
+      "filled": 45,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 32,
+      "action": "fill:3,6=4",
+      "filled": 46,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 33,
+      "action": "fill:4,0=1",
+      "filled": 47,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 34,
+      "action": "fill:4,1=2",
+      "filled": 48,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 35,
+      "action": "fill:4,2=1",
+      "filled": 49,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 36,
+      "action": "fill:4,3=4",
+      "filled": 50,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 37,
+      "action": "fill:4,4=1",
+      "filled": 51,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 38,
+      "action": "fill:4,5=3",
+      "filled": 52,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 39,
+      "action": "fill:4,6=1",
+      "filled": 53,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 40,
+      "action": "fill:4,7=2",
+      "filled": 54,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 41,
+      "action": "fill:4,8=4",
+      "filled": 55,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 42,
+      "action": "fill:4,9=3",
+      "filled": 56,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 43,
+      "action": "fill:5,0=4",
+      "filled": 57,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 44,
+      "action": "fill:5,1=1",
+      "filled": 58,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 45,
+      "action": "fill:5,2=5",
+      "filled": 59,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 46,
+      "action": "fill:5,3=2",
+      "filled": 60,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 47,
+      "action": "fill:5,4=3",
+      "filled": 61,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 48,
+      "action": "fill:5,5=1",
+      "filled": 62,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 49,
+      "action": "fill:5,6=2",
+      "filled": 63,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 50,
+      "action": "fill:5,7=4",
+      "filled": 64,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 51,
+      "action": "fill:5,8=1",
+      "filled": 65,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 52,
+      "action": "fill:5,9=2",
+      "filled": 66,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 53,
+      "action": "fill:6,0=1",
+      "filled": 67,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 54,
+      "action": "fill:6,1=3",
+      "filled": 68,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 55,
+      "action": "fill:6,2=2",
+      "filled": 69,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 56,
+      "action": "fill:6,3=5",
+      "filled": 70,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 57,
+      "action": "fill:6,4=1",
+      "filled": 71,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 58,
+      "action": "fill:6,5=2",
+      "filled": 72,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 59,
+      "action": "fill:6,6=3",
+      "filled": 73,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 60,
+      "action": "fill:6,7=1",
+      "filled": 74,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 61,
+      "action": "fill:6,8=2",
+      "filled": 75,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 62,
+      "action": "fill:6,9=1",
+      "filled": 76,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 63,
+      "action": "fill:7,2=1",
+      "filled": 77,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 64,
+      "action": "fill:7,3=3",
+      "filled": 78,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 65,
+      "action": "fill:7,4=4",
+      "filled": 79,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 66,
+      "action": "fill:7,5=1",
+      "filled": 80,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 67,
+      "action": "fill:7,6=5",
+      "filled": 81,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 68,
+      "action": "fill:7,7=3",
+      "filled": 82,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 69,
+      "action": "fill:7,8=1",
+      "filled": 83,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 70,
+      "action": "fill:7,9=4",
+      "filled": 84,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 71,
+      "action": "fill:8,0=2",
+      "filled": 85,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 72,
+      "action": "fill:8,1=4",
+      "filled": 86,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 73,
+      "action": "fill:8,2=3",
+      "filled": 87,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 74,
+      "action": "fill:8,3=1",
+      "filled": 88,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 75,
+      "action": "fill:8,4=2",
+      "filled": 89,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 76,
+      "action": "fill:8,6=4",
+      "filled": 90,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 77,
+      "action": "fill:8,7=1",
+      "filled": 91,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 78,
+      "action": "fill:8,8=3",
+      "filled": 92,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 79,
+      "action": "fill:8,9=2",
+      "filled": 93,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 80,
+      "action": "fill:9,0=3",
+      "filled": 94,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 81,
+      "action": "fill:9,1=5",
+      "filled": 95,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 82,
+      "action": "fill:9,2=2",
+      "filled": 96,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 83,
+      "action": "fill:9,3=4",
+      "filled": 97,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 84,
+      "action": "fill:9,4=1",
+      "filled": 98,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 85,
+      "action": "fill:9,7=6",
+      "filled": 99,
+      "solved": false,
+      "ui_status": "10×10 · 29 regions of 1–7 cells · 14 givens (21 before the redundancy sweep) · needs hidden"
+    },
+    {
+      "n": 86,
+      "action": "fill:9,8=1",
+      "filled": 100,
+      "solved": true,
+      "ui_status": "Solved — every region complete and every ripple respected."
+    }
+  ],
+  "selected_frames": [
+    {
+      "n": 0,
+      "text": "10×10 题库首关初盘，青色粗线划分 29 个区域，给出 14 个白字提示",
+      "path": "gallery/ripple-effect-10x10/000.png",
+      "sha256": "sha256:cc080d6be7cc93c3f6832b888830b4d11a048ea38b3c687b11f1e6743819debf",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:d6abfa1b988f5f2b65d72d332e1c4a644843e6368ec1225895cebb9754aad3f2"
+    },
+    {
+      "n": 10,
+      "text": "第 10 步完成首行填数，盘面已填 24/100 格",
+      "path": "gallery/ripple-effect-10x10/010.png",
+      "sha256": "sha256:4be12b5e111d323f0927617ef5c6416a02a77cb61e726139def6417d84f5c372",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:2878c9dbf7e8d29f0ea05087ff675568ccb396264243d226d978d363e9219315"
+    },
+    {
+      "n": 20,
+      "text": "第 20 步推进至第 3 行左端，已填 34/100 格",
+      "path": "gallery/ripple-effect-10x10/020.png",
+      "sha256": "sha256:c9791d48eb9055c78d88cbb5ea39e5c90d1d8af3d2ca0ca49ad1466f94d85850",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:9b56907ea8731a4170a00b4a2c8273920c73e7631975ffb1afe11e80b8126fd7"
+    },
+    {
+      "n": 30,
+      "text": "第 30 步完成前四行大部分区域，已填 44/100 格",
+      "path": "gallery/ripple-effect-10x10/030.png",
+      "sha256": "sha256:f0217b5ad795b9d44cb0344d1f15cb5f745fd905bc2f1ce1dd1b03eabba5a9ae",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:66a9a4e77ee0b59babd5cf608d12ebac4c5def6134c75ad317dd99cdad836632"
+    },
+    {
+      "n": 42,
+      "text": "第 42 步填至第 5 行末尾，上半盘 56/100 格落定",
+      "path": "gallery/ripple-effect-10x10/042.png",
+      "sha256": "sha256:f34dca0468358d4ab98689a4cc6795eabb30babce54426ced362e0de80841cc7",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:c11e7253ce2a74ffc4adfcd42a6580689c8897f740a6e0243040b52bda4295a0"
+    },
+    {
+      "n": 54,
+      "text": "第 54 步越过棋盘中线进入第 7 行，已填 68/100 格",
+      "path": "gallery/ripple-effect-10x10/054.png",
+      "sha256": "sha256:89c6bb441d66a0fd80449c26961ead8103cdf307d79c0b47b15d0e69e6531307",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:d3ef5685a407738e38229f6a43c4a5935d4ed5a8e4e4cd63267f0ed4132bbb19"
+    },
+    {
+      "n": 66,
+      "text": "第 66 步推进到第 8 行中部，已填 80/100 格",
+      "path": "gallery/ripple-effect-10x10/066.png",
+      "sha256": "sha256:64dc3a27a97c200bb201c21aa75e5e4a93f5de0c9584a716ac70ea1e173e7291",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:519cd6414700b595963d44d794e43c713f4d9fc995e3d62bb8e636a8a83b30af"
+    },
+    {
+      "n": 76,
+      "text": "第 76 步填至倒数第二行右侧，已填 90/100 格",
+      "path": "gallery/ripple-effect-10x10/076.png",
+      "sha256": "sha256:03fe4d7c015f09c52f69006c5fcef97859041ce91b68bccbb264f38b366e225a",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:75fb6d3c3eb6042d8ec9cbf32a9ee2c81bcc7bb75dac25845217a25c4becc666"
+    },
+    {
+      "n": 85,
+      "text": "第 85 步填入倒数第二格 6，全盘 99/100 格就位",
+      "path": "gallery/ripple-effect-10x10/085.png",
+      "sha256": "sha256:ca26cd05767dbadc7fe3ac2f483c2384b64e2c5459722d2e60e29baf30000941",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:5676159acfe01ec07a4dc7e4db8ffd7f155562bac83db1c61da804cb2f9557f0"
+    },
+    {
+      "n": 86,
+      "text": "第 86 步填入最后一格 1，100 格全部通过区域与涟漪间距校验",
+      "path": "gallery/ripple-effect-10x10/086.png",
+      "sha256": "sha256:8625c5e1263f820609ba87772ad2d68ca5ad1b2a6f2d2eeee59ed9cf540c92bb",
+      "width": 1688,
+      "height": 1290,
+      "rgb_sha256": "sha256:2791ce9381370026bd57d677e3da2830773b909b133dd65a292fafcf9b04da5b"
+    }
+  ]
+}

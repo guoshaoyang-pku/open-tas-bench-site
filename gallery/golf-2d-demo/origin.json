@@ -1,0 +1,210 @@
+{
+  "rng_seed": 0,
+  "level_id": "edge-links-course",
+  "agent_id": "tas_search_v2",
+  "final_score": 4,
+  "metric_label": "strokes",
+  "frames_or_moves": 4,
+  "tick_rate_hz": 60,
+  "game_id": "ext_js_golf_2d_demo",
+  "source": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "run_file": "submissions/runs/ext_js_golf_2d_demo_edge-links-course_tas_v2.json",
+  "run_sha256": "sha256:c9b540f059fb5f7b6716a297a2ecfbc9c794d225f211739e36cebc21fb0bc971",
+  "determinism_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+  "observed_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+  "version": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "actions_sha256": "sha256:bc9c533e3bc0e7d00e7b6c96298d01dd99397360699d2721d8c8602910571dd8",
+  "action_digest_in_run": true,
+  "receipt_sha256": "sha256:5d187acd22935f7029118192be69ef65d8653afd17601170e2a1e476a2501aaf",
+  "capture_script_sha256": "sha256:998aa616f79e8ff156b90ffb79c635d99459e13de33e447af00cb2b74f838d52",
+  "capture": "上游 GolfCanvas.tsx 的 Canvas2D 绘制函数，固定关键帧时钟，1000 × 600，DPR 1。",
+  "frame_indexing": "course_tick 为四杆连续累计的物理步数，shot_tick 为本杆步数。榜单按杆数计分。",
+  "limitations": "原版单人画布，省略网页界面。步数跨四杆累计，跳过杆间停顿。末图的「1」沿用第三洞上一杆的计数，最终杆数以结算记录为准。",
+  "frames": [
+    {
+      "n": 89,
+      "text": "第一洞穿过墙缝，借沙坑减速入洞",
+      "path": "gallery/golf-2d-demo/000089.png",
+      "sha256": "sha256:4ffb47331a7a6f2082c9af4fc876ef8bdbc17166fc92c2388f2c4db059b3a835"
+    },
+    {
+      "n": 189,
+      "text": "第二洞第三次反弹，球从内墙转向右上方",
+      "path": "gallery/golf-2d-demo/000189.png",
+      "sha256": "sha256:dfa452f76054fc2844296cdcf8c9e16c51e961a5208258971989b2fa2e60ade5"
+    },
+    {
+      "n": 252,
+      "text": "又过 63 步，球滚入洞中",
+      "path": "gallery/golf-2d-demo/000252.png",
+      "sha256": "sha256:a4987f73750393e18c64de937f62e29770d7b1d5b56458b83b81ce82f0989792"
+    },
+    {
+      "n": 323,
+      "text": "第三洞首杆停在沙坑右缘，前方是水池",
+      "path": "gallery/golf-2d-demo/000323.png",
+      "sha256": "sha256:7d7d5728d8686a6c3e429077d92288a31faa8d2bc077c70ff50f15c49a353966"
+    },
+    {
+      "n": 403,
+      "text": "从水池下方绕行，借底边和墙角收尾",
+      "path": "gallery/golf-2d-demo/000403.png",
+      "sha256": "sha256:7bf60ed9dd73ef605d61537e2ec4db3f0ffe647ceaf2398ae3924d7057620d59"
+    }
+  ],
+  "adapter_replay": {
+    "run_file": "submissions/runs/ext_js_golf_2d_demo_edge-links-course_tas_v2.json",
+    "run_sha256": "sha256:c9b540f059fb5f7b6716a297a2ecfbc9c794d225f211739e36cebc21fb0bc971",
+    "observed_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+    "actions_sha256": "sha256:bc9c533e3bc0e7d00e7b6c96298d01dd99397360699d2721d8c8602910571dd8",
+    "score": 4,
+    "steps": 4,
+    "report": "shot_probes.json",
+    "report_sha256": "sha256:7e97e1a57d82c268cc43607baca9d8007ea68253a6990e0a010f614c503984e0",
+    "protocol": "Original actions replayed twice. Probes are offline, unranked, one change at a time. Indices start at zero.",
+    "original": [
+      {
+        "hole_index": 0,
+        "action_index": 0,
+        "shot_index": 0,
+        "angle": 0,
+        "power": 0.58640621,
+        "final": {
+          "x": 850,
+          "y": 300
+        },
+        "penalty_strokes": 0,
+        "sunk": true,
+        "keyframes": 46,
+        "duration_ms": 1483
+      },
+      {
+        "hole_index": 1,
+        "action_index": 1,
+        "shot_index": 0,
+        "angle": 0.38299171,
+        "power": 0.99382266,
+        "final": {
+          "x": 830,
+          "y": 145
+        },
+        "penalty_strokes": 0,
+        "sunk": true,
+        "keyframes": 83,
+        "duration_ms": 2717
+      },
+      {
+        "hole_index": 2,
+        "action_index": 2,
+        "shot_index": 0,
+        "angle": -0.18762289,
+        "power": 0.45,
+        "final": {
+          "x": 549.700894,
+          "y": 314.56912
+        },
+        "penalty_strokes": 0,
+        "sunk": false,
+        "keyframes": 37,
+        "duration_ms": 1221
+      },
+      {
+        "hole_index": 2,
+        "action_index": 3,
+        "shot_index": 1,
+        "angle": 1.08525391,
+        "power": 0.64098437,
+        "final": {
+          "x": 865,
+          "y": 300
+        },
+        "penalty_strokes": 0,
+        "sunk": true,
+        "keyframes": 41,
+        "duration_ms": 1333
+      }
+    ]
+  },
+  "original_pngs": {
+    "shot-1-tick-089.png": "sha256:4ffb47331a7a6f2082c9af4fc876ef8bdbc17166fc92c2388f2c4db059b3a835",
+    "shot-2-tick-100.png": "sha256:dfa452f76054fc2844296cdcf8c9e16c51e961a5208258971989b2fa2e60ade5",
+    "shot-2-tick-163.png": "sha256:a4987f73750393e18c64de937f62e29770d7b1d5b56458b83b81ce82f0989792",
+    "shot-3-tick-071.png": "sha256:7d7d5728d8686a6c3e429077d92288a31faa8d2bc077c70ff50f15c49a353966",
+    "shot-4-tick-080.png": "sha256:7bf60ed9dd73ef605d61537e2ec4db3f0ffe647ceaf2398ae3924d7057620d59"
+  },
+  "original_trace_hashes": {
+    "trace.json": "sha256:6e586e0c080026e28da72df070b0906db9fa704daa818501edee7a8a6b3fc664"
+  },
+  "capture_recheck_sha256": "sha256:2db0c7d846f10b89f662197404abc497b1a9f95dcfb7ec65ea1894809e2fdcd7",
+  "scope": "本包核对既有回放收据、原运行和图像字节。轨迹摘要与原图摘要分别校验。未重新运行游戏或渲染画面。",
+  "local_ticks": [
+    {
+      "n": 89,
+      "step": 1,
+      "shot_tick": 89,
+      "hole": "edge-links-1"
+    },
+    {
+      "n": 189,
+      "step": 2,
+      "shot_tick": 100,
+      "hole": "edge-links-2"
+    },
+    {
+      "n": 252,
+      "step": 2,
+      "shot_tick": 163,
+      "hole": "edge-links-2"
+    },
+    {
+      "n": 323,
+      "step": 3,
+      "shot_tick": 71,
+      "hole": "edge-links-3"
+    },
+    {
+      "n": 403,
+      "step": 4,
+      "shot_tick": 80,
+      "hole": "edge-links-3"
+    }
+  ],
+  "key_inputs": [
+    {
+      "step": 1,
+      "hole": "edge-links-1",
+      "input": {
+        "angle": 0,
+        "power": 0.58640621
+      },
+      "result": "沿 y=300 穿过分隔墙之间的缺口，第 37–51 tick 穿沙减速，第 89 tick 以 248.98 px/s 进洞，球心归位至 (850, 300)。"
+    },
+    {
+      "step": 2,
+      "hole": "edge-links-2",
+      "input": {
+        "angle": 0.38299171,
+        "power": 0.99382266
+      },
+      "result": "先向右下打，第 19、56、100 tick 依次碰底边、右边和第二堵墙的右侧，绕开水障碍，第 163 tick 以 113.29 px/s 进洞至 (830, 145)。"
+    },
+    {
+      "step": 3,
+      "hole": "edge-links-3",
+      "input": {
+        "angle": -0.18762289,
+        "power": 0.45
+      },
+      "result": "第 15 tick 在 (267.55, 276) 碰到左上墙下沿，第 34 tick 进入沙坑，第 71 tick 停在 (549.70, 314.57)，给下一杆留下绕水路线。"
+    },
+    {
+      "step": 4,
+      "hole": "edge-links-3",
+      "input": {
+        "angle": 1.08525391,
+        "power": 0.64098437
+      },
+      "result": "从沙坑向右下出球，沿水障碍下方绕行，第 28 tick 碰底边，第 44 tick 接触右下墙角并被推至 x=774，第 80 tick 以 256.61 px/s 进洞至 (865, 300)，全程零罚杆。"
+    }
+  ]
+}

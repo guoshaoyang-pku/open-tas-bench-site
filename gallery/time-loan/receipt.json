@@ -1,0 +1,1661 @@
+{
+  "game_id": "ext_js_time_loan",
+  "run_file": "submissions/runs/ext_js_time_loan_tas_time_dilation_beam_seed42.json",
+  "run_sha256": "sha256:039eac51ae948b5d51ad043781e76c8d6b9a709d9c2a3013e8eb346cbdcb2e23",
+  "source": "84b152ed7fd6def72fda3082a918a3dc43367943",
+  "determinism_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+  "observed_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+  "upstream_repo": "https://github.com/JohannesRabauer/time-loan",
+  "upstream_commit": "84b152ed7fd6def72fda3082a918a3dc43367943",
+  "batch_source": "harness/adapters/external_smoke_batch25.json",
+  "category": "射击、弹幕与生存",
+  "source_tree_sha256": "sha256:640695bcde276a2488381f9b225e4d02b543cbe30b0e14e631bf87443455de3f",
+  "source_blobs_verified": 13,
+  "license": "MIT License\n\nCopyright (c) 2026 Johannes Rabauer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "key_sources": {
+    "public/js/rules.js": "sha256:0f220e03c7f2fb2f5213f8295367c64e1e8ee70f536c3fb4bf0fea66f6406aea",
+    "public/js/render.js": "sha256:bf9c0373313f8373b95db08445413b3e0bbe272ef08d06479d05420c889d3610",
+    "public/js/art.js": "sha256:ac280264f89ca6c06062efd06bc73b3105c24ac05bd13d97c78aa540f18419a1"
+  },
+  "adapters": {
+    "harness/adapters/ext_js_time_loan/adapter.mjs": "sha256:44728c0f120773ddae3fefc64aae523afe33edae5672a635984b93557be2ab62"
+  },
+  "actions_sha256": "sha256:c5d09711de42e5d8085b2ecda9201319f55d84477750b6fa584ebd493e2a3676",
+  "actions_basis": "SHA-256 of JSON.stringify(actions)",
+  "action_count": 216,
+  "seed": 42,
+  "tick_rate_hz": 120,
+  "summary": {
+    "hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+    "score": 663107,
+    "hitsTaken": 0,
+    "rating": "AAA",
+    "bosses": 2,
+    "ticks": 21302,
+    "won": true,
+    "drafts": [
+      [
+        3722,
+        "grace"
+      ],
+      [
+        7588,
+        "compound"
+      ],
+      [
+        10263,
+        "compound"
+      ],
+      [
+        13862,
+        "chain"
+      ],
+      [
+        18075,
+        "grace"
+      ]
+    ],
+    "stats": {
+      "years": 119068,
+      "throws": 50,
+      "hits": 49,
+      "late": 47,
+      "misses": 1,
+      "best": 683,
+      "most": 11,
+      "dust": 56,
+      "mostDust": 14,
+      "trees": 73,
+      "eggs": 5,
+      "walls": 12,
+      "payClean": 1,
+      "bosses": 2,
+      "tennis": 0,
+      "cleanFloors": 6,
+      "rating": 5,
+      "longest": 0,
+      "retired": 8,
+      "own": true
+    },
+    "actions_sha256": "sha256:c5d09711de42e5d8085b2ecda9201319f55d84477750b6fa584ebd493e2a3676",
+    "state": {
+      "tick": 21302,
+      "t": 177.516667,
+      "phase": "won",
+      "score": 663107,
+      "rating": 5,
+      "credit": 1,
+      "floor": 6,
+      "wave": 2,
+      "won": true,
+      "hurtOnFloor": false,
+      "cause": null,
+      "mutator": null,
+      "terms": {
+        "grace": 2,
+        "compound": 2,
+        "chain": 1
+      },
+      "players": [
+        {
+          "x": 202.5117,
+          "y": 588.8213,
+          "lives": 3,
+          "hold": false,
+          "t": 1.6833,
+          "years": 103.0674,
+          "pay": 0,
+          "rate": 0.22,
+          "inv": 0,
+          "dead": false
+        }
+      ],
+      "ents": 5,
+      "bullets": 0,
+      "balls": 0,
+      "stats": {
+        "years": 119068,
+        "throws": 50,
+        "hits": 49,
+        "late": 47,
+        "misses": 1,
+        "best": 683,
+        "most": 11,
+        "dust": 56,
+        "mostDust": 14,
+        "trees": 73,
+        "eggs": 5,
+        "walls": 12,
+        "payClean": 1,
+        "bosses": 2,
+        "tennis": 0,
+        "cleanFloors": 6,
+        "rating": 5,
+        "longest": 0,
+        "retired": 8,
+        "own": true
+      }
+    },
+    "trace": "sha256:f7e98efa4904511520331fa9498ed58f3c4f52301391e355da4347d75a340227"
+  },
+  "trace_basis": "Adapter stateSnapshot JSON and LF after each step. Five zero-tick drafts.",
+  "renderer": "public/js/render.js makeView.events + makeView.draw, canvas, 120 Hz, solo giro/portrait/haupt, view-only RNG seed 9001. End celebration at fixed final step.",
+  "offline": true,
+  "browser": "161.0.8219.4",
+  "external_requests": 0,
+  "repeated_runs": [
+    {
+      "node_trace": "sha256:f7e98efa4904511520331fa9498ed58f3c4f52301391e355da4347d75a340227",
+      "browser_trace": "sha256:f7e98efa4904511520331fa9498ed58f3c4f52301391e355da4347d75a340227",
+      "observed_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d"
+    },
+    {
+      "node_trace": "sha256:f7e98efa4904511520331fa9498ed58f3c4f52301391e355da4347d75a340227",
+      "browser_trace": "sha256:f7e98efa4904511520331fa9498ed58f3c4f52301391e355da4347d75a340227",
+      "observed_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d"
+    }
+  ],
+  "pngs": [
+    {
+      "n": 90,
+      "png_pass1": "sha256:7170e6df985ce0404498ead459b9567cb2d001610a7ab9bc2523c90935c4b29c",
+      "sha256": "sha256:7170e6df985ce0404498ead459b9567cb2d001610a7ab9bc2523c90935c4b29c",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 180,
+      "png_pass1": "sha256:a0637318f0c59197793a30945dbc9f204637814faee811797a3ff0fe984c9f45",
+      "sha256": "sha256:a0637318f0c59197793a30945dbc9f204637814faee811797a3ff0fe984c9f45",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 520,
+      "png_pass1": "sha256:d68c6dba7bd243b155bad08a76bb021f74d5e8309dba6fc18a78c529373b00c0",
+      "sha256": "sha256:d68c6dba7bd243b155bad08a76bb021f74d5e8309dba6fc18a78c529373b00c0",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 7434,
+      "png_pass1": "sha256:007fb903c67abb0caf1f2ad4f7fd05d4ee3ce6bf9f80fa2aa754ad6a5be38d01",
+      "sha256": "sha256:007fb903c67abb0caf1f2ad4f7fd05d4ee3ce6bf9f80fa2aa754ad6a5be38d01",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 7489,
+      "png_pass1": "sha256:38ee1986a83676882601a8f1ab11e8a6d742f65839e9164467f1dc9629609002",
+      "sha256": "sha256:38ee1986a83676882601a8f1ab11e8a6d742f65839e9164467f1dc9629609002",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 10123,
+      "png_pass1": "sha256:f080d4e6f7f48ac01e47cb1e7f4e4ae8bcc549b77715f7540d9c58ea3e5885e9",
+      "sha256": "sha256:f080d4e6f7f48ac01e47cb1e7f4e4ae8bcc549b77715f7540d9c58ea3e5885e9",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 10159,
+      "png_pass1": "sha256:b59ef25228759b1e7c7382b51766984028c5499df0074f48a62feb5ef72b1186",
+      "sha256": "sha256:b59ef25228759b1e7c7382b51766984028c5499df0074f48a62feb5ef72b1186",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 13580,
+      "png_pass1": "sha256:ce8ffba6edf5e3ec9c653828eae816243e3601b5e711a9ef54fd3392a15cd674",
+      "sha256": "sha256:ce8ffba6edf5e3ec9c653828eae816243e3601b5e711a9ef54fd3392a15cd674",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 16210,
+      "png_pass1": "sha256:5461616c01d44c867526280e2ef1585f1579430a8f15c47969f605fc347f13d5",
+      "sha256": "sha256:5461616c01d44c867526280e2ef1585f1579430a8f15c47969f605fc347f13d5",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 21142,
+      "png_pass1": "sha256:98025ca0cacbc01998cc9aab2467cea8a539021afa89ee58cd2324bff631819d",
+      "sha256": "sha256:98025ca0cacbc01998cc9aab2467cea8a539021afa89ee58cd2324bff631819d",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 21201,
+      "png_pass1": "sha256:9e597f79416ff390d973fc04251b4291b66a4ba96c0fe52b5f94b397071e66e1",
+      "sha256": "sha256:9e597f79416ff390d973fc04251b4291b66a4ba96c0fe52b5f94b397071e66e1",
+      "width": 544,
+      "height": 924
+    },
+    {
+      "n": 21302,
+      "png_pass1": "sha256:579a271676e58233ce270664dd028d1b2c9a793418f2bc442c84978a8894240c",
+      "sha256": "sha256:579a271676e58233ce270664dd028d1b2c9a793418f2bc442c84978a8894240c",
+      "width": 544,
+      "height": 924
+    }
+  ],
+  "pixel_difference_bounds": {},
+  "observations": {
+    "samples": {
+      "90": {
+        "tick": 90,
+        "t": 0.75,
+        "phase": "play",
+        "score": 0,
+        "rating": 0,
+        "credit": 0,
+        "floor": 1,
+        "wave": 0,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {},
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 1.275,
+            "years": 30.6636,
+            "pay": 0,
+            "rate": 0.12,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 4,
+        "bullets": 9,
+        "balls": 0,
+        "stats": {
+          "years": 0,
+          "throws": 0,
+          "hits": 0,
+          "late": 0,
+          "misses": 0,
+          "best": 0,
+          "most": 0,
+          "dust": 0,
+          "mostDust": 0,
+          "trees": 0,
+          "eggs": 0,
+          "walls": 0,
+          "payClean": 0,
+          "bosses": 0,
+          "tennis": 0,
+          "cleanFloors": 0,
+          "rating": 0,
+          "longest": 0,
+          "retired": 0
+        },
+        "foes": [
+          [
+            "clerk",
+            null,
+            162,
+            190.8
+          ],
+          [
+            "clerk",
+            null,
+            236,
+            184.8
+          ],
+          [
+            "clerk",
+            null,
+            200,
+            226.8
+          ]
+        ],
+        "target": "clerk",
+        "events": []
+      },
+      "180": {
+        "tick": 180,
+        "t": 1.5,
+        "phase": "play",
+        "score": 167,
+        "rating": 0,
+        "credit": 0.9,
+        "floor": 1,
+        "wave": 0,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {},
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 0.4917,
+            "years": 10.0814,
+            "pay": 0,
+            "rate": 0.2201,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 1,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 140,
+          "throws": 1,
+          "hits": 1,
+          "late": 0,
+          "misses": 0,
+          "best": 35,
+          "most": 0,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 1,
+          "eggs": 0,
+          "walls": 0,
+          "payClean": 0,
+          "bosses": 0,
+          "tennis": 0,
+          "cleanFloors": 0,
+          "rating": 0,
+          "longest": 0,
+          "retired": 0
+        },
+        "foes": [],
+        "target": null,
+        "events": []
+      },
+      "520": {
+        "tick": 520,
+        "t": 4.333333,
+        "phase": "play",
+        "score": 167,
+        "rating": 0,
+        "credit": 0.3,
+        "floor": 1,
+        "wave": 1,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {},
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": false,
+            "t": 2.1917,
+            "years": 95.4702,
+            "pay": 3.35,
+            "rate": 2.0878,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 2,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 140,
+          "throws": 2,
+          "hits": 1,
+          "late": 1,
+          "misses": 1,
+          "best": 35,
+          "most": 0,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 1,
+          "eggs": 0,
+          "walls": 0,
+          "payClean": 0,
+          "bosses": 0,
+          "tennis": 0,
+          "cleanFloors": 0,
+          "rating": 0,
+          "longest": 0,
+          "retired": 0
+        },
+        "foes": [
+          [
+            "clerk",
+            null,
+            375.66076856521755,
+            0.5653857246373589
+          ]
+        ],
+        "target": "clerk",
+        "events": []
+      },
+      "7434": {
+        "tick": 7434,
+        "t": 61.95,
+        "phase": "play",
+        "score": 83542,
+        "rating": 5,
+        "credit": 1,
+        "floor": 2,
+        "wave": 4,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 1
+        },
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 0.225,
+            "years": 6.3625,
+            "pay": 0,
+            "rate": 0.2269,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 14,
+        "bullets": 0,
+        "balls": 1,
+        "stats": {
+          "years": 19402,
+          "throws": 19,
+          "hits": 17,
+          "late": 18,
+          "misses": 1,
+          "best": 368,
+          "most": 6,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 23,
+          "eggs": 0,
+          "walls": 3,
+          "payClean": 1,
+          "bosses": 0,
+          "tennis": 0,
+          "cleanFloors": 1,
+          "rating": 5,
+          "longest": 0,
+          "retired": 0,
+          "own": true
+        },
+        "foes": [
+          [
+            "safe",
+            null,
+            382.3031527992842,
+            76.45925230802848
+          ],
+          [
+            "glass",
+            null,
+            375.944574109484,
+            117.92800696548075
+          ],
+          [
+            "glass",
+            null,
+            378.52876196980213,
+            29.56722647411896
+          ],
+          [
+            "moth",
+            null,
+            380.3443729371913,
+            299.32002724258246
+          ],
+          [
+            "moth",
+            null,
+            369.21663864597303,
+            292.4819862728507
+          ],
+          [
+            "moth",
+            null,
+            383.34961566736195,
+            286.38631281383664
+          ],
+          [
+            "moth",
+            null,
+            390.75501476182365,
+            271.0674500604381
+          ],
+          [
+            "moth",
+            null,
+            395.9781176808461,
+            282.9608798226375
+          ],
+          [
+            "moth",
+            null,
+            408.5114427626218,
+            279.3186756092344
+          ]
+        ],
+        "target": "glass",
+        "events": []
+      },
+      "7489": {
+        "tick": 7489,
+        "t": 62.408333,
+        "phase": "play",
+        "score": 103782,
+        "rating": 5,
+        "credit": 1,
+        "floor": 2,
+        "wave": 4,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 1
+        },
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 0.6833,
+            "years": 13.5539,
+            "pay": 0,
+            "rate": 0.22,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 6,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 23450,
+          "throws": 19,
+          "hits": 18,
+          "late": 18,
+          "misses": 1,
+          "best": 368,
+          "most": 11,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 26,
+          "eggs": 0,
+          "walls": 3,
+          "payClean": 1,
+          "bosses": 0,
+          "tennis": 0,
+          "cleanFloors": 1,
+          "rating": 5,
+          "longest": 0,
+          "retired": 0,
+          "own": true
+        },
+        "foes": [],
+        "target": "seed",
+        "events": []
+      },
+      "10123": {
+        "tick": 10123,
+        "t": 84.358333,
+        "phase": "play",
+        "score": 183927,
+        "rating": 5,
+        "credit": 1,
+        "floor": 3,
+        "wave": 3,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 1,
+          "compound": 1
+        },
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 0.2667,
+            "years": 7.4529,
+            "pay": 0,
+            "rate": 0.2233,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 7,
+        "bullets": 0,
+        "balls": 1,
+        "stats": {
+          "years": 36139,
+          "throws": 25,
+          "hits": 23,
+          "late": 23,
+          "misses": 1,
+          "best": 505,
+          "most": 11,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 35,
+          "eggs": 2,
+          "walls": 4,
+          "payClean": 1,
+          "bosses": 0,
+          "tennis": 0,
+          "cleanFloors": 2,
+          "rating": 5,
+          "longest": 0,
+          "retired": 0,
+          "own": true
+        },
+        "foes": [
+          [
+            "tower",
+            400,
+            197.03455730741823,
+            89.80352479109072
+          ]
+        ],
+        "target": "tower",
+        "events": []
+      },
+      "10159": {
+        "tick": 10159,
+        "t": 84.658333,
+        "phase": "play",
+        "score": 209402,
+        "rating": 5,
+        "credit": 1,
+        "floor": 3,
+        "wave": 3,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 1,
+          "compound": 1
+        },
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 0.5667,
+            "years": 13.1482,
+            "pay": 0,
+            "rate": 0.22,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 6,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 39674,
+          "throws": 25,
+          "hits": 24,
+          "late": 23,
+          "misses": 1,
+          "best": 505,
+          "most": 11,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 36,
+          "eggs": 2,
+          "walls": 4,
+          "payClean": 1,
+          "bosses": 1,
+          "tennis": 0,
+          "cleanFloors": 2,
+          "rating": 5,
+          "longest": 0,
+          "retired": 0,
+          "own": true
+        },
+        "foes": [],
+        "target": "seed",
+        "events": []
+      },
+      "13580": {
+        "tick": 13580,
+        "t": 113.166667,
+        "phase": "play",
+        "score": 311682,
+        "rating": 5,
+        "credit": 1,
+        "floor": 4,
+        "wave": 4,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 1,
+          "compound": 2
+        },
+        "players": [
+          {
+            "x": 200,
+            "y": 473.6,
+            "lives": 3,
+            "hold": true,
+            "t": 2.7333,
+            "years": 355.1199,
+            "pay": 0,
+            "rate": 0.22,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 20,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 57778,
+          "throws": 32,
+          "hits": 31,
+          "late": 30,
+          "misses": 1,
+          "best": 584,
+          "most": 11,
+          "dust": 9,
+          "mostDust": 0,
+          "trees": 44,
+          "eggs": 3,
+          "walls": 6,
+          "payClean": 1,
+          "bosses": 1,
+          "tennis": 0,
+          "cleanFloors": 3,
+          "rating": 5,
+          "longest": 0,
+          "retired": 3,
+          "own": true
+        },
+        "foes": [
+          [
+            "moth",
+            null,
+            283.6351738265062,
+            23.515571671573635
+          ],
+          [
+            "moth",
+            null,
+            377.71652420169806,
+            184.8335730429062
+          ],
+          [
+            "safe",
+            null,
+            108.17727067377652,
+            20.534089375652254
+          ],
+          [
+            "safe",
+            null,
+            172.73529741307976,
+            20.654575230102157
+          ],
+          [
+            "notary",
+            null,
+            140.68898732090238,
+            24.28461174593925
+          ],
+          [
+            "moth",
+            null,
+            253.62870180820772,
+            15.558790070064799
+          ],
+          [
+            "moth",
+            null,
+            364.91943102387813,
+            181.80721799848652
+          ],
+          [
+            "moth",
+            null,
+            278.13300164129896,
+            10.58830351764209
+          ],
+          [
+            "moth",
+            null,
+            393.4084544035607,
+            183.78386099892924
+          ],
+          [
+            "moth",
+            null,
+            266.6584699521504,
+            17.022001589048024
+          ],
+          [
+            "moth",
+            null,
+            393.55668578121464,
+            161.77307252003857
+          ],
+          [
+            "moth",
+            null,
+            293.394274908614,
+            2.015318258715428
+          ],
+          [
+            "moth",
+            null,
+            382.38257401183944,
+            168.96222064556912
+          ],
+          [
+            "moth",
+            null,
+            280.86865267278955,
+            -2.4369984367909403
+          ],
+          [
+            "moth",
+            null,
+            400.05761300728375,
+            172.6056181578176
+          ]
+        ],
+        "target": "safe",
+        "events": []
+      },
+      "16210": {
+        "tick": 16210,
+        "t": 135.083333,
+        "phase": "play",
+        "score": 406502,
+        "rating": 5,
+        "credit": 1,
+        "floor": 5,
+        "wave": 3,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 1,
+          "compound": 2,
+          "chain": 1
+        },
+        "players": [
+          {
+            "x": 199.0753,
+            "y": 558.9486,
+            "lives": 3,
+            "hold": true,
+            "t": 1.4583,
+            "years": 71.6966,
+            "pay": 0,
+            "rate": 0.22,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 14,
+        "bullets": 15,
+        "balls": 0,
+        "stats": {
+          "years": 76254,
+          "throws": 39,
+          "hits": 38,
+          "late": 36,
+          "misses": 1,
+          "best": 584,
+          "most": 11,
+          "dust": 15,
+          "mostDust": 3,
+          "trees": 55,
+          "eggs": 3,
+          "walls": 7,
+          "payClean": 1,
+          "bosses": 1,
+          "tennis": 0,
+          "cleanFloors": 4,
+          "rating": 5,
+          "longest": 0,
+          "retired": 4,
+          "own": true
+        },
+        "foes": [
+          [
+            "safe",
+            null,
+            62.840617428556435,
+            310.24945179696545
+          ],
+          [
+            "clerk",
+            null,
+            41.069709620337434,
+            198.68186299017793
+          ],
+          [
+            "restorer",
+            null,
+            85.05902728663436,
+            65.86780147568577
+          ],
+          [
+            "glass",
+            null,
+            398.28209316714356,
+            275.7005076378584
+          ],
+          [
+            "glass",
+            null,
+            398.28209316714356,
+            329.3027361759916
+          ],
+          [
+            "notary",
+            null,
+            198.99097330868244,
+            2.6429335890101395
+          ]
+        ],
+        "target": "safe",
+        "events": []
+      },
+      "21142": {
+        "tick": 21142,
+        "t": 176.183333,
+        "phase": "play",
+        "score": 622707,
+        "rating": 5,
+        "credit": 1,
+        "floor": 6,
+        "wave": 2,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 2,
+          "compound": 2,
+          "chain": 1
+        },
+        "players": [
+          {
+            "x": 202.5117,
+            "y": 588.8213,
+            "lives": 3,
+            "hold": true,
+            "t": 0.35,
+            "years": 9.7191,
+            "pay": 0,
+            "rate": 0.2207,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 6,
+        "bullets": 0,
+        "balls": 1,
+        "stats": {
+          "years": 114628,
+          "throws": 50,
+          "hits": 48,
+          "late": 47,
+          "misses": 1,
+          "best": 683,
+          "most": 11,
+          "dust": 56,
+          "mostDust": 14,
+          "trees": 71,
+          "eggs": 5,
+          "walls": 12,
+          "payClean": 1,
+          "bosses": 1,
+          "tennis": 0,
+          "cleanFloors": 5,
+          "rating": 5,
+          "longest": 0,
+          "retired": 8,
+          "own": true
+        },
+        "foes": [
+          [
+            "director",
+            167,
+            200,
+            97.89344433079638
+          ]
+        ],
+        "target": "director",
+        "events": []
+      },
+      "21201": {
+        "tick": 21201,
+        "t": 176.675,
+        "phase": "play",
+        "score": 650997,
+        "rating": 5,
+        "credit": 1,
+        "floor": 6,
+        "wave": 2,
+        "won": false,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 2,
+          "compound": 2,
+          "chain": 1
+        },
+        "players": [
+          {
+            "x": 202.5117,
+            "y": 588.8213,
+            "lives": 3,
+            "hold": true,
+            "t": 0.8417,
+            "years": 25.2667,
+            "pay": 0,
+            "rate": 0.22,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 5,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 118726,
+          "throws": 50,
+          "hits": 49,
+          "late": 47,
+          "misses": 1,
+          "best": 683,
+          "most": 11,
+          "dust": 56,
+          "mostDust": 14,
+          "trees": 73,
+          "eggs": 5,
+          "walls": 12,
+          "payClean": 1,
+          "bosses": 2,
+          "tennis": 0,
+          "cleanFloors": 5,
+          "rating": 5,
+          "longest": 0,
+          "retired": 8,
+          "own": true
+        },
+        "foes": [],
+        "target": "seed",
+        "events": []
+      },
+      "21302": {
+        "tick": 21302,
+        "t": 177.516667,
+        "phase": "won",
+        "score": 663107,
+        "rating": 5,
+        "credit": 1,
+        "floor": 6,
+        "wave": 2,
+        "won": true,
+        "hurtOnFloor": false,
+        "cause": null,
+        "mutator": null,
+        "terms": {
+          "grace": 2,
+          "compound": 2,
+          "chain": 1
+        },
+        "players": [
+          {
+            "x": 202.5117,
+            "y": 588.8213,
+            "lives": 3,
+            "hold": false,
+            "t": 1.6833,
+            "years": 103.0674,
+            "pay": 0,
+            "rate": 0.22,
+            "inv": 0,
+            "dead": false
+          }
+        ],
+        "ents": 5,
+        "bullets": 0,
+        "balls": 0,
+        "stats": {
+          "years": 119068,
+          "throws": 50,
+          "hits": 49,
+          "late": 47,
+          "misses": 1,
+          "best": 683,
+          "most": 11,
+          "dust": 56,
+          "mostDust": 14,
+          "trees": 73,
+          "eggs": 5,
+          "walls": 12,
+          "payClean": 1,
+          "bosses": 2,
+          "tennis": 0,
+          "cleanFloors": 6,
+          "rating": 5,
+          "longest": 0,
+          "retired": 8,
+          "own": true
+        },
+        "foes": [],
+        "target": "seed",
+        "events": [
+          "floor",
+          "won"
+        ]
+      }
+    },
+    "milestones": [
+      [
+        115,
+        1,
+        0,
+        [
+          {
+            "type": "throw",
+            "p": 0,
+            "years": 35,
+            "a": -1.704366849012159,
+            "x": 200,
+            "y": 473.6,
+            "gift": true
+          }
+        ]
+      ],
+      [
+        171,
+        1,
+        167,
+        [
+          {
+            "type": "blast",
+            "x": 200,
+            "y": 217.60000000000002,
+            "r": 125,
+            "years": 35,
+            "things": 4,
+            "hit": true,
+            "dust": 9,
+            "pts": 167,
+            "mult": 1,
+            "p": 0,
+            "old": [
+              {
+                "type": "clerk",
+                "into": "scrap",
+                "x": 162.8981637966755,
+                "y": 189.85691826753063,
+                "r": 14
+              },
+              {
+                "type": "clerk",
+                "into": "scrap",
+                "x": 235.9841825075449,
+                "y": 183.49775149579327,
+                "r": 14
+              },
+              {
+                "type": "clerk",
+                "into": "scrap",
+                "x": 199.8175667280346,
+                "y": 228.08950357155612,
+                "r": 14
+              },
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 258,
+                "y": 238.8,
+                "r": 9
+              }
+            ],
+            "small": false,
+            "chain": false,
+            "late": false,
+            "tennis": false
+          }
+        ]
+      ],
+      [
+        385,
+        1,
+        167,
+        [
+          {
+            "type": "late",
+            "p": 0,
+            "x": 200,
+            "y": 473.6
+          },
+          {
+            "type": "throw",
+            "p": 0,
+            "years": 143,
+            "a": -1.5707963267948966,
+            "x": 200,
+            "y": 473.6,
+            "gift": false
+          }
+        ]
+      ],
+      [
+        490,
+        1,
+        167,
+        [
+          {
+            "type": "miss",
+            "x": 200,
+            "y": 0.26666666666733896,
+            "p": 0
+          },
+          {
+            "type": "pay",
+            "p": 0,
+            "why": "miss",
+            "seconds": 3.6,
+            "x": 200,
+            "y": 473.6
+          }
+        ]
+      ],
+      [
+        7401,
+        2,
+        83542,
+        [
+          {
+            "type": "late",
+            "p": 0,
+            "x": 200,
+            "y": 473.6
+          },
+          {
+            "type": "throw",
+            "p": 0,
+            "years": 368,
+            "a": -1.105626615720311,
+            "x": 200,
+            "y": 473.6,
+            "gift": false
+          }
+        ]
+      ],
+      [
+        7480,
+        2,
+        103782,
+        [
+          {
+            "type": "blast",
+            "x": 358.76167524873983,
+            "y": 149.77297969733291,
+            "r": 165,
+            "years": 368,
+            "things": 11,
+            "hit": true,
+            "dust": 0,
+            "pts": 20240,
+            "mult": 5,
+            "p": 0,
+            "old": [
+              {
+                "type": "tree",
+                "into": "seeds",
+                "x": 345.11737689909904,
+                "y": 304.9452839637724,
+                "r": 44
+              },
+              {
+                "type": "safe",
+                "into": "wall",
+                "x": 381.5855659874837,
+                "y": 78.01824645167882,
+                "r": 19
+              },
+              {
+                "type": "glass",
+                "into": "sand",
+                "x": 373.81971135049935,
+                "y": 117.92800696548075,
+                "r": 16
+              },
+              {
+                "type": "glass",
+                "into": "sand",
+                "x": 376.8563655300513,
+                "y": 30.87756393928105,
+                "r": 16
+              },
+              {
+                "type": "moth",
+                "into": "scrap",
+                "x": 378.14073591065835,
+                "y": 302.215270692087,
+                "r": 7
+              },
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 238.4331931699793,
+                "y": 194.30211200045244,
+                "r": 9
+              },
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 288.48980700659456,
+                "y": 75.63383323607627,
+                "r": 9
+              },
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 206.03810586950482,
+                "y": 213.50675171851282,
+                "r": 9
+              },
+              {
+                "type": "tree",
+                "into": "seeds",
+                "x": 168.29624242479255,
+                "y": 148.22411192497327,
+                "r": 44
+              },
+              {
+                "type": "moth",
+                "into": "scrap",
+                "x": 366.8685212453777,
+                "y": 295.3097977726617,
+                "r": 7
+              },
+              {
+                "type": "moth",
+                "into": "scrap",
+                "x": 380.52695165487177,
+                "y": 288.0252537952356,
+                "r": 7
+              },
+              {
+                "type": "moth",
+                "into": "scrap",
+                "x": 388.26699294951567,
+                "y": 272.7179219724984,
+                "r": 7
+              },
+              {
+                "type": "moth",
+                "into": "scrap",
+                "x": 394.90389347754177,
+                "y": 285.1831913252266,
+                "r": 7
+              },
+              {
+                "type": "moth",
+                "into": "scrap",
+                "x": 407.43929667442114,
+                "y": 280.6932223447551,
+                "r": 7
+              }
+            ],
+            "small": false,
+            "chain": false,
+            "late": true,
+            "tennis": false
+          }
+        ]
+      ],
+      [
+        10085,
+        3,
+        183927,
+        [
+          {
+            "type": "late",
+            "p": 0,
+            "x": 200,
+            "y": 473.6
+          },
+          {
+            "type": "throw",
+            "p": 0,
+            "years": 505,
+            "a": -1.5751392745437895,
+            "x": 200,
+            "y": 473.6,
+            "gift": false
+          }
+        ]
+      ],
+      [
+        10155,
+        3,
+        209402,
+        [
+          {
+            "type": "boss",
+            "x": 196.30489191381764,
+            "y": 93.95892089100356,
+            "kind": "tower"
+          },
+          {
+            "type": "blast",
+            "x": 197.1533648360804,
+            "y": 151.9503066836645,
+            "r": 165,
+            "years": 505,
+            "things": 7,
+            "hit": true,
+            "dust": 0,
+            "pts": 17675,
+            "mult": 5,
+            "p": 0,
+            "old": [
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 127.52512873605443,
+                "y": 69.0068577378336,
+                "r": 9
+              },
+              {
+                "type": "tree",
+                "into": "seeds",
+                "x": 305.08404511450357,
+                "y": 204.51996765832064,
+                "r": 44
+              },
+              {
+                "type": "tree",
+                "into": "seeds",
+                "x": 338.2950364136246,
+                "y": 140.84875905203702,
+                "r": 44
+              },
+              {
+                "type": "tree",
+                "into": "seeds",
+                "x": 261.37553964240357,
+                "y": 199.42356234146632,
+                "r": 44
+              },
+              {
+                "type": "tower",
+                "into": "scrap",
+                "x": 196.30489191381764,
+                "y": 93.95892089100356,
+                "r": 40
+              }
+            ],
+            "small": false,
+            "chain": false,
+            "late": true,
+            "tennis": false
+          }
+        ]
+      ],
+      [
+        21094,
+        6,
+        622707,
+        [
+          {
+            "type": "late",
+            "p": 0,
+            "x": 202.5117258601475,
+            "y": 588.8213367655092
+          },
+          {
+            "type": "throw",
+            "p": 0,
+            "years": 683,
+            "a": -1.5759965361340662,
+            "x": 202.5117258601475,
+            "y": 588.8213367655092,
+            "gift": false
+          }
+        ]
+      ],
+      [
+        21194,
+        6,
+        650997,
+        [
+          {
+            "type": "boss",
+            "x": 200,
+            "y": 92.1180967104512,
+            "kind": "director"
+          },
+          {
+            "type": "blast",
+            "x": 200.2190105652259,
+            "y": 137.16049084655353,
+            "r": 165,
+            "years": 683,
+            "things": 6,
+            "hit": true,
+            "dust": 0,
+            "pts": 20490,
+            "mult": 5,
+            "p": 0,
+            "old": [
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 287.4194190810955,
+                "y": 37.39198696417201,
+                "r": 9
+              },
+              {
+                "type": "director",
+                "into": "scrap",
+                "x": 200,
+                "y": 92.1180967104512,
+                "r": 27
+              },
+              {
+                "type": "tree",
+                "into": "seeds",
+                "x": 166.14053123872128,
+                "y": 150.8502499757477,
+                "r": 44
+              },
+              {
+                "type": "seed",
+                "into": "tree",
+                "x": 280.481323248843,
+                "y": 178.70133420281664,
+                "r": 9
+              }
+            ],
+            "small": false,
+            "chain": false,
+            "late": true,
+            "tennis": false
+          }
+        ]
+      ],
+      [
+        21302,
+        6,
+        663107,
+        [
+          {
+            "type": "floor",
+            "floor": 6,
+            "bonus": 2400,
+            "clean": true
+          },
+          {
+            "type": "won"
+          }
+        ]
+      ]
+    ],
+    "draft": [
+      [
+        3722,
+        "grace"
+      ],
+      [
+        7588,
+        "compound"
+      ],
+      [
+        10263,
+        "compound"
+      ],
+      [
+        13862,
+        "chain"
+      ],
+      [
+        18075,
+        "grace"
+      ]
+    ],
+    "milestone_columns": [
+      "step",
+      "floor",
+      "score",
+      "events"
+    ]
+  }
+}

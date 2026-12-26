@@ -1,0 +1,3807 @@
+{
+  "game_id": "ext_html_dungeon_crawl",
+  "run_file": "submissions/runs/ext_html_dungeon_crawl_scripted_fog_explorer_seed42.json",
+  "run_sha256": "sha256:1f2ba346335d612d5919032af756b0c1acc88232408e2c9d5cd476e60dba34e3",
+  "source": "aa58f6dcbc8c50b2e306b03db708486cf6e1d101",
+  "leaderboard": {
+    "run_file": "submissions/runs/ext_html_dungeon_crawl_scripted_fog_explorer_seed42.json",
+    "game_id": "ext_html_dungeon_crawl",
+    "level_id": "floor5_coins50_clear",
+    "agent_id": "scripted_fog_explorer",
+    "agent_tier": "solver",
+    "rng_seed": 42,
+    "tick_rate_hz": 1,
+    "final_score": 328,
+    "frames_or_moves": 1500,
+    "metric_label": "progress_score (100*(max_floor-1)+max_coins)",
+    "higher_is_better": true,
+    "determinism_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+    "verified_double_run": true,
+    "verified_at": "2026-12-25T09:52:08.722Z",
+    "notes": "Lightweight fog-of-war-respecting BFS explorer/combat agent targeting chests, potions, stairs, and unvisited floor tiles.",
+    "extra": {
+      "solved": false,
+      "end_reason": "max_ticks",
+      "target_level": 5,
+      "target_coins": 50,
+      "max_ticks": 1500,
+      "final_level": 4,
+      "max_level": 4,
+      "final_hp": 12,
+      "final_atk": 3,
+      "final_coins": 28,
+      "max_coins": 28,
+      "enemies_slain": 11,
+      "chests_opened": 4,
+      "potions_used": 0,
+      "death_tick": null,
+      "dungeon_name": "Sanctum of Crimson Echoes",
+      "trace_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b"
+    },
+    "action_count": 1500
+  },
+  "sources": {
+    "upstream": {
+      "origin": "https://github.com/ericmaddox/html-dungeon-crawl.git",
+      "head": "aa58f6dcbc8c50b2e306b03db708486cf6e1d101",
+      "clean": true,
+      "html": {
+        "file": "html_dungeon_crawl.html",
+        "blob": "bae9711a141d3f0f98024208f25b53aff51c8489",
+        "bytes": 26493,
+        "sha256": "sha256:83a5c02cc2287b07c9b6393ccb6371d66fee7a84ebd1fce8c4a67489c3f64aa2"
+      },
+      "license": {
+        "file": "LICENSE",
+        "blob": "94b977fbcac3a774c2fb9d0ffcd97fb119f47ede",
+        "bytes": 1068,
+        "sha256": "sha256:2c93a744ec3c4fcbfda2544de72df61fb1f0624306071f99888c8de2071ae0fe"
+      },
+      "copyright": "MIT License\n\nCopyright (c) 2025 Eric Maddox\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "benchmark": {
+      "head": "d91d7585b13ccdf2049d3ff3e6fa62851c5fef20",
+      "files": [
+        {
+          "file": "submissions/runs/ext_html_dungeon_crawl_scripted_fog_explorer_seed42.json",
+          "blob": "64e3f6a82330cd2cc939807d15cabd2603495a33",
+          "bytes": 14714,
+          "sha256": "sha256:1f2ba346335d612d5919032af756b0c1acc88232408e2c9d5cd476e60dba34e3"
+        },
+        {
+          "file": "data/leaderboard.json",
+          "blob": "a50fe35ccc7de736f6c51aeb6702670c49f12055",
+          "bytes": 10903283,
+          "sha256": "sha256:a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1"
+        },
+        {
+          "file": "harness/adapters/ext_html_dungeon_crawl/adapter.js",
+          "blob": "bb3131c9211d7bedfb6984a43a490a9760c5810b",
+          "bytes": 10282,
+          "sha256": "sha256:33130dd1dda5b2dc7059e12828956a6c84d8debdc2957a43633200410d16213f"
+        },
+        {
+          "file": "harness/adapters/ext_html_dungeon_crawl/run_and_verify.js",
+          "blob": "9dc84059596aae40afafc23a12ac92782b35ef7a",
+          "bytes": 10080,
+          "sha256": "sha256:69efb83af82bf7744312f0ecbf5f4530727ea00d27ca5a1a5897a98ee720b06b"
+        },
+        {
+          "file": "harness/adapters/ext_html_dungeon_crawl/UPSTREAM.md",
+          "blob": "c548148b6086d007c3ee807f7d2d688da49aba2c",
+          "bytes": 3368,
+          "sha256": "sha256:921b4e319214bfc87eb81914047a8969af9dea359f683b073a07ac10272c09e3"
+        }
+      ],
+      "local_tools": {
+        "scripts/native_replays.py": "sha256:113bd0ecde244cda52de0302c0912a86156ecf6b6d9036bcbcaabfeb91177e18",
+        "scripts/import_native.py": "sha256:cb0d58456b3a2b58926b9e6d9b4ee23f9fd6c7f07c6d8402147db8252b8a0ca6"
+      }
+    },
+    "recorder": {
+      "run.sh": "sha256:d4be7c5a960174c45fab768df01e6cbace8023aeaf49d87299ff533c5819c9c4",
+      "browser.cjs": "sha256:44d042cd1e3e8a3218e5984b73cbd0bb639f08a942274c78cfa4cb38ba027351",
+      "load.cjs": "sha256:aecb653da10c45afdf2a7183fb13be13c75b2425c304109de622fa4a8d47e68d",
+      "page.cjs": "sha256:b946b67ccc25f0fb44a4be9d9f43f0b19a7cb719aab73da9b9292f5cf7c212e6",
+      "pixels.cjs": "sha256:0aba0a07eed7b39e1ad42c40a30695d3fe1784ff530c439645a9a67cb0b24d71",
+      "capture.cjs": "sha256:675f5c9824365ccb60a199eaa898317b23df936c2e8822a4ecd3a934145b3976",
+      "verify.py": "sha256:239633f2a8482a983d4d445cd9470fc26f9f39d65affba8696463bc40adcc8da"
+    }
+  },
+  "observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+  "trace_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+  "result": {
+    "frames_or_moves": 1500,
+    "final_score": 328,
+    "solved": false,
+    "end_reason": "max_ticks",
+    "running": true,
+    "player": {
+      "x": 3,
+      "y": 21,
+      "hp": 12,
+      "atk": 3
+    },
+    "final_hp": 12,
+    "final_atk": 3,
+    "final_level": 4,
+    "max_level": 4,
+    "final_coins": 28,
+    "max_coins": 28,
+    "potions_inventory": 0,
+    "enemies_remaining": 16,
+    "enemies_slain": 11,
+    "chests_opened": 4,
+    "potions_used": 0,
+    "death_tick": null,
+    "dungeon_name": "Sanctum of Crimson Echoes"
+  },
+  "method": {
+    "renderer": "Original local HTML and inline script. Chromium native Canvas 2D, full viewport PNG including HUD and minimap. No overlays added, no postprocessing.",
+    "runtime": "v26.3.0",
+    "flags": [
+      "--remote-debugging-pipe",
+      "--no-first-run",
+      "--no-default-browser-check",
+      "--disable-background-networking",
+      "--disable-extensions",
+      "--disable-component-update",
+      "--host-resolver-rules=MAP * ~NOTFOUND",
+      "--disable-sync",
+      "--disable-breakpad",
+      "--disable-crash-reporter",
+      "--disable-dev-shm-usage",
+      "--disable-gpu",
+      "--disable-webgl",
+      "--disable-audio-output",
+      "--mute-audio",
+      "--no-proxy-server",
+      "--renderer-process-limit=1",
+      "--num-raster-threads=1",
+      "--disable-threaded-animation",
+      "--disable-threaded-scrolling",
+      "--disk-cache-size=1",
+      "--disable-gpu-shader-disk-cache",
+      "--hide-scrollbars",
+      "--no-sandbox"
+    ],
+    "viewport": [
+      960,
+      600
+    ],
+    "device_scale_factor": 1,
+    "network": "OS sandbox denies network. CDP pipe only, one file navigation, offline browser.",
+    "seed": 42,
+    "prng": "Math.random = mulberry32 as in adapter.js before game initialization. No changes to the HTML, game functions or CSS.",
+    "actions": "Start button click then window keydown events from recorded tokens. n = completed inputs. INIT at n=0. No policy rerun.",
+    "clock": "The upstream draw() called by the start and key handlers runs synchronously. Idle RAF held as in adapter. Invoke native 1200ms removal callbacks immediately before the next input.",
+    "checks": "Browser response bytes match the Git blob. Sole parsed script equals the adapter script. Every state matched adapter level, running, seed, player, stairs, enemies, chests, potions, coins, dungeon name and visible maze. HUD and active potion slots checked per step.",
+    "alignment": "Require stable n, animFrame, player, HUD, canvas and minimap before and after capture. Compare decoded PNG RGB with gameCanvas except the native message and minimap rectangles. Check player sprite pixels and minimap marker separately.",
+    "score": "100*(max_level-1)+max_coins",
+    "goal": "alive && level >= 5 && coins >= 50 by input 1500",
+    "limitations": "截图取自每次按键后的原版画面。为固定火光和受击闪烁，暂停空闲动画，并在下一步前让提示消失。328 分按楼层和金币计算，游戏界面只显示各项数值。"
+  },
+  "browser_replays": [
+    {
+      "pass": 1,
+      "browser": "HeadlessChrome/161.0.8219.4",
+      "html_response_sha256": "sha256:83a5c02cc2287b07c9b6393ccb6371d66fee7a84ebd1fce8c4a67489c3f64aa2",
+      "script_sha256": "sha256:c6bc5a83142ef4b6f473ecbaadbd86bb961fb910799f4e42c20f52d999e216d5",
+      "requests": [
+        "html_dungeon_crawl.html"
+      ],
+      "observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+      "trace_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+      "actions_sha256": "sha256:9673b3d5fc26c24f8449e934198b0528dce329b81cdece8866f3088ca1da7a04",
+      "state_list_sha256": "sha256:c63920185bee299d3696929e9793dcf9dd87500602711a880666c3a0ad252581",
+      "compared_states": 1501,
+      "hud_checks": 1501,
+      "result": {
+        "frames_or_moves": 1500,
+        "final_score": 328,
+        "solved": false,
+        "end_reason": "max_ticks",
+        "running": true,
+        "player": {
+          "x": 3,
+          "y": 21,
+          "hp": 12,
+          "atk": 3
+        },
+        "final_hp": 12,
+        "final_atk": 3,
+        "final_level": 4,
+        "max_level": 4,
+        "final_coins": 28,
+        "max_coins": 28,
+        "potions_inventory": 0,
+        "enemies_remaining": 16,
+        "enemies_slain": 11,
+        "chests_opened": 4,
+        "potions_used": 0,
+        "death_tick": null,
+        "dungeon_name": "Sanctum of Crimson Echoes"
+      },
+      "pngs": [
+        {
+          "n": 274,
+          "sha256": "sha256:31cf5526463db8cc35c397255de5a72ae766b0e817bc3c42965a593d1976d1ec"
+        },
+        {
+          "n": 308,
+          "sha256": "sha256:37777d165f30fc4fb301737017bed74317e1c4915bf6f2863726ad7c0292dd42"
+        },
+        {
+          "n": 628,
+          "sha256": "sha256:feb0e7e31cd295c020ebf784a6ce7520d1f36a1fd5b80e2f34c9118ec966343e"
+        },
+        {
+          "n": 753,
+          "sha256": "sha256:d99ad9ad5d6a103c49e4bd9cf5c7cb181d1b7cdc62dde2ae8adc4b2c42a094a0"
+        },
+        {
+          "n": 1005,
+          "sha256": "sha256:ee7c89b86ef47e8c3a6f4608eb80aeff455b288526ea9b9f65f69e0326e98214"
+        },
+        {
+          "n": 1167,
+          "sha256": "sha256:bc584a1cf4bf4bf2f441b1760c14dbf5372ef4cc1117cfb931af66663b42dab9"
+        },
+        {
+          "n": 1281,
+          "sha256": "sha256:5106842a235f2c6d6bbc5ba99c47951a8e40082932199c8e024d3460dbf31a1d"
+        },
+        {
+          "n": 1300,
+          "sha256": "sha256:e1de1b829fac62afb5ffee4d9d8a0a7c4f1fb96c4fd78cf390da4e1d784478fc"
+        },
+        {
+          "n": 1317,
+          "sha256": "sha256:ee7495dcd97598cb8fe4e85cb7aa8ceb140c067070ad89cfbc6f87260b720548"
+        },
+        {
+          "n": 1471,
+          "sha256": "sha256:2b7766788425b06a03a76944edcad8b1ebfc409caed301aa77fcd01b66be0ac6"
+        },
+        {
+          "n": 1500,
+          "sha256": "sha256:aa866bd58b047a2cd24964c753993d0a0e2c8b53eec6589875eb7ce386014aac"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "browser": "HeadlessChrome/161.0.8219.4",
+      "html_response_sha256": "sha256:83a5c02cc2287b07c9b6393ccb6371d66fee7a84ebd1fce8c4a67489c3f64aa2",
+      "script_sha256": "sha256:c6bc5a83142ef4b6f473ecbaadbd86bb961fb910799f4e42c20f52d999e216d5",
+      "requests": [
+        "html_dungeon_crawl.html"
+      ],
+      "observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+      "trace_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+      "actions_sha256": "sha256:9673b3d5fc26c24f8449e934198b0528dce329b81cdece8866f3088ca1da7a04",
+      "state_list_sha256": "sha256:c63920185bee299d3696929e9793dcf9dd87500602711a880666c3a0ad252581",
+      "compared_states": 1501,
+      "hud_checks": 1501,
+      "result": {
+        "frames_or_moves": 1500,
+        "final_score": 328,
+        "solved": false,
+        "end_reason": "max_ticks",
+        "running": true,
+        "player": {
+          "x": 3,
+          "y": 21,
+          "hp": 12,
+          "atk": 3
+        },
+        "final_hp": 12,
+        "final_atk": 3,
+        "final_level": 4,
+        "max_level": 4,
+        "final_coins": 28,
+        "max_coins": 28,
+        "potions_inventory": 0,
+        "enemies_remaining": 16,
+        "enemies_slain": 11,
+        "chests_opened": 4,
+        "potions_used": 0,
+        "death_tick": null,
+        "dungeon_name": "Sanctum of Crimson Echoes"
+      },
+      "pngs": [
+        {
+          "n": 274,
+          "sha256": "sha256:31cf5526463db8cc35c397255de5a72ae766b0e817bc3c42965a593d1976d1ec"
+        },
+        {
+          "n": 308,
+          "sha256": "sha256:37777d165f30fc4fb301737017bed74317e1c4915bf6f2863726ad7c0292dd42"
+        },
+        {
+          "n": 628,
+          "sha256": "sha256:feb0e7e31cd295c020ebf784a6ce7520d1f36a1fd5b80e2f34c9118ec966343e"
+        },
+        {
+          "n": 753,
+          "sha256": "sha256:d99ad9ad5d6a103c49e4bd9cf5c7cb181d1b7cdc62dde2ae8adc4b2c42a094a0"
+        },
+        {
+          "n": 1005,
+          "sha256": "sha256:ee7c89b86ef47e8c3a6f4608eb80aeff455b288526ea9b9f65f69e0326e98214"
+        },
+        {
+          "n": 1167,
+          "sha256": "sha256:bc584a1cf4bf4bf2f441b1760c14dbf5372ef4cc1117cfb931af66663b42dab9"
+        },
+        {
+          "n": 1281,
+          "sha256": "sha256:5106842a235f2c6d6bbc5ba99c47951a8e40082932199c8e024d3460dbf31a1d"
+        },
+        {
+          "n": 1300,
+          "sha256": "sha256:e1de1b829fac62afb5ffee4d9d8a0a7c4f1fb96c4fd78cf390da4e1d784478fc"
+        },
+        {
+          "n": 1317,
+          "sha256": "sha256:ee7495dcd97598cb8fe4e85cb7aa8ceb140c067070ad89cfbc6f87260b720548"
+        },
+        {
+          "n": 1471,
+          "sha256": "sha256:2b7766788425b06a03a76944edcad8b1ebfc409caed301aa77fcd01b66be0ac6"
+        },
+        {
+          "n": 1500,
+          "sha256": "sha256:aa866bd58b047a2cd24964c753993d0a0e2c8b53eec6589875eb7ce386014aac"
+        }
+      ]
+    }
+  ],
+  "adapter_replay": {
+    "trace_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+    "observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+    "states": 1501,
+    "state_list_sha256": "sha256:c63920185bee299d3696929e9793dcf9dd87500602711a880666c3a0ad252581",
+    "final": {
+      "running": true,
+      "dead": false,
+      "alertCount": 0,
+      "lastAlert": null,
+      "tick": 1500,
+      "deathTick": null,
+      "level": 4,
+      "maxLevel": 4,
+      "seed": 702876600,
+      "player": {
+        "x": 3,
+        "y": 21,
+        "hp": 12,
+        "atk": 3
+      },
+      "stairs": {
+        "x": 15,
+        "y": 34
+      },
+      "enemyCount": 16,
+      "enemies": [
+        {
+          "x": 11,
+          "y": 3,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 44,
+          "y": 39,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 25,
+          "y": 8,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 14,
+          "y": 13,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 24,
+          "y": 25,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 3,
+          "y": 41,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 19,
+          "y": 30,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 20,
+          "y": 31,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 39,
+          "y": 5,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 37,
+          "y": 40,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 33,
+          "y": 7,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 4,
+          "y": 13,
+          "type": "ranged",
+          "hp": 3
+        },
+        {
+          "x": 33,
+          "y": 25,
+          "type": "melee",
+          "hp": 4
+        },
+        {
+          "x": 26,
+          "y": 7,
+          "type": "melee",
+          "hp": 4
+        }
+      ],
+      "chests": [
+        {
+          "x": 10,
+          "y": 43,
+          "opened": false
+        },
+        {
+          "x": 11,
+          "y": 2,
+          "opened": false
+        },
+        {
+          "x": 7,
+          "y": 17,
+          "opened": true
+        }
+      ],
+      "potionsOnMap": [
+        {
+          "x": 45,
+          "y": 41
+        },
+        {
+          "x": 18,
+          "y": 9
+        },
+        {
+          "x": 5,
+          "y": 28
+        },
+        {
+          "x": 43,
+          "y": 15
+        },
+        {
+          "x": 55,
+          "y": 33
+        },
+        {
+          "x": 13,
+          "y": 43
+        }
+      ],
+      "potionsInv": 0,
+      "coins": 28,
+      "maxCoins": 28,
+      "dungeonName": "Sanctum of Crimson Echoes",
+      "totalEnemiesSlain": 11,
+      "totalChestsOpened": 4,
+      "totalPotionsUsed": 0,
+      "progressScore": 328,
+      "mapWidth": 61,
+      "mapHeight": 45,
+      "hasLastRaf": true
+    }
+  },
+  "exact_same_pngs": true,
+  "byte_identical_browser_logs": true,
+  "logs_sha256": [
+    {
+      "pass": 1,
+      "trace": "sha256:6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+      "json": "sha256:21d9cf7982f985487d92159918c3d4cb266fb4e5153061c782463c9f7ae93d2c"
+    },
+    {
+      "pass": 2,
+      "trace": "sha256:6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+      "json": "sha256:21d9cf7982f985487d92159918c3d4cb266fb4e5153061c782463c9f7ae93d2c"
+    }
+  ],
+  "events": [
+    {
+      "n": 0,
+      "action": "INIT",
+      "level": 1,
+      "player": {
+        "x": 1,
+        "y": 1,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 0,
+      "enemies": 15,
+      "messages": []
+    },
+    {
+      "n": 95,
+      "action": "R",
+      "level": 1,
+      "player": {
+        "x": 10,
+        "y": 11,
+        "hp": 11,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 0,
+      "enemies": 15,
+      "messages": [
+        "Hit by arrow"
+      ]
+    },
+    {
+      "n": 212,
+      "action": "R",
+      "level": 1,
+      "player": {
+        "x": 7,
+        "y": 43,
+        "hp": 11,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 1,
+      "enemies": 15,
+      "messages": [
+        "Picked up a potion!"
+      ]
+    },
+    {
+      "n": 274,
+      "action": "R",
+      "level": 1,
+      "player": {
+        "x": 13,
+        "y": 23,
+        "hp": 10,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 1,
+      "enemies": 15,
+      "messages": [
+        "Hit by arrow"
+      ]
+    },
+    {
+      "n": 275,
+      "action": "D",
+      "level": 1,
+      "player": {
+        "x": 13,
+        "y": 24,
+        "hp": 10,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 1,
+      "enemies": 14,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 309,
+      "action": "U",
+      "level": 2,
+      "player": {
+        "x": 1,
+        "y": 1,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 0,
+      "enemies": 16,
+      "messages": [
+        "Descending..."
+      ]
+    },
+    {
+      "n": 361,
+      "action": "U",
+      "level": 2,
+      "player": {
+        "x": 1,
+        "y": 14,
+        "hp": 11,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 0,
+      "enemies": 15,
+      "messages": [
+        "Enemy slain"
+      ]
+    },
+    {
+      "n": 418,
+      "action": "D",
+      "level": 2,
+      "player": {
+        "x": 19,
+        "y": 14,
+        "hp": 10,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 0,
+      "enemies": 14,
+      "messages": [
+        "Enemy slain"
+      ]
+    },
+    {
+      "n": 465,
+      "action": "R",
+      "level": 2,
+      "player": {
+        "x": 28,
+        "y": 27,
+        "hp": 9,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 0,
+      "enemies": 13,
+      "messages": [
+        "Enemy slain"
+      ]
+    },
+    {
+      "n": 495,
+      "action": "D",
+      "level": 2,
+      "player": {
+        "x": 17,
+        "y": 32,
+        "hp": 9,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 1,
+      "enemies": 13,
+      "messages": [
+        "Picked up a potion!"
+      ]
+    },
+    {
+      "n": 517,
+      "action": "R",
+      "level": 2,
+      "player": {
+        "x": 16,
+        "y": 23,
+        "hp": 8,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 1,
+      "enemies": 12,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 597,
+      "action": "L",
+      "level": 2,
+      "player": {
+        "x": 4,
+        "y": 25,
+        "hp": 8,
+        "atk": 3
+      },
+      "coins": 0,
+      "potions": 2,
+      "enemies": 12,
+      "messages": [
+        "Picked up a potion!"
+      ]
+    },
+    {
+      "n": 628,
+      "action": "U",
+      "level": 2,
+      "player": {
+        "x": 1,
+        "y": 29,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 2,
+      "enemies": 12,
+      "messages": [
+        "+1 ATK"
+      ]
+    },
+    {
+      "n": 753,
+      "action": "L",
+      "level": 2,
+      "player": {
+        "x": 24,
+        "y": 33,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 3,
+      "enemies": 12,
+      "messages": [
+        "Picked up a potion!"
+      ]
+    },
+    {
+      "n": 783,
+      "action": "D",
+      "level": 2,
+      "player": {
+        "x": 17,
+        "y": 36,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 3,
+      "enemies": 11,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 825,
+      "action": "D",
+      "level": 2,
+      "player": {
+        "x": 31,
+        "y": 32,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 3,
+      "enemies": 10,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 889,
+      "action": "D",
+      "level": 2,
+      "player": {
+        "x": 35,
+        "y": 36,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 3,
+      "enemies": 9,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 910,
+      "action": "U",
+      "level": 2,
+      "player": {
+        "x": 35,
+        "y": 29,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 3,
+      "enemies": 9,
+      "messages": [
+        "Potion here — inventory full"
+      ]
+    },
+    {
+      "n": 1005,
+      "action": "L",
+      "level": 2,
+      "player": {
+        "x": 32,
+        "y": 17,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 0,
+      "potions": 3,
+      "enemies": 8,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 1167,
+      "action": "R",
+      "level": 2,
+      "player": {
+        "x": 20,
+        "y": 1,
+        "hp": 8,
+        "atk": 4
+      },
+      "coins": 8,
+      "potions": 3,
+      "enemies": 8,
+      "messages": [
+        "+8 coins"
+      ]
+    },
+    {
+      "n": 1282,
+      "action": "R",
+      "level": 3,
+      "player": {
+        "x": 1,
+        "y": 1,
+        "hp": 13,
+        "atk": 3
+      },
+      "coins": 8,
+      "potions": 0,
+      "enemies": 16,
+      "messages": [
+        "Descending..."
+      ]
+    },
+    {
+      "n": 1300,
+      "action": "R",
+      "level": 3,
+      "player": {
+        "x": 9,
+        "y": 7,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 8,
+      "potions": 0,
+      "enemies": 16,
+      "messages": [
+        "Hit by arrow"
+      ]
+    },
+    {
+      "n": 1301,
+      "action": "U",
+      "level": 3,
+      "player": {
+        "x": 9,
+        "y": 6,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 8,
+      "potions": 0,
+      "enemies": 15,
+      "messages": [
+        "Enemy defeated"
+      ]
+    },
+    {
+      "n": 1317,
+      "action": "L",
+      "level": 3,
+      "player": {
+        "x": 10,
+        "y": 1,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 17,
+      "potions": 0,
+      "enemies": 15,
+      "messages": [
+        "+9 coins"
+      ]
+    },
+    {
+      "n": 1413,
+      "action": "R",
+      "level": 4,
+      "player": {
+        "x": 1,
+        "y": 1,
+        "hp": 13,
+        "atk": 3
+      },
+      "coins": 17,
+      "potions": 0,
+      "enemies": 17,
+      "messages": [
+        "Descending..."
+      ]
+    },
+    {
+      "n": 1471,
+      "action": "D",
+      "level": 4,
+      "player": {
+        "x": 7,
+        "y": 17,
+        "hp": 13,
+        "atk": 3
+      },
+      "coins": 28,
+      "potions": 0,
+      "enemies": 17,
+      "messages": [
+        "+11 coins"
+      ]
+    },
+    {
+      "n": 1487,
+      "action": "U",
+      "level": 4,
+      "player": {
+        "x": 3,
+        "y": 18,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 28,
+      "potions": 0,
+      "enemies": 16,
+      "messages": [
+        "Enemy slain"
+      ]
+    },
+    {
+      "n": 1500,
+      "action": "R",
+      "level": 4,
+      "player": {
+        "x": 3,
+        "y": 21,
+        "hp": 12,
+        "atk": 3
+      },
+      "coins": 28,
+      "potions": 0,
+      "enemies": 16,
+      "messages": []
+    }
+  ],
+  "captures": [
+    {
+      "n": 274,
+      "text": "一层中箭，角色闪白，生命降至 10 点",
+      "path": "gallery/html-dungeon-crawl/step-0274.png",
+      "sha256": "sha256:31cf5526463db8cc35c397255de5a72ae766b0e817bc3c42965a593d1976d1ec",
+      "action": "R",
+      "trace_prefix_sha256": "1a42c726c8d26bb8069cb431f76931061686893774cbad960ac7ee4e2c2b612c",
+      "score": 0,
+      "state_sha256": "sha256:6d74b0a670b63107a39d0e1198f4f02410f4455a7b98ca53d0975045ef697903",
+      "revealed_cells": 861,
+      "state": {
+        "n": 274,
+        "level": 1,
+        "running": true,
+        "seed": 601103751,
+        "player": {
+          "x": 13,
+          "y": 23,
+          "hp": 10,
+          "atk": 3
+        },
+        "stairs": {
+          "x": 33,
+          "y": 20
+        },
+        "enemies": [
+          {
+            "x": 53,
+            "y": 26,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 42,
+            "y": 27,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 29,
+            "y": 9,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 17,
+            "y": 28,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 13,
+            "y": 25,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 12,
+            "y": 33,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 12,
+            "y": 13,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 41,
+            "y": 27,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 11,
+            "y": 18,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 47,
+            "y": 3,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 46,
+            "y": 39,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 29,
+            "y": 19,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 40,
+            "y": 29,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 33,
+            "y": 36,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 14,
+            "y": 33,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 19,
+            "y": 6,
+            "opened": false
+          },
+          {
+            "x": 57,
+            "y": 29,
+            "opened": false
+          },
+          {
+            "x": 1,
+            "y": 20,
+            "opened": false
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 17,
+            "y": 27
+          },
+          {
+            "x": 12,
+            "y": 17
+          },
+          {
+            "x": 59,
+            "y": 2
+          },
+          {
+            "x": 48,
+            "y": 25
+          },
+          {
+            "x": 16,
+            "y": 7
+          }
+        ],
+        "potionsInv": 1,
+        "coins": 0,
+        "dungeonName": "Catacombs below Ashen Thrones",
+        "hud": [
+          "Level 1",
+          "HP: 10",
+          "ATK: 3",
+          "Coins: 0",
+          "Enemies: 15",
+          "Catacombs below Ashen Thrones"
+        ],
+        "slots": [
+          "1"
+        ],
+        "messages": [
+          "Hit by arrow"
+        ],
+        "animFrame": 276
+      },
+      "geometry": {
+        "n": 274,
+        "animFrame": 276,
+        "player": {
+          "x": 13,
+          "y": 23,
+          "hp": 10,
+          "atk": 3
+        },
+        "hud": [
+          "Level 1",
+          "HP: 10",
+          "ATK: 3",
+          "Coins: 0",
+          "Enemies: 15",
+          "Catacombs below Ashen Thrones"
+        ],
+        "messages": [
+          "Hit by arrow"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            250.359375,
+            15
+          ],
+          [
+            317.65625,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            458.046875,
+            3,
+            488.953125,
+            48
+          ],
+          [
+            421.0390625,
+            270,
+            117.921875,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:74531f399e0e80e3525278cb5f43e175c60fa154d5ad91f3d056805404802c2f",
+        "minimap_png_sha256": "sha256:6f6d91de623704b2d34f70e0565062f97a06a0c34745cbd043f3246f47eabcea",
+        "screenshot_rgb_sha256": "sha256:db8b3eba30ca603672c5aff1578469372a375d2de31384b09ed116cebf601507",
+        "field_pixels_checked": 497709,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          816,
+          526
+        ],
+        "player_tile_xy": [
+          416,
+          310
+        ],
+        "player_rgb": "ffffff",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 308,
+      "text": "一层出口就在上方，向上一步便能下楼",
+      "path": "gallery/html-dungeon-crawl/step-0308.png",
+      "sha256": "sha256:37777d165f30fc4fb301737017bed74317e1c4915bf6f2863726ad7c0292dd42",
+      "action": "R",
+      "trace_prefix_sha256": "967405df3d9103470f96c9c38daa02cf4547042ded25a753ece725c7c36aaf53",
+      "score": 0,
+      "state_sha256": "sha256:4696b3dd6fb07b7d26480ff6b987f2ba6d3fde7ea148eda37bef35ba3963dd49",
+      "revealed_cells": 959,
+      "state": {
+        "n": 308,
+        "level": 1,
+        "running": true,
+        "seed": 601103751,
+        "player": {
+          "x": 33,
+          "y": 21,
+          "hp": 10,
+          "atk": 3
+        },
+        "stairs": {
+          "x": 33,
+          "y": 20
+        },
+        "enemies": [
+          {
+            "x": 54,
+            "y": 25,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 44,
+            "y": 27,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 31,
+            "y": 11,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 22,
+            "y": 27,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 16,
+            "y": 33,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 12,
+            "y": 13,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 41,
+            "y": 27,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 11,
+            "y": 18,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 47,
+            "y": 3,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 45,
+            "y": 40,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 29,
+            "y": 19,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 40,
+            "y": 29,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 34,
+            "y": 35,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 17,
+            "y": 31,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 19,
+            "y": 6,
+            "opened": false
+          },
+          {
+            "x": 57,
+            "y": 29,
+            "opened": false
+          },
+          {
+            "x": 1,
+            "y": 20,
+            "opened": false
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 17,
+            "y": 27
+          },
+          {
+            "x": 12,
+            "y": 17
+          },
+          {
+            "x": 59,
+            "y": 2
+          },
+          {
+            "x": 48,
+            "y": 25
+          },
+          {
+            "x": 16,
+            "y": 7
+          }
+        ],
+        "potionsInv": 1,
+        "coins": 0,
+        "dungeonName": "Catacombs below Ashen Thrones",
+        "hud": [
+          "Level 1",
+          "HP: 10",
+          "ATK: 3",
+          "Coins: 0",
+          "Enemies: 14",
+          "Catacombs below Ashen Thrones"
+        ],
+        "slots": [
+          "1"
+        ],
+        "messages": [],
+        "animFrame": 310
+      },
+      "geometry": {
+        "n": 308,
+        "animFrame": 310,
+        "player": {
+          "x": 33,
+          "y": 21,
+          "hp": 10,
+          "atk": 3
+        },
+        "hud": [
+          "Level 1",
+          "HP: 10",
+          "ATK: 3",
+          "Coins: 0",
+          "Enemies: 14",
+          "Catacombs below Ashen Thrones"
+        ],
+        "messages": [],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            250.359375,
+            15
+          ],
+          [
+            317.65625,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            458.046875,
+            3,
+            488.953125,
+            48
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:a08a41eb400e5b373a3c7def5160014510ffd24f72fac5c1343301b8bdda710b",
+        "minimap_png_sha256": "sha256:94e55404ab3e78bcdc996a0f11d4e83622540cbac84f0c95c1c281b6d0ecd99d",
+        "screenshot_rgb_sha256": "sha256:07f1662b65d70d6a63bccebfdd4896544cc03838afcd87e7dee3aa2f868820b3",
+        "field_pixels_checked": 505464,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          856,
+          522
+        ],
+        "player_tile_xy": [
+          480,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 628,
+      "text": "二层的第一个宝箱把攻击力从 3 提到 4",
+      "path": "gallery/html-dungeon-crawl/step-0628.png",
+      "sha256": "sha256:feb0e7e31cd295c020ebf784a6ce7520d1f36a1fd5b80e2f34c9118ec966343e",
+      "action": "U",
+      "trace_prefix_sha256": "1519bfe9ac642056cb64fee2b1f1da74887d607e00946e96e566e47f7647b1ce",
+      "score": 100,
+      "state_sha256": "sha256:7b337ecabf2270ee0b4804c0dc0457a23e97b2afdad3b62d71d3f6840d0a196f",
+      "revealed_cells": 825,
+      "state": {
+        "n": 628,
+        "level": 2,
+        "running": true,
+        "seed": 117733823,
+        "player": {
+          "x": 1,
+          "y": 29,
+          "hp": 8,
+          "atk": 4
+        },
+        "stairs": {
+          "x": 53,
+          "y": 11
+        },
+        "enemies": [
+          {
+            "x": 29,
+            "y": 7,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 21,
+            "y": 19,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 28,
+            "y": 13,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 45,
+            "y": 29,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 54,
+            "y": 21,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 33,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 54,
+            "y": 5,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 33,
+            "y": 9,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 41,
+            "y": 41,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 4,
+            "y": 39,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 25,
+            "y": 31,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 29,
+            "y": 33,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 47,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 20,
+            "y": 1,
+            "opened": false
+          },
+          {
+            "x": 1,
+            "y": 29,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 35,
+            "y": 29
+          },
+          {
+            "x": 11,
+            "y": 38
+          },
+          {
+            "x": 24,
+            "y": 33
+          },
+          {
+            "x": 47,
+            "y": 20
+          }
+        ],
+        "potionsInv": 2,
+        "coins": 0,
+        "dungeonName": "Hall beyond Ashen Thrones",
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 0",
+          "Enemies: 12",
+          "Hall beyond Ashen Thrones"
+        ],
+        "slots": [
+          "1",
+          "1"
+        ],
+        "messages": [
+          "+1 ATK"
+        ],
+        "animFrame": 630
+      },
+      "geometry": {
+        "n": 628,
+        "animFrame": 630,
+        "player": {
+          "x": 1,
+          "y": 29,
+          "hp": 8,
+          "atk": 4
+        },
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 0",
+          "Enemies: 12",
+          "Hall beyond Ashen Thrones"
+        ],
+        "messages": [
+          "+1 ATK"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            242.53125,
+            15
+          ],
+          [
+            329.40625,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ],
+          [
+            444.515625,
+            270,
+            70.96875,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:3c5db2550026fbc3dc432391bd4fae1afbd2676ad7c31d523e615b24cbbfd7f6",
+        "minimap_png_sha256": "sha256:8aac5f484ae6e6fff871c75b70bf2aa9ca9d0687bfd615dc9e7819975fcc86f4",
+        "screenshot_rgb_sha256": "sha256:d04c957994482e966e4e4292a5977d467724a5adb9b3d7bf43ed64866b8ef5d7",
+        "field_pixels_checked": 500239,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          792,
+          538
+        ],
+        "player_tile_xy": [
+          32,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 753,
+      "text": "两名近战敌人仍在附近，第三瓶药水装满背包",
+      "path": "gallery/html-dungeon-crawl/step-0753.png",
+      "sha256": "sha256:d99ad9ad5d6a103c49e4bd9cf5c7cb181d1b7cdc62dde2ae8adc4b2c42a094a0",
+      "action": "L",
+      "trace_prefix_sha256": "c71e4acc0976809cb1a82541fb517fb31ace23353c015fdcddec710065e03ed7",
+      "score": 100,
+      "state_sha256": "sha256:76c194370e7bba61d380133903db8abc1524225af02079ba988be70790843ead",
+      "revealed_cells": 1064,
+      "state": {
+        "n": 753,
+        "level": 2,
+        "running": true,
+        "seed": 117733823,
+        "player": {
+          "x": 24,
+          "y": 33,
+          "hp": 8,
+          "atk": 4
+        },
+        "stairs": {
+          "x": 53,
+          "y": 11
+        },
+        "enemies": [
+          {
+            "x": 29,
+            "y": 6,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 21,
+            "y": 18,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 27,
+            "y": 13,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 33,
+            "y": 32,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 21,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 34,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 5,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 33,
+            "y": 8,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 34,
+            "y": 43,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 5,
+            "y": 39,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 22,
+            "y": 37,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 30,
+            "y": 33,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 47,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 20,
+            "y": 1,
+            "opened": false
+          },
+          {
+            "x": 1,
+            "y": 29,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 35,
+            "y": 29
+          },
+          {
+            "x": 11,
+            "y": 38
+          },
+          {
+            "x": 47,
+            "y": 20
+          }
+        ],
+        "potionsInv": 3,
+        "coins": 0,
+        "dungeonName": "Hall beyond Ashen Thrones",
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 0",
+          "Enemies: 12",
+          "Hall beyond Ashen Thrones"
+        ],
+        "slots": [
+          "1",
+          "1",
+          "1"
+        ],
+        "messages": [
+          "Picked up a potion!"
+        ],
+        "animFrame": 755
+      },
+      "geometry": {
+        "n": 753,
+        "animFrame": 755,
+        "player": {
+          "x": 24,
+          "y": 33,
+          "hp": 8,
+          "atk": 4
+        },
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 0",
+          "Enemies: 12",
+          "Hall beyond Ashen Thrones"
+        ],
+        "messages": [
+          "Picked up a potion!"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            242.53125,
+            15
+          ],
+          [
+            329.40625,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ],
+          [
+            393.640625,
+            270,
+            172.71875,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:75ea0e22ebf1ac84bd578f1cbcbe556d5b4a33c68dda6b82ea0e03e44b48b541",
+        "minimap_png_sha256": "sha256:55eec0df982192f5387ead7985f38ad9c8745feefc514ff16c5d1332f7f85b6c",
+        "screenshot_rgb_sha256": "sha256:ef6c518b38e5b63373b823f42e3bd78b217d8153afca716def519a5109ac2426",
+        "field_pixels_checked": 494629,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          838,
+          546
+        ],
+        "player_tile_xy": [
+          480,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1005,
+      "text": "反击得手，二层还剩 8 名敌人",
+      "path": "gallery/html-dungeon-crawl/step-1005.png",
+      "sha256": "sha256:ee7c89b86ef47e8c3a6f4608eb80aeff455b288526ea9b9f65f69e0326e98214",
+      "action": "L",
+      "trace_prefix_sha256": "e3e5ba3e8e68e1546e4d21e3b5778b33b47b4e4c8ecdd6624f750a22e83defac",
+      "score": 100,
+      "state_sha256": "sha256:cb93c41eaa173abd5cdc2dcf949a553c75b53fe2e817b2d7592c49c5e8ed015c",
+      "revealed_cells": 1528,
+      "state": {
+        "n": 1005,
+        "level": 2,
+        "running": true,
+        "seed": 117733823,
+        "player": {
+          "x": 32,
+          "y": 17,
+          "hp": 8,
+          "atk": 4
+        },
+        "stairs": {
+          "x": 53,
+          "y": 11
+        },
+        "enemies": [
+          {
+            "x": 29,
+            "y": 6,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 29,
+            "y": 13,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 21,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 34,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 5,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 33,
+            "y": 8,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 48,
+            "y": 31,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 5,
+            "y": 39,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 47,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 20,
+            "y": 1,
+            "opened": false
+          },
+          {
+            "x": 1,
+            "y": 29,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 35,
+            "y": 29
+          },
+          {
+            "x": 11,
+            "y": 38
+          },
+          {
+            "x": 47,
+            "y": 20
+          }
+        ],
+        "potionsInv": 3,
+        "coins": 0,
+        "dungeonName": "Hall beyond Ashen Thrones",
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 0",
+          "Enemies: 8",
+          "Hall beyond Ashen Thrones"
+        ],
+        "slots": [
+          "1",
+          "1",
+          "1"
+        ],
+        "messages": [
+          "Enemy defeated"
+        ],
+        "animFrame": 1007
+      },
+      "geometry": {
+        "n": 1005,
+        "animFrame": 1007,
+        "player": {
+          "x": 32,
+          "y": 17,
+          "hp": 8,
+          "atk": 4
+        },
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 0",
+          "Enemies: 8",
+          "Hall beyond Ashen Thrones"
+        ],
+        "messages": [
+          "Enemy defeated"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            242.53125,
+            15
+          ],
+          [
+            333.3125,
+            19.5,
+            78.28125,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ],
+          [
+            413.2109375,
+            270,
+            133.578125,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:994debb1cf1e27e956dbf0e2d6d2bc6036113a2550272577d8bac4d7dfd66273",
+        "minimap_png_sha256": "sha256:db12175639d46834ad0ba5a2bacde9452513f0f88d03cd7523ed1118a9095c50",
+        "screenshot_rgb_sha256": "sha256:208f86f7573820b466eafba7554ab251c4c1ec9ca48c5ecfd1d1dbc68b1639ec",
+        "field_pixels_checked": 496829,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          854,
+          514
+        ],
+        "player_tile_xy": [
+          480,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1167,
+      "text": "在二层北端开箱，终于拿到最初的 8 枚金币",
+      "path": "gallery/html-dungeon-crawl/step-1167.png",
+      "sha256": "sha256:bc584a1cf4bf4bf2f441b1760c14dbf5372ef4cc1117cfb931af66663b42dab9",
+      "action": "R",
+      "trace_prefix_sha256": "0f2758c5f733d1c37f9174cea5b1ea25f13e9aac2bd66d7b639b3c8858cf6386",
+      "score": 108,
+      "state_sha256": "sha256:f9b5ec6a1474ea925183f4f473de0ebd9812a813815b743edc329bcbd87adca7",
+      "revealed_cells": 1727,
+      "state": {
+        "n": 1167,
+        "level": 2,
+        "running": true,
+        "seed": 117733823,
+        "player": {
+          "x": 20,
+          "y": 1,
+          "hp": 8,
+          "atk": 4
+        },
+        "stairs": {
+          "x": 53,
+          "y": 11
+        },
+        "enemies": [
+          {
+            "x": 27,
+            "y": 2,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 23,
+            "y": 9,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 21,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 34,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 1,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 33,
+            "y": 8,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 48,
+            "y": 31,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 5,
+            "y": 39,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 47,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 20,
+            "y": 1,
+            "opened": true
+          },
+          {
+            "x": 1,
+            "y": 29,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 35,
+            "y": 29
+          },
+          {
+            "x": 11,
+            "y": 38
+          },
+          {
+            "x": 47,
+            "y": 20
+          }
+        ],
+        "potionsInv": 3,
+        "coins": 8,
+        "dungeonName": "Hall beyond Ashen Thrones",
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 8",
+          "Enemies: 8",
+          "Hall beyond Ashen Thrones"
+        ],
+        "slots": [
+          "1",
+          "1",
+          "1"
+        ],
+        "messages": [
+          "+8 coins"
+        ],
+        "animFrame": 1169
+      },
+      "geometry": {
+        "n": 1167,
+        "animFrame": 1169,
+        "player": {
+          "x": 20,
+          "y": 1,
+          "hp": 8,
+          "atk": 4
+        },
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 8",
+          "Enemies: 8",
+          "Hall beyond Ashen Thrones"
+        ],
+        "messages": [
+          "+8 coins"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            242.53125,
+            15
+          ],
+          [
+            333.3125,
+            19.5,
+            78.28125,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ],
+          [
+            436.6875,
+            270,
+            86.625,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:95fda9ce43b7e052fc24b974dcc555d3f75ca89161f32877c2112058249e8e80",
+        "minimap_png_sha256": "sha256:ab02132b4bcfec1fa9650694e1c2774136ff155d0e0861aceeef11eeee6f608e",
+        "screenshot_rgb_sha256": "sha256:6082a61bffbffd00ea7a1cc92e2e3bd11aff7af99a8cca42396fb6f19a98b3e5",
+        "field_pixels_checked": 499359,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          830,
+          482
+        ],
+        "player_tile_xy": [
+          480,
+          86
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1281,
+      "text": "三瓶药水还在，右边一格就是通往三层的楼梯",
+      "path": "gallery/html-dungeon-crawl/step-1281.png",
+      "sha256": "sha256:5106842a235f2c6d6bbc5ba99c47951a8e40082932199c8e024d3460dbf31a1d",
+      "action": "R",
+      "trace_prefix_sha256": "831a3af0b5519a3794f8cfa8af68436206476ff4f23a07e95fbd68c58fe3b1f1",
+      "score": 108,
+      "state_sha256": "sha256:161212bd9a020d93eb151a990286d4f43c93fad1a01e30ef34205e91ccada5a9",
+      "revealed_cells": 2061,
+      "state": {
+        "n": 1281,
+        "level": 2,
+        "running": true,
+        "seed": 117733823,
+        "player": {
+          "x": 52,
+          "y": 11,
+          "hp": 8,
+          "atk": 4
+        },
+        "stairs": {
+          "x": 53,
+          "y": 11
+        },
+        "enemies": [
+          {
+            "x": 39,
+            "y": 4,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 25,
+            "y": 9,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 21,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 34,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 5,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 44,
+            "y": 3,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 52,
+            "y": 31,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 5,
+            "y": 39,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 47,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 20,
+            "y": 1,
+            "opened": true
+          },
+          {
+            "x": 1,
+            "y": 29,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 35,
+            "y": 29
+          },
+          {
+            "x": 11,
+            "y": 38
+          },
+          {
+            "x": 47,
+            "y": 20
+          }
+        ],
+        "potionsInv": 3,
+        "coins": 8,
+        "dungeonName": "Hall beyond Ashen Thrones",
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 8",
+          "Enemies: 8",
+          "Hall beyond Ashen Thrones"
+        ],
+        "slots": [
+          "1",
+          "1",
+          "1"
+        ],
+        "messages": [],
+        "animFrame": 1283
+      },
+      "geometry": {
+        "n": 1281,
+        "animFrame": 1283,
+        "player": {
+          "x": 52,
+          "y": 11,
+          "hp": 8,
+          "atk": 4
+        },
+        "hud": [
+          "Level 2",
+          "HP: 8",
+          "ATK: 4",
+          "Coins: 8",
+          "Enemies: 8",
+          "Hall beyond Ashen Thrones"
+        ],
+        "messages": [],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            242.53125,
+            15
+          ],
+          [
+            333.3125,
+            19.5,
+            78.28125,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:049df12acc3314a24d298d3b27d95d32a908ec76b44c371d731a712fcffd7ac4",
+        "minimap_png_sha256": "sha256:42ca6a80340fa29fc71f79e7b6cb0a0463bd9a853fec526e24abbcf1ba1651ed",
+        "screenshot_rgb_sha256": "sha256:c8501ff67ef4e1ae4061a366a52bb5e5ec31471e8bcd668917aacb4caff83ebb",
+        "field_pixels_checked": 505464,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          894,
+          502
+        ],
+        "player_tile_xy": [
+          672,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1300,
+      "text": "三层再中一箭，右上方的宝箱已能看见",
+      "path": "gallery/html-dungeon-crawl/step-1300.png",
+      "sha256": "sha256:e1de1b829fac62afb5ffee4d9d8a0a7c4f1fb96c4fd78cf390da4e1d784478fc",
+      "action": "R",
+      "trace_prefix_sha256": "5b3eb2bbebcf7be49d3c9f12dd94739fcef63dc4025f20a9e5918bab3d0ff6a9",
+      "score": 208,
+      "state_sha256": "sha256:5b1139552b3ba14b82ae27a73e5016372269c6e24682f0a4cc521e070a6aeaf3",
+      "revealed_cells": 106,
+      "state": {
+        "n": 1300,
+        "level": 3,
+        "running": true,
+        "seed": 287310463,
+        "player": {
+          "x": 9,
+          "y": 7,
+          "hp": 12,
+          "atk": 3
+        },
+        "stairs": {
+          "x": 16,
+          "y": 5
+        },
+        "enemies": [
+          {
+            "x": 9,
+            "y": 33,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 49,
+            "y": 18,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 36,
+            "y": 37,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 31,
+            "y": 41,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 53,
+            "y": 7,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 9,
+            "y": 35,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 9,
+            "y": 43,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 9,
+            "y": 39,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 46,
+            "y": 3,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 45,
+            "y": 20,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 3,
+            "y": 15,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 9,
+            "y": 5,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 28,
+            "y": 15,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 22,
+            "y": 41,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 54,
+            "y": 37,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 5,
+            "y": 23,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 55,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 10,
+            "y": 1,
+            "opened": false
+          },
+          {
+            "x": 19,
+            "y": 35,
+            "opened": false
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 55,
+            "y": 29
+          },
+          {
+            "x": 10,
+            "y": 33
+          },
+          {
+            "x": 55,
+            "y": 17
+          },
+          {
+            "x": 18,
+            "y": 29
+          },
+          {
+            "x": 21,
+            "y": 17
+          },
+          {
+            "x": 45,
+            "y": 19
+          }
+        ],
+        "potionsInv": 0,
+        "coins": 8,
+        "dungeonName": "Hall beneath Shattered Faith",
+        "hud": [
+          "Level 3",
+          "HP: 12",
+          "ATK: 3",
+          "Coins: 8",
+          "Enemies: 16",
+          "Hall beneath Shattered Faith"
+        ],
+        "slots": [],
+        "messages": [
+          "Hit by arrow"
+        ],
+        "animFrame": 1302
+      },
+      "geometry": {
+        "n": 1300,
+        "animFrame": 1302,
+        "player": {
+          "x": 9,
+          "y": 7,
+          "hp": 12,
+          "atk": 3
+        },
+        "hud": [
+          "Level 3",
+          "HP: 12",
+          "ATK: 3",
+          "Coins: 8",
+          "Enemies: 16",
+          "Hall beneath Shattered Faith"
+        ],
+        "messages": [
+          "Hit by arrow"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            250.359375,
+            15
+          ],
+          [
+            321.578125,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            465.875,
+            3,
+            481.125,
+            48
+          ],
+          [
+            421.0390625,
+            270,
+            117.921875,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:1e630c73d76aac0c8412ec3a2445d38986fceb8502680801b66aa42b34b57ad5",
+        "minimap_png_sha256": "sha256:66fbab8cc46b655cd87b7bd13ae18ffeb13b28cc9c56b2f09385902bc26de939",
+        "screenshot_rgb_sha256": "sha256:7983460a9c37164fe197ac468f07033f9af1815c703e910beb6d3e7d236c71ae",
+        "field_pixels_checked": 497709,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          808,
+          494
+        ],
+        "player_tile_xy": [
+          288,
+          278
+        ],
+        "player_rgb": "ffffff",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1317,
+      "text": "宝箱再添 9 枚金币，右下方露出楼梯",
+      "path": "gallery/html-dungeon-crawl/step-1317.png",
+      "sha256": "sha256:ee7495dcd97598cb8fe4e85cb7aa8ceb140c067070ad89cfbc6f87260b720548",
+      "action": "L",
+      "trace_prefix_sha256": "89a24ca9860e32c10a0f8adca9ed9d39c676382f8d03ac0773bfd8d73643f61b",
+      "score": 217,
+      "state_sha256": "sha256:f810375cd91740767883f878290058dbdb1b36ca4325db4f68e3630566a06cb7",
+      "revealed_cells": 156,
+      "state": {
+        "n": 1317,
+        "level": 3,
+        "running": true,
+        "seed": 287310463,
+        "player": {
+          "x": 10,
+          "y": 1,
+          "hp": 12,
+          "atk": 3
+        },
+        "stairs": {
+          "x": 16,
+          "y": 5
+        },
+        "enemies": [
+          {
+            "x": 10,
+            "y": 33,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 49,
+            "y": 17,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 35,
+            "y": 37,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 32,
+            "y": 41,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 53,
+            "y": 4,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 10,
+            "y": 35,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 10,
+            "y": 37,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 9,
+            "y": 36,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 41,
+            "y": 1,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 45,
+            "y": 19,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 3,
+            "y": 16,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 27,
+            "y": 15,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 21,
+            "y": 41,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 53,
+            "y": 37,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 5,
+            "y": 24,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 55,
+            "y": 15,
+            "opened": false
+          },
+          {
+            "x": 10,
+            "y": 1,
+            "opened": true
+          },
+          {
+            "x": 19,
+            "y": 35,
+            "opened": false
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 55,
+            "y": 29
+          },
+          {
+            "x": 10,
+            "y": 33
+          },
+          {
+            "x": 55,
+            "y": 17
+          },
+          {
+            "x": 18,
+            "y": 29
+          },
+          {
+            "x": 21,
+            "y": 17
+          },
+          {
+            "x": 45,
+            "y": 19
+          }
+        ],
+        "potionsInv": 0,
+        "coins": 17,
+        "dungeonName": "Hall beneath Shattered Faith",
+        "hud": [
+          "Level 3",
+          "HP: 12",
+          "ATK: 3",
+          "Coins: 17",
+          "Enemies: 15",
+          "Hall beneath Shattered Faith"
+        ],
+        "slots": [],
+        "messages": [
+          "+9 coins"
+        ],
+        "animFrame": 1319
+      },
+      "geometry": {
+        "n": 1317,
+        "animFrame": 1319,
+        "player": {
+          "x": 10,
+          "y": 1,
+          "hp": 12,
+          "atk": 3
+        },
+        "hud": [
+          "Level 3",
+          "HP: 12",
+          "ATK: 3",
+          "Coins: 17",
+          "Enemies: 15",
+          "Hall beneath Shattered Faith"
+        ],
+        "messages": [
+          "+9 coins"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            258.1875,
+            15
+          ],
+          [
+            325.484375,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            465.875,
+            3,
+            481.125,
+            48
+          ],
+          [
+            436.6875,
+            270,
+            86.625,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:ff716863bf70a32a42f1fe2a25edcc37c76b22a0b54d8b95b54b9d9aa2c42b41",
+        "minimap_png_sha256": "sha256:5d66ffc4a6dc322fd5ce2e4504d1ff490e82bff9c7d11fe70b6753b292c85a9a",
+        "screenshot_rgb_sha256": "sha256:cb717c8a87c14124b7ad236859352bc9805797f6239f4e08e9d477dcf446937f",
+        "field_pixels_checked": 499359,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          810,
+          482
+        ],
+        "player_tile_xy": [
+          320,
+          86
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1471,
+      "text": "四层开箱拿到 11 枚金币，累计 28 枚",
+      "path": "gallery/html-dungeon-crawl/step-1471.png",
+      "sha256": "sha256:2b7766788425b06a03a76944edcad8b1ebfc409caed301aa77fcd01b66be0ac6",
+      "action": "D",
+      "trace_prefix_sha256": "235b54bb78a1b815b1923cf26c1a6cf9bd377de360923235c12970c366c25f00",
+      "score": 328,
+      "state_sha256": "sha256:dff8037e802b5eaf9893d5eaf88147f6f15fe48cc1594197a116a3dc81282fa1",
+      "revealed_cells": 205,
+      "state": {
+        "n": 1471,
+        "level": 4,
+        "running": true,
+        "seed": 702876600,
+        "player": {
+          "x": 7,
+          "y": 17,
+          "hp": 13,
+          "atk": 3
+        },
+        "stairs": {
+          "x": 15,
+          "y": 34
+        },
+        "enemies": [
+          {
+            "x": 11,
+            "y": 2,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 43,
+            "y": 39,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 25,
+            "y": 9,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 4,
+            "y": 17,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 49,
+            "y": 38,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 13,
+            "y": 13,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 23,
+            "y": 25,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 2,
+            "y": 41,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 19,
+            "y": 29,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 19,
+            "y": 31,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 35,
+            "y": 29,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 40,
+            "y": 5,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 37,
+            "y": 39,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 33,
+            "y": 6,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 7,
+            "y": 13,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 33,
+            "y": 26,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 25,
+            "y": 7,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 10,
+            "y": 43,
+            "opened": false
+          },
+          {
+            "x": 11,
+            "y": 2,
+            "opened": false
+          },
+          {
+            "x": 7,
+            "y": 17,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 45,
+            "y": 41
+          },
+          {
+            "x": 18,
+            "y": 9
+          },
+          {
+            "x": 5,
+            "y": 28
+          },
+          {
+            "x": 43,
+            "y": 15
+          },
+          {
+            "x": 55,
+            "y": 33
+          },
+          {
+            "x": 13,
+            "y": 43
+          }
+        ],
+        "potionsInv": 0,
+        "coins": 28,
+        "dungeonName": "Sanctum of Crimson Echoes",
+        "hud": [
+          "Level 4",
+          "HP: 13",
+          "ATK: 3",
+          "Coins: 28",
+          "Enemies: 17",
+          "Sanctum of Crimson Echoes"
+        ],
+        "slots": [],
+        "messages": [
+          "+11 coins"
+        ],
+        "animFrame": 1473
+      },
+      "geometry": {
+        "n": 1471,
+        "animFrame": 1473,
+        "player": {
+          "x": 7,
+          "y": 17,
+          "hp": 13,
+          "atk": 3
+        },
+        "hud": [
+          "Level 4",
+          "HP: 13",
+          "ATK: 3",
+          "Coins: 28",
+          "Enemies: 17",
+          "Sanctum of Crimson Echoes"
+        ],
+        "messages": [
+          "+11 coins"
+        ],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            258.1875,
+            15
+          ],
+          [
+            337.234375,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ],
+          [
+            432.7734375,
+            270,
+            94.453125,
+            31
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:9f7bd189895ad7d55d84fc7e1215f785c510748dd6a2368ad9ba9c36659eab99",
+        "minimap_png_sha256": "sha256:e9a30597fb7dd3988457f8622b7d1dd21729841789af4516df49b1ce3c1b884f",
+        "screenshot_rgb_sha256": "sha256:c9b60ec3dc7810840bd12a07a5b06e664aa5f141d04ea347e73a341855256880",
+        "field_pixels_checked": 498919,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          804,
+          514
+        ],
+        "player_tile_xy": [
+          224,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    },
+    {
+      "n": 1500,
+      "text": "最后一步向右，停在四层，剩余 12 点生命",
+      "path": "gallery/html-dungeon-crawl/step-1500.png",
+      "sha256": "sha256:aa866bd58b047a2cd24964c753993d0a0e2c8b53eec6589875eb7ce386014aac",
+      "action": "R",
+      "trace_prefix_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+      "score": 328,
+      "state_sha256": "sha256:1e8713464bd91523f93c2702e0368839140f95c382b337b1132155767c8f72fa",
+      "revealed_cells": 276,
+      "state": {
+        "n": 1500,
+        "level": 4,
+        "running": true,
+        "seed": 702876600,
+        "player": {
+          "x": 3,
+          "y": 21,
+          "hp": 12,
+          "atk": 3
+        },
+        "stairs": {
+          "x": 15,
+          "y": 34
+        },
+        "enemies": [
+          {
+            "x": 11,
+            "y": 3,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 44,
+            "y": 39,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 25,
+            "y": 8,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 49,
+            "y": 37,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 14,
+            "y": 13,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 24,
+            "y": 25,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 3,
+            "y": 41,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 19,
+            "y": 30,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 20,
+            "y": 31,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 35,
+            "y": 30,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 39,
+            "y": 5,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 37,
+            "y": 40,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 33,
+            "y": 7,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 4,
+            "y": 13,
+            "type": "ranged",
+            "hp": 3
+          },
+          {
+            "x": 33,
+            "y": 25,
+            "type": "melee",
+            "hp": 4
+          },
+          {
+            "x": 26,
+            "y": 7,
+            "type": "melee",
+            "hp": 4
+          }
+        ],
+        "chests": [
+          {
+            "x": 10,
+            "y": 43,
+            "opened": false
+          },
+          {
+            "x": 11,
+            "y": 2,
+            "opened": false
+          },
+          {
+            "x": 7,
+            "y": 17,
+            "opened": true
+          }
+        ],
+        "potionsOnMap": [
+          {
+            "x": 45,
+            "y": 41
+          },
+          {
+            "x": 18,
+            "y": 9
+          },
+          {
+            "x": 5,
+            "y": 28
+          },
+          {
+            "x": 43,
+            "y": 15
+          },
+          {
+            "x": 55,
+            "y": 33
+          },
+          {
+            "x": 13,
+            "y": 43
+          }
+        ],
+        "potionsInv": 0,
+        "coins": 28,
+        "dungeonName": "Sanctum of Crimson Echoes",
+        "hud": [
+          "Level 4",
+          "HP: 12",
+          "ATK: 3",
+          "Coins: 28",
+          "Enemies: 16",
+          "Sanctum of Crimson Echoes"
+        ],
+        "slots": [],
+        "messages": [],
+        "animFrame": 1502
+      },
+      "geometry": {
+        "n": 1500,
+        "animFrame": 1502,
+        "player": {
+          "x": 3,
+          "y": 21,
+          "hp": 12,
+          "atk": 3
+        },
+        "hud": [
+          "Level 4",
+          "HP: 12",
+          "ATK: 3",
+          "Coins: 28",
+          "Enemies: 16",
+          "Sanctum of Crimson Echoes"
+        ],
+        "messages": [],
+        "view": [
+          960,
+          600
+        ],
+        "canvas": [
+          960,
+          546
+        ],
+        "minimap": [
+          160,
+          110
+        ],
+        "canvasBox": [
+          0,
+          54,
+          960,
+          546
+        ],
+        "miniBox": [
+          788,
+          478,
+          164,
+          114
+        ],
+        "hudBox": [
+          0,
+          0,
+          960,
+          54
+        ],
+        "textBoxes": [
+          [
+            13,
+            19.5,
+            258.1875,
+            15
+          ],
+          [
+            337.234375,
+            19.5,
+            86.09375,
+            15
+          ],
+          [
+            489.359375,
+            3,
+            457.640625,
+            48
+          ]
+        ]
+      },
+      "pixels": {
+        "canvas_png_sha256": "sha256:d900d2fbc9e0176d575200a77f7f8aecb5e3e496c7c3c4c9928d58a6349eef71",
+        "minimap_png_sha256": "sha256:f66c91ea1447d04633b2c9861f55c304441a6711e4110e0acc3f8014b8808198",
+        "screenshot_rgb_sha256": "sha256:903a4425fd45c748dabe700d0586d2a5e2de5673d4d2dceb09c6090df2d74f05",
+        "field_pixels_checked": 505464,
+        "field_pixels_different": 0,
+        "minimap_player_xy": [
+          796,
+          522
+        ],
+        "player_tile_xy": [
+          96,
+          310
+        ],
+        "player_rgb": "66ff66",
+        "player_pixels": 175
+      }
+    }
+  ]
+}

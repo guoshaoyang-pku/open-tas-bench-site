@@ -1,0 +1,602 @@
+{
+  "seed": 42,
+  "tick_rate_hz": 60,
+  "agent_id": "bfs_macro_beam_search_v2",
+  "level_id": "level-00",
+  "final_score": 2463.0,
+  "steps": 2463,
+  "actions_sha256": "sha256:81dc74a3278ab8e2885d3b26cfa90dbdd686b1e01546a8833cd635a27ff19d7c",
+  "limitations": "第 0 关在游戏内显示为 1-1。沿用榜单 TrainingEnv 的快速模拟和敌人活动范围，云层、粒子等装饰更新受限。原版镜头和计时器按步推进，到首次触旗即止。",
+  "rounds": 2,
+  "dimensions": [
+    960,
+    540
+  ],
+  "upstream": {
+    "repo": "tombackert/ninja-game",
+    "commit": "095b9d244dffd9b275c2b43b3fa41fc362af259a",
+    "license": "MIT License\n\nCopyright (c) 2024 Tom Backert\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "archive_files": 1066,
+    "manifest_sha256": "sha256:9818a507381bed0bf28e65276436ee1a551b6cbf1b89c9e0bb6d9d4895c3e69f",
+    "selected": {
+      "game.py": "sha256:86a4a3636eaa6886cb58ea7157b9a2526296c9ee1e031c2765d3a04ec3443fad",
+      "scripts/training_env.py": "sha256:90fa7b9e22adab12f35ef1d299429ae0f26ff9425abb064f9f1634b86903cdad",
+      "scripts/renderer.py": "sha256:3203cd12d81a9ae96da1f5632ba064dda0eb4e88ac0c385bc9ba6a5fcc509abb",
+      "scripts/states/game.py": "sha256:2ea610879cd488b45bd406744babba77d3f8c54d84a2d6ec5e77c44d56ef3aeb",
+      "scripts/entities.py": "sha256:619a165e7396fcd0086d75bc6ffc3d84d4d4f8a7f21093aed89be173a0a340b2",
+      "scripts/hazards.py": "sha256:9d4dc56b36e21c2f1ad48591c53773de5f94a732c27806ffcfa478e3cadfaf28",
+      "data/maps/0.json": "sha256:16552e1c3721ad8f29dd9cb810bf87599e7ef2095bc4b9404419ceb590f727dc"
+    }
+  },
+  "mode": "NinjaGameTrainingEnvAdapter with search_clear post-reset RNGService reseed, extended, fast_sim, max_steps 4800. Renderer.render with native HUD and camera, separate display RNG. All step hashes compared with a third no-render control.",
+  "trajectory_sha256": "sha256:c44c9065b99f03b7d281c89acaec3260a402cf9e8b8dd749b27d5313465638d8",
+  "no_render_sha256": "sha256:da52d36008775bd8ab2dda80cb59a16848f0ea4eb672bd9c29bee3307e41390d",
+  "final": {
+    "snapshot": {
+      "level_id": 0,
+      "seed": 42,
+      "steps": 2463,
+      "game_tick": 2463,
+      "player": {
+        "x": 4108.4,
+        "y": 57.6,
+        "vx": 7.9,
+        "vy": 2.2,
+        "lives": 3,
+        "dashing": 53,
+        "jumps": 0,
+        "air_jumps": 1,
+        "flip": false,
+        "rolling": false
+      },
+      "coins": 32,
+      "ammo": 0,
+      "dead": 0,
+      "endpoint": true,
+      "enemies_count": 6,
+      "enemies": [
+        {
+          "x": 3030.0,
+          "y": 177.0,
+          "vx": 0.0,
+          "vy": 0.1,
+          "alive": true
+        },
+        {
+          "x": 3149.8,
+          "y": 177.3,
+          "vx": 0.0,
+          "vy": 0.3,
+          "alive": true
+        },
+        {
+          "x": 3328.0,
+          "y": 177.0,
+          "vx": 0.0,
+          "vy": 0.1,
+          "alive": true
+        },
+        {
+          "x": 3488.0,
+          "y": 177.1,
+          "vx": 0.0,
+          "vy": 0.2,
+          "alive": true
+        },
+        {
+          "x": 3662.0,
+          "y": 144.6,
+          "vx": 0.0,
+          "vy": 0.4,
+          "alive": true
+        },
+        {
+          "x": 3845.75,
+          "y": 177.0,
+          "vx": 0.0,
+          "vy": 0.1,
+          "alive": true
+        }
+      ],
+      "projectiles_count": 0,
+      "checkpoints_reached": 0
+    },
+    "progress": {
+      "player_x": 4108.4,
+      "player_y": 57.6,
+      "flag_x": 4112.0,
+      "dist_to_flag_x": 3.6,
+      "coins": 32,
+      "lives": 3,
+      "enemies_remaining": 6,
+      "level_cleared": true,
+      "player_dead": false
+    },
+    "hash": "sha256:3d621bf3357ffffc130bc92fac2dd2442011b34790a322e1b0ed76d1dd8b5447",
+    "timer": "00:41.05",
+    "flag_rect": [
+      4112,
+      64,
+      16,
+      16
+    ],
+    "player_rect": [
+      4108,
+      57,
+      8,
+      15
+    ],
+    "touch": true
+  },
+  "hash_basis": "Sorted compact JSON of the final adapter snapshot. Per-step state and surface hashes are in movie-proof.json.",
+  "dash_starts": [
+    1,
+    62,
+    122,
+    182,
+    421,
+    481,
+    541,
+    627,
+    687,
+    747,
+    807,
+    867,
+    1172,
+    1232,
+    1317,
+    1377,
+    1471,
+    1531,
+    1591,
+    1651,
+    1712,
+    1772,
+    1832,
+    1892,
+    1952,
+    2012,
+    2072,
+    2132,
+    2192,
+    2252,
+    2312,
+    2372,
+    2457
+  ],
+  "game_id": "ninja-game",
+  "run_file": "submissions/runs/ext_ninja_game_level00_search_v2.json",
+  "run_sha256": "sha256:f529809cf62f8ead981b55e0fed756a7f6a0a06183c0537b84489dc365ea9c78",
+  "source": "095b9d244dffd9b275c2b43b3fa41fc362af259a",
+  "determinism_hash": "sha256:3d621bf3357ffffc130bc92fac2dd2442011b34790a322e1b0ed76d1dd8b5447",
+  "observed_hash": "sha256:3d621bf3357ffffc130bc92fac2dd2442011b34790a322e1b0ed76d1dd8b5447",
+  "adapter_sha256": {
+    "ext_ninja/adapter.py": "sha256:f329e3167577f89fd6e849051279e14466b7aa550497fc5a14f69aa4bba65c8d",
+    "ext_ninja/search_clear.py": "sha256:c2cb3dedfce29768b1a5de84bd6068a5d177db426db5999fbf4012e7f505599c"
+  },
+  "frames": [
+    {
+      "n": 126,
+      "text": "起跳接冲刺，已拿到第 7 枚金币",
+      "path": "gallery/ninja-game/000126.png",
+      "sha256": "sha256:67707d1a1ad76cff6993ec8260b5672379030e9090f5a01d762446f6701809cf",
+      "rgb24_sha256": "sha256:bcb1985ede04cb3520112ce10dbefd3d65bc20c2a5655e25cc35051f3deaa749",
+      "record": {
+        "n": 126,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:d4c21d61f931121915ba0c186a1817e06c7c06ee185aa0fc3176e53bd6920940",
+        "x": 332.2,
+        "y": 128.6,
+        "vx": 7.9,
+        "vy": -2.4,
+        "grounded": false,
+        "wall": false,
+        "coins": 7,
+        "lives": 3,
+        "dash": 55,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          26.92931114059813,
+          16.256357383742742
+        ],
+        "rgb": "sha256:bcb1985ede04cb3520112ce10dbefd3d65bc20c2a5655e25cc35051f3deaa749"
+      }
+    },
+    {
+      "n": 279,
+      "text": "贴住右墙下滑，头顶还剩两枚金币",
+      "path": "gallery/ninja-game/000279.png",
+      "sha256": "sha256:e3df2b4ca273ac32bf673c408826d7e8ee198e98c45606be937a07cb6aa6b1ff",
+      "rgb24_sha256": "sha256:25cca010e8134f516dd04883d5333de23ce7290ea3f4d9586fb1fe40398aab89",
+      "record": {
+        "n": 279,
+        "action": 5,
+        "input": [
+          "right",
+          "jump"
+        ],
+        "state": "sha256:2ba0cad984615d97fd3302bd357becf975d020113a9c380804326246ef571f5f",
+        "x": 584,
+        "y": 102.4,
+        "vx": 0,
+        "vy": 0.5,
+        "grounded": false,
+        "wall": true,
+        "coins": 10,
+        "lives": 3,
+        "dash": 0,
+        "pose": "wall_slide",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          315.666609122496,
+          -12.011014617644062
+        ],
+        "rgb": "sha256:25cca010e8134f516dd04883d5333de23ce7290ea3f4d9586fb1fe40398aab89"
+      }
+    },
+    {
+      "n": 321,
+      "text": "从左柱反跳回来，连续两步各拿一币",
+      "path": "gallery/ninja-game/000321.png",
+      "sha256": "sha256:6472657e133c2e8feb094e56ac17f3ee92a87766b06a1c487768ffd93b14e924",
+      "rgb24_sha256": "sha256:1f2ed273c838cdfd7327d9834484e24fed2e9afa4ca5f085d403b36ef2a7642a",
+      "record": {
+        "n": 321,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:3fc034b59bfe39d3d79a5e836024c3d9903c564f42c4db3722d0c08abd2f1fe6",
+        "x": 553.5,
+        "y": 61.9,
+        "vx": 2.9,
+        "vy": -1.9,
+        "grounded": false,
+        "wall": false,
+        "coins": 12,
+        "lives": 3,
+        "dash": 0,
+        "pose": "jump",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          311.50118545543046,
+          -44.028166766304366
+        ],
+        "rgb": "sha256:1f2ed273c838cdfd7327d9834484e24fed2e9afa4ca5f085d403b36ef2a7642a"
+      }
+    },
+    {
+      "n": 787,
+      "text": "越过绿旗，在横移平台上方下落",
+      "path": "gallery/ninja-game/000787.png",
+      "sha256": "sha256:4473c98e865a3d42be34a1ca960c6134dfe2e2e4b1a121112eecde5c4beae39f",
+      "rgb24_sha256": "sha256:563997357407469080e4ebf8199e23c1ad7e5d138b34f3213257e2a72c5ea15a",
+      "record": {
+        "n": 787,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:d883eaa35c58efb7246c33aecc3c3035f687aac3aae38c0df28342fa3cc95986",
+        "x": 1404.0,
+        "y": 67.5,
+        "vx": 0,
+        "vy": 0.5,
+        "grounded": false,
+        "wall": false,
+        "coins": 21,
+        "lives": 3,
+        "dash": 19,
+        "pose": "fall",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          1114.8975674319286,
+          -41.686190540817634
+        ],
+        "rgb": "sha256:563997357407469080e4ebf8199e23c1ad7e5d138b34f3213257e2a72c5ea15a"
+      }
+    },
+    {
+      "n": 1158,
+      "text": "站稳升降台，台面已比落脚时高了 32 像素",
+      "path": "gallery/ninja-game/001158.png",
+      "sha256": "sha256:45140344bc48f20e6195d4d48df07984f19e3757746b93b37452da94727e8bb6",
+      "rgb24_sha256": "sha256:b34fa57f23173c6a091cbf315565f806f4d23d9be1219d9f1657b9acba577671",
+      "record": {
+        "n": 1158,
+        "action": 0,
+        "input": [],
+        "state": "sha256:4d133db70982d749ff02a45c97fba4f08559d77ecc4e8e5eba82b6c9d8f435ae",
+        "x": 1696.0,
+        "y": 43,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "wall": false,
+        "coins": 23,
+        "lives": 3,
+        "dash": 0,
+        "pose": "idle",
+        "checkpoints": 0,
+        "rides": [
+          [
+            1680,
+            58,
+            48,
+            10
+          ]
+        ],
+        "endpoint": false,
+        "scroll": [
+          1455.0735903918408,
+          -67.41812762218514
+        ],
+        "rgb": "sha256:b34fa57f23173c6a091cbf315565f806f4d23d9be1219d9f1657b9acba577671"
+      }
+    },
+    {
+      "n": 1177,
+      "text": "跳离升降台，向右冲到高墙前",
+      "path": "gallery/ninja-game/001177.png",
+      "sha256": "sha256:fdbeb7248ffbc0d9f48ecabf7d2fc24ac1e93071306fc6e9b18fd9718932812b",
+      "rgb24_sha256": "sha256:70759d6a6fa4144b3b51c4784b182ea9e5193382d45f3ed2e94a7a2944ed7073",
+      "record": {
+        "n": 1177,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:3a8a740b780e7c6ce1510a3c38bf540f22dbfbe844bae94e8ab4f5dc1ce821b5",
+        "x": 1742.5,
+        "y": 14.1,
+        "vx": 7.9,
+        "vy": -2.3,
+        "grounded": false,
+        "wall": false,
+        "coins": 23,
+        "lives": 3,
+        "dash": 54,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          1460.5278639719922,
+          -81.07401686098267
+        ],
+        "rgb": "sha256:70759d6a6fa4144b3b51c4784b182ea9e5193382d45f3ed2e94a7a2944ed7073"
+      }
+    },
+    {
+      "n": 1239,
+      "text": "蹬墙再冲刺，翻上两枚金币所在的高台",
+      "path": "gallery/ninja-game/001239.png",
+      "sha256": "sha256:a5f176e7da7f0b44ccdfaa1f4db827ac570af319e9aa33acf6bf18a86d4fedf9",
+      "rgb24_sha256": "sha256:bb4261191a87ec2715a42928d3e34b4f96e52a01c44d7c1d8a2da8ebbb2f906f",
+      "record": {
+        "n": 1239,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:91abd3294b94fdd1f7c3dc9490e6c3455b937b8e31eb548d3c220cc540cc5c51",
+        "x": 1769.8,
+        "y": -18.9,
+        "vx": 7.9,
+        "vy": -1.6,
+        "grounded": false,
+        "wall": false,
+        "coins": 23,
+        "lives": 3,
+        "dash": 52,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          1509.2252439425122,
+          -128.07145447576823
+        ],
+        "rgb": "sha256:bb4261191a87ec2715a42928d3e34b4f96e52a01c44d7c1d8a2da8ebbb2f906f"
+      }
+    },
+    {
+      "n": 1478,
+      "text": "锯刃留在身后，冲过尖刺，前方火柱升起",
+      "path": "gallery/ninja-game/001478.png",
+      "sha256": "sha256:43ed206ab596299dba0b3e490f5bf1ab524120129ce0d6d70d1e11a0b3afe915",
+      "rgb24_sha256": "sha256:fdad7c638c8d9cf23173dd92510ba09a99c50db0143843234350b26323bb72e8",
+      "record": {
+        "n": 1478,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:d25b434f531efb100080d5c53d836c215f41f3fc641f66a5556d9ea66d4f532f",
+        "x": 2156.8,
+        "y": -29.0,
+        "vx": 7.9,
+        "vy": -2.5,
+        "grounded": false,
+        "wall": false,
+        "coins": 27,
+        "lives": 3,
+        "dash": 52,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          1837.9858129004429,
+          -144.6674854530123
+        ],
+        "rgb": "sha256:fdad7c638c8d9cf23173dd92510ba09a99c50db0143843234350b26323bb72e8"
+      }
+    },
+    {
+      "n": 1656,
+      "text": "从易碎砖上空冲过，砖下是整排尖刺",
+      "path": "gallery/ninja-game/001656.png",
+      "sha256": "sha256:b31b2b13f2a016925a0fc6b4a3afdb64fe4f9f3e96812426956b8d4f5ded479e",
+      "rgb24_sha256": "sha256:0460f80982ef429d9180a8e2791883754e00ec563948ad74071da6aab6467ee1",
+      "record": {
+        "n": 1656,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:1dc4a9964d50ec699f0e1acc797821aa75c98faf2203213aca75ea32d4b88c49",
+        "x": 2517.0,
+        "y": -44.4,
+        "vx": 7.9,
+        "vy": 1.9,
+        "grounded": false,
+        "wall": false,
+        "coins": 27,
+        "lives": 3,
+        "dash": 54,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          2203.7060479886973,
+          -174.42785886623528
+        ],
+        "rgb": "sha256:0460f80982ef429d9180a8e2791883754e00ec563948ad74071da6aab6467ee1"
+      }
+    },
+    {
+      "n": 2014,
+      "text": "从巡逻敌人上方通过，拿到第 30 枚金币",
+      "path": "gallery/ninja-game/002014.png",
+      "sha256": "sha256:7ce1067eb0a8551ed01efd55d4bbc77d15af2a6e92d792790ea256dee9b5007f",
+      "rgb24_sha256": "sha256:401f944cc335a7fac131976f198217933fbfc80bfe62b32f84eea9a8a1f0cb5b",
+      "record": {
+        "n": 2014,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:cfc0fe57e7606b0ae24928112624da7f68f1eed7d4f22d6fdbee2e5098f0f84e",
+        "x": 3247.3,
+        "y": 101.9,
+        "vx": 7.9,
+        "vy": -2.6,
+        "grounded": false,
+        "wall": false,
+        "coins": 30,
+        "lives": 3,
+        "dash": 57,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          2954.318033203501,
+          -19.13660116501271
+        ],
+        "rgb": "sha256:401f944cc335a7fac131976f198217933fbfc80bfe62b32f84eea9a8a1f0cb5b"
+      }
+    },
+    {
+      "n": 2375,
+      "text": "拿到第 32 枚金币，终点红旗已在坡顶",
+      "path": "gallery/ninja-game/002375.png",
+      "sha256": "sha256:b83741fca6c939e6d7869c496c13d06839eeecd672be4e0898a2747f6e3ad499",
+      "rgb24_sha256": "sha256:b5e573dcfcd91613c00a08e8f3f78614e7a1dcf9bb6a431cf74009d187f2ce6e",
+      "record": {
+        "n": 2375,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:529754f9484fba416487cbb5465503d11224833e90ce1b285d02fec67925f185",
+        "x": 4012.2,
+        "y": 66.8,
+        "vx": 7.9,
+        "vy": -0.2,
+        "grounded": false,
+        "wall": false,
+        "coins": 32,
+        "lives": 3,
+        "dash": 56,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": false,
+        "scroll": [
+          3712.2074185040447,
+          -38.06829436721203
+        ],
+        "rgb": "sha256:b5e573dcfcd91613c00a08e8f3f78614e7a1dcf9bb6a431cf74009d187f2ce6e"
+      }
+    },
+    {
+      "n": 2463,
+      "text": "最后一次冲刺触旗，计时停在 41.05 秒",
+      "path": "gallery/ninja-game/002463.png",
+      "sha256": "sha256:9af14f98726b6021cbdf91e611d42fedcbe71d73190b1f3ad28652c586f5f238",
+      "rgb24_sha256": "sha256:b3d4299f5ca901f3a98adf7374be2785867a2e4bc7a6363420e4a3aaa6ec3912",
+      "record": {
+        "n": 2463,
+        "action": 2,
+        "input": [
+          "right"
+        ],
+        "state": "sha256:3d621bf3357ffffc130bc92fac2dd2442011b34790a322e1b0ed76d1dd8b5447",
+        "x": 4108.4,
+        "y": 57.6,
+        "vx": 7.9,
+        "vy": 2.2,
+        "grounded": false,
+        "wall": false,
+        "coins": 32,
+        "lives": 3,
+        "dash": 53,
+        "pose": "dash",
+        "checkpoints": 0,
+        "rides": [],
+        "endpoint": true,
+        "scroll": [
+          3813.2985040134026,
+          -77.9243249341608
+        ],
+        "rgb": "sha256:b3d4299f5ca901f3a98adf7374be2785867a2e4bc7a6363420e4a3aaa6ec3912"
+      }
+    }
+  ],
+  "selected_png_bytes_match": true,
+  "decode": {
+    "all_pts_checked": true,
+    "compared_frames": 2463,
+    "min_psnr_avg_db": 41.62,
+    "psnr_stats_sha256": "sha256:4adf40b9028282417094a49adc0d8d34849b7cade609d2e2c91655dcfd903e1c",
+    "reference": "Second independent original render converted to yuv420p vs decoded H.264, presentation order"
+  },
+  "movie": {
+    "path": "gallery/ninja-game/run.mp4",
+    "sha256": "sha256:18151013106042a0d34018bcfc0eed126c8ddea88f0fae9ca6c292b1f4de7957",
+    "frames": 2463,
+    "fps": 60.0,
+    "width": 960,
+    "height": 540,
+    "text": "60 帧/秒，41.05 秒。每条榜单输入对应一帧，保留开场转场，最后一帧触旗。静音。",
+    "proof": {
+      "path": "gallery/ninja-game/movie-proof.json",
+      "sha256": "sha256:1db685771e1c55a668a4e7465be0637d2003024045f4d5c3b9b3f902f8f7035d"
+    }
+  }
+}
