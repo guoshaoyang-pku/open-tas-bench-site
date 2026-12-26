@@ -1,0 +1,375 @@
+{
+  "id": "wobble-rush-3d",
+  "game_id": "ext_js_wobble_rush_3d",
+  "run_file": "submissions/runs/ext_js_wobble_rush_3d_tas_dive_chain_s42.json",
+  "run_sha256": "sha256:be0b8d6d59b7c76b539fdf636db08d2dd398e4f54ca84542bb6494d9104e1a5e",
+  "source": "b395e4a91ebd",
+  "full_commit": "b395e4a91ebdfb829533b1ae6beda244371658a3",
+  "repo": "code-yeongyu/wobble-rush-3d",
+  "license": "MIT",
+  "determinism_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+  "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+  "movie_path": "gallery/wobble-rush-3d/wobble-rush-3d.mp4",
+  "video_sha256": "sha256:5e2046e0470a7b11d1f7778d6132b63fbda6e3fe95abb628131a88a423a1672a",
+  "video_bytes": 486418,
+  "frames": 246,
+  "fps": 60,
+  "duration_s": 4.1,
+  "width": 960,
+  "height": 540,
+  "dimensions": [
+    960,
+    540
+  ],
+  "native_dimensions": [
+    960,
+    540
+  ],
+  "native_hz": 60,
+  "total_ticks": 246,
+  "stride": 1,
+  "first_tick": 1,
+  "last_tick": 246,
+  "text": "原版 960×540 Three.js 0.185.1 Wobble Rush 3D Sunrise Scramble 单人速通（含原版塑料质感材质、PMREM 棚拍光、动态障碍、轨道相机与粒子特效），60 Hz 逐帧采集共 246 帧（60 fps，4.10 秒，第 1–246 步）。6 次飞扑连锁、零坠落零碰撞，4.10 秒冲线。",
+  "timing": "Native 60 Hz (246 ticks), stride 1 -> 60 fps (246 frames, 4.10s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 246,
+  "total_frame_pairs": 246,
+  "png_stream_sha256": "sha256:28924cd3d7d6ed0ac5e4702e45710f1e584c73098058963818326bea26d5afa1",
+  "per_frame_hashes_sha256": "sha256:7bfff895dcb082de6acfa487932db79ffd4feebe8a1d961d7a4c929d90eb4360",
+  "unique_pre_encode_frames": 246,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:6da3fc5966a80b79152ca6832843071aefae95cbb7f9b58b2e23513e8dd8a421"
+    },
+    {
+      "frame_index": 49,
+      "tick": 50,
+      "pts_s": 0.816667,
+      "pre_encode_png_sha256": "sha256:c805d2ee78de415e369be759faeb02630b1870ef0372898ee699e21305f69c5f"
+    },
+    {
+      "frame_index": 98,
+      "tick": 99,
+      "pts_s": 1.633333,
+      "pre_encode_png_sha256": "sha256:35b3371f73f35f29fc91b8d41db360bc8e98394d0a8139db36bebd4c4cfc3c60"
+    },
+    {
+      "frame_index": 147,
+      "tick": 148,
+      "pts_s": 2.45,
+      "pre_encode_png_sha256": "sha256:69e506bda2f892739b1c3d19e422269b2537690b9121f85ef01bc8ae4b2bb220"
+    },
+    {
+      "frame_index": 196,
+      "tick": 197,
+      "pts_s": 3.266667,
+      "pre_encode_png_sha256": "sha256:285b1024d77dd444ceadc326b0e89963f69e3733dbdc0449f1cf9845b933be46"
+    },
+    {
+      "frame_index": 245,
+      "tick": 246,
+      "pts_s": 4.083333,
+      "pre_encode_png_sha256": "sha256:15b5b0238453224791e8a95cf50fbea2e218c84689b0ae12b3bb92c3690b3620"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 3538
+      },
+      {
+        "type": "free",
+        "offset": 3570,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 3578,
+        "size": 482840
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 32,
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 246000,
+      "duration": "4.100000",
+      "nb_frames": "246"
+    },
+    "audio_streams": 0,
+    "frames": 246,
+    "fps": 60.0,
+    "duration_s": 4.1,
+    "strict_decode_ok": true,
+    "bytes": 486418
+  },
+  "renderer": "Original unmodified code-yeongyu/wobble-rush-3d Three.js 0.185.1 WebGLRenderer (createSceneKit, CourseView, LocalRunner, CameraRig, Effects, applyEvents) in offline headless Chromium (SwiftShader).",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio/multiplayer/lobby UI disabled). Seeded Math.random ensures identical particle bursts across dual passes.",
+  "summary": {
+    "ticks": 246,
+    "finished": true,
+    "checkpoint": 5,
+    "position": {
+      "x": 9.16679799022603,
+      "y": 1.8950067472961003,
+      "z": 141.21075778933397
+    }
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+      "frames": 246,
+      "fps": 60,
+      "first_tick": 1,
+      "last_tick": 246,
+      "png_stream_sha256": "sha256:28924cd3d7d6ed0ac5e4702e45710f1e584c73098058963818326bea26d5afa1",
+      "per_frame_hashes_sha256": "sha256:7bfff895dcb082de6acfa487932db79ffd4feebe8a1d961d7a4c929d90eb4360",
+      "unique_pre_encode_frames": 246,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 1,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:6da3fc5966a80b79152ca6832843071aefae95cbb7f9b58b2e23513e8dd8a421"
+        },
+        {
+          "frame_index": 49,
+          "tick": 50,
+          "pts_s": 0.816667,
+          "pre_encode_png_sha256": "sha256:c805d2ee78de415e369be759faeb02630b1870ef0372898ee699e21305f69c5f"
+        },
+        {
+          "frame_index": 98,
+          "tick": 99,
+          "pts_s": 1.633333,
+          "pre_encode_png_sha256": "sha256:35b3371f73f35f29fc91b8d41db360bc8e98394d0a8139db36bebd4c4cfc3c60"
+        },
+        {
+          "frame_index": 147,
+          "tick": 148,
+          "pts_s": 2.45,
+          "pre_encode_png_sha256": "sha256:69e506bda2f892739b1c3d19e422269b2537690b9121f85ef01bc8ae4b2bb220"
+        },
+        {
+          "frame_index": 196,
+          "tick": 197,
+          "pts_s": 3.266667,
+          "pre_encode_png_sha256": "sha256:285b1024d77dd444ceadc326b0e89963f69e3733dbdc0449f1cf9845b933be46"
+        },
+        {
+          "frame_index": 245,
+          "tick": 246,
+          "pts_s": 4.083333,
+          "pre_encode_png_sha256": "sha256:15b5b0238453224791e8a95cf50fbea2e218c84689b0ae12b3bb92c3690b3620"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/wobble-rush-3d/pass0-wobble-rush-3d.mp4",
+      "mp4_bytes": 486418,
+      "mp4_sha256": "sha256:5e2046e0470a7b11d1f7778d6132b63fbda6e3fe95abb628131a88a423a1672a",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "60",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "120",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/wobble-rush-3d/pass0-wobble-rush-3d.mp4"
+      ],
+      "elapsed_s": 15.92,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x11c00828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c00828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c00828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c00828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "ticks": 246,
+        "finished": true,
+        "checkpoint": 5,
+        "position": {
+          "x": 9.16679799022603,
+          "y": 1.8950067472961003,
+          "z": 141.21075778933397
+        }
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:d295abc93964b2ce4dbe918560a4f7bde4eaef58c14a733f29974b6b4cc9c112",
+      "frames": 246,
+      "fps": 60,
+      "first_tick": 1,
+      "last_tick": 246,
+      "png_stream_sha256": "sha256:28924cd3d7d6ed0ac5e4702e45710f1e584c73098058963818326bea26d5afa1",
+      "per_frame_hashes_sha256": "sha256:7bfff895dcb082de6acfa487932db79ffd4feebe8a1d961d7a4c929d90eb4360",
+      "unique_pre_encode_frames": 246,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 1,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:6da3fc5966a80b79152ca6832843071aefae95cbb7f9b58b2e23513e8dd8a421"
+        },
+        {
+          "frame_index": 49,
+          "tick": 50,
+          "pts_s": 0.816667,
+          "pre_encode_png_sha256": "sha256:c805d2ee78de415e369be759faeb02630b1870ef0372898ee699e21305f69c5f"
+        },
+        {
+          "frame_index": 98,
+          "tick": 99,
+          "pts_s": 1.633333,
+          "pre_encode_png_sha256": "sha256:35b3371f73f35f29fc91b8d41db360bc8e98394d0a8139db36bebd4c4cfc3c60"
+        },
+        {
+          "frame_index": 147,
+          "tick": 148,
+          "pts_s": 2.45,
+          "pre_encode_png_sha256": "sha256:69e506bda2f892739b1c3d19e422269b2537690b9121f85ef01bc8ae4b2bb220"
+        },
+        {
+          "frame_index": 196,
+          "tick": 197,
+          "pts_s": 3.266667,
+          "pre_encode_png_sha256": "sha256:285b1024d77dd444ceadc326b0e89963f69e3733dbdc0449f1cf9845b933be46"
+        },
+        {
+          "frame_index": 245,
+          "tick": 246,
+          "pts_s": 4.083333,
+          "pre_encode_png_sha256": "sha256:15b5b0238453224791e8a95cf50fbea2e218c84689b0ae12b3bb92c3690b3620"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/wobble-rush-3d/pass1-wobble-rush-3d.mp4",
+      "mp4_bytes": 486418,
+      "mp4_sha256": "sha256:5e2046e0470a7b11d1f7778d6132b63fbda6e3fe95abb628131a88a423a1672a",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "60",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "120",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/wobble-rush-3d/pass1-wobble-rush-3d.mp4"
+      ],
+      "elapsed_s": 15.57,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x10400828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400828a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "ticks": 246,
+        "finished": true,
+        "checkpoint": 5,
+        "position": {
+          "x": 9.16679799022603,
+          "y": 1.8950067472961003,
+          "z": 141.21075778933397
+        }
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

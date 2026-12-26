@@ -1,0 +1,370 @@
+{
+  "id": "pirate-cup",
+  "game_id": "ext_js_pirate_cup",
+  "run_file": "submissions/runs/ext_js_pirate_cup_tas_beam_flog_seed42.json",
+  "run_sha256": "sha256:cf7f93811c01c09e1a3e16ab07682cc742628456093f5019099ddd0be5b092b4",
+  "source": "989fb7bbd40c",
+  "full_commit": "989fb7bbd40c709fbb59e6371ace3e4695c5fb69",
+  "repo": "mbutler/pirate-cup",
+  "license": "MIT",
+  "determinism_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+  "observed_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+  "movie_path": "gallery/pirate-cup/pirate-cup.mp4",
+  "video_sha256": "sha256:da7a0c43efd64d4d93288628804c4df0f82c67d4580bb7e827af1372532da654",
+  "video_bytes": 1967039,
+  "frames": 383,
+  "fps": 10,
+  "duration_s": 38.3,
+  "width": 1280,
+  "height": 480,
+  "dimensions": [
+    1280,
+    480
+  ],
+  "native_dimensions": [
+    1920,
+    720
+  ],
+  "native_hz": 1,
+  "total_ticks": 382,
+  "stride": 1,
+  "first_tick": 0,
+  "last_tick": 382,
+  "text": "原版 1920×720 Phaser 4.0.0 Pirate Cup 棋盘（Lanczos 缩放至 1280×480，含原版 Tiled 海岛地图、礁石、航速标号与四色海盗船精灵），完整呈现 seed 42 四船三圈赛初始状态及全部 382 次全场动作共 383 帧（10 fps，38.30 秒）。红船 147 步玩家决策 8 回合零战损夺冠。",
+  "timing": "Native 1 Hz (382 ticks), stride 1 -> 10 fps (383 frames, 38.30s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 383,
+  "total_frame_pairs": 383,
+  "png_stream_sha256": "sha256:6c221b2d13ca01780e8fe2a064a7728fd6ec20babb9dafbba9791e9e116d21e6",
+  "per_frame_hashes_sha256": "sha256:d8ec8e727750fd0f57c2698473eb9047edd1c3d9a78bc4c1afd06d54dd265f75",
+  "unique_pre_encode_frames": 303,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 0,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:448e80b31124519f281186b872d775fe6a89542c6e3270fcc9d4ff454a7d1707"
+    },
+    {
+      "frame_index": 76,
+      "tick": 76,
+      "pts_s": 7.6,
+      "pre_encode_png_sha256": "sha256:f635b3d24584b9546a9eb64ea51519db1e40cd808546b2234cc182cce434d209"
+    },
+    {
+      "frame_index": 153,
+      "tick": 153,
+      "pts_s": 15.3,
+      "pre_encode_png_sha256": "sha256:2980eb1522ab63cd45bf5d6965c64bc7b09c29da234a9a61290d2060712c9351"
+    },
+    {
+      "frame_index": 229,
+      "tick": 229,
+      "pts_s": 22.9,
+      "pre_encode_png_sha256": "sha256:4448261e41fa9fe28eadc627e10537657acae632fbe89f9bf24db09dc374f003"
+    },
+    {
+      "frame_index": 306,
+      "tick": 306,
+      "pts_s": 30.6,
+      "pre_encode_png_sha256": "sha256:4d0249b950da57761a0162694e94d62a91adbca3b2a284f781fa6840bd630fcd"
+    },
+    {
+      "frame_index": 382,
+      "tick": 382,
+      "pts_s": 38.2,
+      "pre_encode_png_sha256": "sha256:5e61277e192028b8bbf03d6dba1712f081e3fd12bcddc50de9cf14cfde1e4794"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 5345
+      },
+      {
+        "type": "free",
+        "offset": 5377,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 5385,
+        "size": 1961654
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 480,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "10/1",
+      "avg_frame_rate": "10/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 2298000,
+      "duration": "38.300000",
+      "nb_frames": "383"
+    },
+    "audio_streams": 0,
+    "frames": 383,
+    "fps": 10.0,
+    "duration_s": 38.3,
+    "strict_decode_ok": true,
+    "bytes": 1967039
+  },
+  "renderer": "Original unmodified mbutler/pirate-cup Phaser 4.0.0 CANVAS Race.drawTrack and RaceBoard (tilemap, islands, reefs, safe-speed markers, ship spritesheets) driven by unmodified src/core reducer in offline headless Chromium.",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio omitted). Shows discrete post-action board states at 10 fps without tween interpolation.",
+  "summary": {
+    "phase": "finished",
+    "turn": 9,
+    "winnerId": "player-1",
+    "totalGameActions": 382,
+    "totalEvents": 669,
+    "rngCalls": 195,
+    "p1Idx": 147
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 1280,
+      "height": 480,
+      "native_width": 1920,
+      "native_height": 720,
+      "observed_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+      "frames": 383,
+      "fps": 10,
+      "first_tick": 0,
+      "last_tick": 382,
+      "png_stream_sha256": "sha256:6c221b2d13ca01780e8fe2a064a7728fd6ec20babb9dafbba9791e9e116d21e6",
+      "per_frame_hashes_sha256": "sha256:d8ec8e727750fd0f57c2698473eb9047edd1c3d9a78bc4c1afd06d54dd265f75",
+      "unique_pre_encode_frames": 303,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 0,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:448e80b31124519f281186b872d775fe6a89542c6e3270fcc9d4ff454a7d1707"
+        },
+        {
+          "frame_index": 76,
+          "tick": 76,
+          "pts_s": 7.6,
+          "pre_encode_png_sha256": "sha256:f635b3d24584b9546a9eb64ea51519db1e40cd808546b2234cc182cce434d209"
+        },
+        {
+          "frame_index": 153,
+          "tick": 153,
+          "pts_s": 15.3,
+          "pre_encode_png_sha256": "sha256:2980eb1522ab63cd45bf5d6965c64bc7b09c29da234a9a61290d2060712c9351"
+        },
+        {
+          "frame_index": 229,
+          "tick": 229,
+          "pts_s": 22.9,
+          "pre_encode_png_sha256": "sha256:4448261e41fa9fe28eadc627e10537657acae632fbe89f9bf24db09dc374f003"
+        },
+        {
+          "frame_index": 306,
+          "tick": 306,
+          "pts_s": 30.6,
+          "pre_encode_png_sha256": "sha256:4d0249b950da57761a0162694e94d62a91adbca3b2a284f781fa6840bd630fcd"
+        },
+        {
+          "frame_index": 382,
+          "tick": 382,
+          "pts_s": 38.2,
+          "pre_encode_png_sha256": "sha256:5e61277e192028b8bbf03d6dba1712f081e3fd12bcddc50de9cf14cfde1e4794"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pirate-cup/pass0-pirate-cup.mp4",
+      "mp4_bytes": 1967039,
+      "mp4_sha256": "sha256:da7a0c43efd64d4d93288628804c4df0f82c67d4580bb7e827af1372532da654",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "10",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-vf",
+        "scale=1280:480:flags=lanczos",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "20",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pirate-cup/pass0-pirate-cup.mp4"
+      ],
+      "elapsed_s": 61.92,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x12400829600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "summary": {
+        "phase": "finished",
+        "turn": 9,
+        "winnerId": "player-1",
+        "totalGameActions": 382,
+        "totalEvents": 669,
+        "rngCalls": 195,
+        "p1Idx": 147
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 1280,
+      "height": 480,
+      "native_width": 1920,
+      "native_height": 720,
+      "observed_hash": "sha256:4bb520a0a15c401b4526e14b19188d8277de00c2fe56836926d78cbc551afe86",
+      "frames": 383,
+      "fps": 10,
+      "first_tick": 0,
+      "last_tick": 382,
+      "png_stream_sha256": "sha256:6c221b2d13ca01780e8fe2a064a7728fd6ec20babb9dafbba9791e9e116d21e6",
+      "per_frame_hashes_sha256": "sha256:d8ec8e727750fd0f57c2698473eb9047edd1c3d9a78bc4c1afd06d54dd265f75",
+      "unique_pre_encode_frames": 303,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 0,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:448e80b31124519f281186b872d775fe6a89542c6e3270fcc9d4ff454a7d1707"
+        },
+        {
+          "frame_index": 76,
+          "tick": 76,
+          "pts_s": 7.6,
+          "pre_encode_png_sha256": "sha256:f635b3d24584b9546a9eb64ea51519db1e40cd808546b2234cc182cce434d209"
+        },
+        {
+          "frame_index": 153,
+          "tick": 153,
+          "pts_s": 15.3,
+          "pre_encode_png_sha256": "sha256:2980eb1522ab63cd45bf5d6965c64bc7b09c29da234a9a61290d2060712c9351"
+        },
+        {
+          "frame_index": 229,
+          "tick": 229,
+          "pts_s": 22.9,
+          "pre_encode_png_sha256": "sha256:4448261e41fa9fe28eadc627e10537657acae632fbe89f9bf24db09dc374f003"
+        },
+        {
+          "frame_index": 306,
+          "tick": 306,
+          "pts_s": 30.6,
+          "pre_encode_png_sha256": "sha256:4d0249b950da57761a0162694e94d62a91adbca3b2a284f781fa6840bd630fcd"
+        },
+        {
+          "frame_index": 382,
+          "tick": 382,
+          "pts_s": 38.2,
+          "pre_encode_png_sha256": "sha256:5e61277e192028b8bbf03d6dba1712f081e3fd12bcddc50de9cf14cfde1e4794"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pirate-cup/pass1-pirate-cup.mp4",
+      "mp4_bytes": 1967039,
+      "mp4_sha256": "sha256:da7a0c43efd64d4d93288628804c4df0f82c67d4580bb7e827af1372532da654",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "10",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-vf",
+        "scale=1280:480:flags=lanczos",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "20",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pirate-cup/pass1-pirate-cup.mp4"
+      ],
+      "elapsed_s": 59.22,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x12c00829600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "summary": {
+        "phase": "finished",
+        "turn": 9,
+        "winnerId": "player-1",
+        "totalGameActions": 382,
+        "totalEvents": 669,
+        "rngCalls": 195,
+        "p1Idx": 147
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

@@ -1,0 +1,415 @@
+{
+  "id": "luna-adventures",
+  "game_id": "ext_js_luna_adventures",
+  "run_file": "submissions/runs/ext_js_luna_adventures_tas_v2_seed42.json",
+  "run_sha256": "sha256:d3367e183a32907feb394098d02602f0f02a6ac609db340731ef72c8483291b2",
+  "source": "b4b2ac0baea5f7cb10ca792c9530ee1135616b78",
+  "full_commit": "b4b2ac0baea5f7cb10ca792c9530ee1135616b78",
+  "repo": "xnt/luna-adventures",
+  "license": "MIT",
+  "determinism_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+  "observed_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+  "movie_path": "gallery/luna-adventures/luna-adventures.mp4",
+  "video_sha256": "sha256:678c95771c4e9fe8a374c1cd0f71f3f2cc8106f0cb1141e1171f109e520a8a63",
+  "video_bytes": 4145497,
+  "frames": 894,
+  "fps": 20,
+  "duration_s": 44.7,
+  "width": 960,
+  "height": 540,
+  "dimensions": [
+    960,
+    540
+  ],
+  "native_dimensions": [
+    960,
+    540
+  ],
+  "native_hz": 60,
+  "total_ticks": 2682,
+  "stride": 3,
+  "first_tick": 3,
+  "last_tick": 2682,
+  "text": "原版 960×540 Phaser 3.90.0 CANVAS LunaScene（seed 42 Matrix 主题，榜单适配器计算物理碰撞与胜负、原版场景同步显示角色/敌人/道具/进度条与无敌星光环），60 Hz 每 3 步采样 1 帧共 894 帧（20 fps，44.70 秒，第 3–2,682 步）。保留 source_grade: divergent 披露（独立直接推进 Phaser 第 1,093 步掉坑）。",
+  "timing": "Native 60 Hz (2682 ticks), stride 3 -> 20 fps (894 frames, 44.70s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 894,
+  "total_frame_pairs": 894,
+  "png_stream_sha256": "sha256:e23e70af05b8c28c41756f64c377062b48f9bfda3cfde6ae0034d355388ec9fd",
+  "per_frame_hashes_sha256": "sha256:d86fbcd42ea637d9ebee84b6a8a7da77ea0aec4069c8d9f59fd58dd7b2d14145",
+  "unique_pre_encode_frames": 894,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 3,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:7413bbcb882395db540070a549d282c684c2dfa82b766f75414fe388973799cb"
+    },
+    {
+      "frame_index": 179,
+      "tick": 540,
+      "pts_s": 8.95,
+      "pre_encode_png_sha256": "sha256:4f5111583f8c5a0057a2bd1cdb44c497977670e281795c38fc94063babbfff31"
+    },
+    {
+      "frame_index": 357,
+      "tick": 1074,
+      "pts_s": 17.85,
+      "pre_encode_png_sha256": "sha256:91092a9f420faace04c506cf08df17a5825c274d7dbe61a156ba3658d468d66a"
+    },
+    {
+      "frame_index": 536,
+      "tick": 1611,
+      "pts_s": 26.8,
+      "pre_encode_png_sha256": "sha256:d4caa76a63088a793487eaea68843fb7fca712bae5c849b0411fe5ab8177d2c5"
+    },
+    {
+      "frame_index": 714,
+      "tick": 2145,
+      "pts_s": 35.7,
+      "pre_encode_png_sha256": "sha256:aaedd9a153265c0d46bddf63ee024d6caf2c3d47d48ee4eef471d1c5284eee6c"
+    },
+    {
+      "frame_index": 893,
+      "tick": 2682,
+      "pts_s": 44.65,
+      "pre_encode_png_sha256": "sha256:4ff22da11ff967ee8dfe1333d37bbfabd849e678cd7ef297f6bfbeeb34796c89"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 10038
+      },
+      {
+        "type": "free",
+        "offset": 10070,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 10078,
+        "size": 4135419
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 2682000,
+      "duration": "44.700000",
+      "nb_frames": "894"
+    },
+    "audio_streams": 0,
+    "frames": 894,
+    "fps": 20.0,
+    "duration_s": 44.7,
+    "strict_decode_ok": true,
+    "bytes": 4145497
+  },
+  "renderer": "Original unmodified xnt/luna-adventures Phaser 3.90.0 CANVAS LunaScene rendering states computed by unmodified leaderboard adapter (harness/adapters/ext_js_luna_adventures/adapter.mjs) in offline headless Chromium.",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio disabled). Preserves honest source_grade == 'divergent' disclosure: leaderboard adapter computes physics/win while unmodified LunaScene renders the exact trajectory (direct standalone Phaser Arcade replay diverges on tick 1 and falls into pit at tick 1,093).",
+  "summary": {
+    "won": true,
+    "is_ended": true,
+    "end_reason": "won",
+    "ticks": 2682,
+    "seconds": 44.7,
+    "progress": 0.999714,
+    "max_x": 15275.67,
+    "final_x": 15275.67,
+    "final_y": 378,
+    "hp_remaining": 3,
+    "deaths": 0,
+    "damage_taken": 0,
+    "jumps": 32,
+    "items_collected": 12,
+    "food_collected": 8,
+    "drumsticks_collected": 4,
+    "total_items": 18,
+    "foes_defeated": 14,
+    "cats_stomped": 11,
+    "star_kills": 3,
+    "total_foes": 32,
+    "score": 3500
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+      "frames": 894,
+      "fps": 20,
+      "first_tick": 3,
+      "last_tick": 2682,
+      "png_stream_sha256": "sha256:e23e70af05b8c28c41756f64c377062b48f9bfda3cfde6ae0034d355388ec9fd",
+      "per_frame_hashes_sha256": "sha256:d86fbcd42ea637d9ebee84b6a8a7da77ea0aec4069c8d9f59fd58dd7b2d14145",
+      "unique_pre_encode_frames": 894,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 3,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:7413bbcb882395db540070a549d282c684c2dfa82b766f75414fe388973799cb"
+        },
+        {
+          "frame_index": 179,
+          "tick": 540,
+          "pts_s": 8.95,
+          "pre_encode_png_sha256": "sha256:4f5111583f8c5a0057a2bd1cdb44c497977670e281795c38fc94063babbfff31"
+        },
+        {
+          "frame_index": 357,
+          "tick": 1074,
+          "pts_s": 17.85,
+          "pre_encode_png_sha256": "sha256:91092a9f420faace04c506cf08df17a5825c274d7dbe61a156ba3658d468d66a"
+        },
+        {
+          "frame_index": 536,
+          "tick": 1611,
+          "pts_s": 26.8,
+          "pre_encode_png_sha256": "sha256:d4caa76a63088a793487eaea68843fb7fca712bae5c849b0411fe5ab8177d2c5"
+        },
+        {
+          "frame_index": 714,
+          "tick": 2145,
+          "pts_s": 35.7,
+          "pre_encode_png_sha256": "sha256:aaedd9a153265c0d46bddf63ee024d6caf2c3d47d48ee4eef471d1c5284eee6c"
+        },
+        {
+          "frame_index": 893,
+          "tick": 2682,
+          "pts_s": 44.65,
+          "pre_encode_png_sha256": "sha256:4ff22da11ff967ee8dfe1333d37bbfabd849e678cd7ef297f6bfbeeb34796c89"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/luna-adventures/pass0-luna-adventures.mp4",
+      "mp4_bytes": 4145497,
+      "mp4_sha256": "sha256:678c95771c4e9fe8a374c1cd0f71f3f2cc8106f0cb1141e1171f109e520a8a63",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "20",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "40",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/luna-adventures/pass0-luna-adventures.mp4"
+      ],
+      "elapsed_s": 10.89,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x11400829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "summary": {
+        "won": true,
+        "is_ended": true,
+        "end_reason": "won",
+        "ticks": 2682,
+        "seconds": 44.7,
+        "progress": 0.999714,
+        "max_x": 15275.67,
+        "final_x": 15275.67,
+        "final_y": 378,
+        "hp_remaining": 3,
+        "deaths": 0,
+        "damage_taken": 0,
+        "jumps": 32,
+        "items_collected": 12,
+        "food_collected": 8,
+        "drumsticks_collected": 4,
+        "total_items": 18,
+        "foes_defeated": 14,
+        "cats_stomped": 11,
+        "star_kills": 3,
+        "total_foes": 32,
+        "score": 3500
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:7d0cec18eee099ed6eec1aa9cdfcdd7b154a46cf2fbae4f3435cf16eed2b4b37",
+      "frames": 894,
+      "fps": 20,
+      "first_tick": 3,
+      "last_tick": 2682,
+      "png_stream_sha256": "sha256:e23e70af05b8c28c41756f64c377062b48f9bfda3cfde6ae0034d355388ec9fd",
+      "per_frame_hashes_sha256": "sha256:d86fbcd42ea637d9ebee84b6a8a7da77ea0aec4069c8d9f59fd58dd7b2d14145",
+      "unique_pre_encode_frames": 894,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 3,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:7413bbcb882395db540070a549d282c684c2dfa82b766f75414fe388973799cb"
+        },
+        {
+          "frame_index": 179,
+          "tick": 540,
+          "pts_s": 8.95,
+          "pre_encode_png_sha256": "sha256:4f5111583f8c5a0057a2bd1cdb44c497977670e281795c38fc94063babbfff31"
+        },
+        {
+          "frame_index": 357,
+          "tick": 1074,
+          "pts_s": 17.85,
+          "pre_encode_png_sha256": "sha256:91092a9f420faace04c506cf08df17a5825c274d7dbe61a156ba3658d468d66a"
+        },
+        {
+          "frame_index": 536,
+          "tick": 1611,
+          "pts_s": 26.8,
+          "pre_encode_png_sha256": "sha256:d4caa76a63088a793487eaea68843fb7fca712bae5c849b0411fe5ab8177d2c5"
+        },
+        {
+          "frame_index": 714,
+          "tick": 2145,
+          "pts_s": 35.7,
+          "pre_encode_png_sha256": "sha256:aaedd9a153265c0d46bddf63ee024d6caf2c3d47d48ee4eef471d1c5284eee6c"
+        },
+        {
+          "frame_index": 893,
+          "tick": 2682,
+          "pts_s": 44.65,
+          "pre_encode_png_sha256": "sha256:4ff22da11ff967ee8dfe1333d37bbfabd849e678cd7ef297f6bfbeeb34796c89"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/luna-adventures/pass1-luna-adventures.mp4",
+      "mp4_bytes": 4145497,
+      "mp4_sha256": "sha256:678c95771c4e9fe8a374c1cd0f71f3f2cc8106f0cb1141e1171f109e520a8a63",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "20",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "40",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/luna-adventures/pass1-luna-adventures.mp4"
+      ],
+      "elapsed_s": 10.89,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x12c00829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "summary": {
+        "won": true,
+        "is_ended": true,
+        "end_reason": "won",
+        "ticks": 2682,
+        "seconds": 44.7,
+        "progress": 0.999714,
+        "max_x": 15275.67,
+        "final_x": 15275.67,
+        "final_y": 378,
+        "hp_remaining": 3,
+        "deaths": 0,
+        "damage_taken": 0,
+        "jumps": 32,
+        "items_collected": 12,
+        "food_collected": 8,
+        "drumsticks_collected": 4,
+        "total_items": 18,
+        "foes_defeated": 14,
+        "cats_stomped": 11,
+        "star_kills": 3,
+        "total_foes": 32,
+        "score": 3500
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4",
+  "source_grade_disclosure": {
+    "source_grade": "divergent",
+    "note": "Leaderboard adapter computes physics and win/loss; unmodified Phaser LunaScene renders those states. Direct standalone Phaser replay diverges on tick 1 and falls into pit at tick 1,093."
+  }
+}

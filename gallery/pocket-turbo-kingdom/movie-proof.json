@@ -1,0 +1,422 @@
+{
+  "id": "pocket-turbo-kingdom",
+  "game_id": "ext_js_pocket_turbo_kingdom",
+  "run_file": "submissions/runs/ext_js_pocket_turbo_kingdom_valley_time_lumi_3lap_tas_v4_seed42.json",
+  "run_sha256": "sha256:b03d3fc4bce8aaede4ead61b4a2e4a363d8fe90e3bc771a4ac8f705e6b8c9a3a",
+  "source": "f1dadd1434cf",
+  "full_commit": "f1dadd1434cff7324f14914147f6b27162a4ca1a",
+  "repo": "zhangxiaohe-2016/pocket-turbo-kingdom",
+  "license": "MIT",
+  "determinism_hash": "sha256:dc68bca71969329d27ee10f4c7545450e142ece106b06fbb74de3e66f4cc7b28",
+  "observed_hash": "sha256:dc68bca71969329d27ee10f4c7545450e142ece106b06fbb74de3e66f4cc7b28",
+  "movie_path": "gallery/pocket-turbo-kingdom/pocket-turbo-kingdom.mp4",
+  "video_sha256": "sha256:53cf8c60af4ab204fe594e9dfd5cc9f779a476216dccc99d0f77127c4a881f40",
+  "video_bytes": 3712793,
+  "frames": 1002,
+  "fps": 20,
+  "duration_s": 50.1,
+  "width": 854,
+  "height": 480,
+  "dimensions": [
+    854,
+    480
+  ],
+  "native_dimensions": [
+    854,
+    480
+  ],
+  "native_hz": 60,
+  "total_ticks": 3004,
+  "stride": 3,
+  "first_tick": 3,
+  "last_tick": 3004,
+  "text": "原版 854×480 Three.js 0.174.0 + Rapier3D 0.17.3 WASM 发条蘑菇山谷三圈计时赛（露米 Lumi，低画质，含追车镜头、特效与原版 HUD），先稳定 80 步并倒计时 217 步后，60 Hz 每 3 步采样 1 帧共 1,002 帧（20 fps，50.10 秒，第 3–3,004 步）。零复位完成三圈，79 次加速、14 次空中特技，完赛 50.07 秒。",
+  "timing": "Native 60 Hz (3004 ticks), stride 3 -> 20 fps (1002 frames, 50.10s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1002,
+  "total_frame_pairs": 1002,
+  "png_stream_sha256": "sha256:3e2c07df0e72f29b5702ddc76690bd9b64c8c26a4282fa5722dd6188d78fbb97",
+  "per_frame_hashes_sha256": "sha256:a78f7e0d88782d7b9c791d5d11ad0c69fd545adfa1cc454234a1503be8f133a7",
+  "unique_pre_encode_frames": 1002,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 3,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:b6da761c6c51bae116b7f4785d5537e4813d9bcea5cb2e3d8a6fb718e28c83e5"
+    },
+    {
+      "frame_index": 200,
+      "tick": 603,
+      "pts_s": 10.0,
+      "pre_encode_png_sha256": "sha256:ffcccb761b328cebb4f1de6e7b8aa6b9e6df9386f5ada12d7c467e952f5b2c26"
+    },
+    {
+      "frame_index": 400,
+      "tick": 1203,
+      "pts_s": 20.0,
+      "pre_encode_png_sha256": "sha256:07aa8ffc5fbbc26c1792f2850f136b607b2009833d02b67d0e50bc85f48a50c9"
+    },
+    {
+      "frame_index": 601,
+      "tick": 1806,
+      "pts_s": 30.05,
+      "pre_encode_png_sha256": "sha256:690fca52c0a6fee96e1d0ea341d927bc57fbd6cdab5fd8bb14f7c811bfebfea6"
+    },
+    {
+      "frame_index": 801,
+      "tick": 2406,
+      "pts_s": 40.05,
+      "pre_encode_png_sha256": "sha256:667d2748cf41e6690a9cb2b928d6ea10bd27f2c74d5045181bca7eb14019374e"
+    },
+    {
+      "frame_index": 1001,
+      "tick": 3004,
+      "pts_s": 50.05,
+      "pre_encode_png_sha256": "sha256:9f4e3e2d71d9933f0fd28de59647bbe198e45956e79fb027790e0cde71f740d2"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 12518
+      },
+      {
+        "type": "free",
+        "offset": 12550,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 12558,
+        "size": 3700235
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 30,
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 3006000,
+      "duration": "50.100000",
+      "nb_frames": "1002"
+    },
+    "audio_streams": 0,
+    "frames": 1002,
+    "fps": 20.0,
+    "duration_s": 50.1,
+    "strict_decode_ok": true,
+    "bytes": 3712793
+  },
+  "renderer": "Original unmodified zhangxiaohe-2016/pocket-turbo-kingdom Three.js 0.174.0 + @dimforge/rapier3d-compat 0.17.3 WASM Track, KartPhysics, ChaseCamera, Effects, and HUD (low quality) in offline headless Chromium (SwiftShader).",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio aborted). Follows exact adapter protocol: 80 settle ticks + 217 countdown ticks prior to 3,004 recorded race inputs.",
+  "summary": {
+    "finished": true,
+    "finishTime": 50.066667,
+    "lap": 3,
+    "lapTimes": [
+      17.65,
+      16.316667,
+      16.1
+    ],
+    "lastCheckpoint": 0,
+    "progress": 3.000208,
+    "pos": [
+      0.445511,
+      0.761451,
+      58.347408
+    ],
+    "yaw": 20.562926,
+    "speed": 38.840644,
+    "frames": 3004,
+    "resets": 0,
+    "elapsed": 50.066667,
+    "maxAir": 1,
+    "boostCount": 79,
+    "trickCount": 14
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 854,
+      "height": 480,
+      "native_width": 854,
+      "native_height": 480,
+      "observed_hash": "sha256:dc68bca71969329d27ee10f4c7545450e142ece106b06fbb74de3e66f4cc7b28",
+      "frames": 1002,
+      "fps": 20,
+      "first_tick": 3,
+      "last_tick": 3004,
+      "png_stream_sha256": "sha256:3e2c07df0e72f29b5702ddc76690bd9b64c8c26a4282fa5722dd6188d78fbb97",
+      "per_frame_hashes_sha256": "sha256:a78f7e0d88782d7b9c791d5d11ad0c69fd545adfa1cc454234a1503be8f133a7",
+      "unique_pre_encode_frames": 1002,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 3,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:b6da761c6c51bae116b7f4785d5537e4813d9bcea5cb2e3d8a6fb718e28c83e5"
+        },
+        {
+          "frame_index": 200,
+          "tick": 603,
+          "pts_s": 10.0,
+          "pre_encode_png_sha256": "sha256:ffcccb761b328cebb4f1de6e7b8aa6b9e6df9386f5ada12d7c467e952f5b2c26"
+        },
+        {
+          "frame_index": 400,
+          "tick": 1203,
+          "pts_s": 20.0,
+          "pre_encode_png_sha256": "sha256:07aa8ffc5fbbc26c1792f2850f136b607b2009833d02b67d0e50bc85f48a50c9"
+        },
+        {
+          "frame_index": 601,
+          "tick": 1806,
+          "pts_s": 30.05,
+          "pre_encode_png_sha256": "sha256:690fca52c0a6fee96e1d0ea341d927bc57fbd6cdab5fd8bb14f7c811bfebfea6"
+        },
+        {
+          "frame_index": 801,
+          "tick": 2406,
+          "pts_s": 40.05,
+          "pre_encode_png_sha256": "sha256:667d2748cf41e6690a9cb2b928d6ea10bd27f2c74d5045181bca7eb14019374e"
+        },
+        {
+          "frame_index": 1001,
+          "tick": 3004,
+          "pts_s": 50.05,
+          "pre_encode_png_sha256": "sha256:9f4e3e2d71d9933f0fd28de59647bbe198e45956e79fb027790e0cde71f740d2"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pocket-turbo-kingdom/pass0-pocket-turbo-kingdom.mp4",
+      "mp4_bytes": 3712793,
+      "mp4_sha256": "sha256:53cf8c60af4ab204fe594e9dfd5cc9f779a476216dccc99d0f77127c4a881f40",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "20",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "28",
+        "-g",
+        "40",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pocket-turbo-kingdom/pass0-pocket-turbo-kingdom.mp4"
+      ],
+      "elapsed_s": 127.63,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "using deprecated parameters for the initialization function; pass a single object instead",
+        "[.WebGL-0x12400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x12400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x12400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x12400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "finished": true,
+        "finishTime": 50.066667,
+        "lap": 3,
+        "lapTimes": [
+          17.65,
+          16.316667,
+          16.1
+        ],
+        "lastCheckpoint": 0,
+        "progress": 3.000208,
+        "pos": [
+          0.445511,
+          0.761451,
+          58.347408
+        ],
+        "yaw": 20.562926,
+        "speed": 38.840644,
+        "frames": 3004,
+        "resets": 0,
+        "elapsed": 50.066667,
+        "maxAir": 1,
+        "boostCount": 79,
+        "trickCount": 14
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 854,
+      "height": 480,
+      "native_width": 854,
+      "native_height": 480,
+      "observed_hash": "sha256:dc68bca71969329d27ee10f4c7545450e142ece106b06fbb74de3e66f4cc7b28",
+      "frames": 1002,
+      "fps": 20,
+      "first_tick": 3,
+      "last_tick": 3004,
+      "png_stream_sha256": "sha256:3e2c07df0e72f29b5702ddc76690bd9b64c8c26a4282fa5722dd6188d78fbb97",
+      "per_frame_hashes_sha256": "sha256:a78f7e0d88782d7b9c791d5d11ad0c69fd545adfa1cc454234a1503be8f133a7",
+      "unique_pre_encode_frames": 1002,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 3,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:b6da761c6c51bae116b7f4785d5537e4813d9bcea5cb2e3d8a6fb718e28c83e5"
+        },
+        {
+          "frame_index": 200,
+          "tick": 603,
+          "pts_s": 10.0,
+          "pre_encode_png_sha256": "sha256:ffcccb761b328cebb4f1de6e7b8aa6b9e6df9386f5ada12d7c467e952f5b2c26"
+        },
+        {
+          "frame_index": 400,
+          "tick": 1203,
+          "pts_s": 20.0,
+          "pre_encode_png_sha256": "sha256:07aa8ffc5fbbc26c1792f2850f136b607b2009833d02b67d0e50bc85f48a50c9"
+        },
+        {
+          "frame_index": 601,
+          "tick": 1806,
+          "pts_s": 30.05,
+          "pre_encode_png_sha256": "sha256:690fca52c0a6fee96e1d0ea341d927bc57fbd6cdab5fd8bb14f7c811bfebfea6"
+        },
+        {
+          "frame_index": 801,
+          "tick": 2406,
+          "pts_s": 40.05,
+          "pre_encode_png_sha256": "sha256:667d2748cf41e6690a9cb2b928d6ea10bd27f2c74d5045181bca7eb14019374e"
+        },
+        {
+          "frame_index": 1001,
+          "tick": 3004,
+          "pts_s": 50.05,
+          "pre_encode_png_sha256": "sha256:9f4e3e2d71d9933f0fd28de59647bbe198e45956e79fb027790e0cde71f740d2"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pocket-turbo-kingdom/pass1-pocket-turbo-kingdom.mp4",
+      "mp4_bytes": 3712793,
+      "mp4_sha256": "sha256:53cf8c60af4ab204fe594e9dfd5cc9f779a476216dccc99d0f77127c4a881f40",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "20",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "28",
+        "-g",
+        "40",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/pocket-turbo-kingdom/pass1-pocket-turbo-kingdom.mp4"
+      ],
+      "elapsed_s": 149.16,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "using deprecated parameters for the initialization function; pass a single object instead",
+        "[.WebGL-0x10400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400827200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "finished": true,
+        "finishTime": 50.066667,
+        "lap": 3,
+        "lapTimes": [
+          17.65,
+          16.316667,
+          16.1
+        ],
+        "lastCheckpoint": 0,
+        "progress": 3.000208,
+        "pos": [
+          0.445511,
+          0.761451,
+          58.347408
+        ],
+        "yaw": 20.562926,
+        "speed": 38.840644,
+        "frames": 3004,
+        "resets": 0,
+        "elapsed": 50.066667,
+        "maxAir": 1,
+        "boostCount": 79,
+        "trickCount": 14
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

@@ -1,0 +1,417 @@
+{
+  "id": "neuro-racer-lab",
+  "game_id": "ext_js_neuro_racer_lab",
+  "run_file": "submissions/runs/ext_js_neuro_racer_lab_tas_technical_seed0.json",
+  "run_sha256": "sha256:ff7d196c1101523206c318ea8db49a9c45af5342ea26ca820469f4e454510d24",
+  "source": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "full_commit": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "repo": "Blizzeq/neuro-racer-lab",
+  "license": "MIT",
+  "determinism_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+  "observed_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+  "movie_path": "gallery/neuro-racer-lab/neuro-racer-lab.mp4",
+  "video_sha256": "sha256:244ccd637b116d69595f520eeef655893e0d68b99a4254ceffb88562f18af6bd",
+  "video_bytes": 788508,
+  "frames": 313,
+  "fps": 30,
+  "duration_s": 10.433333,
+  "width": 960,
+  "height": 540,
+  "dimensions": [
+    960,
+    540
+  ],
+  "native_dimensions": [
+    960,
+    540
+  ],
+  "native_hz": 60,
+  "total_ticks": 626,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 626,
+  "text": "原版 960×540 Phaser 3.90.0 CANVAS RacerScene 技术赛道单圈回放（含激光测距射线、轨迹线、起终点门与跟车视角），60 Hz 每 2 步采样 1 帧共 313 帧（30 fps，10.43 秒，第 2–626 步）。零碰撞完赛，适应度 25,887.90，第 626 步冲线。",
+  "timing": "Native 60 Hz (626 ticks), stride 2 -> 30 fps (313 frames, 10.43s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 313,
+  "total_frame_pairs": 313,
+  "png_stream_sha256": "sha256:8a458c50fe76f07aa6991d56d356b4ab8c2c211e3b21c1cd3b66ed7d7157d0c5",
+  "per_frame_hashes_sha256": "sha256:a17cc0d9b0f2a0cca8839e828d1a7ee3906281411dc213597ed317b1c1585cc3",
+  "unique_pre_encode_frames": 313,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:6a0a46fbf07cd1b97a4824437630d382f6c5f68c6a5eab4c3495771c40d40e2b"
+    },
+    {
+      "frame_index": 62,
+      "tick": 126,
+      "pts_s": 2.066667,
+      "pre_encode_png_sha256": "sha256:7c94e9774ff433e4d8d0d91243f98b9d1835adbd68f6b7ccb887cbe3c9252980"
+    },
+    {
+      "frame_index": 125,
+      "tick": 252,
+      "pts_s": 4.166667,
+      "pre_encode_png_sha256": "sha256:9b0835940f7e4c3dc25d3563c9f454839a35e0e8670c3cd3b8d2ded1fc285a23"
+    },
+    {
+      "frame_index": 187,
+      "tick": 376,
+      "pts_s": 6.233333,
+      "pre_encode_png_sha256": "sha256:ac9105957918eb3ff19d914dadf54b2f802ebbcd6d451111234bd6cc497427b9"
+    },
+    {
+      "frame_index": 250,
+      "tick": 502,
+      "pts_s": 8.333333,
+      "pre_encode_png_sha256": "sha256:3df013e9d02c4e4e832561d9fe30d93962cc77c0b856600f2885ee79c869c96a"
+    },
+    {
+      "frame_index": 312,
+      "tick": 626,
+      "pts_s": 10.4,
+      "pre_encode_png_sha256": "sha256:10a2ca0dffe074cb9930d6c6a5b6784f9d43b35838ac1c4c8bbd93da6288a697"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 3274
+      },
+      {
+        "type": "free",
+        "offset": 3306,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 3314,
+        "size": 785194
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 626000,
+      "duration": "10.433333",
+      "nb_frames": "313"
+    },
+    "audio_streams": 0,
+    "frames": 313,
+    "fps": 30.0,
+    "duration_s": 10.433333,
+    "strict_decode_ok": true,
+    "bytes": 788508
+  },
+  "renderer": "Original unmodified Blizzeq/neuro-racer-lab Phaser 3.90.0 CANVAS RacerScene and src/lib/simulation.ts driven directly by quantized 128-segment RLE steering/throttle actions in offline headless Chromium.",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio disabled). Direct-control shim intercepts evaluateNetwork inside simulation.ts; follow-cam enabled at zoom 0.85.",
+  "summary": {
+    "track": "technical",
+    "trackLength": 6122.782730718264,
+    "trackWidth": 124,
+    "outcome": "lap",
+    "completed": true,
+    "crashes": 0,
+    "ticks": 626,
+    "lapTicks": 626,
+    "lapTimeS": 10.433333333333334,
+    "refLapTicks": 650,
+    "progress": 6126.930347219517,
+    "progressRatio": 1,
+    "x": 397.897616501253,
+    "y": 32.058096933648244,
+    "angle": -0.026404537051600892,
+    "vx": 0,
+    "vy": 0,
+    "avgSpeed": 9.17020874265478,
+    "maxSpeed": 9.8,
+    "minClearance": 6.998645662856153,
+    "wallProximityTicks": 265,
+    "wallPenalty": 47.899492069848684,
+    "fitness": 25887.895501209954,
+    "inputCount": 626
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+      "frames": 313,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 626,
+      "png_stream_sha256": "sha256:8a458c50fe76f07aa6991d56d356b4ab8c2c211e3b21c1cd3b66ed7d7157d0c5",
+      "per_frame_hashes_sha256": "sha256:a17cc0d9b0f2a0cca8839e828d1a7ee3906281411dc213597ed317b1c1585cc3",
+      "unique_pre_encode_frames": 313,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 2,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:6a0a46fbf07cd1b97a4824437630d382f6c5f68c6a5eab4c3495771c40d40e2b"
+        },
+        {
+          "frame_index": 62,
+          "tick": 126,
+          "pts_s": 2.066667,
+          "pre_encode_png_sha256": "sha256:7c94e9774ff433e4d8d0d91243f98b9d1835adbd68f6b7ccb887cbe3c9252980"
+        },
+        {
+          "frame_index": 125,
+          "tick": 252,
+          "pts_s": 4.166667,
+          "pre_encode_png_sha256": "sha256:9b0835940f7e4c3dc25d3563c9f454839a35e0e8670c3cd3b8d2ded1fc285a23"
+        },
+        {
+          "frame_index": 187,
+          "tick": 376,
+          "pts_s": 6.233333,
+          "pre_encode_png_sha256": "sha256:ac9105957918eb3ff19d914dadf54b2f802ebbcd6d451111234bd6cc497427b9"
+        },
+        {
+          "frame_index": 250,
+          "tick": 502,
+          "pts_s": 8.333333,
+          "pre_encode_png_sha256": "sha256:3df013e9d02c4e4e832561d9fe30d93962cc77c0b856600f2885ee79c869c96a"
+        },
+        {
+          "frame_index": 312,
+          "tick": 626,
+          "pts_s": 10.4,
+          "pre_encode_png_sha256": "sha256:10a2ca0dffe074cb9930d6c6a5b6784f9d43b35838ac1c4c8bbd93da6288a697"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/neuro-racer-lab/pass0-neuro-racer-lab.mp4",
+      "mp4_bytes": 788508,
+      "mp4_sha256": "sha256:244ccd637b116d69595f520eeef655893e0d68b99a4254ceffb88562f18af6bd",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/neuro-racer-lab/pass0-neuro-racer-lab.mp4"
+      ],
+      "elapsed_s": 14.82,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x11400829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "summary": {
+        "track": "technical",
+        "trackLength": 6122.782730718264,
+        "trackWidth": 124,
+        "outcome": "lap",
+        "completed": true,
+        "crashes": 0,
+        "ticks": 626,
+        "lapTicks": 626,
+        "lapTimeS": 10.433333333333334,
+        "refLapTicks": 650,
+        "progress": 6126.930347219517,
+        "progressRatio": 1,
+        "x": 397.897616501253,
+        "y": 32.058096933648244,
+        "angle": -0.026404537051600892,
+        "vx": 0,
+        "vy": 0,
+        "avgSpeed": 9.17020874265478,
+        "maxSpeed": 9.8,
+        "minClearance": 6.998645662856153,
+        "wallProximityTicks": 265,
+        "wallPenalty": 47.899492069848684,
+        "fitness": 25887.895501209954,
+        "inputCount": 626
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:2c688d2a566c2221066efeea2307035a0e166b7d8736ef3371b509adbae798ec",
+      "frames": 313,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 626,
+      "png_stream_sha256": "sha256:8a458c50fe76f07aa6991d56d356b4ab8c2c211e3b21c1cd3b66ed7d7157d0c5",
+      "per_frame_hashes_sha256": "sha256:a17cc0d9b0f2a0cca8839e828d1a7ee3906281411dc213597ed317b1c1585cc3",
+      "unique_pre_encode_frames": 313,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 2,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:6a0a46fbf07cd1b97a4824437630d382f6c5f68c6a5eab4c3495771c40d40e2b"
+        },
+        {
+          "frame_index": 62,
+          "tick": 126,
+          "pts_s": 2.066667,
+          "pre_encode_png_sha256": "sha256:7c94e9774ff433e4d8d0d91243f98b9d1835adbd68f6b7ccb887cbe3c9252980"
+        },
+        {
+          "frame_index": 125,
+          "tick": 252,
+          "pts_s": 4.166667,
+          "pre_encode_png_sha256": "sha256:9b0835940f7e4c3dc25d3563c9f454839a35e0e8670c3cd3b8d2ded1fc285a23"
+        },
+        {
+          "frame_index": 187,
+          "tick": 376,
+          "pts_s": 6.233333,
+          "pre_encode_png_sha256": "sha256:ac9105957918eb3ff19d914dadf54b2f802ebbcd6d451111234bd6cc497427b9"
+        },
+        {
+          "frame_index": 250,
+          "tick": 502,
+          "pts_s": 8.333333,
+          "pre_encode_png_sha256": "sha256:3df013e9d02c4e4e832561d9fe30d93962cc77c0b856600f2885ee79c869c96a"
+        },
+        {
+          "frame_index": 312,
+          "tick": 626,
+          "pts_s": 10.4,
+          "pre_encode_png_sha256": "sha256:10a2ca0dffe074cb9930d6c6a5b6784f9d43b35838ac1c4c8bbd93da6288a697"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/neuro-racer-lab/pass1-neuro-racer-lab.mp4",
+      "mp4_bytes": 788508,
+      "mp4_sha256": "sha256:244ccd637b116d69595f520eeef655893e0d68b99a4254ceffb88562f18af6bd",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "24",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/neuro-racer-lab/pass1-neuro-racer-lab.mp4"
+      ],
+      "elapsed_s": 12.69,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x13c00829600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+      ],
+      "summary": {
+        "track": "technical",
+        "trackLength": 6122.782730718264,
+        "trackWidth": 124,
+        "outcome": "lap",
+        "completed": true,
+        "crashes": 0,
+        "ticks": 626,
+        "lapTicks": 626,
+        "lapTimeS": 10.433333333333334,
+        "refLapTicks": 650,
+        "progress": 6126.930347219517,
+        "progressRatio": 1,
+        "x": 397.897616501253,
+        "y": 32.058096933648244,
+        "angle": -0.026404537051600892,
+        "vx": 0,
+        "vy": 0,
+        "avgSpeed": 9.17020874265478,
+        "maxSpeed": 9.8,
+        "minClearance": 6.998645662856153,
+        "wallProximityTicks": 265,
+        "wallPenalty": 47.899492069848684,
+        "fitness": 25887.895501209954,
+        "inputCount": 626
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}
