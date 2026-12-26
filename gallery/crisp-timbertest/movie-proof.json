@@ -1,0 +1,156 @@
+{
+  "id": "crisp-timbertest",
+  "game_id": "ext_crisp_c_b3_timbertest",
+  "run_file": "submissions/runs/ext_crisp_c_b3_timbertest_pulse_a_p20_w2_seed42.json",
+  "run_sha256": "sha256:8671d7e3aec9f4286a23ce68186d824f0fd75279d414755bf114be9a466e226e",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameTimberTest.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:9d7143ac5fb029de2b33908b5fb7f2d79c85c1bd55ed9c8df59ba5a3fa141284",
+  "observed_hash": "sha256:9d7143ac5fb029de2b33908b5fb7f2d79c85c1bd55ed9c8df59ba5a3fa141284",
+  "binary_relpath": "harness/adapters/ext_crisp_c_b3/bin/timbertest",
+  "binary_sha256": "sha256:5a08034e5b753c56e062cc880cfff69b1fd90565b7a5e9de6c6c5b663657f78d",
+  "raw_stream_sha256": "sha256:9d7143ac5fb029de2b33908b5fb7f2d79c85c1bd55ed9c8df59ba5a3fa141284",
+  "raw_stream_bytes": 412895,
+  "movie_path": "gallery/crisp-timbertest/crisp-timbertest.mp4",
+  "sha256": "sha256:e1af181b72eb6d2c4f3ad4a08a58e13b01afc7926009149f94378359cf999458",
+  "video_sha256": "sha256:e1af181b72eb6d2c4f3ad4a08a58e13b01afc7926009149f94378359cf999458",
+  "video_bytes": 13006,
+  "frames": 147,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 4.9,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 294,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 294,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 2049
+    },
+    {
+      "type": "free",
+      "offset": 2081,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 2089,
+      "size": 10917
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 147 帧（30 fps，4.90 秒，第 2–294 帧）。90 分，第 294 帧第二轮结算为负分结束。",
+  "timing": "Native 60 Hz (294 gameplay frames), stride 2 -> 30 fps (147 video frames). Frame i (0-based) shows 1-based gameplay tick 2 + 2*i at PTS i/30 s; final frame is tick 294.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 147,
+  "total_frame_pairs": 147,
+  "pre_encode_stream_sha256": "sha256:ed6c6d9107b212a39835f370f29455f8337e1b5dd38fec8fe0103bc34c98dc9e",
+  "per_frame_hashes_sha256": "sha256:43c93c87c3fee78b600b9cee7c14aaf1459962e635a3301d7f70e3b05ab8a8c7",
+  "unique_pre_encode_frames": 104,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:dd8615d3e7fedf7847d3ca816351763bbac27a30cbf02795ee1494939521c15d",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 8,
+      "still_path": "gallery/crisp-timbertest/000008.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 41,
+      "still_path": "gallery/crisp-timbertest/000041.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 61,
+      "still_path": "gallery/crisp-timbertest/000061.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 81,
+      "still_path": "gallery/crisp-timbertest/000081.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 144,
+      "still_path": "gallery/crisp-timbertest/000144.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 185,
+      "still_path": "gallery/crisp-timbertest/000185.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 221,
+      "still_path": "gallery/crisp-timbertest/000221.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 241,
+      "still_path": "gallery/crisp-timbertest/000241.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 294,
+      "still_path": "gallery/crisp-timbertest/000294.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:7d4269eba57ca9ef675acbf86b8d33986670ee759dd85cb7fb7865d91b2208fa"
+    },
+    {
+      "frame_index": 73,
+      "tick": 148,
+      "pts_s": 2.433333,
+      "pre_encode_rgb_sha256": "sha256:048b5108579d401a084ff3cbac31b13216f7a43345597463243e9b172cdceb90"
+    },
+    {
+      "frame_index": 146,
+      "tick": 294,
+      "pts_s": 4.866667,
+      "pre_encode_rgb_sha256": "sha256:f556a214ef3bd1a8ff24233de6b916e42b6ab6534e4f54ad2a2f4e22f4fc6039"
+    }
+  ]
+}

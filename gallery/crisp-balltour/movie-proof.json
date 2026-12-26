@@ -1,0 +1,156 @@
+{
+  "id": "crisp-balltour",
+  "game_id": "ext_crisp_c_balltour",
+  "run_file": "submissions/runs/ext_crisp_c_balltour_pulse_a_p45_w4_seed42.json",
+  "run_sha256": "sha256:887941a1fd73ee3d37a5463c7544086401307072dbaddca04ba9b46d04122bb9",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameBallTour.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:54ff623848b9ff6371a0c33b7863b990c706dceff3817334b70cfd5265be03dd",
+  "observed_hash": "sha256:54ff623848b9ff6371a0c33b7863b990c706dceff3817334b70cfd5265be03dd",
+  "binary_relpath": "harness/adapters/ext_crisp_c/bin/balltour",
+  "binary_sha256": "sha256:2f97cc55b83b82005cf6787f3363191a432670333047c42937e3606925ad07ff",
+  "raw_stream_sha256": "sha256:54ff623848b9ff6371a0c33b7863b990c706dceff3817334b70cfd5265be03dd",
+  "raw_stream_bytes": 978071,
+  "movie_path": "gallery/crisp-balltour/crisp-balltour.mp4",
+  "sha256": "sha256:833801a5e0a0d0b51165da82bb27b6cd686db81090899cef5f5c113ae45fd00e",
+  "video_sha256": "sha256:833801a5e0a0d0b51165da82bb27b6cd686db81090899cef5f5c113ae45fd00e",
+  "video_bytes": 32183,
+  "frames": 319,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 10.633333,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 637,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 637,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 3949
+    },
+    {
+      "type": "free",
+      "offset": 3981,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 3989,
+      "size": 28194
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 319 帧（30 fps，10.63 秒，第 1–637 帧）。9 分，第 637 帧红气球碰到白色尖刺结束。",
+  "timing": "Native 60 Hz (637 gameplay frames), stride 2 -> 30 fps (319 video frames). Frame i (0-based) shows 1-based gameplay tick 1 + 2*i at PTS i/30 s; final frame is tick 637.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 319,
+  "total_frame_pairs": 319,
+  "pre_encode_stream_sha256": "sha256:2a445f224002363a27f46f1cefcfe11930e7855c6a644cad6471f5e913baef56",
+  "per_frame_hashes_sha256": "sha256:1e2290bc18aa0bbbab657e5090e1eedb85368cc409b65d62c4320bb430fef391",
+  "unique_pre_encode_frames": 312,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:cc69556ad769ae00dd0e78993f495ceb0647b3b052b9bc1173138ba8bc6ec15c",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 63,
+      "still_path": "gallery/crisp-balltour/000063.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 298,
+      "still_path": "gallery/crisp-balltour/000298.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 451,
+      "still_path": "gallery/crisp-balltour/000451.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 496,
+      "still_path": "gallery/crisp-balltour/000496.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 508,
+      "still_path": "gallery/crisp-balltour/000508.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 536,
+      "still_path": "gallery/crisp-balltour/000536.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 615,
+      "still_path": "gallery/crisp-balltour/000615.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 632,
+      "still_path": "gallery/crisp-balltour/000632.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 637,
+      "still_path": "gallery/crisp-balltour/000637.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:f611b38335eef4483d9ed03de4867fc3fd974a5eb17c1ef1644e04f7120acbcc"
+    },
+    {
+      "frame_index": 159,
+      "tick": 319,
+      "pts_s": 5.3,
+      "pre_encode_rgb_sha256": "sha256:1200081635b49ef4e209b9bb1fac7d0e6a128e6c60aa21326db20b2313a24211"
+    },
+    {
+      "frame_index": 318,
+      "tick": 637,
+      "pts_s": 10.6,
+      "pre_encode_rgb_sha256": "sha256:31a88b3108547f1e571f2a30a096c94ac53d9488e19376fa6c10ed124dda34dc"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "crisp-reflector",
+  "game_id": "ext_crisp_c_hard_v3_reflector",
+  "run_file": "submissions/runs/ext_crisp_c_hard_v3_reflector_pulse_a_p30_w3_seed42.json",
+  "run_sha256": "sha256:75cb63a3599a24e3beb0cedd449d47798cadd779f46ffbfcba2c90c02bf8757c",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameReflector.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:df0fdad25ec7954c58f96f96d91424070e0a26b3660db2419d60c8dfd1089c78",
+  "observed_hash": "sha256:df0fdad25ec7954c58f96f96d91424070e0a26b3660db2419d60c8dfd1089c78",
+  "binary_relpath": "harness/adapters/ext_crisp_c_b3/bin/reflector",
+  "binary_sha256": "sha256:464efac50756a6375d485ac23331f46457eb863737613e41f5ef99ac3b669ad5",
+  "raw_stream_sha256": "sha256:df0fdad25ec7954c58f96f96d91424070e0a26b3660db2419d60c8dfd1089c78",
+  "raw_stream_bytes": 1219180,
+  "movie_path": "gallery/crisp-reflector/crisp-reflector.mp4",
+  "sha256": "sha256:9713d2011bdbea9562ea5a620f602f244dc79244504254daa9397a1cb5b9f013",
+  "video_sha256": "sha256:9713d2011bdbea9562ea5a620f602f244dc79244504254daa9397a1cb5b9f013",
+  "video_bytes": 49210,
+  "frames": 365,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 12.166667,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 729,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 729,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 4541
+    },
+    {
+      "type": "free",
+      "offset": 4573,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 4581,
+      "size": 44629
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 365 帧（30 fps，12.17 秒，第 1–729 帧）。6 分，第 729 帧炮弹碰到飞碟结束（未达 25 分目标）。",
+  "timing": "Native 60 Hz (729 gameplay frames), stride 2 -> 30 fps (365 video frames). Frame i (0-based) shows 1-based gameplay tick 1 + 2*i at PTS i/30 s; final frame is tick 729.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 365,
+  "total_frame_pairs": 365,
+  "pre_encode_stream_sha256": "sha256:d0fdaf7b55aa0ae5bfd145e72f669e24168ac140f185c8dc692aedfea9cacb93",
+  "per_frame_hashes_sha256": "sha256:ae51cac55f37c1c8be851eb94ecc973af334e6c956b4d841a492e6902a4c4150",
+  "unique_pre_encode_frames": 365,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:120cf20ffb8fa3557511f6780eadb5997b8c20547782e03cb27a5124d487c319",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 62,
+      "still_path": "gallery/crisp-reflector/000062.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 264,
+      "still_path": "gallery/crisp-reflector/000264.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 291,
+      "still_path": "gallery/crisp-reflector/000291.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 326,
+      "still_path": "gallery/crisp-reflector/000326.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 386,
+      "still_path": "gallery/crisp-reflector/000386.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 501,
+      "still_path": "gallery/crisp-reflector/000501.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 562,
+      "still_path": "gallery/crisp-reflector/000562.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 571,
+      "still_path": "gallery/crisp-reflector/000571.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 605,
+      "still_path": "gallery/crisp-reflector/000605.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 729,
+      "still_path": "gallery/crisp-reflector/000729.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:c92ae19c614e6dc2af93b04b330d6973cdbb8636d0e8874f95d88f2cc52f04bb"
+    },
+    {
+      "frame_index": 182,
+      "tick": 365,
+      "pts_s": 6.066667,
+      "pre_encode_rgb_sha256": "sha256:9e96b9097315155f227a177f36fa533d3e20c519c82f1e1872aaae3dfcbb6133"
+    },
+    {
+      "frame_index": 364,
+      "tick": 729,
+      "pts_s": 12.133333,
+      "pre_encode_rgb_sha256": "sha256:5b22ab665748a6d1095dae007433fa1a8aff19fe02b5d29ebe68a92b136e994c"
+    }
+  ]
+}

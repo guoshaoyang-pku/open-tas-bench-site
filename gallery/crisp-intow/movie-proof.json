@@ -1,0 +1,162 @@
+{
+  "id": "crisp-intow",
+  "game_id": "ext_crisp_c_b3_intow",
+  "run_file": "submissions/runs/ext_crisp_c_b3_intow_tap_a_p45_w4_seed42.json",
+  "run_sha256": "sha256:a75b281afc93bb86515fc3045354e8bb6fc54ac3e19a33929b0b78ec29fa3502",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameInTow.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:721a5d95865c678f738bb2960e5beaa8b271ff5c41bb0bd68c175fdb7805b5da",
+  "observed_hash": "sha256:721a5d95865c678f738bb2960e5beaa8b271ff5c41bb0bd68c175fdb7805b5da",
+  "binary_relpath": "harness/adapters/ext_crisp_c_b3/bin/intow",
+  "binary_sha256": "sha256:94fd128067915b957f6fb6c3c768cf40364717b08aa4b0de31a59c2f66b1d1a9",
+  "raw_stream_sha256": "sha256:721a5d95865c678f738bb2960e5beaa8b271ff5c41bb0bd68c175fdb7805b5da",
+  "raw_stream_bytes": 379702,
+  "movie_path": "gallery/crisp-intow/crisp-intow.mp4",
+  "sha256": "sha256:21b6594526a2a77f1b22c03dbdc0257500bb102aafeca3cc303f61e8d23c0622",
+  "video_sha256": "sha256:21b6594526a2a77f1b22c03dbdc0257500bb102aafeca3cc303f61e8d23c0622",
+  "video_bytes": 30982,
+  "frames": 131,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 4.366667,
+  "width": 600,
+  "height": 300,
+  "dimensions": [
+    600,
+    300
+  ],
+  "native_dimensions": [
+    200,
+    100
+  ],
+  "integer_scale": 3,
+  "native_hz": 60,
+  "total_ticks": 261,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 261,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 1690
+    },
+    {
+      "type": "free",
+      "offset": 1722,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 1730,
+      "size": 29252
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 200×100 画布整数 3× 像素放大至 600×300，60 Hz 每 2 帧采样 1 帧共 131 帧（30 fps，4.37 秒，第 1–261 帧）。4 分，第 261 帧蓝鸟跌出画面下沿结束。",
+  "timing": "Native 60 Hz (261 gameplay frames), stride 2 -> 30 fps (131 video frames). Frame i (0-based) shows 1-based gameplay tick 1 + 2*i at PTS i/30 s; final frame is tick 261.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 131,
+  "total_frame_pairs": 131,
+  "pre_encode_stream_sha256": "sha256:8e7d37a3b3ca3ad3d1fa85552db6b797af3fa2c036c9b82e4409f012c847ad8b",
+  "per_frame_hashes_sha256": "sha256:18a5ed429b652ad67a39c24a64eafabfd4b2a4e38713af18ea8191dc65e3b02a",
+  "unique_pre_encode_frames": 131,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:736974fbb09254712acffe4f341715b14d447579c0e7503e80e4baec7ff43408",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 20,
+      "still_path": "gallery/crisp-intow/000020.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 46,
+      "still_path": "gallery/crisp-intow/000046.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 80,
+      "still_path": "gallery/crisp-intow/000080.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 109,
+      "still_path": "gallery/crisp-intow/000109.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 136,
+      "still_path": "gallery/crisp-intow/000136.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 156,
+      "still_path": "gallery/crisp-intow/000156.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 203,
+      "still_path": "gallery/crisp-intow/000203.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 220,
+      "still_path": "gallery/crisp-intow/000220.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 249,
+      "still_path": "gallery/crisp-intow/000249.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 261,
+      "still_path": "gallery/crisp-intow/000261.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:12ee4bc3d440e63bc8b3779c365d2e98e274ba7e3dd84e8c974b0bd542353ea3"
+    },
+    {
+      "frame_index": 65,
+      "tick": 131,
+      "pts_s": 2.166667,
+      "pre_encode_rgb_sha256": "sha256:87840be9c4dcafe3db22bd37b437814dccda979427dba8fc4ec607c28c64e872"
+    },
+    {
+      "frame_index": 130,
+      "tick": 261,
+      "pts_s": 4.333333,
+      "pre_encode_rgb_sha256": "sha256:92bff02631e7bf6819e599e433bbf7b949465e38b77d93850de52a73b22ba7e3"
+    }
+  ]
+}

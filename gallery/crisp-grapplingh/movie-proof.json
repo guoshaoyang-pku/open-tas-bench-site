@@ -1,0 +1,156 @@
+{
+  "id": "crisp-grapplingh",
+  "game_id": "ext_crisp_c_b2_grapplingh",
+  "run_file": "submissions/runs/ext_crisp_c_b2_grapplingh_pulse_a_p15_w3_seed42.json",
+  "run_sha256": "sha256:3b7ab2f848422d08d4304192e9803be4002393efb73a4ef7f48c1817e6d033c7",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameGrapplingH.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:d3a2dac6a5f3ce4b8385523020f22ea579141e1f8dba80091e1e841ba7d328d9",
+  "observed_hash": "sha256:d3a2dac6a5f3ce4b8385523020f22ea579141e1f8dba80091e1e841ba7d328d9",
+  "binary_relpath": "harness/adapters/ext_crisp_c_b2/bin/grapplingh",
+  "binary_sha256": "sha256:e945a2a0e6a30ce384de4d197ac74aa6eee011de4bc08fec9b8911b7571ef353",
+  "raw_stream_sha256": "sha256:d3a2dac6a5f3ce4b8385523020f22ea579141e1f8dba80091e1e841ba7d328d9",
+  "raw_stream_bytes": 302573,
+  "movie_path": "gallery/crisp-grapplingh/crisp-grapplingh.mp4",
+  "sha256": "sha256:3cf079267b65a241e9d65832a201bccf0272f3c4ffb9076a514f43f5ae7e403a",
+  "video_sha256": "sha256:3cf079267b65a241e9d65832a201bccf0272f3c4ffb9076a514f43f5ae7e403a",
+  "video_bytes": 13105,
+  "frames": 68,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 2.266667,
+  "width": 400,
+  "height": 600,
+  "dimensions": [
+    400,
+    600
+  ],
+  "native_dimensions": [
+    100,
+    150
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 135,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 135,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 1414
+    },
+    {
+      "type": "free",
+      "offset": 1446,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 1454,
+      "size": 11651
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×150 画布整数 4× 像素放大至 400×600，60 Hz 每 2 帧采样 1 帧共 68 帧（30 fps，2.27 秒，第 1–135 帧）。10 分，第 135 帧蓝环落出画面结束。",
+  "timing": "Native 60 Hz (135 gameplay frames), stride 2 -> 30 fps (68 video frames). Frame i (0-based) shows 1-based gameplay tick 1 + 2*i at PTS i/30 s; final frame is tick 135.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 68,
+  "total_frame_pairs": 68,
+  "pre_encode_stream_sha256": "sha256:af4946f027a66ae7f3dd5510e26a36a92c8645ea9568fdb5f96ceeb193d8b84d",
+  "per_frame_hashes_sha256": "sha256:80795e61e48bfa835bcd2b84988ab88452416d87847a8a0d60753ff6acf3e9e7",
+  "unique_pre_encode_frames": 68,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:58f1a81a453a8f71bf2f391b2f252ccf6fea8aaf2ee6128e6a8c15c119dca6ec",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 6,
+      "still_path": "gallery/crisp-grapplingh/000006.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 16,
+      "still_path": "gallery/crisp-grapplingh/000016.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 24,
+      "still_path": "gallery/crisp-grapplingh/000024.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 33,
+      "still_path": "gallery/crisp-grapplingh/000033.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 71,
+      "still_path": "gallery/crisp-grapplingh/000071.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 77,
+      "still_path": "gallery/crisp-grapplingh/000077.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 91,
+      "still_path": "gallery/crisp-grapplingh/000091.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 125,
+      "still_path": "gallery/crisp-grapplingh/000125.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 135,
+      "still_path": "gallery/crisp-grapplingh/000135.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:d633a95dfd2b64d2d99123b4e5e9d795e8e08366d9597dda7e8855164f678ff8"
+    },
+    {
+      "frame_index": 34,
+      "tick": 69,
+      "pts_s": 1.133333,
+      "pre_encode_rgb_sha256": "sha256:80e8242ecc409246a95b8b1328028ca3bbde7b39412128916ed1355f9c003318"
+    },
+    {
+      "frame_index": 67,
+      "tick": 135,
+      "pts_s": 2.233333,
+      "pre_encode_rgb_sha256": "sha256:dd1545000efb52dea3d359ae5208226fd7ad4decbe840389df85f737da61ad73"
+    }
+  ]
+}

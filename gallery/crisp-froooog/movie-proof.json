@@ -1,0 +1,162 @@
+{
+  "id": "crisp-froooog",
+  "game_id": "ext_crisp_c_b2_froooog",
+  "run_file": "submissions/runs/ext_crisp_c_b2_froooog_pulse_a_p45_w4_seed42.json",
+  "run_sha256": "sha256:b40e0c2682a074a93c9dc96e2996feab0917925a113f635fc2dab4130314c5a0",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameFroooog.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:8e6b219e1351493c44d6d1d4c27ee417e6f9e8debbb698e28d9638ba27abcae5",
+  "observed_hash": "sha256:8e6b219e1351493c44d6d1d4c27ee417e6f9e8debbb698e28d9638ba27abcae5",
+  "binary_relpath": "harness/adapters/ext_crisp_c_b2/bin/froooog",
+  "binary_sha256": "sha256:37941759c55b3b5158376a5616cbf6ecd36cdf80a90c93b0060682e270eadae3",
+  "raw_stream_sha256": "sha256:8e6b219e1351493c44d6d1d4c27ee417e6f9e8debbb698e28d9638ba27abcae5",
+  "raw_stream_bytes": 353232,
+  "movie_path": "gallery/crisp-froooog/crisp-froooog.mp4",
+  "sha256": "sha256:c08573466b88a89d5e0e9366ad9b110f19aaa1b85b5bb07d3b57ba6ca9d89a4f",
+  "video_sha256": "sha256:c08573466b88a89d5e0e9366ad9b110f19aaa1b85b5bb07d3b57ba6ca9d89a4f",
+  "video_bytes": 36316,
+  "frames": 141,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 4.7,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 282,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 282,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 2113
+    },
+    {
+      "type": "free",
+      "offset": 2145,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 2153,
+      "size": 34163
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 141 帧（30 fps，4.70 秒，第 2–282 帧）。4 分，第 282 帧碰上红车结束。",
+  "timing": "Native 60 Hz (282 gameplay frames), stride 2 -> 30 fps (141 video frames). Frame i (0-based) shows 1-based gameplay tick 2 + 2*i at PTS i/30 s; final frame is tick 282.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 141,
+  "total_frame_pairs": 141,
+  "pre_encode_stream_sha256": "sha256:a444926976ed2e73add4f8b5ce1063ce3498cc3b181bd97b45cdb13e847eb5e4",
+  "per_frame_hashes_sha256": "sha256:561461a58cdaf533d2a92e5cd65a53c3c513ea838758a433a4e8f0810d66dd6f",
+  "unique_pre_encode_frames": 141,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:b0a7999654a8cf549c13f1d58b37cc46f717625e2f11cafb6f1f939d423fc2ce",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 4,
+      "still_path": "gallery/crisp-froooog/000004.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 52,
+      "still_path": "gallery/crisp-froooog/000052.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 95,
+      "still_path": "gallery/crisp-froooog/000095.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 139,
+      "still_path": "gallery/crisp-froooog/000139.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 146,
+      "still_path": "gallery/crisp-froooog/000146.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 187,
+      "still_path": "gallery/crisp-froooog/000187.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 191,
+      "still_path": "gallery/crisp-froooog/000191.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 236,
+      "still_path": "gallery/crisp-froooog/000236.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 281,
+      "still_path": "gallery/crisp-froooog/000281.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 282,
+      "still_path": "gallery/crisp-froooog/000282.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:074b38889d88a406eddec6737c6121f8084dbfe24b396711a1b42ff4b4ed1ae5"
+    },
+    {
+      "frame_index": 70,
+      "tick": 142,
+      "pts_s": 2.333333,
+      "pre_encode_rgb_sha256": "sha256:7ce730a68a3c2f404e531bfa148ce987d5271e205b3c86de0c2e6a940a350194"
+    },
+    {
+      "frame_index": 140,
+      "tick": 282,
+      "pts_s": 4.666667,
+      "pre_encode_rgb_sha256": "sha256:3934293bfa2229a076d89e1aba6d9001481b89365bf97c5ad29ab46631ff00f6"
+    }
+  ]
+}

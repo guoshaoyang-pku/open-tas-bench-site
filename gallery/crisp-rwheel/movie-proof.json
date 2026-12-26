@@ -1,0 +1,156 @@
+{
+  "id": "crisp-rwheel",
+  "game_id": "ext_crisp_c_rwheel",
+  "run_file": "submissions/runs/ext_crisp_c_rwheel_pulse_jump_p45_w4_seed42.json",
+  "run_sha256": "sha256:0ce488fbece50624c2ca1760eb18ec7e097daefd2b5ea20c6d7479a7c981647d",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameRWheel.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:62c6e560d961959b60e56e85062c28262ef12f8e62c46d60bc56104a8480db70",
+  "observed_hash": "sha256:62c6e560d961959b60e56e85062c28262ef12f8e62c46d60bc56104a8480db70",
+  "binary_relpath": "harness/adapters/ext_crisp_c/bin/rwheel",
+  "binary_sha256": "sha256:57a26adcb96a45bcf57e9ab96be22cd8993f8a389200fdccc659f18f756e4901",
+  "raw_stream_sha256": "sha256:62c6e560d961959b60e56e85062c28262ef12f8e62c46d60bc56104a8480db70",
+  "raw_stream_bytes": 1198532,
+  "movie_path": "gallery/crisp-rwheel/crisp-rwheel.mp4",
+  "sha256": "sha256:9e692b8d291b2881da1f5a91adaaf2f0f0c3071dc297c729fc1e46cc720673eb",
+  "video_sha256": "sha256:9e692b8d291b2881da1f5a91adaaf2f0f0c3071dc297c729fc1e46cc720673eb",
+  "video_bytes": 88626,
+  "frames": 180,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 6.0,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 360,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 360,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 2933
+    },
+    {
+      "type": "free",
+      "offset": 2965,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 2973,
+      "size": 85653
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 180 帧（30 fps，6.00 秒，第 2–360 帧）。6 分，第 360 帧落到轮底碰上红刺结束。",
+  "timing": "Native 60 Hz (360 gameplay frames), stride 2 -> 30 fps (180 video frames). Frame i (0-based) shows 1-based gameplay tick 2 + 2*i at PTS i/30 s; final frame is tick 360.",
+  "renderer": "Unmodified compiled upstream C11 binary (cglp.c + game*.c + random.c at commit 7c318dc87f1f6fb8cc03449613d8fdba73b380e9) executed directly with in-memory ABI stream tap whose SHA-256 equals determinism_hash, rasterized by the exact integer-pixel view.js + character.js semantics and verified bit-for-bit against all gameplay frames in origin.json.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 180,
+  "total_frame_pairs": 180,
+  "pre_encode_stream_sha256": "sha256:5e3842fd164bd87146ffd0193d00d908ca670f5dca6184485f95f4a43d571f5c",
+  "per_frame_hashes_sha256": "sha256:da54118c39f65615848def569ab603c4ab60294c4c4c14059b318ba7a367792a",
+  "unique_pre_encode_frames": 180,
+  "identical_mp4_bytes": true,
+  "all_gameplay_frames_rgba_concat_sha256": "sha256:869fefef99b4e71f5a7c739fbca555abe8c759cac60da23c94073d50ce32508f",
+  "all_gameplay_frames_rgba_exact_vs_origin": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 12,
+      "still_path": "gallery/crisp-rwheel/000012.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 46,
+      "still_path": "gallery/crisp-rwheel/000046.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 62,
+      "still_path": "gallery/crisp-rwheel/000062.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 120,
+      "still_path": "gallery/crisp-rwheel/000120.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 196,
+      "still_path": "gallery/crisp-rwheel/000196.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 249,
+      "still_path": "gallery/crisp-rwheel/000249.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 251,
+      "still_path": "gallery/crisp-rwheel/000251.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 325,
+      "still_path": "gallery/crisp-rwheel/000325.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    },
+    {
+      "n": 360,
+      "still_path": "gallery/crisp-rwheel/000360.png",
+      "pixel_exact": true,
+      "rgba_sha256_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:b8b1359e6c64e749dec9223c121857be95bacb5c5c97322abf13e7971a20859a"
+    },
+    {
+      "frame_index": 90,
+      "tick": 182,
+      "pts_s": 3.0,
+      "pre_encode_rgb_sha256": "sha256:aac5b30d3792b629bcda45a4e910377799e1c0c8f166ab3a9d19d51bf4af106f"
+    },
+    {
+      "frame_index": 179,
+      "tick": 360,
+      "pts_s": 5.966667,
+      "pre_encode_rgb_sha256": "sha256:1592d3fbc3f295299b0f51b2c012d37c2bbd502a8b392c67451d798663050a2c"
+    }
+  ]
+}
