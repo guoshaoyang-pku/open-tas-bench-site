@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "id": "pvz-ch6-ice-render",
+  "disclaimer": "仓内确定性微环境可视化渲染 · 非原版客户端",
+  "renderer": {
+    "engine": "Pillow 2x-supersampled original 2D vector tactical battlefield",
+    "script": "render_pvz.py",
+    "copyright_assets": "none (100% procedural original silhouettes)",
+    "resolution": [
+      1280,
+      720
+    ],
+    "sample_step_ticks": 20,
+    "end_hold_frames": 16
+  },
+  "source_run": {
+    "path": "submissions/runs/pvz_rhythm_no_cob_ch6_ice__timing_search_seed42.json",
+    "run_sha256": "sha256:7aa662d6f417d28d0167c683c0c4ccf0f41acbb4847a89eeab557ef19377120e",
+    "env_module": "harness/envs/pvz_rhythm_micro.py",
+    "level_id": "no_cob_ch6_ice",
+    "agent_id": "timing_search",
+    "rng_seed": 42,
+    "tick_rate_hz": 100,
+    "total_ticks": 8586,
+    "action_count": 8,
+    "determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+    "observed_determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+    "summary": {
+      "level_id": "no_cob_ch6_ice",
+      "rhythm_label": "ch6/I3",
+      "proposition_ids": [
+        "prop_pe_no_cob",
+        "prop_rhythm_ch6",
+        "prop_rhythm_i3_c2u",
+        "prop_zero_loss"
+      ],
+      "won": true,
+      "zero_loss": false,
+      "tick_cs": 8586,
+      "kills": 54,
+      "total_spawned": 54,
+      "window_hits": 7,
+      "sun_remaining": 875,
+      "sun_spent": 1250,
+      "cob_shots": 0,
+      "ice_activations": 2,
+      "instant_uses": 8,
+      "plants_lost": 7,
+      "lawnmowers_lost": 0,
+      "score": 577.5
+    }
+  },
+  "movie": {
+    "path": "gallery/pvz-ch6-ice-render/pvz-ch6-ice-render.mp4",
+    "sha256": "sha256:a892879a2d4c5accb3f3f21e2bf2a014781c3cb2710ec01cb291b1140dbe8688",
+    "frames": 447,
+    "fps": 25.0,
+    "width": 1280,
+    "height": 720,
+    "duration_s": 17.88,
+    "size_bytes": 1396222,
+    "audio_streams": 0,
+    "pix_fmt": "yuv420p",
+    "codec_name": "h264",
+    "ffmpeg_decode_ok": true
+  },
+  "stills": [
+    {
+      "path": "gallery/pvz-ch6-ice-render/k00-t00000.png",
+      "sha256": "sha256:0dff8cebd387ca0df865a8d0fbc70de8723aeae764103284bd08371f834764f8",
+      "text": "开局布防 · 无炮 6 行冰瓜忧郁菇阵型 · 0.00s (0 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k01-t00420.png",
+      "sha256": "sha256:ea75ab9f3c4e5a3100cd7cff7ad61dd32fdb2b2f2faa3c3b0f2eca0c6f9bc2ed",
+      "text": "第 1 波寒冰菇全屏冻结 · 冰晶覆盖泳池 · 4.20s (420 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k02-t00451.png",
+      "sha256": "sha256:4258ed260bef4c4b7a5087090e7451f53953159053072ac831d7782c2c1bd6e1",
+      "text": "第 1 波毁灭菇清场 · 重创巨人与铁桶 · 4.51s (451 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k03-t01351.png",
+      "sha256": "sha256:74ed439a540ec8f83af058a22680c2434be1655d04c353e6a898e779f8cedc14",
+      "text": "第 2 波樱桃炸弹上路补伤 · 窗内命中 · 13.51s (1351 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k04-t02251.png",
+      "sha256": "sha256:fa556e9e7d224089e65013ed4f3d402e1557eb37bc576c1ae4b973b04e9aafe6",
+      "text": "第 3 波火爆辣椒第 2 行全行烈焰横扫 · 22.51s (2251 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k05-t03400.png",
+      "sha256": "sha256:6c3b2fe8e95f1a8b814d515220fc2552d2993fce83c9c65e38104e86673cf81d",
+      "text": "第 4 波中盘拉锯 · 冰瓜与忧郁菇持续输出 · 34.00s (3400 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k06-t04500.png",
+      "sha256": "sha256:45d8d9a09ef5f778bb8e52a023b08d004ff7f14eef08edc5e81843c88055135f",
+      "text": "第 5 波小丑与巨人逼近防线 · 压力拉满 · 45.00s (4500 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k07-t05820.png",
+      "sha256": "sha256:cefc1c52786d27c6a2e1d2d5f923f1c36eba1a7802d89caed646edb670e7acf1",
+      "text": "第 7 波寒冰菇二次全屏冻结控场 · 58.20s (5820 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k08-t05851.png",
+      "sha256": "sha256:aebf0260a8f1e671436f9c37014ccee6000361f5e056da6c123cf267ec387b97",
+      "text": "第 7 波毁灭菇二次清场 · 稳定战局 · 58.51s (5851 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k09-t06751.png",
+      "sha256": "sha256:a7d1688fc360da8bd67ee2a70e11a974f5e7f47e3de7492e5b84a1c633fb139a",
+      "text": "第 8 波旗帜终波 · 红眼巨人压境 + 樱桃炸弹 · 67.51s (6751 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k10-t08177.png",
+      "sha256": "sha256:b85446068e24f05dfe518f9a5494f1e994eaa553d1d12dbf437da7ea439a038f",
+      "text": "第 8 波尾段火爆辣椒第 5 行终结清线 · 81.77s (8177 cs)"
+    },
+    {
+      "path": "gallery/pvz-ch6-ice-render/k11-t08586.png",
+      "sha256": "sha256:23cab79544b17b9c4d982ba22fdd09707281d24e7364f5355a151f6e72ebbb14",
+      "text": "通关结算 · 54/54 全歼 · 真实记录 7 株损失 · 85.86s (8586 cs)"
+    }
+  ],
+  "dual_run_determinism_proof": {
+    "verified": true,
+    "run1_determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+    "run2_determinism_hash": "sha256:52a4614cc295762b7ad30f194e7cdff023c5511f908377eacda98cbe43b76bb7",
+    "matches_archived_determinism_hash": true,
+    "run1_raw_frames_sha256": "sha256:7ec2f45393ff0aa5129a5077d78ac7b3923b35b51bc12e265df7b9d841b47cbd",
+    "run2_raw_frames_sha256": "sha256:7ec2f45393ff0aa5129a5077d78ac7b3923b35b51bc12e265df7b9d841b47cbd",
+    "pre_encode_frames_byte_identical": true,
+    "stills_count": 12,
+    "stills_byte_identical": true
+  },
+  "note": "Honest binding to archived submissions/runs/pvz_rhythm_no_cob_ch6_ice__timing_search_seed42.json (won=True, kills=54/54, plants_lost=7, zero_loss=False, score=577.5). Note that the separate unranked offline candidate data/pvz_challenge/ch6-003.json achieves zero_loss=True (score=4190.0)."
+}

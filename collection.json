@@ -710,6 +710,323 @@
         "sha256": "sha256:4d81e5290e9cf8842c77cd286949a48842536416453632e0376b3646e0942449",
         "frames": 794
       }
+    },
+    {
+      "id": "pvz-pool-p6-render",
+      "title": "PvZ 泳池无尽 · 六炮 P6 战术渲染",
+      "scope": "独立微环境渲染 · 未入榜 · 仓内确定性微环境可视化渲染 · 非原版客户端",
+      "description": "6×9 泳池微环境（100 Hz，seed=42）原始时序搜索复跑 1:1 渲染：共 13 次输入（10 发玉米炮 + 寒冰菇 / 毁灭菇 / 樱桃炸弹各 1），54/54 全歼，13 次窗内命中，0 植物损失，用时 55.16 秒（5,516 cs）。仓内确定性微环境可视化渲染 · 非原版客户端。",
+      "track": "pvz",
+      "poster": 2,
+      "frames": [
+        {
+          "path": "gallery/pvz-pool-p6-render/k00-t00000.png",
+          "sha256": "sha256:350a2acc86f3e70d36581dfe34b93fe3a3bad589472115b7d1664933ea2b01c6",
+          "text": "开局布防 · 6 门玉米炮就绪待命 · 0.00s (0 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k01-t00315.png",
+          "sha256": "sha256:380389fad9bc5bb49911914f83846b98ce3a4cc11d628f4f0439052c880f591e",
+          "text": "第 1 波前双炮升空 · C0/C1 抛物线弹道 · 3.15s (315 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k02-t00521.png",
+          "sha256": "sha256:aa5d447fccd5fbcc0658437c06e03a4b81ab41e857bd9b9b58e98102ac167365",
+          "text": "第 1 波窗口命中 · 双炮精准覆盖全 6 行 · 5.21s (521 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k03-t01122.png",
+          "sha256": "sha256:184939c4426989c4dce026bce5b006b442b8b91ee088e40c6f8ac1a8ff856845",
+          "text": "第 2 波节奏衔接 · C2/C3 窗内同步爆炸 · 11.22s (1122 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k04-t01723.png",
+          "sha256": "sha256:42c311d88f3ee65525550f8ec2c9c0aa0b0570b3aec789fb02cf63a8d1204b75",
+          "text": "第 3 波小丑与巨人防线拦截 · C4/C5 落地 · 17.23s (1723 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k05-t02294.png",
+          "sha256": "sha256:b411fe118b12c2641e03db856dc8d6f0df4a7d2a4943592fbcaf25d3a36fafcd",
+          "text": "第 4 波寒冰菇全屏冻结 4.0s · 控场转冷 · 22.94s (2294 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k06-t02354.png",
+          "sha256": "sha256:0c7d64ae716ffc04ba98935a3911bf0449b46e70cfe41376aaa8990d06f7b63f",
+          "text": "第 4 波毁灭菇大范围清场 · 紫色冲击波 · 23.54s (2354 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k07-t03945.png",
+          "sha256": "sha256:611b58f74494ca18720be748728749eebf5b5ea38e6d78506d157a41e77ae358",
+          "text": "第 6→7 波前 C0/C1 冷却归零再发双炮 · 39.45s (3945 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k08-t04560.png",
+          "sha256": "sha256:7b73899ebfd76a84952a0a924c2c9788a96001b3509d45e68ced56465d014835",
+          "text": "第 8 波旗帜终波出怪 · 12 只重敌压境 · 45.60s (4560 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k09-t04728.png",
+          "sha256": "sha256:3c861808c4a5560fffb006e42ae66058c4ec01a4478a8bf9a896bdf2049dfc58",
+          "text": "第 8 波双炮 + 樱桃炸弹联合收尾 · 47.28s (4728 cs)"
+        },
+        {
+          "path": "gallery/pvz-pool-p6-render/k10-t05516.png",
+          "sha256": "sha256:c68f39c2009df2bebe934fcb3e84b21c8a3224eb3e974124c7170c4b5715fe8b",
+          "text": "零损通关结算 · 54/54 击杀 · 0 植物损失 · 55.16s (5516 cs)"
+        }
+      ],
+      "evidence": {
+        "path": "gallery/pvz-pool-p6-render/evidence.json",
+        "sha256": "sha256:5fae5821a670da933769db9027d88e5bc8aad3993ab6ce348effebb166e05cb5"
+      },
+      "movie": {
+        "path": "gallery/pvz-pool-p6-render/pvz-pool-p6-render.mp4",
+        "sha256": "sha256:334e5f1f2fe0a3ddc4a9a4f0246d9e807e432b9d59ea7b5975e8d4824514c239",
+        "frames": 385,
+        "fps": 25,
+        "width": 1280,
+        "height": 720,
+        "text": "无声加速渲染（25 fps，385 帧，15.4 秒，1200.5 KB；每帧推进 15 cs，约 3.75× 加速）。呈现 6 门玉米炮 34.75s 环形冷却、3.73s 抛物线炮弹弹道、寒冰菇全屏冻结与末波清场。仓内确定性微环境可视化渲染 · 非原版客户端。"
+      }
+    },
+    {
+      "id": "pvz-ch6-ice-render",
+      "title": "PvZ 泳池无尽 · 无炮 CH6/I3 控场渲染",
+      "scope": "独立微环境渲染 · 未入榜 · 仓内确定性微环境可视化渲染 · 非原版客户端",
+      "description": "6×9 泳池无炮微环境（100 Hz，seed=42）原始时序搜索复跑 1:1 渲染：0 玉米炮，依靠 8 次灰烬/控场卡（寒冰菇×2、毁灭菇×2、樱桃×2、辣椒×2）配合冰瓜忧郁菇阵型全歼 54/54 僵尸，用时 85.86 秒（8,586 cs），如实呈现 7 株漏防预警。仓内确定性微环境可视化渲染 · 非原版客户端。",
+      "track": "pvz",
+      "poster": 1,
+      "frames": [
+        {
+          "path": "gallery/pvz-ch6-ice-render/k00-t00000.png",
+          "sha256": "sha256:0dff8cebd387ca0df865a8d0fbc70de8723aeae764103284bd08371f834764f8",
+          "text": "开局布防 · 无炮 6 行冰瓜忧郁菇阵型 · 0.00s (0 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k01-t00420.png",
+          "sha256": "sha256:ea75ab9f3c4e5a3100cd7cff7ad61dd32fdb2b2f2faa3c3b0f2eca0c6f9bc2ed",
+          "text": "第 1 波寒冰菇全屏冻结 · 冰晶覆盖泳池 · 4.20s (420 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k02-t00451.png",
+          "sha256": "sha256:4258ed260bef4c4b7a5087090e7451f53953159053072ac831d7782c2c1bd6e1",
+          "text": "第 1 波毁灭菇清场 · 重创巨人与铁桶 · 4.51s (451 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k03-t01351.png",
+          "sha256": "sha256:74ed439a540ec8f83af058a22680c2434be1655d04c353e6a898e779f8cedc14",
+          "text": "第 2 波樱桃炸弹上路补伤 · 窗内命中 · 13.51s (1351 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k04-t02251.png",
+          "sha256": "sha256:fa556e9e7d224089e65013ed4f3d402e1557eb37bc576c1ae4b973b04e9aafe6",
+          "text": "第 3 波火爆辣椒第 2 行全行烈焰横扫 · 22.51s (2251 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k05-t03400.png",
+          "sha256": "sha256:6c3b2fe8e95f1a8b814d515220fc2552d2993fce83c9c65e38104e86673cf81d",
+          "text": "第 4 波中盘拉锯 · 冰瓜与忧郁菇持续输出 · 34.00s (3400 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k06-t04500.png",
+          "sha256": "sha256:45d8d9a09ef5f778bb8e52a023b08d004ff7f14eef08edc5e81843c88055135f",
+          "text": "第 5 波小丑与巨人逼近防线 · 压力拉满 · 45.00s (4500 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k07-t05820.png",
+          "sha256": "sha256:cefc1c52786d27c6a2e1d2d5f923f1c36eba1a7802d89caed646edb670e7acf1",
+          "text": "第 7 波寒冰菇二次全屏冻结控场 · 58.20s (5820 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k08-t05851.png",
+          "sha256": "sha256:aebf0260a8f1e671436f9c37014ccee6000361f5e056da6c123cf267ec387b97",
+          "text": "第 7 波毁灭菇二次清场 · 稳定战局 · 58.51s (5851 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k09-t06751.png",
+          "sha256": "sha256:a7d1688fc360da8bd67ee2a70e11a974f5e7f47e3de7492e5b84a1c633fb139a",
+          "text": "第 8 波旗帜终波 · 红眼巨人压境 + 樱桃炸弹 · 67.51s (6751 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k10-t08177.png",
+          "sha256": "sha256:b85446068e24f05dfe518f9a5494f1e994eaa553d1d12dbf437da7ea439a038f",
+          "text": "第 8 波尾段火爆辣椒第 5 行终结清线 · 81.77s (8177 cs)"
+        },
+        {
+          "path": "gallery/pvz-ch6-ice-render/k11-t08586.png",
+          "sha256": "sha256:23cab79544b17b9c4d982ba22fdd09707281d24e7364f5355a151f6e72ebbb14",
+          "text": "通关结算 · 54/54 全歼 · 真实记录 7 株损失 · 85.86s (8586 cs)"
+        }
+      ],
+      "evidence": {
+        "path": "gallery/pvz-ch6-ice-render/evidence.json",
+        "sha256": "sha256:93b3954466494217b3b1fa9bf7c4fb3df994af44c68ec36cbe3cf95756692778"
+      },
+      "movie": {
+        "path": "gallery/pvz-ch6-ice-render/pvz-ch6-ice-render.mp4",
+        "sha256": "sha256:a892879a2d4c5accb3f3f21e2bf2a014781c3cb2710ec01cb291b1140dbe8688",
+        "frames": 447,
+        "fps": 25,
+        "width": 1280,
+        "height": 720,
+        "text": "无声加速渲染（25 fps，447 帧，17.88 秒，1363.5 KB；每帧推进 20 cs，约 5.0× 加速）。完整呈现双寒冰菇全屏霜冻、毁灭菇范围爆破、火爆辣椒整行清线与真实漏防时刻。仓内确定性微环境可视化渲染 · 非原版客户端。"
+      }
+    },
+    {
+      "id": "pvz-day-wave-render",
+      "title": "PvZ 白天草坪 · Day Wave 战术渲染",
+      "scope": "独立微环境渲染 · 未入榜 · 仓内确定性微环境可视化渲染 · 非原版客户端",
+      "description": "5×9 白天草坪微环境（10 Hz，seed=42）战术求解器复跑 1:1 渲染：向日葵经济铺开、豌豆/寒冰射手火力网与坚果前排协作，共 15 次种植操作，13/13 全歼（含撑杆与迷你巨人），0 植物损失，用时 62.4 秒（624 ticks）。仓内确定性微环境可视化渲染 · 非原版客户端。",
+      "track": "pvz",
+      "poster": 7,
+      "frames": [
+        {
+          "path": "gallery/pvz-day-wave-render/k00-t00000.png",
+          "sha256": "sha256:d71f97fee80258fa5787a079d5aaf0f3eb2c0074f5d6fba2d563eb610804e0ce",
+          "text": "开局起手 · 第 1 行种下向日葵与豌豆 · 0.0s (T=0)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k01-t00060.png",
+          "sha256": "sha256:dede93af43e7afe252c63f1937599d9d6fa9e273453534331d445576a8419326",
+          "text": "经济铺开 · 双向日葵产阳 + 首位普通僵尸进场 · 6.0s (T=60)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k02-t00130.png",
+          "sha256": "sha256:244464bd74676ddf3895cca794a01167a0b480ce2571454cb97a763e0c2d70fd",
+          "text": "路障僵尸进场 · 3 行火力网逐步成型 · 13.0s (T=130)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k03-t00190.png",
+          "sha256": "sha256:ab493b3e049fa084c5b72a6595ab415cae8928599ebd8c376222718deb735772",
+          "text": "撑杆僵尸高速逼近 · 火力集火拦截 · 19.0s (T=190)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k04-t00242.png",
+          "sha256": "sha256:e6b0f2a0e16bdad498bf58a911734d42d48aff76cc1a93ac5a67956e8197d3be",
+          "text": "第 3 行落位坚果墙 + 寒冰射手减速控场 · 24.2s (T=242)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k05-t00294.png",
+          "sha256": "sha256:4c43eb6bbf46186a9f3547f2496e471994332ee96b76c9bd621dac2f44fba022",
+          "text": "铁桶僵尸现身 · 冰豆减速配多行豌豆齐射 · 29.4s (T=294)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k06-t00360.png",
+          "sha256": "sha256:5f56cba8af09b6217a179c3ed9b2ec9ff028665f78a6c7b0cb5e87c26746fcbb",
+          "text": "第 3 行迷你巨人僵尸进场 · 中路防线承压 · 36.0s (T=360)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k07-t00394.png",
+          "sha256": "sha256:b5cd41d4031603d5943809b3674f2f27fd9aff2e8d3b14a245ed7b376683ec89",
+          "text": "全 5 行齐攻高峰 · 冰豆减速压制巨人推进 · 39.4s (T=394)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k08-t00450.png",
+          "sha256": "sha256:73854810699b47af59a72700e6f6d0ca223d440eaf43971e8926e104f8d22b51",
+          "text": "坚果盾墙稳固前线 · 路障铁桶逐一击破 · 45.0s (T=450)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k09-t00530.png",
+          "sha256": "sha256:3a664117a71da9b9ac0544d8acfcc7bb2ae444f74e895701d32033619040bcac",
+          "text": "终盘集火清剿 · 迷你巨人血量见底 · 53.0s (T=530)"
+        },
+        {
+          "path": "gallery/pvz-day-wave-render/k10-t00624.png",
+          "sha256": "sha256:d7ba4ab1f78ebd2e41f1bcd2064646e5835f2f128935085b1a911b22b3df3ec9",
+          "text": "零损通关结算 · 13/13 全歼 · 0 植物损失 · 62.4s (T=624)"
+        }
+      ],
+      "evidence": {
+        "path": "gallery/pvz-day-wave-render/evidence.json",
+        "sha256": "sha256:c550ba7c49d5aa40ae68296826369d9678fb95a1c6ae50c4ee865f7c4aa16da1"
+      },
+      "movie": {
+        "path": "gallery/pvz-day-wave-render/pvz-day-wave-render.mp4",
+        "sha256": "sha256:8fbccbdd47b47867c50aac1ddd9090ac1647287fad3cd2090a9c0bc6e97d81f0",
+        "frames": 327,
+        "fps": 24,
+        "width": 1280,
+        "height": 720,
+        "text": "无声加速渲染（24 fps，327 帧，13.625 秒，530.5 KB；每帧推进 2 tick，约 4.8× 加速）。呈现阳光经济、绿/冰豌豆弹道、撑杆跳跃与坚果承伤。仓内确定性微环境可视化渲染 · 非原版客户端。"
+      }
+    },
+    {
+      "id": "pvz-last-stand-render",
+      "title": "PvZ 坚不可摧 · Last Stand 全阵渲染",
+      "scope": "独立微环境渲染 · 未入榜 · 仓内确定性微环境可视化渲染 · 非原版客户端",
+      "description": "5×9 坚不可摧微环境（10 Hz，seed=42，初始 3,000 阳光禁产阳）复跑 1:1 渲染：20 次布防构成 5 行寒冰射手 + 双列豌豆 + 坚果盾墙完整阵型，迎战 4 波 22 只僵尸（含 2 只迷你巨人），0 植物损失，用时 57.0 秒（570 ticks）。仓内确定性微环境可视化渲染 · 非原版客户端。",
+      "track": "pvz",
+      "poster": 6,
+      "frames": [
+        {
+          "path": "gallery/pvz-last-stand-render/k00-t00000.png",
+          "sha256": "sha256:9118ef28b1caf85bbccdaa4f0d289134478e0b727a2ec763f4b08aaad794c474",
+          "text": "开局 3000 阳光 · 无向日葵坚不可摧布防 · 0.0s (T=0)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k01-t00062.png",
+          "sha256": "sha256:b86fb1402d7e31d283c6bac5452dee2963e910aa94705c543e8b938ed85bd9ff",
+          "text": "首波进场 · 寒冰射手与豌豆前排快速落位 · 6.2s (T=62)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k02-t00122.png",
+          "sha256": "sha256:494f9b11da758c7e2a7d8c12a9659e1279c327273af2afdb9512f4b34b9f2c11",
+          "text": "第 1–4 行冰豆减速线基本成型 · 12.2s (T=122)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k03-t00180.png",
+          "sha256": "sha256:96d6ea3e592d68cafab470f74cb88a6af5d423ba40ac5671efa84de0d9ea577e",
+          "text": "第 2 波推进 · 坚果前排挡住撑杆与铁桶 · 18.0s (T=180)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k04-t00242.png",
+          "sha256": "sha256:e96b0506f9b109cd314c9332cbc834db887f04250b5a529212966a0510e51f16",
+          "text": "全 5 行双豌豆 + 寒冰射手密集弹幕 · 24.2s (T=242)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k05-t00300.png",
+          "sha256": "sha256:dd74220d653759954df884bcd20876f53a1019c5ed4a1055305ccd523710ee12",
+          "text": "第 3 波迷你巨人登场 · 冰豆减速集火 · 30.0s (T=300)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k06-t00340.png",
+          "sha256": "sha256:5f957b24718245198f132bbb5040f6e314f13edfb91105349fc01fad3ed06b94",
+          "text": "全 20 株防线竣工 · 5 行坚果铜墙铁壁 · 34.0s (T=340)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k07-t00414.png",
+          "sha256": "sha256:f10412190d203520281c1c8f9344f6a20263ae637a83cd0b4b5325d9d8cf31e0",
+          "text": "第 4 波最终攻势 · 双路重敌全线受阻 · 41.4s (T=414)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k08-t00470.png",
+          "sha256": "sha256:071488b986cde77e264c065b12648b2dd7ab3e8eb0830ae7cfbac5503707d44d",
+          "text": "高密度绿豆冰豆弹幕压制末波巨人 · 47.0s (T=470)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k09-t00524.png",
+          "sha256": "sha256:46593e5d3502bac01cef3fcd693634a7eb415bc9c6966c6364d2d95996d70863",
+          "text": "残敌收尾 · 坚果防线零损守住 · 52.4s (T=524)"
+        },
+        {
+          "path": "gallery/pvz-last-stand-render/k10-t00570.png",
+          "sha256": "sha256:201cc29869dfb5193bfd055c6667f9c17a857d9c9982c3518c32df21c7930c0e",
+          "text": "零损通关结算 · 22/22 全歼 · 0 植物损失 · 57.0s (T=570)"
+        }
+      ],
+      "evidence": {
+        "path": "gallery/pvz-last-stand-render/evidence.json",
+        "sha256": "sha256:94c8745700e355be0569f985ce0ab2384758198ebb23f0ea69b594f3e86c08a2"
+      },
+      "movie": {
+        "path": "gallery/pvz-last-stand-render/pvz-last-stand-render.mp4",
+        "sha256": "sha256:a6b064e2fcdf9f95ee80ac36b5e2eef030f4f37c0e21d7d59e78b94492337a25",
+        "frames": 300,
+        "fps": 24,
+        "width": 1280,
+        "height": 720,
+        "text": "无声加速渲染（24 fps，300 帧，12.5 秒，840.6 KB；每帧推进 2 tick，约 4.8× 加速）。呈现 5 行寒冰减速弹幕与坚果墙全阵零损防守。仓内确定性微环境可视化渲染 · 非原版客户端。"
+      }
     }
   ]
 }

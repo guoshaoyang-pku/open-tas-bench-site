@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "id": "pvz-day-wave-render",
+  "disclaimer": "仓内确定性微环境可视化渲染 · 非原版客户端",
+  "renderer": {
+    "engine": "Pillow 2x-supersampled original 2D vector tactical battlefield",
+    "script": "render_pvz.py",
+    "copyright_assets": "none (100% procedural original silhouettes)",
+    "resolution": [
+      1280,
+      720
+    ],
+    "sample_step_ticks": 2,
+    "end_hold_frames": 14
+  },
+  "source_run": {
+    "path": "submissions/runs/pvz_day_wave__scripted_tactical_seed42.json",
+    "run_sha256": "sha256:49c776fc08ce5d472dabdb9e62f9cfcaab913e4b3ca17f23a76f376b731e5ce0",
+    "env_module": "harness/envs/pvz_micro.py",
+    "level_id": "day_wave",
+    "agent_id": "scripted_tactical",
+    "rng_seed": 42,
+    "tick_rate_hz": 10,
+    "total_ticks": 624,
+    "action_count": 15,
+    "determinism_hash": "sha256:9f4079e0649e34e363fc81ce2d872525b2d556a4d5fc2f47b494cc7713332b42",
+    "observed_determinism_hash": "sha256:9f4079e0649e34e363fc81ce2d872525b2d556a4d5fc2f47b494cc7713332b42",
+    "summary": {
+      "level_id": "day_wave",
+      "won": true,
+      "tick": 624,
+      "kills": 13,
+      "total_zombies": 13,
+      "sun_remaining": 1175,
+      "sun_spent": 1175,
+      "plants_lost": 0,
+      "score": 2695
+    }
+  },
+  "movie": {
+    "path": "gallery/pvz-day-wave-render/pvz-day-wave-render.mp4",
+    "sha256": "sha256:8fbccbdd47b47867c50aac1ddd9090ac1647287fad3cd2090a9c0bc6e97d81f0",
+    "frames": 327,
+    "fps": 24.0,
+    "width": 1280,
+    "height": 720,
+    "duration_s": 13.625,
+    "size_bytes": 543240,
+    "audio_streams": 0,
+    "pix_fmt": "yuv420p",
+    "codec_name": "h264",
+    "ffmpeg_decode_ok": true
+  },
+  "stills": [
+    {
+      "path": "gallery/pvz-day-wave-render/k00-t00000.png",
+      "sha256": "sha256:d71f97fee80258fa5787a079d5aaf0f3eb2c0074f5d6fba2d563eb610804e0ce",
+      "text": "开局起手 · 第 1 行种下向日葵与豌豆 · 0.0s (T=0)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k01-t00060.png",
+      "sha256": "sha256:dede93af43e7afe252c63f1937599d9d6fa9e273453534331d445576a8419326",
+      "text": "经济铺开 · 双向日葵产阳 + 首位普通僵尸进场 · 6.0s (T=60)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k02-t00130.png",
+      "sha256": "sha256:244464bd74676ddf3895cca794a01167a0b480ce2571454cb97a763e0c2d70fd",
+      "text": "路障僵尸进场 · 3 行火力网逐步成型 · 13.0s (T=130)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k03-t00190.png",
+      "sha256": "sha256:ab493b3e049fa084c5b72a6595ab415cae8928599ebd8c376222718deb735772",
+      "text": "撑杆僵尸高速逼近 · 火力集火拦截 · 19.0s (T=190)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k04-t00242.png",
+      "sha256": "sha256:e6b0f2a0e16bdad498bf58a911734d42d48aff76cc1a93ac5a67956e8197d3be",
+      "text": "第 3 行落位坚果墙 + 寒冰射手减速控场 · 24.2s (T=242)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k05-t00294.png",
+      "sha256": "sha256:4c43eb6bbf46186a9f3547f2496e471994332ee96b76c9bd621dac2f44fba022",
+      "text": "铁桶僵尸现身 · 冰豆减速配多行豌豆齐射 · 29.4s (T=294)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k06-t00360.png",
+      "sha256": "sha256:5f56cba8af09b6217a179c3ed9b2ec9ff028665f78a6c7b0cb5e87c26746fcbb",
+      "text": "第 3 行迷你巨人僵尸进场 · 中路防线承压 · 36.0s (T=360)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k07-t00394.png",
+      "sha256": "sha256:b5cd41d4031603d5943809b3674f2f27fd9aff2e8d3b14a245ed7b376683ec89",
+      "text": "全 5 行齐攻高峰 · 冰豆减速压制巨人推进 · 39.4s (T=394)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k08-t00450.png",
+      "sha256": "sha256:73854810699b47af59a72700e6f6d0ca223d440eaf43971e8926e104f8d22b51",
+      "text": "坚果盾墙稳固前线 · 路障铁桶逐一击破 · 45.0s (T=450)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k09-t00530.png",
+      "sha256": "sha256:3a664117a71da9b9ac0544d8acfcc7bb2ae444f74e895701d32033619040bcac",
+      "text": "终盘集火清剿 · 迷你巨人血量见底 · 53.0s (T=530)"
+    },
+    {
+      "path": "gallery/pvz-day-wave-render/k10-t00624.png",
+      "sha256": "sha256:d7ba4ab1f78ebd2e41f1bcd2064646e5835f2f128935085b1a911b22b3df3ec9",
+      "text": "零损通关结算 · 13/13 全歼 · 0 植物损失 · 62.4s (T=624)"
+    }
+  ],
+  "dual_run_determinism_proof": {
+    "verified": true,
+    "run1_determinism_hash": "sha256:9f4079e0649e34e363fc81ce2d872525b2d556a4d5fc2f47b494cc7713332b42",
+    "run2_determinism_hash": "sha256:9f4079e0649e34e363fc81ce2d872525b2d556a4d5fc2f47b494cc7713332b42",
+    "matches_archived_determinism_hash": true,
+    "run1_raw_frames_sha256": "sha256:9565311b904c434d351f5a353455d48055e1817a6268c1a628685d109b8280c0",
+    "run2_raw_frames_sha256": "sha256:9565311b904c434d351f5a353455d48055e1817a6268c1a628685d109b8280c0",
+    "pre_encode_frames_byte_identical": true,
+    "stills_count": 11,
+    "stills_byte_identical": true
+  }
+}

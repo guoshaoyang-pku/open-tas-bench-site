@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "id": "pvz-last-stand-render",
+  "disclaimer": "仓内确定性微环境可视化渲染 · 非原版客户端",
+  "renderer": {
+    "engine": "Pillow 2x-supersampled original 2D vector tactical battlefield",
+    "script": "render_pvz.py",
+    "copyright_assets": "none (100% procedural original silhouettes)",
+    "resolution": [
+      1280,
+      720
+    ],
+    "sample_step_ticks": 2,
+    "end_hold_frames": 14
+  },
+  "source_run": {
+    "path": "submissions/runs/pvz_last_stand__scripted_tactical_seed42.json",
+    "run_sha256": "sha256:865674876c23058a728277b291c987d42612a31d6d5df0a165bc09ae9b2eed5e",
+    "env_module": "harness/envs/pvz_micro.py",
+    "level_id": "last_stand",
+    "agent_id": "scripted_tactical",
+    "rng_seed": 42,
+    "tick_rate_hz": 10,
+    "total_ticks": 570,
+    "action_count": 20,
+    "determinism_hash": "sha256:41ff64a8e31e9fc43f60781a07557220a98f57d8c472523387be68a1a87b90a3",
+    "observed_determinism_hash": "sha256:41ff64a8e31e9fc43f60781a07557220a98f57d8c472523387be68a1a87b90a3",
+    "summary": {
+      "level_id": "last_stand",
+      "won": true,
+      "tick": 570,
+      "kills": 22,
+      "total_zombies": 22,
+      "sun_remaining": 875,
+      "sun_spent": 2125,
+      "plants_lost": 0,
+      "score": 2755
+    }
+  },
+  "movie": {
+    "path": "gallery/pvz-last-stand-render/pvz-last-stand-render.mp4",
+    "sha256": "sha256:a6b064e2fcdf9f95ee80ac36b5e2eef030f4f37c0e21d7d59e78b94492337a25",
+    "frames": 300,
+    "fps": 24.0,
+    "width": 1280,
+    "height": 720,
+    "duration_s": 12.5,
+    "size_bytes": 860751,
+    "audio_streams": 0,
+    "pix_fmt": "yuv420p",
+    "codec_name": "h264",
+    "ffmpeg_decode_ok": true
+  },
+  "stills": [
+    {
+      "path": "gallery/pvz-last-stand-render/k00-t00000.png",
+      "sha256": "sha256:9118ef28b1caf85bbccdaa4f0d289134478e0b727a2ec763f4b08aaad794c474",
+      "text": "开局 3000 阳光 · 无向日葵坚不可摧布防 · 0.0s (T=0)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k01-t00062.png",
+      "sha256": "sha256:b86fb1402d7e31d283c6bac5452dee2963e910aa94705c543e8b938ed85bd9ff",
+      "text": "首波进场 · 寒冰射手与豌豆前排快速落位 · 6.2s (T=62)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k02-t00122.png",
+      "sha256": "sha256:494f9b11da758c7e2a7d8c12a9659e1279c327273af2afdb9512f4b34b9f2c11",
+      "text": "第 1–4 行冰豆减速线基本成型 · 12.2s (T=122)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k03-t00180.png",
+      "sha256": "sha256:96d6ea3e592d68cafab470f74cb88a6af5d423ba40ac5671efa84de0d9ea577e",
+      "text": "第 2 波推进 · 坚果前排挡住撑杆与铁桶 · 18.0s (T=180)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k04-t00242.png",
+      "sha256": "sha256:e96b0506f9b109cd314c9332cbc834db887f04250b5a529212966a0510e51f16",
+      "text": "全 5 行双豌豆 + 寒冰射手密集弹幕 · 24.2s (T=242)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k05-t00300.png",
+      "sha256": "sha256:dd74220d653759954df884bcd20876f53a1019c5ed4a1055305ccd523710ee12",
+      "text": "第 3 波迷你巨人登场 · 冰豆减速集火 · 30.0s (T=300)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k06-t00340.png",
+      "sha256": "sha256:5f957b24718245198f132bbb5040f6e314f13edfb91105349fc01fad3ed06b94",
+      "text": "全 20 株防线竣工 · 5 行坚果铜墙铁壁 · 34.0s (T=340)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k07-t00414.png",
+      "sha256": "sha256:f10412190d203520281c1c8f9344f6a20263ae637a83cd0b4b5325d9d8cf31e0",
+      "text": "第 4 波最终攻势 · 双路重敌全线受阻 · 41.4s (T=414)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k08-t00470.png",
+      "sha256": "sha256:071488b986cde77e264c065b12648b2dd7ab3e8eb0830ae7cfbac5503707d44d",
+      "text": "高密度绿豆冰豆弹幕压制末波巨人 · 47.0s (T=470)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k09-t00524.png",
+      "sha256": "sha256:46593e5d3502bac01cef3fcd693634a7eb415bc9c6966c6364d2d95996d70863",
+      "text": "残敌收尾 · 坚果防线零损守住 · 52.4s (T=524)"
+    },
+    {
+      "path": "gallery/pvz-last-stand-render/k10-t00570.png",
+      "sha256": "sha256:201cc29869dfb5193bfd055c6667f9c17a857d9c9982c3518c32df21c7930c0e",
+      "text": "零损通关结算 · 22/22 全歼 · 0 植物损失 · 57.0s (T=570)"
+    }
+  ],
+  "dual_run_determinism_proof": {
+    "verified": true,
+    "run1_determinism_hash": "sha256:41ff64a8e31e9fc43f60781a07557220a98f57d8c472523387be68a1a87b90a3",
+    "run2_determinism_hash": "sha256:41ff64a8e31e9fc43f60781a07557220a98f57d8c472523387be68a1a87b90a3",
+    "matches_archived_determinism_hash": true,
+    "run1_raw_frames_sha256": "sha256:a371a590730e969d6f19e4caae0bf6f1ae3055b9bb1af986e99e15231802637c",
+    "run2_raw_frames_sha256": "sha256:a371a590730e969d6f19e4caae0bf6f1ae3055b9bb1af986e99e15231802637c",
+    "pre_encode_frames_byte_identical": true,
+    "stills_count": 11,
+    "stills_byte_identical": true
+  }
+}

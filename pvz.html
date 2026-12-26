@@ -252,6 +252,15 @@ footer{margin-top:16px}
   #coverage th:first-child{width:62px}
   #wavePicker small{font-size:12px}
 }
+
+#poolStage{margin:12px 0 6px;padding:12px 14px;background:#0e171f;border:1px solid var(--rule);border-radius:10px}
+#poolStage .stageHead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin-bottom:8px}
+#poolStage .stageCtrl{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#poolStage .stageCtrl button,#poolStage .stageCtrl select{font:13px/1.3 inherit;color:var(--ink);background:#15222c;border:1px solid var(--rule);border-radius:6px;padding:4px 9px;cursor:pointer}
+#poolStage .stageCtrl button[aria-pressed=true]{border-color:var(--mint);background:#18342f;color:var(--mint)}
+#poolStage .stageMeta{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--dim)}
+#poolStage .stageNote{font-size:12px;color:var(--gold)}
+#poolCanvas{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #2b4238;background:#f4f7f0}
 </style>
 </head>
 <body>
@@ -345,6 +354,23 @@ footer{margin-top:16px}
         <p id="alignment"></p>
       </div>
     </div>
+  </section>
+  <section id="poolStage" aria-label="6×9 泳池战场实时渲染">
+    <div class="stageHead">
+      <div><strong>6×9 泳池战术画布</strong> <span class="stageNote">仓内确定性微环境可视化渲染 · 非原版客户端</span></div>
+      <div class="stageCtrl">
+        <button id="canvasTrack0" aria-pressed="true">左轨</button>
+        <button id="canvasTrack1" aria-pressed="false">右轨</button>
+        <button id="canvasPlay">▶ 播放</button>
+        <select id="canvasSpeed" aria-label="播放倍速">
+          <option value="1">1× 原速</option>
+          <option value="3" selected>3× 加速</option>
+          <option value="6">6× 加速</option>
+        </select>
+      </div>
+    </div>
+    <canvas id="poolCanvas" width="960" height="440" role="img" aria-label="6×9 泳池微环境确定性战术战场画布"></canvas>
+    <div class="row" style="margin-top:6px"><span id="canvasStats" class="stageMeta"></span><span class="stageMeta">与下方滑块、波次和事件实时同步</span></div>
   </section>
   <div class="controls">
     <output id="clock" for="seek"></output>
@@ -663,6 +689,7 @@ function select(t,fromVideo=false) {
   $("seek").setAttribute("aria-valuetext",sec(t));
   if(!fromVideo) reference.timeline(t);
   $("clock").textContent = sec(t);
+  if(typeof poolCanvasRenderer!=="undefined") poolCanvasRenderer.draw(t);
   $("toChart").textContent = "看同轴图 "+sec(t)+" ↓";
   $("cursor").style.left = pct(t);
   $("prev").disabled = t<=points[0];
@@ -698,6 +725,7 @@ function switchLevel(index,wave) {
   $("pairs").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.pair==="new")===challenge));
   $("hitNote").hidden = $("highlight").hidden = !challenge;
   if(changed) reference.levelChanged(index);
+  if(typeof poolCanvasRenderer!=="undefined") poolCanvasRenderer.levelChanged();
   $("switcher").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.level===index));
   duration = Math.max(...level.runs.map(r=>r.summary.tick_cs));
   $("seek").max = duration;
@@ -975,6 +1003,348 @@ const reference = (()=>{
     resetMarks();
   }};
 })();
+
+// Synchronized live 6x9 Pool <canvas> battlefield renderer (original 2D vector art).
+const poolCanvasRenderer = (() => {
+  const SPECS = {"pe_p6_cycle":{"num_cobs":6,"starting_sun":1200,"sky_sun_interval_cs":750,"passive_dps_per_row":1.35,"defense_line_x":5.0,"waves":[{"spawn":420,"spawns":[[0,"gargantuar",0.033462],[1,"normal",-0.142497],[2,"bucket",-0.067491],[3,"normal",-0.083037],[4,"bucket",0.070941],[5,"gargantuar",0.042408]]},{"spawn":1021,"spawns":[[0,"normal",0.117654],[1,"jack_in_box",-0.082612],[2,"normal",-0.023423],[3,"bucket",-0.141061],[4,"jack_in_box",-0.056272],[5,"bucket",0.001607]]},{"spawn":1622,"spawns":[[0,"gargantuar",-0.113631],[1,"normal",-0.090349],[2,"bucket",0.044965],[3,"normal",0.013482],[4,"bucket",-0.083868],[5,"gargantuar",0.021424]]},{"spawn":2223,"spawns":[[0,"normal",0.092829],[1,"jack_in_box",-0.0987],[2,"normal",0.091746],[3,"bucket",0.059442],[4,"jack_in_box",-0.03195],[5,"bucket",-0.103356]]},{"spawn":2824,"spawns":[[0,"gargantuar",0.109731],[1,"normal",-0.049022],[2,"bucket",-0.122176],[3,"normal",-0.120985],[4,"bucket",0.104248],[5,"gargantuar",0.024894]]},{"spawn":3425,"spawns":[[0,"normal",0.092138],[1,"jack_in_box",0.045946],[2,"normal",0.010868],[3,"bucket",0.141935],[4,"jack_in_box",-0.024293],[5,"bucket",0.015612]]},{"spawn":4026,"spawns":[[0,"gargantuar",0.079057],[1,"normal",0.035556],[2,"bucket",0.108512],[3,"normal",0.023206],[4,"bucket",0.061372],[5,"gargantuar",-0.109002]]},{"spawn":4627,"spawns":[[0,"gargantuar",-0.081631],[0,"jack_in_box",0.35],[1,"gargantuar",-0.063184],[1,"jack_in_box",0.35],[2,"gargantuar",-0.126062],[2,"bucket",0.35],[3,"gargantuar",-0.080163],[3,"bucket",0.35],[4,"gargantuar",-0.1197],[4,"jack_in_box",0.35],[5,"gargantuar",-0.066608],[5,"jack_in_box",0.35]]}]},"no_cob_ch6_ice":{"num_cobs":0,"starting_sun":1800,"sky_sun_interval_cs":650,"passive_dps_per_row":1.55,"defense_line_x":4.8,"waves":[{"spawn":350,"spawns":[[0,"gargantuar",0.027885],[1,"bucket",-0.113997],[2,"bucket",-0.053993],[3,"bucket",-0.066429],[4,"bucket",0.056753],[5,"bucket",0.042408]]},{"spawn":1250,"spawns":[[0,"jack_in_box",0.062749],[1,"jack_in_box",-0.06609],[2,"normal",-0.018739],[3,"normal",-0.112849],[4,"jack_in_box",-0.045018],[5,"gargantuar",0.001071]]},{"spawn":2150,"spawns":[[0,"bucket",-0.113631],[1,"gargantuar",-0.060232],[2,"bucket",0.035972],[3,"bucket",0.010786],[4,"gargantuar",-0.055912],[5,"bucket",0.021424]]},{"spawn":3050,"spawns":[[0,"gargantuar",0.061886],[1,"jack_in_box",-0.07896],[2,"normal",0.073397],[3,"normal",0.047553],[4,"jack_in_box",-0.02556],[5,"jack_in_box",-0.055123]]},{"spawn":3950,"spawns":[[0,"bucket",0.109731],[1,"bucket",-0.039217],[2,"bucket",-0.097741],[3,"bucket",-0.096788],[4,"bucket",0.083399],[5,"gargantuar",0.020745]]},{"spawn":4850,"spawns":[[0,"jack_in_box",0.049141],[1,"gargantuar",0.045946],[2,"normal",0.008695],[3,"normal",0.113548],[4,"gargantuar",-0.024293],[5,"jack_in_box",0.008327]]},{"spawn":5750,"spawns":[[0,"gargantuar",0.065881],[1,"bucket",0.028445],[2,"bucket",0.08681],[3,"bucket",0.018565],[4,"bucket",0.049097],[5,"bucket",-0.109002]]},{"spawn":6650,"spawns":[[0,"gargantuar",0.0],[0,"jack_in_box",0.3],[1,"giga_gargantuar",0.05],[1,"bucket",0.3],[2,"gargantuar",0.0],[2,"bucket",0.3],[3,"gargantuar",0.05],[3,"bucket",0.3],[4,"giga_gargantuar",0.0],[4,"bucket",0.3],[5,"gargantuar",0.05],[5,"jack_in_box",0.3]]}]}};
+  const ZOMBIES = {
+    normal:{hp:270,speed:0.0022}, bucket:{hp:1370,speed:0.0022},
+    jack_in_box:{hp:500,speed:0.0044,explode_x:6.4},
+    gargantuar:{hp:3000,speed:0.0020}, giga_gargantuar:{hp:6000,speed:0.0020}
+  };
+  const INST = {
+    cherry_bomb:{cost:150,cd:5000,delay:100,rr:1,cr:1.6,dmg:1800},
+    jalapeno:{cost:125,cd:5000,delay:100,rr:0,cr:9.5,dmg:1800},
+    doom_shroom:{cost:200,cd:5000,delay:298,rr:2,cr:3.4,dmg:1800},
+    ice_shroom:{cost:150,cd:5000,delay:298,rr:6,cr:12.0,dmg:20,freeze:400,slow:2000}
+  };
+  const COB_SLOTS = [[1,1],[4,1],[2,1],[3,1],[2,3],[3,3]];
+  const COB_RECHARGE = 3475, COB_FLIGHT = 373, KF_STEP = 250;
+  const cv = $("poolCanvas"), ctx = cv ? cv.getContext("2d") : null;
+  let trackIdx = 0, cacheKey = "", keyframes = [], playing = false, rafId = 0, lastTs = 0, playTick = 0;
+
+  function cloneState(s) {
+    return {
+      tick:s.tick, sun:s.sun, waveIdx:s.waveIdx, kills:s.kills, total:s.total,
+      lost:s.lost, won:s.won, done:s.done,
+      cobReady:s.cobReady.slice(), instReady:{...s.instReady},
+      zombies:s.zombies.map(z=>({...z})),
+      pending:s.pending.map(p=>({...p})),
+      blasts:s.blasts.map(b=>({...b}))
+    };
+  }
+
+  function stepOnce(st, sc, sched) {
+    if(st.done) return;
+    const t = st.tick;
+    const acts = sched.get(t);
+    if(acts) {
+      for(const a of acts) {
+        if(a.action === "cob") {
+          let slot = a.slot;
+          if(slot === undefined) slot = st.cobReady.findIndex(r=>r<=t);
+          if(slot >= 0 && slot < sc.num_cobs && st.cobReady[slot] <= t) {
+            st.cobReady[slot] = t + COB_RECHARGE;
+            st.pending.push({issue:t, impact:t+COB_FLIGHT, kind:"cob", row:a.row, col:a.col, slot});
+          }
+        } else if(INST[a.action]) {
+          const sp = INST[a.action];
+          if(st.instReady[a.action] <= t && st.sun >= sp.cost) {
+            st.sun -= sp.cost;
+            st.instReady[a.action] = t + sp.cd;
+            st.pending.push({issue:t, impact:t+sp.delay, kind:a.action, row:a.row??2, col:a.col??6.5, slot:null});
+          }
+        }
+      }
+    }
+    while(st.waveIdx < sc.waves.length && sc.waves[st.waveIdx].spawn <= t) {
+      for(const [row, kind, off] of sc.waves[st.waveIdx].spawns) {
+        const zs = ZOMBIES[kind];
+        st.zombies.push({kind, row, x:8.55+off, hp:zs.hp, maxHp:zs.hp, speed:zs.speed, freeze:0, slow:0, exploded:false});
+        st.total++;
+      }
+      st.waveIdx++;
+    }
+    if(sc.sky_sun_interval_cs > 0 && t > 0 && t % sc.sky_sun_interval_cs === 0) st.sun += 25;
+    if(st.pending.length) {
+      const keep = [];
+      for(const ev of st.pending) {
+        if(ev.impact <= t) {
+          if(ev.kind === "cob") {
+            for(const z of st.zombies) if(Math.abs(z.row-ev.row)<=1 && Math.abs(z.x-ev.col)<=1.65) z.hp -= 1800;
+            st.blasts.push({kind:"cob", start:t, dur:75, row:ev.row, col:ev.col});
+          } else {
+            const sp = INST[ev.kind];
+            for(const z of st.zombies) {
+              if(Math.abs(z.row-ev.row)<=sp.rr && Math.abs(z.x-ev.col)<=sp.cr) {
+                z.hp -= sp.dmg;
+                if(ev.kind === "ice_shroom") {
+                  z.freeze = Math.max(z.freeze, sp.freeze);
+                  z.slow = Math.max(z.slow, sp.slow);
+                }
+              }
+            }
+            st.blasts.push({kind:ev.kind, start:t, dur:ev.kind==="ice_shroom"?400:90, row:ev.row, col:ev.col});
+          }
+        } else keep.push(ev);
+      }
+      st.pending = keep;
+    }
+    for(const z of st.zombies) {
+      if(z.hp <= 0) continue;
+      z.hp -= sc.passive_dps_per_row;
+      let spd = z.speed;
+      if(z.freeze > 0) { z.freeze--; spd = 0; }
+      else if(z.slow > 0) { z.slow--; spd *= 0.5; }
+      z.x -= spd;
+      if(z.kind === "jack_in_box" && !z.exploded && z.x <= 6.4) {
+        z.exploded = true; z.hp = 0; st.lost++;
+        st.blasts.push({kind:"breach", start:t, dur:80, row:z.row, col:6.4});
+      }
+      if(z.hp > 0 && z.x <= sc.defense_line_x) {
+        st.lost++;
+        st.blasts.push({kind:"breach", start:t, dur:80, row:z.row, col:sc.defense_line_x});
+        z.x = sc.defense_line_x + 0.45;
+        z.hp -= 1200;
+      }
+    }
+    const alive = [];
+    for(const z of st.zombies) { if(z.hp <= 0) st.kills++; else alive.push(z); }
+    st.zombies = alive;
+    st.blasts = st.blasts.filter(b => t <= b.start + b.dur);
+    st.tick++;
+    if(st.waveIdx >= sc.waves.length && !st.zombies.length && !st.pending.length) { st.done = true; st.won = true; }
+  }
+
+  function ensureCache() {
+    if(!level) return null;
+    const sc = SPECS[level.level_id];
+    const run = level.runs[trackIdx];
+    if(!sc || !run) return null;
+    const key = level.level_id + ":" + run.run_sha256 + ":" + trackIdx;
+    if(key === cacheKey && keyframes.length) return {sc, run};
+    cacheKey = key;
+    keyframes = [];
+    const sched = new Map();
+    for(const a of run.actions) {
+      const list = sched.get(a.tick_cs) || [];
+      list.push(a);
+      sched.set(a.tick_cs, list);
+    }
+    const st = {
+      tick:0, sun:sc.starting_sun, waveIdx:0, kills:0, total:0, lost:0, won:false, done:false,
+      cobReady:Array(sc.num_cobs).fill(0),
+      instReady:{cherry_bomb:0, jalapeno:0, doom_shroom:0, ice_shroom:0},
+      zombies:[], pending:[], blasts:[]
+    };
+    keyframes.push(cloneState(st));
+    const maxT = Math.max(duration, run.summary.tick_cs);
+    while(!st.done && st.tick < maxT) {
+      stepOnce(st, sc, sched);
+      if(st.tick % KF_STEP === 0 || st.done) keyframes.push(cloneState(st));
+    }
+    ensureCache._sched = sched;
+    return {sc, run};
+  }
+
+  function stateAt(targetTick) {
+    const info = ensureCache();
+    if(!info) return null;
+    const {sc} = info;
+    const t = Math.max(0, Math.floor(targetTick));
+    let base = keyframes[0];
+    for(const kf of keyframes) { if(kf.tick <= t) base = kf; else break; }
+    const st = cloneState(base);
+    while(!st.done && st.tick < t) stepOnce(st, sc, ensureCache._sched);
+    return {st, sc, run:info.run};
+  }
+
+  function draw(targetTick) {
+    if(!ctx || !level) return;
+    const pack = stateAt(targetTick);
+    if(!pack) return;
+    const {st, sc} = pack;
+    const W = cv.width, H = cv.height;
+    const gx0 = 64, gy0 = 26, cw = 90, ch = 64, gx1 = gx0 + 9*cw, gy1 = gy0 + 6*ch;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = "#f4f7f0";
+    ctx.fillRect(0, 0, W, H);
+    // Porch & street
+    ctx.fillStyle = "#d0b28c"; ctx.fillRect(10, gy0, gx0-12, gy1-gy0);
+    ctx.fillStyle = "#daded6"; ctx.fillRect(gx1+2, gy0, 26, gy1-gy0);
+    ctx.fillStyle = "#68707a"; ctx.fillRect(gx1+28, gy0, W-gx1-38, gy1-gy0);
+    // 6x9 tiles
+    for(let r=0; r<6; r++) {
+      const pool = (r===2 || r===3);
+      for(let c=0; c<9; c++) {
+        const x = gx0 + c*cw, y = gy0 + r*ch;
+        ctx.fillStyle = pool ? ((r+c)%2===0 ? "#2caece" : "#229ec0") : ((r+c)%2===0 ? "#7ed060" : "#6ec452");
+        ctx.fillRect(x, y, cw, ch);
+        ctx.strokeStyle = pool ? "#1c8eae" : "#60b248";
+        ctx.lineWidth = 1;
+        ctx.strokeRect(x+0.5, y+0.5, cw-1, ch-1);
+      }
+      ctx.fillStyle = "#4c341c"; ctx.font = "bold 11px ui-monospace,Menlo,monospace";
+      ctx.textAlign = "center"; ctx.fillText("R"+(r+1)+(pool?"水":""), 36, gy0+r*ch+ch/2+4);
+    }
+    for(let c=0; c<9; c++) {
+      ctx.fillStyle = "#485c4a"; ctx.font = "11px ui-monospace,Menlo,monospace";
+      ctx.textAlign = "center"; ctx.fillText("C"+(c+1), gx0+c*cw+cw/2, 17);
+    }
+    // Pool water coping & animated ripples
+    ctx.fillStyle = "#e2e8de";
+    ctx.fillRect(gx0, gy0+2*ch-2, gx1-gx0, 4);
+    ctx.fillRect(gx0, gy0+4*ch-2, gx1-gx0, 4);
+    ctx.strokeStyle = "rgba(190,244,255,0.55)"; ctx.lineWidth = 2;
+    for(let r=2; r<=3; r++) for(let i=0; i<10; i++) {
+      const wx = gx0 + 16 + ((st.tick*0.5 + i*83 + r*31) % (gx1-gx0-44));
+      const wy = gy0 + r*ch + 16 + ((i*23 + r*13) % (ch-28));
+      ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(wx+22, wy); ctx.stroke();
+    }
+    // Defense line
+    const dx = gx0 + sc.defense_line_x * cw;
+    ctx.save(); ctx.setLineDash([6,4]); ctx.strokeStyle = "#fff6b0"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(dx, gy0); ctx.lineTo(dx, gy1); ctx.stroke(); ctx.restore();
+    // Lily pads + Cobs or Winter-Melon/Gloom
+    for(let r=2; r<=3; r++) for(let c=0; c<5; c++) {
+      ctx.fillStyle = "#2ca058"; ctx.beginPath();
+      ctx.ellipse(gx0+(c+0.5)*cw, gy0+(r+0.5)*ch+10, 34, 18, 0, 0, Math.PI*2); ctx.fill();
+    }
+    if(sc.num_cobs > 0) {
+      COB_SLOTS.slice(0, sc.num_cobs).forEach(([cr, cc], idx) => {
+        const cx = gx0 + cc*cw, cy = gy0 + (cr+0.5)*ch;
+        const rem = Math.max(0, st.cobReady[idx] - st.tick);
+        ctx.fillStyle = "#3e9e42"; ctx.beginPath(); ctx.roundRect(cx-64, cy-16, 128, 34, 10); ctx.fill();
+        ctx.fillStyle = rem===0 ? "#f6c830" : "#344430";
+        ctx.beginPath(); ctx.ellipse(cx+6, cy-4, 44, 12, 0, 0, Math.PI*2); ctx.fill();
+        if(rem===0) { ctx.fillStyle="#eb5434"; ctx.beginPath(); ctx.arc(cx+44, cy-4, 8, 0, Math.PI*2); ctx.fill(); }
+        // Radial recharge ring
+        const rx = cx-44, ry = cy-14, rad = 12;
+        ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.beginPath(); ctx.arc(rx, ry, rad, 0, Math.PI*2); ctx.fill();
+        ctx.strokeStyle = rem===0 ? "#16a34a" : "#ea8c12"; ctx.lineWidth = 3;
+        ctx.beginPath();
+        const prog = rem===0 ? 1 : 1 - Math.min(1, rem/COB_RECHARGE);
+        ctx.arc(rx, ry, rad-2, -Math.PI/2, -Math.PI/2 + Math.PI*2*prog); ctx.stroke();
+        ctx.fillStyle = rem===0 ? "#15803d" : "#9a4e0c"; ctx.font = "bold 9px ui-monospace,Menlo,monospace";
+        ctx.textAlign = "center"; ctx.fillText(rem===0 ? "C"+idx : Math.ceil(rem/100)+"s", rx, ry+3);
+      });
+      for(let r=0; r<6; r++) {
+        ctx.fillStyle = (r>=1 && r<=4) ? "#7a4cb2" : "#5cc6ee";
+        ctx.beginPath(); ctx.arc(gx0+4.5*cw, gy0+(r+0.5)*ch, 16, 0, Math.PI*2); ctx.fill();
+      }
+    } else {
+      for(let r=0; r<6; r++) {
+        for(const c of [1,2]) { ctx.fillStyle="#5cc6ee"; ctx.beginPath(); ctx.arc(gx0+(c+0.5)*cw, gy0+(r+0.5)*ch, 15, 0, Math.PI*2); ctx.fill(); }
+        for(const c of [3,4]) { ctx.fillStyle="#7a4cb2"; ctx.beginPath(); ctx.arc(gx0+(c+0.5)*cw, gy0+(r+0.5)*ch, 16, 0, Math.PI*2); ctx.fill(); }
+      }
+    }
+    // Zombies
+    for(const z of st.zombies) {
+      const zx = gx0 + z.x * cw, zy = gy0 + (z.row+0.5)*ch;
+      const giant = z.kind.includes("garg"), chilled = z.freeze>0 || z.slow>0;
+      if(z.kind === "jack_in_box" && z.x - 6.4 < 2.0) {
+        ctx.strokeStyle = "rgba(239,68,68,0.8)"; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.arc(zx, zy, 24, 0, Math.PI*2); ctx.stroke();
+      }
+      ctx.fillStyle = chilled ? "#38bdf8" : (z.kind==="giga_gargantuar"?"#5c2d3e":giant?"#6a4a34":z.kind==="jack_in_box"?"#ef4444":z.kind==="bucket"?"#94a3b8":"#76563e");
+      ctx.beginPath(); ctx.roundRect(zx-(giant?16:10), zy-(giant?20:14), giant?32:20, giant?38:28, 6); ctx.fill();
+      ctx.fillStyle = chilled ? "#bae6fd" : "#94ae80";
+      ctx.beginPath(); ctx.arc(zx, zy-(giant?18:14), giant?11:8, 0, Math.PI*2); ctx.fill();
+      if(z.freeze > 0) {
+        ctx.fillStyle = "rgba(125,211,252,0.55)"; ctx.strokeStyle = "#e0f2fe"; ctx.lineWidth = 1.5;
+        ctx.fillRect(zx-16, zy+6, 32, 12); ctx.strokeRect(zx-16, zy+6, 32, 12);
+      }
+      const bw = giant ? 42 : 28, ratio = Math.max(0, Math.min(1, z.hp / z.maxHp));
+      const by = Math.max(gy0+2, zy-(giant?35:27));
+      ctx.fillStyle = "rgba(20,28,34,0.85)"; ctx.fillRect(zx-bw/2, by, bw, 5);
+      ctx.fillStyle = chilled ? "#38bdf8" : (ratio>0.5?"#22c55e":ratio>0.25?"#f59e0b":"#ef4444");
+      ctx.fillRect(zx-bw/2, by, Math.max(1, bw*ratio), 5);
+    }
+    // Pending cobs (parabolic arcs) & instants
+    for(const ev of st.pending) {
+      const tx = gx0 + (ev.col+0.5)*cw, ty = gy0 + (ev.row+0.5)*ch;
+      if(ev.kind === "cob") {
+        const [sr, scCol] = COB_SLOTS[ev.slot ?? 0];
+        const sx = gx0 + scCol*cw + 20, sy = gy0 + (sr+0.5)*ch - 8;
+        const u = Math.max(0, Math.min(1, (st.tick - ev.issue) / COB_FLIGHT));
+        const arcH = Math.min(100, Math.max(45, Math.min(sy, ty) - gy0 - 8));
+        ctx.strokeStyle = "rgba(239,68,68,0.85)"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(tx, ty, 18-u*7, 0, Math.PI*2); ctx.stroke();
+        ctx.save(); ctx.setLineDash([4,4]); ctx.strokeStyle = "rgba(245,158,11,0.75)";
+        ctx.beginPath();
+        for(let k=0; k<=16; k++) {
+          const uu = k/16, px = sx+(tx-sx)*uu, py = sy+(ty-sy)*uu - 4*arcH*uu*(1-uu);
+          k ? ctx.lineTo(px, py) : ctx.moveTo(px, py);
+        }
+        ctx.stroke(); ctx.restore();
+        const mx = sx+(tx-sx)*u, my = sy+(ty-sy)*u - 4*arcH*u*(1-u);
+        ctx.fillStyle = "#facc15"; ctx.strokeStyle = "#a16207"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.ellipse(mx, my, 12, 7, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+      } else {
+        ctx.fillStyle = ev.kind==="ice_shroom"?"rgba(56,189,248,0.45)":ev.kind==="doom_shroom"?"rgba(147,51,234,0.45)":"rgba(239,68,68,0.45)";
+        ctx.beginPath(); ctx.arc(tx, ty, 22, 0, Math.PI*2); ctx.fill();
+      }
+    }
+    // Blasts & Ice-shroom frost overlay
+    for(const b of st.blasts) {
+      const u = Math.min(1, Math.max(0, st.tick - b.start) / Math.max(1, b.dur)), fade = 1 - u;
+      const bx = gx0 + (b.col+0.5)*cw, by = gy0 + (b.row+0.5)*ch;
+      if(b.kind === "ice_shroom") {
+        ctx.fillStyle = `rgba(125,211,252,${(0.30*fade).toFixed(3)})`;
+        ctx.fillRect(gx0, gy0, gx1-gx0, gy1-gy0);
+      } else if(b.kind === "jalapeno") {
+        ctx.fillStyle = `rgba(239,68,68,${(0.62*fade).toFixed(3)})`;
+        ctx.fillRect(gx0, gy0+b.row*ch+4, gx1-gx0, ch-8);
+      } else {
+        const rad = (b.kind==="doom_shroom" ? 160 : 95) * (0.25 + 0.75*u);
+        ctx.fillStyle = b.kind==="doom_shroom" ? `rgba(126,34,206,${(0.55*fade).toFixed(3)})` :
+                        b.kind==="breach" ? `rgba(220,38,38,${(0.65*fade).toFixed(3)})` :
+                        `rgba(249,115,22,${(0.58*fade).toFixed(3)})`;
+        ctx.beginPath(); ctx.ellipse(bx, by, rad, rad*0.72, 0, 0, Math.PI*2); ctx.fill();
+      }
+    }
+    $("canvasStats").textContent = `${names[trackIdx]} · 时刻 ${sec(st.tick)} · 波次 W${st.waveIdx}/8 · 阳光 ${st.sun} · 击杀 ${st.kills}/54 · 损失 ${st.lost}`;
+  }
+
+  function setPlay(on) {
+    playing = on;
+    $("canvasPlay").textContent = playing ? "⏸ 暂停" : "▶ 播放";
+    $("canvasPlay").setAttribute("aria-pressed", playing);
+    if(playing) {
+      playTick = +$("seek").value;
+      if(playTick >= duration) playTick = 0;
+      lastTs = performance.now();
+      const loop = now => {
+        if(!playing) return;
+        const dt = Math.min(0.1, (now - lastTs) / 1000);
+        lastTs = now;
+        const spd = +$("canvasSpeed").value || 3;
+        playTick = Math.min(duration, playTick + dt * data.tick_rate_hz * spd);
+        select(Math.round(playTick));
+        if(playTick >= duration) return setPlay(false);
+        rafId = requestAnimationFrame(loop);
+      };
+      rafId = requestAnimationFrame(loop);
+    } else if(rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+  }
+
+  function syncLabels() {
+    $("canvasTrack0").textContent = names[0];
+    $("canvasTrack1").textContent = names[1];
+    $("canvasTrack0").setAttribute("aria-pressed", trackIdx===0);
+    $("canvasTrack1").setAttribute("aria-pressed", trackIdx===1);
+  }
+
+  $("canvasTrack0").onclick = () => { trackIdx = 0; syncLabels(); draw(+$("seek").value); };
+  $("canvasTrack1").onclick = () => { trackIdx = 1; syncLabels(); draw(+$("seek").value); };
+  $("canvasPlay").onclick = () => setPlay(!playing);
+  return {
+    draw,
+    levelChanged() { setPlay(false); cacheKey = ""; syncLabels(); },
+    stateAt
+  };
+})();
+
 switchLevel(0);
 </script>
 </body>
