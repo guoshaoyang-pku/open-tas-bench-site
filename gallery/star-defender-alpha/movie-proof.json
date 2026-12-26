@@ -1,0 +1,317 @@
+{
+  "id": "star-defender-alpha",
+  "game_id": "ext_js_star_defender",
+  "run_file": "submissions/runs/ext_js_star_defender_tas_high_score_seed99.json",
+  "run_sha256": "sha256:0d0d75a287ecdbd578f1cde44e68e826509ec13f9d52965dfbacc512179cbd85",
+  "source": "c4745992c071",
+  "full_commit": "c4745992c071a376ac28dedf9df85ebd9887efed",
+  "repo": "Mansour-ElCheikh/StarDefender-Alpha",
+  "license": "MIT",
+  "determinism_hash": "sha256:260538f5cba26b08fef47c7342b41857b45214897deb49bbe71e47eb318843de",
+  "observed_hash": "sha256:260538f5cba26b08fef47c7342b41857b45214897deb49bbe71e47eb318843de",
+  "movie_path": "gallery/star-defender-alpha/star-defender-alpha.mp4",
+  "video_sha256": "sha256:f56a98877690600248974423b58fa2229b9b767dce347db872cc53e73215a926",
+  "video_bytes": 2092016,
+  "frames": 1890,
+  "fps": 30,
+  "duration_s": 63.0,
+  "width": 800,
+  "height": 600,
+  "dimensions": [
+    800,
+    600
+  ],
+  "native_hz": 60,
+  "total_ticks": 3780,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 3780,
+  "text": "原版 800×600 双层画布（实体层+粒子层，黑底），60 Hz 每 2 步采样 1 帧共 1,890 帧（30 fps，63.00 秒，第 2–3,780 步）。3 波全清、18,000 分、0 死亡。",
+  "timing": "Native 60 Hz (3780 ticks), stride 2 -> 30 fps (1890 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 3780.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1890,
+  "total_frame_pairs": 1890,
+  "png_stream_sha256": "sha256:ab187ab632ac46de80e697d182e90c3c3dc33a81fc295edc9ad14f8d51465d86",
+  "per_frame_hashes_sha256": "sha256:a9352bee331e2ae3e0b5f7b6556f790c5f639f4b52c4c7232b217a455849ba20",
+  "unique_pre_encode_frames": 1755,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:3751aa8edd6184b3b934e037cbe8e3a802cb1922923d5b70446ee6deeda4f5c3"
+    },
+    {
+      "frame_index": 472,
+      "tick": 946,
+      "pts_s": 15.733333,
+      "pre_encode_png_sha256": "sha256:15eb7b259cd9a06eaf1589ee14bf850d541e4acffffe53063cfc714aab3b05ab"
+    },
+    {
+      "frame_index": 945,
+      "tick": 1892,
+      "pts_s": 31.5,
+      "pre_encode_png_sha256": "sha256:96c51884d917967d2870f35576261434ec25bf4509237f1bf80862f0f267f84f"
+    },
+    {
+      "frame_index": 1417,
+      "tick": 2836,
+      "pts_s": 47.233333,
+      "pre_encode_png_sha256": "sha256:ef6b39d2d7c23ac195903d699a0897cb6d6d78ec075f8846145f6c8118313c37"
+    },
+    {
+      "frame_index": 1889,
+      "tick": 3780,
+      "pts_s": 62.966667,
+      "pre_encode_png_sha256": "sha256:a271f987b7d0f34fa3d07cde340a62191dfcc0a01182c753df0bbcac1bec7c4b"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 17690
+      },
+      {
+        "type": "free",
+        "offset": 17722,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 17730,
+        "size": 2074286
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 800,
+      "height": 600,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 3780000,
+      "duration": "63.000000",
+      "nb_frames": "1890"
+    },
+    "audio_streams": 0,
+    "frames": 1890,
+    "fps": 30,
+    "duration_s": 63.0,
+    "strict_decode_ok": true
+  },
+  "renderer": "Original unmodified Mansour-ElCheikh/StarDefender-Alpha engine/*.ts and renderSystem.ts (pre-rendered SVG neon sprites) in offline headless Chromium; entityCanvas + particleCanvas composited over #000000.",
+  "limitations": "Matches gallery stills: entity and particle canvases only (excludes React HUD, starfield, CRT scanlines, and audio). Visual thruster RNG isolated from simulation PRNG so determinism_hash is bit-exact.",
+  "summary": {
+    "tick": 3780,
+    "score": 18000,
+    "lives": 4,
+    "waves_cleared": 3,
+    "wave_clear_ticks": {
+      "1": 1305,
+      "2": 2440,
+      "3": 3780
+    },
+    "kills": 150,
+    "ufos_killed": 2,
+    "shots_fired": 189,
+    "hits": 152,
+    "deaths": 0,
+    "powerups_collected": {
+      "shield": 0,
+      "rapidFire": 1,
+      "spreadShot": 0,
+      "tripleShot": 1,
+      "laser": 0,
+      "specialCrate": 0
+    },
+    "ptr": 3780
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "observed_hash": "sha256:260538f5cba26b08fef47c7342b41857b45214897deb49bbe71e47eb318843de",
+      "summary": {
+        "tick": 3780,
+        "score": 18000,
+        "lives": 4,
+        "waves_cleared": 3,
+        "wave_clear_ticks": {
+          "1": 1305,
+          "2": 2440,
+          "3": 3780
+        },
+        "kills": 150,
+        "ufos_killed": 2,
+        "shots_fired": 189,
+        "hits": 152,
+        "deaths": 0,
+        "powerups_collected": {
+          "shield": 0,
+          "rapidFire": 1,
+          "spreadShot": 0,
+          "tripleShot": 1,
+          "laser": 0,
+          "specialCrate": 0
+        },
+        "ptr": 3780
+      },
+      "init": {
+        "ready": true,
+        "width": 800,
+        "height": 600
+      },
+      "frames": 1890,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 3780,
+      "png_stream_sha256": "sha256:ab187ab632ac46de80e697d182e90c3c3dc33a81fc295edc9ad14f8d51465d86",
+      "unique_pre_encode_frames": 1755,
+      "mp4_path": "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/star-defender-alpha/pass0-star-defender-alpha.mp4",
+      "mp4_bytes": 2092016,
+      "mp4_sha256": "sha256:f56a98877690600248974423b58fa2229b9b767dce347db872cc53e73215a926",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/star-defender-alpha/pass0-star-defender-alpha.mp4"
+      ],
+      "elapsed_s": 8.6,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "observed_hash": "sha256:260538f5cba26b08fef47c7342b41857b45214897deb49bbe71e47eb318843de",
+      "summary": {
+        "tick": 3780,
+        "score": 18000,
+        "lives": 4,
+        "waves_cleared": 3,
+        "wave_clear_ticks": {
+          "1": 1305,
+          "2": 2440,
+          "3": 3780
+        },
+        "kills": 150,
+        "ufos_killed": 2,
+        "shots_fired": 189,
+        "hits": 152,
+        "deaths": 0,
+        "powerups_collected": {
+          "shield": 0,
+          "rapidFire": 1,
+          "spreadShot": 0,
+          "tripleShot": 1,
+          "laser": 0,
+          "specialCrate": 0
+        },
+        "ptr": 3780
+      },
+      "init": {
+        "ready": true,
+        "width": 800,
+        "height": 600
+      },
+      "frames": 1890,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 3780,
+      "png_stream_sha256": "sha256:ab187ab632ac46de80e697d182e90c3c3dc33a81fc295edc9ad14f8d51465d86",
+      "unique_pre_encode_frames": 1755,
+      "mp4_path": "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/star-defender-alpha/pass1-star-defender-alpha.mp4",
+      "mp4_bytes": 2092016,
+      "mp4_sha256": "sha256:f56a98877690600248974423b58fa2229b9b767dce347db872cc53e73215a926",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/star-defender-alpha/pass1-star-defender-alpha.mp4"
+      ],
+      "elapsed_s": 8.66,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

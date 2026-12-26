@@ -1,0 +1,283 @@
+{
+  "id": "clockwork-keep",
+  "game_id": "ext_js_ludra_clockwork_keep",
+  "run_file": "submissions/runs/ext_js_ludra_clockwork_keep_tas_s1.json",
+  "run_sha256": "sha256:d5b3e567949bbe710651a7cc5f213354befbc316dbdfa7e07ec4fe506d6ac83d",
+  "source": "2787bb9a",
+  "full_commit": "2787bb9ab458e0b82291f348563fce2b6a643604",
+  "repo": "ersingvn/ludra",
+  "license": "MIT",
+  "determinism_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+  "observed_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+  "movie_path": "gallery/clockwork-keep/clockwork-keep.mp4",
+  "video_sha256": "sha256:b989fe31d73d3aa455af418542eb06c6e8a8f25a31e0622b1adda57aeedf29c6",
+  "video_bytes": 1551432,
+  "frames": 578,
+  "fps": 30,
+  "duration_s": 19.266667,
+  "width": 960,
+  "height": 540,
+  "dimensions": [
+    960,
+    540
+  ],
+  "native_hz": 60,
+  "total_ticks": 1156,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 1156,
+  "text": "原版 Ludra captureFrames 960×540 离屏画布，60 Hz 每 2 步采样 1 帧共 578 帧（30 fps，19.27 秒，第 2–1,156 步）。全 4 金币、0 死亡触旗通关。",
+  "timing": "Native 60 Hz (1156 ticks), stride 2 -> 30 fps (578 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 1156.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 578,
+  "total_frame_pairs": 578,
+  "png_stream_sha256": "sha256:3420c3f462cc9e9697a883d53ee140c0b3522f2faa026056408cf25119cfe663",
+  "per_frame_hashes_sha256": "sha256:9291b07cd44c6bd5d66308378fbf3255d2a1de9c9545af443a8582641a8366b7",
+  "unique_pre_encode_frames": 578,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0,
+      "pre_encode_png_sha256": "sha256:082cde156b654b80412cd145d0564d9959936a0d97eafd74c86ad0f5fa1c55f9"
+    },
+    {
+      "frame_index": 144,
+      "tick": 290,
+      "pts_s": 4.8,
+      "pre_encode_png_sha256": "sha256:8a932a959bc5bbb2d8232f39c34f36e42df2e0f1e47e1b1409b8fcde952f035d"
+    },
+    {
+      "frame_index": 289,
+      "tick": 580,
+      "pts_s": 9.633333,
+      "pre_encode_png_sha256": "sha256:c409af0b0b9fc4b4a9c922d4d2ab526030265e3d064f08d2060ca3f18c82e627"
+    },
+    {
+      "frame_index": 433,
+      "tick": 868,
+      "pts_s": 14.433333,
+      "pre_encode_png_sha256": "sha256:cc1131d9d96b31353301493a1deca8cf0ae262a17867d059049111d6ce25d0a1"
+    },
+    {
+      "frame_index": 577,
+      "tick": 1156,
+      "pts_s": 19.233333,
+      "pre_encode_png_sha256": "sha256:ba97a4ac367e68314e152bf19a6d001df8abc1550b504f0d7193c9fc5fe976d0"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 7274
+      },
+      {
+        "type": "free",
+        "offset": 7306,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 7314,
+        "size": 1544118
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 1156000,
+      "duration": "19.266667",
+      "nb_frames": "578"
+    },
+    "audio_streams": 0,
+    "frames": 578,
+    "fps": 30,
+    "duration_s": 19.266667,
+    "strict_decode_ok": true
+  },
+  "renderer": "Original ersingvn/ludra captureFrames (Canvas 2D via @napi-rs/canvas 0.1.100, Arial Bold fallback for offline Fredoka font, no WebGL postfx) at native 960x540.",
+  "limitations": "Matches gallery/clockwork-keep/origin.json: offline Arial Bold substitutes for Google Font Fredoka, WebGL postfx disabled, SVG player.svg <use href> mapped to xlink:href for Skia SVG decoder, stops on flag touch frame 1,156 before win banner fade-in.",
+  "summary": {
+    "tick": 1156,
+    "score": 1156,
+    "game_score": 4,
+    "lives": 3,
+    "deaths": 0,
+    "won": true
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "observed_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+      "summary": {
+        "tick": 1156,
+        "score": 1156,
+        "game_score": 4,
+        "lives": 3,
+        "deaths": 0,
+        "won": true
+      },
+      "frames": 578,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 1156,
+      "width": 960,
+      "height": 540,
+      "png_stream_sha256": "sha256:3420c3f462cc9e9697a883d53ee140c0b3522f2faa026056408cf25119cfe663",
+      "unique_pre_encode_frames": 578,
+      "mp4_path": "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/clockwork-keep/pass0-clockwork-keep.mp4",
+      "mp4_bytes": 1551432,
+      "mp4_sha256": "sha256:b989fe31d73d3aa455af418542eb06c6e8a8f25a31e0622b1adda57aeedf29c6",
+      "ffargs": [
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "18",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/clockwork-keep/pass0-clockwork-keep.mp4"
+      ],
+      "elapsed_s": 19.06,
+      "warnings": [
+        "[ludra] could not load font \"Fredoka\": Error: offline",
+        "[ludra] postfx needs WebGL, which this browser doesn't provide."
+      ],
+      "assets": {
+        "assets/player.svg": "sha256:c6ddccfb46723c1ca388ea9fbf2bebd280cca2ce1cd9d6cb4b8e65d6ec47d663",
+        "assets/lift.svg": "sha256:f59c73254a83cf15dbbedc142241a75aa513a1b82588bd25800e67d868897dbe",
+        "assets/lantern.svg": "sha256:68db0d5b704fd3a85a9472c4bb44082efb401c52308c97d31e20873934ccc743",
+        "assets/gate.svg": "sha256:d4aa2b29949e4b013077202c0ad02751977bad82c8bda242396d0825afb9806d",
+        "assets/flag.svg": "sha256:218b2d9beb0c44a88b010bf3588d7d74ba8eaf5946f8019fd125925460797b9b",
+        "assets/stone.svg": "sha256:e741a2e64370ff7a8c6476e179b97e635e23fe471136cfa91614e1d004da7a6f",
+        "assets/coin.svg": "sha256:4752e946cd597c81c3ed03d2f83bf67771f1bf1294467ab0dc76854ba212f747",
+        "assets/spikes.svg": "sha256:ff8ae300235296cbb12495bd23cfe43dad5fe1a811c682117a74263a657b9a6d",
+        "shaders/glow.frag": "sha256:5137074844f17a73007e6975bad2d90c75931cdfdd408a81268aed6c7f1742a8"
+      }
+    },
+    {
+      "pass": 1,
+      "observed_hash": "sha256:734bd0133669a84a996e0cc18fe1e832cb7a9100b5d4d08946dde3e83d6a7915",
+      "summary": {
+        "tick": 1156,
+        "score": 1156,
+        "game_score": 4,
+        "lives": 3,
+        "deaths": 0,
+        "won": true
+      },
+      "frames": 578,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 1156,
+      "width": 960,
+      "height": 540,
+      "png_stream_sha256": "sha256:3420c3f462cc9e9697a883d53ee140c0b3522f2faa026056408cf25119cfe663",
+      "unique_pre_encode_frames": 578,
+      "mp4_path": "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/clockwork-keep/pass1-clockwork-keep.mp4",
+      "mp4_bytes": 1551432,
+      "mp4_sha256": "sha256:b989fe31d73d3aa455af418542eb06c6e8a8f25a31e0622b1adda57aeedf29c6",
+      "ffargs": [
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "18",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_arcade/work/clockwork-keep/pass1-clockwork-keep.mp4"
+      ],
+      "elapsed_s": 18.45,
+      "warnings": [
+        "[ludra] could not load font \"Fredoka\": Error: offline",
+        "[ludra] postfx needs WebGL, which this browser doesn't provide."
+      ],
+      "assets": {
+        "assets/player.svg": "sha256:c6ddccfb46723c1ca388ea9fbf2bebd280cca2ce1cd9d6cb4b8e65d6ec47d663",
+        "assets/lift.svg": "sha256:f59c73254a83cf15dbbedc142241a75aa513a1b82588bd25800e67d868897dbe",
+        "assets/lantern.svg": "sha256:68db0d5b704fd3a85a9472c4bb44082efb401c52308c97d31e20873934ccc743",
+        "assets/gate.svg": "sha256:d4aa2b29949e4b013077202c0ad02751977bad82c8bda242396d0825afb9806d",
+        "assets/flag.svg": "sha256:218b2d9beb0c44a88b010bf3588d7d74ba8eaf5946f8019fd125925460797b9b",
+        "assets/stone.svg": "sha256:e741a2e64370ff7a8c6476e179b97e635e23fe471136cfa91614e1d004da7a6f",
+        "assets/coin.svg": "sha256:4752e946cd597c81c3ed03d2f83bf67771f1bf1294467ab0dc76854ba212f747",
+        "assets/spikes.svg": "sha256:ff8ae300235296cbb12495bd23cfe43dad5fe1a811c682117a74263a657b9a6d",
+        "shaders/glow.frag": "sha256:5137074844f17a73007e6975bad2d90c75931cdfdd408a81268aed6c7f1742a8"
+      }
+    }
+  ]
+}
