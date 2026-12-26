@@ -1,0 +1,71 @@
+{
+  "id": "danmaku",
+  "game_id": "ext_js_danmaku",
+  "run_file": "submissions/runs/ext_js_danmaku_tas_safe_corridor_seed42.json",
+  "run_sha256": "sha256:9e2eac3469c515ab996f5d227a06fff89613379a773b1db05cb1e9c1d590a08d",
+  "source": "b875178e749ad289fc1b09343ace8738e2cf83c9",
+  "determinism_hash": "sha256:b3449b361b5c586ac42ff86f083c84b961ce165c480e71c64867f1f70f3e7196",
+  "observed_hash": "sha256:b3449b361b5c586ac42ff86f083c84b961ce165c480e71c64867f1f70f3e7196",
+  "coverage": "game",
+  "movie_path": "gallery/danmaku/danmaku.mp4",
+  "sha256": "sha256:cfc3f45b41543cfc42419b942597deb7b4abfc77015ce181f5869d8af0889934",
+  "video_sha256": "sha256:cfc3f45b41543cfc42419b942597deb7b4abfc77015ce181f5869d8af0889934",
+  "frames": 3673,
+  "fps": 30.0,
+  "width": 480,
+  "height": 640,
+  "duration_s": 122.433333,
+  "size_bytes": 7655841,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "网页压缩版静音 H.264 录像（480×640，30 fps，CRF 32，7.66 MB；由 221.67 MB 60 fps 母带按 stride=2 相位偏移 0 抽帧转码）。共 3,673 帧（对应原 60 Hz 第一关 7,345 步，约 122.43 秒），对齐保留首帧与第 7345 步通关判定末帧。第 6,969 步击破 Sentinel，零死亡未用炸弹，终分 183,770 分、267 次擦弹；录像止于通关判定。",
+  "master_mp4_path": "gallery/danmaku/danmaku.mp4",
+  "master_mp4_sha256": "sha256:b8674a0dc84e90a7aa5d6c6d44880c78e760c357f354e52fa40e7c55b0b813be",
+  "master_mp4_bytes": 221674265,
+  "master_frames": 7345,
+  "master_fps": 60.0,
+  "master_width": 960,
+  "master_height": 1280,
+  "master_evidence": {
+    "path": "gallery/danmaku/origin.json",
+    "sha256": "sha256:36ceac11fb7e7d5835e6d3d4136d3df1b5c584d0f394f9956b7db092c7513a15"
+  },
+  "master_movie_proof": {
+    "path": "gallery/danmaku/movie-proof.json",
+    "sha256": "sha256:48c32bcd9bd1cd60ae410cfcb4438e0437b8e2ed738552675087711d858d9839"
+  },
+  "transcode_params": {
+    "codec": "libx264",
+    "profile": "high",
+    "level": "4.1",
+    "pix_fmt": "yuv420p",
+    "preset": "slow",
+    "crf": 32,
+    "width": 480,
+    "height": 640,
+    "stride": 2,
+    "phase_offset": 0,
+    "first_master_frame_index": 0,
+    "last_master_frame_index": 7344,
+    "master_frames": 7345,
+    "output_frames": 3673,
+    "master_fps": 60.0,
+    "output_fps": 30,
+    "gop": 120,
+    "audio_streams": 0,
+    "movflags": "+faststart",
+    "scale_flags": "lanczos",
+    "ffmpeg_vf": "select='eq(mod(n,2),0)',scale=480:640:flags=lanczos,settb=1/30,setpts=N,format=yuv420p",
+    "attempts": [
+      {
+        "width": 480,
+        "height": 640,
+        "crf": 32,
+        "size_bytes": 7655841,
+        "nb_frames": 3673
+      }
+    ]
+  }
+}

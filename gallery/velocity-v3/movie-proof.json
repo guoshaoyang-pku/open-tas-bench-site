@@ -1,0 +1,71 @@
+{
+  "id": "velocity-v3",
+  "game_id": "ext_js_velocity_rush",
+  "run_file": "submissions/runs/ext_js_velocity_rush_tas_circuit_1lap_terzo_v3.json",
+  "run_sha256": "sha256:27b10659a122593e968dd9a5a73962272fd3594572806ef9fad85d05a847850a",
+  "source": "d6aea3098be3",
+  "determinism_hash": "sha256:9cf4d564c80f3e4adac170c03cedca4cb825e06da686eb1015ecf01b14e8cc91",
+  "observed_hash": null,
+  "coverage": "prefix",
+  "movie_path": "gallery/velocity-v3/velocity-v3-prefix.mp4",
+  "sha256": "sha256:6f2b873660526b40bc96a62f283cabbd48733c7397d31335c10c816d9d9944b5",
+  "video_sha256": "sha256:6f2b873660526b40bc96a62f283cabbd48733c7397d31335c10c816d9d9944b5",
+  "frames": 720,
+  "fps": 60.0,
+  "width": 960,
+  "height": 540,
+  "duration_s": 12.0,
+  "size_bytes": 2640479,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "网页压缩版静音 H.264 录像（960×540，60 fps，CRF 26，2.64 MB；由 30.44 MB 1440×810 60 fps 母带转码）。完整保留全部 720 帧（步进 1，精确前缀范围 12.000 秒，对应原版 v3 前 1,440 步）。第 800–854 步腾空，第 855–974 步连续漂移；此片仅展示第 6,504 步分叉前的起跑片段，未完赛。",
+  "master_mp4_path": "gallery/velocity-v3/velocity-v3-prefix.mp4",
+  "master_mp4_sha256": "sha256:8e65eb5e07a5a3891e8e9259383aa5432357e8f5980d21c045b0dd53b100ffba",
+  "master_mp4_bytes": 30438209,
+  "master_frames": 720,
+  "master_fps": 60.0,
+  "master_width": 1440,
+  "master_height": 810,
+  "master_evidence": {
+    "path": "gallery/velocity-v3/origin.json",
+    "sha256": "sha256:43275acc182907c7a190846a9edd3f1044aef1ac30d44aa1169e0546270ce30c"
+  },
+  "master_movie_proof": {
+    "path": "gallery/velocity-v3/movie-receipt.json",
+    "sha256": "sha256:ebefe5a719c6365d7c178febf03eef3fe3a730ed1685caea73894747709a7acd"
+  },
+  "transcode_params": {
+    "codec": "libx264",
+    "profile": "high",
+    "level": "4.1",
+    "pix_fmt": "yuv420p",
+    "preset": "slow",
+    "crf": 26,
+    "width": 960,
+    "height": 540,
+    "stride": 1,
+    "phase_offset": 0,
+    "first_master_frame_index": 0,
+    "last_master_frame_index": 719,
+    "master_frames": 720,
+    "output_frames": 720,
+    "master_fps": 60.0,
+    "output_fps": 60,
+    "gop": 240,
+    "audio_streams": 0,
+    "movflags": "+faststart",
+    "scale_flags": "lanczos",
+    "ffmpeg_vf": "scale=960:540:flags=lanczos,format=yuv420p",
+    "attempts": [
+      {
+        "width": 960,
+        "height": 540,
+        "crf": 26,
+        "size_bytes": 2640479,
+        "nb_frames": 720
+      }
+    ]
+  }
+}

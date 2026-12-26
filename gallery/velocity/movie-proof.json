@@ -1,0 +1,71 @@
+{
+  "id": "velocity",
+  "game_id": "ext_js_velocity_rush",
+  "run_file": "submissions/runs/ext_js_velocity_rush_baseline_circuit_1lap_terzo.json",
+  "run_sha256": "sha256:aea564462707b5c4891f922408536d6a128fbc29264289c96438e999b24736a3",
+  "source": "d6aea3098be3",
+  "determinism_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+  "observed_hash": "sha256:8fc135e8e7d0c1c5e53dd8aa333f662594a535364821ea295d0e0fd3833be771",
+  "coverage": "game",
+  "movie_path": "gallery/velocity/velocity.mp4",
+  "sha256": "sha256:9b04fc50ab81575a920651761b53beb5ee8bec5130e0f2e4b39581a64e55b4b2",
+  "video_sha256": "sha256:9b04fc50ab81575a920651761b53beb5ee8bec5130e0f2e4b39581a64e55b4b2",
+  "frames": 2118,
+  "fps": 30.0,
+  "width": 960,
+  "height": 540,
+  "duration_s": 70.6,
+  "size_bytes": 8531340,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "网页压缩版静音 H.264 录像（960×540，30 fps，CRF 29，8.53 MB；由 204.74 MB 1440×810 60 fps 母带按 stride=2 相位偏移 1 抽帧转码）。基线完整单圈共 2,118 帧（对应母带 4,236 帧、120 Hz 共 8,471 步，用时 70.592 秒，片长 70.600 秒），相位对齐保留冲线末帧。第 950–1002 步腾空，单圈第一、0 碰撞、全圈无漂移。",
+  "master_mp4_path": "gallery/velocity/velocity.mp4",
+  "master_mp4_sha256": "sha256:e4f338bd7cf14df12ba84ef97964f53823a4fca1048d55abbfad55bcf8ce6ebb",
+  "master_mp4_bytes": 204741485,
+  "master_frames": 4236,
+  "master_fps": 60.0,
+  "master_width": 1440,
+  "master_height": 810,
+  "master_evidence": {
+    "path": "gallery/velocity/origin.json",
+    "sha256": "sha256:201f1e60a81f1a1e56c2ff7ba789c22b8699bd0289d5e07b337e1becccfb5231"
+  },
+  "master_movie_proof": {
+    "path": "gallery/velocity/movie-receipt.json",
+    "sha256": "sha256:a858da6bdbdb4537582fb0b8422453b9f254b0f200a08d0dd360e79d0fb176d1"
+  },
+  "transcode_params": {
+    "codec": "libx264",
+    "profile": "high",
+    "level": "4.1",
+    "pix_fmt": "yuv420p",
+    "preset": "slow",
+    "crf": 29,
+    "width": 960,
+    "height": 540,
+    "stride": 2,
+    "phase_offset": 1,
+    "first_master_frame_index": 1,
+    "last_master_frame_index": 4235,
+    "master_frames": 4236,
+    "output_frames": 2118,
+    "master_fps": 60.0,
+    "output_fps": 30,
+    "gop": 120,
+    "audio_streams": 0,
+    "movflags": "+faststart",
+    "scale_flags": "lanczos",
+    "ffmpeg_vf": "select='eq(mod(n,2),1)',scale=960:540:flags=lanczos,settb=1/30,setpts=N,format=yuv420p",
+    "attempts": [
+      {
+        "width": 960,
+        "height": 540,
+        "crf": 29,
+        "size_bytes": 8531340,
+        "nb_frames": 2118
+      }
+    ]
+  }
+}
