@@ -1,0 +1,2952 @@
+{
+  "run_file": "submissions/runs/ext_js_xiangqi_tactic_fork_pin_tas_negascout_tt_hh_d3.json",
+  "run_sha256": "sha256:acce111c11c2c45d60c0a6209e1175d32e2d8b26393219beb0ffd0bfaa43f9df",
+  "game_id": "ext_js_xiangqi",
+  "source": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "determinism_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+  "observed_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+  "ranked_units": 21,
+  "agent_id": "tas_negascout_tt_hh_d3",
+  "level_id": "tactic_fork_pin",
+  "rng_seed": 20260501,
+  "score": 179,
+  "inputs": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "e4e3",
+      "from": [
+        4,
+        4
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "piece": "R",
+      "capture": "R"
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "i3i4",
+      "from": [
+        8,
+        3
+      ],
+      "to": [
+        8,
+        4
+      ],
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "e3e2",
+      "from": [
+        4,
+        3
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "piece": "R",
+      "capture": "C"
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "d0e1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "e2h2",
+      "from": [
+        4,
+        2
+      ],
+      "to": [
+        7,
+        2
+      ],
+      "piece": "R",
+      "capture": "N"
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "e0d0",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "g5g4",
+      "from": [
+        6,
+        5
+      ],
+      "to": [
+        6,
+        4
+      ],
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "uci": "a3a4",
+      "from": [
+        0,
+        3
+      ],
+      "to": [
+        0,
+        4
+      ],
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "red",
+      "uci": "c5a4",
+      "from": [
+        2,
+        5
+      ],
+      "to": [
+        0,
+        4
+      ],
+      "piece": "N",
+      "capture": "P"
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "uci": "i4i5",
+      "from": [
+        8,
+        4
+      ],
+      "to": [
+        8,
+        5
+      ],
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "red",
+      "uci": "i6i5",
+      "from": [
+        8,
+        6
+      ],
+      "to": [
+        8,
+        5
+      ],
+      "piece": "P",
+      "capture": "P"
+    },
+    {
+      "ply": 12,
+      "side": "black",
+      "uci": "d0d1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "red",
+      "uci": "e7g7",
+      "from": [
+        4,
+        7
+      ],
+      "to": [
+        6,
+        7
+      ],
+      "piece": "C",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "black",
+      "uci": "g0i2",
+      "from": [
+        6,
+        0
+      ],
+      "to": [
+        8,
+        2
+      ],
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 15,
+      "side": "red",
+      "uci": "h2i2",
+      "from": [
+        7,
+        2
+      ],
+      "to": [
+        8,
+        2
+      ],
+      "piece": "R",
+      "capture": "B"
+    },
+    {
+      "ply": 16,
+      "side": "black",
+      "uci": "d1d0",
+      "from": [
+        3,
+        1
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 17,
+      "side": "red",
+      "uci": "i2e2",
+      "from": [
+        8,
+        2
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 18,
+      "side": "black",
+      "uci": "e1f2",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 19,
+      "side": "red",
+      "uci": "e2d2",
+      "from": [
+        4,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 20,
+      "side": "black",
+      "uci": "d0d1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 21,
+      "side": "red",
+      "uci": "d2d1",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "piece": "R",
+      "capture": "K"
+    }
+  ],
+  "upstream": {
+    "repo": "lhttjdr/xiangqi",
+    "commit": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+    "checked_out_files": 64,
+    "files_digest": "sha256:4310965367f7f48532215c1d73066bc12b335fd4ff776f6ef7e0d58e9b71e5f5",
+    "adapter": {
+      "UPSTREAM.md": "sha256:4eb125e4c561af10922a288bb491e7e747a73490189332742a82c4d9ba4ddc53",
+      "engine.mjs": "sha256:f90d7d09115ba3a599d4921efe22f1aebfdf87215dbb4d57bfcc9cdb4d3e3a8e",
+      "run_and_verify.mjs": "sha256:1f3ea1764bc6bf90b11e30be1b0411d1f8fe0b484638a92947a03a889d0f8cb0",
+      "scenarios.mjs": "sha256:6a10964f237ccc418d883feac505cbbd11b6912e9dc409f4d3f3871aacd43b48",
+      "solver.mjs": "sha256:7d5b02a785c9f3c2352295961aeac34967d7bc30d78e7d1205ed977d5ebb99ea"
+    }
+  },
+  "license_text": "The MIT License (MIT)\n\nCopyright (c) 2014 lhttjdr\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+  "method": "捆绑上游 lhttjdr/xiangqi 同提交的 src/UI/Board.ts、Piece.ts、Setting.ts 与 src/common/*，载入 tactic_fork_pin 初始 FEN 并按实测 21 手逐手调用原版 BoardUI.update 与 Rule.isLegalMove，等待原动画互斥锁释放后截取 460×510 棋盘画布。",
+  "scripts": {
+    "agents.mjs": "sha256:33b333cf73448ddcb48b3ff8cdeaf7d47d49c98bdc21c76428b6e4912dbb8a70",
+    "replay.py": "sha256:bf39762ee0656431bf1dd9fb250a7436db0f424b42687aeebfb3294e1b2dc8ea",
+    "build.sh": "sha256:5e402e8f44e88a78297c609220f79bb900d05b6d4da366ad412bac4d449ee9a7",
+    "package.py": "sha256:89bf0ba61f8fe0e424cf5090d36485d18472fdf40aa09f1c311294f4e3c28819",
+    "captions.py": "sha256:a01a83fe55cd2c7b57890447b7672249da21df7e4a33e7ab101c0ac757c22764"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "observed_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+    "actions_sha256": "sha256:072289ee8c3cfc4c6fa34b35061a87cbeffe943e2cfa1cd96bdc37f01b1f6731",
+    "state_sha256": "sha256:99cd77d2b5c942d7599dcefb72d3486b8020ca86c6f051f374f14992e648645f",
+    "payload": {
+      "level_id": "tactic_fork_pin",
+      "fen": "3akab2/9/4c2n1/p3r3p/4R4/2N3P2/P7P/4C4/9/3AKAB2 w",
+      "outcome": "win",
+      "endReason": "king_captured",
+      "plies": 21,
+      "finalFen": "5a3/3R5/5a3/9/N5P2/8P/P8/6C2/9/3AKAB2 b",
+      "finalMaterialDiff": 2250
+    }
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "fen": "3akab2/9/4c2n1/p3r3p/4R4/2N3P2/P7P/4C4/9/3AKAB2 w",
+        "pieceCount": 19,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "black",
+            "name": "砲"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "black",
+            "name": "馬"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "owner": "black",
+            "name": "車"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 4,
+            "y": 4,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 1,
+        "move": {
+          "ply": 1,
+          "side": "red",
+          "uci": "e4e3",
+          "from": [
+            4,
+            4
+          ],
+          "to": [
+            4,
+            3
+          ],
+          "piece": "R",
+          "capture": "R"
+        },
+        "fen": "3akab2/9/4c2n1/p3R3p/9/2N3P2/P7P/4C4/9/3AKAB2 b",
+        "pieceCount": 18,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "black",
+            "name": "砲"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "black",
+            "name": "馬"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "move": {
+          "ply": 2,
+          "side": "black",
+          "uci": "i3i4",
+          "from": [
+            8,
+            3
+          ],
+          "to": [
+            8,
+            4
+          ],
+          "piece": "P",
+          "capture": null
+        },
+        "fen": "3akab2/9/4c2n1/p3R4/8p/2N3P2/P7P/4C4/9/3AKAB2 w",
+        "pieceCount": 18,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "black",
+            "name": "砲"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "black",
+            "name": "馬"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "move": {
+          "ply": 3,
+          "side": "red",
+          "uci": "e3e2",
+          "from": [
+            4,
+            3
+          ],
+          "to": [
+            4,
+            2
+          ],
+          "piece": "R",
+          "capture": "C"
+        },
+        "fen": "3akab2/9/4R2n1/p8/8p/2N3P2/P7P/4C4/9/3AKAB2 b",
+        "pieceCount": 17,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "black",
+            "name": "馬"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "move": {
+          "ply": 4,
+          "side": "black",
+          "uci": "d0e1",
+          "from": [
+            3,
+            0
+          ],
+          "to": [
+            4,
+            1
+          ],
+          "piece": "G",
+          "capture": null
+        },
+        "fen": "4kab2/4a4/4R2n1/p8/8p/2N3P2/P7P/4C4/9/3AKAB2 w",
+        "pieceCount": 17,
+        "pieces": [
+          {
+            "x": 4,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "black",
+            "name": "馬"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "move": {
+          "ply": 5,
+          "side": "red",
+          "uci": "e2h2",
+          "from": [
+            4,
+            2
+          ],
+          "to": [
+            7,
+            2
+          ],
+          "piece": "R",
+          "capture": "N"
+        },
+        "fen": "4kab2/4a4/7R1/p8/8p/2N3P2/P7P/4C4/9/3AKAB2 b",
+        "pieceCount": 16,
+        "pieces": [
+          {
+            "x": 4,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "move": {
+          "ply": 6,
+          "side": "black",
+          "uci": "e0d0",
+          "from": [
+            4,
+            0
+          ],
+          "to": [
+            3,
+            0
+          ],
+          "piece": "K",
+          "capture": null
+        },
+        "fen": "3k1ab2/4a4/7R1/p8/8p/2N3P2/P7P/4C4/9/3AKAB2 w",
+        "pieceCount": 16,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "move": {
+          "ply": 7,
+          "side": "red",
+          "uci": "g5g4",
+          "from": [
+            6,
+            5
+          ],
+          "to": [
+            6,
+            4
+          ],
+          "piece": "P",
+          "capture": null
+        },
+        "fen": "3k1ab2/4a4/7R1/p8/6P1p/2N6/P7P/4C4/9/3AKAB2 b",
+        "pieceCount": 16,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "move": {
+          "ply": 8,
+          "side": "black",
+          "uci": "a3a4",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            0,
+            4
+          ],
+          "piece": "P",
+          "capture": null
+        },
+        "fen": "3k1ab2/4a4/7R1/9/p5P1p/2N6/P7P/4C4/9/3AKAB2 w",
+        "pieceCount": 16,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "move": {
+          "ply": 9,
+          "side": "red",
+          "uci": "c5a4",
+          "from": [
+            2,
+            5
+          ],
+          "to": [
+            0,
+            4
+          ],
+          "piece": "N",
+          "capture": "P"
+        },
+        "fen": "3k1ab2/4a4/7R1/9/N5P1p/9/P7P/4C4/9/3AKAB2 b",
+        "pieceCount": 15,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "move": {
+          "ply": 10,
+          "side": "black",
+          "uci": "i4i5",
+          "from": [
+            8,
+            4
+          ],
+          "to": [
+            8,
+            5
+          ],
+          "piece": "P",
+          "capture": null
+        },
+        "fen": "3k1ab2/4a4/7R1/9/N5P2/8p/P7P/4C4/9/3AKAB2 w",
+        "pieceCount": 15,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "black",
+            "name": "卒"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "move": {
+          "ply": 11,
+          "side": "red",
+          "uci": "i6i5",
+          "from": [
+            8,
+            6
+          ],
+          "to": [
+            8,
+            5
+          ],
+          "piece": "P",
+          "capture": "P"
+        },
+        "fen": "3k1ab2/4a4/7R1/9/N5P2/8P/P8/4C4/9/3AKAB2 b",
+        "pieceCount": 14,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "move": {
+          "ply": 12,
+          "side": "black",
+          "uci": "d0d1",
+          "from": [
+            3,
+            0
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "piece": "K",
+          "capture": null
+        },
+        "fen": "5ab2/3ka4/7R1/9/N5P2/8P/P8/4C4/9/3AKAB2 w",
+        "pieceCount": 14,
+        "pieces": [
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 4,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 13,
+        "move": {
+          "ply": 13,
+          "side": "red",
+          "uci": "e7g7",
+          "from": [
+            4,
+            7
+          ],
+          "to": [
+            6,
+            7
+          ],
+          "piece": "C",
+          "capture": null
+        },
+        "fen": "5ab2/3ka4/7R1/9/N5P2/8P/P8/6C2/9/3AKAB2 b",
+        "pieceCount": 14,
+        "pieces": [
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 14,
+        "move": {
+          "ply": 14,
+          "side": "black",
+          "uci": "g0i2",
+          "from": [
+            6,
+            0
+          ],
+          "to": [
+            8,
+            2
+          ],
+          "piece": "B",
+          "capture": null
+        },
+        "fen": "5a3/3ka4/7Rb/9/N5P2/8P/P8/6C2/9/3AKAB2 w",
+        "pieceCount": 14,
+        "pieces": [
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 7,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "owner": "black",
+            "name": "象"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 15,
+        "move": {
+          "ply": 15,
+          "side": "red",
+          "uci": "h2i2",
+          "from": [
+            7,
+            2
+          ],
+          "to": [
+            8,
+            2
+          ],
+          "piece": "R",
+          "capture": "B"
+        },
+        "fen": "5a3/3ka4/8R/9/N5P2/8P/P8/6C2/9/3AKAB2 b",
+        "pieceCount": 13,
+        "pieces": [
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 16,
+        "move": {
+          "ply": 16,
+          "side": "black",
+          "uci": "d1d0",
+          "from": [
+            3,
+            1
+          ],
+          "to": [
+            3,
+            0
+          ],
+          "piece": "K",
+          "capture": null
+        },
+        "fen": "3k1a3/4a4/8R/9/N5P2/8P/P8/6C2/9/3AKAB2 w",
+        "pieceCount": 13,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 17,
+        "move": {
+          "ply": 17,
+          "side": "red",
+          "uci": "i2e2",
+          "from": [
+            8,
+            2
+          ],
+          "to": [
+            4,
+            2
+          ],
+          "piece": "R",
+          "capture": null
+        },
+        "fen": "3k1a3/4a4/4R4/9/N5P2/8P/P8/6C2/9/3AKAB2 b",
+        "pieceCount": 13,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 18,
+        "move": {
+          "ply": 18,
+          "side": "black",
+          "uci": "e1f2",
+          "from": [
+            4,
+            1
+          ],
+          "to": [
+            5,
+            2
+          ],
+          "piece": "G",
+          "capture": null
+        },
+        "fen": "3k1a3/9/4Ra3/9/N5P2/8P/P8/6C2/9/3AKAB2 w",
+        "pieceCount": 13,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 19,
+        "move": {
+          "ply": 19,
+          "side": "red",
+          "uci": "e2d2",
+          "from": [
+            4,
+            2
+          ],
+          "to": [
+            3,
+            2
+          ],
+          "piece": "R",
+          "capture": null
+        },
+        "fen": "3k1a3/9/3R1a3/9/N5P2/8P/P8/6C2/9/3AKAB2 b",
+        "pieceCount": 13,
+        "pieces": [
+          {
+            "x": 3,
+            "y": 0,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 20,
+        "move": {
+          "ply": 20,
+          "side": "black",
+          "uci": "d0d1",
+          "from": [
+            3,
+            0
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "piece": "K",
+          "capture": null
+        },
+        "fen": "5a3/3k5/3R1a3/9/N5P2/8P/P8/6C2/9/3AKAB2 w",
+        "pieceCount": 13,
+        "pieces": [
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "owner": "black",
+            "name": "將"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      },
+      {
+        "n": 21,
+        "move": {
+          "ply": 21,
+          "side": "red",
+          "uci": "d2d1",
+          "from": [
+            3,
+            2
+          ],
+          "to": [
+            3,
+            1
+          ],
+          "piece": "R",
+          "capture": "K"
+        },
+        "fen": "5a3/3R5/5a3/9/N5P2/8P/P8/6C2/9/3AKAB2 b",
+        "pieceCount": 12,
+        "pieces": [
+          {
+            "x": 5,
+            "y": 0,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "owner": "red",
+            "name": "俥"
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "owner": "black",
+            "name": "士"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "owner": "red",
+            "name": "傌"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "owner": "red",
+            "name": "兵"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "owner": "red",
+            "name": "炮"
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "owner": "red",
+            "name": "帥"
+          },
+          {
+            "x": 5,
+            "y": 9,
+            "owner": "red",
+            "name": "仕"
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "owner": "red",
+            "name": "相"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:b9a42928935bd6ff10fbc979ef00fa140cde5fb4da668ff75dc6374ddb1dfb35",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 1,
+        "name": "ply-001.png",
+        "sha256": "sha256:a48c309a1339448b721c63e3fb0b115759e741b5860732c875f97222dca9ea17",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 3,
+        "name": "ply-003.png",
+        "sha256": "sha256:e12570b48a3aab9351cb9151b655a33d1da22052abbd6741f3f078c94bc95101",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 5,
+        "name": "ply-005.png",
+        "sha256": "sha256:84895dcb3caa885e0fec27a9e7ca874358d94593c5ec6aa5765723d1b2e6096a",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 9,
+        "name": "ply-009.png",
+        "sha256": "sha256:46428d368e933339ddbfe75f2797b7a3ace7c8bc9239a888b646c6e037d4d21f",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 11,
+        "name": "ply-011.png",
+        "sha256": "sha256:686ea4e4c4123577b69cf3ecd74d6edcb8f7321248f74539036528cd05f190e4",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 15,
+        "name": "ply-015.png",
+        "sha256": "sha256:68f970b50290646fbadf9188ada90823250248bc5aa53b36d74f501220aab000",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 17,
+        "name": "ply-017.png",
+        "sha256": "sha256:06d0c94c64f1d2b9549ed5669ada940d8b21d542b57be530cc635d1f5c31e831",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 19,
+        "name": "ply-019.png",
+        "sha256": "sha256:ca1124aee81dd110b7b2d7261ea3e3ed8599468a7f35e4adb694bf1d4fc505cf",
+        "size": [
+          464,
+          514
+        ]
+      },
+      {
+        "n": 21,
+        "name": "ply-021.png",
+        "sha256": "sha256:3cfb49d93935ce3459428f61b0c1f538e5f5b182a67e1beb259633bc0d511333",
+        "size": [
+          464,
+          514
+        ]
+      }
+    ],
+    "routed_files": {
+      "index.html": "sha256:80f582d46424c0275efbe1998ae08321ecb9323e293acb25a93d32fb1bdb25e4",
+      "xiangqi.js": "sha256:ef9dced59836e7fc2b7c713eb0d2d32ff704c0da533b7bff5088f2d32e929e39"
+    },
+    "selector": "#board",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:ada5f8e7995b42a4c05588c0a220af6cb013a88efb6522431d56330481ae2c0d",
+      "state_trace_sha256": "sha256:2aba56099c630dc9297b81731ead4c608def60fc798b5d65db24e46e611bd1ce",
+      "observed_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+      "png_sha256": [
+        "sha256:b9a42928935bd6ff10fbc979ef00fa140cde5fb4da668ff75dc6374ddb1dfb35",
+        "sha256:a48c309a1339448b721c63e3fb0b115759e741b5860732c875f97222dca9ea17",
+        "sha256:e12570b48a3aab9351cb9151b655a33d1da22052abbd6741f3f078c94bc95101",
+        "sha256:84895dcb3caa885e0fec27a9e7ca874358d94593c5ec6aa5765723d1b2e6096a",
+        "sha256:46428d368e933339ddbfe75f2797b7a3ace7c8bc9239a888b646c6e037d4d21f",
+        "sha256:686ea4e4c4123577b69cf3ecd74d6edcb8f7321248f74539036528cd05f190e4",
+        "sha256:68f970b50290646fbadf9188ada90823250248bc5aa53b36d74f501220aab000",
+        "sha256:06d0c94c64f1d2b9549ed5669ada940d8b21d542b57be530cc635d1f5c31e831",
+        "sha256:ca1124aee81dd110b7b2d7261ea3e3ed8599468a7f35e4adb694bf1d4fc505cf",
+        "sha256:3cfb49d93935ce3459428f61b0c1f538e5f5b182a67e1beb259633bc0d511333"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:ada5f8e7995b42a4c05588c0a220af6cb013a88efb6522431d56330481ae2c0d",
+      "state_trace_sha256": "sha256:2aba56099c630dc9297b81731ead4c608def60fc798b5d65db24e46e611bd1ce",
+      "observed_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+      "png_sha256": [
+        "sha256:b9a42928935bd6ff10fbc979ef00fa140cde5fb4da668ff75dc6374ddb1dfb35",
+        "sha256:a48c309a1339448b721c63e3fb0b115759e741b5860732c875f97222dca9ea17",
+        "sha256:e12570b48a3aab9351cb9151b655a33d1da22052abbd6741f3f078c94bc95101",
+        "sha256:84895dcb3caa885e0fec27a9e7ca874358d94593c5ec6aa5765723d1b2e6096a",
+        "sha256:46428d368e933339ddbfe75f2797b7a3ace7c8bc9239a888b646c6e037d4d21f",
+        "sha256:686ea4e4c4123577b69cf3ecd74d6edcb8f7321248f74539036528cd05f190e4",
+        "sha256:68f970b50290646fbadf9188ada90823250248bc5aa53b36d74f501220aab000",
+        "sha256:06d0c94c64f1d2b9549ed5669ada940d8b21d542b57be530cc635d1f5c31e831",
+        "sha256:ca1124aee81dd110b7b2d7261ea3e3ed8599468a7f35e4adb694bf1d4fc505cf",
+        "sha256:3cfb49d93935ce3459428f61b0c1f538e5f5b182a67e1beb259633bc0d511333"
+      ]
+    }
+  ]
+}

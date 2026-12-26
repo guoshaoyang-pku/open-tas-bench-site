@@ -1,0 +1,342 @@
+{
+  "run_file": "submissions/runs/ext_c_gomoku_match_vs_naive_black_seed42.json",
+  "run_sha256": "sha256:9be8cc628a63326f0c4cd20966cf3084cf7cfd01a73a37cf2fd637794eba4947",
+  "game_id": "ext_c_gomoku",
+  "source": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+  "determinism_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+  "observed_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+  "ranked_units": 11,
+  "agent_id": "kig_standard_c",
+  "level_id": "match-vs-naive-black-v1",
+  "rng_seed": 42,
+  "score": 1,
+  "inputs": [
+    "1:engine:7,7",
+    "2:naive:6,6",
+    "3:engine:8,6",
+    "4:naive:7,5",
+    "5:engine:8,4",
+    "6:naive:7,3",
+    "7:engine:8,7",
+    "8:naive:7,6",
+    "9:engine:8,5",
+    "10:naive:7,4",
+    "11:engine:8,3"
+  ],
+  "upstream": {
+    "repo": "kigster/gomoku-ansi-c",
+    "commit": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+    "checked_out_files": 2192,
+    "files_digest": "sha256:1623e0c77e1e728bbeb3d4044cd9bda91886e3d36e9a0b78aa75fb7ef95b4e58",
+    "adapter": {
+      "UPSTREAM.md": "sha256:2e7521dd090a0a903d0eb36c6fad146de333306d97a69d1f35cd7f27e52dff45",
+      "run_and_verify.py": "sha256:adbc8c1414efb207dcbb611b9cbbdff371436a332e41b424883dbcb6bca78c8f"
+    }
+  },
+  "license_text": "Copyright © 2012-2025 Konstantin Gredeskoul & Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+  "method": "用 clang -O2 -DNO_JSON 编译同提交 kigster/gomoku-ansi-c 的 C Gomocup 引擎复算执黑对局，按 coords.c（col=gx, row=gy）坐标约定在原版 React SVG Board.tsx 上点击落子，截取木纹棋盘。",
+  "scripts": {
+    "agents.mjs": "sha256:33b333cf73448ddcb48b3ff8cdeaf7d47d49c98bdc21c76428b6e4912dbb8a70",
+    "replay.py": "sha256:bf39762ee0656431bf1dd9fb250a7436db0f424b42687aeebfb3294e1b2dc8ea",
+    "build.sh": "sha256:5e402e8f44e88a78297c609220f79bb900d05b6d4da366ad412bac4d449ee9a7",
+    "package.py": "sha256:89bf0ba61f8fe0e424cf5090d36485d18472fdf40aa09f1c311294f4e3c28819",
+    "captions.py": "sha256:a01a83fe55cd2c7b57890447b7672249da21df7e4a33e7ab101c0ac757c22764"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "payload": {
+      "actions": [
+        "1:engine:7,7",
+        "2:naive:6,6",
+        "3:engine:8,6",
+        "4:naive:7,5",
+        "5:engine:8,4",
+        "6:naive:7,3",
+        "7:engine:8,7",
+        "8:naive:7,6",
+        "9:engine:8,5",
+        "10:naive:7,4",
+        "11:engine:8,3"
+      ],
+      "final_score": 1,
+      "frames_or_moves": 11
+    },
+    "observed_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+    "actions_sha256": "sha256:bc279e192fc6798d50461e222d53344e2d6f3809c1e52d18047b7dfd956524a3",
+    "state_sha256": "sha256:df917479ea8370968021eebfb19b652b06363dcae96fa3ae9d7898ca76953b21",
+    "winner": "engine",
+    "engine_color": "black"
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "board": ".............../.............../.............../.............../.............../.............../.............../.............../.............../.............../.............../.............../.............../.............../...............",
+        "turn": "X",
+        "lastMove": null,
+        "winner": null,
+        "plies": 0
+      },
+      {
+        "n": 1,
+        "move": "1:engine:7,7",
+        "board": ".............../.............../.............../.............../.............../.............../.............../.......X......./.............../.............../.............../.............../.............../.............../...............",
+        "turn": "O",
+        "lastMove": [
+          7,
+          7
+        ],
+        "winner": null,
+        "plies": 1
+      },
+      {
+        "n": 2,
+        "move": "2:naive:6,6",
+        "board": ".............../.............../.............../.............../.............../.............../......O......../.......X......./.............../.............../.............../.............../.............../.............../...............",
+        "turn": "X",
+        "lastMove": [
+          6,
+          6
+        ],
+        "winner": null,
+        "plies": 2
+      },
+      {
+        "n": 3,
+        "move": "3:engine:8,6",
+        "board": ".............../.............../.............../.............../.............../.............../......O.X....../.......X......./.............../.............../.............../.............../.............../.............../...............",
+        "turn": "O",
+        "lastMove": [
+          6,
+          8
+        ],
+        "winner": null,
+        "plies": 3
+      },
+      {
+        "n": 4,
+        "move": "4:naive:7,5",
+        "board": ".............../.............../.............../.............../.............../.......O......./......O.X....../.......X......./.............../.............../.............../.............../.............../.............../...............",
+        "turn": "X",
+        "lastMove": [
+          5,
+          7
+        ],
+        "winner": null,
+        "plies": 4
+      },
+      {
+        "n": 5,
+        "move": "5:engine:8,4",
+        "board": ".............../.............../.............../.............../........X....../.......O......./......O.X....../.......X......./.............../.............../.............../.............../.............../.............../...............",
+        "turn": "O",
+        "lastMove": [
+          4,
+          8
+        ],
+        "winner": null,
+        "plies": 5
+      },
+      {
+        "n": 6,
+        "move": "6:naive:7,3",
+        "board": ".............../.............../.............../.......O......./........X....../.......O......./......O.X....../.......X......./.............../.............../.............../.............../.............../.............../...............",
+        "turn": "X",
+        "lastMove": [
+          3,
+          7
+        ],
+        "winner": null,
+        "plies": 6
+      },
+      {
+        "n": 7,
+        "move": "7:engine:8,7",
+        "board": ".............../.............../.............../.......O......./........X....../.......O......./......O.X....../.......XX....../.............../.............../.............../.............../.............../.............../...............",
+        "turn": "O",
+        "lastMove": [
+          7,
+          8
+        ],
+        "winner": null,
+        "plies": 7
+      },
+      {
+        "n": 8,
+        "move": "8:naive:7,6",
+        "board": ".............../.............../.............../.......O......./........X....../.......O......./......OOX....../.......XX....../.............../.............../.............../.............../.............../.............../...............",
+        "turn": "X",
+        "lastMove": [
+          6,
+          7
+        ],
+        "winner": null,
+        "plies": 8
+      },
+      {
+        "n": 9,
+        "move": "9:engine:8,5",
+        "board": ".............../.............../.............../.......O......./........X....../.......OX....../......OOX....../.......XX....../.............../.............../.............../.............../.............../.............../...............",
+        "turn": "O",
+        "lastMove": [
+          5,
+          8
+        ],
+        "winner": null,
+        "plies": 9
+      },
+      {
+        "n": 10,
+        "move": "10:naive:7,4",
+        "board": ".............../.............../.............../.......O......./.......OX....../.......OX....../......OOX....../.......XX....../.............../.............../.............../.............../.............../.............../...............",
+        "turn": "X",
+        "lastMove": [
+          4,
+          7
+        ],
+        "winner": null,
+        "plies": 10
+      },
+      {
+        "n": 11,
+        "move": "11:engine:8,3",
+        "board": ".............../.............../.............../.......OX....../.......OX....../.......OX....../......OOX....../.......XX....../.............../.............../.............../.............../.............../.............../...............",
+        "turn": "O",
+        "lastMove": [
+          3,
+          8
+        ],
+        "winner": "X",
+        "plies": 11
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:b9aef8629c26087fb884ecc524b4bd7d9b787fa9ee3f43851da07b4cb4ace376",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 1,
+        "name": "ply-001.png",
+        "sha256": "sha256:50b3b7f73fa6d07c3e4b17dd67182878346310bc5dd7c241149548c350e2edba",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 3,
+        "name": "ply-003.png",
+        "sha256": "sha256:cefa68fe76795b714592b207d625580d11575ad18ea728960045f96d133201c4",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 5,
+        "name": "ply-005.png",
+        "sha256": "sha256:8c19fe77dcf72f4df236eca74cccdb8fbbc8e1ab0c5103ed3ad5fe4f4d08a896",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 7,
+        "name": "ply-007.png",
+        "sha256": "sha256:b43fe65627d34a909865caea362426e05777a3a0ce9dbfdbed449593080fca0e",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 8,
+        "name": "ply-008.png",
+        "sha256": "sha256:a5e1b39b6e821f10ba760833646d0b937c1b7744209c61946649d4f6f546ef60",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 9,
+        "name": "ply-009.png",
+        "sha256": "sha256:14724b8f4ae936b4036758ac72430259740d4c5ab2357697252dc90547cb845b",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 10,
+        "name": "ply-010.png",
+        "sha256": "sha256:a7fb67b5cdbd215dfbc82da77234df749d928838ed91475a7a618b1d9c83c59a",
+        "size": [
+          600,
+          600
+        ]
+      },
+      {
+        "n": 11,
+        "name": "ply-011.png",
+        "sha256": "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f",
+        "size": [
+          600,
+          600
+        ]
+      }
+    ],
+    "routed_files": {
+      "gomoku.css": "sha256:03cf48938f4f4003522920e7c0728da7daa7a55964ed85ee54106c248ff8f13b",
+      "gomoku.js": "sha256:e4ddf5aa12289b3160f94fe4ae7840fedb63d27626ceed51bf2b9ae704d6a998",
+      "index.html": "sha256:a71dc6a7cb15716ef915b09ecc7a2cbe98ad1031e5423db1c6127b8315ca3de1"
+    },
+    "selector": ".board-wood",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:c176d6f228a139ac412f787ff0c5ada384062b3886cf081e5d2a344ae2e400ab",
+      "state_trace_sha256": "sha256:a80f1d0df1395e1f88c0b1ecbfff620bf5a40c8deb7382dd0e8f180215891837",
+      "observed_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+      "png_sha256": [
+        "sha256:b9aef8629c26087fb884ecc524b4bd7d9b787fa9ee3f43851da07b4cb4ace376",
+        "sha256:50b3b7f73fa6d07c3e4b17dd67182878346310bc5dd7c241149548c350e2edba",
+        "sha256:cefa68fe76795b714592b207d625580d11575ad18ea728960045f96d133201c4",
+        "sha256:8c19fe77dcf72f4df236eca74cccdb8fbbc8e1ab0c5103ed3ad5fe4f4d08a896",
+        "sha256:b43fe65627d34a909865caea362426e05777a3a0ce9dbfdbed449593080fca0e",
+        "sha256:a5e1b39b6e821f10ba760833646d0b937c1b7744209c61946649d4f6f546ef60",
+        "sha256:14724b8f4ae936b4036758ac72430259740d4c5ab2357697252dc90547cb845b",
+        "sha256:a7fb67b5cdbd215dfbc82da77234df749d928838ed91475a7a618b1d9c83c59a",
+        "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:c176d6f228a139ac412f787ff0c5ada384062b3886cf081e5d2a344ae2e400ab",
+      "state_trace_sha256": "sha256:a80f1d0df1395e1f88c0b1ecbfff620bf5a40c8deb7382dd0e8f180215891837",
+      "observed_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+      "png_sha256": [
+        "sha256:b9aef8629c26087fb884ecc524b4bd7d9b787fa9ee3f43851da07b4cb4ace376",
+        "sha256:50b3b7f73fa6d07c3e4b17dd67182878346310bc5dd7c241149548c350e2edba",
+        "sha256:cefa68fe76795b714592b207d625580d11575ad18ea728960045f96d133201c4",
+        "sha256:8c19fe77dcf72f4df236eca74cccdb8fbbc8e1ab0c5103ed3ad5fe4f4d08a896",
+        "sha256:b43fe65627d34a909865caea362426e05777a3a0ce9dbfdbed449593080fca0e",
+        "sha256:a5e1b39b6e821f10ba760833646d0b937c1b7744209c61946649d4f6f546ef60",
+        "sha256:14724b8f4ae936b4036758ac72430259740d4c5ab2357697252dc90547cb845b",
+        "sha256:a7fb67b5cdbd215dfbc82da77234df749d928838ed91475a7a618b1d9c83c59a",
+        "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f"
+      ]
+    }
+  ]
+}

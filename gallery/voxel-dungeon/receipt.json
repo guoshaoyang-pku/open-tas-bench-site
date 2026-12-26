@@ -1,0 +1,352 @@
+{
+  "id": "voxel-dungeon",
+  "game_id": "ext_js_voxel_dungeon",
+  "run_file": "submissions/runs/ext_js_voxel_dungeon_endless_120s_tas_astar_combat_seed99.json",
+  "run_sha256": "sha256:a0ea9cee368177eaddf62cce9713f293607381b804c8b4508175926eae5af51d",
+  "source": "33e26589518b22b8c681613a2fc79ae7cbf47f73",
+  "upstream_repo": "https://github.com/majiayu000/voxel-dungeon",
+  "upstream_commit": "33e26589518b22b8c681613a2fc79ae7cbf47f73",
+  "license": "MIT",
+  "source_blobs_verified": 60,
+  "source_tree_sha256": "sha256:0e95c03151ec34ec40f27ef950bd26d6ae8725e50e63abe3579576f144361020",
+  "key_sources": {
+    "LICENSE": "sha256:9bc59f6650635f3ded994126417cf42a9e7957b18cf73c48ace01c3499db2ea9",
+    "index.html": "sha256:a6743b8e36bd3afb752c7e63c8e469903f5e430739bc177840da7c7ade0a55da",
+    "package-lock.json": "sha256:2f5c4e77ea64f20ca5aea881a0385cb77fdc450bcacb226ee3f54b8d0012689d",
+    "src/styles.css": "sha256:34ee5d086aaa402ff82e176800cc7b76580d70f183f5ad20ab1f212a803e1c55",
+    "src/game/World.ts": "sha256:c44e7a168b33eb69361590592ab48f6328f728e6c482e10efc7caa2d7beba9d2",
+    "src/engine/Engine.ts": "sha256:31b5cef5ca0db30003aa66d4edc391920a17d2d5cf2d081e71998daf36799415",
+    "src/entities/Enemy.ts": "sha256:d1963c4a635eb56bf9d38ecd7ffdb342565ba040525f433857d78a0d9cb14f4c",
+    "src/render/DungeonMesh.ts": "sha256:fa4a3bf5ecfe51e45ca42860e34e23698448c32211bc973e332f0d629d011c26"
+  },
+  "adapters": {
+    "harness/adapters/ext_js_voxel_dungeon/adapter.mjs": "sha256:8f90f3feb867e37b02edeb197334ff1bd072011625838ca01abb64bbf8428f0e",
+    "harness/adapters/ext_js_voxel_dungeon/UPSTREAM.md": "sha256:24fd8f2388badea5ffdaa38cc62f28bdb16327e173e944372972e2482cb62f49"
+  },
+  "actions_sha256": "sha256:53eaa3fe4fc3052708ad9c77ff188149a9ee34a2f72f1b15701d451e81115d64",
+  "determinism_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+  "observed_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+  "repeated_runs": [
+    {
+      "round": "round1",
+      "browser": "161.0.8219.4",
+      "node_trace": "sha256:c1400bc7d5be660a414343000ab75f0636c72bd35acc827a9f4916e90cdfe6f5",
+      "browser_trace": "sha256:c1400bc7d5be660a414343000ab75f0636c72bd35acc827a9f4916e90cdfe6f5",
+      "observed_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "round": "round2",
+      "browser": "161.0.8219.4",
+      "node_trace": "sha256:c1400bc7d5be660a414343000ab75f0636c72bd35acc827a9f4916e90cdfe6f5",
+      "browser_trace": "sha256:c1400bc7d5be660a414343000ab75f0636c72bd35acc827a9f4916e90cdfe6f5",
+      "observed_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "pixel_identical_across_rounds": true,
+  "png_differences": {},
+  "summary": {
+    "trace": "sha256:c1400bc7d5be660a414343000ab75f0636c72bd35acc827a9f4916e90cdfe6f5",
+    "score": 9100,
+    "frames_or_moves": 7200,
+    "level_id": "endless_120s",
+    "agent_id": "tas_astar_rush_safe",
+    "rng_seed": 99,
+    "node_verified": {
+      "game_id": "ext_js_voxel_dungeon",
+      "run_file": "submissions/runs/ext_js_voxel_dungeon_endless_120s_tas_astar_combat_seed99.json",
+      "actions_sha256": "sha256:53eaa3fe4fc3052708ad9c77ff188149a9ee34a2f72f1b15701d451e81115d64",
+      "determinism_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+      "trace": "sha256:c1400bc7d5be660a414343000ab75f0636c72bd35acc827a9f4916e90cdfe6f5",
+      "ticks": 7200,
+      "score": 9100,
+      "floor": 9,
+      "kills": 1,
+      "hp": 87,
+      "max_hp": 115,
+      "level": 2,
+      "dashes": 88,
+      "damage_taken": 107
+    }
+  },
+  "pngs": [
+    {
+      "n": 15,
+      "path": "gallery/voxel-dungeon/000015.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:1d158378e6aacd130aa3af579e8b0e89f3fc987c6062c4c704703880c77d765a",
+      "state_summary": {
+        "tick": 15,
+        "floor": 1,
+        "hp": 100,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 4,
+        "projectiles": 0,
+        "nearEnemy": 41.7348,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 511,
+      "path": "gallery/voxel-dungeon/000511.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:ea3fb8d705f36063cab8654e1973f265a80e670c2f5cd70f827bca13073d8e79",
+      "state_summary": {
+        "tick": 511,
+        "floor": 1,
+        "hp": 100,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 4,
+        "projectiles": 0,
+        "nearEnemy": 4.7069,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 999,
+      "path": "gallery/voxel-dungeon/000999.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:7df5add7be948cce8553e24365cac45e139d98604e24fd5bd07905d8038616fe",
+      "state_summary": {
+        "tick": 999,
+        "floor": 3,
+        "hp": 100,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 6,
+        "projectiles": 0,
+        "nearEnemy": 60.1332,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 1378,
+      "path": "gallery/voxel-dungeon/001378.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:9c95a9ee9c2fdbd874201cc0b190fce853d81f1f29555318de9dd61c15b40959",
+      "state_summary": {
+        "tick": 1378,
+        "floor": 4,
+        "hp": 86,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 7,
+        "projectiles": 1,
+        "nearEnemy": 2.2899,
+        "target": "caster(67/67)",
+        "dashing": false
+      }
+    },
+    {
+      "n": 1419,
+      "path": "gallery/voxel-dungeon/001419.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:e3f3e40cf21fe0f185b643b5793aef0a38b88ef12331a3a264647d4e283b604f",
+      "state_summary": {
+        "tick": 1419,
+        "floor": 4,
+        "hp": 64,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 7,
+        "projectiles": 0,
+        "nearEnemy": 1.7474,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 3307,
+      "path": "gallery/voxel-dungeon/003307.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:b90943b5c0a8b30d0b9284e1316727cd89780d00d7c7c04b01d0dba0898ffd7d",
+      "state_summary": {
+        "tick": 3307,
+        "floor": 5,
+        "hp": 36,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 8,
+        "projectiles": 0,
+        "nearEnemy": 2.0317,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 3956,
+      "path": "gallery/voxel-dungeon/003956.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:1b825aa7752507a9efbec12e5093126277bf606c74b77841a6c3541a82bf75d4",
+      "state_summary": {
+        "tick": 3956,
+        "floor": 6,
+        "hp": 21,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 9,
+        "projectiles": 0,
+        "nearEnemy": 2.1791,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 4015,
+      "path": "gallery/voxel-dungeon/004015.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:cc50710f80d3bc0429f056c6f1a6050f573a2d17e7c4f7db06c8f92e1b0f125c",
+      "state_summary": {
+        "tick": 4015,
+        "floor": 6,
+        "hp": 21,
+        "maxHp": 100,
+        "kills": 0,
+        "gold": 0,
+        "level": 1,
+        "xp": 0,
+        "enemies": 9,
+        "projectiles": 0,
+        "nearEnemy": 3.7927,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 4030,
+      "path": "gallery/voxel-dungeon/004030.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:2e142e6522be18bae5678fc5c2bb62de3bba7710c97163e522472210f2368e4d",
+      "state_summary": {
+        "tick": 4030,
+        "floor": 6,
+        "hp": 115,
+        "maxHp": 115,
+        "kills": 1,
+        "gold": 0,
+        "level": 2,
+        "xp": 6,
+        "enemies": 8,
+        "projectiles": 0,
+        "nearEnemy": 40.875,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 4480,
+      "path": "gallery/voxel-dungeon/004480.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:47d7c05ccf5fa0483b559cd1be816a5870a7a6fa084224daf63b4b0030f455cc",
+      "state_summary": {
+        "tick": 4480,
+        "floor": 6,
+        "hp": 115,
+        "maxHp": 115,
+        "kills": 1,
+        "gold": 0,
+        "level": 2,
+        "xp": 6,
+        "enemies": 8,
+        "projectiles": 0,
+        "nearEnemy": 4.7806,
+        "target": "brute(206/206)",
+        "dashing": false
+      }
+    },
+    {
+      "n": 6442,
+      "path": "gallery/voxel-dungeon/006442.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:845e5535077462a709309d6c3de5a863ec2519e15039fc57a4ddb52d0c32a013",
+      "state_summary": {
+        "tick": 6442,
+        "floor": 8,
+        "hp": 87,
+        "maxHp": 115,
+        "kills": 1,
+        "gold": 0,
+        "level": 2,
+        "xp": 6,
+        "enemies": 11,
+        "projectiles": 0,
+        "nearEnemy": 3.6327,
+        "target": "",
+        "dashing": false
+      }
+    },
+    {
+      "n": 7200,
+      "path": "gallery/voxel-dungeon/007200.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "sha256:cd2877f8d6e50c631721b684ad760f913ea8f8d623930be7c3f78cdf94034da8",
+      "state_summary": {
+        "tick": 7200,
+        "floor": 9,
+        "hp": 87,
+        "maxHp": 115,
+        "kills": 1,
+        "gold": 0,
+        "level": 2,
+        "xp": 6,
+        "enemies": 12,
+        "projectiles": 0,
+        "nearEnemy": 16.1472,
+        "target": "",
+        "dashing": false
+      }
+    }
+  ],
+  "bundled_runtime_dependency": {
+    "three": {
+      "version": "0.185.1",
+      "integrity": "sha512-5aojFCXKwnjBRZvUnt3WFfEcvUJgkN5LlijRFN95hMy8WVkG4I0QNcJE+OuWvuJ0bOdStrbfXn0pkd6/QyiAlg==",
+      "files": {
+        "LICENSE": "sha256:8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+        "three.module.js": "sha256:bbf5ed13fe4373f5bd38b14ea8e62e9f157327da5638edc6d3863e08b167c9c7",
+        "three.core.js": "sha256:3718df126d69c125362a03340913204470d8c50238605150e57f808840fb7759"
+      }
+    }
+  }
+}

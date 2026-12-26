@@ -1,0 +1,488 @@
+{
+  "id": "witch-and-whiskers",
+  "game_id": "ext_js_witch_and_whiskers",
+  "run_file": "submissions/runs/ext_js_witch_and_whiskers_tas_floor_beam_v2_seed42.json",
+  "run_sha256": "sha256:eb4f9868c4ed19c6c4bcf0940010b77759b6c0ab408a2a5abb530ab693a8b4c9",
+  "source": "1d09f15b",
+  "upstream_repo": "https://github.com/tomasz-grzeskowiak/witch-and-whiskers",
+  "upstream_commit": "1d09f15ba4402c74b3078c0903e62e46df75a8f6",
+  "license": "MIT",
+  "source_blobs_verified": 19,
+  "source_tree_sha256": "sha256:9b284e653a22f801478110189dc68a1b1c73fb60fc746ca2e7bf541de3752d45",
+  "key_sources": {
+    "LICENSE": "sha256:b6d50aaeffff6e8e51b815d500d1e3cb3ad171dce30d2a8b5eadfba00cb7104f",
+    "dist/index.html": "sha256:ff74715139544d0adf3cbe10652c0ff07a1f1a5afba067f23b3acee88a6f17cf",
+    "src/engine.js": "sha256:69589be7af6af90986b9f41ed449b7a5ea945f7e9412e11398fdd9ec556d5c9d",
+    "src/ui/board.js": "sha256:751eefe24327ab1cf33aa4d8166e8250526e26f5de273e67245223de9c77e0c3",
+    "src/ui/screens.js": "sha256:c971ccd47a2ee64e0a7f0eb256658a081e88503c149272f20e99064c1e1ed44c",
+    "assets/atlas.png": "sha256:0826834d9e61c6158010c21e44792fd7441546dea43eadad4db4b00bbfc857ce",
+    "assets/atlas.json": "sha256:0f6cfead07ad384f3c0c1c49510c38c28fba42bb2843603802e3242ad61ab326"
+  },
+  "adapters": {
+    "harness/adapters/ext_js_witch_and_whiskers/harness.js": "sha256:46bb70726eb30d38a0018f2c046172ed82929ec72692c7bb16f93954cb1dbe68",
+    "harness/adapters/ext_js_witch_and_whiskers/UPSTREAM.md": "sha256:569014a02ddc045949d1fdfd3a488529384aa0f47ccf279253e604c05d288cf7"
+  },
+  "actions_sha256": "sha256:b3532af3f4b0e2638b193fe5a829c88125f6ddbe32b990491cac94fd5111d27e",
+  "determinism_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+  "observed_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+  "repeated_runs": [
+    {
+      "round": "round1",
+      "browser": "161.0.8219.4",
+      "node_trace": "sha256:1bf4c790cb1dd4118544977b68bc644712d24b0c3f988f323164e9a5d3937c08",
+      "browser_trace": "sha256:1bf4c790cb1dd4118544977b68bc644712d24b0c3f988f323164e9a5d3937c08",
+      "observed_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "round": "round2",
+      "browser": "161.0.8219.4",
+      "node_trace": "sha256:1bf4c790cb1dd4118544977b68bc644712d24b0c3f988f323164e9a5d3937c08",
+      "browser_trace": "sha256:1bf4c790cb1dd4118544977b68bc644712d24b0c3f988f323164e9a5d3937c08",
+      "observed_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "pixel_identical_across_rounds": true,
+  "png_differences": {},
+  "summary": {
+    "trace": "sha256:1bf4c790cb1dd4118544977b68bc644712d24b0c3f988f323164e9a5d3937c08",
+    "score": 9006,
+    "frames_or_moves": 351,
+    "level_id": "cellar_run_floor9_grimble",
+    "agent_id": "tas_floor_beam_v2",
+    "rng_seed": 42,
+    "node_verified": {
+      "game_id": "ext_js_witch_and_whiskers",
+      "run_file": "submissions/runs/ext_js_witch_and_whiskers_tas_floor_beam_v2_seed42.json",
+      "actions_sha256": "sha256:b3532af3f4b0e2638b193fe5a829c88125f6ddbe32b990491cac94fd5111d27e",
+      "determinism_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+      "trace": "sha256:1bf4c790cb1dd4118544977b68bc644712d24b0c3f988f323164e9a5d3937c08",
+      "steps": 351,
+      "score": 9006,
+      "solved": true,
+      "floor": 9,
+      "hp": 14,
+      "max_hp": 14,
+      "kills": 88,
+      "turns": 309,
+      "ending": "mighty",
+      "trophies": [
+        "grimble",
+        "lady_grey",
+        "patchwork",
+        "slime_king"
+      ]
+    }
+  },
+  "pngs": [
+    {
+      "n": 1,
+      "path": "gallery/witch-and-whiskers/000001.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:a8da08e5a39acb671752ca61a9a12d89189c27bc90d1a364d8604c2b3c386a1c",
+      "state_summary": {
+        "step": 1,
+        "state": "play",
+        "floor": 1,
+        "room": "garden",
+        "roomName": "The Hungry Garden",
+        "turn": 1,
+        "hp": 9,
+        "max": 9,
+        "kills": 0,
+        "earned": 0,
+        "coins": 0,
+        "boss": null,
+        "boons": [],
+        "trophies": [],
+        "ending": null
+      }
+    },
+    {
+      "n": 22,
+      "path": "gallery/witch-and-whiskers/000022.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:4542b2bbab3195ad5d67ab351e710235296a0b0ed678d9b19f55497b3c4d54a4",
+      "state_summary": {
+        "step": 22,
+        "state": "play",
+        "floor": 2,
+        "room": "bakery",
+        "roomName": "The Unfinished Bakery",
+        "turn": 18,
+        "hp": 12,
+        "max": 12,
+        "kills": 3,
+        "earned": 5,
+        "coins": 5,
+        "boss": null,
+        "boons": [
+          "heart"
+        ],
+        "trophies": [],
+        "ending": null
+      }
+    },
+    {
+      "n": 52,
+      "path": "gallery/witch-and-whiskers/000052.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:68f920f7012f27bdea3b9627ed16ab309fe1bc35843fed42568f237ff53d3e14",
+      "state_summary": {
+        "step": 52,
+        "state": "event",
+        "floor": 2,
+        "room": "bakery",
+        "roomName": "The Unfinished Bakery",
+        "turn": 45,
+        "hp": 12,
+        "max": 12,
+        "kills": 10,
+        "earned": 16,
+        "coins": 16,
+        "boss": null,
+        "boons": [
+          "heart",
+          "hearth"
+        ],
+        "trophies": [],
+        "ending": null
+      }
+    },
+    {
+      "n": 95,
+      "path": "gallery/witch-and-whiskers/000095.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:4fb3c6ed3cfc812ce8d55271a891e845e426999800c5957fee3d475796c8e342",
+      "state_summary": {
+        "step": 95,
+        "state": "play",
+        "floor": 3,
+        "room": "badideas",
+        "roomName": "The Room of Very Bad Ideas",
+        "turn": 86,
+        "hp": 11,
+        "max": 12,
+        "kills": 22,
+        "earned": 20,
+        "coins": 20,
+        "boss": {
+          "k": "patchwork",
+          "name": "Professor Patchwork",
+          "hp": 20,
+          "max": 42
+        },
+        "boons": [
+          "heart",
+          "hearth"
+        ],
+        "trophies": [],
+        "ending": null
+      }
+    },
+    {
+      "n": 134,
+      "path": "gallery/witch-and-whiskers/000134.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:260c38d60b0d8bdf3d4454c2041113f4a81a10bdc03d047c4151a4f52bbab241",
+      "state_summary": {
+        "step": 134,
+        "state": "play",
+        "floor": 4,
+        "room": "clocks",
+        "roomName": "The Clockwork Closet",
+        "turn": 120,
+        "hp": 12,
+        "max": 12,
+        "kills": 37,
+        "earned": 37,
+        "coins": 37,
+        "boss": null,
+        "boons": [
+          "harvest",
+          "heart",
+          "hearth"
+        ],
+        "trophies": [
+          "patchwork"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 185,
+      "path": "gallery/witch-and-whiskers/000185.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:b171e2cf2a35aab4ed50caa76ae6b56ddd7195511e2532ab1544ff571c72498f",
+      "state_summary": {
+        "step": 185,
+        "state": "play",
+        "floor": 5,
+        "room": "sticky",
+        "roomName": "The Sticky Kingdom",
+        "turn": 165,
+        "hp": 11,
+        "max": 12,
+        "kills": 50,
+        "earned": 53,
+        "coins": 41,
+        "boss": {
+          "k": "slime_king",
+          "name": "King Jellybelly",
+          "hp": 12,
+          "max": 51
+        },
+        "boons": [
+          "claws",
+          "harvest",
+          "heart",
+          "hearth"
+        ],
+        "trophies": [
+          "patchwork"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 208,
+      "path": "gallery/witch-and-whiskers/000208.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:114e80d757176b261eb43b28fd56aa5d4284e63869167bb78f968e5809f52783",
+      "state_summary": {
+        "step": 208,
+        "state": "play",
+        "floor": 6,
+        "room": "pantry",
+        "roomName": "Nana's Jam Pantry",
+        "turn": 183,
+        "hp": 12,
+        "max": 12,
+        "kills": 53,
+        "earned": 63,
+        "coins": 51,
+        "boss": null,
+        "boons": [
+          "claws",
+          "harvest",
+          "haste",
+          "heart",
+          "hearth"
+        ],
+        "trophies": [
+          "patchwork",
+          "slime_king"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 260,
+      "path": "gallery/witch-and-whiskers/000260.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:20ecd44c7a792766d1b8d8104c045847ee606a3c149485302a78d76ec41b9a93",
+      "state_summary": {
+        "step": 260,
+        "state": "play",
+        "floor": 7,
+        "room": "teaparty",
+        "roomName": "The Tea Party That Never Ended",
+        "turn": 229,
+        "hp": 14,
+        "max": 14,
+        "kills": 60,
+        "earned": 84,
+        "coins": 72,
+        "boss": {
+          "k": "lady_grey",
+          "name": "Lady Earl Grey",
+          "hp": 29,
+          "max": 72
+        },
+        "boons": [
+          "blood",
+          "claws",
+          "harvest",
+          "haste",
+          "heart",
+          "hearth"
+        ],
+        "trophies": [
+          "patchwork",
+          "slime_king"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 295,
+      "path": "gallery/witch-and-whiskers/000295.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:d12aa7d046e21a37c0f2ed036184fa5c4df333da9d0a0f4631758e849dd72aef",
+      "state_summary": {
+        "step": 295,
+        "state": "play",
+        "floor": 8,
+        "room": "candles",
+        "roomName": "The Cave of a Thousand Candles",
+        "turn": 259,
+        "hp": 14,
+        "max": 14,
+        "kills": 70,
+        "earned": 128,
+        "coins": 116,
+        "boss": null,
+        "boons": [
+          "blood",
+          "claws",
+          "feral",
+          "harvest",
+          "haste",
+          "heart",
+          "hearth",
+          "trade"
+        ],
+        "trophies": [
+          "lady_grey",
+          "patchwork",
+          "slime_king"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 304,
+      "path": "gallery/witch-and-whiskers/000304.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:716d11816e0044e65d058b6cf5643ddfa0762aa89e2a2a84917a1111fd11fa2f",
+      "state_summary": {
+        "step": 304,
+        "state": "play",
+        "floor": 9,
+        "room": "heart",
+        "roomName": "The Heart Beneath the House",
+        "turn": 263,
+        "hp": 14,
+        "max": 14,
+        "kills": 70,
+        "earned": 128,
+        "coins": 116,
+        "boss": {
+          "k": "grimble",
+          "name": "Grimble",
+          "hp": 115,
+          "max": 115
+        },
+        "boons": [
+          "blood",
+          "claws",
+          "feral",
+          "harvest",
+          "haste",
+          "heart",
+          "hearth",
+          "trade"
+        ],
+        "trophies": [
+          "lady_grey",
+          "patchwork",
+          "slime_king"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 350,
+      "path": "gallery/witch-and-whiskers/000350.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:0f102c24f07aaeb51fd1a6e02b75d9fb5ef9bca4ad217dbbc4a3aaa2f18340e1",
+      "state_summary": {
+        "step": 350,
+        "state": "play",
+        "floor": 9,
+        "room": "heart",
+        "roomName": "The Heart Beneath the House",
+        "turn": 309,
+        "hp": 13,
+        "max": 14,
+        "kills": 86,
+        "earned": 139,
+        "coins": 127,
+        "boss": {
+          "k": "grimble",
+          "name": "Grimble",
+          "hp": 8,
+          "max": 115
+        },
+        "boons": [
+          "blood",
+          "claws",
+          "feral",
+          "harvest",
+          "haste",
+          "heart",
+          "hearth",
+          "trade"
+        ],
+        "trophies": [
+          "lady_grey",
+          "patchwork",
+          "slime_king"
+        ],
+        "ending": null
+      }
+    },
+    {
+      "n": 351,
+      "path": "gallery/witch-and-whiskers/000351.png",
+      "width": 1120,
+      "height": 780,
+      "sha256": "sha256:a4a64dddb7b951966ee4ef99f74682107290506441c8472ef63c3089737aef24",
+      "state_summary": {
+        "step": 351,
+        "state": "win",
+        "floor": 9,
+        "room": "heart",
+        "roomName": "The Heart Beneath the House",
+        "turn": 309,
+        "hp": 14,
+        "max": 14,
+        "kills": 88,
+        "earned": 169,
+        "coins": 157,
+        "boss": null,
+        "boons": [
+          "blood",
+          "claws",
+          "feral",
+          "harvest",
+          "haste",
+          "heart",
+          "hearth",
+          "trade"
+        ],
+        "trophies": [
+          "grimble",
+          "lady_grey",
+          "patchwork",
+          "slime_king"
+        ],
+        "ending": "mighty"
+      }
+    }
+  ]
+}

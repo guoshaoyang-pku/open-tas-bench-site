@@ -1,0 +1,911 @@
+{
+  "run_file": "submissions/runs/ext_js_tripodxu_board_games_chess_s42_tas.json",
+  "run_sha256": "sha256:66de514b4061960bfa2ac7db93d1c65646115d2797f5d8fe3f2f170797b5f93e",
+  "game_id": "ext_js_tripodxu_board_games",
+  "source": "b54445e78277b9da4c085b3a1339cb6e7a2f370e",
+  "determinism_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+  "observed_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+  "ranked_units": 35,
+  "agent_id": "tas_id_alphabeta_d3",
+  "level_id": "chess_s42_tas",
+  "rng_seed": 42,
+  "score": 2550,
+  "inputs": [
+    {
+      "i": 0,
+      "side": "w",
+      "move": "d2d4"
+    },
+    {
+      "i": 1,
+      "side": "b",
+      "move": "b8a6"
+    },
+    {
+      "i": 2,
+      "side": "w",
+      "move": "d1d3"
+    },
+    {
+      "i": 3,
+      "side": "b",
+      "move": "a6c5"
+    },
+    {
+      "i": 4,
+      "side": "w",
+      "move": "d4c5"
+    },
+    {
+      "i": 5,
+      "side": "b",
+      "move": "g8h6"
+    },
+    {
+      "i": 6,
+      "side": "w",
+      "move": "e2e4"
+    },
+    {
+      "i": 7,
+      "side": "b",
+      "move": "a7a5"
+    },
+    {
+      "i": 8,
+      "side": "w",
+      "move": "b2b4"
+    },
+    {
+      "i": 9,
+      "side": "b",
+      "move": "a5b4"
+    },
+    {
+      "i": 10,
+      "side": "w",
+      "move": "a2a3"
+    },
+    {
+      "i": 11,
+      "side": "b",
+      "move": "b4a3"
+    },
+    {
+      "i": 12,
+      "side": "w",
+      "move": "b1a3"
+    },
+    {
+      "i": 13,
+      "side": "b",
+      "move": "a8a3"
+    },
+    {
+      "i": 14,
+      "side": "w",
+      "move": "a1a3"
+    },
+    {
+      "i": 15,
+      "side": "b",
+      "move": "g7g6"
+    },
+    {
+      "i": 16,
+      "side": "w",
+      "move": "a3a8"
+    },
+    {
+      "i": 17,
+      "side": "b",
+      "move": "h6g8"
+    },
+    {
+      "i": 18,
+      "side": "w",
+      "move": "g1e2"
+    },
+    {
+      "i": 19,
+      "side": "b",
+      "move": "f7f6"
+    },
+    {
+      "i": 20,
+      "side": "w",
+      "move": "c2c4"
+    },
+    {
+      "i": 21,
+      "side": "b",
+      "move": "f8g7"
+    },
+    {
+      "i": 22,
+      "side": "w",
+      "move": "f2f4"
+    },
+    {
+      "i": 23,
+      "side": "b",
+      "move": "f6f5"
+    },
+    {
+      "i": 24,
+      "side": "w",
+      "move": "e4f5"
+    },
+    {
+      "i": 25,
+      "side": "b",
+      "move": "g6f5"
+    },
+    {
+      "i": 26,
+      "side": "w",
+      "move": "d3f5"
+    },
+    {
+      "i": 27,
+      "side": "b",
+      "move": "g7c3"
+    },
+    {
+      "i": 28,
+      "side": "w",
+      "move": "e2c3"
+    },
+    {
+      "i": 29,
+      "side": "b",
+      "move": "c7c6"
+    },
+    {
+      "i": 30,
+      "side": "w",
+      "move": "f5e5"
+    },
+    {
+      "i": 31,
+      "side": "b",
+      "move": "b7b5"
+    },
+    {
+      "i": 32,
+      "side": "w",
+      "move": "e5h8"
+    },
+    {
+      "i": 33,
+      "side": "b",
+      "move": "b5c4"
+    },
+    {
+      "i": 34,
+      "side": "w",
+      "move": "h8g8"
+    }
+  ],
+  "upstream": {
+    "repo": "tripodxu/board-games",
+    "commit": "b54445e78277b9da4c085b3a1339cb6e7a2f370e",
+    "checked_out_files": 107,
+    "files_digest": "sha256:4b2efb36e4cbd07716520c84411794de66e1660f5e8ad426c91cc645724f664f",
+    "adapter": {
+      "UPSTREAM.md": "sha256:19b9ec63edeac27503fcf9762434a924a7f3f832e2b2f2bc90b74214dc1f492e",
+      "adapter.mjs": "sha256:26e4a903fc9ed07d1ad6bc7bb2e67a944970893c866647bd04dd7d953adf6348"
+    }
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2026 tripodxu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "method": "捆绑上游 tripodxu/board-games 同提交的 src/core/engines/chess.ts、gfx.ts、src/ui/board-render.ts 与原版 styles/*.css，按实测 35 手依次调用 moveFromNotation、applyMove 与 renderer.draw，截取原版 .board-card 棋盘区。",
+  "scripts": {
+    "agents.mjs": "sha256:33b333cf73448ddcb48b3ff8cdeaf7d47d49c98bdc21c76428b6e4912dbb8a70",
+    "replay.py": "sha256:bf39762ee0656431bf1dd9fb250a7436db0f424b42687aeebfb3294e1b2dc8ea",
+    "build.sh": "sha256:5e402e8f44e88a78297c609220f79bb900d05b6d4da366ad412bac4d449ee9a7",
+    "package.py": "sha256:89bf0ba61f8fe0e424cf5090d36485d18472fdf40aa09f1c311294f4e3c28819",
+    "captions.py": "sha256:a01a83fe55cd2c7b57890447b7672249da21df7e4a33e7ab101c0ac757c22764"
+  },
+  "browser": "161.0.8219.4",
+  "engine": {
+    "observed_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+    "actions_sha256": "sha256:44db69974616555d313873128ccc9b878cd6bea3af8656dbd854eefb4b3fb031",
+    "state_sha256": "sha256:5c80fb6d55f4f4b380af51db7f79a7d0bba35ad5054b7c08b97b69aedf637e73",
+    "final_score": 2550,
+    "winner": "w",
+    "termination_reason": "将杀"
+  },
+  "client": {
+    "states": [
+      {
+        "n": 0,
+        "move": null,
+        "board": "bRbNbBbQbKbBbNbR/bPbPbPbPbPbPbPbP/......../......../......../......../wPwPwPwPwPwPwPwP/wRwNwBwQwKwBwNwR",
+        "turn": "w",
+        "ply": 0,
+        "last": null,
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 1,
+        "move": {
+          "i": 0,
+          "side": "w",
+          "move": "d2d4"
+        },
+        "board": "bRbNbBbQbKbBbNbR/bPbPbPbPbPbPbPbP/......../......../...wP..../......../wPwPwP.wPwPwPwP/wRwNwBwQwKwBwNwR",
+        "turn": "b",
+        "ply": 1,
+        "last": "d2d4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 2,
+        "move": {
+          "i": 1,
+          "side": "b",
+          "move": "b8a6"
+        },
+        "board": "bR.bBbQbKbBbNbR/bPbPbPbPbPbPbPbP/bN......./......../...wP..../......../wPwPwP.wPwPwPwP/wRwNwBwQwKwBwNwR",
+        "turn": "w",
+        "ply": 2,
+        "last": "b8a6",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 3,
+        "move": {
+          "i": 2,
+          "side": "w",
+          "move": "d1d3"
+        },
+        "board": "bR.bBbQbKbBbNbR/bPbPbPbPbPbPbPbP/bN......./......../...wP..../...wQ..../wPwPwP.wPwPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "b",
+        "ply": 3,
+        "last": "d1d3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 4,
+        "move": {
+          "i": 3,
+          "side": "b",
+          "move": "a6c5"
+        },
+        "board": "bR.bBbQbKbBbNbR/bPbPbPbPbPbPbPbP/......../..bN...../...wP..../...wQ..../wPwPwP.wPwPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "w",
+        "ply": 4,
+        "last": "a6c5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 5,
+        "move": {
+          "i": 4,
+          "side": "w",
+          "move": "d4c5"
+        },
+        "board": "bR.bBbQbKbBbNbR/bPbPbPbPbPbPbPbP/......../..wP...../......../...wQ..../wPwPwP.wPwPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "b",
+        "ply": 5,
+        "last": "d4c5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 6,
+        "move": {
+          "i": 5,
+          "side": "b",
+          "move": "g8h6"
+        },
+        "board": "bR.bBbQbKbB.bR/bPbPbPbPbPbPbPbP/.......bN/..wP...../......../...wQ..../wPwPwP.wPwPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "w",
+        "ply": 6,
+        "last": "g8h6",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 7,
+        "move": {
+          "i": 6,
+          "side": "w",
+          "move": "e2e4"
+        },
+        "board": "bR.bBbQbKbB.bR/bPbPbPbPbPbPbPbP/.......bN/..wP...../....wP.../...wQ..../wPwPwP..wPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "b",
+        "ply": 7,
+        "last": "e2e4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 8,
+        "move": {
+          "i": 7,
+          "side": "b",
+          "move": "a7a5"
+        },
+        "board": "bR.bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/bP.wP...../....wP.../...wQ..../wPwPwP..wPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "w",
+        "ply": 8,
+        "last": "a7a5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 9,
+        "move": {
+          "i": 8,
+          "side": "w",
+          "move": "b2b4"
+        },
+        "board": "bR.bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/bP.wP...../.wP..wP.../...wQ..../wP.wP..wPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "b",
+        "ply": 9,
+        "last": "b2b4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 10,
+        "move": {
+          "i": 9,
+          "side": "b",
+          "move": "a5b4"
+        },
+        "board": "bR.bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/..wP...../.bP..wP.../...wQ..../wP.wP..wPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "w",
+        "ply": 10,
+        "last": "a5b4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 11,
+        "move": {
+          "i": 10,
+          "side": "w",
+          "move": "a2a3"
+        },
+        "board": "bR.bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/..wP...../.bP..wP.../wP..wQ..../..wP..wPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "b",
+        "ply": 11,
+        "last": "a2a3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 12,
+        "move": {
+          "i": 11,
+          "side": "b",
+          "move": "b4a3"
+        },
+        "board": "bR.bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/..wP...../....wP.../bP..wQ..../..wP..wPwPwP/wRwNwB.wKwBwNwR",
+        "turn": "w",
+        "ply": 12,
+        "last": "b4a3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 13,
+        "move": {
+          "i": 12,
+          "side": "w",
+          "move": "b1a3"
+        },
+        "board": "bR.bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/..wP...../....wP.../wN..wQ..../..wP..wPwPwP/wR.wB.wKwBwNwR",
+        "turn": "b",
+        "ply": 13,
+        "last": "b1a3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 14,
+        "move": {
+          "i": 13,
+          "side": "b",
+          "move": "a8a3"
+        },
+        "board": "..bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/..wP...../....wP.../bR..wQ..../..wP..wPwPwP/wR.wB.wKwBwNwR",
+        "turn": "w",
+        "ply": 14,
+        "last": "a8a3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 15,
+        "move": {
+          "i": 14,
+          "side": "w",
+          "move": "a1a3"
+        },
+        "board": "..bBbQbKbB.bR/.bPbPbPbPbPbPbP/.......bN/..wP...../....wP.../wR..wQ..../..wP..wPwPwP/..wB.wKwBwNwR",
+        "turn": "b",
+        "ply": 15,
+        "last": "a1a3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 16,
+        "move": {
+          "i": 15,
+          "side": "b",
+          "move": "g7g6"
+        },
+        "board": "..bBbQbKbB.bR/.bPbPbPbPbP.bP/......bPbN/..wP...../....wP.../wR..wQ..../..wP..wPwPwP/..wB.wKwBwNwR",
+        "turn": "w",
+        "ply": 16,
+        "last": "g7g6",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 17,
+        "move": {
+          "i": 16,
+          "side": "w",
+          "move": "a3a8"
+        },
+        "board": "wR.bBbQbKbB.bR/.bPbPbPbPbP.bP/......bPbN/..wP...../....wP.../...wQ..../..wP..wPwPwP/..wB.wKwBwNwR",
+        "turn": "b",
+        "ply": 17,
+        "last": "a3a8",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 18,
+        "move": {
+          "i": 17,
+          "side": "b",
+          "move": "h6g8"
+        },
+        "board": "wR.bBbQbKbBbNbR/.bPbPbPbPbP.bP/......bP./..wP...../....wP.../...wQ..../..wP..wPwPwP/..wB.wKwBwNwR",
+        "turn": "w",
+        "ply": 18,
+        "last": "h6g8",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 19,
+        "move": {
+          "i": 18,
+          "side": "w",
+          "move": "g1e2"
+        },
+        "board": "wR.bBbQbKbBbNbR/.bPbPbPbPbP.bP/......bP./..wP...../....wP.../...wQ..../..wP.wNwPwPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 19,
+        "last": "g1e2",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 20,
+        "move": {
+          "i": 19,
+          "side": "b",
+          "move": "f7f6"
+        },
+        "board": "wR.bBbQbKbBbNbR/.bPbPbPbP..bP/.....bPbP./..wP...../....wP.../...wQ..../..wP.wNwPwPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 20,
+        "last": "f7f6",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 21,
+        "move": {
+          "i": 20,
+          "side": "w",
+          "move": "c2c4"
+        },
+        "board": "wR.bBbQbKbBbNbR/.bPbPbPbP..bP/.....bPbP./..wP...../..wP.wP.../...wQ..../....wNwPwPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 21,
+        "last": "c2c4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 22,
+        "move": {
+          "i": 21,
+          "side": "b",
+          "move": "f8g7"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP.bBbP/.....bPbP./..wP...../..wP.wP.../...wQ..../....wNwPwPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 22,
+        "last": "f8g7",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 23,
+        "move": {
+          "i": 22,
+          "side": "w",
+          "move": "f2f4"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP.bBbP/.....bPbP./..wP...../..wP.wPwP../...wQ..../....wN.wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 23,
+        "last": "f2f4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 24,
+        "move": {
+          "i": 23,
+          "side": "b",
+          "move": "f6f5"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP.bBbP/......bP./..wP..bP../..wP.wPwP../...wQ..../....wN.wPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 24,
+        "last": "f6f5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 25,
+        "move": {
+          "i": 24,
+          "side": "w",
+          "move": "e4f5"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP.bBbP/......bP./..wP..wP../..wP..wP../...wQ..../....wN.wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 25,
+        "last": "e4f5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 26,
+        "move": {
+          "i": 25,
+          "side": "b",
+          "move": "g6f5"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP.bBbP/......../..wP..bP../..wP..wP../...wQ..../....wN.wPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 26,
+        "last": "g6f5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 27,
+        "move": {
+          "i": 26,
+          "side": "w",
+          "move": "d3f5"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP.bBbP/......../..wP..wQ../..wP..wP../......../....wN.wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 27,
+        "last": "d3f5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 28,
+        "move": {
+          "i": 27,
+          "side": "b",
+          "move": "g7c3"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP..bP/......../..wP..wQ../..wP..wP../..bB...../....wN.wPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 28,
+        "last": "g7c3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 29,
+        "move": {
+          "i": 28,
+          "side": "w",
+          "move": "e2c3"
+        },
+        "board": "wR.bBbQbK.bNbR/.bPbPbPbP..bP/......../..wP..wQ../..wP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 29,
+        "last": "e2c3",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 30,
+        "move": {
+          "i": 29,
+          "side": "b",
+          "move": "c7c6"
+        },
+        "board": "wR.bBbQbK.bNbR/.bP.bPbP..bP/..bP...../..wP..wQ../..wP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 30,
+        "last": "c7c6",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 31,
+        "move": {
+          "i": 30,
+          "side": "w",
+          "move": "f5e5"
+        },
+        "board": "wR.bBbQbK.bNbR/.bP.bPbP..bP/..bP...../..wP.wQ.../..wP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 31,
+        "last": "f5e5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 32,
+        "move": {
+          "i": 31,
+          "side": "b",
+          "move": "b7b5"
+        },
+        "board": "wR.bBbQbK.bNbR/...bPbP..bP/..bP...../.bPwP.wQ.../..wP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 32,
+        "last": "b7b5",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 33,
+        "move": {
+          "i": 32,
+          "side": "w",
+          "move": "e5h8"
+        },
+        "board": "wR.bBbQbK.bNwQ/...bPbP..bP/..bP...../.bPwP...../..wP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 33,
+        "last": "e5h8",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 34,
+        "move": {
+          "i": 33,
+          "side": "b",
+          "move": "b5c4"
+        },
+        "board": "wR.bBbQbK.bNwQ/...bPbP..bP/..bP...../..wP...../..bP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "w",
+        "ply": 34,
+        "last": "b5c4",
+        "over": false,
+        "winner": null,
+        "reason": null
+      },
+      {
+        "n": 35,
+        "move": {
+          "i": 34,
+          "side": "w",
+          "move": "h8g8"
+        },
+        "board": "wR.bBbQbK.wQ./...bPbP..bP/..bP...../..wP...../..bP..wP../..wN...../......wPwP/..wB.wKwB.wR",
+        "turn": "b",
+        "ply": 35,
+        "last": "h8g8",
+        "over": true,
+        "winner": "w",
+        "reason": "将杀"
+      }
+    ],
+    "images": [
+      {
+        "n": 0,
+        "name": "ply-000.png",
+        "sha256": "sha256:b5354b745a4d928f21d2e62b31a3ca03044c5894c2f36637e1a1a6b3c6691604",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 5,
+        "name": "ply-005.png",
+        "sha256": "sha256:41b3f8d1e99ca7de51e9b32854aef8e50a052c76f53e738722997d6cf7892d6c",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 10,
+        "name": "ply-010.png",
+        "sha256": "sha256:c6d89f86a58b4cf2693614f7939b0d49c662cc89d1810e67c6ab25821b83d5c0",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 15,
+        "name": "ply-015.png",
+        "sha256": "sha256:9cab9ee826ede763f0164add713358d3e0c8923364a92c860154ad9c3081aa78",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 17,
+        "name": "ply-017.png",
+        "sha256": "sha256:ec5eba93bd7e728ae16bc07b5cc93abd9c2818432d502efbce6760c8661870f4",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 25,
+        "name": "ply-025.png",
+        "sha256": "sha256:2a6a58803af3210be911c494663661da8bab30d37f1dfadadb20ca896edf2731",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 27,
+        "name": "ply-027.png",
+        "sha256": "sha256:b0fc1958f7c15aa576a64db6e79d79c7c3f9f87d5025f16bccfcaacc05b45e41",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 29,
+        "name": "ply-029.png",
+        "sha256": "sha256:9cf9ea8da8dfa32c5a08c5d9b39b88373a7e0a9b7a09c44ab6683c9fa0492bf0",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 31,
+        "name": "ply-031.png",
+        "sha256": "sha256:1dc0f10a08c6a15dd3e45fd0e22ed8fbe78b19175625514635e94bc94ced17bf",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 33,
+        "name": "ply-033.png",
+        "sha256": "sha256:3c97c38e9e26f7bb42b5e4a3f041e0b29490ee58ae1dcb788f5704c1f19c7518",
+        "size": [
+          610,
+          658
+        ]
+      },
+      {
+        "n": 35,
+        "name": "ply-035.png",
+        "sha256": "sha256:9b607a788946d6a405102b1697366518fa085538418b5cd88708327305691fdb",
+        "size": [
+          610,
+          658
+        ]
+      }
+    ],
+    "routed_files": {
+      "index.html": "sha256:f17e8500a46dba9e566c5309b6383bce2f3b38124430ca76e94ea3bb035a3e19",
+      "jev_chess.js": "sha256:331ce54c4407bd913fbef93584693d0386fbd9660056381c1612d56efd89be39",
+      "styles/board.css": "sha256:d13979de0ebe3e9894e691f9ab9912894728cd11ae5efc960023d486a9da8faa",
+      "styles/layout.css": "sha256:58d4a1efa7ef362b81658fdddf5eefab233ef9bd18f37e400182a62a16b6907b",
+      "styles/panels.css": "sha256:a124e5cb83ad5e37df391d9f5707ac4eda3e3483466c2e28f02985cf4ca9b9a1",
+      "styles/style.css": "sha256:644d048977a257a45f022ff1310fdebb35d184fda62d93393e061bbc4839c8ba",
+      "styles/tokens.css": "sha256:8246692536bece52c24e5f86b43bf369f89454e21bc1b2df7dae761340ce75ea"
+    },
+    "selector": ".board-card",
+    "errors": []
+  },
+  "coverage": "full match, selected stills only",
+  "repeats": [
+    {
+      "attempt": 1,
+      "agent_result": "sha256:f19243a19372bec7e468f3476b22303a26afe373d844b728a945b7aa6261f10b",
+      "state_trace_sha256": "sha256:192a5aea240c674cd5977509c0483c978bf580d7f769e848e98ab8852930f0b7",
+      "observed_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+      "png_sha256": [
+        "sha256:b5354b745a4d928f21d2e62b31a3ca03044c5894c2f36637e1a1a6b3c6691604",
+        "sha256:41b3f8d1e99ca7de51e9b32854aef8e50a052c76f53e738722997d6cf7892d6c",
+        "sha256:c6d89f86a58b4cf2693614f7939b0d49c662cc89d1810e67c6ab25821b83d5c0",
+        "sha256:9cab9ee826ede763f0164add713358d3e0c8923364a92c860154ad9c3081aa78",
+        "sha256:ec5eba93bd7e728ae16bc07b5cc93abd9c2818432d502efbce6760c8661870f4",
+        "sha256:2a6a58803af3210be911c494663661da8bab30d37f1dfadadb20ca896edf2731",
+        "sha256:b0fc1958f7c15aa576a64db6e79d79c7c3f9f87d5025f16bccfcaacc05b45e41",
+        "sha256:9cf9ea8da8dfa32c5a08c5d9b39b88373a7e0a9b7a09c44ab6683c9fa0492bf0",
+        "sha256:1dc0f10a08c6a15dd3e45fd0e22ed8fbe78b19175625514635e94bc94ced17bf",
+        "sha256:3c97c38e9e26f7bb42b5e4a3f041e0b29490ee58ae1dcb788f5704c1f19c7518",
+        "sha256:9b607a788946d6a405102b1697366518fa085538418b5cd88708327305691fdb"
+      ]
+    },
+    {
+      "attempt": 2,
+      "agent_result": "sha256:f19243a19372bec7e468f3476b22303a26afe373d844b728a945b7aa6261f10b",
+      "state_trace_sha256": "sha256:192a5aea240c674cd5977509c0483c978bf580d7f769e848e98ab8852930f0b7",
+      "observed_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+      "png_sha256": [
+        "sha256:b5354b745a4d928f21d2e62b31a3ca03044c5894c2f36637e1a1a6b3c6691604",
+        "sha256:41b3f8d1e99ca7de51e9b32854aef8e50a052c76f53e738722997d6cf7892d6c",
+        "sha256:c6d89f86a58b4cf2693614f7939b0d49c662cc89d1810e67c6ab25821b83d5c0",
+        "sha256:9cab9ee826ede763f0164add713358d3e0c8923364a92c860154ad9c3081aa78",
+        "sha256:ec5eba93bd7e728ae16bc07b5cc93abd9c2818432d502efbce6760c8661870f4",
+        "sha256:2a6a58803af3210be911c494663661da8bab30d37f1dfadadb20ca896edf2731",
+        "sha256:b0fc1958f7c15aa576a64db6e79d79c7c3f9f87d5025f16bccfcaacc05b45e41",
+        "sha256:9cf9ea8da8dfa32c5a08c5d9b39b88373a7e0a9b7a09c44ab6683c9fa0492bf0",
+        "sha256:1dc0f10a08c6a15dd3e45fd0e22ed8fbe78b19175625514635e94bc94ced17bf",
+        "sha256:3c97c38e9e26f7bb42b5e4a3f041e0b29490ee58ae1dcb788f5704c1f19c7518",
+        "sha256:9b607a788946d6a405102b1697366518fa085538418b5cd88708327305691fdb"
+      ]
+    }
+  ]
+}

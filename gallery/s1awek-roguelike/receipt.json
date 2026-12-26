@@ -1,0 +1,376 @@
+{
+  "id": "s1awek-roguelike",
+  "game_id": "ext_js_s1awek_roguelike",
+  "run_file": "submissions/runs/ext_js_s1awek_roguelike_abyss-8f_s99_tas.json",
+  "run_sha256": "sha256:ba3fe1015b448aa914d90572ebdbed2ca6f2f0d9bc46ca4fff77cb13384f7242",
+  "source": "80e69f76007f2b46014a312b010fec0d8cea582a",
+  "upstream_repo": "https://github.com/s1awek/roguelike",
+  "upstream_commit": "80e69f76007f2b46014a312b010fec0d8cea582a",
+  "license": "MIT",
+  "source_blobs_verified": 43,
+  "source_tree_sha256": "sha256:703cd7e538fd85fcdc3c47a95b4d16ecc20f1895bcd030c9d7be97174e446d0e",
+  "key_sources": {
+    "LICENSE": "sha256:a5659a116ed06da8ea0afa9e2830785ca62688c88929cef1a73eb9207f1a9a19",
+    "web/index.html": "sha256:a9588bc661708c77138871d587cf1699d197a6327233758d3fbfb9d86c90a593",
+    "web/main.js": "sha256:82d32a330885dc985495bc9133baed3993cbc144be3064a12ed5495ad23ea8c8",
+    "web/draw.js": "sha256:371b63bb055b781c945010c6e4a48e883df7315b61557fe943beaac728e29bc6",
+    "web/view.js": "sha256:7cfa438a6001182a32706c04df5a52db30dad76d4b21942a949096e96d7e6a20",
+    "web/style.css": "sha256:59629afbfaefb2104502a6fc2c75a128167bacd2c9d55710591648fa689b8521",
+    "src/game.js": "sha256:8ec88a7496f951b7686eb00a016e2483d8bea4ae9a37a580160bd183c916d27d",
+    "src/save.js": "sha256:5a686491fdcb3309200ed8759feddec52c93d9239a8d33aa539f32121eb3af49"
+  },
+  "adapters": {
+    "harness/adapters/ext_js_s1awek_roguelike/adapter.mjs": "sha256:ba12df417b5f2543b7ad56bd9a998bdea948e713490d6b5ef9c99968e9105898",
+    "harness/adapters/ext_js_s1awek_roguelike/UPSTREAM.md": "sha256:97d175df44877f834d86e18ee41e76b088d849bb0106d55b50943475f3cd656e"
+  },
+  "actions_sha256": "sha256:69ec0cf1982704189e1c767a91c3d9ed81be89823126ac96af4e3fc151dd7c97",
+  "determinism_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+  "observed_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+  "repeated_runs": [
+    {
+      "round": "round1",
+      "browser": "161.0.8219.4",
+      "node_trace": "sha256:31d54ec813e5e08b1c1f4c607479a32bc85b94610a2bab46901e2ef9e438e764",
+      "browser_trace": "sha256:31d54ec813e5e08b1c1f4c607479a32bc85b94610a2bab46901e2ef9e438e764",
+      "observed_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "round": "round2",
+      "browser": "161.0.8219.4",
+      "node_trace": "sha256:31d54ec813e5e08b1c1f4c607479a32bc85b94610a2bab46901e2ef9e438e764",
+      "browser_trace": "sha256:31d54ec813e5e08b1c1f4c607479a32bc85b94610a2bab46901e2ef9e438e764",
+      "observed_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "pixel_identical_across_rounds": true,
+  "png_differences": {},
+  "summary": {
+    "trace": "sha256:31d54ec813e5e08b1c1f4c607479a32bc85b94610a2bab46901e2ef9e438e764",
+    "score": 6294,
+    "frames_or_moves": 8317,
+    "level_id": "abyss-8f",
+    "agent_id": "tas_checkpoint_planner_v1",
+    "rng_seed": "s99",
+    "node_verified": {
+      "game_id": "ext_js_s1awek_roguelike",
+      "run_file": "submissions/runs/ext_js_s1awek_roguelike_abyss-8f_s99_tas.json",
+      "actions_sha256": "sha256:69ec0cf1982704189e1c767a91c3d9ed81be89823126ac96af4e3fc151dd7c97",
+      "determinism_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+      "upstream_fingerprint": "8404485fa633f8f7cde36c5584549456",
+      "trace": "sha256:31d54ec813e5e08b1c1f4c607479a32bc85b94610a2bab46901e2ef9e438e764",
+      "steps": 8317,
+      "turns": 8317,
+      "score": 6294,
+      "solved": true,
+      "depth": 1,
+      "level": 21,
+      "kills": 106,
+      "hp": 74,
+      "max_hp": 230,
+      "has_amulet": true
+    }
+  },
+  "pngs": [
+    {
+      "n": 1,
+      "path": "gallery/s1awek-roguelike/000001.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:e6aae675a3bb5ec00252955e06399b92d88427cad046a83d632475ff23dccc53",
+      "state_summary": {
+        "step": 1,
+        "turn": 1,
+        "depth": 1,
+        "level": 1,
+        "hp": 29,
+        "maxHp": 30,
+        "xp": 0,
+        "kills": 0,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 25,
+        "visFoes": [
+          "szczur",
+          "szczur"
+        ],
+        "lastMsg": "The rat hits you (1)."
+      }
+    },
+    {
+      "n": 114,
+      "path": "gallery/s1awek-roguelike/000114.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:367c4c261c4ae36e2e8fe7023a9c4f7ba5c4ad1256caea8b402c53cc3eee98be",
+      "state_summary": {
+        "step": 114,
+        "turn": 114,
+        "depth": 2,
+        "level": 2,
+        "hp": 40,
+        "maxHp": 40,
+        "xp": 17,
+        "kills": 6,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 97,
+        "visFoes": [
+          "kobold",
+          "kobold"
+        ],
+        "lastMsg": "The bat dies."
+      }
+    },
+    {
+      "n": 350,
+      "path": "gallery/s1awek-roguelike/000350.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:9dd0babf268671c1266ecd6d299d9387cff0ece1e10d0b048526b8dcfedaaa77",
+      "state_summary": {
+        "step": 350,
+        "turn": 350,
+        "depth": 3,
+        "level": 3,
+        "hp": 50,
+        "maxHp": 50,
+        "xp": 37,
+        "kills": 10,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 162,
+        "visFoes": [
+          "kobold",
+          "nietoperz",
+          "goblin"
+        ],
+        "lastMsg": "The kobold misses."
+      }
+    },
+    {
+      "n": 796,
+      "path": "gallery/s1awek-roguelike/000796.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:a2f31bce1e697ae8f7f28d21505f691fa426185bd907fa1e83baa452823a9a5a",
+      "state_summary": {
+        "step": 796,
+        "turn": 796,
+        "depth": 5,
+        "level": 5,
+        "hp": 65,
+        "maxHp": 70,
+        "xp": 131,
+        "kills": 24,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 376,
+        "visFoes": [
+          "szkielet",
+          "ogr"
+        ],
+        "lastMsg": "The skeleton misses."
+      }
+    },
+    {
+      "n": 3342,
+      "path": "gallery/s1awek-roguelike/003342.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:e84df0d4d030323e6e124fcc0418068711c5c716c31189f957d2ed7d3bf87034",
+      "state_summary": {
+        "step": 3342,
+        "turn": 3342,
+        "depth": 6,
+        "level": 6,
+        "hp": 71,
+        "maxHp": 80,
+        "xp": 253,
+        "kills": 35,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 578,
+        "visFoes": [
+          "troll",
+          "ork",
+          "ogr"
+        ],
+        "lastMsg": "The orc misses."
+      }
+    },
+    {
+      "n": 7312,
+      "path": "gallery/s1awek-roguelike/007312.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:a6df7fe1c88b4fac3877f470181b941350aa56b5c0fe596d7421dff10b8229a3",
+      "state_summary": {
+        "step": 7312,
+        "turn": 7312,
+        "depth": 7,
+        "level": 10,
+        "hp": 89,
+        "maxHp": 120,
+        "xp": 642,
+        "kills": 47,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 1052,
+        "visFoes": [
+          "ork",
+          "ork"
+        ],
+        "lastMsg": "The orc hits you (1)."
+      }
+    },
+    {
+      "n": 7584,
+      "path": "gallery/s1awek-roguelike/007584.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:c4ac0c1f420526daf4a388fdbf83b36f62885d0043e59c75fea0feb7fd014769",
+      "state_summary": {
+        "step": 7584,
+        "turn": 7584,
+        "depth": 8,
+        "level": 13,
+        "hp": 64,
+        "maxHp": 150,
+        "xp": 1057,
+        "kills": 59,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 1552,
+        "visFoes": [
+          "zjawa",
+          "ork"
+        ],
+        "lastMsg": "The orc hits you (6)."
+      }
+    },
+    {
+      "n": 7652,
+      "path": "gallery/s1awek-roguelike/007652.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:496e92e277431bfc684f496e3e1933d263625816cf3b5f99fd2bb5fa2e8acfe1",
+      "state_summary": {
+        "step": 7652,
+        "turn": 7652,
+        "depth": 8,
+        "level": 14,
+        "hp": 51,
+        "maxHp": 160,
+        "xp": 1237,
+        "kills": 63,
+        "hasAmulet": false,
+        "status": "playing",
+        "score": 1752,
+        "visFoes": [
+          "Smok Otchłani"
+        ],
+        "lastMsg": "The Dragon of the Abyss misses."
+      }
+    },
+    {
+      "n": 7655,
+      "path": "gallery/s1awek-roguelike/007655.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:02e6d01430e72211122dfa11f03324111ad6c472a2526752f04c78e25c3c54c7",
+      "state_summary": {
+        "step": 7655,
+        "turn": 7655,
+        "depth": 8,
+        "level": 16,
+        "hp": 97,
+        "maxHp": 180,
+        "xp": 1637,
+        "kills": 64,
+        "hasAmulet": true,
+        "status": "playing",
+        "score": 3157,
+        "visFoes": [],
+        "lastMsg": "The dungeon stirs. Something moves in the dark."
+      }
+    },
+    {
+      "n": 7724,
+      "path": "gallery/s1awek-roguelike/007724.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:e47cc42cd249188f92b5a472dd1499d365ea0504aec388b3b752c4ce8099f44c",
+      "state_summary": {
+        "step": 7724,
+        "turn": 7724,
+        "depth": 7,
+        "level": 17,
+        "hp": 74,
+        "maxHp": 190,
+        "xp": 1782,
+        "kills": 67,
+        "hasAmulet": true,
+        "status": "playing",
+        "score": 3292,
+        "visFoes": [
+          "ork",
+          "ork",
+          "ork",
+          "ogr"
+        ],
+        "lastMsg": "The orc hits you (2)."
+      }
+    },
+    {
+      "n": 8104,
+      "path": "gallery/s1awek-roguelike/008104.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:67d766a921e0751f8f26acbf972e5b8c23d9e811c886b98c803ff92e806143b4",
+      "state_summary": {
+        "step": 8104,
+        "turn": 8104,
+        "depth": 3,
+        "level": 21,
+        "hp": 112,
+        "maxHp": 230,
+        "xp": 2642,
+        "kills": 95,
+        "hasAmulet": true,
+        "status": "playing",
+        "score": 4192,
+        "visFoes": [
+          "szkielet",
+          "ogr"
+        ],
+        "lastMsg": "The ogre hits you (8)."
+      }
+    },
+    {
+      "n": 8317,
+      "path": "gallery/s1awek-roguelike/008317.png",
+      "width": 1200,
+      "height": 720,
+      "sha256": "sha256:2ea42ad9ac990303b28b6341a9706a10bbab54217502eca1e0353e32e7290858",
+      "state_summary": {
+        "step": 8317,
+        "turn": 8317,
+        "depth": 1,
+        "level": 21,
+        "hp": 74,
+        "maxHp": 230,
+        "xp": 2739,
+        "kills": 106,
+        "hasAmulet": true,
+        "status": "won",
+        "score": 6294,
+        "visFoes": [],
+        "lastMsg": "You step into daylight with the Amulet of the Abyss. VICTORY!"
+      }
+    }
+  ]
+}

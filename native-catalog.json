@@ -10099,5 +10099,435 @@
       "path": "gallery/star-defender-alpha/origin.json",
       "sha256": "sha256:f69f4d84e70c8b9218d2df55c1cc7fd0cb8aff93bd9bff1eab4833f13f331a4b"
     }
+  },
+  {
+    "run_file": "submissions/runs/ext_js_xiangqi_tactic_fork_pin_tas_negascout_tt_hh_d3.json",
+    "run_sha256": "sha256:acce111c11c2c45d60c0a6209e1175d32e2d8b26393219beb0ffd0bfaa43f9df",
+    "game_id": "ext_js_xiangqi",
+    "source": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+    "determinism_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+    "observed_hash": "sha256:459925ad3e4252f0fcd1dae75c065f383e905ab8d20c8623e05f8a697d8b8d8d",
+    "id": "xiangqi-central-pressure",
+    "title": "Xiangqi",
+    "genre": "中国象棋",
+    "unit": "手",
+    "pixel": false,
+    "poster": 2,
+    "description": "中路车炮马战术残局。红方用 NegaScout（深度 3，置换表与历史启发）对固定 1 层贪心黑方，21 手由中路长驱直入吃子擒将。画面取自上游 HTML5 Canvas 棋盘与原版棋子绘制。",
+    "result": "红胜　·　21 手擒将　·　得分 179",
+    "limitations": "标准开局两条记录均在 24 手步数上限截断未终局，本条选用完整擒将的战术中局（tactic_fork_pin）。原版前端使用内建 AI 自动应答，离线复盘仅绕过内置 AI 计时器并按固定 FEN 与实测棋谱驱动原版 BoardUI.update，两轮状态与选帧 PNG 完全一致。",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 0,
+        "text": "开局　·　中路车炮马初始战术局面",
+        "path": "gallery/xiangqi-central-pressure/ply-000.png",
+        "sha256": "sha256:b9a42928935bd6ff10fbc979ef00fa140cde5fb4da668ff75dc6374ddb1dfb35"
+      },
+      {
+        "n": 11,
+        "text": "第 11 手　红 i6i5　·　红兵 i6×i5 渡河吃卒",
+        "path": "gallery/xiangqi-central-pressure/ply-011.png",
+        "sha256": "sha256:686ea4e4c4123577b69cf3ecd74d6edcb8f7321248f74539036528cd05f190e4"
+      },
+      {
+        "n": 21,
+        "text": "第 21 手　红 d2d1　·　红车 d2×d1 擒获黑将取胜",
+        "path": "gallery/xiangqi-central-pressure/ply-021.png",
+        "sha256": "sha256:3cfb49d93935ce3459428f61b0c1f538e5f5b182a67e1beb259633bc0d511333"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/xiangqi-central-pressure/receipt.json",
+      "sha256": "sha256:fdd86b42b87fc272171ab4b21b47588de0e2533e4ef1d30603ffdb0dae7ee02f"
+    },
+    "movie": null
+  },
+  {
+    "run_file": "submissions/runs/ext_js_mancala_opening_standard_tas_alphabeta_id_v1_seed101.json",
+    "run_sha256": "sha256:ba3ac97f311962225f565f5cfb9637a3ebe39256ed1a50bd76a055f1cd443ec1",
+    "game_id": "ext_js_mancala",
+    "source": "52e2aa5070130aa5e973739d95fbcd978d68bdcb",
+    "determinism_hash": "sha256:0059620b00aae682665a7c87139eeaeffaf3e31acce87f317cc041b43d8b9b86",
+    "observed_hash": "sha256:0059620b00aae682665a7c87139eeaeffaf3e31acce87f317cc041b43d8b9b86",
+    "id": "mancala-hardwood-opening",
+    "title": "Mancala",
+    "genre": "非洲播棋",
+    "unit": "手",
+    "pixel": false,
+    "poster": 2,
+    "description": "标准每坑 4 子开局。先手迭代加深 Alpha-Beta 对固定深度 4 对手，借 1 次跨坑吃子与第 13–19 手连续 7 步额外回合压空北侧，终局收束 25 枚余子以 40 比 8 大胜。保留原版实木棋盘、凹坑与河石层叠渲染。",
+    "result": "先手胜　·　40 比 8（净胜 +32）　·　32 手（榜单计先手 20 步）",
+    "limitations": "榜单 frames_or_moves 仅统计先手行动数（20 步），时间轴含双方全部 32 次落子。离线复盘直接渲染上游 React Board 与 Stones 组件及原版 CSS 实木/河石样式，跳过联网字体与音频钩子；两轮状态与选帧 PNG 字节一致。",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 0,
+        "text": "开局　·　标准 4 子开局（0 比 0）",
+        "path": "gallery/mancala-hardwood-opening/ply-000.png",
+        "sha256": "sha256:ffc50f85123d5a14ecd7df3e57d14095a0289d30f84361b5944c44e7dad74b5d"
+      },
+      {
+        "n": 19,
+        "text": "第 19 手　先手 5 号坑　·　连击尾声：第 19 手连得 7 次额外回合（14 比 3）",
+        "path": "gallery/mancala-hardwood-opening/ply-019.png",
+        "sha256": "sha256:245224f987e96a255736f86d86edbe27c3add57ca87a36ee8f3ea15799086aaa"
+      },
+      {
+        "n": 32,
+        "text": "第 32 手　对手 6 号坑　·　对手清空北侧，南侧 25 子归仓 40 比 8 终局",
+        "path": "gallery/mancala-hardwood-opening/ply-032.png",
+        "sha256": "sha256:51777b95c4019116b295e1cc297390f5e562da9ba5c95d9ed6067fbece146551"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/mancala-hardwood-opening/receipt.json",
+      "sha256": "sha256:6b051e36220a242bade1ac8f49f49e3a3818c73fd03c93b9ff2491a1185c3914"
+    },
+    "movie": null
+  },
+  {
+    "run_file": "submissions/runs/ext_js_tripodxu_board_games_chess_s42_tas.json",
+    "run_sha256": "sha256:66de514b4061960bfa2ac7db93d1c65646115d2797f5d8fe3f2f170797b5f93e",
+    "game_id": "ext_js_tripodxu_board_games",
+    "source": "b54445e78277b9da4c085b3a1339cb6e7a2f370e",
+    "determinism_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+    "observed_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+    "id": "jev-chess-mate",
+    "title": "Jev 棋馆 · Chess",
+    "genre": "国际象棋",
+    "unit": "手",
+    "pixel": false,
+    "poster": 2,
+    "description": "完整 32 子初始局面开局。白方深度 3 迭代加深 Alpha-Beta 对固定 1 层贪心黑方，开局吃马、中局夺 a 线侵底、残局后车协同在第 35 手 Qh8×g8 将杀。使用上游 Jev 棋馆原生 Canvas 棋盘与状态栏渲染。",
+    "result": "白胜将杀　·　35 手　·　得分 2550",
+    "limitations": "上游主页默认加载五子棋并含联网后端检测，离线复盘仅实例化同提交注册表中的国际象棋引擎（chess.ts）与原生 createBoardRenderer，不发起网络请求。两轮状态与选帧 PNG 字节一致。",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 0,
+        "text": "开局　·　国际象棋初始 32 子局面",
+        "path": "gallery/jev-chess-mate/ply-000.png",
+        "sha256": "sha256:b5354b745a4d928f21d2e62b31a3ca03044c5894c2f36637e1a1a6b3c6691604"
+      },
+      {
+        "n": 25,
+        "text": "第 25 手　白 e4f5　·　第 25 手白兵 e4×f5 撕开王翼",
+        "path": "gallery/jev-chess-mate/ply-025.png",
+        "sha256": "sha256:2a6a58803af3210be911c494663661da8bab30d37f1dfadadb20ca896edf2731"
+      },
+      {
+        "n": 35,
+        "text": "第 35 手　白 h8g8　·　第 35 手白后 h8×g8 吃马将杀",
+        "path": "gallery/jev-chess-mate/ply-035.png",
+        "sha256": "sha256:9b607a788946d6a405102b1697366518fa085538418b5cd88708327305691fdb"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/jev-chess-mate/receipt.json",
+      "sha256": "sha256:5ecf16ea9e7845f1e8a0c4bde3bfbbdf6d4b04dff33db52e8a79f72675099c50"
+    },
+    "movie": null
+  },
+  {
+    "run_file": "submissions/runs/ext_cpp_hex_ai_mcts_tas_s9_empty_p1.json",
+    "run_sha256": "sha256:e4b62c300e29a00c9ea7c7673810d8bee12d55f42ba7bbf8fead28c1b71ae06b",
+    "game_id": "ext_cpp_hex_ai",
+    "source": "bd4513fb9d28ae7cd169b0dab8cd5c93b6e47160",
+    "determinism_hash": "sha256:f2a8856960ee26f49269aa164518369c6e3220b0e2973c88b3e6a67ce99383d0",
+    "observed_hash": "sha256:f2a8856960ee26f49269aa164518369c6e3220b0e2973c88b3e6a67ce99383d0",
+    "id": "hex-9x9-opening",
+    "title": "Hex (9×9)",
+    "genre": "六贯棋",
+    "unit": "手",
+    "pixel": false,
+    "poster": 2,
+    "description": "9×9 空盘开局。蓝方固定预算 MCTS（factor=40）对固定低预算对手（factor=20），先占中腹再向东西两侧筑桥，第 21 手落（3，6）完成 9×9 东西贯通并点亮金色胜路。画面来自上游 Web SVG 客户端与原生 C++ 引擎。",
+    "result": "蓝胜　·　21 手连通东西边",
+    "limitations": "离线浏览器以本地编译的同提交 Web/hex_web.cpp 替代 Web Worker 与 WASM 传输，网页 HTML、CSS、app.mjs 与 SVG 绘制均保持原样。两轮重算与选帧 PNG 字节一致。",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 0,
+        "text": "开局　·　9×9 空盘开局（蓝方先手连东西）",
+        "path": "gallery/hex-9x9-opening/ply-000.png",
+        "sha256": "sha256:3176d9167fee92ae9afd1573d567da07bbc1df9f88807af9d0fbba594a597289"
+      },
+      {
+        "n": 13,
+        "text": "第 13 手　蓝（7，1）　·　第 13 手蓝落（7，1）向西边延伸",
+        "path": "gallery/hex-9x9-opening/ply-013.png",
+        "sha256": "sha256:c5298f931af03d749641bc10c20b63554ddad8d10a8634e3cbaec67d1f04c1f4"
+      },
+      {
+        "n": 21,
+        "text": "第 21 手　蓝（3，6）　·　第 21 手蓝落（3，6）东西贯通亮金色胜路",
+        "path": "gallery/hex-9x9-opening/ply-021.png",
+        "sha256": "sha256:7b92df908781bdc1f94215f2c2e1f03ec87fff3f070b86f917357a0fbfc52cd9"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/hex-9x9-opening/receipt.json",
+      "sha256": "sha256:79be7d0338437a90e7baec6e925438eb23bddd075c4be6405c40aadf72075c89"
+    },
+    "movie": null
+  },
+  {
+    "run_file": "submissions/runs/ext_c_gomoku_match_vs_naive_black_seed42.json",
+    "run_sha256": "sha256:9be8cc628a63326f0c4cd20966cf3084cf7cfd01a73a37cf2fd637794eba4947",
+    "game_id": "ext_c_gomoku",
+    "source": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+    "determinism_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+    "observed_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+    "id": "gomoku-exact5-black",
+    "title": "Gomoku",
+    "genre": "五子棋",
+    "unit": "手",
+    "pixel": false,
+    "poster": 2,
+    "description": "15×15 标准无禁手五子棋（exact-5）。C 引擎 kig_standard_c 执黑先手对固定邻近基线白方，天元开局后在 J 线连续落子，第 11 手 J4 构成 J4–J8 纵向五连取胜。渲染使用上游 React SVG 木纹棋盘与原版黑白棋子贴图。",
+    "result": "黑胜　·　11 手纵向五连（J4–J8）",
+    "limitations": "榜单含 6 题独立战术测试及两局实战；白方实战局在限时 5 秒下受本机 CPU 速度影响出现第 6 手搜索分歧，故选用两轮均精确复现榜单摘要的执黑实战局（match-vs-naive-black-v1）。复盘直接驱动上游 React Board 组件与原版棋子 PNG，不连接联机后端。",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 0,
+        "text": "开局　·　15×15 空木纹棋盘",
+        "path": "gallery/gomoku-exact5-black/ply-000.png",
+        "sha256": "sha256:b9aef8629c26087fb884ecc524b4bd7d9b787fa9ee3f43851da07b4cb4ace376"
+      },
+      {
+        "n": 7,
+        "text": "第 7 手　黑 J8　·　第 7 手黑落 J8 延伸纵线",
+        "path": "gallery/gomoku-exact5-black/ply-007.png",
+        "sha256": "sha256:b43fe65627d34a909865caea362426e05777a3a0ce9dbfdbed449593080fca0e"
+      },
+      {
+        "n": 11,
+        "text": "第 11 手　黑 J4　·　第 11 手黑落 J4 构成 J4–J8 精确五连胜",
+        "path": "gallery/gomoku-exact5-black/ply-011.png",
+        "sha256": "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/gomoku-exact5-black/receipt.json",
+      "sha256": "sha256:606e29fa0ab4c172e2954c5595a856c95b23e872ac884039bf9c8e36855fc0f5"
+    },
+    "movie": null
+  },
+  {
+    "id": "witch-and-whiskers",
+    "title": "Witch & Whiskers",
+    "genre": "像素地牢肉鸽",
+    "description": "小女巫 Elisabeth 与黑猫 Whiskers 深入九层魔法地窖追回家族魔导书。按回合走位并配合火焰、换位、猫薄荷突袭与随机祝福，依次击败四位首领。",
+    "result": "九层全通 · 击败四位首领含 Grimble · 14/14 满血 · Mighty 结局 · 9,006 分",
+    "limitations": "使用原版单文件客户端 dist/index.html 离线静帧回放（去除外链字体、禁用音频、开启内置 calm 减动效模式），两轮 351 步状态轨迹、终态摘要与 12 张选帧逐字节一致。",
+    "pixel": true,
+    "game_id": "ext_js_witch_and_whiskers",
+    "run_file": "submissions/runs/ext_js_witch_and_whiskers_tas_floor_beam_v2_seed42.json",
+    "run_sha256": "sha256:eb4f9868c4ed19c6c4bcf0940010b77759b6c0ab408a2a5abb530ab693a8b4c9",
+    "source": "1d09f15b",
+    "determinism_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+    "observed_hash": "sha256:76a1961b938b104dc8ea33f89492f08a209d4333383930778dcd1d845c0a5edf",
+    "poster": 1,
+    "unit": "步",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 1,
+        "text": "第 1 层饥饿花园开局，女巫与黑猫在水道旁接敌，生命 9/9",
+        "path": "gallery/witch-and-whiskers/000001.png",
+        "sha256": "sha256:a8da08e5a39acb671752ca61a9a12d89189c27bc90d1a364d8604c2b3c386a1c"
+      },
+      {
+        "n": 304,
+        "text": "第 9 层地底之心，直面最终首领 Grimble（115/115 血量）",
+        "path": "gallery/witch-and-whiskers/000304.png",
+        "sha256": "sha256:716d11816e0044e65d058b6cf5643ddfa0762aa89e2a2a84917a1111fd11fa2f"
+      },
+      {
+        "n": 351,
+        "text": "猫薄荷一击击败 Grimble，达成 The Mighty Witch 结局，14/14 满血，9,006 分",
+        "path": "gallery/witch-and-whiskers/000351.png",
+        "sha256": "sha256:a4a64dddb7b951966ee4ef99f74682107290506441c8472ef63c3089737aef24"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/witch-and-whiskers/receipt.json",
+      "sha256": "sha256:a15cf15aeed36ca9fb549325e300bcdce8c3f91d33e9178fc3a5337816ba0360"
+    },
+    "movie": null
+  },
+  {
+    "id": "s1awek-roguelike",
+    "title": "Roguelike",
+    "genre": "传统回合制肉鸽",
+    "description": "在 76×20 暗影地牢中逐层探索八层深渊，依靠视野光照、小地图与道具管理深入底层击败深渊之龙，夺取护符后杀回地面。",
+    "result": "八层深渊夺符逃脱胜利 · 21 级 · 106 击杀 · 8,317 回合 · 6,294 分",
+    "limitations": "使用原版 web/ 图形客户端与 src/ 确定性引擎离线回放（英文默认界面，隐藏多人桌链接），两轮 8,317 回合轨迹、序列化状态哈希、上游 fingerprint 与 12 张选帧逐字节一致。",
+    "pixel": false,
+    "game_id": "ext_js_s1awek_roguelike",
+    "run_file": "submissions/runs/ext_js_s1awek_roguelike_abyss-8f_s99_tas.json",
+    "run_sha256": "sha256:ba3fe1015b448aa914d90572ebdbed2ca6f2f0d9bc46ca4fff77cb13384f7242",
+    "source": "80e69f76007f2b46014a312b010fec0d8cea582a",
+    "determinism_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+    "observed_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+    "poster": 1,
+    "unit": "回合",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 1,
+        "text": "第 1 层开局房间，视野火光内与地牢鼠正面遭遇，生命 29/30",
+        "path": "gallery/s1awek-roguelike/000001.png",
+        "sha256": "sha256:e6aae675a3bb5ec00252955e06399b92d88427cad046a83d632475ff23dccc53"
+      },
+      {
+        "n": 7652,
+        "text": "第 8 层正面交锋终极首领深渊之龙（Dragon of the Abyss），血量 51/160",
+        "path": "gallery/s1awek-roguelike/007652.png",
+        "sha256": "sha256:496e92e277431bfc684f496e3e1933d263625816cf3b5f99fd2bb5fa2e8acfe1"
+      },
+      {
+        "n": 8317,
+        "text": "携深渊护符重返地面，触发原版 VICTORY 结算页：106 击杀，6,294 分",
+        "path": "gallery/s1awek-roguelike/008317.png",
+        "sha256": "sha256:2ea42ad9ac990303b28b6341a9706a10bbab54217502eca1e0353e32e7290858"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/s1awek-roguelike/receipt.json",
+      "sha256": "sha256:7edfa003bea74600314e7430366f055920a30a813b44a69019589d62e432f907"
+    },
+    "movie": null
+  },
+  {
+    "id": "voxel-dungeon",
+    "title": "Voxel Dungeon",
+    "genre": "第一人称体素地牢",
+    "description": "基于 Three.js 的第一人称 3D 体素地牢探险。在 120 秒无尽模式内结合寻路、冲刺闪避与近战挥剑高速下探九层随机石砖地牢。",
+    "result": "120 秒存活下探至第 9 层 · 1 击杀 · 2 级 · 87/115 血量 · 9,100 分",
+    "limitations": "榜单为 120 秒（7,200 步）无尽模式，无通关终局。离屏回放直驱原版 World/Engine/Three.js 0.185.1 3D 渲染与全部原生 UI，静音无音频，纯视觉纹理/粒子随机数已固定；两轮轨迹与 12 张选帧逐字节一致。",
+    "pixel": false,
+    "game_id": "ext_js_voxel_dungeon",
+    "run_file": "submissions/runs/ext_js_voxel_dungeon_endless_120s_tas_astar_combat_seed99.json",
+    "run_sha256": "sha256:a0ea9cee368177eaddf62cce9713f293607381b804c8b4508175926eae5af51d",
+    "source": "33e26589518b22b8c681613a2fc79ae7cbf47f73",
+    "determinism_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+    "observed_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+    "poster": 1,
+    "unit": "步",
+    "coverage": "game",
+    "frames": [
+      {
+        "n": 15,
+        "text": "第 1 层开局石砖大厅，墙面火把点亮，手持体素剑满血探索",
+        "path": "gallery/voxel-dungeon/000015.png",
+        "sha256": "sha256:1d158378e6aacd130aa3af579e8b0e89f3fc987c6062c4c704703880c77d765a"
+      },
+      {
+        "n": 3307,
+        "text": "第 5 层绿色楼梯旁迎面撞上戴金冠的精英疾行者（117/117），血量 36/100",
+        "path": "gallery/voxel-dungeon/003307.png",
+        "sha256": "sha256:b90943b5c0a8b30d0b9284e1316727cd89780d00d7c7c04b01d0dba0898ffd7d"
+      },
+      {
+        "n": 7200,
+        "text": "120 秒计时结束，存活深入至第 9 层，87/115 血量，终局得分 9,100",
+        "path": "gallery/voxel-dungeon/007200.png",
+        "sha256": "sha256:cd2877f8d6e50c631721b684ad760f913ea8f8d623930be7c3f78cdf94034da8"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/voxel-dungeon/receipt.json",
+      "sha256": "sha256:db839b299daa1f6cb45c7996dc041ba69cf008789aa7df527a69e66374107d76"
+    },
+    "movie": null
+  },
+  {
+    "id": "quintus2-space-shooter",
+    "title": "Quintus 2 · Space Shooter",
+    "genre": "纵版太空射击",
+    "description": "使用原版 Quintus 2 Canvas2D 渲染器与素材图集回放 60 秒限时得分局。前两波稳定清场并拾取散射与连射强化，第三波击败红色飞碟 Boss，零阵亡推进至第五波。",
+    "result": "清 4 波进第 5 波 · 零阵亡 · 剩 3 命 · 980 分",
+    "unit": "步",
+    "pixel": false,
+    "coverage": "game",
+    "poster": 1,
+    "source": "0334c785",
+    "game_id": "ext_js_quintus2_space_shooter",
+    "run_file": "submissions/runs/ext_js_quintus2_space_shooter_tas_s99.json",
+    "run_sha256": "sha256:682901ea4166bd689c7498625b5b2b68d72d22a1a336b2391f609541ae263bf2",
+    "determinism_hash": "sha256:a8c4afe82ef3828818b65c83fb4755da8a9cd14992af2d1eeb7dd27c9c9aad4e",
+    "observed_hash": "sha256:a8c4afe82ef3828818b65c83fb4755da8a9cd14992af2d1eeb7dd27c9c9aad4e",
+    "limitations": "榜单 60 秒固定时限（3,600 步）局，此 TAS 局保三命但分数低于同种子 2 阵亡基线（1,260 分）。离线静音回放，仅加载原版 PNG/XML 视觉素材，未加载音频。",
+    "frames": [
+      {
+        "n": 120,
+        "text": "第 1 波开局，基础敌机降落并掉落强化道具",
+        "path": "gallery/quintus2-space-shooter/000120.png",
+        "sha256": "sha256:67367dc91234959a2a74ac8bb732d89e68b86e811ce6fadef409d58b1b9c1d4b"
+      },
+      {
+        "n": 960,
+        "text": "散射与连射双强化同时生效，与 Boss 交火（9 发敌弹）",
+        "path": "gallery/quintus2-space-shooter/000960.png",
+        "sha256": "sha256:5937f83cd594268ebaaa9dec544657bf8a530db6aa79e2f4b636bcb437f43670"
+      },
+      {
+        "n": 3600,
+        "text": "第 3,600 步抵达 60 秒时限，980 分、3 命全存",
+        "path": "gallery/quintus2-space-shooter/003600.png",
+        "sha256": "sha256:38e1cd176c3cd9e52a005357af0f2f3a6fc83e3c4d14e3cc2f893aaa9b31fce1"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/quintus2-space-shooter/origin.json",
+      "sha256": "sha256:d97944e52cd85d5f8a7e20d453914ce1a557fb687d4d62e25046fd24243fe40a"
+    },
+    "movie": null
+  },
+  {
+    "id": "cosmic-starlight",
+    "title": "Cosmic Starlight Shmup",
+    "genre": "街机弹幕射击",
+    "description": "使用原版街机框体、Canvas2D 渲染与五份前端脚本回放全三扇区无伤通关。连续穿行多阶段 Boss 弹幕并在第 12,800 步迎来 112 发同屏弹幕峰值，零受击击败全部三名 Boss。",
+    "result": "三扇区全通 · 3 Boss / 183 敌击破 · 零受击 · 363,390 分",
+    "unit": "步",
+    "pixel": false,
+    "coverage": "game",
+    "poster": 1,
+    "source": "cc4c39e201a4c310bebc3ddf67949b8257e2776c",
+    "game_id": "ext_js_cosmic_starlight",
+    "run_file": "submissions/runs/ext_js_cosmic_starlight_bullet_avoidance_tas_seed42.json",
+    "run_sha256": "sha256:8061e7179178f622604caf92504093b87d4cda6a8ac4a3fd3a33a0c4f8336587",
+    "determinism_hash": "sha256:d8a0402885fa0ec598c6f06f1ac648bf972abf4947d150b683944c4003737002",
+    "observed_hash": "sha256:d8a0402885fa0ec598c6f06f1ac648bf972abf4947d150b683944c4003737002",
+    "limitations": "上游提交 cc4c39e201a4 的 js/app.js 定义了 handleEnemyShots() 却未在 gameLoop() 中调用；榜单适配器与本次原生回放均在内存中补调该函数以启用敌弹与 Boss 弹幕（实测与榜单摘要一致）。已另行实测未修改上游 js/app.js：敌弹为 0，终局偏离至 1-7、7,760 分（sha256:a410d341…，详见 origin.json）。离线静音运行，未加载 js/audio.js，暂停 CSS 过渡动画确保双轮像素一致，末帧为 600×428 胜利结算画面。",
+    "frames": [
+      {
+        "n": 320,
+        "text": "扇区 1-1 开局，穿越 31 发粉红敌弹并出现导弹强化",
+        "path": "gallery/cosmic-starlight/000320.png",
+        "sha256": "sha256:347c485f8264cd10154a85e57790dce7db566f6fb1d064235952e42082be0562"
+      },
+      {
+        "n": 12800,
+        "text": "终极 Boss 第三阶段同屏 112 发弹幕峰值，满护盾穿行",
+        "path": "gallery/cosmic-starlight/012800.png",
+        "sha256": "sha256:36b3014f3df43cd527bfa75859e6e06d25cc8d466d034545b08b9931c1c44481"
+      },
+      {
+        "n": 13755,
+        "text": "ALL CLEAR 通关结算：363,390 分、183 敌、3 Boss、零受击",
+        "path": "gallery/cosmic-starlight/013755.png",
+        "sha256": "sha256:cfd3390038e4eb5cfb75a10bbacf38c66f747d815aee093b25565b56e5433bb5"
+      }
+    ],
+    "evidence": {
+      "path": "gallery/cosmic-starlight/origin.json",
+      "sha256": "sha256:1465cdcbf64893e843e5bad32d64983ef5837240eb6164fa5913518aef3dfc4e"
+    },
+    "movie": null
   }
 ]
