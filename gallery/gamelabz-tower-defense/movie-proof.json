@@ -1,0 +1,3061 @@
+{
+  "id": "gamelabz-tower-defense",
+  "game_id": "ext_tower_defense",
+  "run_file": "submissions/runs/ext_tower_defense_scripted_greedy.json",
+  "run_sha256": "sha256:72f0ae6e50a11d2a0242394c56a73767e34d6cf2c1097d0a9f508597e50c3f88",
+  "source": "8caa9483da02a1c729ae1bf54f38e7fa158c5783",
+  "determinism_hash": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64",
+  "observed_hash": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64",
+  "movie_path": "gallery/gamelabz-tower-defense/gamelabz-tower-defense.mp4",
+  "video_sha256": "sha256:fb3b443ea7083933be50c41d77c953c4b487564271c29adb14603bfc894905ed",
+  "sha256": "sha256:fb3b443ea7083933be50c41d77c953c4b487564271c29adb14603bfc894905ed",
+  "bytes": 571818,
+  "frames": 331,
+  "fps": 10.0,
+  "duration_s": 33.1,
+  "width": 520,
+  "height": 520,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "boxes": [
+    {
+      "offset": 0,
+      "size": 32,
+      "type": "ftyp"
+    },
+    {
+      "offset": 32,
+      "size": 4719,
+      "type": "moov"
+    },
+    {
+      "offset": 4751,
+      "size": 8,
+      "type": "free"
+    },
+    {
+      "offset": 4759,
+      "size": 567059,
+      "type": "mdat"
+    }
+  ],
+  "full_decode_xerror_ok": true,
+  "crf": 20,
+  "text": "528,984 步（60 Hz，116 波）按波次节奏抽样：1–16 波建塔期每波 5 帧，17–112 波每波 2 帧，113–116 波破防期每波 8 帧，另含全部 20 次扣血、8 个静帧点及终帧，共 331 帧，10 fps，时长 33.10 秒。",
+  "sampling_note": "Wave-paced milestone+stride sampling across 528,984 ticks (60 Hz, 116 waves): 5 frames/wave for waves 1-16, 2 frames/wave for waves 17-112, 8 frames/wave for waves 113-116, plus all 20 life-loss ticks, all 8 gallery stills, and final tick 528,984 (331 frames @ 10 fps).",
+  "steps_total": 528984,
+  "dual_run": {
+    "all_identical": true,
+    "identical_frames": 331,
+    "total_frames": 331,
+    "pass1_pre_encode_frame_hashes_sha256": "sha256:cbe1eb955d4ddfecfd0568a5f9e18292a3d272f3ff75100d4993c70cc1823d23",
+    "pass2_pre_encode_frame_hashes_sha256": "sha256:cbe1eb955d4ddfecfd0568a5f9e18292a3d272f3ff75100d4993c70cc1823d23",
+    "state_trace_sha256": "sha256:2495903e76cd121a2e18eb6f3798a13190ef065577e80ae6202defcbf2ed2c64"
+  },
+  "pre_encode_frames": [
+    {
+      "frame": 0,
+      "tick": 74,
+      "wave": 1,
+      "lives": 20,
+      "money": 10,
+      "towers": 3,
+      "sha256": "sha256:c2ea175b7652b1c74e0434c2f18b936005636b97f19fc9f952d20b403c499d1f"
+    },
+    {
+      "frame": 1,
+      "tick": 172,
+      "wave": 1,
+      "lives": 20,
+      "money": 18,
+      "towers": 3,
+      "sha256": "sha256:90a10476644373ac3661b25e421e00c39adb0787a825ca1f15788b64f97d8a93"
+    },
+    {
+      "frame": 2,
+      "tick": 269,
+      "wave": 1,
+      "lives": 20,
+      "money": 34,
+      "towers": 3,
+      "sha256": "sha256:6b53d532e06e9bcd5ce8f0005ae6631e876ffefafc66b8aa3e851422ce20d3d3"
+    },
+    {
+      "frame": 3,
+      "tick": 300,
+      "wave": 1,
+      "lives": 20,
+      "money": 34,
+      "towers": 3,
+      "sha256": "sha256:993c0083332906f6e6084cd3587afd2ec2e4ec1a5efa4e8c946127d6cc21415b"
+    },
+    {
+      "frame": 4,
+      "tick": 367,
+      "wave": 1,
+      "lives": 20,
+      "money": 42,
+      "towers": 3,
+      "sha256": "sha256:c00ad8e788cd901ff640dd7e37e1e374418f8d274830849185a8d06ebd16aad2"
+    },
+    {
+      "frame": 5,
+      "tick": 450,
+      "wave": 1,
+      "lives": 20,
+      "money": 58,
+      "towers": 3,
+      "sha256": "sha256:2498b30411b81bc18c58bb9200d84bc37191e0ea39368d3cd371df36c709f5f6"
+    },
+    {
+      "frame": 6,
+      "tick": 573,
+      "wave": 2,
+      "lives": 20,
+      "money": 14,
+      "towers": 5,
+      "sha256": "sha256:cd1161d17c822e4109976d04f987bdd044a3ec9d06ae45a6d5f113572a017f5c"
+    },
+    {
+      "frame": 7,
+      "tick": 683,
+      "wave": 2,
+      "lives": 20,
+      "money": 22,
+      "towers": 5,
+      "sha256": "sha256:628b5c577017e1303e332a1267922cc4a02c8f3a84d1bfbdfe840493ee46e974"
+    },
+    {
+      "frame": 8,
+      "tick": 794,
+      "wave": 2,
+      "lives": 20,
+      "money": 38,
+      "towers": 5,
+      "sha256": "sha256:ae6213b8d8c5c9124b8a580f80d8d6da13f88544c45aa33a7cdc4d7f6ca046cc"
+    },
+    {
+      "frame": 9,
+      "tick": 904,
+      "wave": 2,
+      "lives": 20,
+      "money": 62,
+      "towers": 5,
+      "sha256": "sha256:54b27e59ceffe8a9315b9e9256ac8513144b7cb57ce570b37d41cb0fa645b610"
+    },
+    {
+      "frame": 10,
+      "tick": 998,
+      "wave": 2,
+      "lives": 20,
+      "money": 78,
+      "towers": 5,
+      "sha256": "sha256:209d1705259bd0a6592310c1e76c31403564f273aaaac05a21d4227017c42fe5"
+    },
+    {
+      "frame": 11,
+      "tick": 1141,
+      "wave": 3,
+      "lives": 20,
+      "money": 4,
+      "towers": 8,
+      "sha256": "sha256:241428edf4a4b5e04f31736c497118d93fc09c6dcc511664c515d36e0ff68a6d"
+    },
+    {
+      "frame": 12,
+      "tick": 1272,
+      "wave": 3,
+      "lives": 20,
+      "money": 20,
+      "towers": 8,
+      "sha256": "sha256:da16f96233ce91cca701c4ed878d2dd9725e7f44b48a512c46a2472c23ff4768"
+    },
+    {
+      "frame": 13,
+      "tick": 1403,
+      "wave": 3,
+      "lives": 20,
+      "money": 36,
+      "towers": 8,
+      "sha256": "sha256:78831f5b4a30e9e32edeb1536dcddf953612cedf5d9abe0ea3eac5069f307b00"
+    },
+    {
+      "frame": 14,
+      "tick": 1534,
+      "wave": 3,
+      "lives": 20,
+      "money": 60,
+      "towers": 8,
+      "sha256": "sha256:517e3775a2e5551f9fb079d5b2e59aabcd5ffc2f01d58f64c515a1eb81651056"
+    },
+    {
+      "frame": 15,
+      "tick": 1645,
+      "wave": 3,
+      "lives": 20,
+      "money": 84,
+      "towers": 8,
+      "sha256": "sha256:7c26c3a83e5ef5e372dbb0641d42e538407ce8afdc7cfd146fc26ef7c766a64b"
+    },
+    {
+      "frame": 16,
+      "tick": 1821,
+      "wave": 4,
+      "lives": 20,
+      "money": 10,
+      "towers": 11,
+      "sha256": "sha256:76ef5c54c599d02b0d95f081df17d21f1b4aeaf97fea56e9ee8a3926a1c46d09"
+    },
+    {
+      "frame": 17,
+      "tick": 1985,
+      "wave": 4,
+      "lives": 20,
+      "money": 26,
+      "towers": 11,
+      "sha256": "sha256:3ecbab54fbe7ee1415f5776417f40e9931bfafa934ed852cd7ecf685217da090"
+    },
+    {
+      "frame": 18,
+      "tick": 2150,
+      "wave": 4,
+      "lives": 20,
+      "money": 50,
+      "towers": 11,
+      "sha256": "sha256:42f6de5bee0aaf9cf4c10677623b45ce0a31309cc0acb8c228b6776fe08e28a7"
+    },
+    {
+      "frame": 19,
+      "tick": 2314,
+      "wave": 4,
+      "lives": 20,
+      "money": 74,
+      "towers": 11,
+      "sha256": "sha256:680f6a0be426ad634fda3a559f86b3cada53c2fe0e07ebf0cc0b2e23cfabc797"
+    },
+    {
+      "frame": 20,
+      "tick": 2453,
+      "wave": 4,
+      "lives": 20,
+      "money": 106,
+      "towers": 11,
+      "sha256": "sha256:134a0215d14c597196df8b3c221fb7ae6a010b4dccc79a69b670af7844efc275"
+    },
+    {
+      "frame": 21,
+      "tick": 2635,
+      "wave": 5,
+      "lives": 20,
+      "money": 2,
+      "towers": 15,
+      "sha256": "sha256:28ba85c145c4af5f164f5a8db957412f55410f5420c6af03b0575409159f37db"
+    },
+    {
+      "frame": 22,
+      "tick": 2788,
+      "wave": 5,
+      "lives": 20,
+      "money": 26,
+      "towers": 15,
+      "sha256": "sha256:db7ec0208397a783b4464dd074cf1fab60f42220edf0c9109ab2f8b5c5369bf9"
+    },
+    {
+      "frame": 23,
+      "tick": 2942,
+      "wave": 5,
+      "lives": 20,
+      "money": 50,
+      "towers": 15,
+      "sha256": "sha256:59aa275baf4fa6256d3585b9e9c7b0f64a1561449d032f28ec76fae050baa57f"
+    },
+    {
+      "frame": 24,
+      "tick": 3095,
+      "wave": 5,
+      "lives": 20,
+      "money": 82,
+      "towers": 15,
+      "sha256": "sha256:7b66fcec55c65c8ea00885f1c57aff9289a4c306a05756d9590a9334f55dc8d3"
+    },
+    {
+      "frame": 25,
+      "tick": 3226,
+      "wave": 5,
+      "lives": 20,
+      "money": 106,
+      "towers": 15,
+      "sha256": "sha256:0eafaa68e0febb566ecaf174be58e56fd4ad5f467676c1ed869245c78f6c0bfd"
+    },
+    {
+      "frame": 26,
+      "tick": 3403,
+      "wave": 6,
+      "lives": 20,
+      "money": 18,
+      "towers": 19,
+      "sha256": "sha256:2f0fddc6d163e770c51ac29fbf7f2fc86d4871e9d5910256390200b7ee4b8477"
+    },
+    {
+      "frame": 27,
+      "tick": 3555,
+      "wave": 6,
+      "lives": 20,
+      "money": 42,
+      "towers": 19,
+      "sha256": "sha256:0dc5ce00e74b76085d5ebc3a331709056a001105c794f71b1c84f983f5d4e537"
+    },
+    {
+      "frame": 28,
+      "tick": 3708,
+      "wave": 6,
+      "lives": 20,
+      "money": 74,
+      "towers": 19,
+      "sha256": "sha256:ea71288cc91a6929f64bc51c737d0d360f2d0197f89a8df4a54c9b758aa4ec1d"
+    },
+    {
+      "frame": 29,
+      "tick": 3861,
+      "wave": 6,
+      "lives": 20,
+      "money": 106,
+      "towers": 19,
+      "sha256": "sha256:616f2952b85d3ab1021649618e68cae4ce9720bc823a1317577dc267567d265f"
+    },
+    {
+      "frame": 30,
+      "tick": 3991,
+      "wave": 6,
+      "lives": 20,
+      "money": 138,
+      "towers": 19,
+      "sha256": "sha256:fe9d6dd3ae5365aa3c0b241f045a5fc411a27ff15e091afec86e295cc3ece293"
+    },
+    {
+      "frame": 31,
+      "tick": 4178,
+      "wave": 7,
+      "lives": 20,
+      "money": 12,
+      "towers": 24,
+      "sha256": "sha256:1c8fc2b96aec8120ef9c49b5e5e250c8e11d9372f61a3d04788a39deb8ea45bb"
+    },
+    {
+      "frame": 32,
+      "tick": 4345,
+      "wave": 7,
+      "lives": 20,
+      "money": 36,
+      "towers": 24,
+      "sha256": "sha256:f2925425086a7107d511ceb1e6d70e06b85e6f7bed84bd97d6d83b0ef7be06fd"
+    },
+    {
+      "frame": 33,
+      "tick": 4511,
+      "wave": 7,
+      "lives": 20,
+      "money": 76,
+      "towers": 24,
+      "sha256": "sha256:33f3696430e88f8617e92910940d9b62e02316c1b0a696a1636fde9db6fe8c70"
+    },
+    {
+      "frame": 34,
+      "tick": 4678,
+      "wave": 7,
+      "lives": 20,
+      "money": 116,
+      "towers": 24,
+      "sha256": "sha256:73e4d011b0ce989920bd52b1b5815af70a50d63b9aae060839f4ef7dc7310701"
+    },
+    {
+      "frame": 35,
+      "tick": 4819,
+      "wave": 7,
+      "lives": 20,
+      "money": 148,
+      "towers": 24,
+      "sha256": "sha256:7e23e357656257797ac9d0c382a37d6f7e9897040aa9a630f97aa24d8484037b"
+    },
+    {
+      "frame": 36,
+      "tick": 5027,
+      "wave": 8,
+      "lives": 20,
+      "money": 22,
+      "towers": 29,
+      "sha256": "sha256:bb7a4ab3d1ff049bf42487d39e70e75e2eee34d7b49df0fe3a0b84db53ddfa3f"
+    },
+    {
+      "frame": 37,
+      "tick": 5214,
+      "wave": 8,
+      "lives": 20,
+      "money": 54,
+      "towers": 29,
+      "sha256": "sha256:fe1c50217fcb87aee3516ab59368cf9dfb84f62ac8d9ee40fe3c50aa7b0bcd82"
+    },
+    {
+      "frame": 38,
+      "tick": 5400,
+      "wave": 8,
+      "lives": 20,
+      "money": 94,
+      "towers": 29,
+      "sha256": "sha256:5d8f1cdc2b4940d010905490fdd8a9a49a860393c3defda639b84d27847269d6"
+    },
+    {
+      "frame": 39,
+      "tick": 5406,
+      "wave": 8,
+      "lives": 20,
+      "money": 94,
+      "towers": 29,
+      "sha256": "sha256:1bde011769485ce0b971eb0cd20923eb0e1a6e85b27006fe96aa5d59fe456449"
+    },
+    {
+      "frame": 40,
+      "tick": 5587,
+      "wave": 8,
+      "lives": 20,
+      "money": 134,
+      "towers": 29,
+      "sha256": "sha256:4c3969fc8286f3eb3341bd58db90ee8c11c235899b2edb4049f72c864cc60246"
+    },
+    {
+      "frame": 41,
+      "tick": 5745,
+      "wave": 8,
+      "lives": 20,
+      "money": 166,
+      "towers": 29,
+      "sha256": "sha256:fb9d869af7dab298d209b7f2b510369f72f47bc1b79cb81969ea4dbc20fd9594"
+    },
+    {
+      "frame": 42,
+      "tick": 5972,
+      "wave": 9,
+      "lives": 20,
+      "money": 18,
+      "towers": 35,
+      "sha256": "sha256:20ed57cc733c6e2d4cf906c0c5baaed13f00ca90c48a0692d24d64e96c91d6b7"
+    },
+    {
+      "frame": 43,
+      "tick": 6173,
+      "wave": 9,
+      "lives": 20,
+      "money": 58,
+      "towers": 35,
+      "sha256": "sha256:c6c6467ecd6ca0f722b8ae9f6251ae7ded9f0ec15693fd8e3429ee575a233cdb"
+    },
+    {
+      "frame": 44,
+      "tick": 6375,
+      "wave": 9,
+      "lives": 20,
+      "money": 98,
+      "towers": 35,
+      "sha256": "sha256:ffa55032e2cb53ffc4884afb18d13f635938831ab22867857b284ddfa0baf477"
+    },
+    {
+      "frame": 45,
+      "tick": 6576,
+      "wave": 9,
+      "lives": 20,
+      "money": 138,
+      "towers": 35,
+      "sha256": "sha256:a3bfe65f75c33afbd79b8b197b8642e4e87dcd1074b547fcd68bf4e395eb33b8"
+    },
+    {
+      "frame": 46,
+      "tick": 6747,
+      "wave": 9,
+      "lives": 20,
+      "money": 178,
+      "towers": 35,
+      "sha256": "sha256:7f63fe851d58f468f52b65530dc9a242fe029c3e0b83f2028810ad9dbb01d128"
+    },
+    {
+      "frame": 47,
+      "tick": 6993,
+      "wave": 10,
+      "lives": 20,
+      "money": 30,
+      "towers": 41,
+      "sha256": "sha256:c857b5479459ba49269a41e5b179ae6912ecb56eebe035f53b6a1d491f4f71f4"
+    },
+    {
+      "frame": 48,
+      "tick": 7211,
+      "wave": 10,
+      "lives": 20,
+      "money": 70,
+      "towers": 41,
+      "sha256": "sha256:97a264c5ef3b13c5762a98727a8f35b42217508a82328beed67463231c4b8423"
+    },
+    {
+      "frame": 49,
+      "tick": 7429,
+      "wave": 10,
+      "lives": 20,
+      "money": 118,
+      "towers": 41,
+      "sha256": "sha256:f68f9f79717b1f84c73d4b32f62271adbfb7c43491086b4390748ba3be853ee4"
+    },
+    {
+      "frame": 50,
+      "tick": 7647,
+      "wave": 10,
+      "lives": 20,
+      "money": 166,
+      "towers": 41,
+      "sha256": "sha256:86e90782c51f1dfbf8a65cb847984c0bbe248349ae218cdb79de8105c141d15b"
+    },
+    {
+      "frame": 51,
+      "tick": 7833,
+      "wave": 10,
+      "lives": 20,
+      "money": 206,
+      "towers": 41,
+      "sha256": "sha256:d036260c94cd0722718ee3b2b0b7bbaa1bc95a14d03e77c5d38f01afddde8f69"
+    },
+    {
+      "frame": 52,
+      "tick": 8090,
+      "wave": 11,
+      "lives": 20,
+      "money": 36,
+      "towers": 48,
+      "sha256": "sha256:164074b6f975faa7e42cd7323df85297280e08c453f54f901c572793155af002"
+    },
+    {
+      "frame": 53,
+      "tick": 8314,
+      "wave": 11,
+      "lives": 20,
+      "money": 76,
+      "towers": 48,
+      "sha256": "sha256:60d62a5a45235712542c9accd95e306058c11cd6055c1132f668d2547c9223dc"
+    },
+    {
+      "frame": 54,
+      "tick": 8539,
+      "wave": 11,
+      "lives": 20,
+      "money": 124,
+      "towers": 48,
+      "sha256": "sha256:271990987cc3a1578fe7205d1edf619fa27a5b0ad2a7b477943636eecccac9a5"
+    },
+    {
+      "frame": 55,
+      "tick": 8764,
+      "wave": 11,
+      "lives": 20,
+      "money": 172,
+      "towers": 48,
+      "sha256": "sha256:9f65225e76032f3cd69ae277374ee62c3e17265e07de1898e998acb982e16555"
+    },
+    {
+      "frame": 56,
+      "tick": 8955,
+      "wave": 11,
+      "lives": 20,
+      "money": 220,
+      "towers": 48,
+      "sha256": "sha256:42321db9baa671e83e987c4ccae1fc7722b9425002afe65d96ee5454c33746ab"
+    },
+    {
+      "frame": 57,
+      "tick": 9225,
+      "wave": 12,
+      "lives": 20,
+      "money": 20,
+      "towers": 56,
+      "sha256": "sha256:2309ddde53e759a15208415fe3e6bf3af7a91e3dcaddfec661ba4308355c5653"
+    },
+    {
+      "frame": 58,
+      "tick": 9464,
+      "wave": 12,
+      "lives": 20,
+      "money": 68,
+      "towers": 56,
+      "sha256": "sha256:ba1fa2f5bf785569c89b835deccdb9960e1ab9309f503e994bc43f84c177189d"
+    },
+    {
+      "frame": 59,
+      "tick": 9703,
+      "wave": 12,
+      "lives": 20,
+      "money": 116,
+      "towers": 56,
+      "sha256": "sha256:847e3934a7abd2bb4a34f9b98a60c38349a7d8378e2108c5bcb0960f9a15098e"
+    },
+    {
+      "frame": 60,
+      "tick": 9942,
+      "wave": 12,
+      "lives": 20,
+      "money": 172,
+      "towers": 56,
+      "sha256": "sha256:2f38a6f59b473673b156d47a5e8abe606362613888b77ced922f67329e4945dc"
+    },
+    {
+      "frame": 61,
+      "tick": 10144,
+      "wave": 12,
+      "lives": 20,
+      "money": 212,
+      "towers": 56,
+      "sha256": "sha256:5afc81a4953f82d5b0358036815f64f54b123de19d701dcd0fa5b4022cd3e486"
+    },
+    {
+      "frame": 62,
+      "tick": 10427,
+      "wave": 13,
+      "lives": 20,
+      "money": 28,
+      "towers": 64,
+      "sha256": "sha256:650d1786052899c0ff50126dfffba4b92afd79fbdae9cd69dc0e898b52de1201"
+    },
+    {
+      "frame": 63,
+      "tick": 10676,
+      "wave": 13,
+      "lives": 20,
+      "money": 76,
+      "towers": 64,
+      "sha256": "sha256:ddb8a36d08463bdaf3fa9ad6cd131f6197404673afe53346fa69821af36d861a"
+    },
+    {
+      "frame": 64,
+      "tick": 10924,
+      "wave": 13,
+      "lives": 20,
+      "money": 132,
+      "towers": 64,
+      "sha256": "sha256:ab97a0a621251501368b559de80c5e4be8a284f85b70e5ed47e8455d16498410"
+    },
+    {
+      "frame": 65,
+      "tick": 11173,
+      "wave": 13,
+      "lives": 20,
+      "money": 188,
+      "towers": 64,
+      "sha256": "sha256:75fa425f36c7fb5b782ec7148eb3c80dc3b785cf9c55ff96d272776bdb35d9c9"
+    },
+    {
+      "frame": 66,
+      "tick": 11384,
+      "wave": 13,
+      "lives": 20,
+      "money": 236,
+      "towers": 64,
+      "sha256": "sha256:0cb3cf3527cbf44873a85d792beb2bda751e9c24d161cadafd638726ab0bfda8"
+    },
+    {
+      "frame": 67,
+      "tick": 11679,
+      "wave": 14,
+      "lives": 20,
+      "money": 44,
+      "towers": 72,
+      "sha256": "sha256:7318f167885664cba8cd2dd4d77804203c425c8a4903b11c74a5a05b457bb513"
+    },
+    {
+      "frame": 68,
+      "tick": 11939,
+      "wave": 14,
+      "lives": 20,
+      "money": 92,
+      "towers": 72,
+      "sha256": "sha256:8fd90f39564051110295045d78c3deea41c5d0e6871e3d43e197994178be68c9"
+    },
+    {
+      "frame": 69,
+      "tick": 12200,
+      "wave": 14,
+      "lives": 20,
+      "money": 156,
+      "towers": 72,
+      "sha256": "sha256:8599a8bc1aa4f062ef8718baf83335a8e27dec10a03c252bcf4460e879cb2236"
+    },
+    {
+      "frame": 70,
+      "tick": 12460,
+      "wave": 14,
+      "lives": 20,
+      "money": 212,
+      "towers": 72,
+      "sha256": "sha256:0b0b4d9e9808ea512b3fc8a166d7ff064c4e0c696cca79c9aa3a39891f4db243"
+    },
+    {
+      "frame": 71,
+      "tick": 12681,
+      "wave": 14,
+      "lives": 20,
+      "money": 260,
+      "towers": 72,
+      "sha256": "sha256:675f6012bbc9711aa98fc189b050c9aeb60a814173c0f810c9de1701059b1ccd"
+    },
+    {
+      "frame": 72,
+      "tick": 12991,
+      "wave": 15,
+      "lives": 20,
+      "money": 46,
+      "towers": 81,
+      "sha256": "sha256:90bf0794b6517696feda4c2b8b04b44708cbb74c49f96d0e435dd726acbf67ba"
+    },
+    {
+      "frame": 73,
+      "tick": 13264,
+      "wave": 15,
+      "lives": 20,
+      "money": 110,
+      "towers": 81,
+      "sha256": "sha256:45f1c5dfa2645f719b128eb4d44ced05ca5c88f006aff13d1595e52815c404c8"
+    },
+    {
+      "frame": 74,
+      "tick": 13537,
+      "wave": 15,
+      "lives": 20,
+      "money": 166,
+      "towers": 81,
+      "sha256": "sha256:1e35b75b6ac6addd009947405b85a8770ed3c3e231985a5803b89283f9add106"
+    },
+    {
+      "frame": 75,
+      "tick": 13810,
+      "wave": 15,
+      "lives": 20,
+      "money": 230,
+      "towers": 81,
+      "sha256": "sha256:bfd70144ed04fe42c95bdcaec099364772e055eac7d5c0689772258b4a979565"
+    },
+    {
+      "frame": 76,
+      "tick": 14042,
+      "wave": 15,
+      "lives": 20,
+      "money": 278,
+      "towers": 81,
+      "sha256": "sha256:875f03a30491c81e49edd87f7e89c1de8d003fc60d7b7eb6d2743bdaf75ce03f"
+    },
+    {
+      "frame": 77,
+      "tick": 14368,
+      "wave": 16,
+      "lives": 20,
+      "money": 94,
+      "towers": 89,
+      "sha256": "sha256:36b34cefac8e6aa62fd389a9885adb842284c38cf526563b66ea172c371972e7"
+    },
+    {
+      "frame": 78,
+      "tick": 14657,
+      "wave": 16,
+      "lives": 20,
+      "money": 158,
+      "towers": 89,
+      "sha256": "sha256:8816d3df11d21b5dd9a04a4349d0b26b29a00abd2b8cb2f29372b7de7155cfb3"
+    },
+    {
+      "frame": 79,
+      "tick": 14946,
+      "wave": 16,
+      "lives": 20,
+      "money": 222,
+      "towers": 89,
+      "sha256": "sha256:545782b3104183bd6a19928639036e70403ae64c97670a791e30789037f9e595"
+    },
+    {
+      "frame": 80,
+      "tick": 15080,
+      "wave": 16,
+      "lives": 20,
+      "money": 254,
+      "towers": 89,
+      "sha256": "sha256:b67625a810a242d1d004af8193c3de670e3c22a844024932afc075f349c71cc3"
+    },
+    {
+      "frame": 81,
+      "tick": 15234,
+      "wave": 16,
+      "lives": 20,
+      "money": 286,
+      "towers": 89,
+      "sha256": "sha256:394c311c23e04a37572a57e833c6607a0bd1b3f2089962a44f685585259d4c7a"
+    },
+    {
+      "frame": 82,
+      "tick": 15480,
+      "wave": 16,
+      "lives": 20,
+      "money": 342,
+      "towers": 89,
+      "sha256": "sha256:3839d188922a7d0e91e465ca9a8410865f8bda7a87742c414d5958a067279c38"
+    },
+    {
+      "frame": 83,
+      "tick": 16131,
+      "wave": 17,
+      "lives": 20,
+      "money": 470,
+      "towers": 89,
+      "sha256": "sha256:85cb7c971cc24c88a28343865533e1dfdeffe80faa62c9a878858b6f98626d84"
+    },
+    {
+      "frame": 84,
+      "tick": 16697,
+      "wave": 17,
+      "lives": 20,
+      "money": 590,
+      "towers": 89,
+      "sha256": "sha256:18fd7e242521493efef466b3d86f813f3889be2c630e82256835bccf939b069c"
+    },
+    {
+      "frame": 85,
+      "tick": 17684,
+      "wave": 18,
+      "lives": 20,
+      "money": 790,
+      "towers": 89,
+      "sha256": "sha256:2bcbe4007799e42f8829219443354d60175c2fceab6bd37c16593315b5e41d2d"
+    },
+    {
+      "frame": 86,
+      "tick": 18274,
+      "wave": 18,
+      "lives": 20,
+      "money": 926,
+      "towers": 89,
+      "sha256": "sha256:0052d4b6ceafa6de82322dcd0227817bf12bee5df1d5e7f56a193a5c50caeed3"
+    },
+    {
+      "frame": 87,
+      "tick": 19315,
+      "wave": 19,
+      "lives": 20,
+      "money": 1126,
+      "towers": 89,
+      "sha256": "sha256:7f1fe61596138ab811071e7bf6921c34c1be4120da920e56f7c7212ac5400be3"
+    },
+    {
+      "frame": 88,
+      "tick": 19942,
+      "wave": 19,
+      "lives": 20,
+      "money": 1262,
+      "towers": 89,
+      "sha256": "sha256:981f565ab266d6d1eae3059c327652a6b4c56bddf9b782ea220feae43353b51a"
+    },
+    {
+      "frame": 89,
+      "tick": 21031,
+      "wave": 20,
+      "lives": 20,
+      "money": 1486,
+      "towers": 89,
+      "sha256": "sha256:7b9c8994bb84e19e69ad01fa736555894f440504bab8a48ca1bc7e2548dad0fd"
+    },
+    {
+      "frame": 90,
+      "tick": 21678,
+      "wave": 20,
+      "lives": 20,
+      "money": 1638,
+      "towers": 89,
+      "sha256": "sha256:63a54a330847c84041dcd39b4222ddbc2967c57eeab8f047b0469e035f9c2ee0"
+    },
+    {
+      "frame": 91,
+      "tick": 22812,
+      "wave": 21,
+      "lives": 20,
+      "money": 1854,
+      "towers": 89,
+      "sha256": "sha256:54cb2ced9de483d0e1b75a6d5e9490968fd42649b5e12395df73c020af5dc3dd"
+    },
+    {
+      "frame": 92,
+      "tick": 23491,
+      "wave": 21,
+      "lives": 20,
+      "money": 2014,
+      "towers": 89,
+      "sha256": "sha256:046c9d932c976a0427c1224275dadb19b7f674464f3f7de74f4c8e4685e6ebce"
+    },
+    {
+      "frame": 93,
+      "tick": 24673,
+      "wave": 22,
+      "lives": 20,
+      "money": 2254,
+      "towers": 89,
+      "sha256": "sha256:4075b7c836a4322dbcad4d927e1eff6d2a2f68422b643303fdbad9305367f31d"
+    },
+    {
+      "frame": 94,
+      "tick": 25378,
+      "wave": 22,
+      "lives": 20,
+      "money": 2398,
+      "towers": 89,
+      "sha256": "sha256:a96644939f857c02cb53562c9403cd19dccb310e57c16b4cf8fdbf833bd565f1"
+    },
+    {
+      "frame": 95,
+      "tick": 26605,
+      "wave": 23,
+      "lives": 20,
+      "money": 2654,
+      "towers": 89,
+      "sha256": "sha256:82683a278da541f565962fdec6bc3d424abfa7c8052ac3f068cde846dd60d2ec"
+    },
+    {
+      "frame": 96,
+      "tick": 27337,
+      "wave": 23,
+      "lives": 20,
+      "money": 2814,
+      "towers": 89,
+      "sha256": "sha256:181eafb3f22aee1dc3028dc832b9ecb61ec5f7664d5a961f921ae990d32f13fc"
+    },
+    {
+      "frame": 97,
+      "tick": 28614,
+      "wave": 24,
+      "lives": 20,
+      "money": 3078,
+      "towers": 89,
+      "sha256": "sha256:87983ad3ae6e64843c1150d8c6e2c15d8ba8918663e124b89dd333fbabca09eb"
+    },
+    {
+      "frame": 98,
+      "tick": 29377,
+      "wave": 24,
+      "lives": 20,
+      "money": 3246,
+      "towers": 89,
+      "sha256": "sha256:d957ebd0a1eb69c5bf5fd060a344bf35cd008bc14cb2066897ae85e1478ac624"
+    },
+    {
+      "frame": 99,
+      "tick": 30703,
+      "wave": 25,
+      "lives": 20,
+      "money": 3510,
+      "towers": 89,
+      "sha256": "sha256:63ff87b9f3c8ad27e2ea4a19c92f0c3a98f0cdd60a2fc4015e92cc828a6b7d47"
+    },
+    {
+      "frame": 100,
+      "tick": 31494,
+      "wave": 25,
+      "lives": 20,
+      "money": 3686,
+      "towers": 89,
+      "sha256": "sha256:4ae438134a906fae657aa98270348c62527a94ab4674697c10c9a01b932daf16"
+    },
+    {
+      "frame": 101,
+      "tick": 32864,
+      "wave": 26,
+      "lives": 20,
+      "money": 3966,
+      "towers": 89,
+      "sha256": "sha256:f2b0b3eb28bb68a15686bf70d87df270fd06820234c5785646b09ce635320fbb"
+    },
+    {
+      "frame": 102,
+      "tick": 33679,
+      "wave": 26,
+      "lives": 20,
+      "money": 4142,
+      "towers": 89,
+      "sha256": "sha256:1eda990d026ac4ee560ce9c739046522cb6e232d776806a996b9918fb9d5e8af"
+    },
+    {
+      "frame": 103,
+      "tick": 35096,
+      "wave": 27,
+      "lives": 20,
+      "money": 4430,
+      "towers": 89,
+      "sha256": "sha256:b2bca821b2501e3bf6063ba9e32661aaba07d3a8fd3082e1d53d072af589de75"
+    },
+    {
+      "frame": 104,
+      "tick": 35943,
+      "wave": 27,
+      "lives": 20,
+      "money": 4622,
+      "towers": 89,
+      "sha256": "sha256:a0fb6572b9388cd868b0b438e413d7344e7cbecce9e6ed5c7315453a25da0247"
+    },
+    {
+      "frame": 105,
+      "tick": 37409,
+      "wave": 28,
+      "lives": 20,
+      "money": 4918,
+      "towers": 89,
+      "sha256": "sha256:5110f224f4f277af126deb42631718ef1c68cf9dcd7e0fc3ca7727dea67e54e7"
+    },
+    {
+      "frame": 106,
+      "tick": 38282,
+      "wave": 28,
+      "lives": 20,
+      "money": 5110,
+      "towers": 89,
+      "sha256": "sha256:ab0d62d50178c2123bb3524e3292a7211e5d30ef254be99aefea04355a32cc9c"
+    },
+    {
+      "frame": 107,
+      "tick": 39795,
+      "wave": 29,
+      "lives": 20,
+      "money": 5414,
+      "towers": 89,
+      "sha256": "sha256:fb2432720d73284874b95dc7a7da95c91ad5c763b107635f86a8dd288dccb100"
+    },
+    {
+      "frame": 108,
+      "tick": 40695,
+      "wave": 29,
+      "lives": 20,
+      "money": 5622,
+      "towers": 89,
+      "sha256": "sha256:bc019df02f3465ec45ca1c2dc09b1cfa58e4323fe0f888205f5411f8f0850bca"
+    },
+    {
+      "frame": 109,
+      "tick": 42253,
+      "wave": 30,
+      "lives": 20,
+      "money": 5942,
+      "towers": 89,
+      "sha256": "sha256:18e0a1518afc3c768fd867643f30acf7627fb3234f2bf09fa9127e5f4c4383ca"
+    },
+    {
+      "frame": 110,
+      "tick": 43179,
+      "wave": 30,
+      "lives": 20,
+      "money": 6142,
+      "towers": 89,
+      "sha256": "sha256:ea35f2c8b5889d6a8971506e3342b4c0be08c2eb1d6a862c46a0365ce27e9cdd"
+    },
+    {
+      "frame": 111,
+      "tick": 44786,
+      "wave": 31,
+      "lives": 20,
+      "money": 6470,
+      "towers": 89,
+      "sha256": "sha256:321e3bc310f55eb3e454ed89029dc4adfd688feb2a60cc89f05668fee581b82b"
+    },
+    {
+      "frame": 112,
+      "tick": 45743,
+      "wave": 31,
+      "lives": 20,
+      "money": 6678,
+      "towers": 89,
+      "sha256": "sha256:80b751b37f51455fd98135535c74cae8b64903153a17249b5f04b5b5370fd814"
+    },
+    {
+      "frame": 113,
+      "tick": 47397,
+      "wave": 32,
+      "lives": 20,
+      "money": 7014,
+      "towers": 89,
+      "sha256": "sha256:e5a7f67b455df1f04d59141a8906c2c394cf06aa9184daba93505961ff7c4a4f"
+    },
+    {
+      "frame": 114,
+      "tick": 48378,
+      "wave": 32,
+      "lives": 20,
+      "money": 7238,
+      "towers": 89,
+      "sha256": "sha256:92af34669b872a4688553188ef2093b12bbe3a34c4c6d625f42ce422b596f899"
+    },
+    {
+      "frame": 115,
+      "tick": 50078,
+      "wave": 33,
+      "lives": 20,
+      "money": 7582,
+      "towers": 89,
+      "sha256": "sha256:2a35a3a9387976d30fdad721b9b592e10bf15ceea92562b3a48ebc8d0b2d9a2a"
+    },
+    {
+      "frame": 116,
+      "tick": 51089,
+      "wave": 33,
+      "lives": 20,
+      "money": 7806,
+      "towers": 89,
+      "sha256": "sha256:f29d7fd413aee44bef9c87619a892b5686d27294ea9ec2e00864275747d1199e"
+    },
+    {
+      "frame": 117,
+      "tick": 52836,
+      "wave": 34,
+      "lives": 20,
+      "money": 8166,
+      "towers": 89,
+      "sha256": "sha256:1f92625793e5843b1e8c52a1e4ff5e1c004f4ea790c6ef22b02bd9d5283bdc13"
+    },
+    {
+      "frame": 118,
+      "tick": 53874,
+      "wave": 34,
+      "lives": 20,
+      "money": 8398,
+      "towers": 89,
+      "sha256": "sha256:5025dbf90e3859e007cf509773492b7b8e1511f9565e4b762af77042fa43ff61"
+    },
+    {
+      "frame": 119,
+      "tick": 55666,
+      "wave": 35,
+      "lives": 20,
+      "money": 8766,
+      "towers": 89,
+      "sha256": "sha256:2d2fc7d49ca022c6d0e1a14caaa4488ae933d0f654ad401b27cb1ae48419dfe7"
+    },
+    {
+      "frame": 120,
+      "tick": 56730,
+      "wave": 35,
+      "lives": 20,
+      "money": 8998,
+      "towers": 89,
+      "sha256": "sha256:3cb00b37092eb2910fcb0f6613d16dbb69bcf536d51e3e58ff8c4d4178c80711"
+    },
+    {
+      "frame": 121,
+      "tick": 58570,
+      "wave": 36,
+      "lives": 20,
+      "money": 9374,
+      "towers": 89,
+      "sha256": "sha256:33c919df4cae2099c648baa03928bff2dc94083c39ba6d92ad8a98ae9fbf9bc1"
+    },
+    {
+      "frame": 122,
+      "tick": 59664,
+      "wave": 36,
+      "lives": 20,
+      "money": 9614,
+      "towers": 89,
+      "sha256": "sha256:94fc201f0ac122ff1603da881db94118415c57e263a668d63eadf2289a8453e3"
+    },
+    {
+      "frame": 123,
+      "tick": 61555,
+      "wave": 37,
+      "lives": 20,
+      "money": 10006,
+      "towers": 89,
+      "sha256": "sha256:7c4183f05ab30fb57219377ba356b0014a8ba182f63f78bab44cbb7fff3dd76b"
+    },
+    {
+      "frame": 124,
+      "tick": 62678,
+      "wave": 37,
+      "lives": 20,
+      "money": 10254,
+      "towers": 89,
+      "sha256": "sha256:b06509307faf7f06c2e1b0ca3b9ca70fec12fb895705b1698b20b0758ad9ac8a"
+    },
+    {
+      "frame": 125,
+      "tick": 64616,
+      "wave": 38,
+      "lives": 20,
+      "money": 10646,
+      "towers": 89,
+      "sha256": "sha256:e5cba8470d469005018ae4713adca06a8af6df6c2b5ede92087810f2d5e0bc59"
+    },
+    {
+      "frame": 126,
+      "tick": 65765,
+      "wave": 38,
+      "lives": 20,
+      "money": 10902,
+      "towers": 89,
+      "sha256": "sha256:1d936dbdfbf48da735eef72ee7a0a73812ee431017d4f715a4b448f586d61c42"
+    },
+    {
+      "frame": 127,
+      "tick": 67751,
+      "wave": 39,
+      "lives": 20,
+      "money": 11310,
+      "towers": 89,
+      "sha256": "sha256:562b2abb13842e9c43005f0085d366fbdb92ccc6b41c9869dee3f9b58a0735c4"
+    },
+    {
+      "frame": 128,
+      "tick": 68930,
+      "wave": 39,
+      "lives": 20,
+      "money": 11574,
+      "towers": 89,
+      "sha256": "sha256:3f1bdc31331a1f63c29c50e9290b86ac3b9b0ad0b259fee95b22044f8668b817"
+    },
+    {
+      "frame": 129,
+      "tick": 70962,
+      "wave": 40,
+      "lives": 20,
+      "money": 11990,
+      "towers": 89,
+      "sha256": "sha256:acad77ae523cf6f78db9ff0589ff5bd63ebb6495013dce471e2887519cf042d2"
+    },
+    {
+      "frame": 130,
+      "tick": 72165,
+      "wave": 40,
+      "lives": 20,
+      "money": 12254,
+      "towers": 89,
+      "sha256": "sha256:d3d52c6971c057fd1b87086bbae5827b7ddbec142778e4aec1dc1bb95cf3d959"
+    },
+    {
+      "frame": 131,
+      "tick": 74244,
+      "wave": 41,
+      "lives": 20,
+      "money": 12678,
+      "towers": 89,
+      "sha256": "sha256:42269458e6962e6a079bbb289bdcd5d34884b970928b324cdf8025e0b56524c0"
+    },
+    {
+      "frame": 132,
+      "tick": 75477,
+      "wave": 41,
+      "lives": 20,
+      "money": 12958,
+      "towers": 89,
+      "sha256": "sha256:fdc252cc9112883e52238bd024bd26951246d0c168c942525860cac5b7bb27c9"
+    },
+    {
+      "frame": 133,
+      "tick": 77605,
+      "wave": 42,
+      "lives": 20,
+      "money": 13390,
+      "towers": 89,
+      "sha256": "sha256:53ce2a7bd151740a7ca3b55c93fb44e932580b9ec725a242b7e18ea55c2d2a64"
+    },
+    {
+      "frame": 134,
+      "tick": 78867,
+      "wave": 42,
+      "lives": 20,
+      "money": 13670,
+      "towers": 89,
+      "sha256": "sha256:3ba856575e248164ed7237a1356c13416e4fed2ca430773e33f0465c3bf50872"
+    },
+    {
+      "frame": 135,
+      "tick": 81040,
+      "wave": 43,
+      "lives": 20,
+      "money": 14118,
+      "towers": 89,
+      "sha256": "sha256:16ae82ab8d2650a703d0b574276e2c1324d7930b294db7e50e84708a4d307617"
+    },
+    {
+      "frame": 136,
+      "tick": 82327,
+      "wave": 43,
+      "lives": 20,
+      "money": 14406,
+      "towers": 89,
+      "sha256": "sha256:b2e34da2795c03398c13013aca0310eff3ec0511032aac45d0d97e12d1025b1f"
+    },
+    {
+      "frame": 137,
+      "tick": 84544,
+      "wave": 44,
+      "lives": 20,
+      "money": 14854,
+      "towers": 89,
+      "sha256": "sha256:c64f56b22c952cdf217f1c205c3baedc0c860247f367972aa83575c28d18ebd5"
+    },
+    {
+      "frame": 138,
+      "tick": 85857,
+      "wave": 44,
+      "lives": 20,
+      "money": 15150,
+      "towers": 89,
+      "sha256": "sha256:1c69a3425bd2af80fa0d86994d1f2c5eeb92e291ba823696268908e55dd6e84c"
+    },
+    {
+      "frame": 139,
+      "tick": 88124,
+      "wave": 45,
+      "lives": 20,
+      "money": 15614,
+      "towers": 89,
+      "sha256": "sha256:19ffadce7e3b48cb8f9e975da99baa8f7378427782abbfb5db8afefc2b934ebe"
+    },
+    {
+      "frame": 140,
+      "tick": 89468,
+      "wave": 45,
+      "lives": 20,
+      "money": 15918,
+      "towers": 89,
+      "sha256": "sha256:5d20967d403d323fc91040a6127aca5b01e26e08cc11b1213f56ff78b7ce7d3a"
+    },
+    {
+      "frame": 141,
+      "tick": 91783,
+      "wave": 46,
+      "lives": 20,
+      "money": 16390,
+      "towers": 89,
+      "sha256": "sha256:9760ed4126305d5d1cd201307ecfbb8d4e7a96a24f773aead1f3ee1b89fad539"
+    },
+    {
+      "frame": 142,
+      "tick": 93154,
+      "wave": 46,
+      "lives": 20,
+      "money": 16694,
+      "towers": 89,
+      "sha256": "sha256:54cf009adbb8093998a254b8009803c6de2c54f2e02629c2fcdbb48df966c910"
+    },
+    {
+      "frame": 143,
+      "tick": 95515,
+      "wave": 47,
+      "lives": 20,
+      "money": 17174,
+      "towers": 89,
+      "sha256": "sha256:e8c2715f1c28fc6ea8026f58943ac2de9a010b9cb028268236bf2146c355b7e4"
+    },
+    {
+      "frame": 144,
+      "tick": 96912,
+      "wave": 47,
+      "lives": 20,
+      "money": 17486,
+      "towers": 89,
+      "sha256": "sha256:3aaea19778058366b87b8d5cf17fd41070687001cfe440760521da440d9caf98"
+    },
+    {
+      "frame": 145,
+      "tick": 99318,
+      "wave": 48,
+      "lives": 20,
+      "money": 17990,
+      "towers": 89,
+      "sha256": "sha256:ef842e9f82e0753c88a39358ba6f9bcca546edc2574150b56cedd0263ff996fe"
+    },
+    {
+      "frame": 146,
+      "tick": 100742,
+      "wave": 48,
+      "lives": 20,
+      "money": 18302,
+      "towers": 89,
+      "sha256": "sha256:b75fe77e83b182727e74a6cf1844cbcb4f0447fff39e73a6c8c550c3d18b3984"
+    },
+    {
+      "frame": 147,
+      "tick": 103191,
+      "wave": 49,
+      "lives": 20,
+      "money": 18806,
+      "towers": 89,
+      "sha256": "sha256:2eb177751c4a4d7cae7f36e77e02dee5bd06ecb7292b232e9536bca94e237954"
+    },
+    {
+      "frame": 148,
+      "tick": 104639,
+      "wave": 49,
+      "lives": 20,
+      "money": 19126,
+      "towers": 89,
+      "sha256": "sha256:172afe3f2967e128c9c07969580c68ed9d78a0587b3352c3a0c778a3ed374cfe"
+    },
+    {
+      "frame": 149,
+      "tick": 107129,
+      "wave": 50,
+      "lives": 20,
+      "money": 19646,
+      "towers": 89,
+      "sha256": "sha256:8b0ed4e66b2042fdd420474b6170ac5e85be3192f5514f95818557eb2ec543c7"
+    },
+    {
+      "frame": 150,
+      "tick": 108602,
+      "wave": 50,
+      "lives": 20,
+      "money": 19974,
+      "towers": 89,
+      "sha256": "sha256:f17940462ee979d60838be14b72489b439f55ef7b143f3bf468e8afc395851ec"
+    },
+    {
+      "frame": 151,
+      "tick": 111139,
+      "wave": 51,
+      "lives": 20,
+      "money": 20494,
+      "towers": 89,
+      "sha256": "sha256:c48df8eb5c6d8d3cf692bfbf641f0f1f27a820fd68b6f807f93cc6de3beb505a"
+    },
+    {
+      "frame": 152,
+      "tick": 112642,
+      "wave": 51,
+      "lives": 20,
+      "money": 20830,
+      "towers": 89,
+      "sha256": "sha256:7d38aa96b524509c1865cbc0cfdd570593bb37a4862dcea572de689d1f099582"
+    },
+    {
+      "frame": 153,
+      "tick": 115228,
+      "wave": 52,
+      "lives": 20,
+      "money": 21366,
+      "towers": 89,
+      "sha256": "sha256:8fb159e2d5dd70a1beb9e1a33b460ffd0379b26f5bfa25f21caaebccf364db5b"
+    },
+    {
+      "frame": 154,
+      "tick": 116759,
+      "wave": 52,
+      "lives": 20,
+      "money": 21710,
+      "towers": 89,
+      "sha256": "sha256:200627ddf114f9481dd59b9e8fe68e0578aed255f08fcffad977029cab7ed4cb"
+    },
+    {
+      "frame": 155,
+      "tick": 119392,
+      "wave": 53,
+      "lives": 20,
+      "money": 22254,
+      "towers": 89,
+      "sha256": "sha256:f141c93b1c7d6c6adc0965baf160263fc9e9457e9260b56d847daae47378a6ae"
+    },
+    {
+      "frame": 156,
+      "tick": 120949,
+      "wave": 53,
+      "lives": 20,
+      "money": 22598,
+      "towers": 89,
+      "sha256": "sha256:f758729b6254601f4af8ba259fa9844e653202c4e8912d2988c55e5c6eae7d10"
+    },
+    {
+      "frame": 157,
+      "tick": 123629,
+      "wave": 54,
+      "lives": 20,
+      "money": 23150,
+      "towers": 89,
+      "sha256": "sha256:6e3c1e9567d151de5765ca2f8ccbd9a14f35ec2ef6cc90c25305e0feb30d90bf"
+    },
+    {
+      "frame": 158,
+      "tick": 125214,
+      "wave": 54,
+      "lives": 20,
+      "money": 23502,
+      "towers": 89,
+      "sha256": "sha256:4c751229add7835d4871eae042e5067f281f0a4ba51b170180948b9f7272df54"
+    },
+    {
+      "frame": 159,
+      "tick": 127941,
+      "wave": 55,
+      "lives": 20,
+      "money": 24070,
+      "towers": 89,
+      "sha256": "sha256:99eb5587a552c317a01a1ef2c06e423574cd6a928612e1c75d35253b5a8025c4"
+    },
+    {
+      "frame": 160,
+      "tick": 129554,
+      "wave": 55,
+      "lives": 20,
+      "money": 24430,
+      "towers": 89,
+      "sha256": "sha256:cdf54d7418ca870c596bee8dd83caba201925b6ddade8384ec201d2bf7ff48d9"
+    },
+    {
+      "frame": 161,
+      "tick": 132325,
+      "wave": 56,
+      "lives": 20,
+      "money": 25006,
+      "towers": 89,
+      "sha256": "sha256:760834b681ea510aa24795b6c3ab71965dbea88d42f18428f8ec48f56dd980d0"
+    },
+    {
+      "frame": 162,
+      "tick": 133963,
+      "wave": 56,
+      "lives": 20,
+      "money": 25366,
+      "towers": 89,
+      "sha256": "sha256:4e27137e71a516bd40fbef28189657f295233a14aade05d9f8ee0e059b4b1ef9"
+    },
+    {
+      "frame": 163,
+      "tick": 136779,
+      "wave": 57,
+      "lives": 20,
+      "money": 25950,
+      "towers": 89,
+      "sha256": "sha256:015ef58cb160191e99933ae213866cab876ec531a3ea0adacc84a5e02d7969cc"
+    },
+    {
+      "frame": 164,
+      "tick": 138446,
+      "wave": 57,
+      "lives": 20,
+      "money": 26318,
+      "towers": 89,
+      "sha256": "sha256:44e98eecfde1ca0842d1e27fe0e5ba0b04c1de47f186360bcafe82cfe2ff47eb"
+    },
+    {
+      "frame": 165,
+      "tick": 141310,
+      "wave": 58,
+      "lives": 20,
+      "money": 26918,
+      "towers": 89,
+      "sha256": "sha256:f9136fe0a0b46d2a0133f9da431ee7429a84d04fbe233ba9b7e60f77527bd698"
+    },
+    {
+      "frame": 166,
+      "tick": 143003,
+      "wave": 58,
+      "lives": 20,
+      "money": 27294,
+      "towers": 89,
+      "sha256": "sha256:da2110b26b71e0201e169e30ea939733cacc4945c754470ce309db80ee45126c"
+    },
+    {
+      "frame": 167,
+      "tick": 145916,
+      "wave": 59,
+      "lives": 20,
+      "money": 27902,
+      "towers": 89,
+      "sha256": "sha256:3c5de4b6fd03ead950c4773d3a7f8d6ee4a20500aeb83020d6404abc636e1ed5"
+    },
+    {
+      "frame": 168,
+      "tick": 147638,
+      "wave": 59,
+      "lives": 20,
+      "money": 28278,
+      "towers": 89,
+      "sha256": "sha256:95b71acf237e7742111d51aad8ed7a80206231e2f92fc41c16c73dddb255b69d"
+    },
+    {
+      "frame": 169,
+      "tick": 150599,
+      "wave": 60,
+      "lives": 20,
+      "money": 28894,
+      "towers": 89,
+      "sha256": "sha256:c69875b3feaa34caf0c8eb5a7a4b0ce73151951b19ed57fbdd4b162a53312643"
+    },
+    {
+      "frame": 170,
+      "tick": 152349,
+      "wave": 60,
+      "lives": 20,
+      "money": 29286,
+      "towers": 89,
+      "sha256": "sha256:3b6a97d5c502b344f47e95bb3ce8ba82806b5895904ecddf8b9e0984c08eb552"
+    },
+    {
+      "frame": 171,
+      "tick": 155351,
+      "wave": 61,
+      "lives": 20,
+      "money": 29910,
+      "towers": 89,
+      "sha256": "sha256:c60d8df4a892b999b5793766df882fd417fc9841497e285d5a7b205e5288c585"
+    },
+    {
+      "frame": 172,
+      "tick": 157124,
+      "wave": 61,
+      "lives": 20,
+      "money": 30302,
+      "towers": 89,
+      "sha256": "sha256:e42d35369311c5b0d63c234df3f10d395a76732629bed824608bb26488def6e1"
+    },
+    {
+      "frame": 173,
+      "tick": 160169,
+      "wave": 62,
+      "lives": 20,
+      "money": 30934,
+      "towers": 89,
+      "sha256": "sha256:310607055f32fa65b3e17377c81092c3081e6615f2a1395fc14a6624c632c298"
+    },
+    {
+      "frame": 174,
+      "tick": 161234,
+      "wave": 62,
+      "lives": 20,
+      "money": 31174,
+      "towers": 89,
+      "sha256": "sha256:a99c07eaf8284f34a1dab89eb616971d950a717ef3d39c1dd1e627bc81cae669"
+    },
+    {
+      "frame": 175,
+      "tick": 161969,
+      "wave": 62,
+      "lives": 20,
+      "money": 31334,
+      "towers": 89,
+      "sha256": "sha256:10a279561b7ac25f28181ff609f85321ede2d96e8b1664987c7b762b013501b4"
+    },
+    {
+      "frame": 176,
+      "tick": 165061,
+      "wave": 63,
+      "lives": 20,
+      "money": 31982,
+      "towers": 89,
+      "sha256": "sha256:f7b3ddf22af9ff6f4bead07449b1968646050e17372bfada2e3b854e977321b6"
+    },
+    {
+      "frame": 177,
+      "tick": 166888,
+      "wave": 63,
+      "lives": 20,
+      "money": 32390,
+      "towers": 89,
+      "sha256": "sha256:68a9647def66a761f7c55e7379996bae0f8d0feb2bc1e44fad7c7c1de4e49095"
+    },
+    {
+      "frame": 178,
+      "tick": 170028,
+      "wave": 64,
+      "lives": 20,
+      "money": 33054,
+      "towers": 89,
+      "sha256": "sha256:ab823dfc246f8b4d2572195e3114f69bf72fb8de6a361710686ccc6a48aecbd1"
+    },
+    {
+      "frame": 179,
+      "tick": 171885,
+      "wave": 64,
+      "lives": 20,
+      "money": 33454,
+      "towers": 89,
+      "sha256": "sha256:9308b63cefa1f65d66120954b48bcc11e82d343adad41b1fde2d5dd4f2348f7c"
+    },
+    {
+      "frame": 180,
+      "tick": 175072,
+      "wave": 65,
+      "lives": 20,
+      "money": 34126,
+      "towers": 89,
+      "sha256": "sha256:6fe56c89bb28bf610a1c00fed9eaddc8518616e5f2c6dd6c06997f5373bf7921"
+    },
+    {
+      "frame": 181,
+      "tick": 176954,
+      "wave": 65,
+      "lives": 20,
+      "money": 34542,
+      "towers": 89,
+      "sha256": "sha256:a8fef5b321a2ba03c1b61923f1bdc0187bfce24bc615242f20c73dcd532e125b"
+    },
+    {
+      "frame": 182,
+      "tick": 180185,
+      "wave": 66,
+      "lives": 20,
+      "money": 35214,
+      "towers": 89,
+      "sha256": "sha256:eb30801bb4bfb18ce7ff0455250d7cb591d92023affb55fcb3cbb16e5e78d5d4"
+    },
+    {
+      "frame": 183,
+      "tick": 182093,
+      "wave": 66,
+      "lives": 20,
+      "money": 35638,
+      "towers": 89,
+      "sha256": "sha256:528276c9d582549b321f9ce2cab5ba3833a85a62832f0dd255c30e6c5e8b767e"
+    },
+    {
+      "frame": 184,
+      "tick": 185373,
+      "wave": 67,
+      "lives": 20,
+      "money": 36326,
+      "towers": 89,
+      "sha256": "sha256:58eae722a5dffc315a94ac937e8dcc3b2f03dbb51b96c59691b13550be570c86"
+    },
+    {
+      "frame": 185,
+      "tick": 187314,
+      "wave": 67,
+      "lives": 20,
+      "money": 36750,
+      "towers": 89,
+      "sha256": "sha256:b94e6a3ccd9523465a09ac9fba26bebf9269183ba45cb563140f619791867e66"
+    },
+    {
+      "frame": 186,
+      "tick": 190643,
+      "wave": 68,
+      "lives": 20,
+      "money": 37446,
+      "towers": 89,
+      "sha256": "sha256:8493783db14a654fed4ec4942dd031866805faaceddca7b48c100776651c8afd"
+    },
+    {
+      "frame": 187,
+      "tick": 192608,
+      "wave": 68,
+      "lives": 20,
+      "money": 37886,
+      "towers": 89,
+      "sha256": "sha256:f57870ce6c9da6072552a720838e5a007e0aee1b8adb76ce20dc9f2ab4844b03"
+    },
+    {
+      "frame": 188,
+      "tick": 195983,
+      "wave": 69,
+      "lives": 20,
+      "money": 38590,
+      "towers": 89,
+      "sha256": "sha256:7f8fa30e8aedab4272d7b2680a1d2ad8b5848427541192c4c09dd7e3b12264ea"
+    },
+    {
+      "frame": 189,
+      "tick": 197976,
+      "wave": 69,
+      "lives": 20,
+      "money": 39030,
+      "towers": 89,
+      "sha256": "sha256:880976390de36912fd7e05f5f8e9a9ffb6367d822405588edfcbf979b3d60ac8"
+    },
+    {
+      "frame": 190,
+      "tick": 201395,
+      "wave": 70,
+      "lives": 20,
+      "money": 39750,
+      "towers": 89,
+      "sha256": "sha256:2298d9618314710704b939395160cb6afc535f674a6955d8247e4fbb6e3152f3"
+    },
+    {
+      "frame": 191,
+      "tick": 203412,
+      "wave": 70,
+      "lives": 20,
+      "money": 40198,
+      "towers": 89,
+      "sha256": "sha256:1d698da5bd5b0339e0230f73fdb52d32df5652ba066754670eb20d1532dd6c66"
+    },
+    {
+      "frame": 192,
+      "tick": 206876,
+      "wave": 71,
+      "lives": 20,
+      "money": 40918,
+      "towers": 89,
+      "sha256": "sha256:4bfe205a9b30722e887d09a46c2fde232446832a8be521ac3ea34bd68e62bcc5"
+    },
+    {
+      "frame": 193,
+      "tick": 208922,
+      "wave": 71,
+      "lives": 20,
+      "money": 41374,
+      "towers": 89,
+      "sha256": "sha256:4d0b6838dcefaae3776bbf7fcec3927c4cb9b873274b4f2470a88dfcf4a93ec9"
+    },
+    {
+      "frame": 194,
+      "tick": 212434,
+      "wave": 72,
+      "lives": 20,
+      "money": 42110,
+      "towers": 89,
+      "sha256": "sha256:e311f33cba105c8892b035a0b613044ce7caa4972df81404f57ade744ea40f0e"
+    },
+    {
+      "frame": 195,
+      "tick": 214509,
+      "wave": 72,
+      "lives": 20,
+      "money": 42566,
+      "towers": 89,
+      "sha256": "sha256:372f93996c697d096b82e713f0d3c012947aedac85861c80c60c577b0e15778b"
+    },
+    {
+      "frame": 196,
+      "tick": 218068,
+      "wave": 73,
+      "lives": 20,
+      "money": 43318,
+      "towers": 89,
+      "sha256": "sha256:7869355c9817cdfecd4051ca78c8d8a3d37daee6af0a0b216410d694ec383a41"
+    },
+    {
+      "frame": 197,
+      "tick": 220170,
+      "wave": 73,
+      "lives": 20,
+      "money": 43782,
+      "towers": 89,
+      "sha256": "sha256:3d253f5753542e7ec229e961f5bca0ffd2aa9b18c6c7887c61558d930d4693d6"
+    },
+    {
+      "frame": 198,
+      "tick": 223775,
+      "wave": 74,
+      "lives": 20,
+      "money": 44534,
+      "towers": 89,
+      "sha256": "sha256:7cbd4070905784b00ac93db8180c75821a741adfda24cccaa4d1532db10a9732"
+    },
+    {
+      "frame": 199,
+      "tick": 225905,
+      "wave": 74,
+      "lives": 20,
+      "money": 45006,
+      "towers": 89,
+      "sha256": "sha256:b5017ea8fc23b7407e7c63b5a6d3619cd5fdc1229db3bc9ba9417c42430e3da0"
+    },
+    {
+      "frame": 200,
+      "tick": 229559,
+      "wave": 75,
+      "lives": 20,
+      "money": 45774,
+      "towers": 89,
+      "sha256": "sha256:d38e17550b80f7eac0b68a2ed16cea1ed6f4fc4c99b42ad01fd373922f53dff1"
+    },
+    {
+      "frame": 201,
+      "tick": 231717,
+      "wave": 75,
+      "lives": 20,
+      "money": 46254,
+      "towers": 89,
+      "sha256": "sha256:b64dbc76a8d0d523782f0a80e64cacf7e6ebfcc039410ca7173bf19fb3b96f4b"
+    },
+    {
+      "frame": 202,
+      "tick": 235418,
+      "wave": 76,
+      "lives": 20,
+      "money": 47030,
+      "towers": 89,
+      "sha256": "sha256:5dbf9c0a46f368d90e1fc6b1a55ede35a3cfefec1e3c0a5be34d9e7b171850a2"
+    },
+    {
+      "frame": 203,
+      "tick": 237604,
+      "wave": 76,
+      "lives": 20,
+      "money": 47518,
+      "towers": 89,
+      "sha256": "sha256:d76398e718c53cfcd4858be1dab2ed87c82a5867f46e8185a239f83c80124b3b"
+    },
+    {
+      "frame": 204,
+      "tick": 241350,
+      "wave": 77,
+      "lives": 20,
+      "money": 48294,
+      "towers": 89,
+      "sha256": "sha256:dcb7f7b3b51b49835447cc483a387babe29c6922899b91136e3e2fb3751e8033"
+    },
+    {
+      "frame": 205,
+      "tick": 243561,
+      "wave": 77,
+      "lives": 20,
+      "money": 48790,
+      "towers": 89,
+      "sha256": "sha256:ba2b14803f2775caf485ff7b1b0b5c315236468c3608bc5f2097a94788044a9c"
+    },
+    {
+      "frame": 206,
+      "tick": 247353,
+      "wave": 78,
+      "lives": 20,
+      "money": 49582,
+      "towers": 89,
+      "sha256": "sha256:957dcdb07fdf3de7045199f5da827708048e98e6f0394f4b847063afb2c7b3b2"
+    },
+    {
+      "frame": 207,
+      "tick": 249592,
+      "wave": 78,
+      "lives": 20,
+      "money": 50078,
+      "towers": 89,
+      "sha256": "sha256:2e982fb053aa77104d87aa64acae09e1e3c5a4782af617754b7688a9a090b883"
+    },
+    {
+      "frame": 208,
+      "tick": 253432,
+      "wave": 79,
+      "lives": 20,
+      "money": 50878,
+      "towers": 89,
+      "sha256": "sha256:d6c231a583ee8058da2a7f89345b1fe9fb6a5feec9f65b4dea2ef96284c4a514"
+    },
+    {
+      "frame": 209,
+      "tick": 255700,
+      "wave": 79,
+      "lives": 20,
+      "money": 51382,
+      "towers": 89,
+      "sha256": "sha256:d6c231a583ee8058da2a7f89345b1fe9fb6a5feec9f65b4dea2ef96284c4a514"
+    },
+    {
+      "frame": 210,
+      "tick": 259582,
+      "wave": 80,
+      "lives": 20,
+      "money": 52206,
+      "towers": 89,
+      "sha256": "sha256:5373715d6298f326360b9ae1a9e8e84538224411859a925bb21f78a7b60ac834"
+    },
+    {
+      "frame": 211,
+      "tick": 261870,
+      "wave": 80,
+      "lives": 20,
+      "money": 52710,
+      "towers": 89,
+      "sha256": "sha256:f6d7f81489bb90cfc4789fd0e55946a733150be036d7594bcdeb3ff6998fbee2"
+    },
+    {
+      "frame": 212,
+      "tick": 265795,
+      "wave": 81,
+      "lives": 20,
+      "money": 53534,
+      "towers": 89,
+      "sha256": "sha256:f94bdccd1e72ed96e00c66f6485a48c64debbb8363621541e5d9fd2ecde126fe"
+    },
+    {
+      "frame": 213,
+      "tick": 268113,
+      "wave": 81,
+      "lives": 20,
+      "money": 54054,
+      "towers": 89,
+      "sha256": "sha256:0b2d5ccde76b6a57788bab37d15b8dc6a1ebe0cdc585f6159554f9a14cb83743"
+    },
+    {
+      "frame": 214,
+      "tick": 272086,
+      "wave": 82,
+      "lives": 20,
+      "money": 54878,
+      "towers": 89,
+      "sha256": "sha256:2f21c413a1c7f78b710e9b48c8dbb117e1174e34ac4fca7554b6ebc35fb3e71d"
+    },
+    {
+      "frame": 215,
+      "tick": 274431,
+      "wave": 82,
+      "lives": 20,
+      "money": 55406,
+      "towers": 89,
+      "sha256": "sha256:e1817d6d08f885aa95bf4e8d9f823fbe19c4687b153e73c0e16d65307492e42d"
+    },
+    {
+      "frame": 216,
+      "tick": 278449,
+      "wave": 83,
+      "lives": 20,
+      "money": 56246,
+      "towers": 89,
+      "sha256": "sha256:20e3913866fee05ad3b8a7da514ac894678e05256ed674f4bd9fadb1946105d2"
+    },
+    {
+      "frame": 217,
+      "tick": 280820,
+      "wave": 83,
+      "lives": 20,
+      "money": 56774,
+      "towers": 89,
+      "sha256": "sha256:cc260bc6a7a53a54d6558dfd64e206d159633e5045ecc0ad13a2883fea3afb49"
+    },
+    {
+      "frame": 218,
+      "tick": 284890,
+      "wave": 84,
+      "lives": 20,
+      "money": 57630,
+      "towers": 89,
+      "sha256": "sha256:13291cc21d87db3775c8da97221919c1d533196df74a51c1ad4f7eb0b3f512b1"
+    },
+    {
+      "frame": 219,
+      "tick": 287295,
+      "wave": 84,
+      "lives": 20,
+      "money": 58166,
+      "towers": 89,
+      "sha256": "sha256:603f88ad9c674a4ff050b96f0ecb547796022f6af77f032e36be82fddf4d91a1"
+    },
+    {
+      "frame": 220,
+      "tick": 291413,
+      "wave": 85,
+      "lives": 20,
+      "money": 59022,
+      "towers": 89,
+      "sha256": "sha256:6dbf9dac97b4246276117d57491fa9fb35c320448518a90368dc27c8a54cb951"
+    },
+    {
+      "frame": 221,
+      "tick": 293841,
+      "wave": 85,
+      "lives": 20,
+      "money": 59566,
+      "towers": 89,
+      "sha256": "sha256:dc6a078ff0173a5af72cf71b33d356a95d1ee3e854037e5905b21e901846d765"
+    },
+    {
+      "frame": 222,
+      "tick": 298003,
+      "wave": 86,
+      "lives": 20,
+      "money": 60438,
+      "towers": 89,
+      "sha256": "sha256:b4b560073ecd6e966895343ed781495fb9f7ddd014c98b66253ea101f4418bcb"
+    },
+    {
+      "frame": 223,
+      "tick": 300461,
+      "wave": 86,
+      "lives": 20,
+      "money": 60990,
+      "towers": 89,
+      "sha256": "sha256:4bdf2dbfe4f4bad8068ca595c8e4964927755c9fd3464d72e999cafe3befd36d"
+    },
+    {
+      "frame": 224,
+      "tick": 304670,
+      "wave": 87,
+      "lives": 20,
+      "money": 61870,
+      "towers": 89,
+      "sha256": "sha256:23b290a61fe4e57084fbb7f061073abae78c36b520275b49a99273dc8610fcfc"
+    },
+    {
+      "frame": 225,
+      "tick": 307152,
+      "wave": 87,
+      "lives": 20,
+      "money": 62422,
+      "towers": 89,
+      "sha256": "sha256:b662bd4011229c8e826d7fcc87783606f0f8d0f08dbd5de60912e0895135624b"
+    },
+    {
+      "frame": 226,
+      "tick": 311405,
+      "wave": 88,
+      "lives": 20,
+      "money": 63318,
+      "towers": 89,
+      "sha256": "sha256:b91cc20702c3fc57ebb9d6395747ee38c9841899e9a61c352da091ae3bbfd7d5"
+    },
+    {
+      "frame": 227,
+      "tick": 313913,
+      "wave": 88,
+      "lives": 20,
+      "money": 63870,
+      "towers": 89,
+      "sha256": "sha256:0c71131a803e70a9c2f143b8d9c9ab8ace44c3ba296ad9789b0f52a11bfc0aed"
+    },
+    {
+      "frame": 228,
+      "tick": 318211,
+      "wave": 89,
+      "lives": 20,
+      "money": 64774,
+      "towers": 89,
+      "sha256": "sha256:1968ee4823113df5bf5e79edeae002a22df3741281f6453646d01dedb9d29bc8"
+    },
+    {
+      "frame": 229,
+      "tick": 320747,
+      "wave": 89,
+      "lives": 20,
+      "money": 65342,
+      "towers": 89,
+      "sha256": "sha256:fa77753d65ecd82054204736ee3d4e39d229d73705e7acddcbd970b1494a01cc"
+    },
+    {
+      "frame": 230,
+      "tick": 325092,
+      "wave": 90,
+      "lives": 20,
+      "money": 66254,
+      "towers": 89,
+      "sha256": "sha256:0a162c74b559cd567ef89e8ad3e76e89656deb22c44ee370756e9f2273f092de"
+    },
+    {
+      "frame": 231,
+      "tick": 327656,
+      "wave": 90,
+      "lives": 20,
+      "money": 66822,
+      "towers": 89,
+      "sha256": "sha256:fbb867aacda2833d8f17c99b4d974e35c1929fb63f961afd38df58a5899860d3"
+    },
+    {
+      "frame": 232,
+      "tick": 332058,
+      "wave": 91,
+      "lives": 20,
+      "money": 67750,
+      "towers": 89,
+      "sha256": "sha256:2aa5431f23e92c06178e0871f9cf127aa1f431cff4743d9fe9e4cd04e86d090d"
+    },
+    {
+      "frame": 233,
+      "tick": 334659,
+      "wave": 91,
+      "lives": 20,
+      "money": 68326,
+      "towers": 89,
+      "sha256": "sha256:817a2b6c40f956fae892e6d4c1d9a31b854be05c86b7954985eba54d8f9353ed"
+    },
+    {
+      "frame": 234,
+      "tick": 339108,
+      "wave": 92,
+      "lives": 20,
+      "money": 69254,
+      "towers": 89,
+      "sha256": "sha256:eee667fd8b1f505c18419523c67feca825c68892d518f0fbbd8ff49f9406cbfd"
+    },
+    {
+      "frame": 235,
+      "tick": 341730,
+      "wave": 92,
+      "lives": 20,
+      "money": 69838,
+      "towers": 89,
+      "sha256": "sha256:039b424fcd54cdf2aac28a9689699d9b5d0723896b05d9f7d575a48dd818b7af"
+    },
+    {
+      "frame": 236,
+      "tick": 346223,
+      "wave": 93,
+      "lives": 20,
+      "money": 70782,
+      "towers": 89,
+      "sha256": "sha256:19a27214f0c82491fc20adc4717e248d3dd75342f768b2ccb7e660530a31b684"
+    },
+    {
+      "frame": 237,
+      "tick": 348875,
+      "wave": 93,
+      "lives": 20,
+      "money": 71374,
+      "towers": 89,
+      "sha256": "sha256:a791d997ee5e03ca4ca1f3579bf36b7e3be525cb42fece6ea398f476c5be782b"
+    },
+    {
+      "frame": 238,
+      "tick": 353412,
+      "wave": 94,
+      "lives": 20,
+      "money": 72326,
+      "towers": 89,
+      "sha256": "sha256:94d1f6408a743d47c756ec84f0096ad123657e17edf1dedfaa170ae112ef9ac5"
+    },
+    {
+      "frame": 239,
+      "tick": 356086,
+      "wave": 94,
+      "lives": 20,
+      "money": 72926,
+      "towers": 89,
+      "sha256": "sha256:2dc871a3a28609b98f760c9328f59b5ba37172bcae7fa655e23df9733a508635"
+    },
+    {
+      "frame": 240,
+      "tick": 360672,
+      "wave": 95,
+      "lives": 20,
+      "money": 73878,
+      "towers": 89,
+      "sha256": "sha256:39ada27ccab65c8a5b68585b5189107954551ad95a399e7e55f789822025d982"
+    },
+    {
+      "frame": 241,
+      "tick": 363379,
+      "wave": 95,
+      "lives": 20,
+      "money": 74478,
+      "towers": 89,
+      "sha256": "sha256:1d5c3ee6dc0016b24fdfff939b14e29a5c3519de3cce242676e28ef99c4a9609"
+    },
+    {
+      "frame": 242,
+      "tick": 368010,
+      "wave": 96,
+      "lives": 20,
+      "money": 75454,
+      "towers": 89,
+      "sha256": "sha256:9827a3d6baac7026f8c9760e6ea288b71a444b0dc1087042726e0ec647cf5d8b"
+    },
+    {
+      "frame": 243,
+      "tick": 370739,
+      "wave": 96,
+      "lives": 20,
+      "money": 76062,
+      "towers": 89,
+      "sha256": "sha256:f2b6a60c581716aff0e49892a6e9cee86371db0315745f955ceeb4c908687875"
+    },
+    {
+      "frame": 244,
+      "tick": 375414,
+      "wave": 97,
+      "lives": 20,
+      "money": 77046,
+      "towers": 89,
+      "sha256": "sha256:9eac85eefe68097c5416edd6390b4f48a62259985872efcaa2d64c34197ae1dd"
+    },
+    {
+      "frame": 245,
+      "tick": 378171,
+      "wave": 97,
+      "lives": 20,
+      "money": 77654,
+      "towers": 89,
+      "sha256": "sha256:b35a0e728745c697d7108aa76683a652eaa9ea55073570fc9fc4b0ae23faf654"
+    },
+    {
+      "frame": 246,
+      "tick": 382897,
+      "wave": 98,
+      "lives": 20,
+      "money": 78646,
+      "towers": 89,
+      "sha256": "sha256:d1a6655f0525f27d343091081299d910c088c331b722b6cd4aa687ee644843fd"
+    },
+    {
+      "frame": 247,
+      "tick": 385685,
+      "wave": 98,
+      "lives": 20,
+      "money": 79270,
+      "towers": 89,
+      "sha256": "sha256:a4c6eb16ab5b59402047975c86dfa2b67d8e8b6efa762ca81d22a561a231224f"
+    },
+    {
+      "frame": 248,
+      "tick": 390457,
+      "wave": 99,
+      "lives": 20,
+      "money": 80278,
+      "towers": 89,
+      "sha256": "sha256:65ab256eb4aae3a84c5fbfce0e8c4241ad6c1862ef4ff061401a6349c2d8a200"
+    },
+    {
+      "frame": 249,
+      "tick": 393269,
+      "wave": 99,
+      "lives": 20,
+      "money": 80902,
+      "towers": 89,
+      "sha256": "sha256:6e09f8a5ad143041d247d8d0b1010161d477cfea8e58dbcc9e9cbb30fe8099a1"
+    },
+    {
+      "frame": 250,
+      "tick": 398088,
+      "wave": 100,
+      "lives": 20,
+      "money": 81910,
+      "towers": 89,
+      "sha256": "sha256:b83c9579c95e6d48966a8a70e29b5e3abb20ffa72023f264addc446868324687"
+    },
+    {
+      "frame": 251,
+      "tick": 399260,
+      "wave": 100,
+      "lives": 20,
+      "money": 82174,
+      "towers": 89,
+      "sha256": "sha256:e0e5b2d2349711413e1ac7359bddf2fca95bde35dd3f704ca48b97cc028d2b74"
+    },
+    {
+      "frame": 252,
+      "tick": 400931,
+      "wave": 100,
+      "lives": 20,
+      "money": 82542,
+      "towers": 89,
+      "sha256": "sha256:601adde6f9ad75bce7e5e6dc207f4918fd3059738334c5db2d26412f350f671a"
+    },
+    {
+      "frame": 253,
+      "tick": 405791,
+      "wave": 101,
+      "lives": 20,
+      "money": 83566,
+      "towers": 89,
+      "sha256": "sha256:516575763f55ab6db9e0c084d3f3f9de36c0f7ed4e227ebc84dcda4c76f5d858"
+    },
+    {
+      "frame": 254,
+      "tick": 408654,
+      "wave": 101,
+      "lives": 20,
+      "money": 84198,
+      "towers": 89,
+      "sha256": "sha256:2963c001d6e29f0de8651d2de4439abf7acd91ebf342fc2358b13d1ff49ef976"
+    },
+    {
+      "frame": 255,
+      "tick": 413555,
+      "wave": 102,
+      "lives": 20,
+      "money": 85230,
+      "towers": 89,
+      "sha256": "sha256:a7230b3e62df4553f23aad06dbe8adb013437c43cc8afdc269268b3c5637d668"
+    },
+    {
+      "frame": 256,
+      "tick": 416445,
+      "wave": 102,
+      "lives": 20,
+      "money": 85870,
+      "towers": 89,
+      "sha256": "sha256:ebb08a1dc6652a5c68f727b41f3eeec100713b3ce672a6ac446651de0f890d54"
+    },
+    {
+      "frame": 257,
+      "tick": 421397,
+      "wave": 103,
+      "lives": 20,
+      "money": 86910,
+      "towers": 89,
+      "sha256": "sha256:86e0b5314406a9f04c340e2a9dea73de8ef11c8e26b27a7e4ef8ed269d991121"
+    },
+    {
+      "frame": 258,
+      "tick": 424320,
+      "wave": 103,
+      "lives": 20,
+      "money": 87566,
+      "towers": 89,
+      "sha256": "sha256:a05bf528b2962e52adb76ce26c904df5768cbf7a7433e50adf03662d9ed15a78"
+    },
+    {
+      "frame": 259,
+      "tick": 429320,
+      "wave": 104,
+      "lives": 20,
+      "money": 88622,
+      "towers": 89,
+      "sha256": "sha256:34330cbc6f8bf02edc62b6ad4d735a8ef4468c53b95941e968034e94060312d1"
+    },
+    {
+      "frame": 260,
+      "tick": 432267,
+      "wave": 104,
+      "lives": 20,
+      "money": 89278,
+      "towers": 89,
+      "sha256": "sha256:8963699a7e0377cf60be34ff066d38851749161b84d98013d08d84a54d1a055c"
+    },
+    {
+      "frame": 261,
+      "tick": 437316,
+      "wave": 105,
+      "lives": 20,
+      "money": 90342,
+      "towers": 89,
+      "sha256": "sha256:6984968ff85b5af0b9787144c2e395b73c6477dba32469b82dfe0c96a21813e5"
+    },
+    {
+      "frame": 262,
+      "tick": 440294,
+      "wave": 105,
+      "lives": 20,
+      "money": 90998,
+      "towers": 89,
+      "sha256": "sha256:c3be8d8021fb37ce9862e7773488a8287eb88f74c5810109ab1acb55943a7205"
+    },
+    {
+      "frame": 263,
+      "tick": 445393,
+      "wave": 106,
+      "lives": 20,
+      "money": 92070,
+      "towers": 89,
+      "sha256": "sha256:279f1a5a1d41059a783705826c4529b47201e7020e815fe931432c27f0bf0e0f"
+    },
+    {
+      "frame": 264,
+      "tick": 448400,
+      "wave": 106,
+      "lives": 20,
+      "money": 92742,
+      "towers": 89,
+      "sha256": "sha256:855df3227db548a587057967a6d63bd31cfa9d1cbd788ef315733463edf514db"
+    },
+    {
+      "frame": 265,
+      "tick": 453548,
+      "wave": 107,
+      "lives": 20,
+      "money": 93822,
+      "towers": 89,
+      "sha256": "sha256:673622b591076ace625536ae62f1de986bdfd432ad39fe0d3071ced7958d51ad"
+    },
+    {
+      "frame": 266,
+      "tick": 456584,
+      "wave": 107,
+      "lives": 20,
+      "money": 94494,
+      "towers": 89,
+      "sha256": "sha256:087b178dd9760750399ed2b648eb03c8fc62da2a910311e6dd3c1e0ca6b8233c"
+    },
+    {
+      "frame": 267,
+      "tick": 461776,
+      "wave": 108,
+      "lives": 20,
+      "money": 95582,
+      "towers": 89,
+      "sha256": "sha256:2718384b02debf1f3344cc21ed0616ee704aaf9dfac4f2c5b1f45ae9915f334e"
+    },
+    {
+      "frame": 268,
+      "tick": 464836,
+      "wave": 108,
+      "lives": 20,
+      "money": 96262,
+      "towers": 89,
+      "sha256": "sha256:087b2fea460f645aad8753cb6388f01f14c5c13565301912d0c031461a195f34"
+    },
+    {
+      "frame": 269,
+      "tick": 470071,
+      "wave": 109,
+      "lives": 20,
+      "money": 97366,
+      "towers": 89,
+      "sha256": "sha256:792f01b904d2b33a1d07cd7192a6a1958e3354d7096cf32c3c39b151bee42032"
+    },
+    {
+      "frame": 270,
+      "tick": 473158,
+      "wave": 109,
+      "lives": 20,
+      "money": 98054,
+      "towers": 89,
+      "sha256": "sha256:86649d55bf7efcb836b71185838d75c5808b6b113d959b4129f14b0cd9e0fa96"
+    },
+    {
+      "frame": 271,
+      "tick": 478433,
+      "wave": 110,
+      "lives": 20,
+      "money": 99166,
+      "towers": 89,
+      "sha256": "sha256:4f3f991d1947af571793ea8e5666811f77a520edbb15a519f40b2892484a10b6"
+    },
+    {
+      "frame": 272,
+      "tick": 481541,
+      "wave": 110,
+      "lives": 20,
+      "money": 99854,
+      "towers": 89,
+      "sha256": "sha256:c993177ac8b2db084d2498dd171eeeaa440ab5b702739a3ca9503ea89c7cbe5e"
+    },
+    {
+      "frame": 273,
+      "tick": 486860,
+      "wave": 111,
+      "lives": 20,
+      "money": 100982,
+      "towers": 89,
+      "sha256": "sha256:20b80392451f3cea14d697ecf47bf140f6f01fd63c3cccab823df1af379a2caa"
+    },
+    {
+      "frame": 274,
+      "tick": 489996,
+      "wave": 111,
+      "lives": 20,
+      "money": 101678,
+      "towers": 89,
+      "sha256": "sha256:ada9b146c115f2d907dcdf3cee509227896ec81a7bbf05c29476c63e05202c2e"
+    },
+    {
+      "frame": 275,
+      "tick": 495365,
+      "wave": 112,
+      "lives": 20,
+      "money": 102806,
+      "towers": 89,
+      "sha256": "sha256:bdee2188c6f751ed501d3468e4c9ae70e10ef7da543aac06c9c8a2f99e4f0846"
+    },
+    {
+      "frame": 276,
+      "tick": 498529,
+      "wave": 112,
+      "lives": 20,
+      "money": 103510,
+      "towers": 89,
+      "sha256": "sha256:171920269773ab1df8ede318c23875d5c0115a4fa2557bd2ca6de7971f52d2fb"
+    },
+    {
+      "frame": 277,
+      "tick": 501788,
+      "wave": 113,
+      "lives": 20,
+      "money": 104174,
+      "towers": 89,
+      "sha256": "sha256:bbc00697ddb14e3ba517e19f0a07a6f0f85de6e2a9faf1fba926bbf16d348bea"
+    },
+    {
+      "frame": 278,
+      "tick": 502824,
+      "wave": 113,
+      "lives": 20,
+      "money": 104398,
+      "towers": 89,
+      "sha256": "sha256:bdf32b8e64ed716f00b390101929077548ffd66f175e14f2ea1d38dad20ffb1c"
+    },
+    {
+      "frame": 279,
+      "tick": 503947,
+      "wave": 113,
+      "lives": 20,
+      "money": 104654,
+      "towers": 89,
+      "sha256": "sha256:fe0491b812d51ea40120d814e25fbe945c00966c64c130caccbb8e7c9bdbfec1"
+    },
+    {
+      "frame": 280,
+      "tick": 505069,
+      "wave": 113,
+      "lives": 20,
+      "money": 104902,
+      "towers": 89,
+      "sha256": "sha256:9b3027b25c7477a61214c41d1c05e76ab0937515de9a89084e7f72330f4769a8"
+    },
+    {
+      "frame": 281,
+      "tick": 506105,
+      "wave": 113,
+      "lives": 20,
+      "money": 105126,
+      "towers": 89,
+      "sha256": "sha256:8264e0cdf06b45d191e360b30927ad95f014ee14920d9d63e518442e1375e5ff"
+    },
+    {
+      "frame": 282,
+      "tick": 507141,
+      "wave": 113,
+      "lives": 20,
+      "money": 105366,
+      "towers": 89,
+      "sha256": "sha256:2e62da7af8c0c38b332927f12e1121110890f9899ef008bd792ae583ca8a359f"
+    },
+    {
+      "frame": 283,
+      "tick": 508264,
+      "wave": 113,
+      "lives": 20,
+      "money": 105606,
+      "towers": 89,
+      "sha256": "sha256:dee187e9b6410bbe0f930e8c0841ba27bd418a320cb236bf158be61fb32504b4"
+    },
+    {
+      "frame": 284,
+      "tick": 509214,
+      "wave": 113,
+      "lives": 20,
+      "money": 105822,
+      "towers": 89,
+      "sha256": "sha256:bb9b38b2158f3f2119ea7b3c56438da80aef381b29dfae8c29c30aef3b46e828"
+    },
+    {
+      "frame": 285,
+      "tick": 510431,
+      "wave": 114,
+      "lives": 20,
+      "money": 106030,
+      "towers": 89,
+      "sha256": "sha256:baa0410406253e8328d0de7770798b74a86363c6105a89aa4b94d295ffaafa49"
+    },
+    {
+      "frame": 286,
+      "tick": 510620,
+      "wave": 114,
+      "lives": 19,
+      "money": 106070,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 287,
+      "tick": 511475,
+      "wave": 114,
+      "lives": 19,
+      "money": 106254,
+      "towers": 89,
+      "sha256": "sha256:b82b77a10e0fa2d8a546f9536b9acfcbf2964a74be3de7708542f4df9c0b2135"
+    },
+    {
+      "frame": 288,
+      "tick": 511628,
+      "wave": 114,
+      "lives": 18,
+      "money": 106286,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 289,
+      "tick": 512607,
+      "wave": 114,
+      "lives": 18,
+      "money": 106494,
+      "towers": 89,
+      "sha256": "sha256:5155520a0fed276e2160cbda147654827ffa6ae5a5c6d7aa9a77c8a5e59e5640"
+    },
+    {
+      "frame": 290,
+      "tick": 512636,
+      "wave": 114,
+      "lives": 17,
+      "money": 106502,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 291,
+      "tick": 513510,
+      "wave": 114,
+      "lives": 17,
+      "money": 106694,
+      "towers": 89,
+      "sha256": "sha256:569efe071d2701537f58fdbbe986b913d4c25445053fbac12fe384c9f3e622b3"
+    },
+    {
+      "frame": 292,
+      "tick": 513644,
+      "wave": 114,
+      "lives": 16,
+      "money": 106718,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 293,
+      "tick": 513738,
+      "wave": 114,
+      "lives": 16,
+      "money": 106726,
+      "towers": 89,
+      "sha256": "sha256:5056ae47e86ae490d0105bea135cff0344b98f3f492a8d3dba798fe1579d76d9"
+    },
+    {
+      "frame": 294,
+      "tick": 514652,
+      "wave": 114,
+      "lives": 15,
+      "money": 106934,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 295,
+      "tick": 514783,
+      "wave": 114,
+      "lives": 15,
+      "money": 106958,
+      "towers": 89,
+      "sha256": "sha256:dc832d1206fafb56dca68d6b9cead7d7032d5f052b9bbfbea163a2a3ac999bf7"
+    },
+    {
+      "frame": 296,
+      "tick": 515660,
+      "wave": 114,
+      "lives": 14,
+      "money": 107150,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 297,
+      "tick": 515828,
+      "wave": 114,
+      "lives": 14,
+      "money": 107182,
+      "towers": 89,
+      "sha256": "sha256:1a311ece96daa9b5ef04eca2b40311d91d44764ce51a8d0a035906824f04437b"
+    },
+    {
+      "frame": 298,
+      "tick": 516668,
+      "wave": 114,
+      "lives": 13,
+      "money": 107366,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 299,
+      "tick": 516959,
+      "wave": 114,
+      "lives": 13,
+      "money": 107430,
+      "towers": 89,
+      "sha256": "sha256:20fda0fd498a7f6563828f21a1360cf39db7a54771d2d618c6940ca0c72e54c0"
+    },
+    {
+      "frame": 300,
+      "tick": 517676,
+      "wave": 114,
+      "lives": 12,
+      "money": 107582,
+      "towers": 89,
+      "sha256": "sha256:0bb253d017b016be8d2ab592884444e31c46810b1a046984cc113dd5c2a94234"
+    },
+    {
+      "frame": 301,
+      "tick": 517917,
+      "wave": 114,
+      "lives": 12,
+      "money": 107630,
+      "towers": 89,
+      "sha256": "sha256:d4ee3d954d96e7b0ca696c1d76a9dfdd048cff004f584d8f31eb551330d54ff8"
+    },
+    {
+      "frame": 302,
+      "tick": 519146,
+      "wave": 115,
+      "lives": 12,
+      "money": 107838,
+      "towers": 89,
+      "sha256": "sha256:df913880eb964a04bb4a65ca6b4d1c97c243c8c049f46eb0ace35a59cdff572e"
+    },
+    {
+      "frame": 303,
+      "tick": 519323,
+      "wave": 115,
+      "lives": 11,
+      "money": 107878,
+      "towers": 89,
+      "sha256": "sha256:b74c41444eb5303c18d845e88264f3cc35ecd0db43aa7dc81e6d94ffb11d1f34"
+    },
+    {
+      "frame": 304,
+      "tick": 519575,
+      "wave": 115,
+      "lives": 10,
+      "money": 107926,
+      "towers": 89,
+      "sha256": "sha256:6d0fc59f575ba4885de340ec689d5305e1a9399128e0d4945a96f68550b2d40e"
+    },
+    {
+      "frame": 305,
+      "tick": 520202,
+      "wave": 115,
+      "lives": 10,
+      "money": 108062,
+      "towers": 89,
+      "sha256": "sha256:fdd1db6c4d603f90e50d262a657060a9bf0b2e1080b5435cec4cc42a099592c9"
+    },
+    {
+      "frame": 306,
+      "tick": 520331,
+      "wave": 115,
+      "lives": 9,
+      "money": 108086,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 307,
+      "tick": 521339,
+      "wave": 115,
+      "lives": 8,
+      "money": 108302,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 308,
+      "tick": 521345,
+      "wave": 115,
+      "lives": 8,
+      "money": 108302,
+      "towers": 89,
+      "sha256": "sha256:04c13dbb50c5f24f920a5ca418251e20039d6e4e3b57b5f7877709b107ff548d"
+    },
+    {
+      "frame": 309,
+      "tick": 522347,
+      "wave": 115,
+      "lives": 7,
+      "money": 108518,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 310,
+      "tick": 522489,
+      "wave": 115,
+      "lives": 7,
+      "money": 108550,
+      "towers": 89,
+      "sha256": "sha256:1ee310fcbfa67c3c5c57e127b23408f3212d6a7876926b94317a7c1d76dff347"
+    },
+    {
+      "frame": 311,
+      "tick": 522500,
+      "wave": 115,
+      "lives": 7,
+      "money": 108550,
+      "towers": 89,
+      "sha256": "sha256:975c06a4b2663e8820cc4b51d9c26df22414d2f275ec054763bf17b7f512b72b"
+    },
+    {
+      "frame": 312,
+      "tick": 523355,
+      "wave": 115,
+      "lives": 6,
+      "money": 108734,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 313,
+      "tick": 523545,
+      "wave": 115,
+      "lives": 6,
+      "money": 108766,
+      "towers": 89,
+      "sha256": "sha256:f302f5ced35fb3c8fc2f5f0ab4cd10525792a969c7f9130a24f052b5761781f7"
+    },
+    {
+      "frame": 314,
+      "tick": 524363,
+      "wave": 115,
+      "lives": 5,
+      "money": 108950,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 315,
+      "tick": 524601,
+      "wave": 115,
+      "lives": 5,
+      "money": 108998,
+      "towers": 89,
+      "sha256": "sha256:2920de4b7832b4e826315dc40d105dc94575081c65cf4ef3e7c6993d8cd341ae"
+    },
+    {
+      "frame": 316,
+      "tick": 525371,
+      "wave": 115,
+      "lives": 4,
+      "money": 109166,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 317,
+      "tick": 525744,
+      "wave": 115,
+      "lives": 4,
+      "money": 109246,
+      "towers": 89,
+      "sha256": "sha256:0d4d8720757b5e04d12df0262b2648c8729ac2d5b11c27524f2bf69113deb60a"
+    },
+    {
+      "frame": 318,
+      "tick": 526379,
+      "wave": 115,
+      "lives": 3,
+      "money": 109382,
+      "towers": 89,
+      "sha256": "sha256:22fcce1080447aa988663e9e26be02830c98762ae3fb3617bd87a4c24ec57ae8"
+    },
+    {
+      "frame": 319,
+      "tick": 526712,
+      "wave": 115,
+      "lives": 3,
+      "money": 109446,
+      "towers": 89,
+      "sha256": "sha256:3d0a07b3ebcd92bb33c13317224593f9deeb497de19863d90a862d0c9187561b"
+    },
+    {
+      "frame": 320,
+      "tick": 527257,
+      "wave": 116,
+      "lives": 3,
+      "money": 109534,
+      "towers": 89,
+      "sha256": "sha256:ad49f3af8293d6cfbdca12569cd516ca5168ebdc70e4a415f575c1c4024493e8"
+    },
+    {
+      "frame": 321,
+      "tick": 527487,
+      "wave": 116,
+      "lives": 3,
+      "money": 109558,
+      "towers": 89,
+      "sha256": "sha256:f1168ee6b36cae5a7b4986fe3cae5c4bf9d7d303820e064397a28fa498f59a15"
+    },
+    {
+      "frame": 322,
+      "tick": 527737,
+      "wave": 116,
+      "lives": 3,
+      "money": 109614,
+      "towers": 89,
+      "sha256": "sha256:71644da7397cc4980ab4458e220a1ea5f980bf9e4d95ea601987efe183060d40"
+    },
+    {
+      "frame": 323,
+      "tick": 527976,
+      "wave": 116,
+      "lives": 2,
+      "money": 109662,
+      "towers": 89,
+      "sha256": "sha256:6c20688751ac1e0abe4758a0acca3edade2e9ad026cad956cefffe911ec36b12"
+    },
+    {
+      "frame": 324,
+      "tick": 527986,
+      "wave": 116,
+      "lives": 2,
+      "money": 109662,
+      "towers": 89,
+      "sha256": "sha256:d7a569d85dc01d8ea2f81587850ade7f5547e5b9dbe0aa030ad088492b1d015f"
+    },
+    {
+      "frame": 325,
+      "tick": 528120,
+      "wave": 116,
+      "lives": 1,
+      "money": 109686,
+      "towers": 89,
+      "sha256": "sha256:7919a9aa3c6c604feb52f08cb5578e7e709f20b8c1bd104fde9b4b75631663e6"
+    },
+    {
+      "frame": 326,
+      "tick": 528216,
+      "wave": 116,
+      "lives": 1,
+      "money": 109694,
+      "towers": 89,
+      "sha256": "sha256:c85a7da7675215bebd5ccb4878ed06daaf17f7092fede5ff5e6004a09129c8a7"
+    },
+    {
+      "frame": 327,
+      "tick": 528447,
+      "wave": 116,
+      "lives": 1,
+      "money": 109750,
+      "towers": 89,
+      "sha256": "sha256:4dcea46589430d77a439cb8924a44a7339527bd5ab60ba3dfea601defc191ee7"
+    },
+    {
+      "frame": 328,
+      "tick": 528696,
+      "wave": 116,
+      "lives": 1,
+      "money": 109806,
+      "towers": 89,
+      "sha256": "sha256:0ffd752aceef49e41d0fa06d329d52cce24ad824e586e3ad464dba3a6c2d6106"
+    },
+    {
+      "frame": 329,
+      "tick": 528907,
+      "wave": 116,
+      "lives": 1,
+      "money": 109854,
+      "towers": 89,
+      "sha256": "sha256:c6ca0c076b9f0bc6ea75e0477ca471d5ebe08f9997f1a124ee29ce77478a5dfc"
+    },
+    {
+      "frame": 330,
+      "tick": 528984,
+      "wave": 116,
+      "lives": 0,
+      "money": 109862,
+      "towers": 89,
+      "sha256": "sha256:66cde2626d9f9f14e59b679d3188b1ae0911385b9436ae47e7830bcdbb96c6ed"
+    }
+  ],
+  "decoded_samples": [
+    {
+      "frame_index": 0,
+      "path": "/private/tmp/otb-wave77.cI55kf00/public/vid_roguelike_td/tmp/inspect/gamelabz-tower-defense/decoded_000000.png",
+      "sha256": "sha256:6db88448e4a97c29f719eb81935fb5c0a0a3e90c6998227b09d050fe12f54a49"
+    },
+    {
+      "frame_index": 165,
+      "path": "/private/tmp/otb-wave77.cI55kf00/public/vid_roguelike_td/tmp/inspect/gamelabz-tower-defense/decoded_000165.png",
+      "sha256": "sha256:dabe7f61ef37f4207a6f30ed07ca5a5a00b088eda0b10a6b9aeb4a8e308b9f2c"
+    },
+    {
+      "frame_index": 330,
+      "path": "/private/tmp/otb-wave77.cI55kf00/public/vid_roguelike_td/tmp/inspect/gamelabz-tower-defense/decoded_000330.png",
+      "sha256": "sha256:3180a0463d87f4e05cc9b8211a1abd971b0b00f74cf30c4ce7fdf8801ad4c056"
+    }
+  ],
+  "tools": {
+    "ffmpeg": "ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.1 Copyright (c) 2007-2025 the FFmpeg developers",
+    "browser": null,
+    "node": "v26.3.0"
+  }
+}

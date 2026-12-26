@@ -1,0 +1,2395 @@
+{
+  "id": "battle-drones-riverlands",
+  "game_id": "ext_js_battledrones",
+  "run_file": "submissions/runs/ext_js_battledrones_riverlands_s42_tas.json",
+  "run_sha256": "sha256:53e1dc8a5379f289bc0b1b1eb5242592287250f9bbea9eca81bdf73c9f0decd4",
+  "source": "ca4f13b3",
+  "determinism_hash": "sha256:dc47e10d4866991e9b21beb9beafb603c2878e31d40d37bfa45dc156e26f6d49",
+  "observed_hash": "sha256:dc47e10d4866991e9b21beb9beafb603c2878e31d40d37bfa45dc156e26f6d49",
+  "movie_path": "gallery/battle-drones-riverlands/battle-drones-riverlands.mp4",
+  "video_sha256": "sha256:f910b48866dc6c762f184b0b0bed8d7cca221cfbeda210ec9b3053160ef17854",
+  "sha256": "sha256:f910b48866dc6c762f184b0b0bed8d7cca221cfbeda210ec9b3053160ef17854",
+  "bytes": 4445109,
+  "frames": 257,
+  "fps": 10.0,
+  "duration_s": 25.7,
+  "width": 1152,
+  "height": 720,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "boxes": [
+    {
+      "offset": 0,
+      "size": 32,
+      "type": "ftyp"
+    },
+    {
+      "offset": 32,
+      "size": 3202,
+      "type": "moov"
+    },
+    {
+      "offset": 3234,
+      "size": 8,
+      "type": "free"
+    },
+    {
+      "offset": 3242,
+      "size": 4441867,
+      "type": "mdat"
+    }
+  ],
+  "full_decode_xerror_ok": true,
+  "crf": 28,
+  "text": "10 Hz 对局 1,026 步按步长 4 抽样并补末帧，共 257 帧，10 fps（4 倍速，时长 25.70 秒）。原版观战视角沿战线关键帧平滑插值追踪至红方总部爆破。",
+  "sampling_note": "Exact stride=4 plus final tick across 1,026 ticks @ 10 Hz (ticks 4, 8, ..., 1024, 1026; 257 frames @ 10 fps = ~4x realtime) with smoothstep-interpolated spectator camera.",
+  "steps_total": 1026,
+  "dual_run": {
+    "all_identical": true,
+    "identical_frames": 257,
+    "total_frames": 257,
+    "pass1_pre_encode_frame_hashes_sha256": "sha256:ee4cd9aa2ac5e0ffa78dcbdcc05718adab3edfc7bbd63c33a969c0809a695c66",
+    "pass2_pre_encode_frame_hashes_sha256": "sha256:ee4cd9aa2ac5e0ffa78dcbdcc05718adab3edfc7bbd63c33a969c0809a695c66",
+    "state_trace_sha256": "sha256:ade3c6dbd026c3ba17d219e23e9f3d05634829347841bce29adfb05c780d538a"
+  },
+  "pre_encode_frames": [
+    {
+      "frame": 0,
+      "tick": 4,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "d78b9732",
+      "sha256": "sha256:498ae21ecd10dc07f5166104c7940e2dca7254ca32812b723fb398014ff2f75d"
+    },
+    {
+      "frame": 1,
+      "tick": 8,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5f06471f",
+      "sha256": "sha256:e885697d64daad21b6fd6b7c5e6c1eecf36d299d630326edc2efefe6f26b33b5"
+    },
+    {
+      "frame": 2,
+      "tick": 12,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f3c90ab7",
+      "sha256": "sha256:446febf3ef7481fdc007fec3e616f4319ee6e7929c7fd25f8038a0cc7b012d1a"
+    },
+    {
+      "frame": 3,
+      "tick": 16,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ea166184",
+      "sha256": "sha256:d75957b5f56f8ccf2866377411eed28865b37b4fbb0d2f0eb8d3b0ebb32e94b4"
+    },
+    {
+      "frame": 4,
+      "tick": 20,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7f128fde",
+      "sha256": "sha256:294c2a16b1ff6ebee0505ca1606e6aeaa74d33311241fcba10cb8142ba6e452d"
+    },
+    {
+      "frame": 5,
+      "tick": 24,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a72ca689",
+      "sha256": "sha256:57aaeafba939adcf65397eccb61b5e8798151e606968fe78f355b420a27436ce"
+    },
+    {
+      "frame": 6,
+      "tick": 28,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "95c06fe1",
+      "sha256": "sha256:9eed6fb1d132c9e61cc72820c6898502011bf92b179e8ab3f3dce5e9587a2c19"
+    },
+    {
+      "frame": 7,
+      "tick": 32,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "41cb4d3c",
+      "sha256": "sha256:64afb1fa60a3dcc52fcb56bdedd4705e8209e023b5fe4ef50de80f25be608983"
+    },
+    {
+      "frame": 8,
+      "tick": 36,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a95e826d",
+      "sha256": "sha256:1d4b91aadcec9a290df3ce5960fca7da67cc5268fe7c386b7a415c34db09025c"
+    },
+    {
+      "frame": 9,
+      "tick": 40,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "677efa4e",
+      "sha256": "sha256:d5c0c044a92fb2d39ac29c75dcd4882d0e763ac07609c5abca8cdcc681faabf4"
+    },
+    {
+      "frame": 10,
+      "tick": 44,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "26bf084a",
+      "sha256": "sha256:071facfb32d9fda57d5573f359f76fdbb87ababd9370c02a9679f8b4b9479058"
+    },
+    {
+      "frame": 11,
+      "tick": 48,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a0c27d27",
+      "sha256": "sha256:ce7d7a368b9121401a28a430c5739b953e6f1677d16e14ee3c2015099069d6fc"
+    },
+    {
+      "frame": 12,
+      "tick": 52,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "695ceb42",
+      "sha256": "sha256:415d5c38c5559173f4020d369568ba25287d1186a1b1bbe30fb25ce3a63c5786"
+    },
+    {
+      "frame": 13,
+      "tick": 56,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5ff6157d",
+      "sha256": "sha256:95c5f9a40c1aae3f5c6531eaeaceb4c72cd2ce0d6ed7f48fa0ebd1d4f02c6c56"
+    },
+    {
+      "frame": 14,
+      "tick": 60,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "667f0f9a",
+      "sha256": "sha256:90d2397b8cd83c5068f48d3744501a12a7126c26c0e1a40cd49a4f41bcff6244"
+    },
+    {
+      "frame": 15,
+      "tick": 64,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "53b8d804",
+      "sha256": "sha256:2388111d74a4c66769e56194c1c290a4a5c44e390f3593de0577f1eaf7335d54"
+    },
+    {
+      "frame": 16,
+      "tick": 68,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "af50f723",
+      "sha256": "sha256:f4ebe54723d05fa3e21c6d20956270dbf3000eac32172afbd83604b42c94df3c"
+    },
+    {
+      "frame": 17,
+      "tick": 72,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "0fd69e28",
+      "sha256": "sha256:6d7ee08a3a159ff9571ca9784635fddc52c514206fb3e669cba8ab26793d25e0"
+    },
+    {
+      "frame": 18,
+      "tick": 76,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ef0f8369",
+      "sha256": "sha256:ddfbc7f3d85a7d5139aa56ba1898b44f28314983ac6295cdde9b7ea890499132"
+    },
+    {
+      "frame": 19,
+      "tick": 80,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "75377ebf",
+      "sha256": "sha256:71ddf5a2685af39a5d398a7be998c111cad783b85ab8ea6a0b93815d97aa0e95"
+    },
+    {
+      "frame": 20,
+      "tick": 84,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "d28f6a90",
+      "sha256": "sha256:b5cdf9ee57b059718d31a94f994aeb1609bb94bb99260e06c497a75ce5b444d3"
+    },
+    {
+      "frame": 21,
+      "tick": 88,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "191f677e",
+      "sha256": "sha256:2f0779fcfc930e2606cdf6b38ded1839a8f3fc824291e893b06878f573a7d84c"
+    },
+    {
+      "frame": 22,
+      "tick": 92,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "9528fc7b",
+      "sha256": "sha256:415f21a8e92f0d9521102b5f9406c423438f3c48e89c08caa2ce7bc239488b12"
+    },
+    {
+      "frame": 23,
+      "tick": 96,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "999653da",
+      "sha256": "sha256:bd018c73efa2df6592bc0d1ae1e68280cdbbd0bf42d69b65fed21e470d52d8ff"
+    },
+    {
+      "frame": 24,
+      "tick": 100,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "cfb96a9d",
+      "sha256": "sha256:4290d26727f0acb5e35327c1cd82003e6562f56a4d63855ad626f40e7e16ce6c"
+    },
+    {
+      "frame": 25,
+      "tick": 104,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "03a396a0",
+      "sha256": "sha256:87ed6a52f55f4b2a3e8fc145748f9d481141d68d43dfb947379a74fd23804b16"
+    },
+    {
+      "frame": 26,
+      "tick": 108,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "58249e69",
+      "sha256": "sha256:4948acf43ab451d9c72c7f1d81ef9336956a2990570b380bc1c14405953dc1e9"
+    },
+    {
+      "frame": 27,
+      "tick": 112,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "adfb7073",
+      "sha256": "sha256:fb2c791bd9491dd2538621f735babc78cd0a97c25497de933a91ea129c3ba450"
+    },
+    {
+      "frame": 28,
+      "tick": 116,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "4be36c4c",
+      "sha256": "sha256:c412c883a848d088bd7cb0ac2f7cb42869cebfcac90447b06295e6c1163aa22a"
+    },
+    {
+      "frame": 29,
+      "tick": 120,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5c39f6db",
+      "sha256": "sha256:751b662803d00f185ab9827aef77604d53d2b45a173a0683bb54095e0d77d957"
+    },
+    {
+      "frame": 30,
+      "tick": 124,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "505d4219",
+      "sha256": "sha256:bf88e3115aaaff1e18017787db48f3ef61c9ad9f8334514480b86d1b7879c94e"
+    },
+    {
+      "frame": 31,
+      "tick": 128,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5e78ffa8",
+      "sha256": "sha256:534f3ffb32b2619dd8202ddd1bcc6e15ee7d169bfcf29486366d689e5af26bb9"
+    },
+    {
+      "frame": 32,
+      "tick": 132,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "bdab719f",
+      "sha256": "sha256:51dcaf6e3d88e460a680c1dc8d5415533e928bace561d336c8596883c69794a4"
+    },
+    {
+      "frame": 33,
+      "tick": 136,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "200614b4",
+      "sha256": "sha256:875cfa42a24205d93b139350422a463abcb59ae005ed38aef229e0b438267119"
+    },
+    {
+      "frame": 34,
+      "tick": 140,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "3ff0464e",
+      "sha256": "sha256:9fc83ce66bcc15a83093267570042ed77bc5f2be0e9dc22186879681dddc1a79"
+    },
+    {
+      "frame": 35,
+      "tick": 144,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a89223a1",
+      "sha256": "sha256:566930fd164b22db63ac6be7f44e73794a4056b382ab8f504c762c24508c93b4"
+    },
+    {
+      "frame": 36,
+      "tick": 148,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1ea622f0",
+      "sha256": "sha256:98f37ff3ff245019c955f9431788cf0511533ca05743a743e88ecc86c4c7df92"
+    },
+    {
+      "frame": 37,
+      "tick": 152,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "96c9b827",
+      "sha256": "sha256:2a012b5e9fe0bdfac05e3210761532499e19dff3f13ec4936fdd2cfd372c76f3"
+    },
+    {
+      "frame": 38,
+      "tick": 156,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "b25f30c5",
+      "sha256": "sha256:225122a4bdaceb377ad444bb644ed3556e58a45d481ac58fa81392b1e9ba4e22"
+    },
+    {
+      "frame": 39,
+      "tick": 160,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "0e530834",
+      "sha256": "sha256:fe9279b663c1ebe571c29165d2990768b15df4b25cd796a51b2cd77259cb3a5f"
+    },
+    {
+      "frame": 40,
+      "tick": 164,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "0ceb35f6",
+      "sha256": "sha256:4b5729b7ed2adedac6f04b7094a8604c85d7c94d398962b48e4103d3d46f25c5"
+    },
+    {
+      "frame": 41,
+      "tick": 168,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "cf8b5ede",
+      "sha256": "sha256:23f426135321db46c8e0e3001ca55698157dd52430660f0d998735c09f386229"
+    },
+    {
+      "frame": 42,
+      "tick": 172,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "691ff824",
+      "sha256": "sha256:18fe757b0330a494f9689410991e547c01045f90d0de6c741d50708a8cc2c391"
+    },
+    {
+      "frame": 43,
+      "tick": 176,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "753e0716",
+      "sha256": "sha256:273ec7516c1a6c2be2c73e3df0a4241d9eee9df694e617d9b57d5d1285ed7ee7"
+    },
+    {
+      "frame": 44,
+      "tick": 180,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "21830db0",
+      "sha256": "sha256:2818361fcd19c161cc0c7aaa0f75ec5137a991ffe6314a60c1e1e739f6e1ef6c"
+    },
+    {
+      "frame": 45,
+      "tick": 184,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "46fb5fb0",
+      "sha256": "sha256:165e513b38295d4ff169e822e1b5de2b04e4cc5b89292e9cf20380c4dcbd0f83"
+    },
+    {
+      "frame": 46,
+      "tick": 188,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "0779fb01",
+      "sha256": "sha256:082620d4bf588ff71ab022847a5a57015e14ca6af7c90ceb4a3a78a46e65ad88"
+    },
+    {
+      "frame": 47,
+      "tick": 192,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "58d9bdc9",
+      "sha256": "sha256:6323c8850eebe691449af74f52096766c63feb61fb6001059e3324826cbb888c"
+    },
+    {
+      "frame": 48,
+      "tick": 196,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "68bc80f5",
+      "sha256": "sha256:9d6f0a111f8d7d49d9166b97abafca4e964f97f7e3a97b91b11732344b3c10c4"
+    },
+    {
+      "frame": 49,
+      "tick": 200,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5b8c5e65",
+      "sha256": "sha256:614eb403aad73b8ddd6c07ae591ea6a94f4f76f7807fd0de4d36370810bf4dbf"
+    },
+    {
+      "frame": 50,
+      "tick": 204,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "2237020c",
+      "sha256": "sha256:6355edb27d29df7daff99ad9b4f157d95ab6e1969ebe2d72aeffe2665aa1f01d"
+    },
+    {
+      "frame": 51,
+      "tick": 208,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c1fa7e33",
+      "sha256": "sha256:de8035f79799e1aefd744710a912d14bf55041083b4820381619053d46bbcceb"
+    },
+    {
+      "frame": 52,
+      "tick": 212,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a9f912ac",
+      "sha256": "sha256:55c238cacc7750aeda8d723eac858666371a24ec9d67f6ceed0d7127d0dfb30e"
+    },
+    {
+      "frame": 53,
+      "tick": 216,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ac55d46a",
+      "sha256": "sha256:5b32d59f4e24c9ad37092654117148ec327c455a0ebc62a24a64a5dae0573adb"
+    },
+    {
+      "frame": 54,
+      "tick": 220,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "4268b95d",
+      "sha256": "sha256:54559debea4210136ceaa2638698f16ed9a5c5bf7ff2f12234d29cdd334797f6"
+    },
+    {
+      "frame": 55,
+      "tick": 224,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "9e878ea9",
+      "sha256": "sha256:6786115058bfaf1344aef72d0f3037626a01d3ea26e42f44095593535388c71d"
+    },
+    {
+      "frame": 56,
+      "tick": 228,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "cb21ea17",
+      "sha256": "sha256:4171ab9c7d83b03825dd371f4edc7fc0ee901eedcd0be636eb76ca9d0e672865"
+    },
+    {
+      "frame": 57,
+      "tick": 232,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "b35c01b0",
+      "sha256": "sha256:042280c12e900c5b2cdbd1841d244363b69034c6ef2e88c7aa394f6bdbfe416d"
+    },
+    {
+      "frame": 58,
+      "tick": 236,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f9595cd7",
+      "sha256": "sha256:67cfe4e9eaa1ef34d3706bfb7f9181816e39e61aa942904fb17fb929f1808a8a"
+    },
+    {
+      "frame": 59,
+      "tick": 240,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f7791397",
+      "sha256": "sha256:73acb4cafd5f83ea3f588eb9694101ad29cd805c10cde21d266aeade602d0647"
+    },
+    {
+      "frame": 60,
+      "tick": 244,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "6d60350b",
+      "sha256": "sha256:fda1f3d5602681ef4c685e3ad561bce5b12dec534f447e67ecbb0b307ae50933"
+    },
+    {
+      "frame": 61,
+      "tick": 248,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f9f5e3a1",
+      "sha256": "sha256:bfaf6b87c1c3a2095a128da5f4b6ee1a6795733a08fb47c3aa77910118c0a9ae"
+    },
+    {
+      "frame": 62,
+      "tick": 252,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "2986039e",
+      "sha256": "sha256:2b54b398451988911467bd9a7e59949adab29f6f4942c9946c6cf4567247b65a"
+    },
+    {
+      "frame": 63,
+      "tick": 256,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7aebcea1",
+      "sha256": "sha256:76e8c01220bede33546009581f889145dd6e1b97cf5fc801c50b211288124435"
+    },
+    {
+      "frame": 64,
+      "tick": 260,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "88ed6c76",
+      "sha256": "sha256:c449a042b64b6f3b96e63f4508145ae829e13145ec673400f3e39cb6337d8b43"
+    },
+    {
+      "frame": 65,
+      "tick": 264,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "43a662e3",
+      "sha256": "sha256:b315a76997a757c9c3b658a13b47ffe246289e5eb68b1e71bf3b65d43789aedb"
+    },
+    {
+      "frame": 66,
+      "tick": 268,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "874cfaca",
+      "sha256": "sha256:3e9ffd37e87973fd9774e478cc823764fd466c707d1264f21ed802153f5c5957"
+    },
+    {
+      "frame": 67,
+      "tick": 272,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "9c7caccd",
+      "sha256": "sha256:e118879b547f575ec00479373f06866eac131983244621a59bd5230e54676403"
+    },
+    {
+      "frame": 68,
+      "tick": 276,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "9b2ac35e",
+      "sha256": "sha256:fb34e788bfce21fa1a158fe970e0eeddc341b1eb11bae9a059f088315c55aae7"
+    },
+    {
+      "frame": 69,
+      "tick": 280,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "127a4394",
+      "sha256": "sha256:e023381f902ea702af8869b0beaa5f33bdaddf6c2f530eb8a4a4c87bf469fbb7"
+    },
+    {
+      "frame": 70,
+      "tick": 284,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "63ef92c2",
+      "sha256": "sha256:2191564a724a24505d58a937e796db8f250b8e10931a1b2e45ef5e5d7c5102bd"
+    },
+    {
+      "frame": 71,
+      "tick": 288,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "d0d8a0b1",
+      "sha256": "sha256:aec79526f39c93fe774f182dc13781b0f3329e69ee608276758fac40cb7c29a2"
+    },
+    {
+      "frame": 72,
+      "tick": 292,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ede82d02",
+      "sha256": "sha256:8ef7935dee89f520f357b3dc9e8aad25c9f21f37026d2820cb4ab39143b4b1a9"
+    },
+    {
+      "frame": 73,
+      "tick": 296,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "59d5de57",
+      "sha256": "sha256:655a69734d9b3a1e2a4bbddad0ef76b20df5486b3dbce520d4337ff0805df103"
+    },
+    {
+      "frame": 74,
+      "tick": 300,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "72d241eb",
+      "sha256": "sha256:9ef99c92e80ab3e6b5536e7d4469e0d863d7c8f39b49f179985a8d525843bdc5"
+    },
+    {
+      "frame": 75,
+      "tick": 304,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "879755a0",
+      "sha256": "sha256:f932d3b580a71c0e9358d084570795c80ca9a15e934718744dbd83f86de1b48f"
+    },
+    {
+      "frame": 76,
+      "tick": 308,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5ba05a2c",
+      "sha256": "sha256:6b983872c79f05d5bb7f075c565dfa069fabc5e184f87bca56f92f954639bcb1"
+    },
+    {
+      "frame": 77,
+      "tick": 312,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a446ead9",
+      "sha256": "sha256:56ccb9111c662895a388337ecc3883f6b05cceac573f224c1480bbefb816dac9"
+    },
+    {
+      "frame": 78,
+      "tick": 316,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f500f929",
+      "sha256": "sha256:6fe54bdbee0a392b6ba77e9baade9b440eb31230d8cb5181280ac1a85bcfa486"
+    },
+    {
+      "frame": 79,
+      "tick": 320,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5322a1f9",
+      "sha256": "sha256:190f2ef55ceaf8a989e3066887489f659171d0d34a897d591ec672002200a448"
+    },
+    {
+      "frame": 80,
+      "tick": 324,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "e3652bb1",
+      "sha256": "sha256:7677cd90dbec3fc9aaa87c76417e41d7f10f5c335a094e712d18b10343a8c890"
+    },
+    {
+      "frame": 81,
+      "tick": 328,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8e7e5520",
+      "sha256": "sha256:cd369ad4670e4956739c75390768e6d470ea0643305090313d7f626f965ac4b6"
+    },
+    {
+      "frame": 82,
+      "tick": 332,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8c7d7f11",
+      "sha256": "sha256:74a8ea88b2e1b6b9629d94aab2384764491ec91072791e09b67bcf4d96b01eff"
+    },
+    {
+      "frame": 83,
+      "tick": 336,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ec1b8ac3",
+      "sha256": "sha256:740a32494f742c70ea75c3b1702bb34e9690c8d3154221d26e95aa1774def044"
+    },
+    {
+      "frame": 84,
+      "tick": 340,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5b1bedc3",
+      "sha256": "sha256:fef8b97bde776352c69ab5a8db6f8c624951fb0905b207546c4d7719d14dbfb9"
+    },
+    {
+      "frame": 85,
+      "tick": 344,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "d43033ab",
+      "sha256": "sha256:cedb50de2781818109d0e3a36ebc4d4a43cc3c65b94d001553e11906ea24421d"
+    },
+    {
+      "frame": 86,
+      "tick": 348,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f8ec352a",
+      "sha256": "sha256:8df7fc3ee5e2dfa89fea920bba2122447ee73f175351c0ee85ca5a0a02755964"
+    },
+    {
+      "frame": 87,
+      "tick": 352,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "bd6f5c68",
+      "sha256": "sha256:0b65d677787fa8640573391d146d2aa29590db2d0a972fa6ac81d9ecad80ef5f"
+    },
+    {
+      "frame": 88,
+      "tick": 356,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "159cd188",
+      "sha256": "sha256:e03948cd2fd8f84e3adf3161628ef7b85942035e60309cb019bbd03be1e6545b"
+    },
+    {
+      "frame": 89,
+      "tick": 360,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "922599f7",
+      "sha256": "sha256:bd2e642414dd0ced774f297d2858a723ab997b0821f241c901519b11e6fea9d7"
+    },
+    {
+      "frame": 90,
+      "tick": 364,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1b2c1404",
+      "sha256": "sha256:8cf240134c23f518be55ad1bc0f77eee0774e4dc77f6ab101bc38337f3a115d2"
+    },
+    {
+      "frame": 91,
+      "tick": 368,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "220dc3c3",
+      "sha256": "sha256:98a0de7eeec4bae063e8fd8bcc31c706cb36590aa7a114943de7b8bf93532f2d"
+    },
+    {
+      "frame": 92,
+      "tick": 372,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "e78cec20",
+      "sha256": "sha256:1fdb9fa46e48fd02472dda80db59b1b3f3bc31a0aa7ad4c7091fe46af1713ca0"
+    },
+    {
+      "frame": 93,
+      "tick": 376,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "720a3172",
+      "sha256": "sha256:14ff84f7839eb1cd12340fbb20943273ac91dde66fae9a16be4ae13cc9ea0e35"
+    },
+    {
+      "frame": 94,
+      "tick": 380,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "4428c0e6",
+      "sha256": "sha256:1586fe77ca25ecff4de267291029d77923975e83fdbf815dc088fcca919442ba"
+    },
+    {
+      "frame": 95,
+      "tick": 384,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5010c9b3",
+      "sha256": "sha256:ac0fa670250ac882b0c95546d2a545f37761372e0018ea4372a1b8d90c4f54ec"
+    },
+    {
+      "frame": 96,
+      "tick": 388,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "6cb23748",
+      "sha256": "sha256:99adb375401f610b2936962508e6cf48f34d7232a6ec743b0ba65335e2839121"
+    },
+    {
+      "frame": 97,
+      "tick": 392,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7582d12e",
+      "sha256": "sha256:9de787d545d9efb5a6a0e1ab60ddb8b9a7408465413224874e7dabdfd353836e"
+    },
+    {
+      "frame": 98,
+      "tick": 396,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a5292efd",
+      "sha256": "sha256:194f80f866de719d53827d8c19edec64657d6baac83d02128d637f16b566bf12"
+    },
+    {
+      "frame": 99,
+      "tick": 400,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "69817246",
+      "sha256": "sha256:4fb8f17be3c20c982b6d1a8764060caffb50b6d1621870031d43aea1713d71b1"
+    },
+    {
+      "frame": 100,
+      "tick": 404,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8b1943f0",
+      "sha256": "sha256:322adac33343509c770bfd6e95688051e63aa8cb217915cb12a5c4c883e570b0"
+    },
+    {
+      "frame": 101,
+      "tick": 408,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "09103191",
+      "sha256": "sha256:622f3f21f98dcb68a2f10fa195bcd4e2e8ed65f19281b72b32eb7830cbbd3c4d"
+    },
+    {
+      "frame": 102,
+      "tick": 412,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "750b34a5",
+      "sha256": "sha256:9dca3c0c7b27cfc609544edf0245a92da3d97727c4922dac87e4d882cf1d9289"
+    },
+    {
+      "frame": 103,
+      "tick": 416,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a0e76771",
+      "sha256": "sha256:59dcf3d227c02400864b5ea50157fc7ac7dc4da04cfe99015670e51e6cc45a5c"
+    },
+    {
+      "frame": 104,
+      "tick": 420,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8edf257b",
+      "sha256": "sha256:d83de70924351870c388f7013eefce78b57f662e9b604052a3ddff92808bc818"
+    },
+    {
+      "frame": 105,
+      "tick": 424,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7a2dcd7a",
+      "sha256": "sha256:1f547b9adbc37fd10a08562d6d2e6032ab8afd4da9c9009bf2b4b0b6f4c57229"
+    },
+    {
+      "frame": 106,
+      "tick": 428,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f5c8c15a",
+      "sha256": "sha256:c84662ef823c901cd9ef1ede170f52a6d365550ea730a083c832adfa1bc659e7"
+    },
+    {
+      "frame": 107,
+      "tick": 432,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "4778e624",
+      "sha256": "sha256:37a1be0708e0bee411799bbeb8260c445aef40fe3987f0491a45a9bc8d18f3c2"
+    },
+    {
+      "frame": 108,
+      "tick": 436,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1d435a9b",
+      "sha256": "sha256:75517071cda9c99324f995b98c6e0be1145cd9cc9e5cf40951c5feb2c98af2d4"
+    },
+    {
+      "frame": 109,
+      "tick": 440,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c342b479",
+      "sha256": "sha256:ec5998e9329273675247c08395719a17e125e2743cffc64a542a76e4f9a7ad4e"
+    },
+    {
+      "frame": 110,
+      "tick": 444,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "9a8c7591",
+      "sha256": "sha256:7b30d29ceb0ce1e4ed7af92f19bc971c9d1ff58c1b9c629be86fc234c0a3c5df"
+    },
+    {
+      "frame": 111,
+      "tick": 448,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7f771337",
+      "sha256": "sha256:964b8a270319666af62606b2d1513046300e7654bbc2230a77e5b135557f4a24"
+    },
+    {
+      "frame": 112,
+      "tick": 452,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "0304d7c8",
+      "sha256": "sha256:f57f1cefe9281b60d7915615dc85485c5a1edd73b11c14e7aa1bb7b6bc14b233"
+    },
+    {
+      "frame": 113,
+      "tick": 456,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1ce7cbfe",
+      "sha256": "sha256:88b64e73ed2705eec00fefd2f10861db6e91e6f5cc1c412a231c9c179d45eaaa"
+    },
+    {
+      "frame": 114,
+      "tick": 460,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "0f050339",
+      "sha256": "sha256:8e2f4a264ac0ceb4e88829162ac0612bf412bc05fe020deb5076da28d3c226b4"
+    },
+    {
+      "frame": 115,
+      "tick": 464,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ae740368",
+      "sha256": "sha256:90525fac82b500f21608c723d8e313cff58188d6971ae150aef8684a7a6d575e"
+    },
+    {
+      "frame": 116,
+      "tick": 468,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "52305e03",
+      "sha256": "sha256:7a19e086faf208853f4977dc90863e0600be193c7b190acb0382c3d0bcae35c7"
+    },
+    {
+      "frame": 117,
+      "tick": 472,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "81c3019e",
+      "sha256": "sha256:90408ef999001483efbe20d9545b1263f9a8c56c02684fadb698bb65deb49368"
+    },
+    {
+      "frame": 118,
+      "tick": 476,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "708a4f73",
+      "sha256": "sha256:ea5c3c5e72777e8d9c09bbd23960e08537942a8fb83c840bf5ad979b0b1d6938"
+    },
+    {
+      "frame": 119,
+      "tick": 480,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c39dcb78",
+      "sha256": "sha256:08f6fcbe1b53f62fcc876d5f4a0cdead5509d6d96aeee4e7611b143e11f56dfb"
+    },
+    {
+      "frame": 120,
+      "tick": 484,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c7088a73",
+      "sha256": "sha256:2cd45292b5249e781200f2415b8875b95822648c5aedd6631c93b58541d24912"
+    },
+    {
+      "frame": 121,
+      "tick": 488,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "bedc374d",
+      "sha256": "sha256:f0e5b022c09c3c5031ef09d314ae1fd09846ee226df6b98f4dd5fa1b9eb7e489"
+    },
+    {
+      "frame": 122,
+      "tick": 492,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "cc22756f",
+      "sha256": "sha256:9a5b09e8d8e79b6157af4f44ccc08512a1caf30fbafaa9b8cbbfaf04a3925a5b"
+    },
+    {
+      "frame": 123,
+      "tick": 496,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ca75da0e",
+      "sha256": "sha256:df41508549a3ca26ad9556b6fe51ed78e896cbb0964593325495f1368aea2e81"
+    },
+    {
+      "frame": 124,
+      "tick": 500,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f2692693",
+      "sha256": "sha256:917a92b1e6ba5b40546974a2668aebbd89277b6e12cf2bb60d2b020d15b52a4a"
+    },
+    {
+      "frame": 125,
+      "tick": 504,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a83ab77b",
+      "sha256": "sha256:7d349fd27464c34ed792216151cf1abc4d9ac02b400240b51035374a58521ce8"
+    },
+    {
+      "frame": 126,
+      "tick": 508,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7c5f76df",
+      "sha256": "sha256:f93c026d3257d9db86546aa8ce8143dd7377485afbd8aaa6b8db733a18eeb49e"
+    },
+    {
+      "frame": 127,
+      "tick": 512,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "bda6022d",
+      "sha256": "sha256:e6b7703bae4723b79dd9ecef1388d8b83436855d50ab46b58cdd94048c4bfd70"
+    },
+    {
+      "frame": 128,
+      "tick": 516,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "210985b1",
+      "sha256": "sha256:2c0f28408b218a804a4ff352f4f50230e809bbac074b0105c1595820e77d8e20"
+    },
+    {
+      "frame": 129,
+      "tick": 520,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5f6ee547",
+      "sha256": "sha256:a5d3791ee96bb2f46e8f177d48fc0fe4a32b39702e8a8bc1cf535bd0da67d1bb"
+    },
+    {
+      "frame": 130,
+      "tick": 524,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1268bc1f",
+      "sha256": "sha256:e50b959b8a7269e43d63f5759a6edbefd3e8a90be12daa36465213112653779f"
+    },
+    {
+      "frame": 131,
+      "tick": 528,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1f70e1f7",
+      "sha256": "sha256:12d4111edd76ebb3cc28c1a88c03a52d8db5366fea3fc83b50519278abbd392a"
+    },
+    {
+      "frame": 132,
+      "tick": 532,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "92b5c482",
+      "sha256": "sha256:b396aa5067e40443ea7c06cbf16355b1b553a27b38a6f50690dd335e11624ea0"
+    },
+    {
+      "frame": 133,
+      "tick": 536,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "af1b8c0c",
+      "sha256": "sha256:5ebc25d25d3b1bbe3d9d924f9740e30362b898a40162649602a5b00cd9b4ea64"
+    },
+    {
+      "frame": 134,
+      "tick": 540,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "35f22f8e",
+      "sha256": "sha256:3c45674d6fe9bff93ce53114f6040471a3857aaa738b7a35e1f078e00217f669"
+    },
+    {
+      "frame": 135,
+      "tick": 544,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ca9d3ca9",
+      "sha256": "sha256:b20b421cf2d2479c906ba8608e5c7db7e5faa9d6287400ab5c5d82bf61a4be76"
+    },
+    {
+      "frame": 136,
+      "tick": 548,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "a8edadf6",
+      "sha256": "sha256:cf6c133cb1eaba59d60b55c669211e65f6c2cde14781edafa46b34e1cc14cd0d"
+    },
+    {
+      "frame": 137,
+      "tick": 552,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "19fe7666",
+      "sha256": "sha256:638d95e9cadd872ad9e0ad46f0baa40ba5cfa58cad6ebecfbbb90f7ac4c9f17e"
+    },
+    {
+      "frame": 138,
+      "tick": 556,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c751c090",
+      "sha256": "sha256:db3ec0708549c33019ad18b32439a61910b28d1fb40160575b280e30de1692e3"
+    },
+    {
+      "frame": 139,
+      "tick": 560,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "9bceb435",
+      "sha256": "sha256:b8855c658f997c7d8f9942543411aba70585b0548b44d61e1a696f13565f04c2"
+    },
+    {
+      "frame": 140,
+      "tick": 564,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "95db1a39",
+      "sha256": "sha256:8ac4f682247fbf97c8415e958cf04c3bf50b9d16f37e72b8ba123d02e517e280"
+    },
+    {
+      "frame": 141,
+      "tick": 568,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "31db85de",
+      "sha256": "sha256:eda5d207e41cf68301184d9a3e2992f190ebd318afd2d84f2114ec26b0acbe05"
+    },
+    {
+      "frame": 142,
+      "tick": 572,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ee09f0e9",
+      "sha256": "sha256:abc0387fdc23fbc0159ebaf3e7ba64dfc73c0cb5b64ced5151452bb9741c1a13"
+    },
+    {
+      "frame": 143,
+      "tick": 576,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "6845155f",
+      "sha256": "sha256:9ed3f17926a726d871719e47d393be40c5359ad068213aa8346cb6c308f09908"
+    },
+    {
+      "frame": 144,
+      "tick": 580,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "e47a6a76",
+      "sha256": "sha256:75aee8c3957825ad7934135afcc57c7d9a98899142c98d4333b145a43e9caa35"
+    },
+    {
+      "frame": 145,
+      "tick": 584,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "1873d33c",
+      "sha256": "sha256:9e41eb0fa24ceecb49215d2fc162d02c75dcbbc89681b922fa4c42ee9c192815"
+    },
+    {
+      "frame": 146,
+      "tick": 588,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "069ad714",
+      "sha256": "sha256:fdce9218c9bd4d958119b09c7ba81373d79c96a3477ad2b67e2ea0dc8b4f9b30"
+    },
+    {
+      "frame": 147,
+      "tick": 592,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ef7f3215",
+      "sha256": "sha256:8cbecc780d0727e7d220662e69f378f4eb1b57b2137606f4150cd9553c6988bc"
+    },
+    {
+      "frame": 148,
+      "tick": 596,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8d37f485",
+      "sha256": "sha256:942d357f98203a0b558ae069232ba06d006fbc54a6df02304663ee2c53d1b27b"
+    },
+    {
+      "frame": 149,
+      "tick": 600,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "56e22a38",
+      "sha256": "sha256:f3ba2e0aa399622a157fe61a357afdfd9e56a42629c917b08586be1c4065fe83"
+    },
+    {
+      "frame": 150,
+      "tick": 604,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "4e23d264",
+      "sha256": "sha256:ea2b33d5509132dd61eec043f63ea8e8fb26ce1f86b350eec1f1cf10f3fc28f9"
+    },
+    {
+      "frame": 151,
+      "tick": 608,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "b7fc0bdc",
+      "sha256": "sha256:5b7e3193ccd164c323893c6f2ea74948da432608bf91e8ad8716d84a60ac30a8"
+    },
+    {
+      "frame": 152,
+      "tick": 612,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "2b9391bc",
+      "sha256": "sha256:ed8ed12a026768b91e7f230f7d6926664d62a245df4fff635c1ae12674ec55c0"
+    },
+    {
+      "frame": 153,
+      "tick": 616,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f2f88e5b",
+      "sha256": "sha256:4e5d2181b24dc3edb385827ffa2bb75da2160d07066eccb902f93d36e0233169"
+    },
+    {
+      "frame": 154,
+      "tick": 620,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c8dbd27a",
+      "sha256": "sha256:85b8b6044c07599d5fbbc12601461b42eb98510f576421a7e79f11d0b97e3bcc"
+    },
+    {
+      "frame": 155,
+      "tick": 624,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "fe455b69",
+      "sha256": "sha256:97ad70b6402ec34ce1c9aaca0029170f16b6029aef89c78ec97706aa0896c407"
+    },
+    {
+      "frame": 156,
+      "tick": 628,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "96e67c7b",
+      "sha256": "sha256:4cd315637662d8614fc1bed98651f5bf8d7a9b3ce0b3538dcba8126bed4bf3e8"
+    },
+    {
+      "frame": 157,
+      "tick": 632,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "270f1330",
+      "sha256": "sha256:f16b90e7eda1aca32c53a4d698a40f36290a1818575455efd99d346ceddce4df"
+    },
+    {
+      "frame": 158,
+      "tick": 636,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "62a5c2e4",
+      "sha256": "sha256:46e70a4e53b0844074264f4d23c07b4822ba1a870f9efc887f2baa94473d7886"
+    },
+    {
+      "frame": 159,
+      "tick": 640,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f88f164b",
+      "sha256": "sha256:eb66ea45f927fc0c169798ee8cb1aa3c2eec3ec1817f19f837677e8df306c786"
+    },
+    {
+      "frame": 160,
+      "tick": 644,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "453f39de",
+      "sha256": "sha256:181e8356cd1df6b6af2b59f5bdf4ede3a1bc0bb85776e1668073640198be2754"
+    },
+    {
+      "frame": 161,
+      "tick": 648,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8b37821e",
+      "sha256": "sha256:76826b259dc5182c1017aae7576ceeb8e5dcac9be64d507ade335ad8c3d3ba25"
+    },
+    {
+      "frame": 162,
+      "tick": 652,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "351a3e47",
+      "sha256": "sha256:c48df5b6af05c587a7471f29b99e6905cafdab07e2086b480cf19fdecf2d6837"
+    },
+    {
+      "frame": 163,
+      "tick": 656,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "3a5ff840",
+      "sha256": "sha256:f5976291847465e409ee7d8bfdf0e233693a52f461f4aa9aac2f087871ea7c92"
+    },
+    {
+      "frame": 164,
+      "tick": 660,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "4faf4bd9",
+      "sha256": "sha256:14a69342020b1eadad16b2066b7dd9bf28e3245eb993bd63ee2e0543321c47ad"
+    },
+    {
+      "frame": 165,
+      "tick": 664,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "d854fc19",
+      "sha256": "sha256:68d046d5ac5048cad2338469c41907ffd3dff69ab53e68edb2839e639baf049e"
+    },
+    {
+      "frame": 166,
+      "tick": 668,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "03d3095e",
+      "sha256": "sha256:164010d83ec325fd1804b25074c52bc9bcc1f6f509052712f7854bc9000eba65"
+    },
+    {
+      "frame": 167,
+      "tick": 672,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "91c225f6",
+      "sha256": "sha256:50a29a83118285140ae9a19f84a0cc48a04bf06c8709348c43b9f73e79fc766e"
+    },
+    {
+      "frame": 168,
+      "tick": 676,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "af5b1c99",
+      "sha256": "sha256:bb85b9398e543ce2c2b06150f2b63a6ea1c54a0b54f227e30c9f6a59f617fe2f"
+    },
+    {
+      "frame": 169,
+      "tick": 680,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "5c35ef94",
+      "sha256": "sha256:9612a046d6317b082218de5c06949392a94b63ccb1664ef6c94c5dda42e14b88"
+    },
+    {
+      "frame": 170,
+      "tick": 684,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "580ca51d",
+      "sha256": "sha256:faf51f74b7ac176054a2e47f39d54db57ee9b73d2ee8865a2d68bfc110be56fc"
+    },
+    {
+      "frame": 171,
+      "tick": 688,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "49eaa655",
+      "sha256": "sha256:642180e6cca43182702d7de3e54c6da887dd3d424449d297a0ebe0f9271384c1"
+    },
+    {
+      "frame": 172,
+      "tick": 692,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "8e1ae69c",
+      "sha256": "sha256:1ffc1e68dccc2649d1c7222c2873c49a0cf6e645ed7fa8fa5300ddab43d19c00"
+    },
+    {
+      "frame": 173,
+      "tick": 696,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "f0b128a0",
+      "sha256": "sha256:d71b506c0b0019e520392db9ba63afd87c4ba7642165e081936c1c409e999fcd"
+    },
+    {
+      "frame": 174,
+      "tick": 700,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "cb9e50f6",
+      "sha256": "sha256:4fcc2c42ad90afd11cc1636dff44ef043b5c533a48b32e5e88affd48338ce332"
+    },
+    {
+      "frame": 175,
+      "tick": 704,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "c8ceffac",
+      "sha256": "sha256:f1c8e192b33d6a8ce42f515c205c2219cbfa815a60bdeb008ab61cd03fb03d88"
+    },
+    {
+      "frame": 176,
+      "tick": 708,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "e3f90286",
+      "sha256": "sha256:fbeb68a43999652717be512a085ff58a49ad252ed4d95b6e9e7e8dfdb2a6bea2"
+    },
+    {
+      "frame": 177,
+      "tick": 712,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "7bf3fbfa",
+      "sha256": "sha256:57a41a65ac5cb0ed5042f89f7e5f6a7462a6633ab1257c112f6e29b4cddbb736"
+    },
+    {
+      "frame": 178,
+      "tick": 716,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "ad7ac507",
+      "sha256": "sha256:4fe379d103ad5e6ebe9a6467f5842b926143f3421114484690413b5b326c672a"
+    },
+    {
+      "frame": 179,
+      "tick": 720,
+      "blueHQ": 3200,
+      "redHQ": 3200,
+      "winner": null,
+      "worldHash": "589a8860",
+      "sha256": "sha256:f7529baf00a203aa8410f00c021546cb0b255818453e36ce22ad776265d8e1fb"
+    },
+    {
+      "frame": 180,
+      "tick": 724,
+      "blueHQ": 3200,
+      "redHQ": 3155,
+      "winner": null,
+      "worldHash": "125d6430",
+      "sha256": "sha256:afb9b5491f7603164bf2f9e3145f675bbc053a66514d520e08ea050177a6bb29"
+    },
+    {
+      "frame": 181,
+      "tick": 728,
+      "blueHQ": 3200,
+      "redHQ": 3115,
+      "winner": null,
+      "worldHash": "df848b20",
+      "sha256": "sha256:51f30fa85ae71a74b4e99090f7cf115b0aa181057e59c2972fff684d2d18f13a"
+    },
+    {
+      "frame": 182,
+      "tick": 732,
+      "blueHQ": 3200,
+      "redHQ": 3047,
+      "winner": null,
+      "worldHash": "29546550",
+      "sha256": "sha256:57f97587b51916cb105a09de93fe617c4a18274c0d02bb2f57f3f3ba1d703248"
+    },
+    {
+      "frame": 183,
+      "tick": 736,
+      "blueHQ": 3200,
+      "redHQ": 3002,
+      "winner": null,
+      "worldHash": "95d8abc4",
+      "sha256": "sha256:f0d6018e83b5677ff05223f1f57d0f701f0e9eca278c113a806924d90f2c3e19"
+    },
+    {
+      "frame": 184,
+      "tick": 740,
+      "blueHQ": 3200,
+      "redHQ": 2962,
+      "winner": null,
+      "worldHash": "c76b9277",
+      "sha256": "sha256:a7c4e0eabf2d62cf310586fec9798d42f63638d5f3f7d658ae0b6a36fb3249a0"
+    },
+    {
+      "frame": 185,
+      "tick": 744,
+      "blueHQ": 3200,
+      "redHQ": 2895,
+      "winner": null,
+      "worldHash": "8fc7e6d6",
+      "sha256": "sha256:2836365ffa782b3afe1962908b1a0d2c507c24d2ae086cb5cec6acb80cf7974d"
+    },
+    {
+      "frame": 186,
+      "tick": 748,
+      "blueHQ": 3200,
+      "redHQ": 2849,
+      "winner": null,
+      "worldHash": "dc2859e1",
+      "sha256": "sha256:8f0eed213ecba54cbc5307128751eb7fd689a10178b4e86d6c8c96ddac99e559"
+    },
+    {
+      "frame": 187,
+      "tick": 752,
+      "blueHQ": 3200,
+      "redHQ": 2810,
+      "winner": null,
+      "worldHash": "03d8518c",
+      "sha256": "sha256:8f9f39b55f02072933a75b1580196c9a9dcc24135d471197be0f9be7349bb2f6"
+    },
+    {
+      "frame": 188,
+      "tick": 756,
+      "blueHQ": 3200,
+      "redHQ": 2742,
+      "winner": null,
+      "worldHash": "b7b1b778",
+      "sha256": "sha256:f303876906c2d3f07319df136bb2a9db718ee6e1c2d59ee080a24965ee2fd6bc"
+    },
+    {
+      "frame": 189,
+      "tick": 760,
+      "blueHQ": 3200,
+      "redHQ": 2696,
+      "winner": null,
+      "worldHash": "e48c15f2",
+      "sha256": "sha256:0925dfccc3dcdaf548e3e399d511c3fb2aa695969e26eacf9d4b18da82b16940"
+    },
+    {
+      "frame": 190,
+      "tick": 764,
+      "blueHQ": 3200,
+      "redHQ": 2675,
+      "winner": null,
+      "worldHash": "8453e269",
+      "sha256": "sha256:f25506385eaf8be92141c1988dfbad86711d278355091c57478001405341ce79"
+    },
+    {
+      "frame": 191,
+      "tick": 768,
+      "blueHQ": 3200,
+      "redHQ": 2635,
+      "winner": null,
+      "worldHash": "90b64d3c",
+      "sha256": "sha256:66536112e98f71e64943724230c6f832c68fba1690a96a74bec2c8ca4d2e6ca6"
+    },
+    {
+      "frame": 192,
+      "tick": 772,
+      "blueHQ": 3200,
+      "redHQ": 2635,
+      "winner": null,
+      "worldHash": "385e1909",
+      "sha256": "sha256:27594a5c50827a270ef6445173f9d45818c30d9479fed3139f418082bd56c136"
+    },
+    {
+      "frame": 193,
+      "tick": 776,
+      "blueHQ": 3200,
+      "redHQ": 2635,
+      "winner": null,
+      "worldHash": "37c31e1b",
+      "sha256": "sha256:d1767d7fe84b0d2a348e7b79c9b7054c7d2060fc8d3c9ffcacd84ef5e70329bb"
+    },
+    {
+      "frame": 194,
+      "tick": 780,
+      "blueHQ": 3200,
+      "redHQ": 2635,
+      "winner": null,
+      "worldHash": "d20eb378",
+      "sha256": "sha256:d962ff5a0c6ae80f5dface42b1a9b331a2d68420a2cff05de67b810dd49808bf"
+    },
+    {
+      "frame": 195,
+      "tick": 784,
+      "blueHQ": 3200,
+      "redHQ": 2635,
+      "winner": null,
+      "worldHash": "de18047b",
+      "sha256": "sha256:7db04b01d95bd2e087b3bd114a8b4383bb06447bf3a48ba191c192efecc9f702"
+    },
+    {
+      "frame": 196,
+      "tick": 788,
+      "blueHQ": 3200,
+      "redHQ": 2590,
+      "winner": null,
+      "worldHash": "b5d341e1",
+      "sha256": "sha256:d3e5e953c9c504978fa87867c6f5528a8dd431a6fe0eacb73e8175a42f92d3cd"
+    },
+    {
+      "frame": 197,
+      "tick": 792,
+      "blueHQ": 3200,
+      "redHQ": 2541,
+      "winner": null,
+      "worldHash": "2ed7736b",
+      "sha256": "sha256:d5598802bbd875869bbc28041c89100ccf5707cda965c6e4531efd87781c26cf"
+    },
+    {
+      "frame": 198,
+      "tick": 796,
+      "blueHQ": 3200,
+      "redHQ": 2493,
+      "winner": null,
+      "worldHash": "0d0a7940",
+      "sha256": "sha256:cdf6a740b3803e476c2cbcd1b1cffe5bcfb76452184ac9e06bc172248066f348"
+    },
+    {
+      "frame": 199,
+      "tick": 800,
+      "blueHQ": 3200,
+      "redHQ": 2438,
+      "winner": null,
+      "worldHash": "4aaad549",
+      "sha256": "sha256:40b41833de753564ebe0947325a9f90cb881235820751418c479594937516dc2"
+    },
+    {
+      "frame": 200,
+      "tick": 804,
+      "blueHQ": 3200,
+      "redHQ": 2388,
+      "winner": null,
+      "worldHash": "db482f3d",
+      "sha256": "sha256:bb2f36aa21634ae23dd1d315d4ec27be6f568115d3ac6c92aa26f1984560b26e"
+    },
+    {
+      "frame": 201,
+      "tick": 808,
+      "blueHQ": 3200,
+      "redHQ": 2340,
+      "winner": null,
+      "worldHash": "5b99e7df",
+      "sha256": "sha256:c804e4ee2f006cb13dd27eefd324d8e854fedf9fdc48cc2ff6edcd553d9eab00"
+    },
+    {
+      "frame": 202,
+      "tick": 812,
+      "blueHQ": 3200,
+      "redHQ": 2285,
+      "winner": null,
+      "worldHash": "4ffb9519",
+      "sha256": "sha256:f47d64b3a1138743bfd31f2716040c2f7242d987b83f348ac7a6a443476288e2"
+    },
+    {
+      "frame": 203,
+      "tick": 816,
+      "blueHQ": 3200,
+      "redHQ": 2236,
+      "winner": null,
+      "worldHash": "950c333c",
+      "sha256": "sha256:22e54d641f2a57c12341faa6b51d52abfd4e0c6cdab4072d834e66d422664146"
+    },
+    {
+      "frame": 204,
+      "tick": 820,
+      "blueHQ": 3200,
+      "redHQ": 2188,
+      "winner": null,
+      "worldHash": "c7c0d8e6",
+      "sha256": "sha256:f74a89a4cda0921325307583254a891cc490654458193e4c26afa715e0beab4f"
+    },
+    {
+      "frame": 205,
+      "tick": 824,
+      "blueHQ": 3200,
+      "redHQ": 2132,
+      "winner": null,
+      "worldHash": "4856273c",
+      "sha256": "sha256:6e2870a085e33a023e42e686f0310c8ed9e34829ce16c001898356591c0390a3"
+    },
+    {
+      "frame": 206,
+      "tick": 828,
+      "blueHQ": 3200,
+      "redHQ": 2095,
+      "winner": null,
+      "worldHash": "11426819",
+      "sha256": "sha256:8b89885a50d023c42abe089fbca17fef21633d8c38a8df146d4eded6ccf0207a"
+    },
+    {
+      "frame": 207,
+      "tick": 832,
+      "blueHQ": 3200,
+      "redHQ": 2060,
+      "winner": null,
+      "worldHash": "632ba768",
+      "sha256": "sha256:d4a8900810ab5145e2cd2a1b407bb877ac214e014e986dcc93ab8a1281019761"
+    },
+    {
+      "frame": 208,
+      "tick": 836,
+      "blueHQ": 3200,
+      "redHQ": 2004,
+      "winner": null,
+      "worldHash": "181e8a96",
+      "sha256": "sha256:9fb4dce6f483614620d7294c63c2244e6318d34e10841c5b0349ea52a6206e26"
+    },
+    {
+      "frame": 209,
+      "tick": 840,
+      "blueHQ": 3200,
+      "redHQ": 1967,
+      "winner": null,
+      "worldHash": "4089293c",
+      "sha256": "sha256:59bbe98a6f79c5b546198622d12b5b395e0ec9fef51d37960a3480a032542874"
+    },
+    {
+      "frame": 210,
+      "tick": 844,
+      "blueHQ": 3200,
+      "redHQ": 1932,
+      "winner": null,
+      "worldHash": "58d0cbb7",
+      "sha256": "sha256:1c7cc6673fe1031ad2a780003be54cf8ddc1adca76e96c9bb64723b291704ade"
+    },
+    {
+      "frame": 211,
+      "tick": 848,
+      "blueHQ": 3200,
+      "redHQ": 1877,
+      "winner": null,
+      "worldHash": "4069c4b0",
+      "sha256": "sha256:9d78cd2640fc6c41aa5dc470e6079ddde912884e84290a77daf71c84538b4020"
+    },
+    {
+      "frame": 212,
+      "tick": 852,
+      "blueHQ": 3200,
+      "redHQ": 1840,
+      "winner": null,
+      "worldHash": "da4fd29a",
+      "sha256": "sha256:3616d1145ebf532f5bed53954c8992496fc8f490aaf2c564511eb09c938ae5c6"
+    },
+    {
+      "frame": 213,
+      "tick": 856,
+      "blueHQ": 3200,
+      "redHQ": 1804,
+      "winner": null,
+      "worldHash": "8c1bd959",
+      "sha256": "sha256:47355c0374a396f200ceaa1df98536aff871052e35575d9b6d72c2646bcf5dae"
+    },
+    {
+      "frame": 214,
+      "tick": 860,
+      "blueHQ": 3200,
+      "redHQ": 1749,
+      "winner": null,
+      "worldHash": "6b1bb133",
+      "sha256": "sha256:4411f8249e7de979a91ce3757da79b17e77793b5d7403a4bd8d9eac65fc40758"
+    },
+    {
+      "frame": 215,
+      "tick": 864,
+      "blueHQ": 3200,
+      "redHQ": 1712,
+      "winner": null,
+      "worldHash": "7cce6a4a",
+      "sha256": "sha256:88c8ae4a803bf8f44090e3db72c1ef33c7aaef99ceeace5882731377f3aec5a8"
+    },
+    {
+      "frame": 216,
+      "tick": 868,
+      "blueHQ": 3200,
+      "redHQ": 1676,
+      "winner": null,
+      "worldHash": "4a524007",
+      "sha256": "sha256:ddbccc2dcb41475c948d3cf1dcbd5dde689845555f919d7ddff0a4a2c6b1a92f"
+    },
+    {
+      "frame": 217,
+      "tick": 872,
+      "blueHQ": 3200,
+      "redHQ": 1621,
+      "winner": null,
+      "worldHash": "4edd3bf8",
+      "sha256": "sha256:83a13768a89ee30fde993edc57bedf316e3bd151ae8c4140af954bbd84f3e9df"
+    },
+    {
+      "frame": 218,
+      "tick": 876,
+      "blueHQ": 3200,
+      "redHQ": 1584,
+      "winner": null,
+      "worldHash": "01032fd1",
+      "sha256": "sha256:ef7eb741abd00da0df613695e2541ea30a6dfa5a295607c4a9319823eb4d2fe3"
+    },
+    {
+      "frame": 219,
+      "tick": 880,
+      "blueHQ": 3200,
+      "redHQ": 1548,
+      "winner": null,
+      "worldHash": "d22cee85",
+      "sha256": "sha256:77214f589ebb8f10120fe96b831eb618700564b6d38c81301dd37ed58186f4d0"
+    },
+    {
+      "frame": 220,
+      "tick": 884,
+      "blueHQ": 3200,
+      "redHQ": 1493,
+      "winner": null,
+      "worldHash": "7a02072b",
+      "sha256": "sha256:22deb386c8c1a2a2a0da332ae5ec25af516e0e5d60e66c54f72cd2271537a265"
+    },
+    {
+      "frame": 221,
+      "tick": 888,
+      "blueHQ": 3200,
+      "redHQ": 1456,
+      "winner": null,
+      "worldHash": "b8549e1d",
+      "sha256": "sha256:fa76520e26803e7fcddfd019a4c2fd756768feb9a4f97392942bfda9312f6dfa"
+    },
+    {
+      "frame": 222,
+      "tick": 892,
+      "blueHQ": 3200,
+      "redHQ": 1421,
+      "winner": null,
+      "worldHash": "939f2ee4",
+      "sha256": "sha256:e33b5251c2f72e9dc6d593ff1f86a3852ad6e9002a9361b3a7e8548f530640bf"
+    },
+    {
+      "frame": 223,
+      "tick": 896,
+      "blueHQ": 3200,
+      "redHQ": 1365,
+      "winner": null,
+      "worldHash": "39f264b3",
+      "sha256": "sha256:640719de562cb63d1db11241cbe1bb6379946bdedbc97708ac8e9378100fae9c"
+    },
+    {
+      "frame": 224,
+      "tick": 900,
+      "blueHQ": 3200,
+      "redHQ": 1328,
+      "winner": null,
+      "worldHash": "d4bdcf67",
+      "sha256": "sha256:1b9b0b623c6371bcfe31ddd3df65d063f524ca218a6891f59b4528feb18b0284"
+    },
+    {
+      "frame": 225,
+      "tick": 904,
+      "blueHQ": 3200,
+      "redHQ": 1293,
+      "winner": null,
+      "worldHash": "019bdb9e",
+      "sha256": "sha256:e99a24040316203d5335d88dedf7bbfcbcd34a56f194c8ec7969149c75de226d"
+    },
+    {
+      "frame": 226,
+      "tick": 908,
+      "blueHQ": 3200,
+      "redHQ": 1237,
+      "winner": null,
+      "worldHash": "36ca2ac6",
+      "sha256": "sha256:838e895cc457c29c49cc2a17a0916269d301279dd4ebcadf7fb55651d1d79ebb"
+    },
+    {
+      "frame": 227,
+      "tick": 912,
+      "blueHQ": 3200,
+      "redHQ": 1200,
+      "winner": null,
+      "worldHash": "665a0b41",
+      "sha256": "sha256:7feb4e595c28959d312d4b167a736e08a126d4f868297d060ce9277f4dabae39"
+    },
+    {
+      "frame": 228,
+      "tick": 916,
+      "blueHQ": 3200,
+      "redHQ": 1165,
+      "winner": null,
+      "worldHash": "cb910289",
+      "sha256": "sha256:d784e632ff9929e25ba7530a6b0bc69589081dc38ba85267cd1538073ae36ec5"
+    },
+    {
+      "frame": 229,
+      "tick": 920,
+      "blueHQ": 3200,
+      "redHQ": 1109,
+      "winner": null,
+      "worldHash": "e79f60a5",
+      "sha256": "sha256:6963cc3dca7b6e6941dfc7c8506ce62bca4e5090306f2cde51071104244a9401"
+    },
+    {
+      "frame": 230,
+      "tick": 924,
+      "blueHQ": 3200,
+      "redHQ": 1073,
+      "winner": null,
+      "worldHash": "3b5e8e57",
+      "sha256": "sha256:4cd5c8a5075affac1f3c7703a37d229c4efb3f47383422b47714d1c02e36bf74"
+    },
+    {
+      "frame": 231,
+      "tick": 928,
+      "blueHQ": 3200,
+      "redHQ": 1037,
+      "winner": null,
+      "worldHash": "b525e9bd",
+      "sha256": "sha256:2e23172a404a7466a6e12827532be0e44f35d0dbd9371c152b3975135c480c5c"
+    },
+    {
+      "frame": 232,
+      "tick": 932,
+      "blueHQ": 3200,
+      "redHQ": 982,
+      "winner": null,
+      "worldHash": "083f0cbc",
+      "sha256": "sha256:ea9e18a560b412d9e64662cdbb46c9a11bcbb023f4d07f252bfdc727ac3e1493"
+    },
+    {
+      "frame": 233,
+      "tick": 936,
+      "blueHQ": 3200,
+      "redHQ": 945,
+      "winner": null,
+      "worldHash": "e9bd0b5a",
+      "sha256": "sha256:371e647b77081e3b0867aec2feebe454f644ded38f8f082d4c7eaf18434d4b47"
+    },
+    {
+      "frame": 234,
+      "tick": 940,
+      "blueHQ": 3200,
+      "redHQ": 909,
+      "winner": null,
+      "worldHash": "9d27a6b2",
+      "sha256": "sha256:678a25be948e44b84652d0f4c71c4c040ff32935b18f089db876385ce973e648"
+    },
+    {
+      "frame": 235,
+      "tick": 944,
+      "blueHQ": 3200,
+      "redHQ": 854,
+      "winner": null,
+      "worldHash": "ee169744",
+      "sha256": "sha256:adfeeaf659307de753a3888a977ce8f43fc45ba2f9b771df6689cdf36370e9a9"
+    },
+    {
+      "frame": 236,
+      "tick": 948,
+      "blueHQ": 3200,
+      "redHQ": 817,
+      "winner": null,
+      "worldHash": "bab419e8",
+      "sha256": "sha256:5cbe9b550890c32c8d63950bf85e066740a4c31b037aa0c805b0b1d65fae6844"
+    },
+    {
+      "frame": 237,
+      "tick": 952,
+      "blueHQ": 3200,
+      "redHQ": 781,
+      "winner": null,
+      "worldHash": "0d1654fa",
+      "sha256": "sha256:68b35088c1be618835f12ccfa194222f29163b1da6938dd40e0ff74cf634313b"
+    },
+    {
+      "frame": 238,
+      "tick": 956,
+      "blueHQ": 3200,
+      "redHQ": 726,
+      "winner": null,
+      "worldHash": "5ec3c99f",
+      "sha256": "sha256:ddf042db458af67075dde28b2bb767c7cb91d7e6fb66cb47f534b56ab861697f"
+    },
+    {
+      "frame": 239,
+      "tick": 960,
+      "blueHQ": 3200,
+      "redHQ": 689,
+      "winner": null,
+      "worldHash": "b845b104",
+      "sha256": "sha256:092c8d5793b17cc21ccbfe966aaf40727bbcfaabf28ba3d8c2d67b3acd061947"
+    },
+    {
+      "frame": 240,
+      "tick": 964,
+      "blueHQ": 3200,
+      "redHQ": 653,
+      "winner": null,
+      "worldHash": "2351fa8d",
+      "sha256": "sha256:971a3f36d4601d241fd1845c596eb09875011e8944fa3320632c2928a05f1dbb"
+    },
+    {
+      "frame": 241,
+      "tick": 968,
+      "blueHQ": 3200,
+      "redHQ": 598,
+      "winner": null,
+      "worldHash": "3267bf8c",
+      "sha256": "sha256:cf8d63a128da37835597b22da7807b8fad762650380b2202378c365b19ebaa77"
+    },
+    {
+      "frame": 242,
+      "tick": 972,
+      "blueHQ": 3200,
+      "redHQ": 561,
+      "winner": null,
+      "worldHash": "9b472379",
+      "sha256": "sha256:c2d3d6f2b1032a8b3ac81980d1a4e13de40efa493ba836aaf995ed87ec02e98f"
+    },
+    {
+      "frame": 243,
+      "tick": 976,
+      "blueHQ": 3200,
+      "redHQ": 526,
+      "winner": null,
+      "worldHash": "ed0bb1db",
+      "sha256": "sha256:b49d11ee2124e47fdaf2c9a85156a3080e4fc1f40262c67e134deb20191cc3e9"
+    },
+    {
+      "frame": 244,
+      "tick": 980,
+      "blueHQ": 3200,
+      "redHQ": 470,
+      "winner": null,
+      "worldHash": "1fa722f8",
+      "sha256": "sha256:92429351b5ab05122f19e11920fe147c92305cad4d92d704085b305eaf5132c7"
+    },
+    {
+      "frame": 245,
+      "tick": 984,
+      "blueHQ": 3200,
+      "redHQ": 433,
+      "winner": null,
+      "worldHash": "1564914f",
+      "sha256": "sha256:6912f0bd07074472135b0fd5656765f8313dab6053290a667b441266d6ceba8b"
+    },
+    {
+      "frame": 246,
+      "tick": 988,
+      "blueHQ": 3200,
+      "redHQ": 398,
+      "winner": null,
+      "worldHash": "b5807de5",
+      "sha256": "sha256:43b447ace5fd42c479ef7828eafbf496a69a49a8ce0b480aba530f518a44ddf0"
+    },
+    {
+      "frame": 247,
+      "tick": 992,
+      "blueHQ": 3200,
+      "redHQ": 342,
+      "winner": null,
+      "worldHash": "42acf5bc",
+      "sha256": "sha256:4de476839d6e99efe93093a37b30bcee368a28a2944e4cf3b55250dea5cd1745"
+    },
+    {
+      "frame": 248,
+      "tick": 996,
+      "blueHQ": 3200,
+      "redHQ": 306,
+      "winner": null,
+      "worldHash": "99c9808a",
+      "sha256": "sha256:c10c90265b13bfa4f583e1951983fff4cc66eb25f73316d41abf838a47f61701"
+    },
+    {
+      "frame": 249,
+      "tick": 1000,
+      "blueHQ": 3200,
+      "redHQ": 270,
+      "winner": null,
+      "worldHash": "14da88b5",
+      "sha256": "sha256:aef785588792c4a777089f7edaff85ab2db231130f4e162367b9f72546b26b73"
+    },
+    {
+      "frame": 250,
+      "tick": 1004,
+      "blueHQ": 3200,
+      "redHQ": 215,
+      "winner": null,
+      "worldHash": "15b21347",
+      "sha256": "sha256:b8d07eafc8414b60c0e3eade6159f26bb87edf829de206761c30ff81ff748ffa"
+    },
+    {
+      "frame": 251,
+      "tick": 1008,
+      "blueHQ": 3200,
+      "redHQ": 178,
+      "winner": null,
+      "worldHash": "c4275f90",
+      "sha256": "sha256:5fc7370c4650a63967973f694c6344a246b4e7a0fd929c1409b2f21591b7aa2c"
+    },
+    {
+      "frame": 252,
+      "tick": 1012,
+      "blueHQ": 3200,
+      "redHQ": 142,
+      "winner": null,
+      "worldHash": "efe7f167",
+      "sha256": "sha256:fe29d5b3c4a01fa9a83a9a30e2e35476b77efb715adf78bfba1c85e788761e7c"
+    },
+    {
+      "frame": 253,
+      "tick": 1016,
+      "blueHQ": 3200,
+      "redHQ": 87,
+      "winner": null,
+      "worldHash": "ee23ed37",
+      "sha256": "sha256:0af2c5176a4908c8b15f5577cb855305d7e9b40d7078ba8891d15b3e4cab84c0"
+    },
+    {
+      "frame": 254,
+      "tick": 1020,
+      "blueHQ": 3200,
+      "redHQ": 50,
+      "winner": null,
+      "worldHash": "c4464ab8",
+      "sha256": "sha256:38f0759205eef9a4f2879fe0d6cc41e3580ecefec22165fcd8de4f8d5aed63bb"
+    },
+    {
+      "frame": 255,
+      "tick": 1024,
+      "blueHQ": 3200,
+      "redHQ": 14,
+      "winner": null,
+      "worldHash": "cdf6c2d5",
+      "sha256": "sha256:c903b13539f643d5ffe3698ee0744c2dee5d814b616c58278150b0b8ad3b2a35"
+    },
+    {
+      "frame": 256,
+      "tick": 1026,
+      "blueHQ": 3200,
+      "redHQ": 0,
+      "winner": "blue",
+      "worldHash": "18b37fc3",
+      "sha256": "sha256:b2e853e8f55520d18d494d0e341bc411f02757e392be13645e86bc5aeec67063"
+    }
+  ],
+  "decoded_samples": [
+    {
+      "frame_index": 0,
+      "path": "/private/tmp/otb-wave77.cI55kf00/public/vid_roguelike_td/tmp/inspect/battle-drones-riverlands/decoded_000000.png",
+      "sha256": "sha256:2e31b8015a4a8e32b7c5cd013a9645683b91fa597e6b50bbdecdc0ab1ce6d08f"
+    },
+    {
+      "frame_index": 128,
+      "path": "/private/tmp/otb-wave77.cI55kf00/public/vid_roguelike_td/tmp/inspect/battle-drones-riverlands/decoded_000128.png",
+      "sha256": "sha256:adfb423c1ff474c09db91dc500182a58b00109c4a431ef28ed03f69746b4ec1c"
+    },
+    {
+      "frame_index": 256,
+      "path": "/private/tmp/otb-wave77.cI55kf00/public/vid_roguelike_td/tmp/inspect/battle-drones-riverlands/decoded_000256.png",
+      "sha256": "sha256:46854e4a6b00b9812d26fd7219501067301f432744911ee5f1b8d26c1a6ee150"
+    }
+  ],
+  "tools": {
+    "ffmpeg": "ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.1 Copyright (c) 2007-2025 the FFmpeg developers",
+    "browser": "161.0.8219.4",
+    "node": null
+  }
+}
