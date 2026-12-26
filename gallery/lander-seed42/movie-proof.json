@@ -1,0 +1,78 @@
+{
+  "id": "lander-seed42",
+  "game_id": "ext_js_asteroidal_lander",
+  "run_file": "submissions/runs/ext_js_asteroidal_lander_tas_fuel_opt_seed42.json",
+  "run_sha256": "sha256:acc1b2f28255a9c4da2fc679038aee0c487d0695ea4797e116794c1184234e5b",
+  "determinism_hash": "sha256:26cf5519cb87e50e09eb9ed50fc272901b56ec78f6a47a512bc31acdc778735d",
+  "observed_hash": "sha256:26cf5519cb87e50e09eb9ed50fc272901b56ec78f6a47a512bc31acdc778735d",
+  "upstream_repo": "https://github.com/benburrill/asteroidal-lander",
+  "pinned_commit": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_esm",
+  "renderer": "Original asteroidal-lander ES modules (src/asteroid.js, src/ship.js, src/starfield.js, src/engine/camera.js, src/main.js HUD & minimap) with seeded 2D noise importmap matching adapter.mjs",
+  "viewport": [
+    1280,
+    720
+  ],
+  "stride_ticks": 4,
+  "source_frames": 599,
+  "opening_hold_frames": 15,
+  "ending_hold_frames": 45,
+  "sim_summary": {
+    "ticks": 2391,
+    "outcome": "landed_cool_spot",
+    "fuel_remaining_pct": 61.3444,
+    "final_pos": [
+      1351.9361,
+      -4009.3379
+    ],
+    "final_speed": 1.498e-05
+  },
+  "dual_pass": {
+    "frame_count": 659,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:935d00b012e524c182547082b3e127faede16865249ff2820f36a7cc99ad823a",
+    "first_frame_sha256": "sha256:2e912e872510c39c3b6effac0db94b101c1f96adec0aa9100f856601eacda6aa",
+    "mid_frame_sha256": "sha256:406d03cf36acbabb4f40fa772fee84fcd2e43ece335a6c52796371275f6fd880",
+    "last_frame_sha256": "sha256:186e1001442be29ed0684a6173396a6f8b21ddc267f30d523251b2ff4f2a1d6a"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 12,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 12,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/lander-seed42/lander-seed42.mp4",
+    "bytes": 2060444,
+    "frames": 659,
+    "fps": 30.0,
+    "duration_s": 21.966667,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 20,
+    "source_dimensions": [
+      1280,
+      720
+    ],
+    "sha256": "sha256:0ce33114a33b57b47a426cd79e132cd3165966737a4645f9001585a6ef0adf1d"
+  },
+  "qc_frames": [
+    "work/qc_frames/lander-seed42/start.png",
+    "work/qc_frames/lander-seed42/mid.png",
+    "work/qc_frames/lander-seed42/end.png"
+  ],
+  "movie_text": "30 fps（2 倍速回放原 60 Hz 全程，每 4 步实录 1 帧并完整包含第 0 帧入轨与第 2,391 帧 160 号冷却平台零损伤着陆），原生 1280×720 Canvas 场景、动态相机缩放、星空背景、小地图与燃料/高度/速度仪表，余油 61.34%。起手定格 15 帧（0.50 秒）、着陆定格 45 帧（1.50 秒），总计 659 帧（21.97 秒），无音轨。两轮独立离线无头 Chromium 实跑逐字节一致且精确匹配榜单哈希。"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "dungeon",
+  "game_id": "ext_js_gauntlet_hard",
+  "run_file": "submissions/runs/ext_js_gauntlet_hard_scripted_bfs_combat_seed42.json",
+  "run_sha256": "sha256:fe78ce852d2a44c11958a292571e872aceb50d33f25fbcaa66191636669ddbbc",
+  "determinism_hash": "sha256:4fd937648c13b9172cf80ec8469567ebef536808b2900ebba9e28b1ff62a1acd",
+  "observed_hash": "sha256:4fd937648c13b9172cf80ec8469567ebef536808b2900ebba9e28b1ff62a1acd",
+  "upstream_repo": "https://github.com/jakesgordon/javascript-gauntlet",
+  "pinned_commit": "2f9020dc642ba3bf98fd20a5251bed5c9d84d924",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass",
+  "renderer": "Original javascript-gauntlet index.html + js/vendor.js + js/game.js + js/gauntlet.js + images/* + levels/level1.png (#canvas 768x768)",
+  "viewport": [
+    768,
+    768
+  ],
+  "stride_ticks": 24,
+  "source_frames": 439,
+  "opening_hold_frames": 12,
+  "ending_hold_frames": 36,
+  "sim_summary": {
+    "frame": 10472,
+    "fsm": "lost",
+    "score": 1390,
+    "health": 0,
+    "dead": true,
+    "monsters": 135,
+    "generators": 5
+  },
+  "dual_pass": {
+    "frame_count": 487,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:09495ac4b90437aaef9a775a3c0caafbc3b0030ef11702b06f324f8fb8649bd7",
+    "first_frame_sha256": "sha256:9a36ac468d464da0cac7b56e4a24601ebc10189400a36c9ab7448a0209789bb6",
+    "mid_frame_sha256": "sha256:538504c0f032251c027bfbcbc811fd6af922177b2b5c0bf751b912fc32c6f584",
+    "last_frame_sha256": "sha256:cddecff731bc38dcff9d461be2d9075a4bcd7b144eb1d5c1cafa812115859c3d"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 15,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 15,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/dungeon/dungeon.mp4",
+    "bytes": 2699912,
+    "frames": 487,
+    "fps": 24.0,
+    "duration_s": 20.291667,
+    "width": 768,
+    "height": 768,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 22,
+    "source_dimensions": [
+      768,
+      768
+    ],
+    "sha256": "sha256:03bf3f1f86a0fdf7e2b2d53001149f0d07ec5a21343a642479e9dfec43f2646c"
+  },
+  "qc_frames": [
+    "work/qc_frames/dungeon/start.png",
+    "work/qc_frames/dungeon/mid.png",
+    "work/qc_frames/dungeon/end.png"
+  ],
+  "movie_text": "24 fps（9.6 倍速覆盖原版 60 Hz Dungeon One 战士全程 10,472 步，每 24 步实录 1 帧并完整包含开局与第 10,472 帧终局画面），原生 768×768 Canvas 精灵与地牢瓦片渲染，最终得分 1390。起手定格 12 帧（0.50 秒）、终局定格 36 帧（1.50 秒），总计 487 帧（20.29 秒），无音轨。两轮独立离线无头 Chromium 实跑逐字节一致且精确匹配榜单哈希。"
+}

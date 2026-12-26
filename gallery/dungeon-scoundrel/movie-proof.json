@@ -1,0 +1,78 @@
+{
+  "id": "dungeon-scoundrel",
+  "game_id": "ext_js_dungeonscoundrel",
+  "run_file": "submissions/runs/ext_js_dungeonscoundrel_classic_hard_tactical_scoundrel_seed42.json",
+  "run_sha256": "sha256:15652dc71b7d33e5e21736b35cad6945be40d2326f34b0462fbfc0547d4117dd",
+  "determinism_hash": "sha256:349c15e8a2ebd50dea9f1ebd532dce4ab4c36e944de5927d90086e1392b6f10e",
+  "observed_hash": "sha256:349c15e8a2ebd50dea9f1ebd532dce4ab4c36e944de5927d90086e1392b6f10e",
+  "upstream_repo": "https://github.com/ehgzao/DungeonScoundrel",
+  "pinned_commit": "ea1642b5b0e094d887abc5e5508c24969ca23cc0",
+  "submission_commit_sha": "ea1642b5b0e094d887abc5e55015699a46e05f37c",
+  "assisted_evidence_preserved": true,
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_assisted",
+  "renderer": "DungeonScoundrel v1.8.3 unmodified public/ UI & game-combat.js DOM clicks (steps 6 & 18 adapter avoidRoom preserved)",
+  "viewport": [
+    1200,
+    976
+  ],
+  "source_steps": 21,
+  "opening_hold_frames": 2,
+  "ending_hold_frames": 5,
+  "final_score": 373,
+  "final_hp": -3,
+  "end_reason": "death",
+  "dual_pass": {
+    "frame_count": 28,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:2472f10555fded6367f9ffb435ee601ac5b9f05bbaa15daadaa202b28c111420",
+    "first_frame_sha256": "sha256:8c985a5f3d9273d76eda1aa6b5fd07f3df91bfa2852b71aecbfc8bb5a2d030e4",
+    "mid_frame_sha256": "sha256:2749937ff79d58404235e7eaad59c06876c6e9f0016868e530b6119c4a12d4d8",
+    "last_frame_sha256": "sha256:eb36af459fd526b5ec62b1efdb71b82868e9fd40a0614cb761a12c62aa4de558"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 43,
+      "foreign_aborted": [
+        "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@700;900&family=MedievalSharp&display=swap",
+        "https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"
+      ],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 43,
+      "foreign_aborted": [
+        "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@700;900&family=MedievalSharp&display=swap",
+        "https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"
+      ],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/dungeon-scoundrel/dungeon-scoundrel.mp4",
+    "bytes": 459505,
+    "frames": 28,
+    "fps": 2.0,
+    "duration_s": 14.0,
+    "width": 1200,
+    "height": 976,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 20,
+    "source_dimensions": [
+      1200,
+      976
+    ],
+    "sha256": "sha256:c55ffb061314db6211744c8041e133384394110fe20ef856b3a6c71395436ef9"
+  },
+  "qc_frames": [
+    "work/qc_frames/dungeon-scoundrel/start.png",
+    "work/qc_frames/dungeon-scoundrel/mid.png",
+    "work/qc_frames/dungeon-scoundrel/end.png"
+  ],
+  "movie_text": "2 fps，完整逐手覆盖原版 DungeonScoundrel v1.8.3 Classic Hard（种子 42）从第 0 步开局发牌至第 20 步败于 8♠ 怪物（HP -3/20、373 分）的全部 21 个原生桌面画面，起手额外定格 2 帧、终局结算界面额外定格 5 帧，总计 28 帧（14.00 秒），无音轨。保留榜单既有 assisted 证据口径（第 6、18 步回避由适配器执行，复跑源码固定于 ea1642b5b0e0）。两轮离线无头 Chromium 实跑逐字节一致。"
+}

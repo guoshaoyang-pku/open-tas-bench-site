@@ -1,0 +1,93 @@
+{
+  "id": "ink-fill",
+  "game_id": "ext_ink_fill",
+  "run_file": "submissions/runs/ext_ink_fill_boss_final_greedy_1ply_heuristic.json",
+  "run_sha256": "sha256:3beb79d6e6d020dd3a29a521344a15ed4e4d334e2ca9901a2147d8f06480f31c",
+  "determinism_hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20",
+  "observed_hash": "sha256:ba1f43dbebe6918f99a0c199544eb65f7b3dafae40383636c852e39b4c66da20",
+  "upstream_repo": "https://github.com/simpleusername96/ink-fill",
+  "pinned_commit": "9ac8f362e4cf9a2b215fae2e80adfe26bbecb7e7",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass",
+  "renderer": "Original ink-fill index.html (PLAIN_VISUALS=true, stage 51 boss-final, 120 Hz fixed frame loop, HUD + victory result panel)",
+  "viewport": [
+    1100,
+    740
+  ],
+  "source_frames": 548,
+  "opening_hold_frames": 15,
+  "ending_hold_frames": 45,
+  "sim_summary": {
+    "result": "win",
+    "shots": 5,
+    "lives": 3,
+    "inkCount": 31744,
+    "wetCount": 0,
+    "playable": 31744,
+    "blade": 0,
+    "ball": {
+      "x": 142.5861526482907,
+      "y": 503.99999,
+      "vx": 0,
+      "vy": 0
+    },
+    "enemies": [],
+    "orbs": [
+      {
+        "kind": "ink",
+        "x": 196,
+        "y": 372
+      }
+    ],
+    "totalFrames": 1881,
+    "eventsCount": 51,
+    "panelKind": "result"
+  },
+  "dual_pass": {
+    "frame_count": 608,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:dadd70ab2175b90070e031c93dd8ca1786dbf63a472ba76166216df3c4ff37d3",
+    "first_frame_sha256": "sha256:d88749099d92e980406b6520738687cb930d1d6da56972308be3b012c9f16d9d",
+    "mid_frame_sha256": "sha256:1328acdc3335b1a278871cc4979c51ac93ecc039206b4796ff18d1e4731bba10",
+    "last_frame_sha256": "sha256:4687c45f0987107292a2394cf8a7791c50b0a6165c46b43f00b9fac6f3742a92"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 1,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 1,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/ink-fill/ink-fill.mp4",
+    "bytes": 441035,
+    "frames": 608,
+    "fps": 30.0,
+    "duration_s": 20.266667,
+    "width": 1100,
+    "height": 740,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 20,
+    "source_dimensions": [
+      1100,
+      740
+    ],
+    "sha256": "sha256:546ce26697459f22da1c2ce8f982c1fe12aa978314c4fc7e9ce00ab87d748702"
+  },
+  "qc_frames": [
+    "work/qc_frames/ink-fill/start.png",
+    "work/qc_frames/ink-fill/mid.png",
+    "work/qc_frames/ink-fill/end.png"
+  ],
+  "movie_text": "30 fps（按原版 120 Hz 每 4 步实录 1 帧，保留原版命中停顿与墨水晕染特效），完整覆盖终局首领关 boss-final 全程 5 杆共 1,881 物理步直至 100% 覆盖三星通关结算界面，起手定格 15 帧（0.50 秒）、通关结算定格 45 帧（1.50 秒），总计 608 帧（20.27 秒），无音轨。两轮独立离线无头 Chromium 实跑编码前帧逐字节一致且完全匹配榜单哈希。"
+}
