@@ -1,0 +1,146 @@
+{
+  "id": "arkanoid-multiplayer",
+  "game_id": "ext_js_arkanoid_mp",
+  "run_file": "submissions/runs/ext_js_arkanoid_mp_round_033_tas_v2.json",
+  "run_sha256": "sha256:ae720a3916f7558b307f8d1b9cc9e5d8944222ea2c944c0ab528d19b2f9e3d43",
+  "determinism_hash": "sha256:e5149e8c5d60bc33944b96b3ec861bb8e42bc96fe6adf4601aaa293f04ccce15",
+  "observed_hash": "sha256:e5149e8c5d60bc33944b96b3ec861bb8e42bc96fe6adf4601aaa293f04ccce15",
+  "upstream_repo": "https://github.com/Guisardo/arkanoid-multiplayer",
+  "pinned_commit": "d10b0dee708ae97d965526e011545ac12d67b3ab",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_pixi8_webgl",
+  "renderer": "Unmodified src/sim/roundSim.ts + src/render/fieldView.ts (Pixi.js 8.20.1 WebGL 624x828 @ 3x integer scale, AssetPack gameplay sprite atlas, fresh FieldView sync(snapshot, false) per frame to match origin.json without upstream bossGfx trails)",
+  "viewport": [
+    624,
+    828
+  ],
+  "stride_ticks": 1,
+  "source_frames": 846,
+  "opening_hold_frames": 30,
+  "ending_hold_frames": 90,
+  "sim_summary": {
+    "ticks": 845,
+    "phase": "roundClear",
+    "cleared": true,
+    "score": 0,
+    "lives": 3,
+    "boss_hp_remaining": 0,
+    "boss_dead": true,
+    "boss_hits": 16,
+    "digest_lines": 845,
+    "sprite_probe_final": {
+      "paddles": [
+        {
+          "player": 0,
+          "drawnFrom": "sprite",
+          "frame": "paddle-a-red.png",
+          "width": 32,
+          "height": 6
+        }
+      ],
+      "balls": [
+        {
+          "drawnFrom": "sprite",
+          "width": 6,
+          "height": 6,
+          "tint": 16777215
+        }
+      ]
+    },
+    "atlas_frames_loaded": [
+      "pixel-space.png",
+      "paddle-a-red.png",
+      "paddle-b-purple.png",
+      "paddle-c-blue.png",
+      "ball-base.png",
+      "particle-circle.png",
+      "particle-square.png",
+      "particle-triangle.png",
+      "particle-star.png",
+      "particle-streak.png",
+      "particle-debris.png",
+      "particle-splat.png",
+      "particle-ring.png"
+    ]
+  },
+  "dual_pass": {
+    "frame_count": 846,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:01e7a0113182396c5fb1e4fcb9592ac7f4c44ae595f1640eca2ffe51fd6eed38",
+    "first_frame_sha256": "sha256:f0c499aa7783ed82ea7336bb6b2414e9d52e796c5ae91209acc4aefd18c13bce",
+    "mid_frame_sha256": "sha256:71390fce1cfc064c451b41423b2198306910bfde169b0ef97380309f066d1b7d",
+    "last_frame_sha256": "sha256:d166d4f8fe7a460297ad876303de3f2e8dd63322a16d9a6b3c19a02c5f36189c",
+    "encoded_frame_count": 966,
+    "pass1_wall_s": 11.662,
+    "pass2_wall_s": 11.091
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 13,
+      "served_paths": [
+        "assets/BufferResource-4ivCD7aj.js",
+        "assets/Filter-CTkIflC1.js",
+        "assets/RenderTargetSystem-Gbi5B9eY.js",
+        "assets/WebGLRenderer-C-KhA0Xw.js",
+        "assets/arkanoid-ytz7UrGA.js",
+        "assets/boot/boot-atlas-MF4_Tg.webp.json",
+        "assets/boot/boot-atlas-XmXRuA.webp",
+        "assets/browserAll-BK2jmIh8.js",
+        "assets/gameplay/gameplay-atlas-1BU5zg@4x.webp.json",
+        "assets/gameplay/gameplay-atlas-x-gKpg@4x.webp",
+        "assets/manifest.json",
+        "assets/webworkerAll-Vex1WhIp.js",
+        "otb/arkanoid.html"
+      ],
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 13,
+      "served_paths": [
+        "assets/BufferResource-4ivCD7aj.js",
+        "assets/Filter-CTkIflC1.js",
+        "assets/RenderTargetSystem-Gbi5B9eY.js",
+        "assets/WebGLRenderer-C-KhA0Xw.js",
+        "assets/arkanoid-ytz7UrGA.js",
+        "assets/boot/boot-atlas-MF4_Tg.webp.json",
+        "assets/boot/boot-atlas-XmXRuA.webp",
+        "assets/browserAll-BK2jmIh8.js",
+        "assets/gameplay/gameplay-atlas-1BU5zg@4x.webp.json",
+        "assets/gameplay/gameplay-atlas-x-gKpg@4x.webp",
+        "assets/manifest.json",
+        "assets/webworkerAll-Vex1WhIp.js",
+        "otb/arkanoid.html"
+      ],
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 185057,
+    "frames": 966,
+    "fps": 60.0,
+    "duration_s": 16.1,
+    "width": 624,
+    "height": 828,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:82e12f30b8f52583f7c3a99c69d78fa63c3fecc3dfb8765e6f04bfca5495ca4a",
+    "crf": 18,
+    "path": "gallery/arkanoid-multiplayer/arkanoid-multiplayer.mp4",
+    "source_dimensions": [
+      624,
+      828
+    ]
+  },
+  "qc_frames": [
+    "work/qc_frames/arkanoid-multiplayer/start.png",
+    "work/qc_frames/arkanoid-multiplayer/mid.png",
+    "work/qc_frames/arkanoid-multiplayer/end.png"
+  ],
+  "movie_text": "60 fps（1 倍速实时逐帧覆盖原 60 Hz 第 33 关首领战全程 845 步，完整记录第 0 步发球、16 次命中与最后 6 步连续击杀至第 845 步过关判定），原版 Pixi.js 8.20.1 WebGL 场地（624×828，3× 整数缩放，官方 AssetPack 挡板/球精灵图集，与画廊原图一致采用逐帧干净 FieldView 关闭事件回放以避免上游 bossGfx 未清空造成的弹丸残影），零漏球、保留 3 命、原始得分 0。起手定格 30 帧（0.50 秒）、过关定格 90 帧（1.50 秒），总计 966 帧（16.10 秒），无音轨。两轮独立离线无头 Chromium 实跑编码前帧逐字节一致且精确匹配榜单哈希。"
+}
