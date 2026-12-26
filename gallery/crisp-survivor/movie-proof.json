@@ -1,0 +1,146 @@
+{
+  "id": "crisp-survivor",
+  "game_id": "ext_crisp_c_survivor",
+  "run_file": "submissions/runs/ext_crisp_c_survivor_pulse_jump_p45_w4_seed42.json",
+  "run_sha256": "sha256:d38270de05052e4d1e0e31ae0694f7f48bc8ed45867e668ffc8857221fedee19",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameSurvivor.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:5ada53156ed38183a5b828c66c75e641a50f844d80ce21c0d14e8e10eabf19fe",
+  "observed_hash": "sha256:5ada53156ed38183a5b828c66c75e641a50f844d80ce21c0d14e8e10eabf19fe",
+  "movie_path": "gallery/crisp-survivor/crisp-survivor.mp4",
+  "sha256": "sha256:3a792a3dbde185e09b1665f4ba5664c106e2a60836ff3a63e660e7b7de20e16a",
+  "video_sha256": "sha256:3a792a3dbde185e09b1665f4ba5664c106e2a60836ff3a63e660e7b7de20e16a",
+  "video_bytes": 61218,
+  "frames": 379,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 12.633333,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 757,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 757,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 4885
+    },
+    {
+      "type": "free",
+      "offset": 4917,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 4925,
+      "size": 56293
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 379 帧（30 fps，12.63 秒，第 1–757 帧）。13 分，第 757 帧坠亡结束。",
+  "timing": "Native 60 Hz (757 gameplay frames), stride 2 -> 30 fps (379 video frames). Frame i (0-based) shows 1-based gameplay tick 1 + 2*i at PTS i/30 s; final frame is tick 757.",
+  "renderer": "Unmodified upstream C engine (cglp.c + game*.c + random.c) with deterministic time() and exact browser/view.js + browser/character.js integer-pixel rasterizer.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 379,
+  "total_frame_pairs": 379,
+  "pre_encode_stream_sha256": "sha256:86fe626f06fe8ba53ebe7b8e81226c55514b1671d0b18090d1e3b74f425e04d4",
+  "per_frame_hashes_sha256": "sha256:8152f8da0510d4c301efed9e84cf11bcb2c2e9b8d29e816427e7d3fb0dda55da",
+  "unique_pre_encode_frames": 379,
+  "identical_mp4_bytes": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 20,
+      "still_path": "gallery/crisp-survivor/000020.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 46,
+      "still_path": "gallery/crisp-survivor/000046.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 117,
+      "still_path": "gallery/crisp-survivor/000117.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 185,
+      "still_path": "gallery/crisp-survivor/000185.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 316,
+      "still_path": "gallery/crisp-survivor/000316.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 399,
+      "still_path": "gallery/crisp-survivor/000399.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 556,
+      "still_path": "gallery/crisp-survivor/000556.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 603,
+      "still_path": "gallery/crisp-survivor/000603.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 731,
+      "still_path": "gallery/crisp-survivor/000731.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 757,
+      "still_path": "gallery/crisp-survivor/000757.png",
+      "pixel_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:b743f0f139a9269d83926e953a6096d6406e03cb19f23f1390c2b4cbf1d3fde0"
+    },
+    {
+      "frame_index": 189,
+      "tick": 379,
+      "pts_s": 6.3,
+      "pre_encode_rgb_sha256": "sha256:7d2ae80db239b4c2f29e9f8609e5ff5fcccb57615ce8f9b8b08a6cada0ff1697"
+    },
+    {
+      "frame_index": 378,
+      "tick": 757,
+      "pts_s": 12.6,
+      "pre_encode_rgb_sha256": "sha256:28d3267e0f7bcb81cd81df29d6eac2b82a56a78511370f4026b730f1e8ddcb4b"
+    }
+  ]
+}

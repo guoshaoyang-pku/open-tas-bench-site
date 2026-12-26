@@ -1,0 +1,147 @@
+{
+  "id": "skybobble",
+  "game_id": "ext_js_skybobble",
+  "run_file": "submissions/runs/ext_js_skybobble_tas_beam_dp_seed42.json",
+  "run_sha256": "sha256:48d9c8f5aa423b661fef724a829ca6772ad18c6877aae55735a06812559e6d71",
+  "source": "676f1d81173ccfbed1400baf5d56f851323a9f89",
+  "full_commit": "676f1d81173ccfbed1400baf5d56f851323a9f89",
+  "repo": "jplenio/skybobble",
+  "license": "MIT",
+  "determinism_hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+  "observed_hash": "sha256:5db48985047d4adad0fec78b7cd2680bdc56a10654fc54510bd7b7d7de1b2ada",
+  "movie_path": "gallery/skybobble/skybobble.mp4",
+  "sha256": "sha256:09e0fd13afdbc82b394bc8e69b9421e5d7022d2cea62dc7c9323bf824d365b70",
+  "video_sha256": "sha256:09e0fd13afdbc82b394bc8e69b9421e5d7022d2cea62dc7c9323bf824d365b70",
+  "video_bytes": 3210675,
+  "frames": 1800,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 60.0,
+  "width": 400,
+  "height": 700,
+  "dimensions": [
+    400,
+    700
+  ],
+  "native_hz": 60,
+  "total_ticks": 3600,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 3600,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 22217
+    },
+    {
+      "type": "free",
+      "offset": 22249,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 22257,
+      "size": 3188418
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 jplenio/skybobble 400×700 画布，60 Hz 每 2 步采样 1 帧共 1,800 帧（30 fps，60.00 秒，第 2–3,600 步）。Brisk 难度完整生存 3,600 步，穿越多生态场景累计 182 分、3× 连击。",
+  "timing": "Native 60 Hz (3600 ticks), stride 2 -> 30 fps (1800 frames). Frame i shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 3600.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "allowed": [
+      "index.html",
+      "src/config/biomes.js",
+      "src/config/constants.js",
+      "src/config/difficulties.js",
+      "src/config/gameplay.js",
+      "src/config/i18n.js",
+      "src/entities/bird.js",
+      "src/entities/bonus_orb.js",
+      "src/entities/particle.js",
+      "src/entities/pipe.js",
+      "src/entities/power_up.js",
+      "src/rendering/background.js",
+      "src/rendering/render.js",
+      "src/systems/biome_system.js",
+      "src/systems/collision.js"
+    ],
+    "blocked": []
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1800,
+  "total_frame_pairs": 1800,
+  "png_stream_sha256": "sha256:2d3f7e8be21d7594b063fb8ca14a509ffc7d708967ee71ca7333d988fa75e6e9",
+  "per_frame_hashes_sha256": "sha256:88d855edf4400737a81d22107536f056d2f16787227b9278ade31551c6633cab",
+  "unique_pre_encode_frames": 1800,
+  "identical_mp4_bytes": true,
+  "bg_prng_end": 1522224798,
+  "terminal_state": {
+    "seed": 42,
+    "difficulty": "medium",
+    "tick": 3600,
+    "dead": false,
+    "score": 182,
+    "comboMultiplier": 3,
+    "hasShield": false,
+    "isGrown": false,
+    "prngState": 3306648166,
+    "bird": {
+      "x": 120,
+      "y": 401.5500000000012,
+      "velocity": -6.9,
+      "size": 18
+    },
+    "pipes": [
+      {
+        "x": -9.5,
+        "topHeight": 287.62337545864284,
+        "bottomY": 467.62337545864284,
+        "passed": true
+      },
+      {
+        "x": 296,
+        "topHeight": 313.33459123503417,
+        "bottomY": 493.33459123503417,
+        "passed": false
+      }
+    ],
+    "bonusOrbs": [
+      {
+        "x": 329.5,
+        "y": 450.3404411540514,
+        "collected": false
+      }
+    ]
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:d3f1c3a046629e7f691b64a6a9f82c726e28aa58d633f0db6585e2709bda381e"
+    },
+    {
+      "frame_index": 900,
+      "tick": 1802,
+      "pts_s": 30.0,
+      "pre_encode_png_sha256": "sha256:b4836d47628ff02913e0c99023521ce67000c777eea7be54e025ccc25dac88f3"
+    },
+    {
+      "frame_index": 1799,
+      "tick": 3600,
+      "pts_s": 59.966667,
+      "pre_encode_png_sha256": "sha256:3b9ba880acc1c2f2906cefbc7185b33b58075dc6bf3ccfe1890bf118257d3b46"
+    }
+  ]
+}

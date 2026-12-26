@@ -1,0 +1,126 @@
+{
+  "id": "kaios-frogger",
+  "game_id": "ext_js_kaios_frogger",
+  "run_file": "submissions/runs/ext_js_kaios_frogger_tas_spacetime_bfs_seed42.json",
+  "run_sha256": "sha256:24dfc769acff69a9d2c84e89749cf8fdf1f2c079363c270c33eadcba043299fc",
+  "source": "b8bce62cbeea05727a754d8daa22e21342079fbc",
+  "full_commit": "b8bce62cbeea05727a754d8daa22e21342079fbc",
+  "repo": "Tombarr/kaios-frogger",
+  "license": "MIT",
+  "determinism_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+  "observed_hash": "sha256:d96c58ddef4824f86ad4d7ec12945d89dc16350c733b6ebf608e0583d22128d2",
+  "movie_path": "gallery/kaios-frogger/kaios-frogger.mp4",
+  "sha256": "sha256:c77b95f9d95cdde7e08b8cc18b4a694acf37bd79be7af4dc13f7d79eb3bf09bc",
+  "video_sha256": "sha256:c77b95f9d95cdde7e08b8cc18b4a694acf37bd79be7af4dc13f7d79eb3bf09bc",
+  "video_bytes": 1290166,
+  "frames": 321,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 10.7,
+  "width": 960,
+  "height": 1280,
+  "dimensions": [
+    960,
+    1280
+  ],
+  "native_hz": 30,
+  "total_ticks": 321,
+  "stride": 1,
+  "first_tick": 1,
+  "last_tick": 321,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 3750
+    },
+    {
+      "type": "free",
+      "offset": 3782,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 3790,
+      "size": 1286376
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 Tombarr/kaios-frogger 960×1280 原始双画布合成，30 Hz 逐帧记录共 321 帧（30 fps，10.70 秒，第 1–321 步）。5 只青蛙全部到家、0 次死亡、6,200 分。",
+  "timing": "Native 30 Hz (321 ticks), stride 1 -> 30 fps (321 frames). Frame i shows post-input tick i+1 at PTS i/30 s; final frame is tick 321.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "allowed": [
+      "fonts/arcadeclassic.woff",
+      "images/gameboard.gif",
+      "images/spritemap.png",
+      "index.html",
+      "main.css",
+      "scripts/ads-sdk.v5.min.js",
+      "scripts/main.js"
+    ],
+    "blocked": []
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 321,
+  "total_frame_pairs": 321,
+  "png_stream_sha256": "sha256:be83bc5844ee0b7479be45664bd842d4122622cada8e239bedfd700df4a35f7b",
+  "per_frame_hashes_sha256": "sha256:d6c1d4f7545d177a31789d4fbf706a3af5045b6f4865d20d509bbc4c1bb6077d",
+  "unique_pre_encode_frames": 321,
+  "identical_mp4_bytes": true,
+  "terminal_state": {
+    "tick": 321,
+    "score": 6200,
+    "lives": 5,
+    "deaths": 0,
+    "goalsReached": 5,
+    "won": true,
+    "gameOver": false,
+    "x": 824,
+    "y": 160,
+    "firstDeathTick": null,
+    "goalTicks": [
+      16,
+      90,
+      165,
+      241,
+      320
+    ],
+    "resetTicks": [
+      75,
+      149,
+      224,
+      300
+    ],
+    "rngCalls": 0
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:40354180453f6962532c7dfee060588e6117b757acaaae942cc050427a3b70dd"
+    },
+    {
+      "frame_index": 160,
+      "tick": 161,
+      "pts_s": 5.333333,
+      "pre_encode_png_sha256": "sha256:93db0cd0c272cb1f6d9d5e38cd2346d71542bc5ebb50517b4ab7ba95edc57e28"
+    },
+    {
+      "frame_index": 320,
+      "tick": 321,
+      "pts_s": 10.666667,
+      "pre_encode_png_sha256": "sha256:0257c11a51db7c1b999c0ad233e7e7cbfdfc059d2d3ea5395a3f1e5e131c4b1a"
+    }
+  ]
+}

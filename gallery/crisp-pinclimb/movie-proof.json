@@ -1,0 +1,146 @@
+{
+  "id": "crisp-pinclimb",
+  "game_id": "ext_crisp_c_hard_pinclimb",
+  "run_file": "submissions/runs/ext_crisp_c_hard_pinclimb_pulse_a_p30_w15_seed42.json",
+  "run_sha256": "sha256:30eba1ad283e69827a05ce4129f7120c9a8772b379caec7f26b6b014dea3af3a",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gamePinClimb.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:a797af41857eb4653310c57ecde632be0f19a19134d2143f5e4ae797c5af9035",
+  "observed_hash": "sha256:a797af41857eb4653310c57ecde632be0f19a19134d2143f5e4ae797c5af9035",
+  "movie_path": "gallery/crisp-pinclimb/crisp-pinclimb.mp4",
+  "sha256": "sha256:27358b3b63a76b856d4e5dfe82bde0a984135f1198a807f41f6cad56cead591f",
+  "video_sha256": "sha256:27358b3b63a76b856d4e5dfe82bde0a984135f1198a807f41f6cad56cead591f",
+  "video_bytes": 39984,
+  "frames": 564,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 18.8,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 1127,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 1127,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 6765
+    },
+    {
+      "type": "free",
+      "offset": 6797,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 6805,
+      "size": 33179
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 564 帧（30 fps，18.80 秒，第 1–1,127 帧）。152 分，第 1,127 帧支点越界结束。",
+  "timing": "Native 60 Hz (1127 gameplay frames), stride 2 -> 30 fps (564 video frames). Frame i (0-based) shows 1-based gameplay tick 1 + 2*i at PTS i/30 s; final frame is tick 1127.",
+  "renderer": "Unmodified upstream C engine (cglp.c + game*.c + random.c) with deterministic time() and exact browser/view.js + browser/character.js integer-pixel rasterizer.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 564,
+  "total_frame_pairs": 564,
+  "pre_encode_stream_sha256": "sha256:88f4f23cf8d20c5ebcd55d0cd6a3d7a66e34b0cc192432559c0aae2fe12b2875",
+  "per_frame_hashes_sha256": "sha256:4be17e689018b3c238e6024dad0dd172fb2fbafb4bf939216c8890f97224f535",
+  "unique_pre_encode_frames": 560,
+  "identical_mp4_bytes": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 14,
+      "still_path": "gallery/crisp-pinclimb/000014.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 46,
+      "still_path": "gallery/crisp-pinclimb/000046.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 76,
+      "still_path": "gallery/crisp-pinclimb/000076.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 136,
+      "still_path": "gallery/crisp-pinclimb/000136.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 316,
+      "still_path": "gallery/crisp-pinclimb/000316.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 344,
+      "still_path": "gallery/crisp-pinclimb/000344.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 459,
+      "still_path": "gallery/crisp-pinclimb/000459.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 675,
+      "still_path": "gallery/crisp-pinclimb/000675.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 1079,
+      "still_path": "gallery/crisp-pinclimb/001079.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 1127,
+      "still_path": "gallery/crisp-pinclimb/001127.png",
+      "pixel_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:9479c9a7ed322fac467ca788e0423e52f6514db5b919ab7a7ae7e6c3b8590058"
+    },
+    {
+      "frame_index": 282,
+      "tick": 565,
+      "pts_s": 9.4,
+      "pre_encode_rgb_sha256": "sha256:e2e44972ab08a3c7564e81b5bbf8dc712cda952a6f3b8f1f1b815959576bdc34"
+    },
+    {
+      "frame_index": 563,
+      "tick": 1127,
+      "pts_s": 18.766667,
+      "pre_encode_rgb_sha256": "sha256:e0c87d942b1f3d70bcb3e121643d2bcce9d5deb73b80a32f3e3acffc3c1e0a1a"
+    }
+  ]
+}

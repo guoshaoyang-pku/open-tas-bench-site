@@ -1,0 +1,151 @@
+{
+  "id": "crisp-colorroll",
+  "game_id": "ext_crisp_c_hard_colorroll",
+  "run_file": "submissions/runs/ext_crisp_c_hard_colorroll_pulse_a_p30_w3_seed42.json",
+  "run_sha256": "sha256:4018f63717c5d90db6dc90d68bf142d263025e5875b074775385749d0b274f64",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gameColorRoll.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:37da4ffaaab92d6e3a8cc0daf5b74b7b7e4f7c7ef891534a737e2c120ad8e051",
+  "observed_hash": "sha256:37da4ffaaab92d6e3a8cc0daf5b74b7b7e4f7c7ef891534a737e2c120ad8e051",
+  "movie_path": "gallery/crisp-colorroll/crisp-colorroll.mp4",
+  "sha256": "sha256:00abb5463b7ba3be614dcb3a0ab7ec5070f5d767ff1dfaf04a47ace755bf04de",
+  "video_sha256": "sha256:00abb5463b7ba3be614dcb3a0ab7ec5070f5d767ff1dfaf04a47ace755bf04de",
+  "video_bytes": 904137,
+  "frames": 1800,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 60.0,
+  "width": 400,
+  "height": 400,
+  "dimensions": [
+    400,
+    400
+  ],
+  "native_dimensions": [
+    100,
+    100
+  ],
+  "integer_scale": 4,
+  "native_hz": 60,
+  "total_ticks": 3600,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 3600,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 16613
+    },
+    {
+      "type": "free",
+      "offset": 16645,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 16653,
+      "size": 887484
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×100 画布整数 4× 像素放大至 400×400，60 Hz 每 2 帧采样 1 帧共 1,800 帧（30 fps，60.00 秒，第 2–3,600 帧）。1,216 分，完整坚持 3,600 帧（60.00 秒）。",
+  "timing": "Native 60 Hz (3600 gameplay frames), stride 2 -> 30 fps (1800 video frames). Frame i (0-based) shows 1-based gameplay tick 2 + 2*i at PTS i/30 s; final frame is tick 3600.",
+  "renderer": "Unmodified upstream C engine (cglp.c + game*.c + random.c) with deterministic time() and exact browser/view.js + browser/character.js integer-pixel rasterizer.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1800,
+  "total_frame_pairs": 1800,
+  "pre_encode_stream_sha256": "sha256:ddb14e1b1ab22101893cd298d4cab0464ccc6e0bc93c0116e3fd21566cc85493",
+  "per_frame_hashes_sha256": "sha256:887b923e15e257557b58a0368f90ec76257377875d07390da2cbdaecb4567bec",
+  "unique_pre_encode_frames": 1800,
+  "identical_mp4_bytes": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 33,
+      "still_path": "gallery/crisp-colorroll/000033.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 58,
+      "still_path": "gallery/crisp-colorroll/000058.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 118,
+      "still_path": "gallery/crisp-colorroll/000118.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 1224,
+      "still_path": "gallery/crisp-colorroll/001224.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 2058,
+      "still_path": "gallery/crisp-colorroll/002058.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 2744,
+      "still_path": "gallery/crisp-colorroll/002744.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 2748,
+      "still_path": "gallery/crisp-colorroll/002748.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 2751,
+      "still_path": "gallery/crisp-colorroll/002751.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 3495,
+      "still_path": "gallery/crisp-colorroll/003495.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 3501,
+      "still_path": "gallery/crisp-colorroll/003501.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 3600,
+      "still_path": "gallery/crisp-colorroll/003600.png",
+      "pixel_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:e1f23ccd9f869728eb5334eb4b41877dcf06c86a1f8d92cb6700025b94305f8e"
+    },
+    {
+      "frame_index": 900,
+      "tick": 1802,
+      "pts_s": 30.0,
+      "pre_encode_rgb_sha256": "sha256:caa234977b593b7c57fe82a2504b2db0d66d52ad6d097762f820fe6d1dfda3c8"
+    },
+    {
+      "frame_index": 1799,
+      "tick": 3600,
+      "pts_s": 59.966667,
+      "pre_encode_rgb_sha256": "sha256:2048d36f9660f9a76488fc5ae2d71be0e62dc4b7a9b5702765cb1223528e5844"
+    }
+  ]
+}

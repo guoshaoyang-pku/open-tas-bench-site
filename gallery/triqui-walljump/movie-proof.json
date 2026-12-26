@@ -1,0 +1,107 @@
+{
+  "id": "triqui-walljump",
+  "game_id": "ext_js_triqui_engine",
+  "level_id": "triqui_walljump",
+  "agent_id": "tas_beam_astar",
+  "run_file": "submissions/runs/ext_js_triqui_engine_walljump_tas_beam_astar_seed42.json",
+  "run_sha256": "sha256:1feba29ae69250b366b8d19867d60cae02c58d6d36ca4a7fc811f2e2d328b6e5",
+  "source": "24450a1cc3ce3926acf2dd22c6d579a55df250c7",
+  "determinism_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+  "observed_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+  "original_receipt": {
+    "path": "gallery/triqui-walljump/origin.json",
+    "sha256": "sha256:8338fffd45f35e2c7da09c5b19bdfb65c54ec976fe72b7fc41baf8044705c4c9",
+    "verified_sha256": "sha256:8338fffd45f35e2c7da09c5b19bdfb65c54ec976fe72b7fc41baf8044705c4c9"
+  },
+  "movie_path": "gallery/triqui-walljump/triqui-walljump.mp4",
+  "video_sha256": "sha256:882045d295a97a24ca071c0b707f99b23859075542c8964bb111c597aae430d7",
+  "frames": 78,
+  "fps": 30,
+  "duration_s": 2.6,
+  "width": 960,
+  "height": 960,
+  "size_bytes": 26288,
+  "tick_rate_hz": 120,
+  "total_steps": 305,
+  "stride": 4,
+  "first_tick": 0,
+  "last_tick": 305,
+  "sampled_ticks_count": 78,
+  "text": "原版 Triqui 引擎客户端 30 fps 原速录像（120 Hz 每 4 步采样 1 帧并含第 305 步登顶，共 78 帧 / 2.60 秒，DPR 2 原生画布展示六次连续蹬墙跳）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 78,
+    "byte_identical_frames": 78,
+    "all_byte_identical": true,
+    "distinct_png_frames": 78,
+    "distinct_rgb_frames": 78,
+    "pass1_manifest_sha256": "sha256:af83c4a71a7bde6b65c95ca97c1ceeada20a016b060082ec885e571216e2d18d",
+    "pass2_manifest_sha256": "sha256:af83c4a71a7bde6b65c95ca97c1ceeada20a016b060082ec885e571216e2d18d",
+    "first_frame_sha256": "sha256:bfc8e92d74bcd7d357a5e2f0f1df37901c888da5c4f3deada9183dbdb7ccd7ad",
+    "last_frame_sha256": "sha256:727e5d5a00167efa693688398139a02ee907ce82fd95dccb823bd2551de1fc7f",
+    "all_steps_matched_reference": true,
+    "trace_sha256": "sha256:6b9b7a26df2c1f0ddc44d0daedc1c3d674f83529da50012c7189b58715a1000b",
+    "observed_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/triqui-walljump/triqui-walljump_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 960,
+    "height": 960,
+    "avg_frame_rate": "30/1",
+    "frames": 78,
+    "duration_s": 2.6
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 1369,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 1329
+      },
+      {
+        "type": "free",
+        "offset": 1361,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 1369,
+        "size": 24919
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "https://github.com/triqui/triqui-engine",
+    "commit": "24450a1cc3ce3926acf2dd22c6d579a55df250c7",
+    "capture_js_sha256": "sha256:1dcc676eb4b299851a045e3ea138b54f4354a88918090d9c3c9c85441d814092"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

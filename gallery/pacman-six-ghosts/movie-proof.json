@@ -1,0 +1,142 @@
+{
+  "id": "pacman-six-ghosts",
+  "game_id": "ext_js_pacman",
+  "run_file": "submissions/runs/ext_js_pacman_tas_v2_subtile_tour_beam_v2_seed99.json",
+  "run_sha256": "sha256:76da5d9a8ed1102ecf4d512f42a8af4eab5a0a46230b43e9f5dd1e2dfd446a03",
+  "source": "127d13545f0b171d74d15f0f39e48b6c3e62ba8a",
+  "full_commit": "127d13545f0b171d74d15f0f39e48b6c3e62ba8a",
+  "repo": "chatton/Pacman",
+  "license": "MIT",
+  "determinism_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+  "observed_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+  "movie_path": "gallery/pacman-six-ghosts/pacman-six-ghosts.mp4",
+  "sha256": "sha256:2c145336c7e309632fe52cda49486c663e0f0f816548f7e2cf8253e1a43fd5f6",
+  "video_sha256": "sha256:2c145336c7e309632fe52cda49486c663e0f0f816548f7e2cf8253e1a43fd5f6",
+  "video_bytes": 2451066,
+  "frames": 699,
+  "fps": 25.0,
+  "fps_rational": "25/1",
+  "duration_s": 27.96,
+  "width": 650,
+  "height": 650,
+  "dimensions": [
+    650,
+    650
+  ],
+  "native_hz": 50,
+  "total_ticks": 1397,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 1397,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 9043
+    },
+    {
+      "type": "free",
+      "offset": 9075,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 9083,
+      "size": 2441983
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 chatton/Pacman 650×650 画布，50 Hz 每 2 步采样 1 帧共 699 帧（25 fps，27.96 秒，第 1–1,397 步）。69 颗豆全清、吃掉 1 只幽灵、0 次死亡、7,100 分，末帧（第 1,397 步）显示原版清场计分屏。",
+  "timing": "Native 50 Hz (1397 ticks), stride 2 -> 25 fps (699 frames). Frame i shows post-input tick 1 + 2*i at PTS i/25 s; final frame is tick 1397.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "allowed": [
+      "css/style.css",
+      "index.html",
+      "js/script.js",
+      "res/space.jpg"
+    ],
+    "blocked": []
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 699,
+  "total_frame_pairs": 699,
+  "png_stream_sha256": "sha256:567d8a61f3b9bcc0f8af1f8e13be69f3edcd97c73f4d0746b5c5db4e8f5d99a0",
+  "per_frame_hashes_sha256": "sha256:edfec447a292918278e235573a91a607a9e838f9735176a01b670918125394cd",
+  "unique_pre_encode_frames": 699,
+  "identical_mp4_bytes": true,
+  "terminal_state": {
+    "tick": 1397,
+    "score": 7100,
+    "dotsRemaining": 0,
+    "pelletsRemaining": 3,
+    "ghostsEaten": 1,
+    "ghostsScared": false,
+    "showPath": true,
+    "lives": 2,
+    "dead": false,
+    "deathTick": null,
+    "won": true,
+    "endReason": "maze_cleared",
+    "pac": [
+      604,
+      621,
+      "RIGHT"
+    ],
+    "ghosts": [
+      [
+        363,
+        521.4
+      ],
+      [
+        363,
+        549.4
+      ],
+      [
+        375.4,
+        611
+      ],
+      [
+        399.4,
+        639
+      ],
+      [
+        418.6,
+        163
+      ],
+      [
+        298.6,
+        623
+      ]
+    ]
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:60136c23f7288f5a7b7930cdae90693722702228a10495719719ee226229d179"
+    },
+    {
+      "frame_index": 349,
+      "tick": 699,
+      "pts_s": 13.96,
+      "pre_encode_png_sha256": "sha256:943c96e6504e3ba62b5aaeba31be487607829c632687d22272fb0d10f6614c5b"
+    },
+    {
+      "frame_index": 698,
+      "tick": 1397,
+      "pts_s": 27.92,
+      "pre_encode_png_sha256": "sha256:f7af57f977751a5a1ac62103d9a17c11b56008bd198eddf4a89eda94d4c07617"
+    }
+  ]
+}

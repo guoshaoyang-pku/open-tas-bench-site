@@ -1,0 +1,106 @@
+{
+  "id": "small-flame",
+  "game_id": "ext_js_hayao_js_small_flame",
+  "level_id": "nightshaft_0death_gold_fast",
+  "agent_id": "tas_fast_gold",
+  "run_file": "submissions/runs/ext_js_hayao_js_small_flame_tas_fast_gold_seed42.json",
+  "run_sha256": "sha256:ff997ebaa33d5cbd9de2214cab22152edc0a0d72f4231f6e1fac63ea0c0ce029",
+  "source": "2522b8bc",
+  "determinism_hash": "sha256:7e41145583bee658a87015cafd360ca06faeedfeafbea9898900f0b8314b54aa",
+  "observed_hash": "sha256:7e41145583bee658a87015cafd360ca06faeedfeafbea9898900f0b8314b54aa",
+  "original_receipt": {
+    "path": "gallery/small-flame/origin.json",
+    "sha256": "sha256:56be6745487a6b08648aa955abbaad99ca1025570fe01f8f4eabfcc20503b554",
+    "verified_sha256": "sha256:56be6745487a6b08648aa955abbaad99ca1025570fe01f8f4eabfcc20503b554"
+  },
+  "movie_path": "gallery/small-flame/small-flame.mp4",
+  "video_sha256": "sha256:8e831b717b1d6a9513fccba5a01f191c2998b4b4c26e2a250567cfd12ef3bcc2",
+  "frames": 54,
+  "fps": 30,
+  "duration_s": 1.8,
+  "width": 1280,
+  "height": 720,
+  "size_bytes": 69110,
+  "tick_rate_hz": 60,
+  "total_steps": 107,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 107,
+  "sampled_ticks_count": 54,
+  "text": "原版 Hayao 场景客户端 30 fps 原速录像（60 Hz 每 2 步采样 1 帧，覆盖第 1–107 步，共 54 帧 / 1.80 秒，末帧含原版金色通关结算卡片）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 54,
+    "byte_identical_frames": 54,
+    "all_byte_identical": true,
+    "distinct_png_frames": 54,
+    "distinct_rgb_frames": 54,
+    "pass1_manifest_sha256": "sha256:14ce9adf7815469a4f74ff559c2abf9bc2780a776a544c24a7e33add41656b67",
+    "pass2_manifest_sha256": "sha256:14ce9adf7815469a4f74ff559c2abf9bc2780a776a544c24a7e33add41656b67",
+    "first_frame_sha256": "sha256:6eeeaad69e00023d6422691a099fac45ed402ec1f9f032c32e6dbda94d78cdf6",
+    "last_frame_sha256": "sha256:2e5d6832799e65715d71f6215c99f5a3a98592bcd7b1d26ca5d9370179369a10",
+    "all_steps_matched_reference": true,
+    "reference_trace_sha256": "sha256:25a1fb8e86ee82ac019d4ebaa45788617bb6e357010991d3c253d8820b508701",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/small-flame/small-flame_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "30/1",
+    "frames": 54,
+    "duration_s": 1.8
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 1466,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 1426
+      },
+      {
+        "type": "free",
+        "offset": 1458,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 1466,
+        "size": 67644
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "hellojanpacan/hayao-js",
+    "commit": "2522b8bc2ed9aee8aa7d9f0417b449572f94e39f",
+    "bundle_sha256": "sha256:1ea9fe48e3877e75e868c2d5bdba5d3e3b3909ad6fcf0dd5ac568b3bcca4483b"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

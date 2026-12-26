@@ -1,0 +1,107 @@
+{
+  "id": "pocket-peak",
+  "game_id": "ext_js_pocket_peak",
+  "level_id": "pocket_peak_summit_0fall_fast",
+  "agent_id": "tas_beam_refined_102",
+  "run_file": "submissions/runs/ext_js_pocket_peak_tas_refined_fast.json",
+  "run_sha256": "sha256:529efb6d57c595f294f5251be5d744aacced5ce7acada819116faed1ed87e48e",
+  "source": "0a2737c12a6f4b155fb5dbfd4d4cee3d4ca4dc70",
+  "determinism_hash": "sha256:0c7842ea77923f2b3f92b312fd1e403e5fcd08de6f8a315c8a8229a0468b85c8",
+  "observed_hash": "sha256:0c7842ea77923f2b3f92b312fd1e403e5fcd08de6f8a315c8a8229a0468b85c8",
+  "original_receipt": {
+    "path": "gallery/pocket-peak/receipt.json",
+    "sha256": "sha256:4323366f43370f8635b6e0ba4b9a413ea166856767aef48e1f45b0289c88cbc9",
+    "verified_sha256": "sha256:4323366f43370f8635b6e0ba4b9a413ea166856767aef48e1f45b0289c88cbc9"
+  },
+  "movie_path": "gallery/pocket-peak/pocket-peak.mp4",
+  "video_sha256": "sha256:c73de7bff60095dc756d490fab08d501e438bd1eac9da7d63e94c7293ce0849e",
+  "frames": 103,
+  "fps": 20,
+  "duration_s": 5.15,
+  "width": 1152,
+  "height": 720,
+  "size_bytes": 755420,
+  "tick_rate_hz": 120,
+  "total_steps": 609,
+  "stride": 6,
+  "first_tick": 0,
+  "last_tick": 609,
+  "sampled_ticks_count": 103,
+  "text": "原版 Three.js 3D 客户端 20 fps 原速录像（120 Hz 每 6 步采样 1 帧并含终局第 609 步，共 103 帧 / 5.15 秒，SwiftShader 确定性渲染展示收集三枚星星碎片并登顶）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 103,
+    "byte_identical_frames": 103,
+    "all_byte_identical": true,
+    "distinct_png_frames": 103,
+    "distinct_rgb_frames": 103,
+    "pass1_manifest_sha256": "sha256:478058b908f58f9a32b4a56ba687b8d1bbfca202b7c662e93fa37fde00ccabe4",
+    "pass2_manifest_sha256": "sha256:478058b908f58f9a32b4a56ba687b8d1bbfca202b7c662e93fa37fde00ccabe4",
+    "first_frame_sha256": "sha256:398a8cca173a83de521ff2ba1b6ee94b6b4b029df08e8b277ebb523cab0ba97f",
+    "last_frame_sha256": "sha256:891fded65ea67e9920b4006e271da8b95ed15706322beb50ce4391535c12145d",
+    "all_steps_matched_reference": true,
+    "states_sha256": "sha256:81d8f5c02e104c5f8ecbfc4f6169fd5947e0b3ab1dadf3bb705a04f136062e8d",
+    "observed_hash": "sha256:0c7842ea77923f2b3f92b312fd1e403e5fcd08de6f8a315c8a8229a0468b85c8",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/pocket-peak/pocket-peak_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 1152,
+    "height": 720,
+    "avg_frame_rate": "20/1",
+    "frames": 103,
+    "duration_s": 5.15
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 2046,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 2006
+      },
+      {
+        "type": "free",
+        "offset": 2038,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 2046,
+        "size": 753374
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "mattias800/pocket-peak",
+    "commit": "0a2737c12a6f4b155fb5dbfd4d4cee3d4ca4dc70",
+    "drive_js_sha256": "sha256:3283c6ab3774f899ef045c4717ef6abaa4cc4c3b7ff47cc7084eeab7b03555fb"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

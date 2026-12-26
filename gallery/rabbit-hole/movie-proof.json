@@ -1,0 +1,107 @@
+{
+  "id": "rabbit-hole",
+  "game_id": "ext_js_rabbit_hole",
+  "level_id": "room_4_gauntlet",
+  "agent_id": "tas_beam_speedrun",
+  "run_file": "submissions/runs/ext_js_rabbit_hole_room_4_gauntlet_tas_beam_speedrun_seed42.json",
+  "run_sha256": "sha256:77c1d6c4f4827d1c3310e0b997ae75aded091af58eaa881dc99d7f69e553a133",
+  "source": "da3819c8529330bb809588757d9fcadaa4f98dfd",
+  "determinism_hash": "sha256:fd58c396d7f6a0f6c8c2796855140f6e0ec783571bbd73a42f80ec96ad723999",
+  "observed_hash": "sha256:fd58c396d7f6a0f6c8c2796855140f6e0ec783571bbd73a42f80ec96ad723999",
+  "original_receipt": {
+    "path": "gallery/rabbit-hole/origin.json",
+    "sha256": "sha256:613728728a4604cfe2143110120e673aadb6ea1651963317d16d81bc51aa7b3e",
+    "verified_sha256": "sha256:613728728a4604cfe2143110120e673aadb6ea1651963317d16d81bc51aa7b3e"
+  },
+  "movie_path": "gallery/rabbit-hole/rabbit-hole.mp4",
+  "video_sha256": "sha256:c8349164a72bc3d9f92aa6ed93e9a0c50018a2eef6df74455b9d894d7ef805f0",
+  "frames": 114,
+  "fps": 30,
+  "duration_s": 3.8,
+  "width": 1456,
+  "height": 960,
+  "size_bytes": 1083634,
+  "tick_rate_hz": 120,
+  "total_steps": 449,
+  "stride": 4,
+  "first_tick": 0,
+  "last_tick": 449,
+  "sampled_ticks_count": 114,
+  "text": "原版 Rabbit Hole 客户端 30 fps 原速录像（120 Hz 每 4 步采样 1 帧并含第 449 步跃入出口，共 114 帧 / 3.80 秒，展示目录传送门与高速滑壁路线）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 114,
+    "byte_identical_frames": 114,
+    "all_byte_identical": true,
+    "distinct_png_frames": 114,
+    "distinct_rgb_frames": 114,
+    "pass1_manifest_sha256": "sha256:9333491a8a368f06cf6b938ca35ed035c4211c637651780fc99ede4048d1b387",
+    "pass2_manifest_sha256": "sha256:9333491a8a368f06cf6b938ca35ed035c4211c637651780fc99ede4048d1b387",
+    "first_frame_sha256": "sha256:46401c3b6bb3eaee037ea05b9ee45f9e4cab0e9eb92ea241bf247608e2c12b36",
+    "last_frame_sha256": "sha256:96f6e005cdc919642f3e39619d4518d6f1e472a28114979c23e4ca340742ff97",
+    "all_steps_matched_reference": true,
+    "trace_sha256": "sha256:11d21954153395ff681a80dc2ce5ae6af431305a5d3067efe2220be272af1d61",
+    "observed_hash": "sha256:fd58c396d7f6a0f6c8c2796855140f6e0ec783571bbd73a42f80ec96ad723999",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/rabbit-hole/rabbit-hole_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 1456,
+    "height": 960,
+    "avg_frame_rate": "30/1",
+    "frames": 114,
+    "duration_s": 3.8
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 1818,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 1778
+      },
+      {
+        "type": "free",
+        "offset": 1810,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 1818,
+        "size": 1081816
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "https://github.com/brennengreen/rabbit-hole",
+    "commit": "da3819c8529330bb809588757d9fcadaa4f98dfd",
+    "capture_js_sha256": "sha256:1dcc676eb4b299851a045e3ea138b54f4354a88918090d9c3c9c85441d814092"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

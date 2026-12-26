@@ -1,0 +1,106 @@
+{
+  "id": "trex-runner",
+  "game_id": "ext_trex",
+  "level_id": "default-endless",
+  "agent_id": "ext_trex_reactive_jump",
+  "run_file": "submissions/runs/ext_trex_reactive_jump_seed42.json",
+  "run_sha256": "sha256:598d54f9f6fc4d5c329458cacc87fefca7a24fc8f30eb43654f27bc32c7f367a",
+  "source": "5455bfa408ec6b707c7300ff194b7390733a766d",
+  "determinism_hash": "sha256:e119d60f9a337ca12e2a708b19c4fab7df71bcff5962f2f28e2d3ab8fc8e1669",
+  "observed_hash": "sha256:e119d60f9a337ca12e2a708b19c4fab7df71bcff5962f2f28e2d3ab8fc8e1669",
+  "original_receipt": {
+    "path": "gallery/trex-runner/origin.json",
+    "sha256": "sha256:3cea193d58c7648d2952daab0cb4f79189a060b67d2b8ba82eda17844bfaddea",
+    "verified_sha256": "sha256:3cea193d58c7648d2952daab0cb4f79189a060b67d2b8ba82eda17844bfaddea"
+  },
+  "movie_path": "gallery/trex-runner/trex-runner.mp4",
+  "video_sha256": "sha256:6b61ef60695c5b1a4631a84aa54aa30f52ef51ec62a44410af4e47188ba094b9",
+  "frames": 901,
+  "fps": 15,
+  "duration_s": 60.0667,
+  "width": 600,
+  "height": 150,
+  "size_bytes": 728167,
+  "tick_rate_hz": 60,
+  "total_steps": 3600,
+  "stride": 4,
+  "first_tick": 0,
+  "last_tick": 3600,
+  "sampled_ticks_count": 901,
+  "text": "原版 T-Rex Runner 画布 15 fps 原速录像（60 Hz 每 4 步采样 1 帧，覆盖第 0–3,600 步，共 901 帧 / 60.07 秒，完整呈现 46 次起跳、高低翼龙应对与 858 分无伤跑酷）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 901,
+    "byte_identical_frames": 901,
+    "all_byte_identical": true,
+    "distinct_png_frames": 900,
+    "distinct_rgb_frames": 900,
+    "pass1_manifest_sha256": "sha256:1b461f0314660f6211cdf671d2bf1c8e1387610a32166f6db578a28f5a6090fd",
+    "pass2_manifest_sha256": "sha256:1b461f0314660f6211cdf671d2bf1c8e1387610a32166f6db578a28f5a6090fd",
+    "first_frame_sha256": "sha256:869452f03199adfba83b7f8c2d68956d3e7abcd1b2e6a9bea6e32f261a0c0931",
+    "last_frame_sha256": "sha256:50e39ea0db138367eaf8be0734106d25c538b6d3264a48d27b9e7f7abbaf01b8",
+    "all_steps_matched_reference": true,
+    "observed_hash": "sha256:e119d60f9a337ca12e2a708b19c4fab7df71bcff5962f2f28e2d3ab8fc8e1669",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/trex-runner/trex-runner_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 600,
+    "height": 150,
+    "avg_frame_rate": "15/1",
+    "frames": 901,
+    "duration_s": 60.0667
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 10826,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 10786
+      },
+      {
+        "type": "free",
+        "offset": 10818,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 10826,
+        "size": 717341
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "wayou/t-rex-runner",
+    "commit": "5455bfa408ec6b707c7300ff194b7390733a766d",
+    "index_js_sha256": "sha256:e7a50d337bdbe4299068de034e4564cfe5fd45ca9257ded37b6ada9330cedf0f"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

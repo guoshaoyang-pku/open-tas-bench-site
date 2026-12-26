@@ -1,0 +1,106 @@
+{
+  "id": "pixel-forge",
+  "game_id": "ext_js_pixel_forge",
+  "level_id": "gauntlet_entities",
+  "agent_id": "tas_beam_lookahead_v3",
+  "run_file": "submissions/runs/ext_js_pixel_forge_gauntlet_entities_tas_beam_lookahead_v3.json",
+  "run_sha256": "sha256:57209d064e61572d3d974aa0ec25206a8562eb1515cb593391065dfee2215e89",
+  "source": "c657f9c5",
+  "determinism_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626",
+  "observed_hash": "sha256:91adb5a14b66da4bb4ae14c045d7c93cddf4e1a9f16d41852419af841498e626",
+  "original_receipt": {
+    "path": "gallery/pixel-forge/origin.json",
+    "sha256": "sha256:366710d7f01506a2d7797a93a0a35ad0457cb0f86666bc112ca0824dc545dc6b",
+    "verified_sha256": "sha256:366710d7f01506a2d7797a93a0a35ad0457cb0f86666bc112ca0824dc545dc6b"
+  },
+  "movie_path": "gallery/pixel-forge/pixel-forge.mp4",
+  "video_sha256": "sha256:534a792752d10a85839aaaa8260b4fa48c5ba40b8b6d50f969835c6277f205eb",
+  "frames": 294,
+  "fps": 30,
+  "duration_s": 9.8,
+  "width": 768,
+  "height": 432,
+  "size_bytes": 340020,
+  "tick_rate_hz": 60,
+  "total_steps": 586,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 586,
+  "sampled_ticks_count": 294,
+  "text": "原版 Pixel Forge 客户端 30 fps 原速录像（60 Hz 每 2 步采样 1 帧并含终局第 586 步，共 294 帧 / 9.80 秒，零死亡收齐 10 枚金币后踩中旗杆）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 294,
+    "byte_identical_frames": 294,
+    "all_byte_identical": true,
+    "distinct_png_frames": 294,
+    "distinct_rgb_frames": 294,
+    "pass1_manifest_sha256": "sha256:622af6fddf8f722211aaea05313ffe0d3ed3cde5143681d444fd1237bf3ad42c",
+    "pass2_manifest_sha256": "sha256:622af6fddf8f722211aaea05313ffe0d3ed3cde5143681d444fd1237bf3ad42c",
+    "first_frame_sha256": "sha256:8d2cb25b338e162b75fdafcc8f896fb43a8985f377dc9ce6cc92f4621a688c6b",
+    "last_frame_sha256": "sha256:5ae3bb4166ca1e43968eb2a3f49dd9da8ed14d456ad4db4f418f723df98a33e2",
+    "all_steps_matched_reference": true,
+    "reference_trace_sha256": "sha256:d792fb1496967aa2e7934f790e86384252d5201614e81d48979bd9f4ac0ff8ef",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/pixel-forge/pixel-forge_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "avg_frame_rate": "30/1",
+    "frames": 294,
+    "duration_s": 9.8
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 4021,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 3981
+      },
+      {
+        "type": "free",
+        "offset": 4013,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 4021,
+        "size": 335999
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "BadCodesGG/pixel-forge",
+    "commit": "c657f9c5a6dc66fd7ce73434b62329916707e47b",
+    "bundle_sha256": "sha256:a02356b119da8883b875ec66c67393854f0c997ddb4ac743e83137639e0af366"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

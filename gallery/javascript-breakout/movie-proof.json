@@ -1,0 +1,118 @@
+{
+  "id": "javascript-breakout",
+  "game_id": "ext_js_breakout",
+  "run_file": "submissions/runs/ext_js_breakout_ball_tracking_solver_seed42.json",
+  "run_sha256": "sha256:144a40d86fcec99397ed1941896bf09654ab9e6ec2a4ba2ac17c03a3f58cdbed",
+  "source": "eed59e2affa9423b93d2ac8ff93061bb88b33284",
+  "full_commit": "eed59e2affa9423b93d2ac8ff93061bb88b33284",
+  "repo": "jakesgordon/javascript-breakout",
+  "license": "MIT",
+  "determinism_hash": "sha256:44640aa789aec4082f56ba713d9c933c2ec8356b3e22fae0ea7d7a0b3939433a",
+  "observed_hash": "sha256:44640aa789aec4082f56ba713d9c933c2ec8356b3e22fae0ea7d7a0b3939433a",
+  "movie_path": "gallery/javascript-breakout/javascript-breakout.mp4",
+  "sha256": "sha256:1d14ef7f14944a6f52b9cea9cd39b451581a26369c177d1ec2c64a1bfb2b147a",
+  "video_sha256": "sha256:1d14ef7f14944a6f52b9cea9cd39b451581a26369c177d1ec2c64a1bfb2b147a",
+  "video_bytes": 992223,
+  "frames": 2700,
+  "fps": 15.0,
+  "fps_rational": "15/1",
+  "duration_s": 180.0,
+  "width": 640,
+  "height": 480,
+  "dimensions": [
+    640,
+    480
+  ],
+  "native_hz": 60,
+  "total_ticks": 10800,
+  "stride": 4,
+  "first_tick": 4,
+  "last_tick": 10800,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 32581
+    },
+    {
+      "type": "free",
+      "offset": 32613,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 32621,
+      "size": 959602
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 jakesgordon/javascript-breakout 640×480 画布（合成原版铺装底纹），60 Hz 每 4 步采样 1 帧共 2,700 帧（15 fps，180.00 秒，第 4–10,800 步）。第 1 关打掉 21/30 块砖，累计 1,775 分、剩 3 命，达 10,800 步上限。",
+  "timing": "Native 60 Hz (10800 ticks), stride 4 -> 15 fps (2700 frames). Frame i shows post-input tick 4 + 4*i at PTS i/15 s; final frame is tick 10800.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "allowed": [
+      "breakout.css",
+      "breakout.js",
+      "game.js",
+      "images/down.png",
+      "images/paving.jpg",
+      "images/up.png",
+      "index.html",
+      "levels.js"
+    ],
+    "blocked": []
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 2700,
+  "total_frame_pairs": 2700,
+  "png_stream_sha256": "sha256:9cb1e358a3db617d5bdcd1b3431e1e6792aacbbf8a5f7b87513e9958cec14c75",
+  "per_frame_hashes_sha256": "sha256:602dec75130bc9b9f934f5018804c18a02f0fd8b6610ed0cd48b9fe128e20135",
+  "unique_pre_encode_frames": 2700,
+  "identical_mp4_bytes": true,
+  "terminal_metrics": {
+    "state": "game",
+    "playing": true,
+    "level": 0,
+    "score": 1775,
+    "lives": 3,
+    "numbricks": 30,
+    "numhits": 21,
+    "tick": 10800,
+    "paddle_x": 245.333333,
+    "paddle_w": 84,
+    "ball_x": 289.164884,
+    "ball_y": 325.590116,
+    "ball_dx": -0.025035,
+    "ball_dy": -0.999687,
+    "ball_moving": true
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 4,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:96cf133e5326fe86096b5170ab21d21537692e5bcdd8d1b1e96527bf4de42b9c"
+    },
+    {
+      "frame_index": 1350,
+      "tick": 5404,
+      "pts_s": 90.0,
+      "pre_encode_png_sha256": "sha256:0ba9159938f7bf147948502624413ab907a81ccfb3f63f10c5d8944b3a1197ac"
+    },
+    {
+      "frame_index": 2699,
+      "tick": 10800,
+      "pts_s": 179.933333,
+      "pre_encode_png_sha256": "sha256:a88e795a257d8a40b2e3edd16e07ff5aad291fd1dcb0e84590a86031d839bfb2"
+    }
+  ]
+}

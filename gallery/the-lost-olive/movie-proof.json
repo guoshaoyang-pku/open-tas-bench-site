@@ -1,0 +1,106 @@
+{
+  "id": "the-lost-olive",
+  "game_id": "ext_js_canvas_sidescroller",
+  "level_id": "breakfast_table",
+  "agent_id": "tas_beam_speedrun_v1",
+  "run_file": "submissions/runs/ext_js_canvas_sidescroller_tas_breakfast_table.json",
+  "run_sha256": "sha256:b3e02030e1c19d5c04ca05ebc084311139478672b5289eed2767f3be13e2d8e3",
+  "source": "2186b9f4a02c",
+  "determinism_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406",
+  "observed_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406",
+  "original_receipt": {
+    "path": "gallery/the-lost-olive/origin.json",
+    "sha256": "sha256:5853d731e18fda9b6486d21790ed1b6806f11cd02c459854fcef29ea6c73b558",
+    "verified_sha256": "sha256:5853d731e18fda9b6486d21790ed1b6806f11cd02c459854fcef29ea6c73b558"
+  },
+  "movie_path": "gallery/the-lost-olive/the-lost-olive.mp4",
+  "video_sha256": "sha256:92c6741de8edc713980886904dca7167d351bfb8a77da710e83089e1c3b208db",
+  "frames": 229,
+  "fps": 30,
+  "duration_s": 7.6333,
+  "width": 1280,
+  "height": 720,
+  "size_bytes": 242847,
+  "tick_rate_hz": 60,
+  "total_steps": 457,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 457,
+  "sampled_ticks_count": 229,
+  "text": "原版 Canvas2D 客户端 30 fps 原速录像（60 Hz 每 2 步采样 1 帧，覆盖第 1–457 步，共 229 帧 / 7.63 秒，第 457 步落入餐盘通关）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 229,
+    "byte_identical_frames": 229,
+    "all_byte_identical": true,
+    "distinct_png_frames": 229,
+    "distinct_rgb_frames": 229,
+    "pass1_manifest_sha256": "sha256:d45a4c7ad10b5b16b013baed7efb247709943b5c4cca5fa314cfc2599bd9d09d",
+    "pass2_manifest_sha256": "sha256:d45a4c7ad10b5b16b013baed7efb247709943b5c4cca5fa314cfc2599bd9d09d",
+    "first_frame_sha256": "sha256:7e37f2e7b365f0d5789ec76db86cb2ea921147e1a1ab6b7b60843d58c7f2dd3d",
+    "last_frame_sha256": "sha256:78bebf59219bf9abd3e9dea99a959bfce5bab9e55705a5e2c1ce9725bbce2a74",
+    "all_steps_matched_reference": true,
+    "reference_trace_sha256": "sha256:63f823550c68916d0007da25a0bc1b0f861e475a1a1ec2ce97695a02dfb3cc6f",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/the-lost-olive/the-lost-olive_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "30/1",
+    "frames": 229,
+    "duration_s": 7.6333
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 3478,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 3438
+      },
+      {
+        "type": "free",
+        "offset": 3470,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 3478,
+        "size": 239369
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "m2-md/canvas-side-scroller-from-scratch",
+    "commit": "2186b9f4a02c4d55e26575d3366a49ad2f0f6110",
+    "bundle_sha256": "sha256:1b354b1cd102ee9fb88eb558582c9dca4903a88e863065564e8d9d1b24346619"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

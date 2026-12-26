@@ -1,0 +1,120 @@
+{
+  "id": "javascript-pong",
+  "game_id": "ext_js_pong",
+  "run_file": "submissions/runs/ext_js_pong_scripted_ball_tracking_seed42.json",
+  "run_sha256": "sha256:f03e030ad6e28913166604aaeeac5c92cc45d736a53a1797e64220076f49ea9e",
+  "source": "ca3240536e4f79ab7144388e56ed19de715b6662",
+  "full_commit": "ca3240536e4f79ab7144388e56ed19de715b6662",
+  "repo": "jakesgordon/javascript-pong",
+  "license": "MIT",
+  "determinism_hash": "sha256:cbd072db7a8ad3cc3d7950fab87079939ebbcc9da65283f1a55166f81939d380",
+  "observed_hash": "sha256:cbd072db7a8ad3cc3d7950fab87079939ebbcc9da65283f1a55166f81939d380",
+  "movie_path": "gallery/javascript-pong/javascript-pong.mp4",
+  "sha256": "sha256:37d574e0516c3108a02246957e841b2a1088fa819c28b637881442ef76ba5ea5",
+  "video_sha256": "sha256:37d574e0516c3108a02246957e841b2a1088fa819c28b637881442ef76ba5ea5",
+  "video_bytes": 598327,
+  "frames": 5236,
+  "fps": 15.0,
+  "fps_rational": "15/1",
+  "duration_s": 349.066667,
+  "width": 640,
+  "height": 480,
+  "dimensions": [
+    640,
+    480
+  ],
+  "native_hz": 60,
+  "total_ticks": 20944,
+  "stride": 4,
+  "first_tick": 4,
+  "last_tick": 20944,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 62669
+    },
+    {
+      "type": "free",
+      "offset": 62701,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 62709,
+      "size": 535618
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 jakesgordon/javascript-pong 640×480 画布，60 Hz 每 4 步采样 1 帧共 5,236 帧（15 fps，349.07 秒，第 4–20,944 步）。单人对战 9:0 零封 AI（双侧各 90 次回球），末帧显示原版 Winner 获胜界面。",
+  "timing": "Native 60 Hz (20944 ticks), stride 4 -> 15 fps (5236 frames). Frame i shows post-input tick 4 + 4*i at PTS i/15 s; final frame is tick 20944.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "allowed": [
+      "game.js",
+      "images/press1.png",
+      "images/press2.png",
+      "images/winner.png",
+      "index.html",
+      "pong.css",
+      "pong.js",
+      "sounds/goal.wav",
+      "sounds/ping.wav",
+      "sounds/pong.wav",
+      "sounds/wall.wav"
+    ],
+    "blocked": []
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 5236,
+  "total_frame_pairs": 5236,
+  "png_stream_sha256": "sha256:af44b72bc57b891556c10941ace43adbded57704d7fb74b09c643d8a7f3d19e9",
+  "per_frame_hashes_sha256": "sha256:621f71b96cdd68b2ffec9822fc7a86d544bea52a27f05878ed8a90c23da9e708",
+  "unique_pre_encode_frames": 5236,
+  "identical_mp4_bytes": true,
+  "terminal_metrics": {
+    "playing": false,
+    "score_left": 9,
+    "score_right": 0,
+    "score_diff": 9,
+    "winner": 0,
+    "tick": 20944,
+    "left_hits": 90,
+    "right_hits": 90,
+    "left_paddle_y": 210,
+    "right_paddle_y": 394.8,
+    "ball_x": 650.645556,
+    "ball_y": 463,
+    "ball_dx": 518.7,
+    "ball_dy": -511.346354
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 4,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:2134a2cb63a75f51f32302b09910e0b08dc3ffc25439b7870b12f2da9f4d49ca"
+    },
+    {
+      "frame_index": 2618,
+      "tick": 10476,
+      "pts_s": 174.533333,
+      "pre_encode_png_sha256": "sha256:0c79b993fe39d242a90bae30bff6609f21edd7869ff149f839065b12e0854cd5"
+    },
+    {
+      "frame_index": 5235,
+      "tick": 20944,
+      "pts_s": 349.0,
+      "pre_encode_png_sha256": "sha256:ab2484688a17d8e581d216ac06dd3654d6107b74af84df76e116dd4121a4fd50"
+    }
+  ]
+}

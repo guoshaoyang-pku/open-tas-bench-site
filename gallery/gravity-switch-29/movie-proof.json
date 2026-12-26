@@ -1,0 +1,118 @@
+{
+  "id": "gravity-switch-29",
+  "game_id": "ext_js_gravity_switch",
+  "level_id": "level_29_gauntlet",
+  "agent_id": "tas_timing_search",
+  "run_file": "submissions/runs/ext_js_gravity_switch_level_29_gauntlet_tas_timing_search.json",
+  "run_sha256": "sha256:2d2c7914af49473191e6e26e6de6592426718e599b9475c98ca6985fefa92f23",
+  "source": "c8f3915dac",
+  "determinism_hash": "sha256:e3c029058be69d303674be7b3d14aa80be4b5ebcf1d5ea5f36cc6bbeeee2b7a1",
+  "observed_hash": "sha256:e3c029058be69d303674be7b3d14aa80be4b5ebcf1d5ea5f36cc6bbeeee2b7a1",
+  "original_receipt": {
+    "path": "gallery/gravity-switch-29/receipt.json",
+    "sha256": "sha256:8b1bf7008cd6c48a6b3f398b9db6a783ff7fbcfc1a46e5f66499a537905a41c1",
+    "verified_sha256": "sha256:8b1bf7008cd6c48a6b3f398b9db6a783ff7fbcfc1a46e5f66499a537905a41c1"
+  },
+  "movie_path": "gallery/gravity-switch-29/gravity-switch-29.mp4",
+  "video_sha256": "sha256:c7a72f5b097fd7e9eb8b93d52d6366643ab46d6613a9c202958a65c80bcd15c2",
+  "frames": 65,
+  "fps": 30,
+  "duration_s": 2.1667,
+  "width": 500,
+  "height": 900,
+  "size_bytes": 16846,
+  "tick_rate_hz": 120,
+  "total_steps": 255,
+  "stride": 4,
+  "first_tick": 0,
+  "last_tick": 255,
+  "sampled_ticks_count": 65,
+  "text": "原版 Expo Web 客户端 30 fps 原速录像（120 Hz 每 4 步采样 1 帧并含终局第 255 步，共 65 帧 / 2.17 秒，展示第 29 关三次反转重力穿越脉冲激光并入传送门通关）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 65,
+    "byte_identical_frames": 65,
+    "all_byte_identical": true,
+    "distinct_png_frames": 65,
+    "distinct_rgb_frames": 65,
+    "pass1_manifest_sha256": "sha256:56891f6903f8d004f1ff0b792c310adc7ef426095fe7db5b0f4d36ef03b8ac50",
+    "pass2_manifest_sha256": "sha256:56891f6903f8d004f1ff0b792c310adc7ef426095fe7db5b0f4d36ef03b8ac50",
+    "first_frame_sha256": "sha256:66e477040415a2fa912f8a6751a650f538cdcdfcc41ad476ea9aa235339806d6",
+    "last_frame_sha256": "sha256:7c009a681f4cfde9b179d8796af430f42c08976ed9fe32bb09cc01b10054fef6",
+    "all_steps_matched_reference": true,
+    "trace_sha256": "sha256:622665d60dab7da81e62c3cf98de17f20e49060e9497eb5bee8ae3bb9375c6d6",
+    "laser_refresh_lag_steps": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      247,
+      248,
+      249,
+      250,
+      251
+    ],
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/gravity-switch-29/gravity-switch-29_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 500,
+    "height": 900,
+    "avg_frame_rate": "30/1",
+    "frames": 65,
+    "duration_s": 2.1667
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 1511,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 1471
+      },
+      {
+        "type": "free",
+        "offset": 1503,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 1511,
+        "size": 15335
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "ayushchauhan925/GravitySwitch",
+    "commit": "c8f3915dac4bfad19889917d20dbb01ea2ec4670",
+    "client_bundle_sha256": "sha256:87a3053d8d9d8bca6c5aa14b4f75048cd477dbdd35cf84647bcc0a7b0b077d14"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

@@ -1,0 +1,136 @@
+{
+  "id": "crisp-pakupaku",
+  "game_id": "ext_crisp_c_pakupaku",
+  "run_file": "submissions/runs/ext_crisp_c_pakupaku_timed_turn_p90_ph60_seed42.json",
+  "run_sha256": "sha256:faa85161f25186efa17aae0e4ec440affa6172b5f9c1727452a17258b64636fb",
+  "source": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "full_commit": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "repo": "abagames/crisp-game-lib-portable",
+  "source_file": "src/games/gamePakuPaku.c",
+  "license": "MIT",
+  "determinism_hash": "sha256:394594829578559c36fd05af2ab813dbf5ac934c8372e89937cd77fb54e59661",
+  "observed_hash": "sha256:394594829578559c36fd05af2ab813dbf5ac934c8372e89937cd77fb54e59661",
+  "movie_path": "gallery/crisp-pakupaku/crisp-pakupaku.mp4",
+  "sha256": "sha256:101dfdbccf37c0e8592a4f4a2cb67a1d71c253d20dce6aafd370402de2abf77a",
+  "video_sha256": "sha256:101dfdbccf37c0e8592a4f4a2cb67a1d71c253d20dce6aafd370402de2abf77a",
+  "video_bytes": 16501,
+  "frames": 69,
+  "fps": 30.0,
+  "fps_rational": "30/1",
+  "duration_s": 2.3,
+  "width": 600,
+  "height": 300,
+  "dimensions": [
+    600,
+    300
+  ],
+  "native_dimensions": [
+    100,
+    50
+  ],
+  "integer_scale": 6,
+  "native_hz": 60,
+  "total_ticks": 138,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 138,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 1498
+    },
+    {
+      "type": "free",
+      "offset": 1530,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 1538,
+      "size": 14963
+    }
+  ],
+  "ffmpeg_decode_ok": true,
+  "text": "原版 C 引擎 100×50 画布整数 6× 像素放大至 600×300，60 Hz 每 2 帧采样 1 帧共 69 帧（30 fps，2.30 秒，第 2–138 帧）。16 分，第 138 帧撞上红色幽灵结束。",
+  "timing": "Native 60 Hz (138 gameplay frames), stride 2 -> 30 fps (69 video frames). Frame i (0-based) shows 1-based gameplay tick 2 + 2*i at PTS i/30 s; final frame is tick 138.",
+  "renderer": "Unmodified upstream C engine (cglp.c + game*.c + random.c) with deterministic time() and exact browser/view.js + browser/character.js integer-pixel rasterizer.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 69,
+  "total_frame_pairs": 69,
+  "pre_encode_stream_sha256": "sha256:acecec9a41c3da0675f10761f5344e076366ddf1e8eb3af184718a73d5819f5c",
+  "per_frame_hashes_sha256": "sha256:fc43c2c4bacbdca0a48bbff764ee76594f52d495ebac0c46455c0948ab429634",
+  "unique_pre_encode_frames": 69,
+  "identical_mp4_bytes": true,
+  "existing_stills_pixel_exact": [
+    {
+      "n": 1,
+      "still_path": "gallery/crisp-pakupaku/000001.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 20,
+      "still_path": "gallery/crisp-pakupaku/000020.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 31,
+      "still_path": "gallery/crisp-pakupaku/000031.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 62,
+      "still_path": "gallery/crisp-pakupaku/000062.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 86,
+      "still_path": "gallery/crisp-pakupaku/000086.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 109,
+      "still_path": "gallery/crisp-pakupaku/000109.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 121,
+      "still_path": "gallery/crisp-pakupaku/000121.png",
+      "pixel_exact": true
+    },
+    {
+      "n": 138,
+      "still_path": "gallery/crisp-pakupaku/000138.png",
+      "pixel_exact": true
+    }
+  ],
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_rgb_sha256": "sha256:8a61343ded81f333403023f13425647db50c3365504405be93ed3df0bb3a8bb3"
+    },
+    {
+      "frame_index": 34,
+      "tick": 70,
+      "pts_s": 1.133333,
+      "pre_encode_rgb_sha256": "sha256:10696c4a80f16ab2eb3fac8a987af403cddea7e0978b6401137414ab23224096"
+    },
+    {
+      "frame_index": 68,
+      "tick": 138,
+      "pts_s": 2.266667,
+      "pre_encode_rgb_sha256": "sha256:c1604b254b8375c9a103a9038cf6a5677dfefb97c7e8d2a69405b35e3b6c4e21"
+    }
+  ]
+}

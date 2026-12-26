@@ -1,0 +1,106 @@
+{
+  "id": "driftlight",
+  "game_id": "ext_js_driftlight",
+  "level_id": "driftlight_all9_0death_speedrun",
+  "agent_id": "driftlight_beam_tas/combined_best_9of9",
+  "run_file": "submissions/runs/ext_js_driftlight_tas_all9_seed0.json",
+  "run_sha256": "sha256:72487fad94295e47fa85f117eff0a52ffaa1fbfedfd07ec624bb1693bec8564b",
+  "source": "01b4e8ed3918797b2dc90cc67e5f35b9c6d12e4e",
+  "determinism_hash": "sha256:81bcd827eab9c7001cfa5987a548b7683b8118321b83fa879836fb2a7fc685c6",
+  "observed_hash": "sha256:81bcd827eab9c7001cfa5987a548b7683b8118321b83fa879836fb2a7fc685c6",
+  "original_receipt": {
+    "path": "gallery/driftlight/origin.json",
+    "sha256": "sha256:84147e2cb7197b71b82a10f6f323c4d7a5c3bd002cf029c41bc21484c3ef820d",
+    "verified_sha256": "sha256:84147e2cb7197b71b82a10f6f323c4d7a5c3bd002cf029c41bc21484c3ef820d"
+  },
+  "movie_path": "gallery/driftlight/driftlight.mp4",
+  "video_sha256": "sha256:17a7c3565501ac1c9b1cbe9a62ec55de1417aff282a078e1e7c271b42a108f1e",
+  "frames": 486,
+  "fps": 20,
+  "duration_s": 24.3,
+  "width": 960,
+  "height": 540,
+  "size_bytes": 701521,
+  "tick_rate_hz": 120,
+  "total_steps": 2908,
+  "stride": 6,
+  "first_tick": 1,
+  "last_tick": 2908,
+  "sampled_ticks_count": 486,
+  "text": "原版 Driftlight 客户端 20 fps 原速录像（120 Hz 每 6 步采样 1 帧并含末步第 2,908 步，共 486 帧 / 24.30 秒，完整展示九关全通、8 枚宝石与零死亡轨迹）。",
+  "dual_run": {
+    "passes": 2,
+    "frames_checked": 486,
+    "byte_identical_frames": 486,
+    "all_byte_identical": true,
+    "distinct_png_frames": 486,
+    "distinct_rgb_frames": 486,
+    "pass1_manifest_sha256": "sha256:50156567e5d4d0c624f36603eb76bab1e062566779fdd7686fdd88835f0a8566",
+    "pass2_manifest_sha256": "sha256:50156567e5d4d0c624f36603eb76bab1e062566779fdd7686fdd88835f0a8566",
+    "first_frame_sha256": "sha256:eef4bd8b1f71865b4f01e6b44f426fc33da63714c84332401ad889a3e3b74a17",
+    "last_frame_sha256": "sha256:f4fc8d38491d403441dfbaeee888299fe05afad3b58a2af9b0be63f53c100342",
+    "all_steps_matched_reference": true,
+    "reference_trace_sha256": "sha256:19b4aff9d1d32032d6e39aba243db411e114558458af8ee6cbfecfac3100c2e2",
+    "chromium": "161.0.8219.4"
+  },
+  "encode": {
+    "crf": 21,
+    "preset": "medium",
+    "profile": "high",
+    "pix_fmt": "yuv420p",
+    "threads": 1,
+    "audio": "none (-an)",
+    "movflags": "+faststart",
+    "contact_sheet": "/private/tmp/otb-wave77.cI55kf00/public/vid_platform_more/inspect/driftlight/driftlight_sheet.png"
+  },
+  "ffprobe": {
+    "video_streams": 1,
+    "audio_streams": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "20/1",
+    "frames": 486,
+    "duration_s": 24.3
+  },
+  "faststart": {
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 6094,
+    "atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 6054
+      },
+      {
+        "type": "free",
+        "offset": 6086,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 6094,
+        "size": 695427
+      }
+    ]
+  },
+  "decode_check": {
+    "command": "ffmpeg -v error -xerror -threads 1 -i <mp4> -f null -",
+    "ok": true
+  },
+  "upstream": {
+    "repo": "idocohenman-del/driftlight",
+    "commit": "01b4e8ed3918797b2dc90cc67e5f35b9c6d12e4e",
+    "bundle_sha256": "sha256:216588e5f80190056b71c05549c7af49b68634dd6e0ce8bad9a30c386e9661e6"
+  },
+  "network_requests": 0,
+  "audio_loaded": false
+}

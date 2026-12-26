@@ -1,0 +1,579 @@
+{
+  "id": "tatham-tracks",
+  "family": "tatham",
+  "basis": "solution",
+  "game_id": "tatham-tracks",
+  "run_file": "submissions/runs/ext_tatham_hard_v2_tracks_solver.json",
+  "run_sha256": "sha256:0a2af13979e3d3c1d2914ca5a1a15bfeea9c52db9af14fe50f478313f2d503d1",
+  "source": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "determinism_hash": "sha256:993b4052b8e816db8416be15472b0486c5022ba19816230abb1570239552ff84",
+  "observed_hash": "sha256:993b4052b8e816db8416be15472b0486c5022ba19816230abb1570239552ff84",
+  "movie_path": "gallery/tatham-tracks/tatham-tracks.mp4",
+  "video_sha256": "sha256:c07df31e8ce2ffdddf1749c32b36a5d1ed069f943b2c67b6000932544fb67cc7",
+  "frames": 92,
+  "fps": 4,
+  "width": 854,
+  "height": 854,
+  "duration_s": 23.0,
+  "bytes": 166752,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_box_offsets": {
+    "ftyp": 0,
+    "moov": 32,
+    "free": 1907,
+    "mdat": 1915
+  },
+  "crf": 18,
+  "text": "4 fps，按求解器解答顺序每 8 项采样 1 帧（共 669 项、85 个棋盘态，含轨道与排除标记；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 92 帧，23.00 秒，原版棋盘绘制无声直录。",
+  "sampling": {
+    "total_actions": 669,
+    "stride": 8,
+    "sampled_states": 85,
+    "unique_rgb_states": 85,
+    "hold_final_frames": 7,
+    "hold_final_seconds": 2.0
+  },
+  "dual_run": {
+    "rounds": 2,
+    "byte_identical_pre_encode_pngs": true,
+    "byte_identical_pre_encode_rgb": true,
+    "round1_manifest_sha256": "sha256:58c60e0edd14533828bafdc0f8833ae9515059b11b25940d1ab6c49ac11eb1c6",
+    "round2_manifest_sha256": "sha256:58c60e0edd14533828bafdc0f8833ae9515059b11b25940d1ab6c49ac11eb1c6",
+    "pre_encode_frames_sha256": "sha256:d3f77ea95285cc86334eb02178d7087673b2f76bea3cbd1c585ff8a787bf14ef",
+    "pre_encode_frames": [
+      {
+        "frame_idx": 0,
+        "step": 0,
+        "png_sha256": "sha256:3c8fdb61d946e48873a8d6ebf1eca4473766fd171ce61ff52e116854119fb299",
+        "rgb_sha256": "sha256:e80bac04441556883737731a54b40024ee515f059ff276ec405722d40892debc"
+      },
+      {
+        "frame_idx": 1,
+        "step": 8,
+        "png_sha256": "sha256:90dbe82bf6e79ab0369833d65e6dfc268c2eff3106ed7c18c42ac65b7346554c",
+        "rgb_sha256": "sha256:f6e2f4a8263154d0681dfe350a9155626e102897cf6553e7a5650f4f16a50b14"
+      },
+      {
+        "frame_idx": 2,
+        "step": 16,
+        "png_sha256": "sha256:df3c45a126e36856aa228f71f6edabd327b7fc88355dd029cc514bf00b11f54f",
+        "rgb_sha256": "sha256:ca6b58ae98ebffcc832b89e41cfa89ce8232332ab92c607b2f59ef3eb923b12d"
+      },
+      {
+        "frame_idx": 3,
+        "step": 24,
+        "png_sha256": "sha256:ef19b2f6253c0f857db82d712509ed46072cd4b5d6a6f63623cdbb2bfca50d64",
+        "rgb_sha256": "sha256:319e4134bb0d81a7a978763a33a524b0d39377f102073e256909c0807864f6b8"
+      },
+      {
+        "frame_idx": 4,
+        "step": 32,
+        "png_sha256": "sha256:814cf338f7b934f26e209bff34a7096a9e934e17fe19a7acccdbeb967f70e926",
+        "rgb_sha256": "sha256:261913110f9942488138491dda5c8d56799f5d1ee05a07855781fb9d099968bf"
+      },
+      {
+        "frame_idx": 5,
+        "step": 40,
+        "png_sha256": "sha256:dd0e8757d9103145683e040e31714371f26346db7160a2dc4057b5c0b5229e48",
+        "rgb_sha256": "sha256:18d37d0b32025a707692b1cfb9808621fad7bac585c64394898250ce3e9b3ec9"
+      },
+      {
+        "frame_idx": 6,
+        "step": 48,
+        "png_sha256": "sha256:67ae08b784bf6517aee93a25d25dcfad6945ac3ff30bb6805a7e337481aeaa27",
+        "rgb_sha256": "sha256:243046a194af203d63226a950086f5b0ff52fe892dd86ed4b564c5cc9009ecb2"
+      },
+      {
+        "frame_idx": 7,
+        "step": 56,
+        "png_sha256": "sha256:60e05103d2a8ea2e870b9ebc599f0122c9aab91ef1974008f8c6c066cb0b6455",
+        "rgb_sha256": "sha256:9e7ac69aa7fe2b27d5f12457dab284fd6add86988a06926f81adeb7255f42cd9"
+      },
+      {
+        "frame_idx": 8,
+        "step": 64,
+        "png_sha256": "sha256:4e4d62932b6d355a60cd7f92fc70d80ded77225608d94d078236fef47c3f3050",
+        "rgb_sha256": "sha256:4fe2a6460f94a147da60c48f09a359982cc870a3a2517188d070e3eb69f97cd2"
+      },
+      {
+        "frame_idx": 9,
+        "step": 72,
+        "png_sha256": "sha256:dc4cf9c71a3eab450f2b1b606803deec386c4b75538a7ad13d62cdf2a982c7f1",
+        "rgb_sha256": "sha256:d7b2daa99fbd2a2e230faf40ca09a59cbc20f30bd273fb60721980e021376c9c"
+      },
+      {
+        "frame_idx": 10,
+        "step": 80,
+        "png_sha256": "sha256:53420ff1811e215e1f10f2ae90da6f610e763b424dd7bb450853280e14526d57",
+        "rgb_sha256": "sha256:a3041029001c36783e3f150b16d480c697c65cf2d35d15976f005e8affeb58cf"
+      },
+      {
+        "frame_idx": 11,
+        "step": 88,
+        "png_sha256": "sha256:0ce43cab33fd2bd81080684c0f89e5d5c30158a6e06101cc63a73ac2f12c7a2b",
+        "rgb_sha256": "sha256:fab0cfc07fc23647813089475a1053c508e5db0dab5abda2a75602786bc10ad8"
+      },
+      {
+        "frame_idx": 12,
+        "step": 96,
+        "png_sha256": "sha256:a1abedd16a46bed23e9c8a3e9211c057f99c64323d518dccf2493cf925896e7b",
+        "rgb_sha256": "sha256:f2eb26e8e3e8ffa00973d1ca2980980d300d91754c6a46a1d1fe3bd67e7b2364"
+      },
+      {
+        "frame_idx": 13,
+        "step": 104,
+        "png_sha256": "sha256:1e7c5b6d8238cba0b01df0d1639ea0fc2c7dd5d0e0e64e73761ca557eb6c987d",
+        "rgb_sha256": "sha256:093c78caa4c4096d92c5afc143dc90197a852d672815412e18223fbdba54a9d8"
+      },
+      {
+        "frame_idx": 14,
+        "step": 112,
+        "png_sha256": "sha256:23c2c4bbd8a9520af1285a32f5770ce88e91a7661cb31134d479be7fb5dc8b2b",
+        "rgb_sha256": "sha256:b335fc2ddd5f6162a383d6dd119206ef6da2deacd477a25041fc006ee3dfe514"
+      },
+      {
+        "frame_idx": 15,
+        "step": 120,
+        "png_sha256": "sha256:4215bac0d95feda58554819f0576a96468a40e60e5532fc1cae12ba4371b6102",
+        "rgb_sha256": "sha256:6cdc3ac2bdd9ab24e6c15efae9fef39511296708f22d18d0548cca6fe717be03"
+      },
+      {
+        "frame_idx": 16,
+        "step": 128,
+        "png_sha256": "sha256:23b24c9151c26be4f966fef247c95407c50add57ad07e77dfe333b629738b996",
+        "rgb_sha256": "sha256:2ed6bd66dfd731de3aad04833a1d3b44db18c87c326abbaa52119b1471f8b963"
+      },
+      {
+        "frame_idx": 17,
+        "step": 136,
+        "png_sha256": "sha256:10b26a9fe9994fee6b5c1a37ba86cec397789f573d249bc98f2c27ed12071a23",
+        "rgb_sha256": "sha256:1a9089c49eb486b2d748d7aec9f31db2bcc0965206afdf0fb9e9bacb569e7a64"
+      },
+      {
+        "frame_idx": 18,
+        "step": 144,
+        "png_sha256": "sha256:1f52ba5470d35d4b7edafac6a42eeed38877759fb5541e40bda93d2e967a7dc5",
+        "rgb_sha256": "sha256:7ba285fd6fef7bdb8b2f133764b4980e7fd0dffcef2198cc17ff80f13ae6912e"
+      },
+      {
+        "frame_idx": 19,
+        "step": 152,
+        "png_sha256": "sha256:d7b4fd3bc44f9173151ce4438dbc28e81e7f771e6885ce0feb15b25e4955cd19",
+        "rgb_sha256": "sha256:07f19d6aeb17dd0ee2bee24085421ff8e3b2f53999e0eabcd9bf2c193855d708"
+      },
+      {
+        "frame_idx": 20,
+        "step": 160,
+        "png_sha256": "sha256:885fa2342806732875bf25c92f7b4149aa539cbbc73c3324221618b206764616",
+        "rgb_sha256": "sha256:2dac758abcc26a9242d8f0bfec0acca5c0e9d37078def3eea1bc5b171ff809a9"
+      },
+      {
+        "frame_idx": 21,
+        "step": 168,
+        "png_sha256": "sha256:d1c29d77658fdc49881bd9a838b1573bddadb3fb1f5aed556a327af4bb3311e8",
+        "rgb_sha256": "sha256:c739fb29e7a49b77fa0c1464c51fedc6a6a468370872dd968d2ba8d373aa6d1e"
+      },
+      {
+        "frame_idx": 22,
+        "step": 176,
+        "png_sha256": "sha256:e50d42e5c2bc98336fe49ee8a08cb9c802cbfbd1f5158c8187d551d4ed628fe9",
+        "rgb_sha256": "sha256:a755f251d069a54502260b837a0c46d8935aee8e8b009e172ead5f443b89b8d8"
+      },
+      {
+        "frame_idx": 23,
+        "step": 184,
+        "png_sha256": "sha256:e80ca59596077d49ef80757cc0967b02d413c970092f586d80818bf1dbdf5e9d",
+        "rgb_sha256": "sha256:7bb2c0ea0aac63ec893ce639c2f071347be9de177743ef66141f5eb31249d3f7"
+      },
+      {
+        "frame_idx": 24,
+        "step": 192,
+        "png_sha256": "sha256:ec0953f06ffc2a43d5d01d6f29ebcf59fd00adacba7db4a5c4a99abe1a55a12f",
+        "rgb_sha256": "sha256:7df1487530a803c55db58094f56575ef1c085480e9eb11cf6144bc09434da203"
+      },
+      {
+        "frame_idx": 25,
+        "step": 200,
+        "png_sha256": "sha256:59094a080895706b6b2fd7df691e051b7a998128ec338fc5f345c62c3421f6cb",
+        "rgb_sha256": "sha256:9d7756d68f3324c39704e6569e4143f5d5d7a7cad1b853b182e88a67571d1229"
+      },
+      {
+        "frame_idx": 26,
+        "step": 208,
+        "png_sha256": "sha256:dcc55f5a50632300f844d832288583045f94cee3f0bb05c85855e08bc6d5b690",
+        "rgb_sha256": "sha256:88fc3ea4a4dae160b338af5103ff46755e0d3d043b55ac8ec39da8c664fc54b7"
+      },
+      {
+        "frame_idx": 27,
+        "step": 216,
+        "png_sha256": "sha256:56a080f6930d06a1de5a3051ca05ec4ff6791d0d58a5ae0de75cb1e3dd867fbb",
+        "rgb_sha256": "sha256:446b7c5277453d9b47ddb740787bb7acdbd681e10bf7af556e14d2cfeecc9e9a"
+      },
+      {
+        "frame_idx": 28,
+        "step": 224,
+        "png_sha256": "sha256:657071bea400cd96cae892996ad4f1ca8469c79bc1835a72594dee85732b362a",
+        "rgb_sha256": "sha256:5af5c876a0b63e748534aa9df1bb578efb9bd51c91b21e4b89ad74809721c5f4"
+      },
+      {
+        "frame_idx": 29,
+        "step": 232,
+        "png_sha256": "sha256:27e503d42428b876ed31e22f07f10a484d94acc5577864e9e85328dc74671ca1",
+        "rgb_sha256": "sha256:b694078b91ff0117c34e45d38e41f5a6f8d6da932760e72eab721b56d44b2a6c"
+      },
+      {
+        "frame_idx": 30,
+        "step": 240,
+        "png_sha256": "sha256:8cc8b091b62360b9f9b9526f77b3eb572c7e214bf46662c7fa1e29546624b18f",
+        "rgb_sha256": "sha256:affe550e4d66da9edcec81ce68852c03a8a2fc07995eb6c4bc3569d575c7efe9"
+      },
+      {
+        "frame_idx": 31,
+        "step": 248,
+        "png_sha256": "sha256:b40119ec3a589c6828f67dd5842b58a8df86f258a72b0d2c63e62c9862f15ec3",
+        "rgb_sha256": "sha256:ba192d78859b04f04d698314e649a51dc1f45f40be93488e1aac8dc3f0214ad9"
+      },
+      {
+        "frame_idx": 32,
+        "step": 256,
+        "png_sha256": "sha256:e5af920d1af0b0c731716f4650424d52155a9a2892ccc579e067e0a21be5cd8a",
+        "rgb_sha256": "sha256:969a1af1979fd13ba9c7a247cd28e2c93e2984743963efa82560d0ea84da03bf"
+      },
+      {
+        "frame_idx": 33,
+        "step": 264,
+        "png_sha256": "sha256:119994c0af6fb5f260599ee968410d538e8c9853da237198acff6fa15d06ca4c",
+        "rgb_sha256": "sha256:0593c1d253ae0885df7112b61a7fbbdaadb71138592a0009cbf8ac30cbf098c0"
+      },
+      {
+        "frame_idx": 34,
+        "step": 272,
+        "png_sha256": "sha256:12eb5ac09ee57de631ff4518f3fd3b9681578926dde59d9eb093f7e186786c3d",
+        "rgb_sha256": "sha256:6db2940bb37487fd282d4ac3afbaa23f3e234b6afb42c38ae58dea7b092a7166"
+      },
+      {
+        "frame_idx": 35,
+        "step": 280,
+        "png_sha256": "sha256:6316c3a33b90e30cd04443e14b2581669965b64e0e52346175cd637025e24688",
+        "rgb_sha256": "sha256:6bf6d180504cfcfa6caf41854937586ef9a762276eac660b3e68c6626a3655ac"
+      },
+      {
+        "frame_idx": 36,
+        "step": 288,
+        "png_sha256": "sha256:be6965ad9055066e41bf79a02237956a84d6295ec19ca68028b3f1d3f6a1ea2b",
+        "rgb_sha256": "sha256:5299287068f358e0e29120ee4c13ae33ff308dd2f5b0c573ba766299a682c5c7"
+      },
+      {
+        "frame_idx": 37,
+        "step": 296,
+        "png_sha256": "sha256:cb4386d0365816d00a656f2ccb23075c6864e6dfce0703c3651fbbe5f0c975c5",
+        "rgb_sha256": "sha256:55be22cb24ca5504637bd0050d1b64ec901145276a0c60ab99333eb44629c85b"
+      },
+      {
+        "frame_idx": 38,
+        "step": 304,
+        "png_sha256": "sha256:cd4fe23100cd515739319cd12ab6fa534adba0978ae22a3cd77f6e50fb6a1d64",
+        "rgb_sha256": "sha256:ce175abec916af1cf614d451cb4c3e8572c6dcbb4d11b6b0e4b2da28962f4d4e"
+      },
+      {
+        "frame_idx": 39,
+        "step": 312,
+        "png_sha256": "sha256:dfe6666a705d366130051b16d672cd222e347352c0e5f61bf13c3bbba6adb535",
+        "rgb_sha256": "sha256:28c42609c7531c68637968af6d48bb6405e057c555c9cc70c5a866bc51639ccb"
+      },
+      {
+        "frame_idx": 40,
+        "step": 320,
+        "png_sha256": "sha256:8747a6f946f53af51c96cccdbe1d0890c614aea49d191d710be979c59f64fe38",
+        "rgb_sha256": "sha256:5704f77399057ab669e58c65e724cabf3a7ee9d9f722f535c6d45caa6cb2d723"
+      },
+      {
+        "frame_idx": 41,
+        "step": 328,
+        "png_sha256": "sha256:d3546a80cbdf7c677de08ffb95e7f900a607f3bba8c1b37cbc2402d74c09a10c",
+        "rgb_sha256": "sha256:8bee514c10699f8a5d1fdc99d26229747950a0dede3aa06e6042a2275c022c57"
+      },
+      {
+        "frame_idx": 42,
+        "step": 336,
+        "png_sha256": "sha256:2c4d45fdcfdf8237fb6c016a57281a5df568407c88bb7e1c320f2a298d7d909e",
+        "rgb_sha256": "sha256:e685301df2f1fed9b839ec7079f08a0a21ad8f87a4eb208e86f2d0647282aaa7"
+      },
+      {
+        "frame_idx": 43,
+        "step": 344,
+        "png_sha256": "sha256:453acdee39eda24b43064f886fe12b65a0c2f0dcc17bdf343fbe170e837b567c",
+        "rgb_sha256": "sha256:af5f5eea03345a599d152b8ae240e359b04680be74bf76899d998fb2b7afeab6"
+      },
+      {
+        "frame_idx": 44,
+        "step": 352,
+        "png_sha256": "sha256:91b277b01686b14b9e36ee0c5cd72176115b79c7ba47ac6a6be70bb1d6c383d0",
+        "rgb_sha256": "sha256:93e9d357ff41ea070d33ab15f4b3e46424f5368d7e9ba3ec6969aa65994fad3a"
+      },
+      {
+        "frame_idx": 45,
+        "step": 360,
+        "png_sha256": "sha256:e8b95e58b3c359a2f85ecfa2f0bfae83392d28d198e9f36bccd80fd3b24f4e25",
+        "rgb_sha256": "sha256:b87eeb8b30bc787702256354db2a1115d892243ffa6bdd62f7b8ba8f36409f15"
+      },
+      {
+        "frame_idx": 46,
+        "step": 368,
+        "png_sha256": "sha256:2000336cb0de90a3c1785088669dc0a698f937febe7e0c705ceff85a0c1cf382",
+        "rgb_sha256": "sha256:257b922b4b741ac35d51f179d635e6f5d673a1357b3e6c509683408e6acc05f4"
+      },
+      {
+        "frame_idx": 47,
+        "step": 376,
+        "png_sha256": "sha256:7b00f304286623443cd7d17a582a7c151a590d6f0c71b6fc0d57927503547980",
+        "rgb_sha256": "sha256:18705b3138b0a66b10a2c5fa9365e7aa7e23964d86db03dc51923089fa26d24a"
+      },
+      {
+        "frame_idx": 48,
+        "step": 384,
+        "png_sha256": "sha256:200dc2d13e0e205e2587ae7e5164d361377d6fd058bc22fb50ad6af14cc96b81",
+        "rgb_sha256": "sha256:5fe002da1c700425e5d1b57ee8af0d8d6987e70ad14af3690ab7500a656d1157"
+      },
+      {
+        "frame_idx": 49,
+        "step": 392,
+        "png_sha256": "sha256:8b55be2d128cc2f1ca76bc6144d3f31cd1b184b64871bd2d57c95347ed66d3eb",
+        "rgb_sha256": "sha256:74eb64390564a79f596071b932869882276b1cf03d90f309766cc2da7c798422"
+      },
+      {
+        "frame_idx": 50,
+        "step": 400,
+        "png_sha256": "sha256:0c1a47fe13dc74d773a0a6f72db7eb4883767218432472ab1b7dfc7ee6501d6d",
+        "rgb_sha256": "sha256:36ff0bd90adfb1ef72e6e65ab642dc9fba564b3812be9548fb3230ad9bb8a246"
+      },
+      {
+        "frame_idx": 51,
+        "step": 408,
+        "png_sha256": "sha256:f05420f4a14bb8276b06bdbaf99a845b13bc256bd666045be20c288f83fa2f3c",
+        "rgb_sha256": "sha256:92b16ec380c3303f8594b841eb1d2e4924ef892406c517c317a66ea56a97ae0b"
+      },
+      {
+        "frame_idx": 52,
+        "step": 416,
+        "png_sha256": "sha256:100e0642f8689787deb75f32993230493a3deecd252a3810a48927b69fe58dc2",
+        "rgb_sha256": "sha256:e4602957f3732960022cb98fbd9446dad4aa72c0f80fc262b061f63f7192ae55"
+      },
+      {
+        "frame_idx": 53,
+        "step": 424,
+        "png_sha256": "sha256:93805ff3d8bf2655c643d18cd6c83f5bbfae05c26daf81f83057638c4ed7a1df",
+        "rgb_sha256": "sha256:0e4b564f302f27731d5ef702df7e36f9743fdf2547f2fc530b049ba29cedac3d"
+      },
+      {
+        "frame_idx": 54,
+        "step": 432,
+        "png_sha256": "sha256:595f392330721071532a4369df431fa7d39159d46c7d933d1750bcea805df788",
+        "rgb_sha256": "sha256:cccf926e5bfed98c47deae9d6340a5cccf55d9cffb12c491c09f9879e19966bc"
+      },
+      {
+        "frame_idx": 55,
+        "step": 440,
+        "png_sha256": "sha256:bdfe7ce839764696ba0d4ec4ed25147357d22d1e7e68cab1ed674040ab4f4f80",
+        "rgb_sha256": "sha256:f23e3a6e890a45d49cebf8a36067849924269f4c427a4b01d736660d8a0f18b4"
+      },
+      {
+        "frame_idx": 56,
+        "step": 448,
+        "png_sha256": "sha256:b6ad4819bbaa132355fb47b1b0081d28932b29806b68345daae3ad42a75a532c",
+        "rgb_sha256": "sha256:1df295878b7397c358d4ca4b93d053d9b7e4982a6c327e46a6e2a4e43284b1eb"
+      },
+      {
+        "frame_idx": 57,
+        "step": 456,
+        "png_sha256": "sha256:2056d6af0ff32fb0476304ae117e57d490acb345975f553b9259ef663d3705cd",
+        "rgb_sha256": "sha256:85198ea4002425e716290ada354807795d8e518704d0d562234e87628bf29ba2"
+      },
+      {
+        "frame_idx": 58,
+        "step": 464,
+        "png_sha256": "sha256:4d10fb6a6077c863cf8902a68a82a8131107d0a998eadf7ff31e1e55521e707e",
+        "rgb_sha256": "sha256:2d1bd407d082804339e73a2177fa8284b051dbbece313d7976136242e35a9aaa"
+      },
+      {
+        "frame_idx": 59,
+        "step": 472,
+        "png_sha256": "sha256:0dfd23df04d6f1fa98fa7a25178eb01629b60f31744b9d86dbf041dd2e24633d",
+        "rgb_sha256": "sha256:af9d004b720fa20467eeb6ca5d81e66d413160adfe660e608b6ddb54425774fe"
+      },
+      {
+        "frame_idx": 60,
+        "step": 480,
+        "png_sha256": "sha256:adf15fa80cfff54cbc266a459456839b8791673eda49fec70f48228d9eeace3a",
+        "rgb_sha256": "sha256:fe5a261bb00bf855607f6f24ba4b53703cc386576334a4f29428ee921e05e8ef"
+      },
+      {
+        "frame_idx": 61,
+        "step": 488,
+        "png_sha256": "sha256:f5b9a3496818becc09734eebd1e17616f8c76fd13eab189f9f69393e3a4d4025",
+        "rgb_sha256": "sha256:befa6e776b15a478a469b2c7f2c4f08d9859002a4583ec9b6d23df26f0f0a28b"
+      },
+      {
+        "frame_idx": 62,
+        "step": 496,
+        "png_sha256": "sha256:4e398bc118277d14b8309348fecf710af3d6725ac21c9f0c4adfffca54da502a",
+        "rgb_sha256": "sha256:cd541ae345aaa0b0015321521fe0ddb9ccd9a5a4dfbf9851f7d36984d890ab7d"
+      },
+      {
+        "frame_idx": 63,
+        "step": 504,
+        "png_sha256": "sha256:9ea1bf3282de622310c6dabc286342528327a5d1f76b481d9c6bb5e264da1451",
+        "rgb_sha256": "sha256:ffd107dd0397856303da60fa4204d1e45fc4dbab6e193fd31342dce58e5b8b17"
+      },
+      {
+        "frame_idx": 64,
+        "step": 512,
+        "png_sha256": "sha256:bc9f7d24efc93a8d3a92bc4cf984201bbfc0854c4bac9efefd3e33478c8634f0",
+        "rgb_sha256": "sha256:00f8b17c9d011188b34560c2e94620e544566ee5c2b50405e69b0b7469f03ce8"
+      },
+      {
+        "frame_idx": 65,
+        "step": 520,
+        "png_sha256": "sha256:2fa1f6222478edec3dc97330c16f8388f0bdcd9350d6c9859023cbb1d39ccf36",
+        "rgb_sha256": "sha256:058c496d0be14d10e43ef38569d8e41e808846d7545a280f31cb52cba51b5e3c"
+      },
+      {
+        "frame_idx": 66,
+        "step": 528,
+        "png_sha256": "sha256:505a2339db782b2a674aa440d18a87305aae4a5d033a59173b21f9d5feab5aa5",
+        "rgb_sha256": "sha256:8c02b7ea8a762ae91f1a374be8955624e5efacd716e92566764e457a309c8442"
+      },
+      {
+        "frame_idx": 67,
+        "step": 536,
+        "png_sha256": "sha256:60ddf71fe21f7d9db8a936a796eac38dfacd4680343a400ab60c8a3bc8a65ea7",
+        "rgb_sha256": "sha256:defde595bf6e2823f1e3934949df2cf2deb4e90adcf56d08dce297223a16bc07"
+      },
+      {
+        "frame_idx": 68,
+        "step": 544,
+        "png_sha256": "sha256:c19b4d1b76cd3cb888cb1aa369fbd8b1a702188e7e7f9b7ee016a16dff2f592c",
+        "rgb_sha256": "sha256:338d33b26e739d8df327199e8df8dcaf0e6a61b1b9a4f3facd49c52aecf921fd"
+      },
+      {
+        "frame_idx": 69,
+        "step": 552,
+        "png_sha256": "sha256:01eec4b226c222e1269ecd30f1c038496e8a628323528f6821d02dc543d63590",
+        "rgb_sha256": "sha256:345eed8e780db211dec5683c4798d2efb454dcc798a2c675ec3aedfee0cb9d6d"
+      },
+      {
+        "frame_idx": 70,
+        "step": 560,
+        "png_sha256": "sha256:f1db73be49b09a42d28730507d5a6ef783e0f00f8818bf1b82b572d8b8e4f433",
+        "rgb_sha256": "sha256:fa879adfdf4f73ee98e158b00758dad623b1a8ce368605bb5b20eee804f24af3"
+      },
+      {
+        "frame_idx": 71,
+        "step": 568,
+        "png_sha256": "sha256:de77fc02ecb410f9c2c2851387f2b48ff12f169891f7830ad6d3131dc432256c",
+        "rgb_sha256": "sha256:b79c8ea7df0d01f23022e7b0818f9a07a15c28beee13875f2bfa9dd9663991cb"
+      },
+      {
+        "frame_idx": 72,
+        "step": 576,
+        "png_sha256": "sha256:fdd29d92f12783f2716bd7460997b9b95b239a6dd12e6b95780d2f825c96fe1b",
+        "rgb_sha256": "sha256:43bb4ea14fb5a5ec7abd6ce8494bf7bdec1210e9d41c0adbd7e3f2e398d7bed7"
+      },
+      {
+        "frame_idx": 73,
+        "step": 584,
+        "png_sha256": "sha256:4f771015a25e8224b7f473335dc5e11b8be6546fdc1be41b0b75553d0cf97b96",
+        "rgb_sha256": "sha256:9e78b6ec859f2888e7e5a84b7f020d91ea366abbb0ea9b127d94caefa715af56"
+      },
+      {
+        "frame_idx": 74,
+        "step": 592,
+        "png_sha256": "sha256:31151d06463393a960669b6971eef445835d163f9f26d54d7bad873275327841",
+        "rgb_sha256": "sha256:4306373df18b2e9d3d47f557c9232fe96bd43e43b05caf3fb19776e1b64e32b2"
+      },
+      {
+        "frame_idx": 75,
+        "step": 600,
+        "png_sha256": "sha256:da1303872b1321c1a504d822bdd11df074b61d955e3e21d47f85eb42fe5a0a92",
+        "rgb_sha256": "sha256:cfe86b031f900fbcc7dde7ecacf4d65436453b50bd7b4984b94f504404f7ced1"
+      },
+      {
+        "frame_idx": 76,
+        "step": 608,
+        "png_sha256": "sha256:0d97ccbbbf5e66cce3b586e70e30430d49ec27993b11ecdd4e00d14f527f4b4c",
+        "rgb_sha256": "sha256:35a663537076599a07a6c83a5696373af69daa498ac2180168f75f27c6ef5eeb"
+      },
+      {
+        "frame_idx": 77,
+        "step": 616,
+        "png_sha256": "sha256:a727dba02eb15221cc9d79ed8db5b001f312eec35c14cab1d043ef019ed40dc6",
+        "rgb_sha256": "sha256:6497ef1f23715ad70ad10bec7a3b5a88fca3d583fb151379c6f2469455b5668c"
+      },
+      {
+        "frame_idx": 78,
+        "step": 624,
+        "png_sha256": "sha256:915b54966d33fed45f9ed10ac2e52408047fbd49fa1139b313157e15d9f36a88",
+        "rgb_sha256": "sha256:561209b16dbba0b7f741a05e55f09a5469e5c4c6dbf0b6882b77bea471debe6d"
+      },
+      {
+        "frame_idx": 79,
+        "step": 632,
+        "png_sha256": "sha256:7e94f312e2ccb5dee11bfe0861ac2b04a92d20a56c10a17e9070eb03c440598c",
+        "rgb_sha256": "sha256:2418912f313be347a22b1b4abc211370aa7afc7dabc980af0d3a8b9ecd15be89"
+      },
+      {
+        "frame_idx": 80,
+        "step": 640,
+        "png_sha256": "sha256:1e0fe9e3f59808fe2d226c4fd9a0f498521ded8ca28eaf6bdb5bf5830eda37ad",
+        "rgb_sha256": "sha256:d58a9762b8dc168709468fe4449f6985430c5f54fa08d78ff786f6b105de6783"
+      },
+      {
+        "frame_idx": 81,
+        "step": 648,
+        "png_sha256": "sha256:ba524f57bbcd585187d6f76685fecaa0522bde4d1521631a269e916c7a826c2f",
+        "rgb_sha256": "sha256:49c95f4184d4ee72d150098f316ee6f4af834fa440ad4ebcc4e8b8744b190a0b"
+      },
+      {
+        "frame_idx": 82,
+        "step": 656,
+        "png_sha256": "sha256:10a7d933cc6144f15122ffc12f98a5b675823011b7d41b84f418aec9e402def0",
+        "rgb_sha256": "sha256:9c4b07d8c4ac6b3fc8c2dee31fc3b0a86b8a4369d163f5b7a6accaa84b20eb94"
+      },
+      {
+        "frame_idx": 83,
+        "step": 664,
+        "png_sha256": "sha256:ba6cc1a1e4ba182c5bf7fe722a65ce5678f656873872dd38458eb76a7e762df4",
+        "rgb_sha256": "sha256:35ae5a8ea21afea19198302546aff670367bf8e8429035e7f5a0fb6b82348318"
+      },
+      {
+        "frame_idx": 84,
+        "step": 669,
+        "png_sha256": "sha256:093ae7e1c900ad2511977296ca2450a4e9be8c3b8d010d146cc9b58cfcca8569",
+        "rgb_sha256": "sha256:c8bdf5a36339a948e01f88da4f280f1449f10a4a88cdb7e784fb0a2a065f9420"
+      }
+    ]
+  },
+  "capture_environment": {
+    "family": "tatham",
+    "renderer": "thegame.redraw -> drawing.c -> unmodified osx.m osx_drawing -> NSBitmapImageRep PNG",
+    "ffmpeg": "ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.1 Copyright (c) 2007-2025 the FFmpeg developers",
+    "python": "3.10.9",
+    "game": "tracks",
+    "params": "12x12dt",
+    "game_id_str": "12x12:cCv3x6a5d9a6i6h5a9zt3nC,4,3,4,5,5,4,5,1,5,6,6,S4,2,5,6,5,9,S7,7,2,3,1,2,3",
+    "tile_size": 64,
+    "direct_solve_png_equal": true,
+    "hash_scope": "API driver stdout (generation, full solution, status; solver answer, not search trace)"
+  },
+  "checks": {
+    "ffprobe_single_h264_yuv420p_silent": true,
+    "ffmpeg_xerror_null_decode": true,
+    "faststart_moov_before_mdat": true,
+    "observed_equals_determinism_hash": true,
+    "upstream_git_verified": true
+  }
+}
