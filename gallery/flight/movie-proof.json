@@ -1,0 +1,184 @@
+{
+  "id": "flight",
+  "game_id": "ext_js_jev_flight_combat",
+  "run_file": "submissions/runs/ext_js_jev_flight_combat_tas_intercept_seed7.json",
+  "run_sha256": "sha256:7b0a978a5a1969c9935bd1bb24723f38da31e7f610b5f804de8408ce16e08160",
+  "source": "1abc9449",
+  "repo": "https://github.com/Sunwood-ai-labs/jev-flight-combat",
+  "pinned_commit": "1abc94495bb7f43b0736c24e43c1bb86c0395b20",
+  "determinism_hash": "sha256:3c26d459718dd43f72198b9d93c8bfb80010f6ab56c8d73fda7627d47ed08555",
+  "observed_hash": "sha256:3c26d459718dd43f72198b9d93c8bfb80010f6ab56c8d73fda7627d47ed08555",
+  "exact_hash_match": true,
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_threejs",
+  "renderer": "Unmodified src/renderer.ts (FlightRenderer, Three.js 0.180, WebGL SwiftShader) + unmodified src/simulation.ts + native HUD/radar/instruments DOM (1280x720).",
+  "movie_path": "gallery/flight/flight.mp4",
+  "video_sha256": "sha256:0676140ef400bbafb3329117220f68eaba3c926f833a5554f18f4df2a476c0da",
+  "video_bytes": 1608847,
+  "frames": 280,
+  "fps": 30.0,
+  "duration_s": 9.333333,
+  "width": 1280,
+  "height": 720,
+  "native_hz": 60,
+  "total_ticks": 497,
+  "stride": 2,
+  "source_frames": 250,
+  "ending_hold_frames": 30,
+  "text": "原版 Sunwood-ai-labs/jev-flight-combat Three.js WebGL 场景与原生 HUD / 5 km 雷达 / 仪表栏（1280×720，迎撃訓練 intercept_seed7，种子 7），60 Hz 每 2 步采样 1 帧实录全部 497 步（250 帧实况 + 30 帧 MISSION COMPLETE 定格，共 280 帧，30 fps，1.0× 实时，9.33 秒，无音轨）。9 发全中击落全部 3 架无人机，用时 8.283 秒，零受伤。",
+  "dual_run_verified": true,
+  "identical_mp4_bytes": true,
+  "dual_pass": {
+    "frame_count": 250,
+    "unique_frames": 250,
+    "byte_identical": true,
+    "png_stream_sha256": "sha256:e88cb449190421979661ddb60dd35526ec0574473f2afcac77ca69d3c712fee0",
+    "frames_manifest_sha256": "sha256:78fb55442cf14925f07f63bc083ac404e350e0a8031e6abfd7a2603febd72b04",
+    "first_frame_sha256": "sha256:996ba5ae61851c332e33d4a0ee4a89f639eddedaa0a38498547a197bc4ea1ac1",
+    "mid_frame_sha256": "sha256:34ab94fd42cb8eed8335e82fb9543b8edca254ba455aa40c677428e9aa83d29e",
+    "last_frame_sha256": "sha256:a18727f6d37518b99d6cb105686f3e65b2622b275835a4c2ac99453c627b1f1c"
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 0,
+      "pre_encode_png_sha256": "sha256:996ba5ae61851c332e33d4a0ee4a89f639eddedaa0a38498547a197bc4ea1ac1",
+      "label": "open"
+    },
+    {
+      "frame_index": 125,
+      "tick": 250,
+      "pre_encode_png_sha256": "sha256:34ab94fd42cb8eed8335e82fb9543b8edca254ba455aa40c677428e9aa83d29e",
+      "label": "mid"
+    },
+    {
+      "frame_index": 249,
+      "tick": 497,
+      "pre_encode_png_sha256": "sha256:a18727f6d37518b99d6cb105686f3e65b2622b275835a4c2ac99453c627b1f1c",
+      "label": "finish"
+    }
+  ],
+  "offline_route_stats": {
+    "pass0": {
+      "served": 3,
+      "foreign_aborted": [
+        "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+      ],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass1": {
+      "served": 3,
+      "foreign_aborted": [
+        "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+      ],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 1608847,
+    "frames": 280,
+    "fps": 30.0,
+    "duration_s": 9.333333,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 4174
+      },
+      {
+        "type": "free",
+        "offset": 4206,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 4214,
+        "size": 1604633
+      }
+    ],
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:0676140ef400bbafb3329117220f68eaba3c926f833a5554f18f4df2a476c0da",
+    "crf": 20,
+    "path": "gallery/flight/flight.mp4"
+  },
+  "qc_frames": [
+    "work/qc_frames/flight/start.png",
+    "work/qc_frames/flight/mid.png",
+    "work/qc_frames/flight/end.png"
+  ],
+  "final_state": {
+    "game_id": "ext_js_jev_flight_combat",
+    "level_id": "intercept_seed7",
+    "rng_seed": 7,
+    "tick": 497,
+    "status": "won",
+    "score": 800,
+    "kills": 3,
+    "ammo": 171,
+    "flares": 6,
+    "player": {
+      "x": -88.31231468533596,
+      "y": 904.4609588940172,
+      "z": -1807.5822074496498,
+      "h": 2.0381138085799915,
+      "p": 0.021140222954132766,
+      "r": -1.179999986553633,
+      "s": 404.9739463146446,
+      "hp": 100
+    },
+    "targets": [
+      {
+        "id": 1,
+        "alive": false,
+        "hp": 0,
+        "x": 130.43778277771156,
+        "y": 846.3748620684013,
+        "z": -1509.091810503128
+      },
+      {
+        "id": 2,
+        "alive": false,
+        "hp": 0,
+        "x": -447.5538300811961,
+        "y": 914.1911642320399,
+        "z": -3244.364858738255
+      },
+      {
+        "id": 3,
+        "alive": false,
+        "hp": 0,
+        "x": 408.5326622052482,
+        "y": 732.2162429388424,
+        "z": -5275.217301926534
+      }
+    ],
+    "projectiles_remaining": 1,
+    "actions_sha256": "sha256:281e839a57fb5ae45ba6d347a9edcfeccb7c23cfb65afd15dfdcbdc5b5552319"
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "observed_hash": "sha256:3c26d459718dd43f72198b9d93c8bfb80010f6ab56c8d73fda7627d47ed08555",
+      "source_frames": 250,
+      "elapsed_s": 25.76
+    },
+    {
+      "pass": 1,
+      "observed_hash": "sha256:3c26d459718dd43f72198b9d93c8bfb80010f6ab56c8d73fda7627d47ed08555",
+      "source_frames": 250,
+      "elapsed_s": 26.13
+    }
+  ]
+}

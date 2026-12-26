@@ -1,0 +1,171 @@
+{
+  "id": "coffee-under-fire",
+  "game_id": "ext_js_coffee_under_fire",
+  "run_file": "submissions/runs/ext_js_coffee_under_fire_woodland_normal_mission_tas_search_seed42.json",
+  "run_sha256": "sha256:6bf2df1f8322f2ac8611c1c9aebf1d1a21e71da2a22c905567be2db92370606d",
+  "source": "e2b571a275c8",
+  "repo": "https://github.com/joaoh82/coffee-under-fire",
+  "pinned_commit": "e2b571a275c8af50dd90e75235b9154c4a73c93f",
+  "determinism_hash": "sha256:76adcbff8170d2e19eddb7baff75dda5d891dcf62942f5342c5ceb50b0a219cd",
+  "observed_hash": "sha256:76adcbff8170d2e19eddb7baff75dda5d891dcf62942f5342c5ceb50b0a219cd",
+  "exact_hash_match": true,
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_r3f_glb",
+  "renderer": "Unmodified apps/web/src/render/World.tsx (React Three Fiber 9.7 + Three.js 0.186 + 12 local GLB models) + unmodified Simulation/Driver + native HUD/MissionMap/MissionReport (1200x720).",
+  "movie_path": "gallery/coffee-under-fire/coffee-under-fire.mp4",
+  "video_sha256": "sha256:7c509c66b99baec899619b59e1a4d1ef068adcba0444f81f57da62701fd903af",
+  "video_bytes": 6524072,
+  "frames": 991,
+  "fps": 15.0,
+  "duration_s": 66.066667,
+  "width": 1200,
+  "height": 720,
+  "native_hz": 60,
+  "total_ticks": 28800,
+  "stride": 30,
+  "source_frames": 961,
+  "ending_hold_frames": 30,
+  "text": "原版 joaoh82/coffee-under-fire React Three Fiber 3D 客户端与完整 12 项 GLB 模型/原生 HUD/小地图/战报（1200×720，woodland_normal_mission，种子 42），60 Hz 每 30 步（0.5 秒）采样 1 帧记录全部 28,800 步（480 秒任务）（961 帧实况 + 30 帧战报定格，共 991 帧，15 fps，7.5× 加速，66.07 秒，无音轨）。守住据点满 8 分钟，累计交付 26 杯咖啡、击杀 371 敌、满血 100 完赛，终态哈希与榜单完全一致。",
+  "dual_run_verified": true,
+  "identical_mp4_bytes": true,
+  "dual_pass": {
+    "frame_count": 961,
+    "unique_frames": 961,
+    "byte_identical": true,
+    "png_stream_sha256": "sha256:e389abdc81515c9cdea1dd94f4229b689dd4758492c70653d0268a14a568984c",
+    "frames_manifest_sha256": "sha256:88d573865d1c6834b2a8a06b840b89dbc369178e84c4653276bfc3201616d52a",
+    "first_frame_sha256": "sha256:b81744570549fdd3f46862f5dca2c834513445fc3cf747919ba271e2b866b8b5",
+    "mid_frame_sha256": "sha256:965dc154c3b381c23f9408ba4dedc4b6947ca0edb7469caa6ae4879e7af9ca13",
+    "last_frame_sha256": "sha256:61b6cecf24f18841e96cd781c2e1bf76f1252f5710d6872bd919a228de6ea018"
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 0,
+      "pre_encode_png_sha256": "sha256:b81744570549fdd3f46862f5dca2c834513445fc3cf747919ba271e2b866b8b5",
+      "label": "open"
+    },
+    {
+      "frame_index": 480,
+      "tick": 14400,
+      "pre_encode_png_sha256": "sha256:965dc154c3b381c23f9408ba4dedc4b6947ca0edb7469caa6ae4879e7af9ca13",
+      "label": "mid"
+    },
+    {
+      "frame_index": 960,
+      "tick": 28800,
+      "pre_encode_png_sha256": "sha256:61b6cecf24f18841e96cd781c2e1bf76f1252f5710d6872bd919a228de6ea018",
+      "label": "finish"
+    }
+  ],
+  "offline_route_stats": {
+    "pass0": {
+      "served": 18,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": [
+        "https://otb-local.test/api/leaderboard?mapId=woodland.v1&difficulty=normal.v1&missionMode=mission"
+      ]
+    },
+    "pass1": {
+      "served": 18,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": [
+        "https://otb-local.test/api/leaderboard?mapId=woodland.v1&difficulty=normal.v1&missionMode=mission"
+      ]
+    }
+  },
+  "video": {
+    "bytes": 6524072,
+    "frames": 991,
+    "fps": 15.0,
+    "duration_s": 66.066667,
+    "width": 1200,
+    "height": 720,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 10878
+      },
+      {
+        "type": "free",
+        "offset": 10910,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 10918,
+        "size": 6513154
+      }
+    ],
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:7c509c66b99baec899619b59e1a4d1ef068adcba0444f81f57da62701fd903af",
+    "crf": 28,
+    "path": "gallery/coffee-under-fire/coffee-under-fire.mp4"
+  },
+  "qc_frames": [
+    "work/qc_frames/coffee-under-fire/start.png",
+    "work/qc_frames/coffee-under-fire/mid.png",
+    "work/qc_frames/coffee-under-fire/end.png"
+  ],
+  "summary": {
+    "game_id": "ext_js_coffee_under_fire",
+    "commit_sha": "e2b571a275c8",
+    "level_id": "woodland_normal_mission",
+    "map_id": "woodland.v1",
+    "difficulty": "normal.v1",
+    "mission_mode": "mission",
+    "rng_seed": 42,
+    "status": "won",
+    "solved": true,
+    "final_score": 59912.99999999953,
+    "tick": 28800,
+    "time_sec": 480,
+    "deliveries": 26,
+    "kills": 371,
+    "hp_remaining": 100,
+    "level": 15,
+    "xp": 165,
+    "wave": 7,
+    "ranks": {
+      "boots": 5,
+      "damage": 4,
+      "cadence": 5,
+      "heal": 0,
+      "magazine": 0,
+      "rockets": 0,
+      "grenades": 0
+    },
+    "decisions_recorded": 3644,
+    "player_pos": {
+      "x": -1,
+      "z": 6.798
+    },
+    "actions_sha256": "sha256:7ebf375885cdfa9a4bfed7560d423f02caffb0aeec730542388ff1c6d7073c71",
+    "upstream_replay_verified": true
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "observed_hash": "sha256:76adcbff8170d2e19eddb7baff75dda5d891dcf62942f5342c5ceb50b0a219cd",
+      "source_frames": 961,
+      "elapsed_s": 96.91
+    },
+    {
+      "pass": 1,
+      "observed_hash": "sha256:76adcbff8170d2e19eddb7baff75dda5d891dcf62942f5342c5ceb50b0a219cd",
+      "source_frames": 961,
+      "elapsed_s": 102.64
+    }
+  ]
+}

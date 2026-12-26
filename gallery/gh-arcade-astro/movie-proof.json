@@ -1,0 +1,140 @@
+{
+  "id": "gh-arcade-astro",
+  "game_id": "ext_js_gh_arcade_astro",
+  "run_file": "submissions/runs/ext_js_gh_arcade_astro_tas_lead_evade_seed99.json",
+  "run_sha256": "sha256:ad921553eed11fd3e5f853c55fd5a16916608c257f7bab104a8c39e6e72fae3c",
+  "source": "gh_arcade_batch34",
+  "repo": "https://github.com/TMHSDigital/GH-Arcade",
+  "pinned_commit": "e0d932011289e1b478438ef0c749c003030b0c38",
+  "determinism_hash": "sha256:552086419c0b819bfcbc1a11bf28669284a3f5065e5133f998fce78a71501c23",
+  "observed_hash": "sha256:552086419c0b819bfcbc1a11bf28669284a3f5065e5133f998fce78a71501c23",
+  "exact_hash_match": true,
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_phaser4",
+  "renderer": "Unmodified games/astro/scenes/GameScene.ts (Phaser 4.2.1 Canvas 800x600, local Press Start 2P font) + unmodified games/astro/rules.ts & config.ts.",
+  "movie_path": "gallery/gh-arcade-astro/gh-arcade-astro.mp4",
+  "video_sha256": "sha256:fd21667543f838c77ec530fa08dad1f405aac981aaa55af63335af2628a44685",
+  "video_bytes": 2046877,
+  "frames": 1348,
+  "fps": 30.0,
+  "duration_s": 44.933333,
+  "width": 800,
+  "height": 600,
+  "native_hz": 60,
+  "total_ticks": 2633,
+  "stride": 2,
+  "source_frames": 1318,
+  "ending_hold_frames": 30,
+  "text": "原版 TMHSDigital/GH-Arcade Astro Blaster（Phaser 4 Canvas 800×600，本地 Press Start 2P 字体，种子 99），60 Hz 每 2 步采样 1 帧实录全部 2,633 步（1318 帧实况 + 30 帧通关定格，共 1348 帧，30 fps，1.0× 实时，44.93 秒，无音轨）。零阵亡清空全部三波并击落第三波飞碟，命中 106 次，终分 8,300。",
+  "dual_run_verified": true,
+  "identical_mp4_bytes": true,
+  "dual_pass": {
+    "frame_count": 1318,
+    "unique_frames": 1318,
+    "byte_identical": true,
+    "png_stream_sha256": "sha256:24d730399295e093ff4151379dac5a0fb7d4a5f60d2c8da50940d2f6302f9267",
+    "frames_manifest_sha256": "sha256:f39f4e4febc2815b484bc46de289e9305533f11ca2c2fb65577fe0e1d4a48da3",
+    "first_frame_sha256": "sha256:6a1882d031985f225591651d47a403e0e63b1f8732a303a21a880654f8ccf400",
+    "mid_frame_sha256": "sha256:1bcd103352be25a528a947d66f5d93a47118a261892514c14c2bc88bba1b1603",
+    "last_frame_sha256": "sha256:1b27220e3cd47a1b887012f008682baa9023c5e8670dd478c79b773ed35e5caf"
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 0,
+      "pre_encode_png_sha256": "sha256:6a1882d031985f225591651d47a403e0e63b1f8732a303a21a880654f8ccf400",
+      "label": "open"
+    },
+    {
+      "frame_index": 659,
+      "tick": 1318,
+      "pre_encode_png_sha256": "sha256:1bcd103352be25a528a947d66f5d93a47118a261892514c14c2bc88bba1b1603",
+      "label": "mid"
+    },
+    {
+      "frame_index": 1317,
+      "tick": 2633,
+      "pre_encode_png_sha256": "sha256:1b27220e3cd47a1b887012f008682baa9023c5e8670dd478c79b773ed35e5caf",
+      "label": "finish"
+    }
+  ],
+  "offline_route_stats": {
+    "pass0": {
+      "served": 4,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass1": {
+      "served": 4,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 2046877,
+    "frames": 1348,
+    "fps": 30.0,
+    "duration_s": 44.933333,
+    "width": 800,
+    "height": 600,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 16038
+      },
+      {
+        "type": "free",
+        "offset": 16070,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 16078,
+        "size": 2030799
+      }
+    ],
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:fd21667543f838c77ec530fa08dad1f405aac981aaa55af63335af2628a44685",
+    "crf": 20,
+    "path": "gallery/gh-arcade-astro/gh-arcade-astro.mp4"
+  },
+  "qc_frames": [
+    "work/qc_frames/gh-arcade-astro/start.png",
+    "work/qc_frames/gh-arcade-astro/mid.png",
+    "work/qc_frames/gh-arcade-astro/end.png"
+  ],
+  "summary": {
+    "tick": 2633,
+    "score": 8300,
+    "wavesCleared": 3,
+    "deaths": 0,
+    "ufosKilled": 1,
+    "hits": 106,
+    "shotsFired": 192
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "observed_hash": "sha256:552086419c0b819bfcbc1a11bf28669284a3f5065e5133f998fce78a71501c23",
+      "source_frames": 1318,
+      "elapsed_s": 20.25
+    },
+    {
+      "pass": 1,
+      "observed_hash": "sha256:552086419c0b819bfcbc1a11bf28669284a3f5065e5133f998fce78a71501c23",
+      "source_frames": 1318,
+      "elapsed_s": 21.03
+    }
+  ]
+}

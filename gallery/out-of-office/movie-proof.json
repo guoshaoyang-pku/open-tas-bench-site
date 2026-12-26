@@ -1,0 +1,182 @@
+{
+  "id": "out-of-office",
+  "game_id": "ext_out_of_office",
+  "run_file": "submissions/runs/ext_out_of_office_scripted_kite_aim_seed42.json",
+  "run_sha256": "sha256:3fcbda1d69338a7f587858cd109fad0b3532accefc21a486ebbc132d3460bba8",
+  "source": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+  "repo": "https://github.com/js13kGames/out-of-office",
+  "license": "Apache-2.0",
+  "determinism_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+  "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+  "exact_hash_match": true,
+  "capture_mode": "node_v26_3_0_napi_rs_canvas_0_1_100_dual_process_offline",
+  "renderer": "Unmodified js13kGames/out-of-office Canvas 2D + bloom pass (src/*.js excluding 14_audio.js/16_music.js, 320x180 native canvas) rendered in Node v26.3.0 VM with local @napi-rs/canvas@0.1.100 (matching benchmark runtime & original gallery stills).",
+  "movie_path": "gallery/out-of-office/out-of-office.mp4",
+  "video_sha256": "sha256:6e99f56d00940901ee88f539f5b59501eeb841100f4457d024967323e5de8c59",
+  "video_bytes": 5288679,
+  "frames": 1800,
+  "fps": 10.0,
+  "duration_s": 180.0,
+  "width": 320,
+  "height": 180,
+  "native_hz": 60,
+  "total_ticks": 10791,
+  "stride": 6,
+  "first_tick": 1,
+  "last_tick": 10791,
+  "text": "原版 js13kGames/out-of-office 像素画布（320×180 原生像素画布，普通难度，种子 42，Node v26.3.0 + @napi-rs/canvas 0.1.100 离线双次重放），60 Hz 每 6 步采样 1 帧共 1800 帧（10 fps，180.00 秒，第 1–10,791 步，无音轨）。第 1 波选下 SECOND WIND，第 5 波击倒首领 CENSOR，第 6 波靠二次机会存活至输入结束，累计 1,868 击杀、最高连击 1,796。",
+  "dual_run_verified": true,
+  "identical_mp4_bytes": true,
+  "dual_pass": {
+    "frame_count": 1800,
+    "unique_frames": 1800,
+    "byte_identical": true,
+    "png_stream_sha256": "sha256:d105afb4b8d067619896267cb0371559ee75e011486b1e9ea3810f76ad948812",
+    "frames_manifest_sha256": "sha256:1005ad70db1ce5e3ae149d65b988913adeb7287a32ad19e583fd008f25ce0b08",
+    "first_frame_sha256": "sha256:67c1309a7a35847446b33473b8a30870efc77b64e5a320b6278b803e1772162a",
+    "mid_frame_sha256": "sha256:0e20844d64096a3a37265a170c2e40ec4f2124a2fbddb2170da8df8f7a2829ea",
+    "last_frame_sha256": "sha256:40728976468973b1158c713527eee881d1e5266b6456dceb5aaea33b602c9d07"
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pre_encode_png_sha256": "sha256:67c1309a7a35847446b33473b8a30870efc77b64e5a320b6278b803e1772162a",
+      "label": "open"
+    },
+    {
+      "frame_index": 900,
+      "tick": 5401,
+      "pre_encode_png_sha256": "sha256:0e20844d64096a3a37265a170c2e40ec4f2124a2fbddb2170da8df8f7a2829ea",
+      "label": "mid"
+    },
+    {
+      "frame_index": 1799,
+      "tick": 10791,
+      "pre_encode_png_sha256": "sha256:40728976468973b1158c713527eee881d1e5266b6456dceb5aaea33b602c9d07",
+      "label": "finish"
+    }
+  ],
+  "video": {
+    "bytes": 5288679,
+    "frames": 1800,
+    "fps": 10.0,
+    "duration_s": 180.0,
+    "width": 320,
+    "height": 180,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 22059
+      },
+      {
+        "type": "free",
+        "offset": 22091,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 22099,
+        "size": 5266580
+      }
+    ],
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:6e99f56d00940901ee88f539f5b59501eeb841100f4457d024967323e5de8c59",
+    "crf": 26,
+    "path": "gallery/out-of-office/out-of-office.mp4"
+  },
+  "qc_frames": [
+    "work/qc_frames/out-of-office/start.png",
+    "work/qc_frames/out-of-office/mid.png",
+    "work/qc_frames/out-of-office/end.png"
+  ],
+  "metrics": {
+    "st": "play",
+    "t": 10791,
+    "tm": 10777,
+    "dead": 0,
+    "wave": 6,
+    "kills": 1868,
+    "lvl": 10,
+    "xp": 7912,
+    "bosses": 1,
+    "best_combo": 1796,
+    "enemies_alive": 709,
+    "wells_alive": 6,
+    "ash_pct": 17,
+    "player_hp": 60,
+    "player_mhp": 160,
+    "player_x": 53.35,
+    "player_y": 886.9,
+    "prng_state": 99555567,
+    "actions_taken": 10800
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "node": "v26.3.0",
+      "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+      "frame_count": 1800,
+      "elapsed_s": 66.61,
+      "metrics": {
+        "st": "play",
+        "t": 10791,
+        "tm": 10777,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1868,
+        "lvl": 10,
+        "xp": 7912,
+        "bosses": 1,
+        "best_combo": 1796,
+        "enemies_alive": 709,
+        "wells_alive": 6,
+        "ash_pct": 17,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 53.35,
+        "player_y": 886.9,
+        "prng_state": 99555567,
+        "actions_taken": 10800
+      }
+    },
+    {
+      "pass": 1,
+      "node": "v26.3.0",
+      "observed_hash": "sha256:361d9902bb6cd4c76c4d549a3932eb9923202784db8c6e69230fb8e67c1e0d3e",
+      "frame_count": 1800,
+      "elapsed_s": 56.7,
+      "metrics": {
+        "st": "play",
+        "t": 10791,
+        "tm": 10777,
+        "dead": 0,
+        "wave": 6,
+        "kills": 1868,
+        "lvl": 10,
+        "xp": 7912,
+        "bosses": 1,
+        "best_combo": 1796,
+        "enemies_alive": 709,
+        "wells_alive": 6,
+        "ash_pct": 17,
+        "player_hp": 60,
+        "player_mhp": 160,
+        "player_x": 53.35,
+        "player_y": 886.9,
+        "prng_state": 99555567,
+        "actions_taken": 10800
+      }
+    }
+  ]
+}

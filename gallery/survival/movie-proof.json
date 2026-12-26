@@ -1,0 +1,167 @@
+{
+  "id": "survival",
+  "game_id": "ext_js_dead_signal_zombies",
+  "run_file": "submissions/runs/ext_js_dead_signal_zombies_tas_v6_seed99.json",
+  "run_sha256": "sha256:d8b47c6109fdd0c68da605e4704485e6a5b446d784408df4d6caa0a0376a891c",
+  "source": "9805c3ef6297e8f518fdfb75f58a7af599334013",
+  "repo": "https://github.com/bridge-mind/claude-opus-5.5-zombies-game",
+  "pinned_commit": "9805c3ef6297e8f518fdfb75f58a7af599334013",
+  "determinism_hash": "sha256:616cb5ea12f0ed7ed4c3b03fa0c46927c86d5e7931340be5eb07ce5eac3c99b6",
+  "observed_hash": "sha256:616cb5ea12f0ed7ed4c3b03fa0c46927c86d5e7931340be5eb07ce5eac3c99b6",
+  "exact_hash_match": true,
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_threejs_fps",
+  "renderer": "Unmodified src/render/Renderer.ts + ViewModel.ts + Effects.ts + Hud.ts + MapRenderer.ts (Three.js 0.186, WebGL SwiftShader, 960x540) with isolated visual PRNG so benchmark v5 simulation PRNG matches bit-for-bit.",
+  "movie_path": "gallery/survival/survival.mp4",
+  "video_sha256": "sha256:d078dcf8239664d99666991ee2f552069d1e10017cf43bc4a96bd2201530d4f7",
+  "video_bytes": 6271287,
+  "frames": 889,
+  "fps": 15.0,
+  "duration_s": 59.266667,
+  "width": 960,
+  "height": 540,
+  "native_hz": 60,
+  "total_ticks": 51447,
+  "stride": 60,
+  "source_frames": 859,
+  "ending_hold_frames": 30,
+  "text": "原版 bridge-mind/claude-opus-5.5-zombies-game Three.js 186 第一人称 WebGL 渲染（含 ViewModel、Effects、Hud 与 MapRenderer，960×540，种子 99），按榜单 v5 60 Hz 步进每 60 步（1.0 秒）采样 1 帧记录全部 51,447 步（857.45 秒任务）（859 帧实况 + 30 帧撤离终帧定格，共 889 帧，15 fps，15× 加速，59.27 秒，无音轨）。完成两项合约、击杀 820 敌（729 爆头）并登机撤离获胜，总分 193,061。",
+  "dual_run_verified": true,
+  "identical_mp4_bytes": true,
+  "dual_pass": {
+    "frame_count": 859,
+    "unique_frames": 859,
+    "byte_identical": true,
+    "png_stream_sha256": "sha256:9e0ca5f01f20bdd2b5710e3a42374f254c0fb15224496e1c2d51fdb9f1e4d9fb",
+    "frames_manifest_sha256": "sha256:d3a0354c6af948195fe748acb1dc00a7c2f37ef8bb1b20fef5c7fc0648643666",
+    "first_frame_sha256": "sha256:3b8524b7243246e1120614e942aa4390237044c29eee9ae26b4ae156ff2259c3",
+    "mid_frame_sha256": "sha256:f35f74f801415261cc9d079538d7d7080d502638916fa62dc38a935c88683186",
+    "last_frame_sha256": "sha256:6e152526ad9d89f26e7e8994425c55a8f5c75bdebb6859e3f23601ea826da523"
+  },
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 0,
+      "pre_encode_png_sha256": "sha256:3b8524b7243246e1120614e942aa4390237044c29eee9ae26b4ae156ff2259c3",
+      "label": "open"
+    },
+    {
+      "frame_index": 429,
+      "tick": 25740,
+      "pre_encode_png_sha256": "sha256:f35f74f801415261cc9d079538d7d7080d502638916fa62dc38a935c88683186",
+      "label": "mid"
+    },
+    {
+      "frame_index": 858,
+      "tick": 51447,
+      "pre_encode_png_sha256": "sha256:6e152526ad9d89f26e7e8994425c55a8f5c75bdebb6859e3f23601ea826da523",
+      "label": "finish"
+    }
+  ],
+  "offline_route_stats": {
+    "pass0": {
+      "served": 3,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass1": {
+      "served": 3,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 6271287,
+    "frames": 889,
+    "fps": 15.0,
+    "duration_s": 59.266667,
+    "width": 960,
+    "height": 540,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 9178
+      },
+      {
+        "type": "free",
+        "offset": 9210,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 9218,
+        "size": 6262069
+      }
+    ],
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:d078dcf8239664d99666991ee2f552069d1e10017cf43bc4a96bd2201530d4f7",
+    "crf": 30,
+    "path": "gallery/survival/survival.mp4"
+  },
+  "qc_frames": [
+    "work/qc_frames/survival/start.png",
+    "work/qc_frames/survival/mid.png",
+    "work/qc_frames/survival/end.png"
+  ],
+  "summary": {
+    "state": "victory",
+    "outcome": "victory",
+    "ticks": 51447,
+    "sim_time": 857.45,
+    "px": 37.999,
+    "py": 0,
+    "pz": 43.4891,
+    "yaw": 98.9372,
+    "pitch": 0.0003,
+    "hp": 100,
+    "armor": 150,
+    "plates": 5,
+    "cash": 106152,
+    "grenades": 4,
+    "kills": 820,
+    "headshots": 729,
+    "salvage_earned": 116452,
+    "crates_looted": 12,
+    "plates_used": 4,
+    "shots": 3271,
+    "hits": 1968,
+    "damage_taken": 114,
+    "hits_received": 5,
+    "defense_status": "complete",
+    "defense_progress": 1,
+    "hunt_status": "complete",
+    "extraction_state": "boarded",
+    "contracts_done": 2,
+    "alive_zombies": 25,
+    "elite_alive": false,
+    "elite_hp": 0,
+    "rifle_tier": 2,
+    "sidearm_id": "pistol",
+    "sidearm_tier": 0
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "observed_hash": "sha256:616cb5ea12f0ed7ed4c3b03fa0c46927c86d5e7931340be5eb07ce5eac3c99b6",
+      "source_frames": 859,
+      "elapsed_s": 174.51
+    },
+    {
+      "pass": 1,
+      "observed_hash": "sha256:616cb5ea12f0ed7ed4c3b03fa0c46927c86d5e7931340be5eb07ce5eac3c99b6",
+      "source_frames": 859,
+      "elapsed_s": 172.12
+    }
+  ]
+}
