@@ -1,0 +1,372 @@
+{
+  "id": "codex-3d-racing",
+  "game_id": "ext_js_codex_3d_racing",
+  "run_file": "submissions/runs/ext_js_codex_3d_racing_tas_desert_sprint_3lap_seed1337_v3.json",
+  "run_sha256": "sha256:2e64f769c287ee7865ebdd6143f34662379c7e5e1eab05075fc8a41e20a7d8e0",
+  "source": "14ffe692",
+  "full_commit": "14ffe692fef2d8a43c0d7dafbb1ee134f660950c",
+  "repo": "dante01yoon/codex-3d-racing-game-new",
+  "license": "MIT",
+  "determinism_hash": "sha256:6d8632a80bce6a7d91ef478ebd60dcec08134ccd584878cd94bc64ce3e6e9244",
+  "observed_hash": "sha256:6d8632a80bce6a7d91ef478ebd60dcec08134ccd584878cd94bc64ce3e6e9244",
+  "movie_path": "gallery/codex-3d-racing/codex-3d-racing.mp4",
+  "video_sha256": "sha256:4ccb51da190cdb5f978db0ba739d85cd903003f77818d37d29927488e4e1d3ce",
+  "video_bytes": 2528167,
+  "frames": 1289,
+  "fps": 15,
+  "duration_s": 85.933333,
+  "width": 854,
+  "height": 480,
+  "dimensions": [
+    854,
+    480
+  ],
+  "native_dimensions": [
+    854,
+    480
+  ],
+  "native_hz": 60,
+  "total_ticks": 5154,
+  "stride": 4,
+  "first_tick": 4,
+  "last_tick": 5154,
+  "text": "原版 854×480 Three.js 0.161.0 Desert Sprint 三圈四车赛（seed 1337，含原版 HUD、小地图与沙漠场景），60 Hz 每 4 步采样 1 帧共 1,289 帧（15 fps，85.93 秒，第 4–5,154 步）。零碰撞零偏离完成三圈，得分 6,000（第一名），完赛用时 85.90 秒。",
+  "timing": "Native 60 Hz (5154 ticks), stride 4 -> 15 fps (1289 frames, 85.93s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1289,
+  "total_frame_pairs": 1289,
+  "png_stream_sha256": "sha256:63863c99bbda393f5d4b69e915c9bc4e5e2cd8003e9121754d875b4643dc053a",
+  "per_frame_hashes_sha256": "sha256:e9bf85f62a6ae0dfb12d1ac7a481b8bbb05c74903b5c914ec5fa13cb709c434c",
+  "unique_pre_encode_frames": 1289,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 4,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:7b41f7e008db864d9372471c3c89326d26d28f5eac3b40cfdaa2d444b2e52396"
+    },
+    {
+      "frame_index": 258,
+      "tick": 1036,
+      "pts_s": 17.2,
+      "pre_encode_png_sha256": "sha256:3c35a1b82dd7523abd5bb55183570db817eed9b821d605f8c0262e821f9c6827"
+    },
+    {
+      "frame_index": 515,
+      "tick": 2064,
+      "pts_s": 34.333333,
+      "pre_encode_png_sha256": "sha256:b299f9f8d9d4fe59df7aef45409f4e28a776ff72f37bbc68ee38a1f8587e895f"
+    },
+    {
+      "frame_index": 773,
+      "tick": 3096,
+      "pts_s": 51.533333,
+      "pre_encode_png_sha256": "sha256:dee27b3ea9468e60de46393684ada3573e596781ca18c8566d1ae145a963478a"
+    },
+    {
+      "frame_index": 1030,
+      "tick": 4124,
+      "pts_s": 68.666667,
+      "pre_encode_png_sha256": "sha256:4919e7f3ca2c7555abb085a9e74966924f340d2454a533b1d29e8ce98fc16eef"
+    },
+    {
+      "frame_index": 1288,
+      "tick": 5154,
+      "pts_s": 85.866667,
+      "pre_encode_png_sha256": "sha256:99910766cad1860bc286ea53125ef4b8a95337c5307f865e01fffe3bb842fb77"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 16046
+      },
+      {
+        "type": "free",
+        "offset": 16078,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 16086,
+        "size": 2512081
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 30,
+      "r_frame_rate": "15/1",
+      "avg_frame_rate": "15/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 5156000,
+      "duration": "85.933333",
+      "nb_frames": "1289"
+    },
+    "audio_streams": 0,
+    "frames": 1289,
+    "fps": 15.0,
+    "duration_s": 85.933333,
+    "strict_decode_ok": true,
+    "bytes": 2528167
+  },
+  "renderer": "Original unmodified dante01yoon/codex-3d-racing-game-new Three.js 0.161.0 WebGLRenderer, GameWorld, Desert Sprint map, HUD, and MiniMap in offline headless Chromium (SwiftShader).",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio aborted). Uses makeRng(1337) exclusively for AIController construction and updates and an independent decor RNG for Three.js UUIDs/scenery, matching sim.mjs stateHash bit-for-bit across all 5,154 ticks.",
+  "summary": {
+    "tick": 5154,
+    "finished": true,
+    "lap": 4,
+    "score": 6000,
+    "checkpointsCleared": 30,
+    "playerCollisions": 0,
+    "offTrackTicks": 0
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 854,
+      "height": 480,
+      "native_width": 854,
+      "native_height": 480,
+      "observed_hash": "sha256:6d8632a80bce6a7d91ef478ebd60dcec08134ccd584878cd94bc64ce3e6e9244",
+      "frames": 1289,
+      "fps": 15,
+      "first_tick": 4,
+      "last_tick": 5154,
+      "png_stream_sha256": "sha256:63863c99bbda393f5d4b69e915c9bc4e5e2cd8003e9121754d875b4643dc053a",
+      "per_frame_hashes_sha256": "sha256:e9bf85f62a6ae0dfb12d1ac7a481b8bbb05c74903b5c914ec5fa13cb709c434c",
+      "unique_pre_encode_frames": 1289,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 4,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:7b41f7e008db864d9372471c3c89326d26d28f5eac3b40cfdaa2d444b2e52396"
+        },
+        {
+          "frame_index": 258,
+          "tick": 1036,
+          "pts_s": 17.2,
+          "pre_encode_png_sha256": "sha256:3c35a1b82dd7523abd5bb55183570db817eed9b821d605f8c0262e821f9c6827"
+        },
+        {
+          "frame_index": 515,
+          "tick": 2064,
+          "pts_s": 34.333333,
+          "pre_encode_png_sha256": "sha256:b299f9f8d9d4fe59df7aef45409f4e28a776ff72f37bbc68ee38a1f8587e895f"
+        },
+        {
+          "frame_index": 773,
+          "tick": 3096,
+          "pts_s": 51.533333,
+          "pre_encode_png_sha256": "sha256:dee27b3ea9468e60de46393684ada3573e596781ca18c8566d1ae145a963478a"
+        },
+        {
+          "frame_index": 1030,
+          "tick": 4124,
+          "pts_s": 68.666667,
+          "pre_encode_png_sha256": "sha256:4919e7f3ca2c7555abb085a9e74966924f340d2454a533b1d29e8ce98fc16eef"
+        },
+        {
+          "frame_index": 1288,
+          "tick": 5154,
+          "pts_s": 85.866667,
+          "pre_encode_png_sha256": "sha256:99910766cad1860bc286ea53125ef4b8a95337c5307f865e01fffe3bb842fb77"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/codex-3d-racing/pass0-codex-3d-racing.mp4",
+      "mp4_bytes": 2528167,
+      "mp4_sha256": "sha256:4ccb51da190cdb5f978db0ba739d85cd903003f77818d37d29927488e4e1d3ce",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "15",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "28",
+        "-g",
+        "30",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/codex-3d-racing/pass0-codex-3d-racing.mp4"
+      ],
+      "elapsed_s": 93.17,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x1140082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x1140082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x1140082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x1140082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "tick": 5154,
+        "finished": true,
+        "lap": 4,
+        "score": 6000,
+        "checkpointsCleared": 30,
+        "playerCollisions": 0,
+        "offTrackTicks": 0
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 854,
+      "height": 480,
+      "native_width": 854,
+      "native_height": 480,
+      "observed_hash": "sha256:6d8632a80bce6a7d91ef478ebd60dcec08134ccd584878cd94bc64ce3e6e9244",
+      "frames": 1289,
+      "fps": 15,
+      "first_tick": 4,
+      "last_tick": 5154,
+      "png_stream_sha256": "sha256:63863c99bbda393f5d4b69e915c9bc4e5e2cd8003e9121754d875b4643dc053a",
+      "per_frame_hashes_sha256": "sha256:e9bf85f62a6ae0dfb12d1ac7a481b8bbb05c74903b5c914ec5fa13cb709c434c",
+      "unique_pre_encode_frames": 1289,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 4,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:7b41f7e008db864d9372471c3c89326d26d28f5eac3b40cfdaa2d444b2e52396"
+        },
+        {
+          "frame_index": 258,
+          "tick": 1036,
+          "pts_s": 17.2,
+          "pre_encode_png_sha256": "sha256:3c35a1b82dd7523abd5bb55183570db817eed9b821d605f8c0262e821f9c6827"
+        },
+        {
+          "frame_index": 515,
+          "tick": 2064,
+          "pts_s": 34.333333,
+          "pre_encode_png_sha256": "sha256:b299f9f8d9d4fe59df7aef45409f4e28a776ff72f37bbc68ee38a1f8587e895f"
+        },
+        {
+          "frame_index": 773,
+          "tick": 3096,
+          "pts_s": 51.533333,
+          "pre_encode_png_sha256": "sha256:dee27b3ea9468e60de46393684ada3573e596781ca18c8566d1ae145a963478a"
+        },
+        {
+          "frame_index": 1030,
+          "tick": 4124,
+          "pts_s": 68.666667,
+          "pre_encode_png_sha256": "sha256:4919e7f3ca2c7555abb085a9e74966924f340d2454a533b1d29e8ce98fc16eef"
+        },
+        {
+          "frame_index": 1288,
+          "tick": 5154,
+          "pts_s": 85.866667,
+          "pre_encode_png_sha256": "sha256:99910766cad1860bc286ea53125ef4b8a95337c5307f865e01fffe3bb842fb77"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/codex-3d-racing/pass1-codex-3d-racing.mp4",
+      "mp4_bytes": 2528167,
+      "mp4_sha256": "sha256:4ccb51da190cdb5f978db0ba739d85cd903003f77818d37d29927488e4e1d3ce",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "15",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "28",
+        "-g",
+        "30",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/codex-3d-racing/pass1-codex-3d-racing.mp4"
+      ],
+      "elapsed_s": 78.25,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x11c0082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c0082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c0082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c0082c600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "tick": 5154,
+        "finished": true,
+        "lap": 4,
+        "score": 6000,
+        "checkpointsCleared": 30,
+        "playerCollisions": 0,
+        "offTrackTicks": 0
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

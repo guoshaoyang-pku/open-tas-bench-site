@@ -1,0 +1,411 @@
+{
+  "id": "gta7-city-pursuit",
+  "game_id": "ext_js_gta7",
+  "run_file": "submissions/runs/ext_js_gta7_tas_seed99.json",
+  "run_sha256": "sha256:2f91499cbaa32682eb5bfc40f3e904ffa493ccd68d3d1d16b0a2c32b5c3194e0",
+  "source": "bd5ee61a",
+  "full_commit": "bd5ee61af4759881c235077605d33be9342108e8",
+  "repo": "depixeled-chris/gta7",
+  "license": "MIT",
+  "determinism_hash": "sha256:55959e68561735ddc36313042de0370990f1cafac7d4a39c529d39dcab2122c7",
+  "observed_hash": "sha256:55959e68561735ddc36313042de0370990f1cafac7d4a39c529d39dcab2122c7",
+  "movie_path": "gallery/gta7-city-pursuit/gta7-city-pursuit.mp4",
+  "video_sha256": "sha256:046bf55059fd3392179cca52d2c362bfe2c6bddd4d714f21f3dd0d3df39e2deb",
+  "video_bytes": 4150506,
+  "frames": 600,
+  "fps": 20,
+  "duration_s": 30.0,
+  "width": 960,
+  "height": 540,
+  "dimensions": [
+    960,
+    540
+  ],
+  "native_dimensions": [
+    960,
+    540
+  ],
+  "native_hz": 60,
+  "total_ticks": 1800,
+  "stride": 3,
+  "first_tick": 3,
+  "last_tick": 1800,
+  "text": "原版 960×540 Three.js 0.160.1 夜间城市追逐画面（seed 99，榜单核心驱动原版 SceneEnv、CityAssets、16 辆车含 3 辆警车、追车镜头与小地图 HUD），60 Hz 每 3 步采样 1 帧共 600 帧（20 fps，30.00 秒，第 3–1,800 步）。完成 4 个检查点，行驶 988.56 米，仅 1 次车碰，得分 4,486.54。",
+  "timing": "Native 60 Hz (1800 ticks), stride 3 -> 20 fps (600 frames, 30.00s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 600,
+  "total_frame_pairs": 600,
+  "png_stream_sha256": "sha256:078d11314da620fbea46c3c107ddd5fb3de29cc7539eba6d920dd5b9ac8b15a6",
+  "per_frame_hashes_sha256": "sha256:c0af33c52ee3116ea77ba059843b3f2eef324e51e6babe8acf30ddf3fd90ebe5",
+  "unique_pre_encode_frames": 600,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 3,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:5e844ec237764e2b58a249a168a40a3c67f01375e16e4489098d1693f1d76b78"
+    },
+    {
+      "frame_index": 120,
+      "tick": 363,
+      "pts_s": 6.0,
+      "pre_encode_png_sha256": "sha256:3a3196c533b1d152e34024304b15e1453b782e597bc7e949cb98d0e5c30a1955"
+    },
+    {
+      "frame_index": 240,
+      "tick": 723,
+      "pts_s": 12.0,
+      "pre_encode_png_sha256": "sha256:51d80460c5f61af6a2cedb42412cbbcfca342f09a38b3615c890364e5ed62270"
+    },
+    {
+      "frame_index": 359,
+      "tick": 1080,
+      "pts_s": 17.95,
+      "pre_encode_png_sha256": "sha256:222a97b2ec310996102f390b4279e4879ff5644b11f4753b85efd554404abd77"
+    },
+    {
+      "frame_index": 479,
+      "tick": 1440,
+      "pts_s": 23.95,
+      "pre_encode_png_sha256": "sha256:955c8511631cf56d4dd2e9556b55ef7848d639fb365ac344d5d91453396fee02"
+    },
+    {
+      "frame_index": 599,
+      "tick": 1800,
+      "pts_s": 29.95,
+      "pre_encode_png_sha256": "sha256:bf278d3e42e3f68b78ded060145a528b16b7c2b1eff65a76f53da51c528a2339"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 6769
+      },
+      {
+        "type": "free",
+        "offset": 6801,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 6809,
+        "size": 4143697
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 1800000,
+      "duration": "30.000000",
+      "nb_frames": "600"
+    },
+    "audio_streams": 0,
+    "frames": 600,
+    "fps": 20.0,
+    "duration_s": 30.0,
+    "strict_decode_ok": true,
+    "bytes": 4150506
+  },
+  "renderer": "Original unmodified depixeled-chris/gta7 Three.js 0.160.1 SceneEnv, CityAssets, FollowCamera, and HUD driven by unmodified leaderboard core.mjs in offline headless Chromium (SwiftShader).",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, radio/audio aborted). Fixed city with 16 active cars (player, 12 traffic, 3 police); traffic palette seeded with cosmetic seed 909 matching gallery receipt.",
+  "summary": {
+    "tick": 1800,
+    "score": 4486.5369,
+    "distance": 988.5625,
+    "objectives_completed": 4,
+    "crashes": 1,
+    "building_crashes": 0,
+    "car_crashes": 1,
+    "health": 83.8144,
+    "wasted": false,
+    "busted": false,
+    "max_speed": 51.8362,
+    "drift_score": 139.589,
+    "drift_ticks": 537,
+    "evasion_ticks": 316,
+    "police_seen_ticks": 1484,
+    "player_x": 111.572599,
+    "player_z": 58.871846,
+    "player_heading": 1.350737,
+    "player_vx": 1.471807,
+    "player_vz": -38.817682
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:55959e68561735ddc36313042de0370990f1cafac7d4a39c529d39dcab2122c7",
+      "frames": 600,
+      "fps": 20,
+      "first_tick": 3,
+      "last_tick": 1800,
+      "png_stream_sha256": "sha256:078d11314da620fbea46c3c107ddd5fb3de29cc7539eba6d920dd5b9ac8b15a6",
+      "per_frame_hashes_sha256": "sha256:c0af33c52ee3116ea77ba059843b3f2eef324e51e6babe8acf30ddf3fd90ebe5",
+      "unique_pre_encode_frames": 600,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 3,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:5e844ec237764e2b58a249a168a40a3c67f01375e16e4489098d1693f1d76b78"
+        },
+        {
+          "frame_index": 120,
+          "tick": 363,
+          "pts_s": 6.0,
+          "pre_encode_png_sha256": "sha256:3a3196c533b1d152e34024304b15e1453b782e597bc7e949cb98d0e5c30a1955"
+        },
+        {
+          "frame_index": 240,
+          "tick": 723,
+          "pts_s": 12.0,
+          "pre_encode_png_sha256": "sha256:51d80460c5f61af6a2cedb42412cbbcfca342f09a38b3615c890364e5ed62270"
+        },
+        {
+          "frame_index": 359,
+          "tick": 1080,
+          "pts_s": 17.95,
+          "pre_encode_png_sha256": "sha256:222a97b2ec310996102f390b4279e4879ff5644b11f4753b85efd554404abd77"
+        },
+        {
+          "frame_index": 479,
+          "tick": 1440,
+          "pts_s": 23.95,
+          "pre_encode_png_sha256": "sha256:955c8511631cf56d4dd2e9556b55ef7848d639fb365ac344d5d91453396fee02"
+        },
+        {
+          "frame_index": 599,
+          "tick": 1800,
+          "pts_s": 29.95,
+          "pre_encode_png_sha256": "sha256:bf278d3e42e3f68b78ded060145a528b16b7c2b1eff65a76f53da51c528a2339"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/gta7-city-pursuit/pass0-gta7-city-pursuit.mp4",
+      "mp4_bytes": 4150506,
+      "mp4_sha256": "sha256:046bf55059fd3392179cca52d2c362bfe2c6bddd4d714f21f3dd0d3df39e2deb",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "20",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "26",
+        "-g",
+        "40",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/gta7-city-pursuit/pass0-gta7-city-pursuit.mp4"
+      ],
+      "elapsed_s": 69.02,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x11c00829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c00829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c00829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11c00829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "tick": 1800,
+        "score": 4486.5369,
+        "distance": 988.5625,
+        "objectives_completed": 4,
+        "crashes": 1,
+        "building_crashes": 0,
+        "car_crashes": 1,
+        "health": 83.8144,
+        "wasted": false,
+        "busted": false,
+        "max_speed": 51.8362,
+        "drift_score": 139.589,
+        "drift_ticks": 537,
+        "evasion_ticks": 316,
+        "police_seen_ticks": 1484,
+        "player_x": 111.572599,
+        "player_z": 58.871846,
+        "player_heading": 1.350737,
+        "player_vx": 1.471807,
+        "player_vz": -38.817682
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:55959e68561735ddc36313042de0370990f1cafac7d4a39c529d39dcab2122c7",
+      "frames": 600,
+      "fps": 20,
+      "first_tick": 3,
+      "last_tick": 1800,
+      "png_stream_sha256": "sha256:078d11314da620fbea46c3c107ddd5fb3de29cc7539eba6d920dd5b9ac8b15a6",
+      "per_frame_hashes_sha256": "sha256:c0af33c52ee3116ea77ba059843b3f2eef324e51e6babe8acf30ddf3fd90ebe5",
+      "unique_pre_encode_frames": 600,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 3,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:5e844ec237764e2b58a249a168a40a3c67f01375e16e4489098d1693f1d76b78"
+        },
+        {
+          "frame_index": 120,
+          "tick": 363,
+          "pts_s": 6.0,
+          "pre_encode_png_sha256": "sha256:3a3196c533b1d152e34024304b15e1453b782e597bc7e949cb98d0e5c30a1955"
+        },
+        {
+          "frame_index": 240,
+          "tick": 723,
+          "pts_s": 12.0,
+          "pre_encode_png_sha256": "sha256:51d80460c5f61af6a2cedb42412cbbcfca342f09a38b3615c890364e5ed62270"
+        },
+        {
+          "frame_index": 359,
+          "tick": 1080,
+          "pts_s": 17.95,
+          "pre_encode_png_sha256": "sha256:222a97b2ec310996102f390b4279e4879ff5644b11f4753b85efd554404abd77"
+        },
+        {
+          "frame_index": 479,
+          "tick": 1440,
+          "pts_s": 23.95,
+          "pre_encode_png_sha256": "sha256:955c8511631cf56d4dd2e9556b55ef7848d639fb365ac344d5d91453396fee02"
+        },
+        {
+          "frame_index": 599,
+          "tick": 1800,
+          "pts_s": 29.95,
+          "pre_encode_png_sha256": "sha256:bf278d3e42e3f68b78ded060145a528b16b7c2b1eff65a76f53da51c528a2339"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/gta7-city-pursuit/pass1-gta7-city-pursuit.mp4",
+      "mp4_bytes": 4150506,
+      "mp4_sha256": "sha256:046bf55059fd3392179cca52d2c362bfe2c6bddd4d714f21f3dd0d3df39e2deb",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "20",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "26",
+        "-g",
+        "40",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/gta7-city-pursuit/pass1-gta7-city-pursuit.mp4"
+      ],
+      "elapsed_s": 71.23,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x10400829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x10400829000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "tick": 1800,
+        "score": 4486.5369,
+        "distance": 988.5625,
+        "objectives_completed": 4,
+        "crashes": 1,
+        "building_crashes": 0,
+        "car_crashes": 1,
+        "health": 83.8144,
+        "wasted": false,
+        "busted": false,
+        "max_speed": 51.8362,
+        "drift_score": 139.589,
+        "drift_ticks": 537,
+        "evasion_ticks": 316,
+        "police_seen_ticks": 1484,
+        "player_x": 111.572599,
+        "player_z": 58.871846,
+        "player_heading": 1.350737,
+        "player_vx": 1.471807,
+        "player_vz": -38.817682
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

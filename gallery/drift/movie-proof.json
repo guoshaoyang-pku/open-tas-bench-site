@@ -1,0 +1,397 @@
+{
+  "id": "drift",
+  "game_id": "ext_js_drift_duel",
+  "run_file": "submissions/runs/ext_js_drift_duel_tas_v2_neon_seed99.json",
+  "run_sha256": "sha256:dac6bb7c1fd091049e17fc0c245b97c108264ec106ad77d75a360929a48692af",
+  "source": "d2e3fc1e606d55b5f55d0ab87644e0983345d2a6",
+  "full_commit": "d2e3fc1e606d55b5f55d0ab87644e0983345d2a6",
+  "repo": "jeiel85/drift-duel",
+  "license": "MIT",
+  "determinism_hash": "sha256:37368daf79d69f6c4b1e3d1bd084f5905edd2ada3748abcc2dcf9bc76b29f1af",
+  "observed_hash": "sha256:37368daf79d69f6c4b1e3d1bd084f5905edd2ada3748abcc2dcf9bc76b29f1af",
+  "movie_path": "gallery/drift/drift.mp4",
+  "video_sha256": "sha256:994ca09a8aa712c5dec391ed6ecb637d2aaf165effcc58b97ecc6fd3054b3ab4",
+  "video_bytes": 6427935,
+  "frames": 1072,
+  "fps": 15,
+  "duration_s": 71.466667,
+  "width": 854,
+  "height": 480,
+  "dimensions": [
+    854,
+    480
+  ],
+  "native_dimensions": [
+    854,
+    480
+  ],
+  "native_hz": 120,
+  "total_ticks": 8574,
+  "stride": 8,
+  "first_tick": 8,
+  "last_tick": 8574,
+  "text": "原版 854×480 Three.js 0.186.1 Drift Duel 霓虹赛道（seed 99、Vela GT 车位 1 vs Bruiser V8 Hard、无辅助）与原版 HUD/烟雾/轮胎印/速度线，120 Hz 每 8 步采样 1 帧共 1,072 帧（15 fps，71.47 秒，覆盖玩家冲线第 8–8,574 步，冲线漂移分 5,561）。冲线后沿用同版 solver_v2 续算 2,122 步至第 10,696 步对手完赛，完整摘要与榜单哈希一致（保留 evidence_scope.basis == \"continued\" 披露）。",
+  "timing": "Native 120 Hz (8574 ticks), stride 8 -> 15 fps (1072 frames, 71.47s).",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1072,
+  "total_frame_pairs": 1072,
+  "png_stream_sha256": "sha256:29bbbdef4b9bd464c0632a62d5d9b8a175faa5607e0b8eeeabade59025c35970",
+  "per_frame_hashes_sha256": "sha256:c28a7b53f11afc06a64963cd78780357861fad5e925e090e6300cd77e3203e4b",
+  "unique_pre_encode_frames": 1072,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 8,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:6eb50a66a745ca2a987789305bc5cf358a2185c4587ec196fabc197901d53ee7"
+    },
+    {
+      "frame_index": 214,
+      "tick": 1720,
+      "pts_s": 14.266667,
+      "pre_encode_png_sha256": "sha256:5a8fd051291d47e745004e077b37a8e82f25678839b4122b7651cb0fd1b7db1c"
+    },
+    {
+      "frame_index": 428,
+      "tick": 3432,
+      "pts_s": 28.533333,
+      "pre_encode_png_sha256": "sha256:aaa671435a53d71ebcd1893b2336d79f80f51dbcaf441273e371c0a551079055"
+    },
+    {
+      "frame_index": 643,
+      "tick": 5152,
+      "pts_s": 42.866667,
+      "pre_encode_png_sha256": "sha256:a0a0bf83c0010f44ff60d7a00640ab8a147ca7e098fb9c968d5ebb205c02d4ed"
+    },
+    {
+      "frame_index": 857,
+      "tick": 6864,
+      "pts_s": 57.133333,
+      "pre_encode_png_sha256": "sha256:9970da19bccb42f63f331f5e7643c920011bb55ddf77b9fc1e5f4e40f67947f8"
+    },
+    {
+      "frame_index": 1071,
+      "tick": 8574,
+      "pts_s": 71.4,
+      "pre_encode_png_sha256": "sha256:bfd728a4199bf1daab3ef46e212f48cee85ba40ba6caa0980d15066d17a6b0e0"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 13062
+      },
+      {
+        "type": "free",
+        "offset": 13094,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 13102,
+        "size": 6414833
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 30,
+      "r_frame_rate": "15/1",
+      "avg_frame_rate": "15/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 4288000,
+      "duration": "71.466667",
+      "nb_frames": "1072"
+    },
+    "audio_streams": 0,
+    "frames": 1072,
+    "fps": 15.0,
+    "duration_s": 71.466667,
+    "strict_decode_ok": true,
+    "bytes": 6427935
+  },
+  "renderer": "Original unmodified jeiel85/drift-duel Three.js 0.186.1 WebGL renderer (src/render/world.js, carMesh.js, effects.js, speedOverlay.js), play.css HUD, and src/game/* physics in offline headless Chromium (SwiftShader).",
+  "limitations": "Offline silent replay via Playwright route interception on https://otb-local.test (zero HTTP servers, zero external requests, audio aborted). Video covers the 8,574 submitted player-finish ticks; full leaderboard determinism_hash verified across 10,696 ticks including +2,122 continued solver_v2 ticks until rival finishes (honest evidence_scope.basis == 'continued' preserved). Math.random seeded deterministically for visual smoke/speed-line parity.",
+  "summary": {
+    "player_finish_ticks": 8574,
+    "rival_finish_ticks": 10696,
+    "post_finish_ticks": 2122,
+    "total_sim_ticks": 10696,
+    "player_finish_drift": 5561,
+    "full_drift_score": 6820,
+    "win": true,
+    "crashes": 0,
+    "wall_hits": 0,
+    "respawns": 0,
+    "pads_hit": 2,
+    "mini_kicks": 19,
+    "player_finish_trace_sha256": "sha256:dce24aa174d3c9905224ecb8c251d5e20db1e9433df153ad68b273456d3e924a"
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 854,
+      "height": 480,
+      "native_width": 854,
+      "native_height": 480,
+      "observed_hash": "sha256:37368daf79d69f6c4b1e3d1bd084f5905edd2ada3748abcc2dcf9bc76b29f1af",
+      "frames": 1072,
+      "fps": 15,
+      "first_tick": 8,
+      "last_tick": 8574,
+      "png_stream_sha256": "sha256:29bbbdef4b9bd464c0632a62d5d9b8a175faa5607e0b8eeeabade59025c35970",
+      "per_frame_hashes_sha256": "sha256:c28a7b53f11afc06a64963cd78780357861fad5e925e090e6300cd77e3203e4b",
+      "unique_pre_encode_frames": 1072,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 8,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:6eb50a66a745ca2a987789305bc5cf358a2185c4587ec196fabc197901d53ee7"
+        },
+        {
+          "frame_index": 214,
+          "tick": 1720,
+          "pts_s": 14.266667,
+          "pre_encode_png_sha256": "sha256:5a8fd051291d47e745004e077b37a8e82f25678839b4122b7651cb0fd1b7db1c"
+        },
+        {
+          "frame_index": 428,
+          "tick": 3432,
+          "pts_s": 28.533333,
+          "pre_encode_png_sha256": "sha256:aaa671435a53d71ebcd1893b2336d79f80f51dbcaf441273e371c0a551079055"
+        },
+        {
+          "frame_index": 643,
+          "tick": 5152,
+          "pts_s": 42.866667,
+          "pre_encode_png_sha256": "sha256:a0a0bf83c0010f44ff60d7a00640ab8a147ca7e098fb9c968d5ebb205c02d4ed"
+        },
+        {
+          "frame_index": 857,
+          "tick": 6864,
+          "pts_s": 57.133333,
+          "pre_encode_png_sha256": "sha256:9970da19bccb42f63f331f5e7643c920011bb55ddf77b9fc1e5f4e40f67947f8"
+        },
+        {
+          "frame_index": 1071,
+          "tick": 8574,
+          "pts_s": 71.4,
+          "pre_encode_png_sha256": "sha256:bfd728a4199bf1daab3ef46e212f48cee85ba40ba6caa0980d15066d17a6b0e0"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/drift/pass0-drift.mp4",
+      "mp4_bytes": 6427935,
+      "mp4_sha256": "sha256:994ca09a8aa712c5dec391ed6ecb637d2aaf165effcc58b97ecc6fd3054b3ab4",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "15",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "34",
+        "-g",
+        "30",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/drift/pass0-drift.mp4"
+      ],
+      "elapsed_s": 111.09,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x11400829c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11400829c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11400829c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x11400829c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "player_finish_ticks": 8574,
+        "rival_finish_ticks": 10696,
+        "post_finish_ticks": 2122,
+        "total_sim_ticks": 10696,
+        "player_finish_drift": 5561,
+        "full_drift_score": 6820,
+        "win": true,
+        "crashes": 0,
+        "wall_hits": 0,
+        "respawns": 0,
+        "pads_hit": 2,
+        "mini_kicks": 19,
+        "player_finish_trace_sha256": "sha256:dce24aa174d3c9905224ecb8c251d5e20db1e9433df153ad68b273456d3e924a"
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 854,
+      "height": 480,
+      "native_width": 854,
+      "native_height": 480,
+      "observed_hash": "sha256:37368daf79d69f6c4b1e3d1bd084f5905edd2ada3748abcc2dcf9bc76b29f1af",
+      "frames": 1072,
+      "fps": 15,
+      "first_tick": 8,
+      "last_tick": 8574,
+      "png_stream_sha256": "sha256:29bbbdef4b9bd464c0632a62d5d9b8a175faa5607e0b8eeeabade59025c35970",
+      "per_frame_hashes_sha256": "sha256:c28a7b53f11afc06a64963cd78780357861fad5e925e090e6300cd77e3203e4b",
+      "unique_pre_encode_frames": 1072,
+      "sample_pre_encode_frames": [
+        {
+          "frame_index": 0,
+          "tick": 8,
+          "pts_s": 0.0,
+          "pre_encode_png_sha256": "sha256:6eb50a66a745ca2a987789305bc5cf358a2185c4587ec196fabc197901d53ee7"
+        },
+        {
+          "frame_index": 214,
+          "tick": 1720,
+          "pts_s": 14.266667,
+          "pre_encode_png_sha256": "sha256:5a8fd051291d47e745004e077b37a8e82f25678839b4122b7651cb0fd1b7db1c"
+        },
+        {
+          "frame_index": 428,
+          "tick": 3432,
+          "pts_s": 28.533333,
+          "pre_encode_png_sha256": "sha256:aaa671435a53d71ebcd1893b2336d79f80f51dbcaf441273e371c0a551079055"
+        },
+        {
+          "frame_index": 643,
+          "tick": 5152,
+          "pts_s": 42.866667,
+          "pre_encode_png_sha256": "sha256:a0a0bf83c0010f44ff60d7a00640ab8a147ca7e098fb9c968d5ebb205c02d4ed"
+        },
+        {
+          "frame_index": 857,
+          "tick": 6864,
+          "pts_s": 57.133333,
+          "pre_encode_png_sha256": "sha256:9970da19bccb42f63f331f5e7643c920011bb55ddf77b9fc1e5f4e40f67947f8"
+        },
+        {
+          "frame_index": 1071,
+          "tick": 8574,
+          "pts_s": 71.4,
+          "pre_encode_png_sha256": "sha256:bfd728a4199bf1daab3ef46e212f48cee85ba40ba6caa0980d15066d17a6b0e0"
+        }
+      ],
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/drift/pass1-drift.mp4",
+      "mp4_bytes": 6427935,
+      "mp4_sha256": "sha256:994ca09a8aa712c5dec391ed6ecb637d2aaf165effcc58b97ecc6fd3054b3ab4",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "15",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "34",
+        "-g",
+        "30",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave5/vid_3d_racing_npm/work/drift/pass1-drift.mp4"
+      ],
+      "elapsed_s": 109.82,
+      "blocked_requests": [],
+      "external_requests": [],
+      "page_errors": [],
+      "console_warnings": [
+        "[.WebGL-0x12c0082a800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x12c0082a800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x12c0082a800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[.WebGL-0x12c0082a800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "summary": {
+        "player_finish_ticks": 8574,
+        "rival_finish_ticks": 10696,
+        "post_finish_ticks": 2122,
+        "total_sim_ticks": 10696,
+        "player_finish_drift": 5561,
+        "full_drift_score": 6820,
+        "win": true,
+        "crashes": 0,
+        "wall_hits": 0,
+        "respawns": 0,
+        "pads_hit": 2,
+        "mini_kicks": 19,
+        "player_finish_trace_sha256": "sha256:dce24aa174d3c9905224ecb8c251d5e20db1e9433df153ad68b273456d3e924a"
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4",
+  "evidence_scope_disclosure": {
+    "basis": "continued",
+    "player_finish_ticks": 8574,
+    "post_finish_ticks": 2122,
+    "full_hash_ticks": 10696,
+    "note": "Video covers the 8,574 submitted player-finish ticks; full leaderboard determinism_hash verified across 10,696 ticks (+2,122 continued solver_v2 ticks until rival finishes)."
+  }
+}
