@@ -1,0 +1,138 @@
+{
+  "id": "gakaga-perfect",
+  "game_id": "ext_js_gakaga_perfect",
+  "run_file": "submissions/runs/ext_js_gakaga_perfect_intercept_dodge_fire_seed99.json",
+  "run_sha256": "sha256:1d38aced4018e1462b7f124f4b43461780821ff7fde86a5bad906de8073d8aac",
+  "source": "3758225c7d6f31203f3baee3e5ed0c0cf3ca892d",
+  "full_commit": "3758225c7d6f31203f3baee3e5ed0c0cf3ca892d",
+  "repo": "gregfrazier/gakaga",
+  "license": "MIT",
+  "determinism_hash": "sha256:e08d9e423562fdfbcbe6c4db35fdccf7672e80c99ef26f938b3ba18bf8b00668",
+  "observed_hash": "sha256:e08d9e423562fdfbcbe6c4db35fdccf7672e80c99ef26f938b3ba18bf8b00668",
+  "movie_path": "gallery/gakaga-perfect/gakaga-perfect.mp4",
+  "video_sha256": "sha256:04cc762ab9b37d89f7ea1cff984b7ed5eb38ff8f615760ad15c20439bb6fc6a2",
+  "video_bytes": 640127,
+  "frames": 684,
+  "fps": 30,
+  "duration_s": 22.8,
+  "width": 848,
+  "height": 480,
+  "source_canvas_dimensions": [
+    424,
+    240
+  ],
+  "dimensions": [
+    848,
+    480
+  ],
+  "native_hz": 60,
+  "total_ticks": 1368,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 1368,
+  "text": "原版 424×240 Canvas 2D 画布 2× 邻近放大至 848×480（保留原版星空底图、精灵与 Georgia HUD），60 Hz 每 2 步采样 1 帧共 684 帧（30 fps，22.80 秒，第 2–1,368 步）。满分 5,000 分、0 命中、0 漏敌，末帧止于第 1,368 步达标帧。",
+  "timing": "Native 60 Hz (1368 ticks), stride 2 -> 30 fps (684 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 1368.",
+  "renderer": "Unmodified gregfrazier/gakaga Game.initScreen/updateFrame/renderFrame (424x240 scaled 2x nearest-neighbor to 848x480) in offline headless Chromium.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "renderer": "Canvas2D headless"
+  },
+  "encoder": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 21,
+    "pix_fmt": "yuv420p",
+    "scale_wh": [
+      848,
+      480
+    ],
+    "audio_streams": 0,
+    "faststart": true
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 684,
+  "total_frame_pairs": 684,
+  "png_stream_sha256": "sha256:a21aea0f8b2752bb83e38df9efedca7d3a861c6602bacc161b46ed9908dc3136",
+  "per_frame_hashes_sha256": "sha256:2afb4ca408a406f937e43ef130b6f7c3d042cd6038dbdf9d9397968fb43d0fbe",
+  "unique_pre_encode_frames": 636,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:6d9025d5ef51b25a68191605b13b26a274a738ce4daaf16deebe8484245a793d"
+    },
+    {
+      "frame_index": 171,
+      "tick": 344,
+      "pts_s": 5.7,
+      "pre_encode_png_sha256": "sha256:f2683f0cd28f015756e7b6127ae36a54a24af51e3d7fbfd96f7df5c508203919"
+    },
+    {
+      "frame_index": 342,
+      "tick": 686,
+      "pts_s": 11.4,
+      "pre_encode_png_sha256": "sha256:e8d4745d53ffaaefbbe4d3e531a299953e2b7e56cb97c92e29fef15ea62a85ab"
+    },
+    {
+      "frame_index": 513,
+      "tick": 1028,
+      "pts_s": 17.1,
+      "pre_encode_png_sha256": "sha256:835ea19fe3822453df04a1e8a138305227209c809c0ec8bd9e51442859a530ee"
+    },
+    {
+      "frame_index": 683,
+      "tick": 1368,
+      "pts_s": 22.766667,
+      "pre_encode_png_sha256": "sha256:6853c799f2bf1df8a5cda67e9e2c96bda77dc5d02eaa2ba35a5bafb1f2f3c44c"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 8397
+      },
+      {
+        "type": "free",
+        "offset": 8429,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 8437,
+        "size": 631690
+      }
+    ],
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "video_streams": 1,
+    "width": 848,
+    "height": 480,
+    "nb_frames": 684,
+    "fps": 30.0,
+    "duration_s": 22.8,
+    "decode_exit_code": 0,
+    "decode_stderr": "",
+    "video_bytes": 640127
+  },
+  "inspect_frames": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/gakaga-perfect/frame_000102.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/gakaga-perfect/frame_000342.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/gakaga-perfect/frame_000683.png"
+  ],
+  "limitations": [
+    "Captured every 2nd tick (30 fps from native 60 Hz); exact determinism hash verified on all 1,368 ticks in both passes.",
+    "Recording stops at tick 1,368 upon reaching 5,000 points, matching the leaderboard submission before the post-clear text frame."
+  ],
+  "elapsed_s": 14.9
+}

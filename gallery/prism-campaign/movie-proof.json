@@ -1,0 +1,71 @@
+{
+  "id": "prism-campaign",
+  "game_id": "ext_js_prism",
+  "run_file": "submissions/runs/ext_js_prism_tas_speedrun_all40.json",
+  "run_sha256": "sha256:6b479aec58af5c9a59f6077b395d48c3dbc83209be9a9ef9cbc3b32415d2f6aa",
+  "source": "7285c3961c6ebd11781c47b0a921641e5edc870e",
+  "determinism_hash": "sha256:2fb249b9a10b5ec9590d96b27d5441b165b6501a68cc828b840710d24025516e",
+  "observed_hash": "sha256:2fb249b9a10b5ec9590d96b27d5441b165b6501a68cc828b840710d24025516e",
+  "dual_run_hashes": [
+    "sha256:2fb249b9a10b5ec9590d96b27d5441b165b6501a68cc828b840710d24025516e",
+    "sha256:2fb249b9a10b5ec9590d96b27d5441b165b6501a68cc828b840710d24025516e"
+  ],
+  "client_step_trace_sha256": [
+    "sha256:821a255911627103702a7db40be42183cdd96b4a76fe91dbc96befa2f4597210",
+    "sha256:821a255911627103702a7db40be42183cdd96b4a76fe91dbc96befa2f4597210"
+  ],
+  "node_reference_trace_sha256": "sha256:821a255911627103702a7db40be42183cdd96b4a76fe91dbc96befa2f4597210",
+  "movie_path": "gallery/prism-campaign/prism-campaign.mp4",
+  "video_sha256": "sha256:74e94b90782e346dc32aa825b0a6affcdafffc7c354cf4b76b0339def22ff372",
+  "size_bytes": 1003125,
+  "size_mb": 0.9567,
+  "frames": 843,
+  "unique_sampled_frames": 818,
+  "fps": 25.0,
+  "duration_s": 33.72,
+  "width": 1024,
+  "height": 696,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 23,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 10767,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 js13kGames/prism main.js + ui.js（1024×696，含原生 HUD 与结算弹窗），60 Hz 每 12 步采样 1 帧并以 25 fps 5× 加速回放 40 关全通 9,797 步（零死亡、3,990,203 分，818 独立帧 + 末关定格 1 秒，共 843 帧 / 33.72 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream js13kGames/prism (7285c396) src/main.js + src/ui.js in offline muted headless Chromium; browser step trace matched against Node x64 at every tick.",
+    "pinned_bundle": "/private/tmp/otb-wave77.cI55kf00/public/pinball/work/prism/bundle.js",
+    "pinned_bundle_sha256": "sha256:54b06b3d53588b39d8aa03519220443fdf4fd80f40973ffd7808e58445c8c21d",
+    "browser_version": "161.0.8219.4",
+    "resources": [
+      "src/prism/src/style.css",
+      "work/prism/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 818,
+    "png_byte_identical_matches": 818,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:0e63ea5f38aa71d8a037c7393e6152ed17820b610080af014bd88ffa265e979e"
+  },
+  "sampling": {
+    "tick_rate_hz": 60,
+    "start_tick": 1,
+    "total_ticks": 9797,
+    "stride": 12,
+    "fps": 25,
+    "hold_frames": 25,
+    "unique_frames": 818,
+    "total_output_frames": 843
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/prism-campaign/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/prism-campaign/midgame_f0408.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/prism-campaign/final_f0817.png"
+  ]
+}

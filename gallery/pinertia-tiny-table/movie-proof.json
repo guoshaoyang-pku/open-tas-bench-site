@@ -1,0 +1,70 @@
+{
+  "id": "pinertia-tiny-table",
+  "game_id": "ext_js_pinertia",
+  "run_file": "submissions/runs/ext_js_pinertia_tiny_table_s1337_tas_v2.json",
+  "run_sha256": "sha256:f23ff710e06775267e65856dd035bf384dbbdd65692280c285b3204f8142d91a",
+  "source": "b4e85d0088d20b03c8bc45094d85d372100d4f4f",
+  "determinism_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5",
+  "observed_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5",
+  "dual_run_hashes": [
+    "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5",
+    "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5"
+  ],
+  "client_step_trace_sha256": [
+    "sha256:f334a308842a98853c0b3ecf4b48f95466f3cc808d0f376c832ee48a500628a1",
+    "sha256:f334a308842a98853c0b3ecf4b48f95466f3cc808d0f376c832ee48a500628a1"
+  ],
+  "node_reference_trace_sha256": "sha256:f334a308842a98853c0b3ecf4b48f95466f3cc808d0f376c832ee48a500628a1",
+  "movie_path": "gallery/pinertia-tiny-table/pinertia-tiny-table.mp4",
+  "video_sha256": "sha256:f71ea96328973d01edf6fdeb3252a4af70d50c8caf775c5da4ac19526afa4f21",
+  "size_bytes": 176033,
+  "size_mb": 0.1679,
+  "frames": 471,
+  "unique_sampled_frames": 451,
+  "fps": 20.0,
+  "duration_s": 23.55,
+  "width": 610,
+  "height": 900,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 23,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 5851,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 XIDA/pinertia Three.js 3D 台面示例（610×900，SwiftShader WebGL 离屏渲染），240 Hz 每 24 步采样 1 帧并以 20 fps 2× 加速回放完整 10,800 步（45 秒内 139 次命中弹柱、13,900 分，451 独立帧 + 定格 1 秒，共 471 帧 / 23.55 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream XIDA/pinertia (b4e85d00) examples/table-three.html + pinertia.min.js + Three.js in offline muted headless Chromium (SwiftShader); browser step trace matched against Node x64 at every tick.",
+    "pinned_bundle": "/private/tmp/otb-wave77.cI55kf00/public/pinball/work/pinertia/bundle.js",
+    "pinned_bundle_sha256": "sha256:cfc7266f1834d22945fe730e791fc8cdd626bbce40b6fbdde780d9b22eb1de32",
+    "browser_version": "161.0.8219.4",
+    "resources": [
+      "work/pinertia/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 451,
+    "png_byte_identical_matches": 451,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:6cd52dc7b370f61f0dfa767474d8654ddb132b27754a7538da54990ee2db9450"
+  },
+  "sampling": {
+    "tick_rate_hz": 240,
+    "start_tick": 0,
+    "total_ticks": 10800,
+    "stride": 24,
+    "fps": 20,
+    "hold_frames": 20,
+    "unique_frames": 451,
+    "total_output_frames": 471
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/pinertia-tiny-table/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/pinertia-tiny-table/midgame_f0225.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/pinertia-tiny-table/final_f0450.png"
+  ]
+}

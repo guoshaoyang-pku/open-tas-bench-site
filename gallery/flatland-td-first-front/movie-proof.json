@@ -1,0 +1,79 @@
+{
+  "id": "flatland-td-first-front",
+  "game_id": "ext_js_koala_tower",
+  "run_file": "submissions/runs/ext_js_koala_tower_tier1_front1_fresh_tas_seq_evo_seed42.json",
+  "run_sha256": "sha256:067f25f756aacdb38939fdb87f006ba501b708d63bb8602e64225e202e05721e",
+  "source": "08d85d2793e939370e3f2fa036f16a4a833adf4d",
+  "determinism_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+  "observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+  "movie_path": "gallery/flatland-td-first-front/flatland-td-first-front.mp4",
+  "video_sha256": "sha256:c6be8256a667f695d8b36a331417c83afffcf650b5c4e6ffab5414d5bee6ed5d",
+  "frames": 352,
+  "fps": 12.0,
+  "duration_s": 29.3333,
+  "width": 800,
+  "height": 800,
+  "bytes": 707188,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 21,
+  "text": "60 Hz 全程 35,089 步（584.82 秒），每 100 步采 1 帧并含起止帧（共 352 帧），以 12 fps（约 20.00 倍速）播放，时长 29.33 秒。原版 PixiJS 战场画布，离线静音复跑，双跑帧哈希一致。",
+  "sampling": {
+    "mode": "strided_ticks",
+    "tick_rate_hz": 60,
+    "total_steps": 35089,
+    "stride": 100,
+    "first_tick": 1,
+    "last_tick": 35089,
+    "captured_frames": 352,
+    "playback_fps": 12,
+    "speedup": 20.0
+  },
+  "dual_run": {
+    "runs": 2,
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+    "pass1_observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
+    "pass0_trace_sha256": "sha256:f9d9b125484846302d77a86f229bbb385dc985cc5d1e6df647e5da2918f0e22d",
+    "pass1_trace_sha256": "sha256:f9d9b125484846302d77a86f229bbb385dc985cc5d1e6df647e5da2918f0e22d",
+    "pass0_pre_encode_frames_sha256": "sha256:6e5847f9f3c87370e2232653f48e883c5c23f136edd60b6f976194a542ca24e2",
+    "pass1_pre_encode_frames_sha256": "sha256:6e5847f9f3c87370e2232653f48e883c5c23f136edd60b6f976194a542ca24e2",
+    "distinct_pre_encode_frames": 349
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 800,
+      "height": 800,
+      "nb_frames": 352,
+      "fps": 12.0,
+      "duration_s": 29.3333
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 4533,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "bundle_path": "/private/tmp/otb-wave77.cI55kf00/public/strategy/work/koala.js",
+    "bundle_sha256": "sha256:4ce525bcb9585748d0e44edec0a48b5c45f7954ad797f32eabcbf016d8fe0079",
+    "chromium": "161.0.8219.4",
+    "qa_frames": [
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/flatland-td-first-front/early-f0001.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/flatland-td-first-front/mid-f0176.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/flatland-td-first-front/end-f0351.png"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "asteroids-ace",
+  "game_id": "ext_js_asteroids",
+  "run_file": "submissions/runs/ext_js_asteroids_ace_seed42.json",
+  "run_sha256": "sha256:46bc5fa6415df6ecf6a40db393cb2ba0f1c3819c8907a95f65f73c33cad9071c",
+  "source": "ae7ac445c8a48292313e09a22f6def15c8a3d57e",
+  "full_commit": "ae7ac445c8a48292313e09a22f6def15c8a3d57e",
+  "repo": "7affer/asteroids-html5",
+  "license": "MIT",
+  "determinism_hash": "sha256:f222f339ba9db2956f17b158981087f74d4352a2dd9bf134a0bb5c4efce67a67",
+  "observed_hash": "sha256:f222f339ba9db2956f17b158981087f74d4352a2dd9bf134a0bb5c4efce67a67",
+  "movie_path": "gallery/asteroids-ace/asteroids-ace.mp4",
+  "video_sha256": "sha256:db2a584ea9c37f84e4587915cbdca466418e1567c3f3452bb7275f85bf3b30f8",
+  "video_bytes": 1038605,
+  "frames": 588,
+  "fps": 20,
+  "duration_s": 29.4,
+  "width": 1028,
+  "height": 768,
+  "source_canvas_dimensions": [
+    1028,
+    768
+  ],
+  "dimensions": [
+    1028,
+    768
+  ],
+  "native_hz": 40,
+  "total_ticks": 1176,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 1176,
+  "text": "原版 1028×768 Canvas 2D 画布（黑底），40 Hz 每 2 步采样 1 帧共 588 帧（20 fps，29.40 秒，第 2–1,176 步）。通关 10 波、6,000 分、0 死亡，末帧止于第 1,176 步通关判定。",
+  "timing": "Native 40 Hz (1176 ticks), stride 2 -> 20 fps (588 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/20 s; final frame is tick 1176.",
+  "renderer": "Unmodified 7affer/asteroids-html5 Canvas 2D (1028x768 over #000) in offline headless Chromium with silent audio stubs.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "renderer": "Canvas2D headless"
+  },
+  "encoder": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 21,
+    "pix_fmt": "yuv420p",
+    "scale_wh": null,
+    "audio_streams": 0,
+    "faststart": true
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 588,
+  "total_frame_pairs": 588,
+  "png_stream_sha256": "sha256:25ca4f2bdf7836f93a230fc8280d00800817f8a1b9e66b5267690489a15bad5c",
+  "per_frame_hashes_sha256": "sha256:273a17c6ba8316f984cbf254833cf0f7cf55f69ef343055470241479971ce553",
+  "unique_pre_encode_frames": 588,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:97acc9162f5b3e6e5a87a07703163d5ffa84a7420c1d212f7ceb9bb8fad92ffd"
+    },
+    {
+      "frame_index": 147,
+      "tick": 296,
+      "pts_s": 7.35,
+      "pre_encode_png_sha256": "sha256:53460846fd6c37d10bec1738d8a1baa77c8cd417eff6627393da0ba4aacd2a83"
+    },
+    {
+      "frame_index": 294,
+      "tick": 590,
+      "pts_s": 14.7,
+      "pre_encode_png_sha256": "sha256:3f09b0200753eae3f5e64ea2d207357eb0f2dfdfecae07ca05e0bcab5b0fa442"
+    },
+    {
+      "frame_index": 441,
+      "tick": 884,
+      "pts_s": 22.05,
+      "pre_encode_png_sha256": "sha256:577c317307cd243d8b5c4372338033fb87a157f61a22ace90b181f9dcb64995b"
+    },
+    {
+      "frame_index": 587,
+      "tick": 1176,
+      "pts_s": 29.35,
+      "pre_encode_png_sha256": "sha256:bcb39c9b4a3c126967987ddae04190c3f2467194297a2136907f5bf042ce786d"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 6651
+      },
+      {
+        "type": "free",
+        "offset": 6683,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 6691,
+        "size": 1031914
+      }
+    ],
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "video_streams": 1,
+    "width": 1028,
+    "height": 768,
+    "nb_frames": 588,
+    "fps": 20.0,
+    "duration_s": 29.4,
+    "decode_exit_code": 0,
+    "decode_stderr": "",
+    "video_bytes": 1038605
+  },
+  "inspect_frames": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/asteroids-ace/frame_000088.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/asteroids-ace/frame_000294.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/asteroids-ace/frame_000587.png"
+  ],
+  "limitations": [
+    "Captured every 2nd tick (20 fps from native 40 Hz) to remain compact; exact determinism hash verified on all 1,176 ticks in both passes.",
+    "Audio silenced via no-op Audio stubs and --mute-audio."
+  ],
+  "elapsed_s": 24.85
+}

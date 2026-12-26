@@ -1,0 +1,57 @@
+{
+  "id": "golf-2d-demo",
+  "game_id": "ext_js_golf_2d_demo",
+  "run_file": "submissions/runs/ext_js_golf_2d_demo_edge-links-course_tas_v2.json",
+  "run_sha256": "sha256:c9b540f059fb5f7b6716a297a2ecfbc9c794d225f211739e36cebc21fb0bc971",
+  "source": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "determinism_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+  "observed_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+  "dual_run_hashes": [
+    "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+    "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3"
+  ],
+  "movie_path": "gallery/golf-2d-demo/golf-2d-demo.mp4",
+  "video_sha256": "sha256:4ed1de3a456a4e4579184d5b90af49ec46050cd92878178b9296c48fa812a8e7",
+  "size_bytes": 108761,
+  "size_mb": 0.1037,
+  "frames": 273,
+  "unique_sampled_frames": 207,
+  "fps": 30.0,
+  "duration_s": 9.1,
+  "width": 1000,
+  "height": 600,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 22,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 3742,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 GolfCanvas.tsx Canvas2D 1000×600 离屏绘制（@napi-rs/canvas），30 fps 原速回放全部 3 洞 4 杆共 403 步轨迹（207 个广播关键帧，每杆收尾短暂定格、末洞进洞定格 1 秒，共 273 帧 / 9.10 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream Gryczka/cloudflare-multiplayer-2d-golf-demo (073ebcb3) GolfCanvas.tsx Canvas2D via Node + @napi-rs/canvas 1.2.1",
+    "upstream_cache": "/private/tmp/otb-wave77.cI55kf00/mechanics/ext_js_golf_2d_demo/upstream/src",
+    "audio": "none (headless Node)",
+    "network": "offline (zero requests)"
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 207,
+    "png_byte_identical_matches": 207,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:13ed2bb8692cfef42e39d5ffbb87becf0bfed7c2de9a2e3f7dc4af4f3f0585fd"
+  },
+  "sampling": {
+    "total_ticks": 403,
+    "stride": 2,
+    "fps": 30,
+    "unique_frames": 207,
+    "total_output_frames": 273
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/golf-2d-demo/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/golf-2d-demo/midgame_f0121.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/golf-2d-demo/final_f0242.png"
+  ]
+}

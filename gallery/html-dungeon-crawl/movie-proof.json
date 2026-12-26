@@ -1,0 +1,77 @@
+{
+  "id": "html-dungeon-crawl",
+  "game_id": "ext_html_dungeon_crawl",
+  "run_file": "submissions/runs/ext_html_dungeon_crawl_scripted_fog_explorer_seed42.json",
+  "run_sha256": "sha256:1f2ba346335d612d5919032af756b0c1acc88232408e2c9d5cd476e60dba34e3",
+  "source": "aa58f6dcbc8c50b2e306b03db708486cf6e1d101",
+  "determinism_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+  "observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+  "movie_path": "gallery/html-dungeon-crawl/html-dungeon-crawl.mp4",
+  "video_sha256": "sha256:5eaf5cbd3040080d169e60c3e30bf374227ed657018333da3b584af459d671a1",
+  "frames": 501,
+  "fps": 15.0,
+  "duration_s": 33.4,
+  "width": 960,
+  "height": 600,
+  "bytes": 897163,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 21,
+  "text": "回合制全程 1,500 步，每 3 步采 1 帧（含初始帧与第 1,500 步终帧，共 501 帧），以 15 fps 播放，时长 33.40 秒。原版 960×600 视口含 HUD 与小地图，离线静音复跑，双跑帧哈希一致。",
+  "sampling": {
+    "mode": "strided_turns",
+    "total_steps": 1500,
+    "stride": 3,
+    "includes_initial_frame": true,
+    "includes_terminal_frame": true,
+    "captured_frames": 501,
+    "playback_fps": 15
+  },
+  "dual_run": {
+    "runs": 2,
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+    "pass1_observed_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+    "pass0_trace_sha256": "sha256:6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+    "pass1_trace_sha256": "sha256:6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b",
+    "pass0_pre_encode_frames_sha256": "sha256:c4ffe16c0b52a8c0e917f3d8ac8d315b87bb552d37fee3e81008f89124ca4a16",
+    "pass1_pre_encode_frames_sha256": "sha256:c4ffe16c0b52a8c0e917f3d8ac8d315b87bb552d37fee3e81008f89124ca4a16",
+    "distinct_pre_encode_frames": 501
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 960,
+      "height": 600,
+      "nb_frames": 501,
+      "fps": 15.0,
+      "duration_s": 33.4
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 4310,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "upstream_dir": "/private/tmp/open-tas-ext-batch9/html-dungeon-crawl",
+    "upstream_commit": "aa58f6dcbc8c50b2e306b03db708486cf6e1d101",
+    "chromium": "161.0.8219.4",
+    "qa_frames": [
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/html-dungeon-crawl/early-f0001.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/html-dungeon-crawl/mid-f0250.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/html-dungeon-crawl/end-f0500.png"
+    ]
+  }
+}

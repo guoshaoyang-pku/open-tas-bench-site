@@ -1,0 +1,135 @@
+{
+  "id": "briarwake",
+  "game_id": "ext_js_briarwake",
+  "run_file": "submissions/runs/ext_js_briarwake_tas_v2_score_seed42.json",
+  "run_sha256": "sha256:4ecf74074b22bd842b502d228a587f6e25a7f5ce9c576fc897df11459931ca60",
+  "source": "c47bf1cc",
+  "full_commit": "c47bf1cc9bc99dc63d69a5a87ab1342c3b8b0f9a",
+  "repo": "forbiddenlink/rootwyrm",
+  "license": "MIT",
+  "determinism_hash": "sha256:a5e21c63a52162a91d4830a7d59486bd563175e587e5a54b0536636187c72e3e",
+  "observed_hash": "sha256:a5e21c63a52162a91d4830a7d59486bd563175e587e5a54b0536636187c72e3e",
+  "movie_path": "gallery/briarwake/briarwake.mp4",
+  "video_sha256": "sha256:719b4a161a157e4330a53c04a419e96c77b7a043631842309911b5a016f83aa8",
+  "video_bytes": 3270170,
+  "frames": 1611,
+  "fps": 30,
+  "duration_s": 53.7,
+  "width": 800,
+  "height": 592,
+  "source_canvas_dimensions": [
+    800,
+    592
+  ],
+  "dimensions": [
+    800,
+    592
+  ],
+  "native_hz": 60,
+  "total_ticks": 3221,
+  "stride": 2,
+  "first_tick": 1,
+  "last_tick": 3221,
+  "text": "原版 800×592 画布（预先完成 Three.js 97 块 3D 精灵图集与 12 套光照背景烘焙），60 Hz 每 2 步采样 1 帧共 1,611 帧（30 fps，53.70 秒，第 1–3,221 步）。经典模式 3 波全清、0 死亡、111,155 分。",
+  "timing": "Native 60 Hz (3221 ticks), stride 2 -> 30 fps (1611 frames). Frame i (0-based) shows post-input tick 1 + 2*i at PTS i/30 s; final frame is tick 3221.",
+  "renderer": "Unmodified forbiddenlink/rootwyrm (briarwake) Engine Canvas 2D (800x592) with pre-baked Three.js 3D sprite atlas (97 tiles, 12 lit themes) in offline headless Chromium.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "renderer": "Canvas2D + Three.js baked 3D atlas (97 tiles, 12 lit themes)"
+  },
+  "encoder": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 21,
+    "pix_fmt": "yuv420p",
+    "scale_wh": null,
+    "audio_streams": 0,
+    "faststart": true
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1611,
+  "total_frame_pairs": 1611,
+  "png_stream_sha256": "sha256:292560527b3ce13992a2cd25350317dca3d28c68be358a626aea7b6b870615c2",
+  "per_frame_hashes_sha256": "sha256:ee08f1f303e53a6eeafdcc15fd7fb5da8ac3077c40c0df74c48ce26a86535ab0",
+  "unique_pre_encode_frames": 1611,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:400b622022b18ce52e7574b97b97d9320f6726530f5df4831a33e6535407bcc3"
+    },
+    {
+      "frame_index": 402,
+      "tick": 805,
+      "pts_s": 13.4,
+      "pre_encode_png_sha256": "sha256:13b191b69cdf352b598dbe0b2de017acac6e6a2b6efe20f4ee55ee7356a4373a"
+    },
+    {
+      "frame_index": 805,
+      "tick": 1611,
+      "pts_s": 26.833333,
+      "pre_encode_png_sha256": "sha256:79edd9fb6af55e53783c30b342ae6b1f4d658161be4af47a290746cda35c199f"
+    },
+    {
+      "frame_index": 1208,
+      "tick": 2417,
+      "pts_s": 40.266667,
+      "pre_encode_png_sha256": "sha256:fd886a7ba77d4ade2db637d301d2ec8af42fe3beac703508db03c23c5278758a"
+    },
+    {
+      "frame_index": 1610,
+      "tick": 3221,
+      "pts_s": 53.666667,
+      "pre_encode_png_sha256": "sha256:d8632f44d0e4b35d4e64276117e079c90515f532701a9d789b345bf10ad4d147"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 19353
+      },
+      {
+        "type": "free",
+        "offset": 19385,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 19393,
+        "size": 3250777
+      }
+    ],
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "video_streams": 1,
+    "width": 800,
+    "height": 592,
+    "nb_frames": 1611,
+    "fps": 30.0,
+    "duration_s": 53.7,
+    "decode_exit_code": 0,
+    "decode_stderr": "",
+    "video_bytes": 3270170
+  },
+  "inspect_frames": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/briarwake/frame_000241.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/briarwake/frame_000805.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/briarwake/frame_001610.png"
+  ],
+  "limitations": [
+    "Captured every 2nd tick (30 fps from native 60 Hz, ticks 1..3221); exact canonicalStateSnapshot determinism hash verified in both passes.",
+    "AudioSynth and Music replaced with silent no-op proxies."
+  ],
+  "elapsed_s": 581.6
+}

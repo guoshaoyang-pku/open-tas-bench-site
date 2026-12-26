@@ -1,0 +1,60 @@
+{
+  "id": "lander",
+  "game_id": "ext_js_asteroidal_lander",
+  "run_file": "submissions/runs/ext_js_asteroidal_lander_tas_fuel_opt_seed99.json",
+  "run_sha256": "sha256:2d479a55b4b44dfea0ba88c47b11ba6019a293556249b5b2e8e0a1df6abf1b47",
+  "source": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "determinism_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+  "observed_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+  "dual_run_hashes": [
+    "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+    "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0"
+  ],
+  "movie_path": "gallery/lander/lander.mp4",
+  "video_sha256": "sha256:504e0573128b21ff507a5bfc453d28bcd50c7fa94a9f55821d04243cf2fb9b70",
+  "size_bytes": 2342323,
+  "size_mb": 2.2338,
+  "frames": 687,
+  "unique_sampled_frames": 667,
+  "fps": 20.0,
+  "duration_s": 34.35,
+  "width": 1280,
+  "height": 720,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 23,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 8882,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 asteroidal-lander（1280×720 原生画布），60 Hz 每 3 步采样 1 帧并以 20 fps 原速回放第 1–1,998 步全程入轨与 Cool Spot 零损着陆（667 独立帧 + 着陆稳定帧定格 1 秒，共 687 帧 / 34.35 秒，燃料分 6,337）。",
+  "capture_method": {
+    "client": "Pinned upstream benburrill/asteroidal-lander (27b6a87d) src/main.js + GameLoop in offline muted headless Chromium",
+    "upstream_cache": "/private/tmp/otb-wave77.cI55kf00/space/asteroidal-lander-27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+    "audio": "disabled (--mute-audio + AudioContext undefined)",
+    "network": "offline (in-memory route fulfill, zero external requests)",
+    "browser_version": "161.0.8219.4"
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 667,
+    "png_byte_identical_matches": 667,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:d0bb763fcd39ef53048f06d869ea58f5bc0d93543f8977e25a2c5f5642904064"
+  },
+  "sampling": {
+    "tick_rate_hz": 60,
+    "total_ticks": 1998,
+    "stride": 3,
+    "fps": 20,
+    "hold_frames": 20,
+    "unique_frames": 667,
+    "total_output_frames": 687
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/lander/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/lander/midgame_f0333.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/lander/final_f0666.png"
+  ]
+}

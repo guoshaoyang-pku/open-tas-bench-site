@@ -1,0 +1,60 @@
+{
+  "id": "apollo",
+  "game_id": "ext_js_apollo_docking",
+  "run_file": "submissions/runs/ext_js_apollo_docking_tas_fuel_opt_seed99.json",
+  "run_sha256": "sha256:090615341e2cf765708b32420872e88147d1abd0db02793fd407e347e14e0bd1",
+  "source": "c356dbf9397c27a2df1fac8e21357f75f788316d",
+  "determinism_hash": "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+  "observed_hash": "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+  "dual_run_hashes": [
+    "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+    "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6"
+  ],
+  "movie_path": "gallery/apollo/apollo.mp4",
+  "video_sha256": "sha256:c5252f3c1a037513fefde44292b49bc9254871947e72fa8693f0b6ca6371c7fa",
+  "size_bytes": 164013,
+  "size_mb": 0.1564,
+  "frames": 195,
+  "unique_sampled_frames": 165,
+  "fps": 30.0,
+  "duration_s": 6.5,
+  "width": 800,
+  "height": 600,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 22,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 3190,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 apollo_docking.html + game.js（800×600，含原生 HUD），60 Hz 逐帧记录第 1–165 步并以 30 fps 0.5× 慢放呈现完整对接机动（165 独立帧 + 对接成功 1,818 分画面定格 1 秒，共 195 帧 / 6.50 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream gcgarriga/apollo-docking-game (c356dbf9) apollo_docking.html + game.js in offline muted headless Chromium",
+    "upstream_cache": "/private/tmp/otb-wave77.cI55kf00/space/apollo-docking-game-c356dbf9397c27a2df1fac8e21357f75f788316d",
+    "audio": "disabled (--mute-audio + AudioContext undefined)",
+    "network": "offline (in-memory route fulfill, zero external requests)",
+    "browser_version": "161.0.8219.4"
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 165,
+    "png_byte_identical_matches": 165,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:686dfca5bcf489b85e49e9bc49a130e603952e62d77f469821070ec953ce2fba"
+  },
+  "sampling": {
+    "tick_rate_hz": 60,
+    "total_ticks": 165,
+    "stride": 1,
+    "fps": 30,
+    "hold_frames": 30,
+    "unique_frames": 165,
+    "total_output_frames": 195
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/apollo/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/apollo/midgame_f0082.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/apollo/final_f0164.png"
+  ]
+}

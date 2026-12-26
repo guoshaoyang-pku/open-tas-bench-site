@@ -1,0 +1,77 @@
+{
+  "id": "bsp-roguelike",
+  "game_id": "ext_bsp_roguelike",
+  "run_file": "submissions/runs/ext_bsp_roguelike_scripted_bsp_explorer_seed99.json",
+  "run_sha256": "sha256:5100d9cd055355979a10001136a11a31a8e50e988c81347634db7d11718f63f3",
+  "source": "efdc2aff1faec568ed4d9df57b2507803d839f84",
+  "determinism_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+  "observed_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+  "movie_path": "gallery/bsp-roguelike/bsp-roguelike.mp4",
+  "video_sha256": "sha256:191e5a12d63308b851350f070628cc4b2dc2dc8ccbe860842f76066833d2c7ef",
+  "frames": 501,
+  "fps": 15.0,
+  "duration_s": 33.4,
+  "width": 600,
+  "height": 640,
+  "bytes": 206644,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 20,
+  "text": "回合制全程 1,500 步，每 3 步采 1 帧（含初始帧与第 1,500 步终帧，共 501 帧），以 15 fps 播放，时长 33.40 秒。原版 600×640 Canvas 画面，离线静音复跑，双跑帧哈希一致。",
+  "sampling": {
+    "mode": "strided_turns",
+    "total_steps": 1500,
+    "stride": 3,
+    "includes_initial_frame": true,
+    "includes_terminal_frame": true,
+    "captured_frames": 501,
+    "playback_fps": 15
+  },
+  "dual_run": {
+    "runs": 2,
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+    "pass1_observed_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+    "pass0_trace_sha256": "sha256:fa45312b6e9849e71d96ea11d9cfbdabb9b57dd1f11900161da5b86cc2d8649c",
+    "pass1_trace_sha256": "sha256:fa45312b6e9849e71d96ea11d9cfbdabb9b57dd1f11900161da5b86cc2d8649c",
+    "pass0_pre_encode_frames_sha256": "sha256:f45d767141cc75b14977db5dd34c83a747c5cce24a925da2683bb2bbdfd76a5d",
+    "pass1_pre_encode_frames_sha256": "sha256:f45d767141cc75b14977db5dd34c83a747c5cce24a925da2683bb2bbdfd76a5d",
+    "distinct_pre_encode_frames": 152
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 600,
+      "height": 640,
+      "nb_frames": 501,
+      "fps": 15.0,
+      "duration_s": 33.4
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 6494,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "upstream_dir": "/private/tmp/open-tas-ext-batch13/js13kGames-Entry",
+    "upstream_commit": "efdc2aff1faec568ed4d9df57b2507803d839f84",
+    "chromium": "161.0.8219.4",
+    "qa_frames": [
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/bsp-roguelike/early-f0001.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/bsp-roguelike/mid-f0250.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/bsp-roguelike/end-f0500.png"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "mini-rts-rush",
+  "game_id": "ext_mini_rts_rush",
+  "run_file": "submissions/runs/ext_mini_rts_rush_econ_wave_seed42.json",
+  "run_sha256": "sha256:ced580a182d4bac48419f4c8bc2e7fab9cb3f6d34da09d06a5d95614694cd35e",
+  "source": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+  "determinism_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+  "observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+  "movie_path": "gallery/mini-rts-rush/mini-rts-rush.mp4",
+  "video_sha256": "sha256:0651ba201d2320eb5e2c5072dfca4f3a48d2ef00e5d868da350c5100c50dc0b7",
+  "frames": 401,
+  "fps": 12.0,
+  "duration_s": 33.4167,
+  "width": 960,
+  "height": 960,
+  "bytes": 1198175,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 21,
+  "text": "60 Hz 全程 35,999 步，每 90 步采 1 帧并含起止帧（共 401 帧），以 12 fps（18 倍速）播放，时长 33.42 秒。原版 960×960 Canvas 2D 战场与小地图双跑校验字节一致。",
+  "sampling": {
+    "native_hz": 60,
+    "total_steps": 35999,
+    "stride": 90,
+    "first_tick": 0,
+    "last_tick": 35999,
+    "frames": 401,
+    "fps": 12
+  },
+  "dual_run": {
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+    "pass1_observed_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+    "pass0_pre_encode_frames_sha256": "sha256:200612b6857bfdfa023ce76d327feda337fdd9e1d21bd08a6bda9141a3a48ab5",
+    "pass1_pre_encode_frames_sha256": "sha256:200612b6857bfdfa023ce76d327feda337fdd9e1d21bd08a6bda9141a3a48ab5",
+    "distinct_pre_encode_frames": 401
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 960,
+      "height": 960,
+      "frames": 401,
+      "fps": 12.0,
+      "duration_s": 33.4167
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 5621,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "upstream_commit": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+    "cam_z": 0.62,
+    "node": "v26.3.0",
+    "canvas_pkg": "0.1.100"
+  }
+}

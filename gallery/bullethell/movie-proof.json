@@ -1,0 +1,135 @@
+{
+  "id": "bullethell",
+  "game_id": "ext_js_bullethell",
+  "run_file": "submissions/runs/ext_js_bullethell_scripted_dodge_fire_seed42.json",
+  "run_sha256": "sha256:786289d9f384b52c874af83b92c73d64e839d66800f2a3cd3d9f0ef7ec9a272b",
+  "source": "75173f8c37868ac7f30b886da6d28560e8e4418b",
+  "full_commit": "75173f8c37868ac7f30b886da6d28560e8e4418b",
+  "repo": "selenebun/bullethell",
+  "license": "MIT",
+  "determinism_hash": "sha256:9e8b6af188092b12ad39fb418d792e14fbb4620b80a6683f721afab968ec7cd0",
+  "observed_hash": "sha256:9e8b6af188092b12ad39fb418d792e14fbb4620b80a6683f721afab968ec7cd0",
+  "movie_path": "gallery/bullethell/bullethell.mp4",
+  "video_sha256": "sha256:84ad5e990f66596f8dcf19f88dbd3d1912c36f5526a4abfe4c527e471f797dcc",
+  "video_bytes": 5309681,
+  "frames": 1802,
+  "fps": 20,
+  "duration_s": 90.1,
+  "width": 600,
+  "height": 750,
+  "source_canvas_dimensions": [
+    600,
+    750
+  ],
+  "dimensions": [
+    600,
+    750
+  ],
+  "native_hz": 60,
+  "total_ticks": 5406,
+  "stride": 3,
+  "first_tick": 3,
+  "last_tick": 5406,
+  "text": "原版 p5.js 0.6.0 与全部 22 个上游脚本驱动 600×750 Canvas 2D 画布，60 Hz 每 3 步采样 1 帧共 1,802 帧（20 fps，90.10 秒，第 3–5,406 步）。第一关通关、0 死亡、终分 3,650 分。",
+  "timing": "Native 60 Hz (5406 ticks), stride 3 -> 20 fps (1802 frames). Frame i (0-based) shows post-input tick 3 + 3*i at PTS i/20 s; final frame is tick 5406.",
+  "renderer": "Unmodified selenebun/bullethell (p5.js 0.6.0 + 22 scripts, 600x750 DPR 1) in offline headless Chromium.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "renderer": "p5.js 0.6.0 Canvas2D headless"
+  },
+  "encoder": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 21,
+    "pix_fmt": "yuv420p",
+    "scale_wh": null,
+    "audio_streams": 0,
+    "faststart": true
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1802,
+  "total_frame_pairs": 1802,
+  "png_stream_sha256": "sha256:e18ba2109eda03b7a1a0192f490b5f959a63cef8b25e0c1502b64fa08545b781",
+  "per_frame_hashes_sha256": "sha256:a70ff5374dbd62e8c69ab0bbb32c2ab4727994874af67484263ee97f13aa7258",
+  "unique_pre_encode_frames": 1802,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 3,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:9227e73501adac944a2eae4b0bd352cfae2fd923f8edf4f3af1b6bd09e1b6c58"
+    },
+    {
+      "frame_index": 450,
+      "tick": 1353,
+      "pts_s": 22.5,
+      "pre_encode_png_sha256": "sha256:2dcbaf04e5ed4ab232acd6eeda2ed1a88035f95cfe5703fe06b1901fd41d749c"
+    },
+    {
+      "frame_index": 901,
+      "tick": 2706,
+      "pts_s": 45.05,
+      "pre_encode_png_sha256": "sha256:8841625516303ff3590fbd8f95b325132b3f860c6055f17633a811c3a4659c86"
+    },
+    {
+      "frame_index": 1351,
+      "tick": 4056,
+      "pts_s": 67.55,
+      "pre_encode_png_sha256": "sha256:c2168e70cecbb1f1fb5a36f122011d48f4ad1e40175f93f4c009926b209fa812"
+    },
+    {
+      "frame_index": 1801,
+      "tick": 5406,
+      "pts_s": 90.05,
+      "pre_encode_png_sha256": "sha256:fdaa4b9252dd77bfc79fd4b8cb6995f32ffc14de319fcd60895f9d653a9c6972"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 21827
+      },
+      {
+        "type": "free",
+        "offset": 21859,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 21867,
+        "size": 5287814
+      }
+    ],
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "video_streams": 1,
+    "width": 600,
+    "height": 750,
+    "nb_frames": 1802,
+    "fps": 20.0,
+    "duration_s": 90.1,
+    "decode_exit_code": 0,
+    "decode_stderr": "",
+    "video_bytes": 5309681
+  },
+  "inspect_frames": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/bullethell/frame_000270.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/bullethell/frame_000901.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/bullethell/frame_001801.png"
+  ],
+  "limitations": [
+    "Captured every 3rd tick (20 fps from native 60 Hz) to stay well under 6 MB; exact determinism hash verified across all 5,406 ticks in both passes.",
+    "Sidebar DOM excluded; starfield noise pinned with noiseSeed(42)."
+  ],
+  "elapsed_s": 134.49
+}

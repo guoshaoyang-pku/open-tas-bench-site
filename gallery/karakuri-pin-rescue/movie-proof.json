@@ -1,0 +1,70 @@
+{
+  "id": "karakuri-pin-rescue",
+  "game_id": "ext_js_karakuri",
+  "run_file": "submissions/runs/ext_js_karakuri_pin_rescue_l5_tas_timing_search.json",
+  "run_sha256": "sha256:8c59789afc23f40351d4ab68936198a83ff5115324de79afeef3751799dcbaff",
+  "source": "be2671728b",
+  "determinism_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2",
+  "observed_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2",
+  "dual_run_hashes": [
+    "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2",
+    "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2"
+  ],
+  "client_step_trace_sha256": [
+    "sha256:5b789f62979a62176cec035b7caa70d4bf6630ea77fa9f1bfe29c0c2543bc1fa",
+    "sha256:5b789f62979a62176cec035b7caa70d4bf6630ea77fa9f1bfe29c0c2543bc1fa"
+  ],
+  "node_reference_trace_sha256": "sha256:5b789f62979a62176cec035b7caa70d4bf6630ea77fa9f1bfe29c0c2543bc1fa",
+  "movie_path": "gallery/karakuri-pin-rescue/karakuri-pin-rescue.mp4",
+  "video_sha256": "sha256:0fbb739754bd3134964de0593e27861c431353cf1d793515381a04b5380cf2fd",
+  "size_bytes": 156239,
+  "size_mb": 0.149,
+  "frames": 133,
+  "unique_sampled_frames": 103,
+  "fps": 30.0,
+  "duration_s": 4.4333,
+  "width": 720,
+  "height": 960,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 22,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 2365,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 Karakuri pin-rescue-view.ts（720×960 原生画布），60 Hz 逐帧记录第 0–102 步并以 30 fps 0.5× 慢放完整呈现第 5 关三次拔销与流体成石过关（103 独立帧 + 通关定格 1 秒，共 133 帧 / 4.43 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream johnmorrisdotca/karakuri (be267172) pin-rescue-view.ts in offline muted headless Chromium; browser step trace matched against Node x64 at every tick.",
+    "pinned_bundle": "/private/tmp/otb-wave77.cI55kf00/public/pinball/work/karakuri/bundle.js",
+    "pinned_bundle_sha256": "sha256:926181fca4f957fe6ec1c8bb0daec94371bfac6a596f041cb5e01cfd9a4a71d9",
+    "browser_version": "161.0.8219.4",
+    "resources": [
+      "work/karakuri/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 103,
+    "png_byte_identical_matches": 103,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:2a87165671cfa9c4c4613bd2d4ac99c5630933ec374245a4ae68921ea0212afe"
+  },
+  "sampling": {
+    "tick_rate_hz": 60,
+    "start_tick": 0,
+    "total_ticks": 102,
+    "stride": 1,
+    "fps": 30,
+    "hold_frames": 30,
+    "unique_frames": 103,
+    "total_output_frames": 133
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/karakuri-pin-rescue/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/karakuri-pin-rescue/midgame_f0051.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/karakuri-pin-rescue/final_f0102.png"
+  ]
+}
