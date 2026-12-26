@@ -1,0 +1,3268 @@
+{
+  "id": "tetris-sprint-895",
+  "game_id": "ext_js_tetris_sprint_1100t_v2",
+  "level_id": "sprint-40l-1100t",
+  "agent_id": "beam2_plateau_v2",
+  "rng_seed": 42,
+  "run_file": "submissions/runs/ext_js_tetris_sprint_1100t_v2_beam2_plateau_v2_seed42.json",
+  "run_sha256": "sha256:caff4e9f89fc95ff34d5afceb50de302052e1a9c12702f890678554fc153ac36",
+  "source": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+  "upstream_repo": "https://github.com/jakesgordon/javascript-tetris",
+  "upstream_commit": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+  "upstream_cache": "/private/tmp/open-tas-ext-batch3/javascript-tetris",
+  "determinism_hash": "sha256:b7337166030ee157e6d224c42335de3cb7bd4b394af888be6ece431a32742add",
+  "observed_hash": "sha256:b7337166030ee157e6d224c42335de3cb7bd4b394af888be6ece431a32742add",
+  "dual_run_hashes": [
+    "sha256:b7337166030ee157e6d224c42335de3cb7bd4b394af888be6ece431a32742add",
+    "sha256:b7337166030ee157e6d224c42335de3cb7bd4b394af888be6ece431a32742add"
+  ],
+  "movie_path": "gallery/tetris-sprint-895/tetris-sprint-895.mp4",
+  "video_sha256": "sha256:38dfc6e7ef5789b9af2fce77fa9114ddc8e4c7aace94cfbb7daf22f5e66c36fe",
+  "size_bytes": 364859,
+  "frames": 239,
+  "unique_sampled_frames": 225,
+  "final_hold_frames": 15,
+  "fps": 15.0,
+  "duration_s": 15.9333,
+  "width": 946,
+  "height": 900,
+  "pix_fmt": "yuv420p",
+  "codec": "h264",
+  "audio_streams": 0,
+  "faststart_moov_before_mdat": true,
+  "text": "原版客户端 15 fps 原速采样（60 Hz 每 4 帧取 1 帧，覆盖第 0–895 帧 / 约 14.92 秒，第 895 帧消满 40 行后定格 1 秒，共 239 帧 / 15.93 秒）。",
+  "capture_method": {
+    "client": "Original unmodified jakesgordon/javascript-tetris via direct file:// URL, offline=True, muted headless Chromium",
+    "browser_version": "161.0.8219.4",
+    "viewport": {
+      "width": 1080,
+      "height": 1024
+    },
+    "clip": {
+      "x": 67,
+      "y": 28,
+      "width": 946,
+      "height": 900
+    },
+    "rng": "Mulberry32 (exact function from harness/adapters/ext_js_tetris/adapter.js)",
+    "input_dispatch": "Original document keydown (Space then tape), gated RAF, one update(1/60) and draw() per tick",
+    "local_assets": [
+      "index.html",
+      "stats.js",
+      "texture.jpg"
+    ]
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 225,
+    "rgb_byte_identical_matches": 225,
+    "png_byte_identical_matches": 225,
+    "all_rgb_identical": true,
+    "pre_encode_rgb_sequence_sha256": "sha256:c1b1f3c40abb51b49a520a05bba8d63dca0a9b07446bdec3483f153ff228fcf5"
+  },
+  "sampling": {
+    "policy": "initial_plus_uniform_stride_plus_final_40l_clear_plus_final_hold",
+    "tick_rate_hz": 60,
+    "total_ticks": 895,
+    "stride": 4,
+    "effective_speed_ratio": 1.0,
+    "final_hold_frames": 15,
+    "final_hold_seconds": 1.0,
+    "sampled_ticks": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72,
+      76,
+      80,
+      84,
+      88,
+      92,
+      96,
+      100,
+      104,
+      108,
+      112,
+      116,
+      120,
+      124,
+      128,
+      132,
+      136,
+      140,
+      144,
+      148,
+      152,
+      156,
+      160,
+      164,
+      168,
+      172,
+      176,
+      180,
+      184,
+      188,
+      192,
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252,
+      256,
+      260,
+      264,
+      268,
+      272,
+      276,
+      280,
+      284,
+      288,
+      292,
+      296,
+      300,
+      304,
+      308,
+      312,
+      316,
+      320,
+      324,
+      328,
+      332,
+      336,
+      340,
+      344,
+      348,
+      352,
+      356,
+      360,
+      364,
+      368,
+      372,
+      376,
+      380,
+      384,
+      388,
+      392,
+      396,
+      400,
+      404,
+      408,
+      412,
+      416,
+      420,
+      424,
+      428,
+      432,
+      436,
+      440,
+      444,
+      448,
+      452,
+      456,
+      460,
+      464,
+      468,
+      472,
+      476,
+      480,
+      484,
+      488,
+      492,
+      496,
+      500,
+      504,
+      508,
+      512,
+      516,
+      520,
+      524,
+      528,
+      532,
+      536,
+      540,
+      544,
+      548,
+      552,
+      556,
+      560,
+      564,
+      568,
+      572,
+      576,
+      580,
+      584,
+      588,
+      592,
+      596,
+      600,
+      604,
+      608,
+      612,
+      616,
+      620,
+      624,
+      628,
+      632,
+      636,
+      640,
+      644,
+      648,
+      652,
+      656,
+      660,
+      664,
+      668,
+      672,
+      676,
+      680,
+      684,
+      688,
+      692,
+      696,
+      700,
+      704,
+      708,
+      712,
+      716,
+      720,
+      724,
+      728,
+      732,
+      736,
+      740,
+      744,
+      748,
+      752,
+      756,
+      760,
+      764,
+      768,
+      772,
+      776,
+      780,
+      784,
+      788,
+      792,
+      796,
+      800,
+      804,
+      808,
+      812,
+      816,
+      820,
+      824,
+      828,
+      832,
+      836,
+      840,
+      844,
+      848,
+      852,
+      856,
+      860,
+      864,
+      868,
+      872,
+      876,
+      880,
+      884,
+      888,
+      892,
+      895
+    ],
+    "frames": [
+      {
+        "frame_index": 0,
+        "tick": 0,
+        "reasons": [
+          "initial"
+        ],
+        "rows": 0,
+        "score": 0,
+        "vscore": 0,
+        "pieces_locked": 0,
+        "rgb_sha256": "sha256:ad40ee4ae6bb477bf6a8a707c7a9c742c2610084c8ffa56f78336a4105920b7e",
+        "png_sha256": "sha256:8dad504766ebfc54d1cf7431c81d2c58a96138c42cbb14c68e90ee8fd513c53f"
+      },
+      {
+        "frame_index": 1,
+        "tick": 4,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 0,
+        "vscore": 0,
+        "pieces_locked": 0,
+        "rgb_sha256": "sha256:4f890166cdb6bfceba6e32493e90c9f312883375c2bde59d76852153f99dca96",
+        "png_sha256": "sha256:00abb5210c02835d2efa3457d2ed0b1af884f0d9e2752185d91ccdae47a421fe"
+      },
+      {
+        "frame_index": 2,
+        "tick": 8,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 0,
+        "vscore": 0,
+        "pieces_locked": 0,
+        "rgb_sha256": "sha256:a50ce4079ff3ab883fe057b14801c7ee2a0859ceceef85a671f86fae6c147b2d",
+        "png_sha256": "sha256:f404e9e15e56d5e29c4f53c73f6004dda443bf34a47d2e7bf3105fe6d2f76de7"
+      },
+      {
+        "frame_index": 3,
+        "tick": 12,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 0,
+        "vscore": 0,
+        "pieces_locked": 0,
+        "rgb_sha256": "sha256:8e2299b130f9b085089d459bde668f2bc08cfc2b781b3ada964edfdcf6fc9f7e",
+        "png_sha256": "sha256:b312ac6c303326dc8b3a6cf34dad40eb22ba42186b4f0c94c127658a324996bd"
+      },
+      {
+        "frame_index": 4,
+        "tick": 16,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 0,
+        "vscore": 0,
+        "pieces_locked": 0,
+        "rgb_sha256": "sha256:354b44660df9d5de8842e9fe8d4a2d621e98058e44ab02ff9d9f95cee888f6bf",
+        "png_sha256": "sha256:52444afbc998720691a148764493abf563e5971c23fbf19eefb01e6320f220a9"
+      },
+      {
+        "frame_index": 5,
+        "tick": 20,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 10,
+        "vscore": 2,
+        "pieces_locked": 1,
+        "rgb_sha256": "sha256:cb5f27cf11b3d6238989747b6821e000cfc21a7f22da9fe9a56c3be092e4ee9e",
+        "png_sha256": "sha256:2fc003625de009dd6d66834c82b7fe0520a123a2aee1e6c0c527e92ea1574ce4"
+      },
+      {
+        "frame_index": 6,
+        "tick": 24,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 10,
+        "vscore": 6,
+        "pieces_locked": 1,
+        "rgb_sha256": "sha256:2463d5bd12968daaff8af80abc3286bb4cdf0fad63c8456d3e2669114d0ec515",
+        "png_sha256": "sha256:c66557e3a3fddbada61dd84ed17d2f499db888ff06116a5e20634fa5efe79f98"
+      },
+      {
+        "frame_index": 7,
+        "tick": 28,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 10,
+        "vscore": 10,
+        "pieces_locked": 1,
+        "rgb_sha256": "sha256:96cf908406f19c7e4f91bbb3a341e8bcb2f718c36e4bceb986c89f2c3d6a1092",
+        "png_sha256": "sha256:4a8bb37094ad8b4ab4ed221b5afd62d8639ad1ec68fdac507b90578dc5c5988a"
+      },
+      {
+        "frame_index": 8,
+        "tick": 32,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 10,
+        "vscore": 10,
+        "pieces_locked": 1,
+        "rgb_sha256": "sha256:385478f80205483a8e9d6da80130a2a966770bd581fda894ff0c64e8317e9c45",
+        "png_sha256": "sha256:513d916c7333fc8d55a3324abf2f4b6e88eca5113b396d6233a439d5ad352b7a"
+      },
+      {
+        "frame_index": 9,
+        "tick": 36,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 20,
+        "vscore": 12,
+        "pieces_locked": 2,
+        "rgb_sha256": "sha256:e0960340b8bcc2bcf14458bfec7a652084da93f9eea42ae53f4c3aa72c00438d",
+        "png_sha256": "sha256:9a14a47cdea1d410276c06856ad2aed70f56e3413c377141c7e3c24c01f6c25a"
+      },
+      {
+        "frame_index": 10,
+        "tick": 40,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 20,
+        "vscore": 16,
+        "pieces_locked": 2,
+        "rgb_sha256": "sha256:6f94e345c9be6059f0dd40147c4f934279901becbfc5bf95ec6f50daf878961c",
+        "png_sha256": "sha256:3140c0f09083ff160ad5d35957c1c1bdee3133344b1aabce1f767d65390b41b7"
+      },
+      {
+        "frame_index": 11,
+        "tick": 44,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 20,
+        "vscore": 20,
+        "pieces_locked": 2,
+        "rgb_sha256": "sha256:c8c4cbaccf7b99293ed2cb78c10a0e10c59273a0d38f8a892e107408b7c52286",
+        "png_sha256": "sha256:d8e44cb704368642f844d77d8ef2d00d86c17946f3ced6fed1532e19096c0a23"
+      },
+      {
+        "frame_index": 12,
+        "tick": 48,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 30,
+        "vscore": 20,
+        "pieces_locked": 3,
+        "rgb_sha256": "sha256:bd802dc44c886380c794ca6d71bf6b9572758f7144e5db11833a832a350f21db",
+        "png_sha256": "sha256:d5674e62a0db2ee6a897f99b2dc1a71d5a8fac62c5653b4cd9905405bf0f506d"
+      },
+      {
+        "frame_index": 13,
+        "tick": 52,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 30,
+        "vscore": 24,
+        "pieces_locked": 3,
+        "rgb_sha256": "sha256:98224a2c4dc40eb62b12e9a41612107c37d946f7707eb49c08224872bcf646a6",
+        "png_sha256": "sha256:2319bb58030801370f2190507807c4057e5feb9e2f9f190797116da75664a4a8"
+      },
+      {
+        "frame_index": 14,
+        "tick": 56,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 30,
+        "vscore": 28,
+        "pieces_locked": 3,
+        "rgb_sha256": "sha256:0139d576a64cb361e66581c6164eaccb061c960ff2d1bd2806aedd484d861e8c",
+        "png_sha256": "sha256:ecce929939c9d0b38547af898ec64807e401978e773fefe0536917e5bb2265a6"
+      },
+      {
+        "frame_index": 15,
+        "tick": 60,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 40,
+        "vscore": 30,
+        "pieces_locked": 4,
+        "rgb_sha256": "sha256:1ce4579b98d5e8581c058a001e3daed11c964c532fa095633e90a6ddb5d1ebdf",
+        "png_sha256": "sha256:d9d7d9386157b6bb3093e6c51e63ca7d1d4edf31b7cbfe1ec380e204802a40c6"
+      },
+      {
+        "frame_index": 16,
+        "tick": 64,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 40,
+        "vscore": 34,
+        "pieces_locked": 4,
+        "rgb_sha256": "sha256:9d82ac80ed71da8edf2f822c466e5036daa03d75ca09075ec26a15eb020b4c1f",
+        "png_sha256": "sha256:5fcdb63e3a719e14c3d81b9148a94c99fce8721a2444eb66baec737268a98d3b"
+      },
+      {
+        "frame_index": 17,
+        "tick": 68,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 40,
+        "vscore": 38,
+        "pieces_locked": 4,
+        "rgb_sha256": "sha256:2bdf536aa04a4c0d1bd23a6f288f1c39c4ac0b44bd031ce27813d5bd2ea9063c",
+        "png_sha256": "sha256:dd46208f8637023f1f57cea7bdb55e51e9a71a7e02f55d34650e5e106ee55e61"
+      },
+      {
+        "frame_index": 18,
+        "tick": 72,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 50,
+        "vscore": 42,
+        "pieces_locked": 5,
+        "rgb_sha256": "sha256:0a2045b10e2fa0c9825d04bf378c3c3d336a8f9538dc94ab4d90b63f906d2903",
+        "png_sha256": "sha256:89c8865330c8158d048c73256905c0db117d52b6b18970f25405f557d94600d0"
+      },
+      {
+        "frame_index": 19,
+        "tick": 76,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 50,
+        "vscore": 46,
+        "pieces_locked": 5,
+        "rgb_sha256": "sha256:2480b7612fc540cd2759ae5f2eeb83c55bd108c8d16bc6c74de4df02006a226a",
+        "png_sha256": "sha256:e48b527e7fc63b76780c64d59a266edb59a50055c10cab90b4d63309f08941cc"
+      },
+      {
+        "frame_index": 20,
+        "tick": 80,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 60,
+        "vscore": 50,
+        "pieces_locked": 6,
+        "rgb_sha256": "sha256:37749edbbacffcc8ce1f24ade44318c47c5c7449ee9412ecd5225e0288825935",
+        "png_sha256": "sha256:bbfc420326cce10c6c54584bfae1cd8a2d6b118794df42d7399ae3963a107b15"
+      },
+      {
+        "frame_index": 21,
+        "tick": 84,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 60,
+        "vscore": 54,
+        "pieces_locked": 6,
+        "rgb_sha256": "sha256:798a04a52e11b621d82ef4ce6e85fe2ad903ec082cbbf8efe3af1b15926eef47",
+        "png_sha256": "sha256:b4f7bca3420ad86e47a9b13b60ea61d37493d893e5c7c319f26eb7d616cc61b6"
+      },
+      {
+        "frame_index": 22,
+        "tick": 88,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 60,
+        "vscore": 58,
+        "pieces_locked": 6,
+        "rgb_sha256": "sha256:e98d1a1b812dc4a61af25d27436154772307d03948571ab7b40e8b41f74e63a1",
+        "png_sha256": "sha256:d52de779fa6a90a75be674766c36315fc7cf4de4a70bcebebaa01b9e492aa0f7"
+      },
+      {
+        "frame_index": 23,
+        "tick": 92,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 70,
+        "vscore": 62,
+        "pieces_locked": 7,
+        "rgb_sha256": "sha256:ba0c4bfd6f3321a787c3f12f07f3e2d7f677537efc8e0d3b9885ed9bdceb502c",
+        "png_sha256": "sha256:6ad1797ac6d61ec7ae2820807355797f7dcd35d89beb659514edf0cc4c873ba2"
+      },
+      {
+        "frame_index": 24,
+        "tick": 96,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 70,
+        "vscore": 66,
+        "pieces_locked": 7,
+        "rgb_sha256": "sha256:b83533013183f21139fef79c824759890252ace6170abd5634a44cb634035307",
+        "png_sha256": "sha256:d91fac1f3deef923c3d3a24ddec2bf5f63d3a9918a34ec16683841ecec12fcd9"
+      },
+      {
+        "frame_index": 25,
+        "tick": 100,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 80,
+        "vscore": 70,
+        "pieces_locked": 8,
+        "rgb_sha256": "sha256:b5061fbea35b819b82a5f6e4125b7ddc271c6ec53639e8361ee75aa32f0a2429",
+        "png_sha256": "sha256:aa0f08955322e005a4cb2c854e3b0a31f12d1e9876afa679d072c259684544ac"
+      },
+      {
+        "frame_index": 26,
+        "tick": 104,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 80,
+        "vscore": 74,
+        "pieces_locked": 8,
+        "rgb_sha256": "sha256:90a7b77b3236f90020e432be72a21a388950ad6c2696c19987e603faded5ae23",
+        "png_sha256": "sha256:2366a134ef3b765be375bfc94d19651ab2c4d4baeb0754263fc8a3f35253383f"
+      },
+      {
+        "frame_index": 27,
+        "tick": 108,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 80,
+        "vscore": 78,
+        "pieces_locked": 8,
+        "rgb_sha256": "sha256:b34c74361750a680bb412daaf9dd470f569d817868fc832ef7ad5c86cc1e6364",
+        "png_sha256": "sha256:2a8b008e83e9e0bc0cde9fa3f17560eae8f011f693a20bf32a435193d080711e"
+      },
+      {
+        "frame_index": 28,
+        "tick": 112,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 90,
+        "vscore": 82,
+        "pieces_locked": 9,
+        "rgb_sha256": "sha256:a3f2d90c6dbd29a3851d742fe86c4da40f6571f2fa568eddca399b963438ffdd",
+        "png_sha256": "sha256:7da47b4ca8eec63c97942e16d59c577bb31e6a4d98e6624673b537fab80e8c18"
+      },
+      {
+        "frame_index": 29,
+        "tick": 116,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 0,
+        "score": 90,
+        "vscore": 86,
+        "pieces_locked": 9,
+        "rgb_sha256": "sha256:f16f8a9ce4baf2ea8d08b66b03d6e28345111ac08004c50b7cda39282cce667b",
+        "png_sha256": "sha256:cab13b3fffbdd56864ed594da137e0768191a6bf4bcaa8880b1fdeb7b92343cf"
+      },
+      {
+        "frame_index": 30,
+        "tick": 120,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 200,
+        "vscore": 90,
+        "pieces_locked": 10,
+        "rgb_sha256": "sha256:caa8d75bf27d85fb5ba1396f4fe1fd5185522eb5d83fdfe19aea1042b19b5f8d",
+        "png_sha256": "sha256:9ce1d785ba674fdf93c4edae9734e48c08e3557a353afd8bd1614dafffda343a"
+      },
+      {
+        "frame_index": 31,
+        "tick": 124,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 200,
+        "vscore": 94,
+        "pieces_locked": 10,
+        "rgb_sha256": "sha256:6ce53b9ea910ed7d017dce58950f5ff5abe5b7fe30048f36a4e2c47b200bae3c",
+        "png_sha256": "sha256:8f8192867e53f2805891167ea765dbae36d9e54ccfea14d4be79e830ae5458d8"
+      },
+      {
+        "frame_index": 32,
+        "tick": 128,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 200,
+        "vscore": 98,
+        "pieces_locked": 10,
+        "rgb_sha256": "sha256:3a65efa7bb77e8ceaa3715fbb2263b24456e2783c13622d78ff1b8e0cd39b585",
+        "png_sha256": "sha256:2e20262541c759335cfcbbea72a66f2fa7efcdd3b5606694bed27ef10d5f9034"
+      },
+      {
+        "frame_index": 33,
+        "tick": 132,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 210,
+        "vscore": 102,
+        "pieces_locked": 11,
+        "rgb_sha256": "sha256:646879df86a4227ba571aacd1e80445006aa9c8bc5795b12e295d7ca969c0610",
+        "png_sha256": "sha256:f958c8ec8fb65cd25f84f3e0b00571cfb44a1e7733e5c39f7d77c5456677202b"
+      },
+      {
+        "frame_index": 34,
+        "tick": 136,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 210,
+        "vscore": 106,
+        "pieces_locked": 11,
+        "rgb_sha256": "sha256:0127a439a3bee485235f914c919310d73c9a5acac4bdb4a41a4ebeb6ab6e04fb",
+        "png_sha256": "sha256:803723ee2ff1c710c9cff876b29f0c7c0e65f867119c14fa59b0400208c6bbcc"
+      },
+      {
+        "frame_index": 35,
+        "tick": 140,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 220,
+        "vscore": 110,
+        "pieces_locked": 12,
+        "rgb_sha256": "sha256:6a34a9ced560ebc9c4dd34e3138202206d7deea738b44c02f5ae949668385711",
+        "png_sha256": "sha256:8af97db3f6c39d6b67f5f9b8b5bc696b635a64a5d71d1773d8b150d2deaf1ee0"
+      },
+      {
+        "frame_index": 36,
+        "tick": 144,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 220,
+        "vscore": 114,
+        "pieces_locked": 12,
+        "rgb_sha256": "sha256:efc747b50e8e2bea701f7c8ee9c52de0015766c8b958eabb7bec5523545d85ff",
+        "png_sha256": "sha256:6b78c2e32fbfd363313bdddb6880abb9d9b2a21174d3eb185f5b090336a906d6"
+      },
+      {
+        "frame_index": 37,
+        "tick": 148,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 230,
+        "vscore": 118,
+        "pieces_locked": 13,
+        "rgb_sha256": "sha256:7d295f17b26ed14344bf05d27b3c807c9ef5bb7d4d27b11ab6021ef21641b50b",
+        "png_sha256": "sha256:8b179aa971709619001d6ebcdbe8f5aa659595cd224fc75baba16a55ddd7c18a"
+      },
+      {
+        "frame_index": 38,
+        "tick": 152,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 230,
+        "vscore": 122,
+        "pieces_locked": 13,
+        "rgb_sha256": "sha256:4f9d57979b47489be845da3b0406a467e0151e71f0af8ee3694e272f770e7ab0",
+        "png_sha256": "sha256:b2552a85bdab4297bb5cfd81f4f575c76fbebea28e155a24744882ce842354c8"
+      },
+      {
+        "frame_index": 39,
+        "tick": 156,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 230,
+        "vscore": 126,
+        "pieces_locked": 13,
+        "rgb_sha256": "sha256:ca13ceb15df511febe37a2c76df3937e2882ddd446217b0e065af28e236b5688",
+        "png_sha256": "sha256:ab8412a086e583490df14cc38db1a5f7ca28897c3d3ee2bec2f6e7f6cfe59bfc"
+      },
+      {
+        "frame_index": 40,
+        "tick": 160,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 240,
+        "vscore": 130,
+        "pieces_locked": 14,
+        "rgb_sha256": "sha256:91f4ff4c04daf0727ffbde2237d7e3bfac027a92ef6fd8aa964c4fa6ea303b65",
+        "png_sha256": "sha256:03a6c488c6d32b84d7d090ed21713731537796342db9f50bfb11fd5713a71548"
+      },
+      {
+        "frame_index": 41,
+        "tick": 164,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 250,
+        "vscore": 134,
+        "pieces_locked": 15,
+        "rgb_sha256": "sha256:26eab798714061c04f2b0c7298f89d3abad26b03d4d21a195fcc519c3bbe08f7",
+        "png_sha256": "sha256:975922ab7e1bd837fb17b8648924b188ec36f9a891f133652660977efaae8290"
+      },
+      {
+        "frame_index": 42,
+        "tick": 168,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 1,
+        "score": 250,
+        "vscore": 138,
+        "pieces_locked": 15,
+        "rgb_sha256": "sha256:d70126d91c311f9b3a24f5e39bd23b498b27d19c524eff2924bb4e0db165bc11",
+        "png_sha256": "sha256:5d6505176b3fc490f9c302aa99219b1727579645dbba71d42284f881a5752cc7"
+      },
+      {
+        "frame_index": 43,
+        "tick": 172,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 2,
+        "score": 360,
+        "vscore": 142,
+        "pieces_locked": 16,
+        "rgb_sha256": "sha256:9b824c3cf363b02fd111f5a40821749c92ef65e509da6385e8315605693bac3c",
+        "png_sha256": "sha256:9e02fa42882bc949d09d007614717e1f80ec4cb1d46edf048051794f2675ed82"
+      },
+      {
+        "frame_index": 44,
+        "tick": 176,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 2,
+        "score": 360,
+        "vscore": 146,
+        "pieces_locked": 16,
+        "rgb_sha256": "sha256:8eea75dc34c5a0f06a258aadb6d8079f996bce25516fb94bec83ec7f57fb3d3f",
+        "png_sha256": "sha256:4ba302948c5700bd9cfd4ebc60285774e23a27e3d0513b6b2c215792e8a29a67"
+      },
+      {
+        "frame_index": 45,
+        "tick": 180,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 2,
+        "score": 370,
+        "vscore": 150,
+        "pieces_locked": 17,
+        "rgb_sha256": "sha256:29d61a0d84ec793e7e080af4853ab7c95a4f0278f1ea7c9a7c1bd806e027899b",
+        "png_sha256": "sha256:8d074c74290e49c6c2a57c6ea6e6758cb261da0f901a8757af146501e23cc595"
+      },
+      {
+        "frame_index": 46,
+        "tick": 184,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 480,
+        "vscore": 154,
+        "pieces_locked": 18,
+        "rgb_sha256": "sha256:0fe2fbba9f003e678f406454c03f8289eb27443710938d4acf06ca7dee1cbe25",
+        "png_sha256": "sha256:7089da4719f1a17338fb371f1386c595f8a1f72888df70b7d708e3bb554b1801"
+      },
+      {
+        "frame_index": 47,
+        "tick": 188,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 480,
+        "vscore": 158,
+        "pieces_locked": 18,
+        "rgb_sha256": "sha256:5265862d2c08ca6a6c82bac26a14bedde19b1fe5a111d8544c21789e84dc4bf2",
+        "png_sha256": "sha256:a5309c7fe45a7d77b72dacc98f0b0078d9bb5255079263446d79a4a8027ebeb2"
+      },
+      {
+        "frame_index": 48,
+        "tick": 192,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 480,
+        "vscore": 162,
+        "pieces_locked": 18,
+        "rgb_sha256": "sha256:9314144e2a8dd124aaa707713c91cc1e2cd356e6403d2e96650970cd81c6ff00",
+        "png_sha256": "sha256:d43e98c5ebbc73fb173ed7233c0bf01e8bd0ec811466cffbaf2819867d8c98c0"
+      },
+      {
+        "frame_index": 49,
+        "tick": 196,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 490,
+        "vscore": 166,
+        "pieces_locked": 19,
+        "rgb_sha256": "sha256:5403a1846f301acd9f2e79e63e62fd16731d9a4ff0ec497f07bd6526b54ce1d8",
+        "png_sha256": "sha256:3c05d12635941865db315cce62fb2e0134f66d5d5a71cbd20ee3f32261bfd00a"
+      },
+      {
+        "frame_index": 50,
+        "tick": 200,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 490,
+        "vscore": 170,
+        "pieces_locked": 19,
+        "rgb_sha256": "sha256:84dc4dd29f32bb447025451a20643536d7117bdc61fdbfd94cfb3bb557a886c0",
+        "png_sha256": "sha256:3b531132d17230530ce61f327f610d7363b8073201a0ed5dc9ebde32b18c048f"
+      },
+      {
+        "frame_index": 51,
+        "tick": 204,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 500,
+        "vscore": 174,
+        "pieces_locked": 20,
+        "rgb_sha256": "sha256:eb66b760c6e911131cc71da695ed1a1aa47647b46ca3327fc9215440a0a99859",
+        "png_sha256": "sha256:17436a7e6e321d8a6f2f95085c6669b7d51c0430acd8dd53549c5524f68ea0b1"
+      },
+      {
+        "frame_index": 52,
+        "tick": 208,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 500,
+        "vscore": 178,
+        "pieces_locked": 20,
+        "rgb_sha256": "sha256:bec7524674d12f4e9fb2d366c4dfb1b276cac42a191c0c8c910175b4d48c6374",
+        "png_sha256": "sha256:6e010bb5f981fd942d58974432dcadc0b85089e920ade36ea72333b857bbd382"
+      },
+      {
+        "frame_index": 53,
+        "tick": 212,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 510,
+        "vscore": 182,
+        "pieces_locked": 21,
+        "rgb_sha256": "sha256:e45e29e9bc4eead5b948e55e3bdd2c08549efac641af432910ec9c9e81984475",
+        "png_sha256": "sha256:89b82ba4a66feaadd6217d8677186226387936e83247adfbefa7a33352b21488"
+      },
+      {
+        "frame_index": 54,
+        "tick": 216,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 520,
+        "vscore": 186,
+        "pieces_locked": 22,
+        "rgb_sha256": "sha256:f4c40bf727d70152a4a0308b94e40627b3de97cd9c7be34ec65878571cf18dd5",
+        "png_sha256": "sha256:34ab86b64561238837ddce081d8c72767ece0bc5affeff100c5f6c15b62b6093"
+      },
+      {
+        "frame_index": 55,
+        "tick": 220,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 520,
+        "vscore": 190,
+        "pieces_locked": 22,
+        "rgb_sha256": "sha256:c6f7c21efe1618ec9207274e5705191e1016a862f5097905e68933751259822f",
+        "png_sha256": "sha256:0b3f2ca854ac74200b5a520747cf7e25a7dbe9c4649cc224715d55049f083df9"
+      },
+      {
+        "frame_index": 56,
+        "tick": 224,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 3,
+        "score": 520,
+        "vscore": 194,
+        "pieces_locked": 22,
+        "rgb_sha256": "sha256:98e68170258f6f3e58a642c8b9731cb28965a2088a30a195f9b01d22fdbd7f45",
+        "png_sha256": "sha256:75afd32327dab3182538f6091dc102d6d31ff89325625044e62cdaa59e3a5a88"
+      },
+      {
+        "frame_index": 57,
+        "tick": 228,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 4,
+        "score": 630,
+        "vscore": 198,
+        "pieces_locked": 23,
+        "rgb_sha256": "sha256:e1ea247cfb703d1f014cae6038adc347979d57dcd349e6f436f6896fb27ce62c",
+        "png_sha256": "sha256:1141f020c1dd56648f449ae76207c9f6e264b950a79c29d6a09be8985f9bec69"
+      },
+      {
+        "frame_index": 58,
+        "tick": 232,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 4,
+        "score": 630,
+        "vscore": 202,
+        "pieces_locked": 23,
+        "rgb_sha256": "sha256:a312aa18ddd931a34b6fe709f3bb154835d60c0e29f27de7f7d391add049c6a4",
+        "png_sha256": "sha256:1eecc3f161f7c2c8277675e2bdabb8a3cadc86ff6f03a2c549147e077e5934a6"
+      },
+      {
+        "frame_index": 59,
+        "tick": 236,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 740,
+        "vscore": 206,
+        "pieces_locked": 24,
+        "rgb_sha256": "sha256:c5364cfae6cbcdfefaf961b024d6f6b54460fd8ac31039d1a8812f2a851aca05",
+        "png_sha256": "sha256:54db9acf5328f22b3fec4b66fc0db483524c5f97d8722d3076e60c39a458c203"
+      },
+      {
+        "frame_index": 60,
+        "tick": 240,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 740,
+        "vscore": 210,
+        "pieces_locked": 24,
+        "rgb_sha256": "sha256:539ab753347dc739d1fc294ebee21c81ab65080b0e03cfc3380baee34b7b6c7c",
+        "png_sha256": "sha256:313e19a56b1525c0a746dc78cdc29fb4f25e5e7a9302030d63f778053b0cea99"
+      },
+      {
+        "frame_index": 61,
+        "tick": 244,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 750,
+        "vscore": 214,
+        "pieces_locked": 25,
+        "rgb_sha256": "sha256:25179559086519881c62be611f8c3e1259265ce3fd8870be2f8fbdbffbe99d5d",
+        "png_sha256": "sha256:ad06557366cf21a323a5ed2de03c1f6afd5f47258c935848faac1c61afc7a314"
+      },
+      {
+        "frame_index": 62,
+        "tick": 248,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 760,
+        "vscore": 218,
+        "pieces_locked": 26,
+        "rgb_sha256": "sha256:f594d40807af764de74b6534a14f8abd84a50449977eaf6828a2ff678ad6bb7d",
+        "png_sha256": "sha256:31c5c8b38853029622210894ae182492ad75122aaf2adcb982d3eb58f4cd93f2"
+      },
+      {
+        "frame_index": 63,
+        "tick": 252,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 760,
+        "vscore": 222,
+        "pieces_locked": 26,
+        "rgb_sha256": "sha256:0e126d328a88aa8985c3277ca74431338c3242dd6f8197396b0148bf5542d16e",
+        "png_sha256": "sha256:385eb0c22826cb5ceb8d340b1b0fd1214c980f7fe865665cff57b38b93c1d024"
+      },
+      {
+        "frame_index": 64,
+        "tick": 256,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 770,
+        "vscore": 226,
+        "pieces_locked": 27,
+        "rgb_sha256": "sha256:bc764f8c94c259feeefb5d7693788f568155b1e8bf25a61dcb9ddbe81b0a2451",
+        "png_sha256": "sha256:7cb1effa67aa892579f9a766482af0e189e99061d69d80841a4242ef4d1d298a"
+      },
+      {
+        "frame_index": 65,
+        "tick": 260,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 5,
+        "score": 780,
+        "vscore": 230,
+        "pieces_locked": 28,
+        "rgb_sha256": "sha256:afe56418ffcf40d5b78bc9b272b3ba3a1192a9470ce4ff34a3de3d514e9dd386",
+        "png_sha256": "sha256:d2caa5a5659a632d82b063a0ddb138518b0986934e8660185d3050a384475c87"
+      },
+      {
+        "frame_index": 66,
+        "tick": 264,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 6,
+        "score": 890,
+        "vscore": 234,
+        "pieces_locked": 29,
+        "rgb_sha256": "sha256:93d116e4d499b432c2e1e43b37b42258994ece39b402202a87254f098a55a4ee",
+        "png_sha256": "sha256:e774adcd4ac3108b118f2e13795d0deea94d2f650b336b6307804b5893ef1f21"
+      },
+      {
+        "frame_index": 67,
+        "tick": 268,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 6,
+        "score": 890,
+        "vscore": 238,
+        "pieces_locked": 29,
+        "rgb_sha256": "sha256:2a729c1fa51381344ece48d215036f932c74b73cb5be329d9d7c4e8acc20d3dc",
+        "png_sha256": "sha256:640d2cf5c93ad935c54b647e006f02abd0ea2deb698dda7c63d9980f34a82261"
+      },
+      {
+        "frame_index": 68,
+        "tick": 272,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 7,
+        "score": 1000,
+        "vscore": 242,
+        "pieces_locked": 30,
+        "rgb_sha256": "sha256:5a31b305686444582759b202850950ffa7e1eb97ba71b5b05b8ecd0857de0a7f",
+        "png_sha256": "sha256:b2f5cfd4a14854a58da1395b747f7455a2b2ef03b86fc8a7605dc56ebe62887c"
+      },
+      {
+        "frame_index": 69,
+        "tick": 276,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 7,
+        "score": 1000,
+        "vscore": 246,
+        "pieces_locked": 30,
+        "rgb_sha256": "sha256:0ef58a92e8fdf8a193bd5dde8bdadc5683a6dab9fbf473040e90f69fddc6640a",
+        "png_sha256": "sha256:b3398812e2c51f4304060afee9b9d857f9b7694ef36cff60daa0a9d7049d1691"
+      },
+      {
+        "frame_index": 70,
+        "tick": 280,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 7,
+        "score": 1010,
+        "vscore": 250,
+        "pieces_locked": 31,
+        "rgb_sha256": "sha256:d1ea169bc3ea7141cc2d90c07629137438436c562fd20725dfa1011ff8746160",
+        "png_sha256": "sha256:73035ac4cc845744e17b4e6a262f4664cceb849e88abeb609b9e8cfb4f2f3318"
+      },
+      {
+        "frame_index": 71,
+        "tick": 284,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 7,
+        "score": 1010,
+        "vscore": 254,
+        "pieces_locked": 31,
+        "rgb_sha256": "sha256:3051d55c6cfb45976a40c4cb947b0ec9412e05677300a9268712c58022b236da",
+        "png_sha256": "sha256:2d958a265e1c0c4306d89db42e07347cb81ee532f5bd27ef25f053647c2429fc"
+      },
+      {
+        "frame_index": 72,
+        "tick": 288,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 7,
+        "score": 1020,
+        "vscore": 258,
+        "pieces_locked": 32,
+        "rgb_sha256": "sha256:82dde3f4ad7cf41e2f6ffd175d882ff72a2bd8ee91469a9df2fec2b669f44335",
+        "png_sha256": "sha256:bf8d30d8eb4a343308ae8df53dbf5eaa5afc23b58c890d539d02b77be0a297ee"
+      },
+      {
+        "frame_index": 73,
+        "tick": 292,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 7,
+        "score": 1020,
+        "vscore": 262,
+        "pieces_locked": 32,
+        "rgb_sha256": "sha256:f81a916ff4abf92388e0a48188acba8d69a2cd92b582b7d255d5d1c33bf7ff2f",
+        "png_sha256": "sha256:525ee4e0693d5803bf561fed389246352506a2c0a6e5d01e5343668cc21c87b0"
+      },
+      {
+        "frame_index": 74,
+        "tick": 296,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 8,
+        "score": 1130,
+        "vscore": 266,
+        "pieces_locked": 33,
+        "rgb_sha256": "sha256:781bf34c3685514d5f0a6aefb34968c818335a43a3e3ee8798acb5db786ce6e6",
+        "png_sha256": "sha256:ce4a38a05987a16cede1c003dba3dc3df67f816c632612470ec41da07fdf92a7"
+      },
+      {
+        "frame_index": 75,
+        "tick": 300,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 8,
+        "score": 1130,
+        "vscore": 270,
+        "pieces_locked": 33,
+        "rgb_sha256": "sha256:316450bbaabc237fe84befd579905cf4d94b047348e2466a18a193e1efea6a8d",
+        "png_sha256": "sha256:a29500d7e2c3a9043d56457256c1105f986ad8ca7680f6e07e7b1ff305b13511"
+      },
+      {
+        "frame_index": 76,
+        "tick": 304,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 9,
+        "score": 1240,
+        "vscore": 274,
+        "pieces_locked": 34,
+        "rgb_sha256": "sha256:46218951897f257be318df21beec6bf7a23654aed8ca5c231bf1e9638dda8922",
+        "png_sha256": "sha256:c0650217e8814b7ecfe7cd80233e7938196f9c309b9bbae7b9bc6de069327445"
+      },
+      {
+        "frame_index": 77,
+        "tick": 308,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 9,
+        "score": 1250,
+        "vscore": 278,
+        "pieces_locked": 35,
+        "rgb_sha256": "sha256:316bc944fc1de98002604769d07508120c0cfdc23a889fb13fe78f85e631c563",
+        "png_sha256": "sha256:e89499d86e54b903a723aef3ee6f169349f1998bb20a3dea9a0e26a65821aa19"
+      },
+      {
+        "frame_index": 78,
+        "tick": 312,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 9,
+        "score": 1250,
+        "vscore": 282,
+        "pieces_locked": 35,
+        "rgb_sha256": "sha256:946aa707949087013ed83a79e85be1249eb39f8b3dd5ea172b6c2b9f076c267c",
+        "png_sha256": "sha256:261f1d4ec13c0002cf170ba4e62420bc8a739d1dde4480f570b04832b8c2ac2f"
+      },
+      {
+        "frame_index": 79,
+        "tick": 316,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 9,
+        "score": 1260,
+        "vscore": 286,
+        "pieces_locked": 36,
+        "rgb_sha256": "sha256:4811952eaea633f9b38bcbdb4a1e3f9641a6b6f8030767b3cbde132f05b57693",
+        "png_sha256": "sha256:542c994fd3a5d2f7d0ee4aace245bbe53d00c4bf86644944e035f7bd9365b20f"
+      },
+      {
+        "frame_index": 80,
+        "tick": 320,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 9,
+        "score": 1260,
+        "vscore": 290,
+        "pieces_locked": 36,
+        "rgb_sha256": "sha256:cac8b8b224d21c09d4998259242cbab6e27e2a27a3955ec82ee7e29a5351d0ec",
+        "png_sha256": "sha256:18f172048c3404eeb54a54373b1dbb825dd97118945550a56b710b9381f6233f"
+      },
+      {
+        "frame_index": 81,
+        "tick": 324,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 9,
+        "score": 1260,
+        "vscore": 294,
+        "pieces_locked": 36,
+        "rgb_sha256": "sha256:d94890a8313c495abaed8326bfcf9b82b472b7f4f1ee39cd73549a3df8e2c84a",
+        "png_sha256": "sha256:e3237535ba37a4a2f79a841a51a4194d747df7c7330a971eea81483dac13dea5"
+      },
+      {
+        "frame_index": 82,
+        "tick": 328,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 10,
+        "score": 1370,
+        "vscore": 298,
+        "pieces_locked": 37,
+        "rgb_sha256": "sha256:a537eea3c52d91858cc0d5fc13e710537fa507b674e3754a852dc15de134cf8c",
+        "png_sha256": "sha256:ea406f1dd4f4815290f5b4abc773f650ca197277a2e1580078b610189bebe10f"
+      },
+      {
+        "frame_index": 83,
+        "tick": 332,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 10,
+        "score": 1380,
+        "vscore": 302,
+        "pieces_locked": 38,
+        "rgb_sha256": "sha256:0cf8e90e5dcb9af61cf6da5fb611c1800887eb405f56965121a0dc652f6172da",
+        "png_sha256": "sha256:d3d40edad698dd9916fc9681075618cc1666fbfeebb24c95a87b949384e681eb"
+      },
+      {
+        "frame_index": 84,
+        "tick": 336,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 10,
+        "score": 1380,
+        "vscore": 306,
+        "pieces_locked": 38,
+        "rgb_sha256": "sha256:1c62f0a022b8304b5287dfa005ccc7b504df58a5fafb5f6e924882a467b65675",
+        "png_sha256": "sha256:3fa7ceac28184be479395a1cbd6b1b1a02344f195622ebbade2cea7adead88f7"
+      },
+      {
+        "frame_index": 85,
+        "tick": 340,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 10,
+        "score": 1390,
+        "vscore": 310,
+        "pieces_locked": 39,
+        "rgb_sha256": "sha256:27bb7ddc1a446c22af5f31f4f68ace0ba61df181ee38316c4ae0687fdf89270a",
+        "png_sha256": "sha256:b574b7b14439989b8af04daac1947eb40d771515cf2e24392fa48bb3a0bbd63e"
+      },
+      {
+        "frame_index": 86,
+        "tick": 344,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 10,
+        "score": 1390,
+        "vscore": 314,
+        "pieces_locked": 39,
+        "rgb_sha256": "sha256:f6df47176c2a1030c4edc99653077615abadc7bf1fad83601884d4452c1c2222",
+        "png_sha256": "sha256:b0519e496e338e0cdb3568a2b240d4b51ad3830b168baf44a67f35a7cbcfe6f5"
+      },
+      {
+        "frame_index": 87,
+        "tick": 348,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 10,
+        "score": 1390,
+        "vscore": 318,
+        "pieces_locked": 39,
+        "rgb_sha256": "sha256:f574d5bd0292d38e8a67a2ff204b96d31b6f827b27be06501ddfe14c037118ea",
+        "png_sha256": "sha256:ca4b004a527353706b06e8a7e4ff29c9aee4b2f87bdcdf4e4cab9edc8aa4aaba"
+      },
+      {
+        "frame_index": 88,
+        "tick": 352,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 11,
+        "score": 1500,
+        "vscore": 322,
+        "pieces_locked": 40,
+        "rgb_sha256": "sha256:91b9062fe0da825c3b2d1ee82e6fd6b1cace5be5af12bc3ac99ca5535672f3d6",
+        "png_sha256": "sha256:7b1870fa312f6c493c0ca5b10d72651740c588927512e819b9b469448f0397c7"
+      },
+      {
+        "frame_index": 89,
+        "tick": 356,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 11,
+        "score": 1500,
+        "vscore": 326,
+        "pieces_locked": 40,
+        "rgb_sha256": "sha256:62002b24f87a6d592fdfa39a7c1965fd2f8dcaeb8ad45168d73c17dbe061b4a7",
+        "png_sha256": "sha256:9dbe8633b93bace363239a7d60186f203d3547bec964c0a9f3bbe2982eedd311"
+      },
+      {
+        "frame_index": 90,
+        "tick": 360,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 11,
+        "score": 1510,
+        "vscore": 330,
+        "pieces_locked": 41,
+        "rgb_sha256": "sha256:986cac8e968bf1763133d8702b6ed17acf49354411d6395fb54ba43850986186",
+        "png_sha256": "sha256:b9b90b61af5e3f8da02efd96c4118aedb4e1b13eb7705ae14da3c601c86c7e6e"
+      },
+      {
+        "frame_index": 91,
+        "tick": 364,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 11,
+        "score": 1510,
+        "vscore": 334,
+        "pieces_locked": 41,
+        "rgb_sha256": "sha256:b9717e967b315c8977831d8a79905551c3cdc9cc899e53f34464b1e4c13579f4",
+        "png_sha256": "sha256:981913bf1767a6e9ff8db6acf4b2b14f4f2c931672f2a180fc106ee7db0d6953"
+      },
+      {
+        "frame_index": 92,
+        "tick": 368,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1620,
+        "vscore": 338,
+        "pieces_locked": 42,
+        "rgb_sha256": "sha256:adafcaf7817acc53001479b5fcfb4935b24581a98e0ffe9519c3156e0ec80dec",
+        "png_sha256": "sha256:e59d1d8a7155dd80aec5e02b59fafbd5229ed4653d7b1234b260dde2b5851121"
+      },
+      {
+        "frame_index": 93,
+        "tick": 372,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1620,
+        "vscore": 342,
+        "pieces_locked": 42,
+        "rgb_sha256": "sha256:b0b46bfc2bac526fc9f0f503afb4c2ae17a5d33868e25724a10bea9b64d5f3f0",
+        "png_sha256": "sha256:64e59a61df5471b70dc48b83a6d81d1ec2eb2349885ac9fead5978f9fdcf578c"
+      },
+      {
+        "frame_index": 94,
+        "tick": 376,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1620,
+        "vscore": 346,
+        "pieces_locked": 42,
+        "rgb_sha256": "sha256:e9bc425ec108929028636117d292ac05e57f2b5a5b89306e1bc78097964f392d",
+        "png_sha256": "sha256:d93ee7a19c8f236bb0281e0f206268be4d3de08e13d973d9cf7a09f6861b047c"
+      },
+      {
+        "frame_index": 95,
+        "tick": 380,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1630,
+        "vscore": 350,
+        "pieces_locked": 43,
+        "rgb_sha256": "sha256:a66c55205e04f588d8b483c8370cedeaaafd8b51cd264fff29401c8803640c99",
+        "png_sha256": "sha256:e3100a4480cb126819bf9c947910c532ddb35c3c8df4db50b9fa4e783f620fdd"
+      },
+      {
+        "frame_index": 96,
+        "tick": 384,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1640,
+        "vscore": 354,
+        "pieces_locked": 44,
+        "rgb_sha256": "sha256:49321b64c01781e5113ce14a54b183ec3d54ae8b5f464f8f86add8efbe9ea334",
+        "png_sha256": "sha256:3e6771559ecf2dc99ccfcca08db3664bf7647cc884240a662d6b2ed5bb811dd0"
+      },
+      {
+        "frame_index": 97,
+        "tick": 388,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1640,
+        "vscore": 358,
+        "pieces_locked": 44,
+        "rgb_sha256": "sha256:33cc611a89713cb65f0995de67c79c7e757abc48f92ac9a2e26de1da6a70871f",
+        "png_sha256": "sha256:401d4872b5b237cd35dca80f60b70370633e4fcf4ad10e458ec909d264fe1a87"
+      },
+      {
+        "frame_index": 98,
+        "tick": 392,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1650,
+        "vscore": 362,
+        "pieces_locked": 45,
+        "rgb_sha256": "sha256:9933aec216d219075885378183fc383b0d905b2026f18927bd471b42a9904e4f",
+        "png_sha256": "sha256:fabf9b6f3300ee6204228c83d8deac3858a03509f8f5121c19c25064ad52af98"
+      },
+      {
+        "frame_index": 99,
+        "tick": 396,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1660,
+        "vscore": 366,
+        "pieces_locked": 46,
+        "rgb_sha256": "sha256:56b6c68c7a76e28854b472d838eff4149cd26f733268f75b2e92d1f0edada4b2",
+        "png_sha256": "sha256:608cb2086c8ba87b565439de3b1cd008ead632cf6a355865f1630251bce56ed6"
+      },
+      {
+        "frame_index": 100,
+        "tick": 400,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1660,
+        "vscore": 370,
+        "pieces_locked": 46,
+        "rgb_sha256": "sha256:77a9220e90a2aa4594b7e93569aca80e494424bee674388942c94b5640b4e81c",
+        "png_sha256": "sha256:a92fe853892dd96a984652532a9b4e84abc2ce3066ad1b9ce4ec08f1fb7162af"
+      },
+      {
+        "frame_index": 101,
+        "tick": 404,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 12,
+        "score": 1660,
+        "vscore": 374,
+        "pieces_locked": 46,
+        "rgb_sha256": "sha256:e93cd99e27af164fafefc1536118d60081d4dc03bac8151df7af409e0b4a64aa",
+        "png_sha256": "sha256:149332cddf050aa23f4a2bee6b2c93771481fcd27c67f7df01c17b4d4eefcf44"
+      },
+      {
+        "frame_index": 102,
+        "tick": 408,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 13,
+        "score": 1770,
+        "vscore": 378,
+        "pieces_locked": 47,
+        "rgb_sha256": "sha256:4193b34ab12962c7f60cd07e1999c2dcc2f6fd3c8ff8bf5f297edecefadede3e",
+        "png_sha256": "sha256:597762c461605f0c5229acf47d740e4d6307cf924cf333773ab6d3c95d039d4f"
+      },
+      {
+        "frame_index": 103,
+        "tick": 412,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 13,
+        "score": 1770,
+        "vscore": 382,
+        "pieces_locked": 47,
+        "rgb_sha256": "sha256:23e2b1959df9f2b86bbbeebfcf546e4c90e411518ddf9ac9a6f33f7f6655d73f",
+        "png_sha256": "sha256:0ee3e17a62d5d62265375818bee217786619b6f0a22b39e1b1fe44a3d1fc0e69"
+      },
+      {
+        "frame_index": 104,
+        "tick": 416,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 14,
+        "score": 1880,
+        "vscore": 386,
+        "pieces_locked": 48,
+        "rgb_sha256": "sha256:9b4a6d577f67cfdc992d7926f1690b6615d6d4f804264782500c4b308cd69580",
+        "png_sha256": "sha256:311bf9c50be534f662b716e9571b0e2de297cdff9d4b506549181d4d924aeb4b"
+      },
+      {
+        "frame_index": 105,
+        "tick": 420,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 14,
+        "score": 1880,
+        "vscore": 390,
+        "pieces_locked": 48,
+        "rgb_sha256": "sha256:22699a9fb1173acf148496d1448eac649f329476384b2b31408627a5833cae55",
+        "png_sha256": "sha256:af6cc7183dbb9b7c2ade7cfe558ed9b74c33dee4f9f3490291016b5d3d189dd5"
+      },
+      {
+        "frame_index": 106,
+        "tick": 424,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 1990,
+        "vscore": 394,
+        "pieces_locked": 49,
+        "rgb_sha256": "sha256:99dd8911a676a1e8010737c8d6018191e16070011f169368a109fb92eaf88f4f",
+        "png_sha256": "sha256:b7609249ad215f369d770ef0809a8a57d874f9677c90897cb3a1040be0a33fb1"
+      },
+      {
+        "frame_index": 107,
+        "tick": 428,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 1990,
+        "vscore": 398,
+        "pieces_locked": 49,
+        "rgb_sha256": "sha256:212c50574515a182dd178166007190b714429681e814c053e4764b89a85019f0",
+        "png_sha256": "sha256:12e106ef83ce6a169e8c02f1799dd42b0ee5cf38509ea51f2ee5381fc99b91d7"
+      },
+      {
+        "frame_index": 108,
+        "tick": 432,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 1990,
+        "vscore": 402,
+        "pieces_locked": 49,
+        "rgb_sha256": "sha256:47d3d2e733626ac1b2115e841fdbc08246c29e23a803caeda714249c9e363e58",
+        "png_sha256": "sha256:e6f25ad84d357fa16e8b9eeeb926d359796fb233cfb62e5eebfb76410538cc22"
+      },
+      {
+        "frame_index": 109,
+        "tick": 436,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 2000,
+        "vscore": 406,
+        "pieces_locked": 50,
+        "rgb_sha256": "sha256:a8befd947f02300b6ea2a0226099e69303635e4f8b8c81b3146fb35238023d3f",
+        "png_sha256": "sha256:cf511494c329469a7c12964b7b83550bf6c80f722a225b021f9d486f40062d77"
+      },
+      {
+        "frame_index": 110,
+        "tick": 440,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 2010,
+        "vscore": 410,
+        "pieces_locked": 51,
+        "rgb_sha256": "sha256:6a5fb5ba0361a6e593877bbad18bf4b8adfd9b268c5b201932e8d0aa9276cd58",
+        "png_sha256": "sha256:bcfb13e4b48d6b127d60f43a269a36d20f3b4e64a8506a2074bd408da6a3b620"
+      },
+      {
+        "frame_index": 111,
+        "tick": 444,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 2020,
+        "vscore": 414,
+        "pieces_locked": 52,
+        "rgb_sha256": "sha256:d06023395e05d5191a403a7581059c2f8df34df71cfe3925a09a0944e41c0a2e",
+        "png_sha256": "sha256:b6321ca868a07fe8a39449ca8b06205658bea3f6275821cfaf72a946f738082b"
+      },
+      {
+        "frame_index": 112,
+        "tick": 448,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 2020,
+        "vscore": 418,
+        "pieces_locked": 52,
+        "rgb_sha256": "sha256:7d4e8e593c6038c461127c807119a02d4dd4d81749ed55c982cc211932cd71af",
+        "png_sha256": "sha256:c4dce4ec0ec4f5f41e8ebc5a11b04b44518acebb7af7d057a8339ecacc25cec9"
+      },
+      {
+        "frame_index": 113,
+        "tick": 452,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 15,
+        "score": 2020,
+        "vscore": 422,
+        "pieces_locked": 52,
+        "rgb_sha256": "sha256:ff0c23971e4d39114408e8fd8a465bc5bfae3721be6de8e325520812fe062af9",
+        "png_sha256": "sha256:1ff453e7af5e669cf099b2fa31fabdbbe8d5b291468c4296b951e6f04ff2844f"
+      },
+      {
+        "frame_index": 114,
+        "tick": 456,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 16,
+        "score": 2130,
+        "vscore": 426,
+        "pieces_locked": 53,
+        "rgb_sha256": "sha256:f6b2875d0f40b95cc74eb1d7d3b3350433703e445cdfd1ea7c62243dacd25c8d",
+        "png_sha256": "sha256:b5d14ebe162ea17b71d764e603dbb371d2a530a56916e262c452abd210a936a0"
+      },
+      {
+        "frame_index": 115,
+        "tick": 460,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 16,
+        "score": 2130,
+        "vscore": 430,
+        "pieces_locked": 53,
+        "rgb_sha256": "sha256:0c03da1d7f241a02449419e6801bd41f094fb3eb86fc814d20cb2b3b2beb9a60",
+        "png_sha256": "sha256:f28b8cb821e6384bb34dd35ca9734eb434405e4cda7eeb5531113c7867d999ca"
+      },
+      {
+        "frame_index": 116,
+        "tick": 464,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 16,
+        "score": 2140,
+        "vscore": 434,
+        "pieces_locked": 54,
+        "rgb_sha256": "sha256:9c8b795ae8c6cd6b74e6c926341f1abdf0058265a7e16be8220781d9e3dc02a1",
+        "png_sha256": "sha256:b6b36db99307c202a16153c49924853f3d38e5fee1203e19edd44ca17464376f"
+      },
+      {
+        "frame_index": 117,
+        "tick": 468,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 16,
+        "score": 2140,
+        "vscore": 438,
+        "pieces_locked": 54,
+        "rgb_sha256": "sha256:321ba6a06d527a85120076ffece3e2b269794efcb125f42fd65219813a9de2bf",
+        "png_sha256": "sha256:ea271381f4528e2f15d7dc6e2a113e5071482b81a6569552456fdd287a113ae3"
+      },
+      {
+        "frame_index": 118,
+        "tick": 472,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 16,
+        "score": 2140,
+        "vscore": 442,
+        "pieces_locked": 54,
+        "rgb_sha256": "sha256:39ad3b1f453d56c48e36f6f71faf5eccb8ce31b52d4f79139d1ea7546e857889",
+        "png_sha256": "sha256:a5c2167c7e0c9352459f020e069458fc724a015a165ab6718ff0f6554132a231"
+      },
+      {
+        "frame_index": 119,
+        "tick": 476,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 17,
+        "score": 2250,
+        "vscore": 446,
+        "pieces_locked": 55,
+        "rgb_sha256": "sha256:f92df34b23d8a3de56909403f995f375e450d6cb9700da9a035135ead4bf7f28",
+        "png_sha256": "sha256:7215f8727ef660b30074c56b2a2dd632c97693ff110ba357f85a518b09e53e07"
+      },
+      {
+        "frame_index": 120,
+        "tick": 480,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 17,
+        "score": 2250,
+        "vscore": 450,
+        "pieces_locked": 55,
+        "rgb_sha256": "sha256:02e1c285ee475c6d17e1e283d4ad0fee4e880e6c7969368491d2f2a1e5d1f7cd",
+        "png_sha256": "sha256:73e8a4ae3af5fdac8828a127257b086ff4064a316db98f8cba77791dc69d37a1"
+      },
+      {
+        "frame_index": 121,
+        "tick": 484,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 17,
+        "score": 2260,
+        "vscore": 454,
+        "pieces_locked": 56,
+        "rgb_sha256": "sha256:2a09b55c0ee6021a4e7349053319e2ea88e009ece40d64966c2575f650a6ba7b",
+        "png_sha256": "sha256:298a03c85ee98048ae9772a2b5ab65f1726523dc3c31324df428ce7eb4b4f083"
+      },
+      {
+        "frame_index": 122,
+        "tick": 488,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 17,
+        "score": 2260,
+        "vscore": 458,
+        "pieces_locked": 56,
+        "rgb_sha256": "sha256:8bfbefc8032a77f85f3a15813eef39bf2d702fb56bd17155cd3e553d914bb05a",
+        "png_sha256": "sha256:e9f66e7a877ba80e1b03211a55094e58f81d0961136e1396090430d82dc9be57"
+      },
+      {
+        "frame_index": 123,
+        "tick": 492,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 18,
+        "score": 2370,
+        "vscore": 462,
+        "pieces_locked": 57,
+        "rgb_sha256": "sha256:88d5da567f5ca0caff791286aa9807818fb268fe4c359fe5e07bd372347f767b",
+        "png_sha256": "sha256:a67d6016391dbae28339676802cd09964060a8e143b567e5de8f35542873ae23"
+      },
+      {
+        "frame_index": 124,
+        "tick": 496,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 18,
+        "score": 2370,
+        "vscore": 466,
+        "pieces_locked": 57,
+        "rgb_sha256": "sha256:7d11144fbbf5376cfff63014317edd533cfa11cfbda0ce0bbb0db97fefe9833b",
+        "png_sha256": "sha256:4cea00b8b50c3e4f28257891a558335a0d14ef6541f0e2e9c7a15c48104cf3d4"
+      },
+      {
+        "frame_index": 125,
+        "tick": 500,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 18,
+        "score": 2370,
+        "vscore": 470,
+        "pieces_locked": 57,
+        "rgb_sha256": "sha256:a0a310d84eed318da132e4e32d711e0a8ba3689b2498a110166600b92653a06a",
+        "png_sha256": "sha256:9a5737e58ec6bf4dd29f314dbafb9e7a2e34c17055d52e134701395ef7854756"
+      },
+      {
+        "frame_index": 126,
+        "tick": 504,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 18,
+        "score": 2370,
+        "vscore": 474,
+        "pieces_locked": 57,
+        "rgb_sha256": "sha256:fe12d205981c97432c83b75d70356a671ab5ece7e9cdc0f81c9af12d237f313c",
+        "png_sha256": "sha256:45c654ea20c60215a12319748c80f06c6cf4edc9e51e80669a1ea095e0d32142"
+      },
+      {
+        "frame_index": 127,
+        "tick": 508,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 19,
+        "score": 2480,
+        "vscore": 478,
+        "pieces_locked": 58,
+        "rgb_sha256": "sha256:52fbef105cbd9c148335286daf81df9a59d0f85cf8f7232d82d7717a99b07dd7",
+        "png_sha256": "sha256:ef5d7d95f2c993cc71a33a4f9df8aa373996ad4cc882646cfa591d01317a7252"
+      },
+      {
+        "frame_index": 128,
+        "tick": 512,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 19,
+        "score": 2480,
+        "vscore": 482,
+        "pieces_locked": 58,
+        "rgb_sha256": "sha256:3f9c4b2cecd6e7b5734295a03933c2cf4089021093afc748758274e1a28bc589",
+        "png_sha256": "sha256:bf29f6de4318b16c07c3f5b71140b009820191757dce6f59ed2fa058814dc126"
+      },
+      {
+        "frame_index": 129,
+        "tick": 516,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2590,
+        "vscore": 486,
+        "pieces_locked": 59,
+        "rgb_sha256": "sha256:e0ab6c437c7d8f6d68cdaeb0c0f16517af296c7be873f3f0628e5b7b72f78dd6",
+        "png_sha256": "sha256:a2e2a1b022830e9fc2ec68b11f16dd595e9994fb3740ec74c779053185643b6a"
+      },
+      {
+        "frame_index": 130,
+        "tick": 520,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2590,
+        "vscore": 490,
+        "pieces_locked": 59,
+        "rgb_sha256": "sha256:1071bfb3b7febd84109bb9fc91e8bf0e091230fde2441ca4ad4db69cfb87a456",
+        "png_sha256": "sha256:ae98e1ab9a0094170722a3a9b64fe942f1b4aed7a1a8b3b56aef7848f3e577d7"
+      },
+      {
+        "frame_index": 131,
+        "tick": 524,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2600,
+        "vscore": 494,
+        "pieces_locked": 60,
+        "rgb_sha256": "sha256:7b255c291e73ada5383a4d698e23560105521273949fb85582ff5f1ae3ea19b9",
+        "png_sha256": "sha256:58436eb005006c6308680a68bc178fb7eb5b9e2ca1135238ef65c51913c0631f"
+      },
+      {
+        "frame_index": 132,
+        "tick": 528,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2600,
+        "vscore": 498,
+        "pieces_locked": 60,
+        "rgb_sha256": "sha256:f4e1721cb91210f3ae6a4de3d9a941e6ce811219e276ec5c3e0f06972c2d4278",
+        "png_sha256": "sha256:fbae02a93fcac5a5e8d36a20578e96cfe15a3516b7174f36dd488716e75efd95"
+      },
+      {
+        "frame_index": 133,
+        "tick": 532,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2610,
+        "vscore": 502,
+        "pieces_locked": 61,
+        "rgb_sha256": "sha256:ff6ba8017407e867ef61e46daf2fdbbabce9eeb09d7e74b45d638c5381419189",
+        "png_sha256": "sha256:1fa5fb8a3ea48c54dafa094aaf7427c9212307ddf98ab816a5fd8b7366eca723"
+      },
+      {
+        "frame_index": 134,
+        "tick": 536,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2620,
+        "vscore": 506,
+        "pieces_locked": 62,
+        "rgb_sha256": "sha256:a47290ce26c35d9d2a575c71f6c0129941af6f39b4f2a326edcec6009e41c095",
+        "png_sha256": "sha256:ebfecced333adafd122dcc53b76d2079a182ca0f06f5615e007236fef46eab09"
+      },
+      {
+        "frame_index": 135,
+        "tick": 540,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2620,
+        "vscore": 510,
+        "pieces_locked": 62,
+        "rgb_sha256": "sha256:f553d9cfc0503a2a7ce2309ce130304f472a4a4ac8ee0dbdaee29409bff06d2e",
+        "png_sha256": "sha256:fc140be355da087392d4ae5c9f4ab56eb986199e7993211901dea6860acb19a4"
+      },
+      {
+        "frame_index": 136,
+        "tick": 544,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2630,
+        "vscore": 514,
+        "pieces_locked": 63,
+        "rgb_sha256": "sha256:7f86fdc4f6c902f80e387ff79cfdf0912b2eda90b0a69c72bf92745fd8240e42",
+        "png_sha256": "sha256:bb751a4315d9ec99eea9d8581503fa09964d7e2dd2546f7a14bf80b1835a5866"
+      },
+      {
+        "frame_index": 137,
+        "tick": 548,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2630,
+        "vscore": 518,
+        "pieces_locked": 63,
+        "rgb_sha256": "sha256:eb49dff929a77c2a5077fc753eaf5610214054762053a509e516feccbfc77d3a",
+        "png_sha256": "sha256:2c656ef64fcbad2ca7345585b1fa0ab1c9f9e5fbdf50936b1d116e02e2589cee"
+      },
+      {
+        "frame_index": 138,
+        "tick": 552,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2640,
+        "vscore": 522,
+        "pieces_locked": 64,
+        "rgb_sha256": "sha256:2392574bfdf01c3324fde4960364fee9032809ac3e7547cf226cb320b164bf75",
+        "png_sha256": "sha256:b704d9e9c808f05895225f3f05a9da9e847f354f6091670d181139075d9ef8c4"
+      },
+      {
+        "frame_index": 139,
+        "tick": 556,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 20,
+        "score": 2640,
+        "vscore": 526,
+        "pieces_locked": 64,
+        "rgb_sha256": "sha256:47ba8883a4c45748222e2d6c3835deb003065950439910eb69620e286dd14987",
+        "png_sha256": "sha256:87faf230819989dc11d384831c9156e9e995dc141d09d63b5e0dafdb641ad521"
+      },
+      {
+        "frame_index": 140,
+        "tick": 560,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2750,
+        "vscore": 530,
+        "pieces_locked": 65,
+        "rgb_sha256": "sha256:17c8170ad81a78f42013038769d31d62e29a6dcfeece5a6516088ef145b280de",
+        "png_sha256": "sha256:6bc998c104e12324734450868e345a32777dcc70e89eb58c45de802b806c372d"
+      },
+      {
+        "frame_index": 141,
+        "tick": 564,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2750,
+        "vscore": 534,
+        "pieces_locked": 65,
+        "rgb_sha256": "sha256:22e600c583bd33661a797cc2106ade829e86ed75d25adda426385761e26715af",
+        "png_sha256": "sha256:ac69de111286d4c65e05b5154014e0c029ec92094624d17b07b797d53b2e5cdc"
+      },
+      {
+        "frame_index": 142,
+        "tick": 568,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2750,
+        "vscore": 538,
+        "pieces_locked": 65,
+        "rgb_sha256": "sha256:e2c6f3e45e99d739c16b94371c6ac1013697f10dacf945b3560c86cb9bf7162b",
+        "png_sha256": "sha256:b6d9e7bf8c3c00e48a978ccb6484543d8dafbea23886d1ee44c8dcf47e68f460"
+      },
+      {
+        "frame_index": 143,
+        "tick": 572,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2760,
+        "vscore": 542,
+        "pieces_locked": 66,
+        "rgb_sha256": "sha256:306507e77bb958f1e1b19cc0f7cfa038cb367fb423c425aaf7ef84f05fa6eb2f",
+        "png_sha256": "sha256:824711514d7c98e767f865a429902fb6df66dfbe2a6a8b0493fc6e298e22e126"
+      },
+      {
+        "frame_index": 144,
+        "tick": 576,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2770,
+        "vscore": 546,
+        "pieces_locked": 67,
+        "rgb_sha256": "sha256:0a9e19b0f060347df90c53c5b7c0340237705dfe3ef9eaa8f29d69bf46b11bca",
+        "png_sha256": "sha256:36dae898aed5e08284c316b6a168738a232cddf618da9575ffed93b216e7695e"
+      },
+      {
+        "frame_index": 145,
+        "tick": 580,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2770,
+        "vscore": 550,
+        "pieces_locked": 67,
+        "rgb_sha256": "sha256:14460fbe509eff3da652ae3a040b83abf5f0138c45a7f55f9f19a5eefc2d955f",
+        "png_sha256": "sha256:19d43f7176d54ca268773c1e27074dadf4b46e046102d3f362bff9d332f9b75b"
+      },
+      {
+        "frame_index": 146,
+        "tick": 584,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 21,
+        "score": 2780,
+        "vscore": 554,
+        "pieces_locked": 68,
+        "rgb_sha256": "sha256:2a75c57bd5a6dd2dad094d29b4a7105372d7e5758fb33728d5a380b4b2ce94b5",
+        "png_sha256": "sha256:c721ea78736e35027e6bf2ab7d2b395a26a8fdf15f3b7e861f58976b0ffc8f87"
+      },
+      {
+        "frame_index": 147,
+        "tick": 588,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 22,
+        "score": 2890,
+        "vscore": 558,
+        "pieces_locked": 69,
+        "rgb_sha256": "sha256:a6cf3054d085ada26edbbaa276c917f987c9238e0b752b6718cd20bd254daa74",
+        "png_sha256": "sha256:247b64e42bdf6440364be4fa3bd8060c2c6ecf0925763b3ad85c9e7bd2f470f2"
+      },
+      {
+        "frame_index": 148,
+        "tick": 592,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 22,
+        "score": 2890,
+        "vscore": 562,
+        "pieces_locked": 69,
+        "rgb_sha256": "sha256:cfc74175096bdb5f4d607606a37eca758309b21bb35caac832d9bd8163120773",
+        "png_sha256": "sha256:6ee53b711c1d4e1aee4e91943065283ffaf2ec2274f1c13a32c296094dd943da"
+      },
+      {
+        "frame_index": 149,
+        "tick": 596,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3000,
+        "vscore": 566,
+        "pieces_locked": 70,
+        "rgb_sha256": "sha256:251b87fc561ead6334ce7bde636c07438a4978e338a38eed898be5314a01c3a8",
+        "png_sha256": "sha256:912b77a19f1e000b8342172616c8fbe77f4d9b91cc8ac34b9c35b0b60ae4620b"
+      },
+      {
+        "frame_index": 150,
+        "tick": 600,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3010,
+        "vscore": 570,
+        "pieces_locked": 71,
+        "rgb_sha256": "sha256:c034528270468be5178970b1957a15fcb8746852948536cf61137f30f31ee5c3",
+        "png_sha256": "sha256:9046dc8babddad53b510dfe232ef67617b433cbb0b4624e7a6ec97691da2097e"
+      },
+      {
+        "frame_index": 151,
+        "tick": 604,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3020,
+        "vscore": 574,
+        "pieces_locked": 72,
+        "rgb_sha256": "sha256:e3b6ed79f80b962c16921599d9637f57bdb2606b55628390f6d9347180eebdfe",
+        "png_sha256": "sha256:a66d077146f65ddd8ae8d72ad4bcd03af83ebf2beb9354a84ac73db64073229d"
+      },
+      {
+        "frame_index": 152,
+        "tick": 608,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3020,
+        "vscore": 578,
+        "pieces_locked": 72,
+        "rgb_sha256": "sha256:f4ee712536d0da31464e04581ea27815c790728e60faef83719f955abb66f44e",
+        "png_sha256": "sha256:1ae966413d9a951d172e1a45a44d90a99e059ba031ba303798f7a92ab35b1ea9"
+      },
+      {
+        "frame_index": 153,
+        "tick": 612,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3030,
+        "vscore": 582,
+        "pieces_locked": 73,
+        "rgb_sha256": "sha256:b0cb0307ab2bda65d416d5625f2db6ac4b43b68cebc4ee49af0a8a8c6c1e6972",
+        "png_sha256": "sha256:ab542b1d8219cd0280961841c2b738e1e57dda2688af80233fb6f67eabf2d1c8"
+      },
+      {
+        "frame_index": 154,
+        "tick": 616,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3030,
+        "vscore": 586,
+        "pieces_locked": 73,
+        "rgb_sha256": "sha256:1ebf139f3a8f8e20c6b82481e81fa90fbdc49b66337694a26bb4214b62cf7b3e",
+        "png_sha256": "sha256:b7d707b4cb12d43b7092b07bcff776a72a12438525ffb5e254ae70ec1cb03bc7"
+      },
+      {
+        "frame_index": 155,
+        "tick": 620,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3040,
+        "vscore": 590,
+        "pieces_locked": 74,
+        "rgb_sha256": "sha256:d7144f6dc6a19fc4c25ce90584887e7ee08d4f48288947aac78128409f9352e5",
+        "png_sha256": "sha256:5f1967bd9d77e29d106eb34290df679780d8d9a907bfe7dc2b2740d020eb7c1b"
+      },
+      {
+        "frame_index": 156,
+        "tick": 624,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 23,
+        "score": 3040,
+        "vscore": 594,
+        "pieces_locked": 74,
+        "rgb_sha256": "sha256:0b7ced7a6aa5858a2acd1b66e56cb0913593a3adfca03a07af9621c51fc49bd1",
+        "png_sha256": "sha256:659f8d26dc1bdae82dba706976e44499204941ba1c0a45fea265c21244ab97c9"
+      },
+      {
+        "frame_index": 157,
+        "tick": 628,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 24,
+        "score": 3150,
+        "vscore": 598,
+        "pieces_locked": 75,
+        "rgb_sha256": "sha256:e8ac9326501108810c5626dad59c9cf9fa57e0a48b6234fc4538d515c2f541f2",
+        "png_sha256": "sha256:e62f8d59192523d99c40b7dfbaf7bcea304ea7329d05c3aa886a7d493f19944b"
+      },
+      {
+        "frame_index": 158,
+        "tick": 632,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 24,
+        "score": 3160,
+        "vscore": 602,
+        "pieces_locked": 76,
+        "rgb_sha256": "sha256:7252ba06da32b2f0315c5d395d2f7156346c5e38c313da0d0edb564f73d0e70c",
+        "png_sha256": "sha256:26d486410143f4cc2aa2c8fcd1223af7e2fecacb6eb204a389b9314df6411a36"
+      },
+      {
+        "frame_index": 159,
+        "tick": 636,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 25,
+        "score": 3270,
+        "vscore": 606,
+        "pieces_locked": 77,
+        "rgb_sha256": "sha256:a226f6ebdf7d87cf835eca1acbeea39cb34fe995c73b744f25abfb9ee47c99b4",
+        "png_sha256": "sha256:f24dae5f5b243f3c2d6f123e64e8164eaf8c5a80bdebc3a122be44322bca89f5"
+      },
+      {
+        "frame_index": 160,
+        "tick": 640,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 25,
+        "score": 3270,
+        "vscore": 610,
+        "pieces_locked": 77,
+        "rgb_sha256": "sha256:9046a6a9d1c05d00abb2c35f7451d4c4d3d04f0c947c51704a2ba900e95d8f3d",
+        "png_sha256": "sha256:d235d3e278e85c2455db6a75331e3db812b29615ad7bcc266ae6eb782c9b738a"
+      },
+      {
+        "frame_index": 161,
+        "tick": 644,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 25,
+        "score": 3280,
+        "vscore": 614,
+        "pieces_locked": 78,
+        "rgb_sha256": "sha256:b8dd29bd5b27a40768dfecc1e6bad30b6bf23f07abbe82e8e6bd3e7a464f85b9",
+        "png_sha256": "sha256:a9a9888d90df2df640245686c86d845da33a785632d74a439aaf118fe08fb8d8"
+      },
+      {
+        "frame_index": 162,
+        "tick": 648,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 25,
+        "score": 3280,
+        "vscore": 618,
+        "pieces_locked": 78,
+        "rgb_sha256": "sha256:b1c96da70e95169f98e28a57deb0d48ef9f61acf8878264834bde3ff75cdbc4f",
+        "png_sha256": "sha256:b00024aa4061760174ddad47114f2b1d3036805737f380ac3889167dff553ed4"
+      },
+      {
+        "frame_index": 163,
+        "tick": 652,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 25,
+        "score": 3290,
+        "vscore": 622,
+        "pieces_locked": 79,
+        "rgb_sha256": "sha256:76c8ce5f654308f1f17b49224247f29d2a62d81dc43a2c20d9ff4e39015835a0",
+        "png_sha256": "sha256:873f1ad79ccab5963ede646dca091dee570f0c803535f35bfec7298211def3eb"
+      },
+      {
+        "frame_index": 164,
+        "tick": 656,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 26,
+        "score": 3400,
+        "vscore": 626,
+        "pieces_locked": 80,
+        "rgb_sha256": "sha256:799dd24206d37452977e59b35f5b21c204c7a869f69b69d5caa702e3cb003625",
+        "png_sha256": "sha256:85960a1fc7b84728427027a2907bb9fd84c577a8464449684c9fb48c4b825dbd"
+      },
+      {
+        "frame_index": 165,
+        "tick": 660,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 26,
+        "score": 3400,
+        "vscore": 630,
+        "pieces_locked": 80,
+        "rgb_sha256": "sha256:2d46acaa68d7fc3ab161f8c11f854fb82ccbdf8ba86e66478058319f66f8a6fd",
+        "png_sha256": "sha256:55fa9af4c5b4369b95472fdd447a53fdcb8db9caf071862dd251dbb1438e341c"
+      },
+      {
+        "frame_index": 166,
+        "tick": 664,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 27,
+        "score": 3510,
+        "vscore": 634,
+        "pieces_locked": 81,
+        "rgb_sha256": "sha256:f0318aeded588541eeb7feb0a4c28b4f4e829ae72901a8663f0b9a4f83818e06",
+        "png_sha256": "sha256:c90cc41d851c04280e1ee601255edb1ce46cc332fac3907b43c244a7a84b9bd9"
+      },
+      {
+        "frame_index": 167,
+        "tick": 668,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 28,
+        "score": 3620,
+        "vscore": 638,
+        "pieces_locked": 82,
+        "rgb_sha256": "sha256:9a06ee8a8490e733d0b5649b8ad23715ad80cb727d606fc67ec12ad3668eb847",
+        "png_sha256": "sha256:80aabcc698d81f77bdfffeeaa1b4863f9507fb3a3c40ac9edbae4389d996ccef"
+      },
+      {
+        "frame_index": 168,
+        "tick": 672,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 28,
+        "score": 3620,
+        "vscore": 642,
+        "pieces_locked": 82,
+        "rgb_sha256": "sha256:ea9e984bc41ad6460230dcdc60b059f45463017b8b0cf31559c51bf2c8732bae",
+        "png_sha256": "sha256:5c533ba427179f556a8bc6bb70ecd3c547f51ac53c9505153b427783e95bb955"
+      },
+      {
+        "frame_index": 169,
+        "tick": 676,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 28,
+        "score": 3620,
+        "vscore": 646,
+        "pieces_locked": 82,
+        "rgb_sha256": "sha256:d8e4f30c3f66dcfc252f9e78271781333aebe4d82bbd0dee0db8ab451834511c",
+        "png_sha256": "sha256:bd8f34c932ef78848ef960143bb239f23b1d1f87bc540e86c849c12ec270abe3"
+      },
+      {
+        "frame_index": 170,
+        "tick": 680,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 28,
+        "score": 3630,
+        "vscore": 650,
+        "pieces_locked": 83,
+        "rgb_sha256": "sha256:983ee8eaf3e195141eb1c96523e00dba334fa288c475bccc164d59398494ebca",
+        "png_sha256": "sha256:03f275b78ae1b4bc10478c18fe6140e21173dd3bddebe959f19009bbc7d34b00"
+      },
+      {
+        "frame_index": 171,
+        "tick": 684,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 28,
+        "score": 3640,
+        "vscore": 654,
+        "pieces_locked": 84,
+        "rgb_sha256": "sha256:4aa4ae8259606cd0ff803b36f9cf9a6ff4b0e367a96a148dbbc95e433cb40afb",
+        "png_sha256": "sha256:6860dff2cf46855c49a09fd832a62cff350bfd9903572f486418e3a79741d92d"
+      },
+      {
+        "frame_index": 172,
+        "tick": 688,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 28,
+        "score": 3640,
+        "vscore": 658,
+        "pieces_locked": 84,
+        "rgb_sha256": "sha256:b90777b09b6d09d3571b55ab6fbdccc5dc8731ebdfd9d9107b2208d27a8fa6e9",
+        "png_sha256": "sha256:fa69294549f0d1f6f2976f46ba9b0a6aa04256eac1088f29691681befad59146"
+      },
+      {
+        "frame_index": 173,
+        "tick": 692,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 29,
+        "score": 3750,
+        "vscore": 662,
+        "pieces_locked": 85,
+        "rgb_sha256": "sha256:53e6bace3e6291bab48bc9e9c35c5e9425474fb8bbe8bc46616d7949c19e52b4",
+        "png_sha256": "sha256:28e0a432f8de9862863faf0cc370500e4b53f2d60fb31ca13a0db42a2eee39e4"
+      },
+      {
+        "frame_index": 174,
+        "tick": 696,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 29,
+        "score": 3750,
+        "vscore": 666,
+        "pieces_locked": 85,
+        "rgb_sha256": "sha256:1606480e14b2da70dc0ecdb051743c9f33012691f0346e06c7f376290933e65c",
+        "png_sha256": "sha256:18f90003248653aae6ec4042e7e3b13fa36e443896a040cc6e3d31b3222b62bb"
+      },
+      {
+        "frame_index": 175,
+        "tick": 700,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 29,
+        "score": 3750,
+        "vscore": 670,
+        "pieces_locked": 85,
+        "rgb_sha256": "sha256:39e63ece9e6b27c260df7691724a16ce7b33b50ed8923625fa5778670711c1b0",
+        "png_sha256": "sha256:68fbfec9f0b45613cb46b19f76a15646300c68ac488d4c0b6185360932d2103c"
+      },
+      {
+        "frame_index": 176,
+        "tick": 704,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 29,
+        "score": 3760,
+        "vscore": 674,
+        "pieces_locked": 86,
+        "rgb_sha256": "sha256:ec48551194a6bfcb696f572bb9c4202219a10a9f4fd3f7fcdd09a368cf5e7b09",
+        "png_sha256": "sha256:1c6b9cdc1a15f6bcb3117ab759d5b9c5512026b4ad26d545f725e5f0dba52345"
+      },
+      {
+        "frame_index": 177,
+        "tick": 708,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 29,
+        "score": 3760,
+        "vscore": 678,
+        "pieces_locked": 86,
+        "rgb_sha256": "sha256:6ddd451de2db0fa7ab674306f0b56507257e50fbc274230ac8a9e27f68ba85cb",
+        "png_sha256": "sha256:e9663adced7c9d7d44a54f8482d8cfa783b5b8bbaf4b2b2910f5d4caa0d8809d"
+      },
+      {
+        "frame_index": 178,
+        "tick": 712,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3870,
+        "vscore": 682,
+        "pieces_locked": 87,
+        "rgb_sha256": "sha256:b2cf1bf78d7f443972484be0d1a371eab0620e10177617e6986c216f81ce1322",
+        "png_sha256": "sha256:f5c439b3cc670909c4b3fb1810f45b08c2b8c93d0ddbb3e1e729bcbe94e568b3"
+      },
+      {
+        "frame_index": 179,
+        "tick": 716,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3880,
+        "vscore": 686,
+        "pieces_locked": 88,
+        "rgb_sha256": "sha256:ef610fcf62234beeb6ed7ed56c479c80e55e9a3ebfe8f389e1e40328e55d0cb2",
+        "png_sha256": "sha256:1a171b7fac0270287f0c1e262241c0cca1208dc62bbfb4d9f37466dfa47961f9"
+      },
+      {
+        "frame_index": 180,
+        "tick": 720,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3880,
+        "vscore": 690,
+        "pieces_locked": 88,
+        "rgb_sha256": "sha256:ba78df85c3aea7727e86b909f61a606a90803370270229edf3d4e48f2c9b969a",
+        "png_sha256": "sha256:4950732e7f89ad0faa9b4578ea280449a119c06392932d010f342479130e8fbf"
+      },
+      {
+        "frame_index": 181,
+        "tick": 724,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3880,
+        "vscore": 694,
+        "pieces_locked": 88,
+        "rgb_sha256": "sha256:a4b303b3385888c46dae1f3bc2a2d4f672233055b37e015ac0f63bed522ce4c4",
+        "png_sha256": "sha256:2da4d955573a7fdb64ca604f05d3546ff06f579eff559fce4b1f2ae499871b2f"
+      },
+      {
+        "frame_index": 182,
+        "tick": 728,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3890,
+        "vscore": 698,
+        "pieces_locked": 89,
+        "rgb_sha256": "sha256:7059d62b4f8284a406ebefe84e4207e2d441ea137c257d5693be8c29d106d862",
+        "png_sha256": "sha256:fd5ee5fb17829a8206263270cac5ee4b6e00915868839c05d3903f28d4a8581f"
+      },
+      {
+        "frame_index": 183,
+        "tick": 732,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3890,
+        "vscore": 702,
+        "pieces_locked": 89,
+        "rgb_sha256": "sha256:0b4029d477ee2fe694eb86bafd8f3dd55c71af00d220fadbc96d6b02caaae093",
+        "png_sha256": "sha256:f39669fccd4cf7c414311bb4a929b8c09d9e960d36167fb9a479869584e84b1e"
+      },
+      {
+        "frame_index": 184,
+        "tick": 736,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3900,
+        "vscore": 706,
+        "pieces_locked": 90,
+        "rgb_sha256": "sha256:2f2bc5f51b32f46b494999c88c02156a37eee01a0553d1b387c7f02ed776bf77",
+        "png_sha256": "sha256:1186ceb69ca557a6ca44af2f20634eb673b46ccf6fb7b3bb14bec42f269e91ea"
+      },
+      {
+        "frame_index": 185,
+        "tick": 740,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3900,
+        "vscore": 710,
+        "pieces_locked": 90,
+        "rgb_sha256": "sha256:adbd0ece0647bf9054f9b3a66cee68c288ba0970d140562981ffc22b22f06e40",
+        "png_sha256": "sha256:59d75f21d42d802a4a1955cb73efed54a214e92fa8940ba648c6cc52afd7c931"
+      },
+      {
+        "frame_index": 186,
+        "tick": 744,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 30,
+        "score": 3910,
+        "vscore": 714,
+        "pieces_locked": 91,
+        "rgb_sha256": "sha256:8d9a5614df8db95e1648bf3fc7845561ed86230d577796805630e1fe6f69aa64",
+        "png_sha256": "sha256:b0f9a43bda694789a9c50f566c0e2093026be3ba3b86198f07327c69dbd317bc"
+      },
+      {
+        "frame_index": 187,
+        "tick": 748,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 31,
+        "score": 4020,
+        "vscore": 718,
+        "pieces_locked": 92,
+        "rgb_sha256": "sha256:e5defd2c999c3dd134a981a1b83eb8da658d9ab64facaff3b265dfa3343f4d2b",
+        "png_sha256": "sha256:15c511b1f75a970a2f3be3df0f6f1a7a21ddd729ffd9a8172c513d3c7f6d88de"
+      },
+      {
+        "frame_index": 188,
+        "tick": 752,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 31,
+        "score": 4020,
+        "vscore": 722,
+        "pieces_locked": 92,
+        "rgb_sha256": "sha256:d26e6c01e116a3da8707ef482ed05f890d7689370de2946bfa1fad8dcff0afa8",
+        "png_sha256": "sha256:c7185e6185fd18f95aa8ea906f019ca33aaeaf1d192f55080cff8a7e7651354d"
+      },
+      {
+        "frame_index": 189,
+        "tick": 756,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 32,
+        "score": 4130,
+        "vscore": 726,
+        "pieces_locked": 93,
+        "rgb_sha256": "sha256:2f14fe8fb0280428d2bd8ae1b09fa6e25a1df6cc63e9bbdf7df9172fdcfedc52",
+        "png_sha256": "sha256:80f10b93a9c9c3e9524c545443057e31a17a7eec2fc470f65f9821db3b8ec0ac"
+      },
+      {
+        "frame_index": 190,
+        "tick": 760,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 32,
+        "score": 4130,
+        "vscore": 730,
+        "pieces_locked": 93,
+        "rgb_sha256": "sha256:d43f35cae6a319c2fc3a806d1440faa09ba19906ad5492ef09e95aee1f365f03",
+        "png_sha256": "sha256:ff51bb992d16100c35567c74634beb1356f02ff52c928eaaa6c525858533f6b6"
+      },
+      {
+        "frame_index": 191,
+        "tick": 764,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 32,
+        "score": 4140,
+        "vscore": 734,
+        "pieces_locked": 94,
+        "rgb_sha256": "sha256:8a7a0c6202f624650a953f682de55e03cb65dc22215d891093ea1d8855604a43",
+        "png_sha256": "sha256:736da27c4182368541ea8cbb064b38fd36dba915a04885bca0c3862189a72ef0"
+      },
+      {
+        "frame_index": 192,
+        "tick": 768,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 32,
+        "score": 4140,
+        "vscore": 738,
+        "pieces_locked": 94,
+        "rgb_sha256": "sha256:09d0d21e6b2a26e3e9263a11c843f3f5e78cc0f92d9c035ab2f2ec961f555bf9",
+        "png_sha256": "sha256:b1c9f27f15b84e974cbc92b881efaa2f204dcab3cb1366f5dc186c75630b3db5"
+      },
+      {
+        "frame_index": 193,
+        "tick": 772,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 32,
+        "score": 4140,
+        "vscore": 742,
+        "pieces_locked": 94,
+        "rgb_sha256": "sha256:0991e9eeb82458d5772c3d03c14d9fbf1572760bc476435dfb543b280024167b",
+        "png_sha256": "sha256:49e3f11160901d72f5c66d3467f8d4ebafb28b4132814cbf3f4891c6599ff21a"
+      },
+      {
+        "frame_index": 194,
+        "tick": 776,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 33,
+        "score": 4250,
+        "vscore": 746,
+        "pieces_locked": 95,
+        "rgb_sha256": "sha256:9364e10723f4556948b9aab943cc5778a379e0a70ac55aa2278fca9a816c7dc7",
+        "png_sha256": "sha256:87af8d3e85823ec1c96b5a3c595cb954906c84aeb3984ed017fb860e2d0160dc"
+      },
+      {
+        "frame_index": 195,
+        "tick": 780,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 33,
+        "score": 4250,
+        "vscore": 750,
+        "pieces_locked": 95,
+        "rgb_sha256": "sha256:de7fd464017d3cb1569e1d8559c90387484c7c798ec220b7ae211cd11c4961b1",
+        "png_sha256": "sha256:bb0b2df96bcedf248f52fc8737e6b61188abc16b18e3180d518a2141b955d29d"
+      },
+      {
+        "frame_index": 196,
+        "tick": 784,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 33,
+        "score": 4260,
+        "vscore": 754,
+        "pieces_locked": 96,
+        "rgb_sha256": "sha256:441bc8a065a03d8f4e3ac01179089ec764a9f5875487e502947cd712de942dae",
+        "png_sha256": "sha256:e5448d74fc0e1744d68a0a34396adfb467dfc8ec97f86e32832274fc6a024d1c"
+      },
+      {
+        "frame_index": 197,
+        "tick": 788,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 33,
+        "score": 4260,
+        "vscore": 758,
+        "pieces_locked": 96,
+        "rgb_sha256": "sha256:848f06cb4a5fe61497b6ae65d68584ff6fb96c08b055c8c2ba368161638d6b0e",
+        "png_sha256": "sha256:11894cab0d2250d8a881fe2dd8b7343d29533eeeb57c9c8dae4ac662a566603c"
+      },
+      {
+        "frame_index": 198,
+        "tick": 792,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 33,
+        "score": 4270,
+        "vscore": 762,
+        "pieces_locked": 97,
+        "rgb_sha256": "sha256:5025a7b6bed45bda9eec206d88162800a773a95f6fa69c78f640b416f252ab4d",
+        "png_sha256": "sha256:c115974737fed8378b80c86ff81c3474b663c0fdf24c16c9f8976e667bfb1b50"
+      },
+      {
+        "frame_index": 199,
+        "tick": 796,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 33,
+        "score": 4270,
+        "vscore": 766,
+        "pieces_locked": 97,
+        "rgb_sha256": "sha256:ad0622e6d44021b7c87f1d1cb92f2bf69e3e946bb807abae1c797f53245a1519",
+        "png_sha256": "sha256:29f681be9b463b5ad78ffefa64d629d0f1ef88768706ac1e3f202fc8ab0d9d13"
+      },
+      {
+        "frame_index": 200,
+        "tick": 800,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4380,
+        "vscore": 770,
+        "pieces_locked": 98,
+        "rgb_sha256": "sha256:181ed4aa020a16cb58be3168c86f11ed8e209bd6b0d1883210cf56086661fd1b",
+        "png_sha256": "sha256:6ce59df8984b85342c2ecbb764fbb9b4650f75b1380643afef355483ae4ef142"
+      },
+      {
+        "frame_index": 201,
+        "tick": 804,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4390,
+        "vscore": 774,
+        "pieces_locked": 99,
+        "rgb_sha256": "sha256:68b86c9e7225b4cf51d0ad40cf0a09aa8db651576bdbeae05b979c9e25d325fa",
+        "png_sha256": "sha256:e0b8d25611446e7ed26f64e7a9ee861214db2f3b9f1f3bb41db73f99a2f500df"
+      },
+      {
+        "frame_index": 202,
+        "tick": 808,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4390,
+        "vscore": 778,
+        "pieces_locked": 99,
+        "rgb_sha256": "sha256:04a0496bdd46a43d1452cafd547204bd23786a0d47458c9a1aa883629b865313",
+        "png_sha256": "sha256:720f106118bdce0f1bd6a9f77451d7dd53409c93103f51fe1b4881fc16a14efe"
+      },
+      {
+        "frame_index": 203,
+        "tick": 812,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4400,
+        "vscore": 782,
+        "pieces_locked": 100,
+        "rgb_sha256": "sha256:280d0f64cf82a7695382293a90a387ba8db19f418859b5d8bee286d005fda1be",
+        "png_sha256": "sha256:94fbb02e14d2b93b8a38b9c046955d1d2a102fcf0676b46b932853a09d8580ba"
+      },
+      {
+        "frame_index": 204,
+        "tick": 816,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4400,
+        "vscore": 786,
+        "pieces_locked": 100,
+        "rgb_sha256": "sha256:8e3184f25d5b130c84e9b723afe0717f2c45fda3c0844f3c8eedc8ad47b88f0d",
+        "png_sha256": "sha256:fc91c503057630b11f6faf712af48828fda3c871916377da743d447758a33fa8"
+      },
+      {
+        "frame_index": 205,
+        "tick": 820,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4400,
+        "vscore": 790,
+        "pieces_locked": 100,
+        "rgb_sha256": "sha256:6039b89323f9d6040519cc68a8a345156d139416168e0b47384be566585d0e83",
+        "png_sha256": "sha256:8525e83cf0c84e5000baf1e49bf84d5b87847bdb5b03c84d000bb09f241abf6f"
+      },
+      {
+        "frame_index": 206,
+        "tick": 824,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 34,
+        "score": 4410,
+        "vscore": 794,
+        "pieces_locked": 101,
+        "rgb_sha256": "sha256:cae12aff681261d3b500eefabb9db6418ae1a99fbacc1bf2a6d7c40d02db7313",
+        "png_sha256": "sha256:b6934893f485234c8924c899071fe3116930afa719af057844c840488c1ab6be"
+      },
+      {
+        "frame_index": 207,
+        "tick": 828,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 35,
+        "score": 4520,
+        "vscore": 798,
+        "pieces_locked": 102,
+        "rgb_sha256": "sha256:5528e3ff7034056da97021d94a9b7e5fb8c8eb170b8e1602169218d988f7e887",
+        "png_sha256": "sha256:e3599a853bd1f80fc5fd41c2542670cf25a932a9cc9d5f9457b797026442a7eb"
+      },
+      {
+        "frame_index": 208,
+        "tick": 832,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 35,
+        "score": 4530,
+        "vscore": 802,
+        "pieces_locked": 103,
+        "rgb_sha256": "sha256:d8621a5e4580242bcf8064e69bb590277276e32e081b9cb64877051d82c0c77d",
+        "png_sha256": "sha256:044cb2036b55c05148d10873888aa02de27f0461cc9cd6e6da491d25e6c05001"
+      },
+      {
+        "frame_index": 209,
+        "tick": 836,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 35,
+        "score": 4530,
+        "vscore": 806,
+        "pieces_locked": 103,
+        "rgb_sha256": "sha256:fe0f3a41a166eb97af2b74ba17d6fe91fb89301833bc7d684bb1fbf219097c6a",
+        "png_sha256": "sha256:f304bad3e12e86ee2faa382b5a9ebb08f9224b4691ee64419018ff0d2dd3ae66"
+      },
+      {
+        "frame_index": 210,
+        "tick": 840,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 35,
+        "score": 4530,
+        "vscore": 810,
+        "pieces_locked": 103,
+        "rgb_sha256": "sha256:1d0610d326c93c95f0ae15dd71846b5bd2e36b3d4043f13762e03e4e1e0b40b8",
+        "png_sha256": "sha256:cb10a49c6fbf00cebd84336bee76ac866251db153b4ba5c92960bd24fd8f5052"
+      },
+      {
+        "frame_index": 211,
+        "tick": 844,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 37,
+        "score": 4740,
+        "vscore": 814,
+        "pieces_locked": 104,
+        "rgb_sha256": "sha256:ac88ca882332d293b1432cbe3e59cd3b7d2a13100778d4d191621cc5da6c9867",
+        "png_sha256": "sha256:7e2a74d51f756ba42c7313ae942b2544b86e5a71854ab714a12fdd23209391dd"
+      },
+      {
+        "frame_index": 212,
+        "tick": 848,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 37,
+        "score": 4740,
+        "vscore": 818,
+        "pieces_locked": 104,
+        "rgb_sha256": "sha256:36d622ba3ddc3920aa5d2f1c3f27f92ad103556e11c0e3d577b2c23fe77d772c",
+        "png_sha256": "sha256:2af62cca632e05987522ae304e7744c44083103dfaed4371e3d038f6df4acc65"
+      },
+      {
+        "frame_index": 213,
+        "tick": 852,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 38,
+        "score": 4850,
+        "vscore": 822,
+        "pieces_locked": 105,
+        "rgb_sha256": "sha256:5d50bd60b44a7b5be090eaf5dedee7d975f8295c359e48cc23247fa3e94c70cb",
+        "png_sha256": "sha256:d067d8751fe83484942b8c430f7cdbd20c520fe8b1e89bfb484b77ac3d5f49bb"
+      },
+      {
+        "frame_index": 214,
+        "tick": 856,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 38,
+        "score": 4850,
+        "vscore": 826,
+        "pieces_locked": 105,
+        "rgb_sha256": "sha256:f399900dd03b0510bbd91e8df389a61afc82e8cc70aafdaaf5ff9ec711ac4c51",
+        "png_sha256": "sha256:b9d20b85d71d9854425a4861727a476ff8d5e4e620a05857aa31f77b5d292a32"
+      },
+      {
+        "frame_index": 215,
+        "tick": 860,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 38,
+        "score": 4850,
+        "vscore": 830,
+        "pieces_locked": 105,
+        "rgb_sha256": "sha256:decfb1f26f4e37d12f7ec4607e3b19c28d3aab3bd056e59e9d78ed0c41fa2a1f",
+        "png_sha256": "sha256:28074e2aa150bbd709a83c7a6bbaa5a1fdd8a1893729d514dba4a080a41e55c7"
+      },
+      {
+        "frame_index": 216,
+        "tick": 864,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 38,
+        "score": 4860,
+        "vscore": 834,
+        "pieces_locked": 106,
+        "rgb_sha256": "sha256:3ed9945813a8239624b7624fd978c1f427d6e0bb2044f56a98325b7961598eb4",
+        "png_sha256": "sha256:44d87fd9159f3f1c94451993496202d72eb2a7495f2b4dffbd3002e59bf78d1b"
+      },
+      {
+        "frame_index": 217,
+        "tick": 868,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 38,
+        "score": 4870,
+        "vscore": 838,
+        "pieces_locked": 107,
+        "rgb_sha256": "sha256:9c3e0bd678d579d9befde561a7aeb4df456adce3b53170985a678fbe89fbc35c",
+        "png_sha256": "sha256:94f1a508aeaf7badfa3428610d94024efa2b4bf02c8b1800eb4d6a6dce5618c8"
+      },
+      {
+        "frame_index": 218,
+        "tick": 872,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 38,
+        "score": 4870,
+        "vscore": 842,
+        "pieces_locked": 107,
+        "rgb_sha256": "sha256:778813fb8f631703c03991c813a7f765d087410bdf8112a4c15769e0a7ec513e",
+        "png_sha256": "sha256:cdd2c63ae36034e8b9438df249f91e367b66e2a16da8e57df7e01567f32e201d"
+      },
+      {
+        "frame_index": 219,
+        "tick": 876,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 39,
+        "score": 4980,
+        "vscore": 846,
+        "pieces_locked": 108,
+        "rgb_sha256": "sha256:6569ba848c558fa3075d129d0c5c0cb238e50ae7fc87deda9c82d715e4925c6c",
+        "png_sha256": "sha256:228f6f239d7904e1666bb1a807b69f3cacb262bad64fdf6c15b18721096bcc7c"
+      },
+      {
+        "frame_index": 220,
+        "tick": 880,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 39,
+        "score": 4990,
+        "vscore": 850,
+        "pieces_locked": 109,
+        "rgb_sha256": "sha256:1a911c27224e2e5b5917ad1a8181f39efa5e6643b09b2b38cc04e26da670146f",
+        "png_sha256": "sha256:d4e310ca3fcf4684ddfd8984edb9826c0f8c8d812cf5dd59b182d5fe7d419418"
+      },
+      {
+        "frame_index": 221,
+        "tick": 884,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 39,
+        "score": 4990,
+        "vscore": 854,
+        "pieces_locked": 109,
+        "rgb_sha256": "sha256:c673cf35e261bbcf5448775e770e666e1b4fa64800067c51c86da25435a62fa8",
+        "png_sha256": "sha256:02aecd32ed5103e2606a4b80e80d6a8ad49d366d5e24d57fa1bd4d91158f98ae"
+      },
+      {
+        "frame_index": 222,
+        "tick": 888,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 39,
+        "score": 4990,
+        "vscore": 858,
+        "pieces_locked": 109,
+        "rgb_sha256": "sha256:27911009ff9118f9782fa80281e662d19b96bc4a07e0cf3005787cc75293596a",
+        "png_sha256": "sha256:eb83ae9c87cbfaaf61499bd462670df25a29a0c5258a2817070e6c7e0cf38761"
+      },
+      {
+        "frame_index": 223,
+        "tick": 892,
+        "reasons": [
+          "stride_4"
+        ],
+        "rows": 39,
+        "score": 4990,
+        "vscore": 862,
+        "pieces_locked": 109,
+        "rgb_sha256": "sha256:9ae7855807f589bcf72f0d993110e49f49f956269d15af038c9e9e9b0edab524",
+        "png_sha256": "sha256:01941a94785c712e515c69ab6f85282d6d141dd26f4bafd19fb602530008dfbf"
+      },
+      {
+        "frame_index": 224,
+        "tick": 895,
+        "reasons": [
+          "final_40l_clear"
+        ],
+        "rows": 40,
+        "score": 5100,
+        "vscore": 865,
+        "pieces_locked": 110,
+        "rgb_sha256": "sha256:cde6a95843477db0bf217402e4ba45395885b4c33f71d0cf6f511cf3accb0002",
+        "png_sha256": "sha256:9ceaec86f49a0ea9c4151552472ff0f88d81a24fa17017f6a929a2e4cf93c5a1"
+      }
+    ]
+  },
+  "final_metrics": {
+    "playing": true,
+    "score": 5100,
+    "vscore": 865,
+    "rows": 40,
+    "tick": 895,
+    "pieces_locked": 110,
+    "current": {
+      "type": "red",
+      "dir": 0,
+      "x": 5,
+      "y": 0
+    },
+    "next": {
+      "type": "cyan",
+      "dir": 0,
+      "x": 2,
+      "y": 0
+    },
+    "board": [
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      "..........",
+      ".....cyy..",
+      "..b..cyy..",
+      "bbb.rcbbb.",
+      "b.ggbbcccc",
+      ".....ppp..",
+      "......p...",
+      ".....bb...",
+      ".....b....",
+      ".....b....",
+      ".....b....",
+      ".....b....",
+      "....bb....",
+      ".....ppp..",
+      "......p..."
+    ]
+  }
+}
