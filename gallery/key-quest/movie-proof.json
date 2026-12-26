@@ -1,0 +1,288 @@
+{
+  "id": "key-quest",
+  "game_id": "ext_js_ludra_key_quest",
+  "run_file": "submissions/runs/ext_js_ludra_key_quest_tas_s1.json",
+  "run_sha256": "sha256:1ade8ddb3195a0f84e1ad22d790695e2bf5ccaee72ffa1dca2118284a87fbd3e",
+  "source": "2787bb9a",
+  "full_commit": "2787bb9ab458e0b82291f348563fce2b6a643604",
+  "repo": "ersingvn/ludra",
+  "license": "MIT",
+  "determinism_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f",
+  "observed_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f",
+  "movie_path": "gallery/key-quest/key-quest.mp4",
+  "video_sha256": "sha256:805273d4219df1a62aa4875564fa22a0cef88f3d4af0919925474520b075b1a9",
+  "video_bytes": 267319,
+  "frames": 207,
+  "fps": 60,
+  "duration_s": 3.45,
+  "width": 960,
+  "height": 540,
+  "dimensions": [
+    960,
+    540
+  ],
+  "native_dimensions": [
+    960,
+    540
+  ],
+  "native_hz": 60,
+  "total_ticks": 207,
+  "stride": 1,
+  "first_tick": 1,
+  "last_tick": 207,
+  "text": "原版 960×540 Ludra captureFrames 浏览器渲染器（含全部 7 个脚本与 8 张 SVG 素材，60 Hz 逐帧采集共 207 帧，60 fps，3.45 秒，第 1–207 步）。借弹簧板高台取钥匙、开锁门、踩踏史莱姆得分 1，第 207 步触达终旗通关。",
+  "timing": "Native 60 Hz (207 ticks), stride 1 -> 60 fps (207 frames). Frame i (0-based) shows post-input tick 1 + 1*i at PTS i/60 s; final frame is tick 207.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 207,
+  "total_frame_pairs": 207,
+  "png_stream_sha256": "sha256:a97cb78e582fe6209aded398ed5d5b23073c5d0cae30e0d1e6b910a533cbf9f7",
+  "per_frame_hashes_sha256": "sha256:85479f31b06a5c6394fefb057d6c3f8ae9f2397138f858d3d8a7a173dd5a34c3",
+  "unique_pre_encode_frames": 207,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:70445b0d8000e5702e20781c8f71fdbef5f6dda4ff9b14751e323c611599c601"
+    },
+    {
+      "frame_index": 41,
+      "tick": 42,
+      "pts_s": 0.683333,
+      "pre_encode_png_sha256": "sha256:7c423c28627ece3d343a5966fa960a66e835b4d8502a265cfac073ce450951f7"
+    },
+    {
+      "frame_index": 82,
+      "tick": 83,
+      "pts_s": 1.366667,
+      "pre_encode_png_sha256": "sha256:b59ceb3096bb6f55a58746ccad799fbcd29d94cd0c77ce15a754d6d112a31f6d"
+    },
+    {
+      "frame_index": 124,
+      "tick": 125,
+      "pts_s": 2.066667,
+      "pre_encode_png_sha256": "sha256:a414b7204811c3c71ca4e76cbfbe4140700e4a139f713eedf3376b53d799d5c3"
+    },
+    {
+      "frame_index": 165,
+      "tick": 166,
+      "pts_s": 2.75,
+      "pre_encode_png_sha256": "sha256:cd18f8198e16913fdba437680f2abe8785668dca1a229f0c81be69f38696dda8"
+    },
+    {
+      "frame_index": 206,
+      "tick": 207,
+      "pts_s": 3.433333,
+      "pre_encode_png_sha256": "sha256:2af405428325937a0ed7260a212ab8d915bae705c0fc7cebf3716b483f79ddc3"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 3074
+      },
+      {
+        "type": "free",
+        "offset": 3106,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 3114,
+        "size": 264205
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 32,
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 207000,
+      "duration": "3.450000",
+      "nb_frames": "207"
+    },
+    "audio_streams": 0,
+    "frames": 207,
+    "fps": 60.0,
+    "duration_s": 3.45,
+    "strict_decode_ok": true,
+    "bytes": 267319
+  },
+  "renderer": "Original unmodified ersingvn/ludra packages/core/src/browser.ts captureFrames() with examples/key-quest main.scene.json, all 7 TypeScript scripts, and all 8 SVG assets at native 960x540 (TS types stripped via Node 26 built-in stripTypeScriptTypes) in offline headless Chromium.",
+  "limitations": "Offline silent replay via Playwright route interception (zero HTTP servers, zero external network requests, Google Font MedievalSharp aborted -> system fallback font, scene sounds/music stripped). TypeScript type annotations stripped via Node 26 built-in stripTypeScriptTypes (zero external npm packages).",
+  "summary": {
+    "frame": 207,
+    "won": true,
+    "lost": false,
+    "score": 1,
+    "deaths": 0
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f",
+      "frames": 207,
+      "fps": 60,
+      "first_tick": 1,
+      "last_tick": 207,
+      "png_stream_sha256": "sha256:a97cb78e582fe6209aded398ed5d5b23073c5d0cae30e0d1e6b910a533cbf9f7",
+      "per_frame_hashes_sha256": "sha256:85479f31b06a5c6394fefb057d6c3f8ae9f2397138f858d3d8a7a173dd5a34c3",
+      "unique_pre_encode_frames": 207,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/key-quest/pass0-key-quest.mp4",
+      "mp4_bytes": 267319,
+      "mp4_sha256": "sha256:805273d4219df1a62aa4875564fa22a0cef88f3d4af0919925474520b075b1a9",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "60",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-g",
+        "120",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/key-quest/pass0-key-quest.mp4"
+      ],
+      "elapsed_s": 2.48,
+      "blocked_requests": [
+        "https://fonts.googleapis.com/css2?family=MedievalSharp:wght@400;500;600;700;800;900&display=block"
+      ],
+      "page_errors": [],
+      "console_warnings": [
+        "Failed to load resource: net::ERR_FAILED",
+        "[ludra] could not load font \"MedievalSharp\": TypeError: Failed to fetch"
+      ],
+      "summary": {
+        "frame": 207,
+        "won": true,
+        "lost": false,
+        "score": 1,
+        "deaths": 0
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 960,
+      "height": 540,
+      "native_width": 960,
+      "native_height": 540,
+      "observed_hash": "sha256:d8bdfb15b1c58a486752e503927116c1f655b7a32e40a1cbce0381f601dda44f",
+      "frames": 207,
+      "fps": 60,
+      "first_tick": 1,
+      "last_tick": 207,
+      "png_stream_sha256": "sha256:a97cb78e582fe6209aded398ed5d5b23073c5d0cae30e0d1e6b910a533cbf9f7",
+      "per_frame_hashes_sha256": "sha256:85479f31b06a5c6394fefb057d6c3f8ae9f2397138f858d3d8a7a173dd5a34c3",
+      "unique_pre_encode_frames": 207,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/key-quest/pass1-key-quest.mp4",
+      "mp4_bytes": 267319,
+      "mp4_sha256": "sha256:805273d4219df1a62aa4875564fa22a0cef88f3d4af0919925474520b075b1a9",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "60",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-g",
+        "120",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/key-quest/pass1-key-quest.mp4"
+      ],
+      "elapsed_s": 2.47,
+      "blocked_requests": [
+        "https://fonts.googleapis.com/css2?family=MedievalSharp:wght@400;500;600;700;800;900&display=block"
+      ],
+      "page_errors": [],
+      "console_warnings": [
+        "Failed to load resource: net::ERR_FAILED",
+        "[ludra] could not load font \"MedievalSharp\": TypeError: Failed to fetch"
+      ],
+      "summary": {
+        "frame": 207,
+        "won": true,
+        "lost": false,
+        "score": 1,
+        "deaths": 0
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

@@ -1,0 +1,300 @@
+{
+  "id": "race",
+  "game_id": "ext_js_racer_hard",
+  "run_file": "submissions/runs/ext_js_racer_hard_scripted_lookahead_driver_seed42.json",
+  "run_sha256": "sha256:92e8edab9f4099e884132c7a96c47b5165fa4663a3973e00eaaa9420ab88d63a",
+  "source": "3e8a060b5900755db27f899612a74a77427c853e",
+  "full_commit": "3e8a060b5900755db27f899612a74a77427c853e",
+  "repo": "jakesgordon/javascript-racer",
+  "license": "MIT (code; sprites from OutRun tutorial per upstream README)",
+  "determinism_hash": "sha256:2705b72d53eaf691c082654cab44fbbe688a6792bafc961216bd8e9ea85a663c",
+  "observed_hash": "sha256:2705b72d53eaf691c082654cab44fbbe688a6792bafc961216bd8e9ea85a663c",
+  "movie_path": "gallery/race/race.mp4",
+  "video_sha256": "sha256:dd2af8f7abde7357a8fad4d5d82e336a56a149da6e30fab3bedfa86c01f5b165",
+  "video_bytes": 4749663,
+  "frames": 1285,
+  "fps": 10,
+  "duration_s": 128.5,
+  "width": 640,
+  "height": 480,
+  "dimensions": [
+    640,
+    480
+  ],
+  "native_dimensions": [
+    1024,
+    768
+  ],
+  "native_hz": 60,
+  "total_ticks": 7708,
+  "stride": 6,
+  "first_tick": 4,
+  "last_tick": 7708,
+  "text": "原版 1024×768 JavaScript Racer v4.final.html 画布（Lanczos 缩放至 640×480 以控制体积）与原版背景/车辆精灵，60 Hz 每 6 步采样 1 帧共 1285 帧（10 fps，128.50 秒，第 4–7708 步）。完整跑完 6,705 段赛道（1,341,000 单位），单圈用时 127.55 秒（未达 116 秒零偏离零碰撞硬门槛）。",
+  "timing": "Native 60 Hz (7708 ticks), stride 6 -> 10 fps (1285 frames). Frame i (0-based) shows post-input tick 4 + 6*i at PTS i/10 s; final frame is tick 7708.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1285,
+  "total_frame_pairs": 1285,
+  "png_stream_sha256": "sha256:a6bc03c7a5b79637addf51baf746afad2297f6f2a0f262a1de0166ac46c9f37f",
+  "per_frame_hashes_sha256": "sha256:8ee716dcc622e27a21808fbf9eafab13dcaa1b7e6de519077084d7e9c25cbe71",
+  "unique_pre_encode_frames": 1285,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 4,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:d2ba33c8b572f60b59a51cd1c31b842c3ef058c991bb268c2b3f937dde3cac68"
+    },
+    {
+      "frame_index": 257,
+      "tick": 1546,
+      "pts_s": 25.7,
+      "pre_encode_png_sha256": "sha256:871a32b2e0408fb59a9098a99df0467c2f1d47dd49e6b79613b6b6c423bf472a"
+    },
+    {
+      "frame_index": 514,
+      "tick": 3088,
+      "pts_s": 51.4,
+      "pre_encode_png_sha256": "sha256:4cf3e0c9f80e95b25c084933de2c1f7f0aa5711780a60480562fdb08517bc322"
+    },
+    {
+      "frame_index": 771,
+      "tick": 4630,
+      "pts_s": 77.1,
+      "pre_encode_png_sha256": "sha256:706426c709d58d14f5dd3e5ccc46c0c709a66283fbfdf431361e53f0e7e3dcd3"
+    },
+    {
+      "frame_index": 1028,
+      "tick": 6172,
+      "pts_s": 102.8,
+      "pre_encode_png_sha256": "sha256:23530aa27efb8c1a1c78ebb478df7ea1d57ddd55294629513b62bb6661f3fc14"
+    },
+    {
+      "frame_index": 1284,
+      "tick": 7708,
+      "pts_s": 128.4,
+      "pre_encode_png_sha256": "sha256:9fdbc359689d1199e9de5b58bf9115f08b5768720ca3d9953f4415e89350223f"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 14369
+      },
+      {
+        "type": "free",
+        "offset": 14401,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 14409,
+        "size": 4735254
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 640,
+      "height": 480,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 22,
+      "r_frame_rate": "10/1",
+      "avg_frame_rate": "10/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 7710000,
+      "duration": "128.500000",
+      "nb_frames": "1285"
+    },
+    "audio_streams": 0,
+    "frames": 1285,
+    "fps": 10.0,
+    "duration_s": 128.5,
+    "strict_decode_ok": true,
+    "bytes": 4749663
+  },
+  "renderer": "Original unmodified jakesgordon/javascript-racer v4.final.html, common.js, images/background.png and images/sprites.png rendered on native 1024x768 Canvas2D and Lanczos-scaled to 640x480 for compact MP4 encoding in offline headless Chromium.",
+  "limitations": "Offline silent replay via Playwright route interception (zero HTTP servers, zero external network requests, audio aborted). Captures native 1024x768 canvas only (excluding outer HTML HUD controls) and scales to 640x480 during H.264 encode to stay under the 5 MB target; non-sampled ticks advance 2 Math.random() calls matching original Render.player bounce RNG.",
+  "summary": {
+    "frame": 7708,
+    "lapCount": 2,
+    "lastLapTime": 127.55,
+    "cumulativeDistance": 1341970.129964,
+    "offRoadFrames": 153,
+    "carCollisionFrames": 8,
+    "spriteCollisionFrames": 0
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 1024,
+      "height": 768,
+      "native_width": 1024,
+      "native_height": 768,
+      "observed_hash": "sha256:2705b72d53eaf691c082654cab44fbbe688a6792bafc961216bd8e9ea85a663c",
+      "frames": 1285,
+      "fps": 10,
+      "first_tick": 4,
+      "last_tick": 7708,
+      "png_stream_sha256": "sha256:a6bc03c7a5b79637addf51baf746afad2297f6f2a0f262a1de0166ac46c9f37f",
+      "per_frame_hashes_sha256": "sha256:8ee716dcc622e27a21808fbf9eafab13dcaa1b7e6de519077084d7e9c25cbe71",
+      "unique_pre_encode_frames": 1285,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/race/pass0-race.mp4",
+      "mp4_bytes": 4749663,
+      "mp4_sha256": "sha256:dd2af8f7abde7357a8fad4d5d82e336a56a149da6e30fab3bedfa86c01f5b165",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "10",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-vf",
+        "scale=640:480:flags=lanczos",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "slow",
+        "-crf",
+        "35",
+        "-g",
+        "20",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/race/pass0-race.mp4"
+      ],
+      "elapsed_s": 20.61,
+      "blocked_requests": [
+        "https://otb-local.test/music/racer.mp3",
+        "https://otb-local.test/music/racer.ogg"
+      ],
+      "page_errors": [],
+      "console_warnings": [
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "summary": {
+        "frame": 7708,
+        "lapCount": 2,
+        "lastLapTime": 127.55,
+        "cumulativeDistance": 1341970.129964,
+        "offRoadFrames": 153,
+        "carCollisionFrames": 8,
+        "spriteCollisionFrames": 0
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 1024,
+      "height": 768,
+      "native_width": 1024,
+      "native_height": 768,
+      "observed_hash": "sha256:2705b72d53eaf691c082654cab44fbbe688a6792bafc961216bd8e9ea85a663c",
+      "frames": 1285,
+      "fps": 10,
+      "first_tick": 4,
+      "last_tick": 7708,
+      "png_stream_sha256": "sha256:a6bc03c7a5b79637addf51baf746afad2297f6f2a0f262a1de0166ac46c9f37f",
+      "per_frame_hashes_sha256": "sha256:8ee716dcc622e27a21808fbf9eafab13dcaa1b7e6de519077084d7e9c25cbe71",
+      "unique_pre_encode_frames": 1285,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/race/pass1-race.mp4",
+      "mp4_bytes": 4749663,
+      "mp4_sha256": "sha256:dd2af8f7abde7357a8fad4d5d82e336a56a149da6e30fab3bedfa86c01f5b165",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "10",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-vf",
+        "scale=640:480:flags=lanczos",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "slow",
+        "-crf",
+        "35",
+        "-g",
+        "20",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/race/pass1-race.mp4"
+      ],
+      "elapsed_s": 21.03,
+      "blocked_requests": [
+        "https://otb-local.test/music/racer.mp3",
+        "https://otb-local.test/music/racer.ogg"
+      ],
+      "page_errors": [],
+      "console_warnings": [
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "summary": {
+        "frame": 7708,
+        "lapCount": 2,
+        "lastLapTime": 127.55,
+        "cumulativeDistance": 1341970.129964,
+        "offRoadFrames": 153,
+        "carCollisionFrames": 8,
+        "spriteCollisionFrames": 0
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

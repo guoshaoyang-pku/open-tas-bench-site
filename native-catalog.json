@@ -620,7 +620,16 @@
       "path": "gallery/race/origin.json",
       "sha256": "sha256:ee08093caea3c1a6fab67a12716b69679ec9037e9ba9353a976bb5422cf9235f"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/race/race.mp4",
+      "sha256": "sha256:dd2af8f7abde7357a8fad4d5d82e336a56a149da6e30fab3bedfa86c01f5b165",
+      "frames": 1285,
+      "text": "原版 1024×768 JavaScript Racer v4.final.html 画布（Lanczos 缩放至 640×480 以控制体积）与原版背景/车辆精灵，60 Hz 每 6 步采样 1 帧共 1285 帧（10 fps，128.50 秒，第 4–7708 步）。完整跑完 6,705 段赛道（1,341,000 单位），单圈用时 127.55 秒（未达 116 秒零偏离零碰撞硬门槛）。",
+      "proof": {
+        "path": "gallery/race/movie-proof.json",
+        "sha256": "sha256:a3e08d9fedbbbfe1041f1928b8b2e6a1ff6d43b9158a07051bd6c591490c6558"
+      }
+    }
   },
   {
     "id": "underrun",
@@ -1714,7 +1723,16 @@
       "path": "gallery/platform-pillage/origin.json",
       "sha256": "sha256:dcc2079ec9c28c0ce82005709f60b58a0a5b9ba12bf04d39c2025d2faf881b50"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/platform-pillage/platform-pillage.mp4",
+      "sha256": "sha256:bcb7db824d78f9275d67cb0c6e3290133b748226713a280efe444d80c90a92a2",
+      "frames": 424,
+      "text": "原版 816×480 HTML5 Canvas 客户端（含 19 张原版分层背景与角色精灵，60 Hz 每 2 步采样 1 帧共 424 帧，30 fps，14.13 秒，第 2–848 步）。零死亡收集翅膀（+800）与金十字架（+10,000），总分 10,800，第 848 步抵达右侧出口通关。",
+      "proof": {
+        "path": "gallery/platform-pillage/movie-proof.json",
+        "sha256": "sha256:77eb84cec8b456b632a4d05c563b92f2adef00c4b659ad00922777d4df59db35"
+      }
+    },
     "frames": [
       {
         "n": 1,
@@ -7205,7 +7223,17 @@
         "sha256": "sha256:6af56b4df91f6c9e31a1bd69b2df49f38fc659495a3db69a301fc1ae7f41c8ca",
         "text": "触碰右侧蓝旗，剩余时间显示 17 秒"
       }
-    ]
+    ],
+    "movie": {
+      "path": "gallery/key-quest/key-quest.mp4",
+      "sha256": "sha256:805273d4219df1a62aa4875564fa22a0cef88f3d4af0919925474520b075b1a9",
+      "frames": 207,
+      "text": "原版 960×540 Ludra captureFrames 浏览器渲染器（含全部 7 个脚本与 8 张 SVG 素材，60 Hz 逐帧采集共 207 帧，60 fps，3.45 秒，第 1–207 步）。借弹簧板高台取钥匙、开锁门、踩踏史莱姆得分 1，第 207 步触达终旗通关。",
+      "proof": {
+        "path": "gallery/key-quest/movie-proof.json",
+        "sha256": "sha256:8ac9b9abfa5cae593465a130710da60b9556aa2ec77426da47e037b049e7a948"
+      }
+    }
   },
   {
     "id": "small-flame",
@@ -7299,7 +7327,17 @@
         "sha256": "sha256:94b8a01f1e7a1c8a23d5b7cbd27cb1d48a1b5b5fcec617e626a59637c56102b7",
         "text": "到达 240 米，仍在奔跑，最终得分 820"
       }
-    ]
+    ],
+    "movie": {
+      "path": "gallery/rump-and-jun/rump-and-jun.mp4",
+      "sha256": "sha256:9d58ded47af743e31e52ea7f2665afb3f13add4fd1e7694f2651c673b8b585d6",
+      "frames": 1800,
+      "text": "原版 480×270 像素画布整数 2× 放大至 960×540（原版 Game.update 与 renderer.js 像素字体/精灵，震屏独立定种），60 Hz 每 2 步采样 1 帧共 1800 帧（30 fps，60.00 秒，第 2–3600 步）。零死亡无失误跑完 3,600 步（240 米、33 枚金币、踩敌 250 分），总分 820。",
+      "proof": {
+        "path": "gallery/rump-and-jun/movie-proof.json",
+        "sha256": "sha256:ee01f923f74f8f5c8eba21d1553ab1b0d3032eedd22a58b277d14c0b8073603a"
+      }
+    }
   },
   {
     "id": "retro-3d-example",
@@ -7341,7 +7379,17 @@
         "sha256": "sha256:80ed11b8eb35510dacb36d8342ae712ee34dd3f7491204c5e838049eaadd4e01",
         "text": "收下第十一枚并落在右侧塔顶，首次满足终点条件"
       }
-    ]
+    ],
+    "movie": {
+      "path": "gallery/retro-3d-example/retro-3d-example.mp4",
+      "sha256": "sha256:c4d4cb300095ae09004d40b2c45d26f1c22e1d9a07b276678fac76b7bd77e3a7",
+      "frames": 243,
+      "text": "原版 128×72 软件 3D 画布整数 4× 像素放大至 512×288（按榜单配置设出生点并追加 5 枚金币，未加载编辑器），60 Hz 每 2 步采样 1 帧共 243 帧（30 fps，8.10 秒，第 1–485 步）。收集 11/12 枚金币，零坠落，第 485 步登顶通关，得分 1,600。",
+      "proof": {
+        "path": "gallery/retro-3d-example/movie-proof.json",
+        "sha256": "sha256:055ed33efe2e4879f7c391729ea26a6ff50d1f4db94643c8f305eb52f39eef18"
+      }
+    }
   },
   {
     "id": "pocket-peak",
@@ -10280,7 +10328,17 @@
       "path": "gallery/iioengine-platformer/origin.json",
       "sha256": "sha256:1c14908ae9a7af392c367218277850306e3995538d1fdfef19ca6496be3d111a"
     },
-    "poster": 1
+    "poster": 1,
+    "movie": {
+      "path": "gallery/iioengine-platformer/iioengine-platformer.mp4",
+      "sha256": "sha256:6fbf1d20aa92519f3a08829d3c1df75bb28bee67475934bda76ccd1a505c3682",
+      "frames": 313,
+      "text": "原版 960×540 iioEngine Platformer 演示场景（demo.ts 配榜单核心 iio.js，60 Hz 每 2 步采样 1 帧共 313 帧，30 fps，10.43 秒，第 2–626 步）。零失足收集 6/15 枚金币，第 626 步触达终点旗杆通关（总分 7,174），末帧呈现原版通关提示。",
+      "proof": {
+        "path": "gallery/iioengine-platformer/movie-proof.json",
+        "sha256": "sha256:1250337fcd5ecbce8450a596283eda3b6aa02a9cae3a3c669779231a412fdc49"
+      }
+    }
   },
   {
     "id": "gh-arcade-glide",

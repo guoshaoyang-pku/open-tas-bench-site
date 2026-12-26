@@ -1,0 +1,292 @@
+{
+  "id": "platform-pillage",
+  "game_id": "ext_js_html5_platformer",
+  "run_file": "submissions/runs/ext_js_html5_platformer_tas_physics_waypoint_tas_seed42.json",
+  "run_sha256": "sha256:e933c1ae92dd6ee615a42d6793c967f01a2cbc7c75911c9036da906f4c213289",
+  "source": "4053301fe54fdf77f274f55140eb6ae000ab9037",
+  "full_commit": "4053301fe54fdf77f274f55140eb6ae000ab9037",
+  "repo": "ZeroDayArcade/HTML5_Platformer",
+  "license": "MIT",
+  "determinism_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+  "observed_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+  "movie_path": "gallery/platform-pillage/platform-pillage.mp4",
+  "video_sha256": "sha256:bcb7db824d78f9275d67cb0c6e3290133b748226713a280efe444d80c90a92a2",
+  "video_bytes": 1059067,
+  "frames": 424,
+  "fps": 30,
+  "duration_s": 14.133333,
+  "width": 816,
+  "height": 480,
+  "dimensions": [
+    816,
+    480
+  ],
+  "native_dimensions": [
+    816,
+    480
+  ],
+  "native_hz": 60,
+  "total_ticks": 848,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 848,
+  "text": "原版 816×480 HTML5 Canvas 客户端（含 19 张原版分层背景与角色精灵，60 Hz 每 2 步采样 1 帧共 424 帧，30 fps，14.13 秒，第 2–848 步）。零死亡收集翅膀（+800）与金十字架（+10,000），总分 10,800，第 848 步抵达右侧出口通关。",
+  "timing": "Native 60 Hz (848 ticks), stride 2 -> 30 fps (424 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 848.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 424,
+  "total_frame_pairs": 424,
+  "png_stream_sha256": "sha256:69848e25537ebfd860ff452b878f1b354ea423f63379ef8d86b7489ecdde6214",
+  "per_frame_hashes_sha256": "sha256:d0c7541a08551e2d7fc30636a54d7587750da3510b5db6057c063692507524db",
+  "unique_pre_encode_frames": 424,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:69a268cf36d26f37e5e07e4433c2325743d1fdb89fa71bb1185756bc60539696"
+    },
+    {
+      "frame_index": 84,
+      "tick": 170,
+      "pts_s": 2.8,
+      "pre_encode_png_sha256": "sha256:108aed71fcbb98318b914b79a42a98fd901cedf96e62c35e1975b824e3261631"
+    },
+    {
+      "frame_index": 169,
+      "tick": 340,
+      "pts_s": 5.633333,
+      "pre_encode_png_sha256": "sha256:8326f1bb05fc45b13e091f1d0d459022343c3b2f09abe80c0f4024ade4a52ea6"
+    },
+    {
+      "frame_index": 254,
+      "tick": 510,
+      "pts_s": 8.466667,
+      "pre_encode_png_sha256": "sha256:fc6cf06a1c4ec634181e41a7354bcf5a2e8ad06de134d673ef36bdef9bb47bff"
+    },
+    {
+      "frame_index": 339,
+      "tick": 680,
+      "pts_s": 11.3,
+      "pre_encode_png_sha256": "sha256:d3e7ff8ffd2c99c2ebf6134715c8e63d63d322136d7be7f9c4ed37f1fe9da786"
+    },
+    {
+      "frame_index": 423,
+      "tick": 848,
+      "pts_s": 14.1,
+      "pre_encode_png_sha256": "sha256:26c6ec6e657c700ab9be5df2d75deb2289f56f38e5b13481c59a784f0f2fcabc"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 5485
+      },
+      {
+        "type": "free",
+        "offset": 5517,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 5525,
+        "size": 1053542
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 816,
+      "height": 480,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 848000,
+      "duration": "14.133333",
+      "nb_frames": "424"
+    },
+    "audio_streams": 0,
+    "frames": 424,
+    "fps": 30.0,
+    "duration_s": 14.133333,
+    "strict_decode_ok": true,
+    "bytes": 1059067
+  },
+  "renderer": "Original unmodified ZeroDayArcade/HTML5_Platformer index.html, main.js (gameLoop + score HUD), and 19 local PNG sprites/parallax layers at native 816x480 in offline headless Chromium.",
+  "limitations": "Offline silent replay via Playwright route interception (zero HTTP servers, zero external network requests, audio aborted). Local Chromium font rasterization for Luminari/fantasy HUD may differ slightly from prior captures.",
+  "summary": {
+    "ticks": 848,
+    "points": 10800,
+    "wingsTick": 604,
+    "crossTick": 765,
+    "solved": true,
+    "demoComplete": true,
+    "gameOver": false
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "width": 816,
+      "height": 480,
+      "native_width": 816,
+      "native_height": 480,
+      "observed_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+      "frames": 424,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 848,
+      "png_stream_sha256": "sha256:69848e25537ebfd860ff452b878f1b354ea423f63379ef8d86b7489ecdde6214",
+      "per_frame_hashes_sha256": "sha256:d0c7541a08551e2d7fc30636a54d7587750da3510b5db6057c063692507524db",
+      "unique_pre_encode_frames": 424,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/platform-pillage/pass0-platform-pillage.mp4",
+      "mp4_bytes": 1059067,
+      "mp4_sha256": "sha256:bcb7db824d78f9275d67cb0c6e3290133b748226713a280efe444d80c90a92a2",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/platform-pillage/pass0-platform-pillage.mp4"
+      ],
+      "elapsed_s": 3.85,
+      "blocked_requests": [
+        "https://otb-local.test/assets/moonlight.mp3"
+      ],
+      "page_errors": [],
+      "console_warnings": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "summary": {
+        "ticks": 848,
+        "points": 10800,
+        "wingsTick": 604,
+        "crossTick": 765,
+        "solved": true,
+        "demoComplete": true,
+        "gameOver": false
+      }
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "width": 816,
+      "height": 480,
+      "native_width": 816,
+      "native_height": 480,
+      "observed_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+      "frames": 424,
+      "fps": 30,
+      "first_tick": 2,
+      "last_tick": 848,
+      "png_stream_sha256": "sha256:69848e25537ebfd860ff452b878f1b354ea423f63379ef8d86b7489ecdde6214",
+      "per_frame_hashes_sha256": "sha256:d0c7541a08551e2d7fc30636a54d7587750da3510b5db6057c063692507524db",
+      "unique_pre_encode_frames": 424,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/platform-pillage/pass1-platform-pillage.mp4",
+      "mp4_bytes": 1059067,
+      "mp4_sha256": "sha256:bcb7db824d78f9275d67cb0c6e3290133b748226713a280efe444d80c90a92a2",
+      "ffargs": [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-nostdin",
+        "-threads",
+        "1",
+        "-filter_threads",
+        "1",
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-framerate",
+        "30",
+        "-i",
+        "pipe:0",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-threads",
+        "1",
+        "-preset",
+        "medium",
+        "-crf",
+        "20",
+        "-g",
+        "60",
+        "-x264-params",
+        "threads=1:lookahead_threads=1",
+        "-movflags",
+        "+faststart",
+        "-video_track_timescale",
+        "60000",
+        "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_racing_platform_clone/work/platform-pillage/pass1-platform-pillage.mp4"
+      ],
+      "elapsed_s": 3.99,
+      "blocked_requests": [
+        "https://otb-local.test/assets/moonlight.mp3"
+      ],
+      "page_errors": [],
+      "console_warnings": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "summary": {
+        "ticks": 848,
+        "points": 10800,
+        "wingsTick": 604,
+        "crossTick": 765,
+        "solved": true,
+        "demoComplete": true,
+        "gameOver": false
+      }
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}
