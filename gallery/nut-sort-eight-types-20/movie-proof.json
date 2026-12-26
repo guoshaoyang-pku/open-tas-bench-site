@@ -1,0 +1,69 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "nut-sort-eight-types-20",
+  "game_id": "ext_js_nut_sort",
+  "run_file": "submissions/runs/ext_js_nut_sort_level_20_tas_astar_optimal_par.json",
+  "run_sha256": "sha256:e32eaaa49f7c551a220e216456a5f1b7f87874b722e8300b6dc76e1d43b26c56",
+  "determinism_hash": "sha256:73189a4ac8e6cfca10e930d20d998ccfc4e90dc09038b61609c612ca47f30ce7",
+  "observed_hash": "sha256:73189a4ac8e6cfca10e930d20d998ccfc4e90dc09038b61609c612ca47f30ce7",
+  "actions_sha256": "sha256:a9744ab5d410a5b10cc276289f12f6c0f446f8d4029996ba81354dfe9c109395",
+  "basis": "replay",
+  "upstream": {
+    "repo": "ZoliQua/Nut-Sort-Game",
+    "commit": "38ca065acb76871b845e863bbace7a51dbdec50f",
+    "nutboard_tsx_sha256": "sha256:113b99ac2cedcd40da56a9c3eb3fdddcc473046d6482b348cdc52c74fdca7ffe",
+    "game_ts_sha256": "sha256:9fa326c9f2e852e04e2a4325fa3894e0b2502ad0d0e54764658d0656d57f7c82",
+    "bundle_sha256": "sha256:e8b931b97140f9a2a56b9773799704067bae203e53ed95fc106479b288e578e1"
+  },
+  "capture": {
+    "renderer": "Unmodified ZoliQua/Nut-Sort-Game src/components/NutBoard.tsx (glass look, reduced motion) + advanceGame bundled offline via cached esbuild/react/react-dom and captured in muted headless Chromium via page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "unique_frames": 31,
+    "hold_repeats": 6,
+    "total_frames": 37,
+    "fps": 3
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:049509b3519bd6cfaf64f423c53b478d04c75e3299dd5076d28e2c3d537b61c4",
+    "round2_manifest_sha256": "sha256:049509b3519bd6cfaf64f423c53b478d04c75e3299dd5076d28e2c3d537b61c4"
+  },
+  "video": {
+    "path": "gallery/nut-sort-eight-types-20/nut-sort-eight-types-20.mp4",
+    "sha256": "sha256:b811f4ff4e677f5a02fdccec7e857e78d81285568f3fb603e59e5b8fedb7d112",
+    "bytes": 355194,
+    "frames": 37,
+    "fps": 3.0,
+    "duration_s": 12.333,
+    "width": 1080,
+    "height": 768,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1280,
+      "mdat": 1288
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 768,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "3/1",
+        "duration": "12.333333",
+        "nb_frames": "37"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

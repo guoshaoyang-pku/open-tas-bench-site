@@ -1,0 +1,92 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "colour-chained-overflow-14",
+  "game_id": "ext-ps-hard-v4-color-chained",
+  "run_file": "submissions/runs/ext_puzzlescript_hard_v4_color_chained_l14_baseline.json",
+  "run_sha256": "sha256:5ec76b0e72854856635e147d714f6b83305c0c7538adb57dd6a2b44b892aa343",
+  "determinism_hash": "sha256:820e4cebee5594e961ff3579dee08bb2f59eb7cf5f31458f63053f46f16dca4a",
+  "observed_hash": "sha256:820e4cebee5594e961ff3579dee08bb2f59eb7cf5f31458f63053f46f16dca4a",
+  "final_state_hash": "sha256:e6c5a74a12a7e9ae4ff28bee73982b90ea6256699cc88734588e492700e5af3d",
+  "basis": "replay",
+  "upstream": {
+    "repo": "increpare/PuzzleScript",
+    "commit": "8abf7da0ba8a5d183751933387fb23f2be890999",
+    "demo_file": "src/demo/color chained.txt",
+    "demo_sha256": "sha256:97dabd7df4fbc667aca4cee062bba3fe5bc088e07935f692b2657d861c82b93e",
+    "graphics_js_sha256": "sha256:9db8f8191ffa5af16b3e082d1c4bacf10a91ab2d76652863a165221510541ec7",
+    "engine_js_sha256": "sha256:ec86cc467b953e259c923a1cd1a9aa443d4fe2506d3bf2f2bf7c05a4c17b2fd9",
+    "play_html_sha256": "sha256:dab07e9b6b500c4c9115e987fb76a72f6040e1a6f243e93b9b3f7c573dd0c683"
+  },
+  "capture": {
+    "renderer": "Unmodified increpare/PuzzleScript play.html + src/js/graphics.js (Canvas2D) in muted offline headless Chromium via Playwright page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "blocked_external_requests": [],
+    "page_errors": [],
+    "board": [
+      10,
+      10
+    ],
+    "screen": [
+      10,
+      10
+    ],
+    "cell_size": [
+      80,
+      80
+    ],
+    "canvas_dim": [
+      800,
+      800
+    ],
+    "moves_taken": 40,
+    "won": false,
+    "unique_frames": 41,
+    "hold_repeats": 7,
+    "total_frames": 48,
+    "fps": 4,
+    "capture_again_steps": false
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:36a98c8ac3d9be81f0ea7151be19b63e31d9175b68ddf05e9f6ae4d9687a03a1",
+    "round2_manifest_sha256": "sha256:36a98c8ac3d9be81f0ea7151be19b63e31d9175b68ddf05e9f6ae4d9687a03a1"
+  },
+  "video": {
+    "path": "gallery/colour-chained-overflow-14/colour-chained-overflow-14.mp4",
+    "sha256": "sha256:dfafc23b676c5e853090ce4a051c24089bbb71d27a756fa713f54d4e251bf848",
+    "bytes": 28960,
+    "frames": 48,
+    "fps": 4.0,
+    "duration_s": 12.0,
+    "width": 800,
+    "height": 800,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1258,
+      "mdat": 1266
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 800,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "4/1",
+        "duration": "12.000000",
+        "nb_frames": "48"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

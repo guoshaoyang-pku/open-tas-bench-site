@@ -1,0 +1,92 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "industry-sokoban-basic",
+  "game_id": "ext-puzzlescript-sokoban-basic",
+  "run_file": "submissions/runs/ext_puzzlescript_sokoban_basic_bfs_optimal.json",
+  "run_sha256": "sha256:c701bc6811236f1b95bdf199e2f4fe02601416edb61a2ca475877b10b989fa72",
+  "determinism_hash": "sha256:ba323c81fbc953f34ba847b37e97a4a49e621b609b76215c76dfc8ee7729dafd",
+  "observed_hash": "sha256:ba323c81fbc953f34ba847b37e97a4a49e621b609b76215c76dfc8ee7729dafd",
+  "final_state_hash": "sha256:19e50c9353edfc1fef852a8ebf6ec8f5bcc39a487f1aba876835eb7054bf2caa",
+  "basis": "replay",
+  "upstream": {
+    "repo": "increpare/PuzzleScript",
+    "commit": "8abf7da0ba8a5d183751933387fb23f2be890999",
+    "demo_file": "src/demo/sokoban_basic.txt",
+    "demo_sha256": "sha256:c389821b95fadf1d764e63c7592c1888cff9d214951db08bd9b7f52661c3faa8",
+    "graphics_js_sha256": "sha256:9db8f8191ffa5af16b3e082d1c4bacf10a91ab2d76652863a165221510541ec7",
+    "engine_js_sha256": "sha256:ec86cc467b953e259c923a1cd1a9aa443d4fe2506d3bf2f2bf7c05a4c17b2fd9",
+    "play_html_sha256": "sha256:dab07e9b6b500c4c9115e987fb76a72f6040e1a6f243e93b9b3f7c573dd0c683"
+  },
+  "capture": {
+    "renderer": "Unmodified increpare/PuzzleScript play.html + src/js/graphics.js (Canvas2D) in muted offline headless Chromium via Playwright page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "blocked_external_requests": [],
+    "page_errors": [],
+    "board": [
+      6,
+      7
+    ],
+    "screen": [
+      6,
+      7
+    ],
+    "cell_size": [
+      120,
+      120
+    ],
+    "canvas_dim": [
+      720,
+      840
+    ],
+    "moves_taken": 33,
+    "won": true,
+    "unique_frames": 34,
+    "hold_repeats": 6,
+    "total_frames": 40,
+    "fps": 3,
+    "capture_again_steps": false
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:dc8cf8c7057fcb097da3d888728be84cf35b19d5e4e289cae903632b4aa35a64",
+    "round2_manifest_sha256": "sha256:dc8cf8c7057fcb097da3d888728be84cf35b19d5e4e289cae903632b4aa35a64"
+  },
+  "video": {
+    "path": "gallery/industry-sokoban-basic/industry-sokoban-basic.mp4",
+    "sha256": "sha256:024f2a5a3cb8f3c920efcd9b12d1f5f3912b405f155660b963301f0d31f86e04",
+    "bytes": 24325,
+    "frames": 40,
+    "fps": 3.0,
+    "duration_s": 13.333,
+    "width": 720,
+    "height": 840,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1203,
+      "mdat": 1211
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 840,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "3/1",
+        "duration": "13.333333",
+        "nb_frames": "40"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

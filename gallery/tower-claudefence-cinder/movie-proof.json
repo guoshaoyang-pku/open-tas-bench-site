@@ -1,0 +1,82 @@
+{
+  "id": "tower-claudefence-cinder",
+  "game_id": "ext_js_towerclaudefence",
+  "run_file": "submissions/runs/ext_js_towerclaudefence_cinder_forge_normal_tas_threat_earlycall.json",
+  "run_sha256": "sha256:e86f3dfd430030a391c2f8362a6491041cebbf6b0e970c6f26eebca4d7bfd374",
+  "determinism_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+  "observed_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+  "upstream_repo": "https://github.com/petsto/towerclaudefence",
+  "pinned_commit": "c023de1196ed0670d6b1b1b92bf42c91eb8d3848",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_threejs",
+  "renderer": "Unmodified createRenderer / createFx / createHud (Three.js 0.186.1 WebGL2 + DOM HUD, 1280x800)",
+  "viewport": [
+    1280,
+    800
+  ],
+  "stride_ticks": 40,
+  "source_frames": 515,
+  "opening_hold_frames": 12,
+  "ending_hold_frames": 36,
+  "sim_summary": {
+    "ticks": 20554,
+    "status": "victory",
+    "wave_index": 17,
+    "wave_count": 18,
+    "lives": 20,
+    "cash": 764,
+    "kills": 294,
+    "leaks": 0,
+    "towers_built": 25,
+    "upgrades_done": 7,
+    "powers_used": 13
+  },
+  "dual_pass": {
+    "frame_count": 515,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:fca8e4b3aab4ee380d0eb3ec3fc29ba883f94e66a94269404c439538fc79d828",
+    "first_frame_sha256": "sha256:70b80cc015359f33fa23be0993e20558979e75234fb3ca61d0033f2626968c0c",
+    "mid_frame_sha256": "sha256:bbd33b7a6a8caa5a1ffb363810505714d92d5f2ba8cd7c4c2d37c2ff4961acfe",
+    "last_frame_sha256": "sha256:65aa9d6cfb2aba2bdd145888b10fa8e4143ece3dafac516b60fd59df6a31a4b1",
+    "encoded_frame_count": 563
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 3,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 3,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 3738053,
+    "frames": 563,
+    "fps": 24.0,
+    "duration_s": 23.458333,
+    "width": 1280,
+    "height": 800,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:e80e2351482952ae48aa79731033b9c39a7afb19dfe9c2e808dc22f81c88d177",
+    "crf": 20,
+    "path": "gallery/tower-claudefence-cinder/tower-claudefence-cinder.mp4",
+    "source_dimensions": [
+      1280,
+      800
+    ]
+  },
+  "qc_frames": [
+    "work/qc_frames/tower-claudefence-cinder/start.png",
+    "work/qc_frames/tower-claudefence-cinder/mid.png",
+    "work/qc_frames/tower-claudefence-cinder/end.png"
+  ],
+  "movie_text": "24 fps（16 倍速覆盖原 60 Hz Cinder Forge 18 波全程 20,554 步，每 40 步实录 1 帧并完整包含第 0 步开局布防至第 20,554 步全清胜利结算弹窗），原版 Three.js 0.186.1 战场渲染（createRenderer / createFx / createHud）、1280×800 完整上下 HUD 与电弧塔/震荡地雷/轨道光束特效，20 点生命全保、余额 764、得分 292,250。起手定格 12 帧（0.50 秒）、胜利结算定格 36 帧（1.50 秒），总计 563 帧（23.46 秒），无音轨。两轮独立离线无头 Chromium 实跑编码前帧逐字节一致且精确匹配榜单哈希。"
+}

@@ -1,0 +1,77 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "tatham-twiddle",
+  "game_id": "tatham-twiddle",
+  "run_file": "submissions/runs/ext_tatham_hard_v4_twiddle_lightweight_50ms.json",
+  "run_sha256": "sha256:73645c7518c867d3424b5b47bfd683a4a6d548949706736e0fa295907f7bae29",
+  "determinism_hash": "sha256:23953473ff6687c4292f0a86b395627647555b9d19fc5cef6e8d5f011ffc8913",
+  "observed_hash": "sha256:23953473ff6687c4292f0a86b395627647555b9d19fc5cef6e8d5f011ffc8913",
+  "basis": "replay",
+  "basis_disclosure": "basis=\"replay\": full 64-step lightweight_budget_agent:64step_50ms elementary move trajectory replayed step-by-step through unmodified C execute_move + redraw.",
+  "upstream": {
+    "repo": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game_c": "twiddle.c",
+    "game_c_sha256": "sha256:046be651dbe78739029a5d06e7c31c6edc28d3f7e0fc1cbb06137cff86a049b9",
+    "drawing_c_sha256": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+    "osx_m_sha256": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+    "osx_drawing_section_sha256": "sha256:c1a420f4da4193b87145ad480d0823a34ba68257ea2930c8d4ec2a0685629d17"
+  },
+  "capture": {
+    "renderer": "Unmodified ghewgill/puzzles twiddle.c + drawing.c + osx.m osx_drawing compiled natively with clang -framework Cocoa onto offscreen NSBitmapImageRep (zero GUI windows, zero network, zero audio)",
+    "params": "5x5n3",
+    "seed": 42,
+    "tile_size": 152,
+    "mode": "MOVES",
+    "unique_boards": 65,
+    "total_frames": 72,
+    "hold_repeats": 7,
+    "fps": 4,
+    "existing_gallery_stills_comparison": {
+      "checked": 9,
+      "rgb_exact": 9
+    }
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_subprocesses": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:f195713b911734310fbcfadefca79ffcf974ea7e7809c0035fa25d974791a835",
+    "round2_manifest_sha256": "sha256:f195713b911734310fbcfadefca79ffcf974ea7e7809c0035fa25d974791a835"
+  },
+  "video": {
+    "path": "gallery/tatham-twiddle/tatham-twiddle.mp4",
+    "sha256": "sha256:472664a5563011593bc5368edbf9216087a846182480f9a59bae3262df5e5d95",
+    "bytes": 122987,
+    "frames": 72,
+    "fps": 4.0,
+    "duration_s": 18.0,
+    "width": 912,
+    "height": 912,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1678,
+      "mdat": 1686
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 912,
+        "height": 912,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "4/1",
+        "duration": "18.000000",
+        "nb_frames": "72"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

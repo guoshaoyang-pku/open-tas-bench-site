@@ -1,0 +1,92 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "by-your-side-aisle-7",
+  "game_id": "ext-ps-hard-v10-byyourside",
+  "run_file": "submissions/runs/ext_puzzlescript_hard_v10_byyourside_l7_bfs_35k.json",
+  "run_sha256": "sha256:577c311367bdb3b383e365e8aae428996a17c8349acf619f0449d8801c00082a",
+  "determinism_hash": "sha256:38670c3a9289eb8cd4e530b556b0f81bf96bac82431aba2357939604fb0377eb",
+  "observed_hash": "sha256:38670c3a9289eb8cd4e530b556b0f81bf96bac82431aba2357939604fb0377eb",
+  "final_state_hash": "sha256:cfb183af268b405c6ef00581fff768953c2b778014620379ff40e3570b7c194b",
+  "basis": "replay",
+  "upstream": {
+    "repo": "increpare/PuzzleScript",
+    "commit": "8abf7da0ba8a5d183751933387fb23f2be890999",
+    "demo_file": "src/demo/byyourside.txt",
+    "demo_sha256": "sha256:0bd4f168a0efb8c3376b276d6695af796c4c07b6d7f1cd2453f072fc35d28e47",
+    "graphics_js_sha256": "sha256:9db8f8191ffa5af16b3e082d1c4bacf10a91ab2d76652863a165221510541ec7",
+    "engine_js_sha256": "sha256:ec86cc467b953e259c923a1cd1a9aa443d4fe2506d3bf2f2bf7c05a4c17b2fd9",
+    "play_html_sha256": "sha256:dab07e9b6b500c4c9115e987fb76a72f6040e1a6f243e93b9b3f7c573dd0c683"
+  },
+  "capture": {
+    "renderer": "Unmodified increpare/PuzzleScript play.html + src/js/graphics.js (Canvas2D) in muted offline headless Chromium via Playwright page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "blocked_external_requests": [],
+    "page_errors": [],
+    "board": [
+      20,
+      15
+    ],
+    "screen": [
+      20,
+      15
+    ],
+    "cell_size": [
+      40,
+      40
+    ],
+    "canvas_dim": [
+      800,
+      600
+    ],
+    "moves_taken": 16,
+    "won": true,
+    "unique_frames": 17,
+    "hold_repeats": 3,
+    "total_frames": 20,
+    "fps": 2,
+    "capture_again_steps": false
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:81ae685fe0da78ef43f8e7f97dce14bbcbf245ca273e261a7dbcd8772ffca29d",
+    "round2_manifest_sha256": "sha256:81ae685fe0da78ef43f8e7f97dce14bbcbf245ca273e261a7dbcd8772ffca29d"
+  },
+  "video": {
+    "path": "gallery/by-your-side-aisle-7/by-your-side-aisle-7.mp4",
+    "sha256": "sha256:b259e42f571efa722e2c1c6c1eaf9b6e7ee2bfcde6fd48cac920a0271859f05f",
+    "bytes": 34256,
+    "frames": 20,
+    "fps": 2.0,
+    "duration_s": 10.0,
+    "width": 800,
+    "height": 600,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1059,
+      "mdat": 1067
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 800,
+        "height": 600,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "2/1",
+        "duration": "10.000000",
+        "nb_frames": "20"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

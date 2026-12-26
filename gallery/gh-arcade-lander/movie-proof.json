@@ -1,0 +1,78 @@
+{
+  "id": "gh-arcade-lander",
+  "game_id": "ext_js_gh_arcade_lander",
+  "run_file": "submissions/runs/ext_js_gh_arcade_lander_tas_fuel_optimal_seed99.json",
+  "run_sha256": "sha256:0b0695ea56b2e78f3dfd46600985095988753cf4e9bf0db412bbbf776998dcd4",
+  "determinism_hash": "sha256:8dd8689379b7e99681d28af587ea92e66716af971affdf52d8b4dcb9642bb985",
+  "observed_hash": "sha256:8dd8689379b7e99681d28af587ea92e66716af971affdf52d8b4dcb9642bb985",
+  "upstream_repo": "https://github.com/TMHSDigital/GH-Arcade",
+  "pinned_commit": "e0d932011289e1b478438ef0c749c003030b0c38",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_phaser4",
+  "renderer": "Unmodified games/lander/scenes/GameScene.ts (Phaser 4.2.1 Canvas 800x600, local Press Start 2P font)",
+  "viewport": [
+    800,
+    600
+  ],
+  "stride_ticks": 2,
+  "source_frames": 251,
+  "opening_hold_frames": 15,
+  "ending_hold_frames": 45,
+  "sim_summary": {
+    "ticks": 499,
+    "score": 426,
+    "max_shadow_abs_error": 0,
+    "fuel_remaining": 63.2,
+    "outcome": {
+      "kind": "landed"
+    }
+  },
+  "dual_pass": {
+    "frame_count": 251,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:6a6d8cc187a903d045fd876a4ca7306dc2bb3ad0b30615030b8623f9d074ef1b",
+    "first_frame_sha256": "sha256:c7304c672ac87df860246661e34264a2393c07fac5a418b9e83e61fe01444946",
+    "mid_frame_sha256": "sha256:9c7133a2da1ebc6530d2009cb775113025d096f0e171730f01cfb3de2d1bfeca",
+    "last_frame_sha256": "sha256:9818a3c3f741a92f794c1a3400fd37f8b7a5f7a6737da0d00c674d464cfd24c8",
+    "encoded_frame_count": 311
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 4,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 4,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 163163,
+    "frames": 311,
+    "fps": 30.0,
+    "duration_s": 10.366667,
+    "width": 800,
+    "height": 600,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:4a71d6aee700ada10c443f1536948b3eac613551158147f05a59026e431da245",
+    "crf": 20,
+    "path": "gallery/gh-arcade-lander/gh-arcade-lander.mp4",
+    "source_dimensions": [
+      800,
+      600
+    ]
+  },
+  "qc_frames": [
+    "work/qc_frames/gh-arcade-lander/start.png",
+    "work/qc_frames/gh-arcade-lander/mid.png",
+    "work/qc_frames/gh-arcade-lander/end.png"
+  ],
+  "movie_text": "30 fps（1 倍速实时回放原 60 Hz 第三关逆风着陆全程 499 步，每 2 步实录 1 帧并完整包含第 0 步起飞与第 499 步软着陆结算面板），原生 800×600 Phaser 4 Canvas 霓虹矢量渲染、Press Start 2P 本地像素字体与风向/高度/倾角/燃料仪表，余油 63.2、得分 426。起手定格 15 帧（0.50 秒）、着陆结算定格 45 帧（1.50 秒），总计 311 帧（10.37 秒），无音轨。两轮独立离线无头 Chromium 实跑逐字节一致且精确匹配榜单哈希。"
+}

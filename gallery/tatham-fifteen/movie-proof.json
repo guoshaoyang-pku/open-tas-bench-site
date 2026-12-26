@@ -1,0 +1,77 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "tatham-fifteen",
+  "game_id": "tatham-fifteen",
+  "run_file": "submissions/runs/ext_tatham_hard_v4_fifteen_lightweight_50ms.json",
+  "run_sha256": "sha256:fd1068814d83f55370527a27baa0e506e1ebcae1131b11fa497c323273cf9cf7",
+  "determinism_hash": "sha256:9679add69279e75998181ae380986cddeb29ba4d2bdb693ae7efff3a05d2bd62",
+  "observed_hash": "sha256:9679add69279e75998181ae380986cddeb29ba4d2bdb693ae7efff3a05d2bd62",
+  "basis": "replay",
+  "basis_disclosure": "basis=\"replay\": full 64-step lightweight_budget_agent:64step_50ms elementary move trajectory replayed step-by-step through unmodified C execute_move + redraw.",
+  "upstream": {
+    "repo": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game_c": "fifteen.c",
+    "game_c_sha256": "sha256:c432e60d9b510959ca14bb73de245fc92b8d29e828cab71a4d40b83e56ad9584",
+    "drawing_c_sha256": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+    "osx_m_sha256": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+    "osx_drawing_section_sha256": "sha256:c1a420f4da4193b87145ad480d0823a34ba68257ea2930c8d4ec2a0685629d17"
+  },
+  "capture": {
+    "renderer": "Unmodified ghewgill/puzzles fifteen.c + drawing.c + osx.m osx_drawing compiled natively with clang -framework Cocoa onto offscreen NSBitmapImageRep (zero GUI windows, zero network, zero audio)",
+    "params": "6x6",
+    "seed": 42,
+    "tile_size": 132,
+    "mode": "MOVES",
+    "unique_boards": 65,
+    "total_frames": 72,
+    "hold_repeats": 7,
+    "fps": 4,
+    "existing_gallery_stills_comparison": {
+      "checked": 9,
+      "rgb_exact": 9
+    }
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_subprocesses": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:f9fc1ccd2239ad9dced43264979ed19f7b92c5482f4ddaf08cc7a7014d2c3d23",
+    "round2_manifest_sha256": "sha256:f9fc1ccd2239ad9dced43264979ed19f7b92c5482f4ddaf08cc7a7014d2c3d23"
+  },
+  "video": {
+    "path": "gallery/tatham-fifteen/tatham-fifteen.mp4",
+    "sha256": "sha256:12df9fad582e82f13713bc03f81c8dff9dc9ee8f3cdf39d27213f1e021312252",
+    "bytes": 82372,
+    "frames": 72,
+    "fps": 4.0,
+    "duration_s": 18.0,
+    "width": 924,
+    "height": 924,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1567,
+      "mdat": 1575
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 924,
+        "height": 924,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "4/1",
+        "duration": "18.000000",
+        "nb_frames": "72"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

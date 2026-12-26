@@ -1,0 +1,71 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "deadend-arrow-stones-11",
+  "game_id": "ext_js_dead_end",
+  "run_file": "submissions/runs/ext_js_dead_end_level_11_tas.json",
+  "run_sha256": "sha256:d1692ef394ccf27dba4724949b486ee146c3a28a33286475f038b5a6bcf37566",
+  "determinism_hash": "sha256:d845eb8c0ea6c4d7889cf2d0c20ac2a489d5321b6db12abd5d431613e986d97d",
+  "observed_hash": "sha256:d845eb8c0ea6c4d7889cf2d0c20ac2a489d5321b6db12abd5d431613e986d97d",
+  "state_sha256": "sha256:0f11829c5f3d78fa3fb0db309cbae1c751249fa23232aa34112f8fb47938d9a2",
+  "actions_sha256": "sha256:39888be19d1106a7329ba9b9165acd4567346147c0d296e150ed227034fa9af8",
+  "basis": "replay",
+  "upstream": {
+    "repo": "arfeo/DeadEnd",
+    "commit": "bfb53a0d294fda94f32f255a8978122cfcbd11d1",
+    "game_index_ts_sha256": "sha256:5927019fb4bad63584605b10efd7c94a0083a8b1eab53ef7bfccda097359950e",
+    "render_ts_sha256": "sha256:ca3663ac3b0b08814575caf7166a83902bbc673ff4e3691f9b379e2326e6a616",
+    "animations_ts_sha256": "sha256:fc0f281b78dd1f4686ba5329b6a35b969d8d920283252f88296c20601511c026",
+    "bundle_sha256": "sha256:7e132b0bbe803036a1fd9aeafc77476eaddea935ceeffc62adb5d5bed03d67c1"
+  },
+  "capture": {
+    "renderer": "Unmodified arfeo/DeadEnd Game(11) three stacked canvases bundled offline via esbuild and stepped via real keydown + animation callbacks in muted headless Chromium via page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "unique_frames": 42,
+    "hold_repeats": 6,
+    "total_frames": 48,
+    "fps": 4
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:beaf1244a6f065ed2fa8ecb88827446b6fc832f80fe92c76fa47d3adeb1dd44f",
+    "round2_manifest_sha256": "sha256:beaf1244a6f065ed2fa8ecb88827446b6fc832f80fe92c76fa47d3adeb1dd44f"
+  },
+  "video": {
+    "path": "gallery/deadend-arrow-stones-11/deadend-arrow-stones-11.mp4",
+    "sha256": "sha256:57f8ca182e67d32e34c888063930fe9c17771287e00ccf15dd25ec7896b158a4",
+    "bytes": 77913,
+    "frames": 48,
+    "fps": 4.0,
+    "duration_s": 12.0,
+    "width": 640,
+    "height": 960,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1274,
+      "mdat": 1282
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "4/1",
+        "duration": "12.000000",
+        "nb_frames": "48"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

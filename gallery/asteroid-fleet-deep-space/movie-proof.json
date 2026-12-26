@@ -1,0 +1,136 @@
+{
+  "id": "asteroid-fleet-deep-space",
+  "game_id": "ext_js_asteroid_fleet",
+  "run_file": "submissions/runs/ext_js_asteroid_fleet_tas_deep_space_12m_seed1337.json",
+  "run_sha256": "sha256:694ccb373ebf4e4ec884d2e96aa83ee8eb526bdbf22b46263c956d11a4c58bc5",
+  "determinism_hash": "sha256:560ca67a6ab33a6d19d67323cf1e48333a7adc67e6177f1de95082b309e83bb3",
+  "observed_hash": "sha256:560ca67a6ab33a6d19d67323cf1e48333a7adc67e6177f1de95082b309e83bb3",
+  "upstream_repo": "https://github.com/deadronos/asteroid-fleet",
+  "pinned_commit": "f371647015211a5c6e5d7be735f7f05b785d7592",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_r3f_node_verified_snapshots",
+  "renderer": "Unmodified Scene / CameraRig / Fleet / AsteroidField / Fx / glTF models (React Three Fiber 9.8.2 + Three.js 0.186.1, 1280x800, bloom disabled) consuming pinned-commit Node-verified snapshots",
+  "viewport": [
+    1280,
+    800
+  ],
+  "stride_ticks": 12,
+  "source_frames": 601,
+  "opening_hold_frames": 12,
+  "ending_hold_frames": 36,
+  "sim_summary": {
+    "tick": 7200,
+    "system_id": 8,
+    "tier": 3,
+    "furthest_tier": 3,
+    "credits": 84060.4,
+    "credits_earned": 1314428.4,
+    "ore_value_delivered": 1615255,
+    "income_avg": 2675.97,
+    "rp_500k": 3,
+    "ships_total": 68,
+    "ship_counts": {
+      "drone": 49,
+      "barge": 4,
+      "hauler": 4,
+      "fighter": 9,
+      "scout": 1,
+      "repair": 1,
+      "harvester": 0
+    },
+    "ships_lost": 78,
+    "hangars": 5,
+    "slots": 95,
+    "refinery": 5,
+    "energy": 149.9,
+    "ore_buffered": 4458.33,
+    "hull": 2000,
+    "jumps_count": 6,
+    "tiers_reached": {
+      "1": 0,
+      "2": 99.1,
+      "3": 178.1
+    },
+    "actions_sha256": "sha256:0b1d41a6daf8198dc3b904abfbfa1bebf62c24972376273f9e655c8ca06e2f92"
+  },
+  "jumps": [
+    {
+      "t": 52.1,
+      "to": 1,
+      "kind": "warp"
+    },
+    {
+      "t": 99.1,
+      "to": 2,
+      "kind": "warp"
+    },
+    {
+      "t": 146.1,
+      "to": 4,
+      "kind": "warp"
+    },
+    {
+      "t": 162.1,
+      "to": 5,
+      "kind": "warp"
+    },
+    {
+      "t": 178.1,
+      "to": 6,
+      "kind": "warp"
+    },
+    {
+      "t": 195.1,
+      "to": 8,
+      "kind": "warp"
+    }
+  ],
+  "dual_pass": {
+    "frame_count": 601,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:0630f1a0df4517915ede40c8688f3f6c575a33e8245d827475965dbb5fd65d8a",
+    "first_frame_sha256": "sha256:319d0e7bca123e29f0ebf416bddd4d30f7a4b4bb4e2454eb1e7dbe7f4521c5c0",
+    "mid_frame_sha256": "sha256:3169ff3b383067e78159577437828875a388fba7833ccd5bc2f83e415b3381c6",
+    "last_frame_sha256": "sha256:92efddfb2fbf7c0f43e865335d4d0d90bf408a1974bf3633158509582a1f3d44",
+    "encoded_frame_count": 649
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 21,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 21,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 5478311,
+    "frames": 649,
+    "fps": 24.0,
+    "duration_s": 27.041667,
+    "width": 1280,
+    "height": 800,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:8b976faa782ed2b56317b32e4d07a59d3ca4ce97ede0f8efb5cb9b97d8d5cfb1",
+    "crf": 26,
+    "path": "gallery/asteroid-fleet-deep-space/asteroid-fleet-deep-space.mp4",
+    "source_dimensions": [
+      1280,
+      800
+    ]
+  },
+  "qc_frames": [
+    "work/qc_frames/asteroid-fleet-deep-space/start.png",
+    "work/qc_frames/asteroid-fleet-deep-space/mid.png",
+    "work/qc_frames/asteroid-fleet-deep-space/end.png"
+  ],
+  "movie_text": "24 fps（28.8 倍速覆盖 12 分钟深空采矿全程 7,200 步，每 12 步实录 1 帧，完整呈现 Kestrel III 起航、连续 6 次跃迁至三级星系 Nadir III 与 68 艘舰船集群采矿护航），同提交（f3716470）Node 原版模拟逐帧校验精确匹配榜单哈希后，由原版 React Three Fiber 9.8.2 / Three.js 0.186.1 场景（Scene / CameraRig / Fleet / glTF 舰船模型，关闭泛光与外围菜单）在 1280×800 离线渲染。交付矿石价值 1,615,255、母舰船体 2,000。起手定格 12 帧（0.50 秒）、终局定格 36 帧（1.50 秒），总计 649 帧（27.04 秒），无音轨。两轮独立离线无头 Chromium 实跑编码前帧逐字节一致且精确匹配榜单哈希。"
+}

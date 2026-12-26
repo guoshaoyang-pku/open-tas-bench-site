@@ -1,0 +1,91 @@
+{
+  "id": "sports",
+  "game_id": "ext_js_footballsim",
+  "run_file": "submissions/runs/ext_js_footballsim_tas_v2_seed42.json",
+  "run_sha256": "sha256:21f1e94125f55907abf2027b466471e6645944539b5e3bf352a5904fa8b7e457",
+  "determinism_hash": "sha256:8b96517cf8ea62090e5e72fb96d082cb280d73ae256fb00b6ec0ba2ca7134aab",
+  "observed_hash": "sha256:8b96517cf8ea62090e5e72fb96d082cb280d73ae256fb00b6ec0ba2ca7134aab",
+  "upstream_repo": "https://github.com/eozgit/footballsim",
+  "renderer_repo": "https://github.com/eozgit/footballsim-demo",
+  "pinned_commit": "ea35bbd3245af9c822f7db5cb359b119fb60ab33",
+  "renderer_pinned_commit": "ec5490d5d1268f4ed48ad324f57afafe28bf949f",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_vite_phaser3",
+  "renderer": "Unmodified footballsim-demo FieldEntityManager + TeamProvider + default pitch (Phaser 3.90.0 Canvas 1050x680) driven by unmodified footballsim ea35bbd3 engine",
+  "viewport": [
+    1050,
+    680
+  ],
+  "stride_ticks": 32,
+  "source_frames": 629,
+  "opening_hold_frames": 15,
+  "ending_hold_frames": 45,
+  "sim_summary": {
+    "total_ticks": 20000,
+    "ht_score": [
+      1,
+      0
+    ],
+    "goals_for": 2,
+    "goals_against": 0,
+    "goal_diff": 2,
+    "our_shots": {
+      "total": 22,
+      "on": 2,
+      "off": 20
+    },
+    "opp_shots": {
+      "total": 11,
+      "on": 2,
+      "off": 9
+    }
+  },
+  "dual_pass": {
+    "frame_count": 629,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:e4e5d0251270a7a3673a56d4291fb52b1cd24469855dd908680a1b20c2aadc43",
+    "first_frame_sha256": "sha256:4c287ec6000c713e0412dd78757b51033a9728a7f9c4b66e947a2ef556f8553f",
+    "mid_frame_sha256": "sha256:4a2139e926ad893c1f6399605b5724f54a32e765beeab2df424f91a55a3471d8",
+    "last_frame_sha256": "sha256:69dbe93595e5973f151d3e92f1e5a797616cc979ef057fb668e671600f42ceda",
+    "encoded_frame_count": 689
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 6,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 6,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "bytes": 3340444,
+    "frames": 689,
+    "fps": 30.0,
+    "duration_s": 22.966667,
+    "width": 1050,
+    "height": 680,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "sha256": "sha256:e4934b70785e2bfead49ea2d599009db35b5a8a66cc42b1fbafc748c8485d897",
+    "crf": 20,
+    "path": "gallery/sports/sports.mp4",
+    "source_dimensions": [
+      1050,
+      680
+    ]
+  },
+  "qc_frames": [
+    "work/qc_frames/sports/start.png",
+    "work/qc_frames/sports/mid.png",
+    "work/qc_frames/sports/end.png"
+  ],
+  "movie_text": "30 fps（约 9.6 倍速覆盖原 100 Hz 20,000 步完整上下半场比赛，每 32 步采样 1 帧并完整包含开球、第 7,691 步首球、第 10,000 步半场、第 17,901 步第二球与第 20,000 步终场 2–0），原版 footballsim（ea35bbd3）引擎配合官方 footballsim-demo（ec5490d5）1050×680 Phaser 3 球场画布渲染（球衣与号码取演示队伍用于显示，不进入引擎）。起手定格 15 帧（0.50 秒）、终场定格 45 帧（1.50 秒），总计 689 帧（22.97 秒），无音轨。两轮独立离线无头 Chromium 实跑编码前帧逐字节一致且精确匹配榜单哈希。"
+}

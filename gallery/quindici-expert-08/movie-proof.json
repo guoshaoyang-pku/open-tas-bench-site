@@ -1,0 +1,74 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "quindici-expert-08",
+  "game_id": "ext_js_quindici",
+  "run_file": "submissions/runs/ext_js_quindici_p08_expert_d38_upstream_idastar.json",
+  "run_sha256": "sha256:1dde5b7b86b6caf71ac26bd1dba0ffb760754f34f6606adc7285814c5723ebd1",
+  "determinism_hash": "sha256:c9b3184881bb9b00d437f1f891d751e9fd212f1eb6b492e74a85e62a2ea48e79",
+  "observed_hash": "sha256:c9b3184881bb9b00d437f1f891d751e9fd212f1eb6b492e74a85e62a2ea48e79",
+  "state_sha256": "sha256:629360a5007c64d89df7150907b72a9ce6ed7d4bbe85f193311364390dbc5bad",
+  "actions_sha256": "sha256:f44fced97a3e2f72232b6f4b66031eb06212067823fce6607930f00fc83632e4",
+  "basis": "replay",
+  "upstream": {
+    "repo": "justinpobrien/quindici",
+    "commit": "af927ecf7f66680360bdc66ca766e6e61e38c6d2",
+    "files_sha256": {
+      "index.html": "sha256:e64621e2e79ad112049663bfcf3324cbf55886ea674b8a46d19c1bd415cbfeb0",
+      "tokens.css": "sha256:a65e021eed8c9c0dbaf262f476cc1b4fea2a06d017072cc62222b8167506ec00",
+      "style.css": "sha256:2200493cfba75af2b9db15f79769f6acb8334084fea7a7331222ba46305eb1cc",
+      "js/puzzle.js": "sha256:2e8da3e3c82ba4abb68045cbf969dc00517deb7524e56eb8dbcaae45996e49a1",
+      "js/scoring.js": "sha256:4be34ceaf730012763dd049af0944950fef9e653561a81620b0b9efbcec160fd"
+    }
+  },
+  "capture": {
+    "renderer": "Unmodified justinpobrien/quindici js/puzzle.js (Puzzle.applyMove + Puzzle.renderCells) + tokens.css + style.css in muted offline headless Chromium via page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "unique_frames": 31,
+    "hold_repeats": 6,
+    "total_frames": 37,
+    "fps": 3
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:4c1c988b5986ccb2c967dddad8750dc8603724ebafd982cf3efda873257b25e7",
+    "round2_manifest_sha256": "sha256:4c1c988b5986ccb2c967dddad8750dc8603724ebafd982cf3efda873257b25e7"
+  },
+  "video": {
+    "path": "gallery/quindici-expert-08/quindici-expert-08.mp4",
+    "sha256": "sha256:ad7f011030b670a61352d2ed748ce768fc1c0a54980019126e7810f38416ee62",
+    "bytes": 161330,
+    "frames": 37,
+    "fps": 3.0,
+    "duration_s": 12.333,
+    "width": 920,
+    "height": 920,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1184,
+      "mdat": 1192
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 920,
+        "height": 920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "3/1",
+        "duration": "12.333333",
+        "nb_frames": "37"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

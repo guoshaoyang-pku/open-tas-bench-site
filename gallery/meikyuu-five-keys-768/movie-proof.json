@@ -1,0 +1,70 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "meikyuu-five-keys-768",
+  "game_id": "ext_js_meikyuu",
+  "run_file": "submissions/runs/ext_js_meikyuu_maze_keys_hard_tas.json",
+  "run_sha256": "sha256:41967ded632356caa88c7aa0422cfa1dddff7921faa86902b9cf938ad0458ce9",
+  "determinism_hash": "sha256:f50feef47549ef04da3d5eb567d7b37c8ff0d5dc61823ddc8476255fda625906",
+  "observed_hash": "sha256:f50feef47549ef04da3d5eb567d7b37c8ff0d5dc61823ddc8476255fda625906",
+  "state_sha256": "sha256:658240edbe397975781539e3a977a8460519f166fb97e587aea1f82c76227823",
+  "actions_sha256": "sha256:5918e403380feedafddd42a02ffbfd824e9b857aacd235e935271a669f34e264",
+  "basis": "replay",
+  "upstream": {
+    "repo": "johnmorrisdotca/meikyuu",
+    "commit": "f8d26f545b07b25d4fc3bff07c46b4e0dfbb40e5",
+    "draw_ts_sha256": "sha256:06a7112fe3d680f5f62cde63584064e55998d79bf34b232ed7f91b1acd4addd1",
+    "index_ts_sha256": "sha256:21f05f882eeaa1544538ae4c731d25016b583bf9aeb73f76c7f46a77211e6923",
+    "bundle_sha256": "sha256:5e448f7327aeb99c7b86574e49b32ace1aab6bc657a18aeab99589d8b75ec59f"
+  },
+  "capture": {
+    "renderer": "Unmodified johnmorrisdotca/meikyuu src/draw.ts drawMaze({board:'blue', standalone:true}) SVG bundled offline via esbuild and captured in muted headless Chromium via page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "unique_frames": 179,
+    "hold_repeats": 25,
+    "total_frames": 204,
+    "fps": 15
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:7905936f4fd8c967d4d51c5f6c6a14e281b4f9f29511f110c6c3db9ce80123d9",
+    "round2_manifest_sha256": "sha256:7905936f4fd8c967d4d51c5f6c6a14e281b4f9f29511f110c6c3db9ce80123d9"
+  },
+  "video": {
+    "path": "gallery/meikyuu-five-keys-768/meikyuu-five-keys-768.mp4",
+    "sha256": "sha256:ad8400f6f9628ae29bb4536abb942b20b0166a0ad7d3fe8ee4d0abc9fea7efe0",
+    "bytes": 696786,
+    "frames": 204,
+    "fps": 15.0,
+    "duration_s": 13.6,
+    "width": 904,
+    "height": 1390,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 2755,
+      "mdat": 2763
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 904,
+        "height": 1390,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "15/1",
+        "duration": "13.600000",
+        "nb_frames": "204"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

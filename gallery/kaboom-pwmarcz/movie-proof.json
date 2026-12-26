@@ -1,0 +1,76 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "kaboom-pwmarcz",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "run_file": "submissions/runs/ext_js_kaboom_pwmarcz_s08_classic_9x9_m10_tas_upstream_sat.json",
+  "run_sha256": "sha256:7767e9966280a11418f19f262e0d679de46de5e865b2777ff0d780e868a9286d",
+  "determinism_hash": "sha256:52121049d3914aeea269f8b7fe77d25260e37839c2de2d739913ab683be39fa4",
+  "observed_hash": "sha256:52121049d3914aeea269f8b7fe77d25260e37839c2de2d739913ab683be39fa4",
+  "state_sha256": "sha256:890fccc4fa5badae19a4440e23c04341be2273d7d291143f29b0817200da4a7e",
+  "actions_sha256": "sha256:7a8347189cd6f00f122e299aea7419528983d96bcbf2aa395c99b59fb07567e8",
+  "basis": "replay",
+  "upstream": {
+    "repo": "pwmarcz/kaboom",
+    "commit": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+    "files_sha256": {
+      "index.html": "sha256:1f1e1f7033f5dc6ca3f4949944953ca766065b3290fa2d765a2ab9dee508e580",
+      "index.js": "sha256:2030aff6f8d533ee18f85efea5b9009066e618b6a76da5c3a91dbf786368acbf",
+      "sat.js": "sha256:aef8266f370b46fb5ecde5407ea96eae261221b8e1d38e2ddb4d35947c5199d1",
+      "style.css": "sha256:2f5719e311842409e14c41c73e8874d34096592f6f759b1bda33d29bea40c776",
+      "sprites.svg": "sha256:75c1f031f504008a61e4560d33b34b68794d4932dfcd1682fdbf83ec6990e581",
+      "lib/bootstrap.min.css": "sha256:60b19e5da6a9234ff9220668a5ec1125c157a268513256188ee80f2d2c8d8d36",
+      "lib/minisat.js": "sha256:aef3eccc3325da57068889d8acc344f0b7844eb1c9b0b15cf807cebceaf8e99d"
+    }
+  },
+  "capture": {
+    "renderer": "Unmodified pwmarcz/kaboom index.html + style.css + sprites.svg + Game.mount/cellClick/refresh in muted offline headless Chromium via page.route() on https://otb-local.test/",
+    "zero_http_servers": true,
+    "zero_external_network_requests": true,
+    "unique_frames": 18,
+    "hold_repeats": 4,
+    "total_frames": 22,
+    "fps": 2
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_browser_launches": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:e7a20d969ea7085c76a287dc023be535e8dbc3fb203538a371d92e32059d676b",
+    "round2_manifest_sha256": "sha256:e7a20d969ea7085c76a287dc023be535e8dbc3fb203538a371d92e32059d676b"
+  },
+  "video": {
+    "path": "gallery/kaboom-pwmarcz/kaboom-pwmarcz.mp4",
+    "sha256": "sha256:704d2ac646304d0c1b8840ab1b7a16567084861d42d5eea8966dbfc039d96b6a",
+    "bytes": 31861,
+    "frames": 22,
+    "fps": 2.0,
+    "duration_s": 11.0,
+    "width": 624,
+    "height": 672,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 1099,
+      "mdat": 1107
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 624,
+        "height": 672,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "2/1",
+        "duration": "11.000000",
+        "nb_frames": "22"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "worker": "vid-spatial-tatham-clone-v1",
+  "id": "tatham-netslide",
+  "game_id": "tatham-netslide",
+  "run_file": "submissions/runs/ext_tatham_hard_v4_netslide_solver.json",
+  "run_sha256": "sha256:f9c24399ed73586d6a49936e898e2920b1ca9c6e3d509623cd0994a71f49f3e7",
+  "determinism_hash": "sha256:5843c3654651cdeda8b6266d6ae924d5725ba78f6766c1fc61833dc0827e8fa2",
+  "observed_hash": "sha256:5843c3654651cdeda8b6266d6ae924d5725ba78f6766c1fc61833dc0827e8fa2",
+  "basis": "solution",
+  "basis_disclosure": "HONEST basis=\"solution\": ghewgill/puzzles netslide.c solver emits a single 121-hex solved board layout (S...) with zero intermediate row/column slide moves and no search trace. Video strictly shows unmodified initial board then unmodified solved board.",
+  "upstream": {
+    "repo": "ghewgill/puzzles",
+    "commit": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+    "game_c": "netslide.c",
+    "game_c_sha256": "sha256:e80057cd74ee8b4e98c730ead7ede44db99362adede9753148132b6da8a49266",
+    "drawing_c_sha256": "sha256:6b5da6b84fda1a528fbc679be75400f3a0c5c73c899083659ca028211046d34e",
+    "osx_m_sha256": "sha256:3e0b1ff4289dd3a45d6201b3f8a7451f7082b2161cbd7c82ee93bc167ef13039",
+    "osx_drawing_section_sha256": "sha256:c1a420f4da4193b87145ad480d0823a34ba68257ea2930c8d4ec2a0685629d17"
+  },
+  "capture": {
+    "renderer": "Unmodified ghewgill/puzzles netslide.c + drawing.c + osx.m osx_drawing compiled natively with clang -framework Cocoa onto offscreen NSBitmapImageRep (zero GUI windows, zero network, zero audio)",
+    "params": "11x11w",
+    "seed": 42,
+    "tile_size": 71,
+    "mode": "SOLVE",
+    "unique_boards": 2,
+    "total_frames": 10,
+    "hold_repeats": 6,
+    "fps": 2,
+    "existing_gallery_stills_comparison": {
+      "checked": 0,
+      "rgb_exact": 0
+    }
+  },
+  "dual_run": {
+    "rounds": 2,
+    "independent_subprocesses": true,
+    "byte_identical_pre_encode_pngs": true,
+    "round1_manifest_sha256": "sha256:704f4a97d2ac749b905e16ee6c9ce4f4700db00ab2b5df40bfb67f284c784991",
+    "round2_manifest_sha256": "sha256:704f4a97d2ac749b905e16ee6c9ce4f4700db00ab2b5df40bfb67f284c784991"
+  },
+  "video": {
+    "path": "gallery/tatham-netslide/tatham-netslide.mp4",
+    "sha256": "sha256:10dab57417c1df6bd00ba505f3a4769d2d234347adf02d54f9913649fc30958c",
+    "bytes": 59064,
+    "frames": 10,
+    "fps": 2.0,
+    "duration_s": 5.0,
+    "width": 924,
+    "height": 924,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "faststart_moov_lt_mdat": true,
+    "mp4_box_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 967,
+      "mdat": 975
+    },
+    "xerror_decode_ok": true,
+    "ffprobe_streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 924,
+        "height": 924,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "2/1",
+        "duration": "5.000000",
+        "nb_frames": "10"
+      }
+    ],
+    "under_3mb_target": true
+  }
+}
