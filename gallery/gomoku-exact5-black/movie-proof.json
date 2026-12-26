@@ -1,0 +1,195 @@
+{
+  "id": "gomoku-exact5-black",
+  "game_id": "ext_c_gomoku",
+  "run_file": "submissions/runs/ext_c_gomoku_match_vs_naive_black_seed42.json",
+  "run_sha256": "sha256:9be8cc628a63326f0c4cd20966cf3084cf7cfd01a73a37cf2fd637794eba4947",
+  "source": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+  "determinism_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+  "observed_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+  "actions_sha256": "sha256:bc279e192fc6798d50461e222d53344e2d6f3809c1e52d18047b7dfd956524a3",
+  "state_sha256": "sha256:df917479ea8370968021eebfb19b652b06363dcae96fa3ae9d7898ca76953b21",
+  "movie_path": "gallery/gomoku-exact5-black/gomoku-exact5-black.mp4",
+  "sha256": "sha256:5b013a03e4a02a9bb695a381ca4bbfbbd476e3d472d62bffde56fb92b3479d6c",
+  "video_sha256": "sha256:5b013a03e4a02a9bb695a381ca4bbfbbd476e3d472d62bffde56fb92b3479d6c",
+  "bytes": 329182,
+  "frames": 14,
+  "unique_ply_frames": 12,
+  "plies": 11,
+  "hold_repeats": 2,
+  "final_hold_frames": 3,
+  "final_hold_s": 2.0,
+  "fps": 1.5,
+  "fps_rational": "3/2",
+  "duration_s": 9.333333,
+  "width": 600,
+  "height": 600,
+  "native_width": 600,
+  "native_height": 600,
+  "even_pad": {
+    "applied": false,
+    "dx": 0,
+    "dy": 0
+  },
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 968
+    },
+    {
+      "type": "free",
+      "offset": 1000,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 1008,
+      "size": 328174
+    }
+  ],
+  "text": "1.5 fps，每手一帧（第 0 手空盘至第 11 手黑方 J4–J8 精确五连，共 12 帧），终局画面额外重复 2 帧定格共 2.00 秒，总计 14 帧（9.33 秒），无音轨。",
+  "dual_run": {
+    "runs": 2,
+    "determinism_hash_match": true,
+    "states_identical": true,
+    "raw_png_byte_identical": true,
+    "pre_encode_png_byte_identical": true,
+    "run1_states_sha256": "sha256:a80f1d0df1395e1f88c0b1ecbfff620bf5a40c8deb7382dd0e8f180215891837",
+    "run2_states_sha256": "sha256:a80f1d0df1395e1f88c0b1ecbfff620bf5a40c8deb7382dd0e8f180215891837",
+    "run1_raw_frames_digest": "sha256:c6e1e3ae90bcb6e007bf2290bfff77a114ec443784e9a19d52f19ac18ba884bb",
+    "run2_raw_frames_digest": "sha256:c6e1e3ae90bcb6e007bf2290bfff77a114ec443784e9a19d52f19ac18ba884bb",
+    "run1_pre_encode_digest": "sha256:76730e2e5735d68477964a59810b3a955743a0b7f2b6524e95c9b1f59029e0f9",
+    "run2_pre_encode_digest": "sha256:76730e2e5735d68477964a59810b3a955743a0b7f2b6524e95c9b1f59029e0f9",
+    "existing_gallery_stills_matched": 9,
+    "existing_gallery_stills_total": 9,
+    "pre_encode_frame_hashes": [
+      {
+        "frame_index": 0,
+        "ply": 0,
+        "is_hold_repeat": false,
+        "sha256": "sha256:b9aef8629c26087fb884ecc524b4bd7d9b787fa9ee3f43851da07b4cb4ace376"
+      },
+      {
+        "frame_index": 1,
+        "ply": 1,
+        "is_hold_repeat": false,
+        "sha256": "sha256:50b3b7f73fa6d07c3e4b17dd67182878346310bc5dd7c241149548c350e2edba"
+      },
+      {
+        "frame_index": 2,
+        "ply": 2,
+        "is_hold_repeat": false,
+        "sha256": "sha256:4bee04b4bd178d7457d4b3a21fbf38de533bf8c1edcd271cfeca431877245b15"
+      },
+      {
+        "frame_index": 3,
+        "ply": 3,
+        "is_hold_repeat": false,
+        "sha256": "sha256:cefa68fe76795b714592b207d625580d11575ad18ea728960045f96d133201c4"
+      },
+      {
+        "frame_index": 4,
+        "ply": 4,
+        "is_hold_repeat": false,
+        "sha256": "sha256:865a9b9574820ef87c8af60a47ec76697ff25627208d6bab3f994383159e925a"
+      },
+      {
+        "frame_index": 5,
+        "ply": 5,
+        "is_hold_repeat": false,
+        "sha256": "sha256:8c19fe77dcf72f4df236eca74cccdb8fbbc8e1ab0c5103ed3ad5fe4f4d08a896"
+      },
+      {
+        "frame_index": 6,
+        "ply": 6,
+        "is_hold_repeat": false,
+        "sha256": "sha256:bb39ede6caa37ecda61246255a54c229c4474bd9585bb498b06e05b081dfa4e8"
+      },
+      {
+        "frame_index": 7,
+        "ply": 7,
+        "is_hold_repeat": false,
+        "sha256": "sha256:b43fe65627d34a909865caea362426e05777a3a0ce9dbfdbed449593080fca0e"
+      },
+      {
+        "frame_index": 8,
+        "ply": 8,
+        "is_hold_repeat": false,
+        "sha256": "sha256:a5e1b39b6e821f10ba760833646d0b937c1b7744209c61946649d4f6f546ef60"
+      },
+      {
+        "frame_index": 9,
+        "ply": 9,
+        "is_hold_repeat": false,
+        "sha256": "sha256:14724b8f4ae936b4036758ac72430259740d4c5ab2357697252dc90547cb845b"
+      },
+      {
+        "frame_index": 10,
+        "ply": 10,
+        "is_hold_repeat": false,
+        "sha256": "sha256:a7fb67b5cdbd215dfbc82da77234df749d928838ed91475a7a618b1d9c83c59a"
+      },
+      {
+        "frame_index": 11,
+        "ply": 11,
+        "is_hold_repeat": false,
+        "sha256": "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f"
+      },
+      {
+        "frame_index": 12,
+        "ply": 11,
+        "is_hold_repeat": true,
+        "sha256": "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f"
+      },
+      {
+        "frame_index": 13,
+        "ply": 11,
+        "is_hold_repeat": true,
+        "sha256": "sha256:7ea3dc2db4509c63f5c818508ae54ce716fb1f5d22b9e383568cea4e1720f05f"
+      }
+    ]
+  },
+  "decode_check": {
+    "xerror_exit_code": 0,
+    "decoded_frames": 14,
+    "ffprobe_stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 600,
+      "height": 600,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "3/2",
+      "avg_frame_rate": "3/2",
+      "duration": "9.333333",
+      "nb_frames": "14"
+    },
+    "ffprobe_format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "9.333333",
+      "size": "329182",
+      "bit_rate": "282156"
+    }
+  },
+  "source_provenance": {
+    "repo": "kigster/gomoku-ansi-c",
+    "commit": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+    "checked_out_files": 2192,
+    "files_digest": "sha256:1623e0c77e1e728bbeb3d4044cd9bda91886e3d36e9a0b78aa75fb7ef95b4e58",
+    "selector": ".board-wood",
+    "routed_files": {
+      "gomoku.css": "sha256:03cf48938f4f4003522920e7c0728da7daa7a55964ed85ee54106c248ff8f13b",
+      "gomoku.js": "sha256:c45cbbf35d9753c8b5487acc15489bb068242b78c1ca7e37bf0ce16f70617ef7",
+      "index.html": "sha256:a71dc6a7cb15716ef915b09ecc7a2cbe98ad1031e5423db1c6127b8315ca3de1"
+    }
+  }
+}

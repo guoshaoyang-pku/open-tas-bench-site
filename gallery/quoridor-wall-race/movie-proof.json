@@ -1,0 +1,393 @@
+{
+  "id": "quoridor-wall-race",
+  "game_id": "ext_ts_quoridor_ai",
+  "run_file": "submissions/runs/ext_ts_quoridor_ai_opening_p0_standard_tas_alphabeta_wall_v1_seed101.json",
+  "run_sha256": "sha256:03a59e18d9cf3972fc35c4549f184e7212eea8dcb73ebb8f169d1a37a457df7b",
+  "source": "d3301f34f04f09b9c5e492f8fffeb75c575773c0",
+  "determinism_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+  "observed_hash": "sha256:7f325c002b3893320694ce619053f870b13fdf6aa902c56872cb358f6e0e8ef1",
+  "actions_sha256": "sha256:ab30e53da9d2a5b63c7d370d549b439b9009b934ddc46e08279f608c531e9a07",
+  "state_sha256": "sha256:4cf839a3017d044d97ba14c735b25b19408b17092da3d1375ad8548a62690e7c",
+  "movie_path": "gallery/quoridor-wall-race/quoridor-wall-race.mp4",
+  "sha256": "sha256:ff0f4a36fe6039c01895adf0897c0dd73de467d48c0e289a3840266ca884e84e",
+  "video_sha256": "sha256:ff0f4a36fe6039c01895adf0897c0dd73de467d48c0e289a3840266ca884e84e",
+  "bytes": 72864,
+  "frames": 47,
+  "unique_ply_frames": 44,
+  "plies": 43,
+  "hold_repeats": 3,
+  "final_hold_frames": 4,
+  "final_hold_s": 2.0,
+  "fps": 2.0,
+  "fps_rational": "2/1",
+  "duration_s": 23.5,
+  "width": 480,
+  "height": 580,
+  "native_width": 480,
+  "native_height": 580,
+  "even_pad": {
+    "applied": false,
+    "dx": 0,
+    "dy": 0
+  },
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "faststart": true,
+  "mp4_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 1343
+    },
+    {
+      "type": "free",
+      "offset": 1375,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 1383,
+      "size": 71481
+    }
+  ],
+  "text": "2 fps，每手一帧（第 0 手初始局面至第 43 手黑方抵达底线，共 44 帧），终局画面额外重复 3 帧定格共 2.00 秒，总计 47 帧（23.50 秒），无音轨。",
+  "dual_run": {
+    "runs": 2,
+    "determinism_hash_match": true,
+    "states_identical": true,
+    "raw_png_byte_identical": true,
+    "pre_encode_png_byte_identical": true,
+    "run1_states_sha256": "sha256:83a45c3d38c66d54ded981c56bc96d10a9834b5e5ebdb00fc9f7311ab9d2b133",
+    "run2_states_sha256": "sha256:83a45c3d38c66d54ded981c56bc96d10a9834b5e5ebdb00fc9f7311ab9d2b133",
+    "run1_raw_frames_digest": "sha256:5e206229c2e09147e808263d507df5ca05c66b0f783efebb4080c86c5b95e2e0",
+    "run2_raw_frames_digest": "sha256:5e206229c2e09147e808263d507df5ca05c66b0f783efebb4080c86c5b95e2e0",
+    "run1_pre_encode_digest": "sha256:f472f1b1bca0f6ebea15a16f540f8bd6aa68a13912f3cdd1fa7e461b6daddfd2",
+    "run2_pre_encode_digest": "sha256:f472f1b1bca0f6ebea15a16f540f8bd6aa68a13912f3cdd1fa7e461b6daddfd2",
+    "existing_gallery_stills_matched": 12,
+    "existing_gallery_stills_total": 12,
+    "pre_encode_frame_hashes": [
+      {
+        "frame_index": 0,
+        "ply": 0,
+        "is_hold_repeat": false,
+        "sha256": "sha256:00aea4b2fba3ff55ebe054c4488ed21b3aa40ebd3c4b90c1b707658efe60924c"
+      },
+      {
+        "frame_index": 1,
+        "ply": 1,
+        "is_hold_repeat": false,
+        "sha256": "sha256:9b7075e08cfaa8229e79c55934e3218adf355f19d2befc4511eaefc745fc80da"
+      },
+      {
+        "frame_index": 2,
+        "ply": 2,
+        "is_hold_repeat": false,
+        "sha256": "sha256:83ab0ddb7dbac82da02cba345bbd22440d888a80cda2eab15ddfbe5d87a5b862"
+      },
+      {
+        "frame_index": 3,
+        "ply": 3,
+        "is_hold_repeat": false,
+        "sha256": "sha256:e6f8a8be474297d829ce668256b4834bde9c0d5ae311c51bcae52a84082d066b"
+      },
+      {
+        "frame_index": 4,
+        "ply": 4,
+        "is_hold_repeat": false,
+        "sha256": "sha256:0025d2bc31bbcf7867e202670c5ad4cb306dda45ea86e74aabb0437bb1a952f1"
+      },
+      {
+        "frame_index": 5,
+        "ply": 5,
+        "is_hold_repeat": false,
+        "sha256": "sha256:7c9016bfe93d10eee60985d4eb2ae738eaeb43794b75538f04c49e9bc4844f7f"
+      },
+      {
+        "frame_index": 6,
+        "ply": 6,
+        "is_hold_repeat": false,
+        "sha256": "sha256:926e0c6c09fe608f17657b9f4568efd70660f66a66531aa9b9ea13a33ec9b6bc"
+      },
+      {
+        "frame_index": 7,
+        "ply": 7,
+        "is_hold_repeat": false,
+        "sha256": "sha256:185de8ac366a24ad82f3a033323723bf446e8040d5a4e4f7f85a1da90a10165a"
+      },
+      {
+        "frame_index": 8,
+        "ply": 8,
+        "is_hold_repeat": false,
+        "sha256": "sha256:9cf173aaabfd6f02dab0783b0927b40aea03dfcfd584aed38cbd796a8e3a4962"
+      },
+      {
+        "frame_index": 9,
+        "ply": 9,
+        "is_hold_repeat": false,
+        "sha256": "sha256:f3909358e4ac7d8fd3a11d2f3106055a6e7fecfb3efbff1c36caa8b1488ce3bf"
+      },
+      {
+        "frame_index": 10,
+        "ply": 10,
+        "is_hold_repeat": false,
+        "sha256": "sha256:ed35c96f9fabd87cc4ecfd6f8c2bf533e4ac5726fec13494baba10b69c0b4bd4"
+      },
+      {
+        "frame_index": 11,
+        "ply": 11,
+        "is_hold_repeat": false,
+        "sha256": "sha256:c3ae4e302fc1cf88961651f3688107bbbc62d7633d7d7ada39a0bda2ec1f729c"
+      },
+      {
+        "frame_index": 12,
+        "ply": 12,
+        "is_hold_repeat": false,
+        "sha256": "sha256:ebd24dd6c2b36d19259a6f47c73c696caf2b3b72c04c789a3522f113237ed032"
+      },
+      {
+        "frame_index": 13,
+        "ply": 13,
+        "is_hold_repeat": false,
+        "sha256": "sha256:b6f0262a2d82caefa6e5fc13a247b310ecb965a6307d63ef237ab3a3a3fa5971"
+      },
+      {
+        "frame_index": 14,
+        "ply": 14,
+        "is_hold_repeat": false,
+        "sha256": "sha256:04852b7075822cf6fcc467dd30648e63f979cb03fd9665bde06693d262b94ca3"
+      },
+      {
+        "frame_index": 15,
+        "ply": 15,
+        "is_hold_repeat": false,
+        "sha256": "sha256:1e28310ef4111ad6ec62a91769369384b2d84d924e25f813aeaf92d9069ee9be"
+      },
+      {
+        "frame_index": 16,
+        "ply": 16,
+        "is_hold_repeat": false,
+        "sha256": "sha256:b1334491ec9a3125350656590dc2bf8355252dc1f58afd7366f8903be53d6055"
+      },
+      {
+        "frame_index": 17,
+        "ply": 17,
+        "is_hold_repeat": false,
+        "sha256": "sha256:a6a8ed7273587e4f2078584040de03647a6fb2c5ba94c5661f3d6a090e0566e4"
+      },
+      {
+        "frame_index": 18,
+        "ply": 18,
+        "is_hold_repeat": false,
+        "sha256": "sha256:7cdaf48772a0d0934514c2016f87c609ed02dfd31dbe35d747a813525c68612e"
+      },
+      {
+        "frame_index": 19,
+        "ply": 19,
+        "is_hold_repeat": false,
+        "sha256": "sha256:ed90af17d6e95624d033f30568bd80953ae9a36ba6c1205fc2ecce1b0b3f3299"
+      },
+      {
+        "frame_index": 20,
+        "ply": 20,
+        "is_hold_repeat": false,
+        "sha256": "sha256:92a053d02eb7c0494babefe87accbc23cfe4e9a817b96f1bf6b87be40a944a3f"
+      },
+      {
+        "frame_index": 21,
+        "ply": 21,
+        "is_hold_repeat": false,
+        "sha256": "sha256:795313c15a707abe2503a1116b94f9dbb49f88b721da146718358ba03ecb01e6"
+      },
+      {
+        "frame_index": 22,
+        "ply": 22,
+        "is_hold_repeat": false,
+        "sha256": "sha256:d214ef9bd8c78aeb6cd4d86a9209b78712a2abfb5a2747df3d03d3e1553823e0"
+      },
+      {
+        "frame_index": 23,
+        "ply": 23,
+        "is_hold_repeat": false,
+        "sha256": "sha256:9847eb954c79347b160637a6b20e33653deebb1ad96933535be60b8f41f4e11f"
+      },
+      {
+        "frame_index": 24,
+        "ply": 24,
+        "is_hold_repeat": false,
+        "sha256": "sha256:f155ab3db2117dda81c19ae49e8a2f51fd90ab428ad3823b7eb017597304497d"
+      },
+      {
+        "frame_index": 25,
+        "ply": 25,
+        "is_hold_repeat": false,
+        "sha256": "sha256:556b812f39b5326ecf96f2ad794e3dbebf45b42f862038740d6d5ae233e6718f"
+      },
+      {
+        "frame_index": 26,
+        "ply": 26,
+        "is_hold_repeat": false,
+        "sha256": "sha256:1639ce14703b96d10fd587ca988019268af7af2f9289d665a7ab4374172a32e9"
+      },
+      {
+        "frame_index": 27,
+        "ply": 27,
+        "is_hold_repeat": false,
+        "sha256": "sha256:8dda8c077938e4d28b84a0a7fdb0f79ffd30fb4da64029eb1f88f98aa9e34fc6"
+      },
+      {
+        "frame_index": 28,
+        "ply": 28,
+        "is_hold_repeat": false,
+        "sha256": "sha256:39115e5c8c5a51aa24d7017ba3603f367aabe6f141d0e2fa8013345fc899bca3"
+      },
+      {
+        "frame_index": 29,
+        "ply": 29,
+        "is_hold_repeat": false,
+        "sha256": "sha256:cb5cae83e2ad37a841062c35af93a779ee0b9de6b6fea1b0edfa495c65de6b4a"
+      },
+      {
+        "frame_index": 30,
+        "ply": 30,
+        "is_hold_repeat": false,
+        "sha256": "sha256:de86a2f0805bcdd7c9401783dff52479ba72aaa8f0e85f9aac8603b28fec930a"
+      },
+      {
+        "frame_index": 31,
+        "ply": 31,
+        "is_hold_repeat": false,
+        "sha256": "sha256:29aca6cb9d1bb3e6ea708be35a21e4e5c31913167d2ae4655723c02857a2232b"
+      },
+      {
+        "frame_index": 32,
+        "ply": 32,
+        "is_hold_repeat": false,
+        "sha256": "sha256:58955c6033ef4cba3e1051202923ce3de000e9b9a00674ef259662e4c0d49972"
+      },
+      {
+        "frame_index": 33,
+        "ply": 33,
+        "is_hold_repeat": false,
+        "sha256": "sha256:9c4d1bbf08beca0276f821c67999ec08da468200e81aa1a7c930a09693ec4418"
+      },
+      {
+        "frame_index": 34,
+        "ply": 34,
+        "is_hold_repeat": false,
+        "sha256": "sha256:911ef020280221e474d669f10389fb9638d3e3f882e1671e4d6e70719670e416"
+      },
+      {
+        "frame_index": 35,
+        "ply": 35,
+        "is_hold_repeat": false,
+        "sha256": "sha256:5311461b9875bfca2d4a691e0dff335de43804ef456e14155cbbd10410eeea8d"
+      },
+      {
+        "frame_index": 36,
+        "ply": 36,
+        "is_hold_repeat": false,
+        "sha256": "sha256:e047efd6db47ce3cb3e137c0f7d857216ae7642c98ecb979ed2e5e4999f50361"
+      },
+      {
+        "frame_index": 37,
+        "ply": 37,
+        "is_hold_repeat": false,
+        "sha256": "sha256:f91be74f8da669a63aa7cbd8cff6d51926e1d6606863cf6a04824c5024e8d6b6"
+      },
+      {
+        "frame_index": 38,
+        "ply": 38,
+        "is_hold_repeat": false,
+        "sha256": "sha256:1607478e4689359afae46f860c8526c2be0dea9d298deb97a3f39634d75994da"
+      },
+      {
+        "frame_index": 39,
+        "ply": 39,
+        "is_hold_repeat": false,
+        "sha256": "sha256:c54303469ebdfd164bff26c45e5c6258ea5b8b6ebab8d14b959b1f4104fb645e"
+      },
+      {
+        "frame_index": 40,
+        "ply": 40,
+        "is_hold_repeat": false,
+        "sha256": "sha256:b4e28c2b5e64149da8e1f212f58ee8762cc3f2b471bba9500d8d3d139e3634b9"
+      },
+      {
+        "frame_index": 41,
+        "ply": 41,
+        "is_hold_repeat": false,
+        "sha256": "sha256:28fc75785b4111800fd6c4380d185c7dc23686789ce2920f268d9a8bf2ecd56c"
+      },
+      {
+        "frame_index": 42,
+        "ply": 42,
+        "is_hold_repeat": false,
+        "sha256": "sha256:03be6d1891c41e05c1763590839f34849ec828e8c73197282d7563654bc7ef4a"
+      },
+      {
+        "frame_index": 43,
+        "ply": 43,
+        "is_hold_repeat": false,
+        "sha256": "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac"
+      },
+      {
+        "frame_index": 44,
+        "ply": 43,
+        "is_hold_repeat": true,
+        "sha256": "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac"
+      },
+      {
+        "frame_index": 45,
+        "ply": 43,
+        "is_hold_repeat": true,
+        "sha256": "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac"
+      },
+      {
+        "frame_index": 46,
+        "ply": 43,
+        "is_hold_repeat": true,
+        "sha256": "sha256:dc4b2087bba9c63d784abde1c7463e26aae47e8e830acba143ff5a3624be0bac"
+      }
+    ]
+  },
+  "decode_check": {
+    "xerror_exit_code": 0,
+    "decoded_frames": 47,
+    "ffprobe_stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 480,
+      "height": 580,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "2/1",
+      "avg_frame_rate": "2/1",
+      "duration": "23.500000",
+      "nb_frames": "47"
+    },
+    "ffprobe_format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "23.500000",
+      "size": "72864",
+      "bit_rate": "24804"
+    }
+  },
+  "source_provenance": {
+    "repo": "ir5/quoridor-AI",
+    "commit": "d3301f34f04f09b9c5e492f8fffeb75c575773c0",
+    "checked_out_files": 12,
+    "files_digest": "sha256:3ce0d9c04df0e732d43324405e65ceb012540cdb43af84b459effa695ef8f228",
+    "selector": ".qf_gameboard",
+    "routed_files": {
+      "index.html": "sha256:97392c3d2e8faf2c3c325ca5046627042c4ac619b744889fec6e54883b06d3d3",
+      "main.js": "sha256:be322e215981dbfcd2030bc04983a7402583ef454734e1d3da2e554e37865bc8",
+      "qf_board_viewer.css": "sha256:81913daa6a0510f9399109b9731e26a07ece159251c4a3b919dd93fa11afe62c"
+    }
+  }
+}
