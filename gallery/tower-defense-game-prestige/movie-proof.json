@@ -1,0 +1,79 @@
+{
+  "id": "tower-defense-game-prestige",
+  "game_id": "ext_js_claude_game_prestige_wave10",
+  "run_file": "submissions/runs/ext_js_claude_game_prestige_wave10_tas_s42.json",
+  "run_sha256": "sha256:66dd55436f9e0dbd834c5722282b7254b6ead89d6522f81f8265b564bd386ca1",
+  "source": "8b02fe3d",
+  "determinism_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
+  "observed_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
+  "movie_path": "gallery/tower-defense-game-prestige/tower-defense-game-prestige.mp4",
+  "video_sha256": "sha256:a92df131cffc9ddb8b58eaac1f33adde8d6c7786726ade0ad127e82ae9582641",
+  "frames": 343,
+  "fps": 10.0,
+  "duration_s": 34.3,
+  "width": 828,
+  "height": 828,
+  "bytes": 3801878,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 21,
+  "text": "60 Hz 全程 10,259 帧（171.00 秒），每 30 步采 1 帧并含起止帧（共 343 帧），以 10 fps（约 5.00 倍速）播放，时长 34.30 秒。原版 PixiJS 战场画布，离线静音复跑，双跑帧哈希一致。",
+  "sampling": {
+    "mode": "strided_ticks",
+    "tick_rate_hz": 60,
+    "total_steps": 10259,
+    "stride": 30,
+    "first_tick": 0,
+    "last_tick": 10259,
+    "captured_frames": 343,
+    "playback_fps": 10,
+    "speedup": 5.0
+  },
+  "dual_run": {
+    "runs": 2,
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
+    "pass1_observed_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
+    "pass0_trace_sha256": "sha256:e5eedb76cbc0672a0821d676ca42551356638b549705eea27d47deab72de921f",
+    "pass1_trace_sha256": "sha256:e5eedb76cbc0672a0821d676ca42551356638b549705eea27d47deab72de921f",
+    "pass0_pre_encode_frames_sha256": "sha256:702a6ec3a78215dfca085fa267f8649622cc78da743f2ef8e55f8172bdf3e7d1",
+    "pass1_pre_encode_frames_sha256": "sha256:702a6ec3a78215dfca085fa267f8649622cc78da743f2ef8e55f8172bdf3e7d1",
+    "distinct_pre_encode_frames": 343
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 828,
+      "height": 828,
+      "nb_frames": 343,
+      "fps": 10.0,
+      "duration_s": 34.3
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 4454,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "bundle_path": "/private/tmp/otb-wave77.cI55kf00/public/strategy/work/claude.js",
+    "bundle_sha256": "sha256:3dcea1dbb8638346ea6d572052798fc8acdb9e91b08fb469c44fb940f98e6b50",
+    "chromium": "161.0.8219.4",
+    "qa_frames": [
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/tower-defense-game-prestige/early-f0001.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/tower-defense-game-prestige/mid-f0171.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/tower-defense-game-prestige/end-f0342.png"
+    ]
+  }
+}

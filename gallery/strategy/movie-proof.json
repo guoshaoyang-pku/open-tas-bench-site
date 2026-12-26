@@ -1,0 +1,80 @@
+{
+  "id": "strategy",
+  "game_id": "ext_js_fantasy_td",
+  "run_file": "submissions/runs/ext_js_fantasy_td_default_s99_tas_spawn_speedrun_seed99.json",
+  "run_sha256": "sha256:d025cfd1eeef717d9b62e4fb8fb33770b9f838c6b211ae24cb2c5d7ffc4d11b5",
+  "source": "3ff67835a6ba171f241c8bbff8781667179ce352",
+  "determinism_hash": "sha256:f587a0b9ef9d893eb2ce2ad00303419951de904e06b9771d65481f43d61fb025",
+  "observed_hash": "sha256:f587a0b9ef9d893eb2ce2ad00303419951de904e06b9771d65481f43d61fb025",
+  "movie_path": "gallery/strategy/strategy.mp4",
+  "video_sha256": "sha256:60ab2d2680f4e5664e2a74a44019c60e702c79e3ac6904716c51c24f3abd13d2",
+  "frames": 416,
+  "fps": 12.0,
+  "duration_s": 34.6667,
+  "width": 1100,
+  "height": 700,
+  "bytes": 1594707,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 22,
+  "text": "60 Hz 全程 14,928 步（248.80 秒），自第 1 步起每 36 步采 1 帧并含第 14,928 步胜利终帧（共 416 帧），以 12 fps（7.2 倍速）播放，时长 34.67 秒。原版 1100×700 PixiJS 画面，离线静音复跑，双跑帧哈希一致。",
+  "sampling": {
+    "mode": "strided_ticks",
+    "tick_rate_hz": 60,
+    "total_steps": 14928,
+    "stride": 36,
+    "first_tick": 1,
+    "last_tick": 14928,
+    "captured_frames": 416,
+    "playback_fps": 12,
+    "speedup": 7.2
+  },
+  "dual_run": {
+    "runs": 2,
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:f587a0b9ef9d893eb2ce2ad00303419951de904e06b9771d65481f43d61fb025",
+    "pass1_observed_hash": "sha256:f587a0b9ef9d893eb2ce2ad00303419951de904e06b9771d65481f43d61fb025",
+    "pass0_frames_meta_sha256": "sha256:72da374f9c270b8d0f15599badfc18d6e12de446a03e8847df2304d412c0f92e",
+    "pass1_frames_meta_sha256": "sha256:72da374f9c270b8d0f15599badfc18d6e12de446a03e8847df2304d412c0f92e",
+    "pass0_pre_encode_frames_sha256": "sha256:5f7d1c1313902fd7149c1c7b1d81a5c7e19a64aeb90582637a0d5b5765a07f73",
+    "pass1_pre_encode_frames_sha256": "sha256:5f7d1c1313902fd7149c1c7b1d81a5c7e19a64aeb90582637a0d5b5765a07f73",
+    "distinct_pre_encode_frames": 416
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 1100,
+      "height": 700,
+      "nb_frames": 416,
+      "fps": 12.0,
+      "duration_s": 34.6667
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 5855,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "upstream_archive_sha256": "sha256:7996fd5d664d80a3d63b49433e39c8124ba71cf7fe22facae7cb69f8803cbbbf",
+    "pixi_version": "8.24.0",
+    "chromium": "161.0.8219.4",
+    "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "qa_frames": [
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/strategy/early-f0001.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/strategy/mid-f0208.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/strategy/end-f0415.png"
+    ]
+  }
+}

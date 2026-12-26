@@ -1,0 +1,78 @@
+{
+  "id": "space-cadet-pinball",
+  "game_id": "ext_js_space_pinball",
+  "run_file": "submissions/runs/ext_js_space_pinball_tas_beam_flipper_plunger_seed99.json",
+  "run_sha256": "sha256:e3555cd5c6290368d428f99158319fdd9c1d926c22c87d8e904c2e451e30a121",
+  "source": "cd39a2fd9e1f",
+  "determinism_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
+  "observed_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
+  "dual_run_hashes": [
+    "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
+    "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3"
+  ],
+  "client_step_trace_sha256": [
+    "sha256:2d3ec1899463e0e2a710a32b06180ba97f441e91f2f3c2c5b082335fef1cd7ce",
+    "sha256:2d3ec1899463e0e2a710a32b06180ba97f441e91f2f3c2c5b082335fef1cd7ce"
+  ],
+  "node_reference_trace_sha256": "sha256:2d3ec1899463e0e2a710a32b06180ba97f441e91f2f3c2c5b082335fef1cd7ce",
+  "movie_path": "gallery/space-cadet-pinball/space-cadet-pinball.mp4",
+  "video_sha256": "sha256:c519560270379b3c55d889b09b7780c2a1fe2a8de75c602a404a1b1340ff68f7",
+  "size_bytes": 743136,
+  "size_mb": 0.7087,
+  "frames": 706,
+  "unique_sampled_frames": 676,
+  "fps": 30.0,
+  "duration_s": 23.5333,
+  "width": 900,
+  "height": 900,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 23,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 9267,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 JotJunior/space-pinball TableRenderer + HUDRenderer（900×900，含 8 张上游贴图与计分栏），120 Hz 每 16 步采样 1 帧并以 30 fps 4× 加速回放完整 10,800 步（90 秒零落球、92,900 分，676 独立帧 + 定格 1 秒，共 706 帧 / 23.53 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream JotJunior/space-pinball (cd39a2fd) TableRenderer + HUDRenderer + 8 sprites in offline muted headless Chromium; browser step trace matched against Node x64 at every tick.",
+    "pinned_bundle": "/private/tmp/otb-wave77.cI55kf00/public/pinball/work/space/bundle.js",
+    "pinned_bundle_sha256": "sha256:c670fa3657a4836d4bd5edc7483d8c231cb6d4d258eec9ebb7bf8e9ca901b65d",
+    "browser_version": "161.0.8219.4",
+    "resources": [
+      "src/space/assets/sprites/ball.png",
+      "src/space/assets/sprites/blackhole.png",
+      "src/space/assets/sprites/bumper.png",
+      "src/space/assets/sprites/flipper.png",
+      "src/space/assets/sprites/portal-sheet.png",
+      "src/space/assets/sprites/slingshot.png",
+      "src/space/assets/sprites/target.png",
+      "src/space/assets/table-bg.jpg",
+      "work/space/game.html"
+    ],
+    "audio_attempts": 0,
+    "external_requests": 0
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 676,
+    "png_byte_identical_matches": 676,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:6ffdbf21cc35723e6f27ec170d3d320749a0752ac16ec91bd27eed15998e81e5"
+  },
+  "sampling": {
+    "tick_rate_hz": 120,
+    "start_tick": 0,
+    "total_ticks": 10800,
+    "stride": 16,
+    "fps": 30,
+    "hold_frames": 30,
+    "unique_frames": 676,
+    "total_output_frames": 706
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/space-cadet-pinball/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/space-cadet-pinball/midgame_f0337.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/space-cadet-pinball/final_f0675.png"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "siege-pinball",
+  "game_id": "ext_js_siege_pinball",
+  "run_file": "submissions/runs/ext_js_siege_pinball_siege_tas_v2.json",
+  "run_sha256": "sha256:7f28f5c33fc968b091a3669b2c3a47027b8148d88092d52cb801f124dfc778e2",
+  "source": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+  "determinism_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+  "observed_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+  "dual_run_hashes": [
+    "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
+    "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4"
+  ],
+  "movie_path": "gallery/siege-pinball/siege-pinball.mp4",
+  "video_sha256": "sha256:29a1672e5552880d411397d0c7da513256998e0f6a0ae53c8da7fe3047f202e6",
+  "size_bytes": 3080214,
+  "size_mb": 2.9375,
+  "frames": 745,
+  "unique_sampled_frames": 721,
+  "fps": 24.0,
+  "duration_s": 31.0417,
+  "width": 682,
+  "height": 1024,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 24,
+  "faststart_moov_before_mdat": true,
+  "moov_offset": 32,
+  "mdat_offset": 9705,
+  "ffmpeg_xerror_decode_ok": true,
+  "text": "原版 Siege site/app.js 离屏 Canvas2D 绘制（保留 6 张原始台面贴图与动态光效，缩放至 682×1024），60 Hz 每 15 步取 1 帧并以 24 fps 6× 加速回放完整 10,800 步（180 秒）至 20,694,600 分与攻城等级 64（721 独立帧 + 1 秒定格，共 745 帧 / 31.04 秒）。",
+  "capture_method": {
+    "client": "Pinned upstream ArsalanRC/siege (535298ff) site/app.js + 6 original art textures via Node + @napi-rs/canvas 1.2.1",
+    "upstream_cache": "/private/tmp/otb-wave77.cI55kf00/mechanics/ext_js_siege_pinball/upstream",
+    "audio": "none (headless Node)",
+    "network": "offline (zero requests)"
+  },
+  "dual_run_frame_verification": {
+    "passes": 2,
+    "unique_frames_compared": 721,
+    "png_byte_identical_matches": 721,
+    "all_png_identical": true,
+    "pre_encode_png_sequence_sha256": "sha256:f1c70afbae8c6964628190c2481157b1a4a7676af981b7edf23ec00429ca804d"
+  },
+  "sampling": {
+    "total_ticks": 10800,
+    "stride": 15,
+    "fps": 24,
+    "unique_frames": 721,
+    "total_output_frames": 745
+  },
+  "decoded_inspect_pngs": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/siege-pinball/opening_f0000.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/siege-pinball/midgame_f0360.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_physics_pinball/decoded_inspect/siege-pinball/final_f0720.png"
+  ]
+}

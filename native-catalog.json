@@ -446,7 +446,16 @@
       "path": "gallery/strategy/origin.json",
       "sha256": "sha256:bbde0d7750912db5a174e6da9a60d7ecaa73b1013424912743065bca5e5ab280"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/strategy/strategy.mp4",
+      "sha256": "sha256:60ab2d2680f4e5664e2a74a44019c60e702c79e3ac6904716c51c24f3abd13d2",
+      "frames": 416,
+      "text": "60 Hz 全程 14,928 步（248.80 秒），自第 1 步起每 36 步采 1 帧并含第 14,928 步胜利终帧（共 416 帧），以 12 fps（7.2 倍速）播放，时长 34.67 秒。原版 1100×700 PixiJS 画面，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/strategy/movie-proof.json",
+        "sha256": "sha256:5ba525b5ff2bfb19e89baad56ea99c413fe7ed836373ce4d60675b40e9f643e7"
+      }
+    }
   },
   {
     "id": "ascent",
@@ -539,7 +548,16 @@
       "path": "gallery/road-racer/origin.json",
       "sha256": "sha256:c07facc4111c5f8524eef79725367b1dc7d555508cabc1c8252e6b7f1496a5ab"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/road-racer/road-racer.mp4",
+      "sha256": "sha256:4b8c2211e88ecb3f89fc5a397f39af8d0de4827336f3e90d2c294ba38ff4bae7",
+      "frames": 1936,
+      "text": "原版 jakesgordon/javascript-racer (v4.final.html) 640×480 Canvas 2D 与原生 DOM HUD，60 Hz 每 4 步采样 1 帧共 1,936 帧（15 fps，129.07 秒）。双进程逐帧哈希完全一致。",
+      "proof": {
+        "path": "gallery/road-racer/movie-proof.json",
+        "sha256": "sha256:6e995e21b7680322d4170122dc772b67849f71be8665b1be358a2bc3c2c13ce2"
+      }
+    }
   },
   {
     "id": "race",
@@ -623,7 +641,16 @@
       "path": "gallery/underrun/origin.json",
       "sha256": "sha256:1b193f8f9b47698a0f27ce81e96a9d5b66ebcda3ab467989306e3d7cd6248b90"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/underrun/underrun.mp4",
+      "sha256": "sha256:d5561f71e2e8df0b32b9e72ab499c21be69e1da0a7d58ef3f996fbe5afc6be53",
+      "frames": 1800,
+      "text": "原版 phoboslab/underrun WebGL 1 画布（320×180 邻近 2× 放大至 640×360），60 Hz 每 2 步采样 1 帧共 1,800 帧（30 fps，60.00 秒，第 2–3,600 步）。L1 关卡重启 1 台 CPU、全程存活。",
+      "proof": {
+        "path": "gallery/underrun/movie-proof.json",
+        "sha256": "sha256:30dc14a753c77ae72e77215c8dc95a929c7fe08066fac472a27ac675a82ca1ed"
+      }
+    }
   },
   {
     "id": "sports",
@@ -800,7 +827,16 @@
       "path": "gallery/lander/origin.json",
       "sha256": "sha256:3191d089a8c574259e6187ce3191a1403be5043a7fee308abd6cf68b4074d68b"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/lander/lander.mp4",
+      "sha256": "sha256:504e0573128b21ff507a5bfc453d28bcd50c7fa94a9f55821d04243cf2fb9b70",
+      "frames": 687,
+      "text": "原版 asteroidal-lander（1280×720 原生画布），60 Hz 每 3 步采样 1 帧并以 20 fps 原速回放第 1–1,998 步全程入轨与 Cool Spot 零损着陆（667 独立帧 + 着陆稳定帧定格 1 秒，共 687 帧 / 34.35 秒，燃料分 6,337）。",
+      "proof": {
+        "path": "gallery/lander/movie-proof.json",
+        "sha256": "sha256:28bbeb66f5080ef0642300b7813b0ccae3d481ef5c6422f6ff11a0caf4ffea17"
+      }
+    }
   },
   {
     "id": "apollo",
@@ -842,7 +878,16 @@
       "path": "gallery/apollo/origin.json",
       "sha256": "sha256:3191d089a8c574259e6187ce3191a1403be5043a7fee308abd6cf68b4074d68b"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/apollo/apollo.mp4",
+      "sha256": "sha256:c5252f3c1a037513fefde44292b49bc9254871947e72fa8693f0b6ca6371c7fa",
+      "frames": 195,
+      "text": "原版 apollo_docking.html + game.js（800×600，含原生 HUD），60 Hz 逐帧记录第 1–165 步并以 30 fps 0.5× 慢放呈现完整对接机动（165 独立帧 + 对接成功 1,818 分画面定格 1 秒，共 195 帧 / 6.50 秒）。",
+      "proof": {
+        "path": "gallery/apollo/movie-proof.json",
+        "sha256": "sha256:605db111aba4821bb85c3ae9590b98afb8394f77da3d84a911bec56516778980"
+      }
+    }
   },
   {
     "id": "aiwana-deep",
@@ -947,7 +992,16 @@
       "path": "gallery/neon-roads/origin.json",
       "sha256": "sha256:e4c9f90acb0dc1166a192a8e61b984c3e88b82e2626db79d6694f4c25eb30e07"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/neon-roads/neon-roads.mp4",
+      "sha256": "sha256:2aceadf0cd64abbfe747ab9c26afa7ddfdfdf4f9afaaa8ddae3982030248d730",
+      "frames": 442,
+      "text": "W4-R3 Overdrive 完整通关 1,765 步（120 Hz，14.708 秒），每 4 步录一帧并保留末步，共 442 帧、30 fps（片长 14.733 秒）。原版 WebGL 场景、原生 HUD 与同关基线 BEST 幽灵同步呈现，关闭后处理。",
+      "proof": {
+        "path": "gallery/neon-roads/movie-proof.json",
+        "sha256": "sha256:72d7d09b6bf5059c139d1cb2a7dda377a96573cd68fee8c7ba9d913d6945ac3a"
+      }
+    },
     "frames": [
       {
         "n": 1360,
@@ -983,7 +1037,16 @@
       "path": "gallery/topdown-car/origin.json",
       "sha256": "sha256:2e26943055b8cd84a3d4ca716c5c8cd6006f24353268842c7948a7ed601dc8ee"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/topdown-car/topdown-car.mp4",
+      "sha256": "sha256:2737d5ce41c6cd31fb106850ab4699bd65b76ae6cf235daa0868448e9f90a99b",
+      "frames": 435,
+      "text": "Demo GP Circuit 完整单圈 869 步（60 Hz，14.483 秒），每 2 步录一帧并保留末步，共 435 帧、30 fps（片长 14.500 秒）。仅保留原版 CarCanvas 画布层，不含 React 菜单与仪表，烟雾使用独立固定种子。",
+      "proof": {
+        "path": "gallery/topdown-car/movie-proof.json",
+        "sha256": "sha256:bc37d6436dedb4a6c1255f765325dc0e9cde1c35a98e2012837679a3b24913f7"
+      }
+    },
     "frames": [
       {
         "n": 205,
@@ -1025,7 +1088,16 @@
       "path": "gallery/slotcarsim/origin.json",
       "sha256": "sha256:a09edd2560dbfe8841985a29a74483adc4ed316a8da4aaa9660ed7ebb7523ceb"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/slotcarsim/slotcarsim.mp4",
+      "sha256": "sha256:fcb36b0abe061f2d52af6b7e48b9b71435b88c5c8707cf325cb0d045d94ec167",
+      "frames": 144,
+      "text": "Daytona Sweep 三圈全程 575 步（120 Hz，4.792 秒），每 4 步录一帧并保留末步，共 144 帧、30 fps（片长 4.800 秒）。原版 WebGL 桌面俯视镜头全景展示三圈，不含 HUD 与声音。",
+      "proof": {
+        "path": "gallery/slotcarsim/movie-proof.json",
+        "sha256": "sha256:e405cf02364a52e8254ccac8d1913e3dc41321b0094d2fd03c792968a92edd00"
+      }
+    },
     "frames": [
       {
         "n": 441,
@@ -1067,7 +1139,16 @@
       "path": "gallery/roadster/origin.json",
       "sha256": "sha256:f2702004d39724dcf4a1662b65fe937565a2956c8fd9c874e54ff2a95425f880"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/roadster/roadster.mp4",
+      "sha256": "sha256:9e3af1e7d9ea50f647a9171457bb31e02fcd4f121c22331f985ef3950db43462",
+      "frames": 818,
+      "text": "Backflip 特技关卡全程 9,814 步（240 Hz，40.892 秒），每 12 步录一帧并保留末步落地帧，共 818 帧、20 fps（片长 40.900 秒）。原版低画质 WebGL2 画布，不含 DOM 界面与音效，最终特技得分 34,380。",
+      "proof": {
+        "path": "gallery/roadster/movie-proof.json",
+        "sha256": "sha256:ccf94a2ee561100ff78ee4f105fe868f292d6a07fddecb085d8f6285d2929983"
+      }
+    },
     "frames": [
       {
         "n": 7660,
@@ -1141,7 +1222,16 @@
     "determinism_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
     "observed_hash": "sha256:ec2d6295ee9cdde46222517ba53cc3c5641274415919fe5b3084a87c651955a4",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/siege-pinball/siege-pinball.mp4",
+      "sha256": "sha256:29a1672e5552880d411397d0c7da513256998e0f6a0ae53c8da7fe3047f202e6",
+      "frames": 745,
+      "text": "原版 Siege site/app.js 离屏 Canvas2D 绘制（保留 6 张原始台面贴图与动态光效，缩放至 682×1024），60 Hz 每 15 步取 1 帧并以 24 fps 6× 加速回放完整 10,800 步（180 秒）至 20,694,600 分与攻城等级 64（721 独立帧 + 1 秒定格，共 745 帧 / 31.04 秒）。",
+      "proof": {
+        "path": "gallery/siege-pinball/movie-proof.json",
+        "sha256": "sha256:d4103f5da7185e47403bc1abb1442163f11850748bc69a575ab072fe54baab7c"
+      }
+    },
     "frames": [
       {
         "n": 18,
@@ -1177,7 +1267,16 @@
     "determinism_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
     "observed_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/golf-2d-demo/golf-2d-demo.mp4",
+      "sha256": "sha256:4ed1de3a456a4e4579184d5b90af49ec46050cd92878178b9296c48fa812a8e7",
+      "frames": 273,
+      "text": "原版 GolfCanvas.tsx Canvas2D 1000×600 离屏绘制（@napi-rs/canvas），30 fps 原速回放全部 3 洞 4 杆共 403 步轨迹（207 个广播关键帧，每杆收尾短暂定格、末洞进洞定格 1 秒，共 273 帧 / 9.10 秒）。",
+      "proof": {
+        "path": "gallery/golf-2d-demo/movie-proof.json",
+        "sha256": "sha256:c70272ada9117154708c82fc52748ba8f46496027f4bb0d363b80ea1802ca069"
+      }
+    },
     "frames": [
       {
         "n": 89,
@@ -1664,7 +1763,16 @@
     "poster": 1,
     "unit": "步",
     "pixel": true,
-    "movie": null,
+    "movie": {
+      "path": "gallery/gakaga-perfect/gakaga-perfect.mp4",
+      "sha256": "sha256:04cc762ab9b37d89f7ea1cff984b7ed5eb38ff8f615760ad15c20439bb6fc6a2",
+      "frames": 684,
+      "text": "原版 424×240 Canvas 2D 画布 2× 邻近放大至 848×480（保留原版星空底图、精灵与 Georgia HUD），60 Hz 每 2 步采样 1 帧共 684 帧（30 fps，22.80 秒，第 2–1,368 步）。满分 5,000 分、0 命中、0 漏敌，末帧止于第 1,368 步达标帧。",
+      "proof": {
+        "path": "gallery/gakaga-perfect/movie-proof.json",
+        "sha256": "sha256:ef43ca13a830070084c64dd263ceb7be7b9d66e92b9949d3e21051f8b18fcacd"
+      }
+    },
     "frames": [
       {
         "n": 233,
@@ -1706,7 +1814,16 @@
     "poster": 1,
     "unit": "步",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/radius-raid/radius-raid.mp4",
+      "sha256": "sha256:1d959ef42de7b80e0ae5bf0de0efb1c4f998dbde8d88cffdd0e9d2a960dfb4cf",
+      "frames": 1800,
+      "text": "原版 800×600 六层 Canvas 2D 合成画布（4 层视差星空网格 + 主舞台 + 前景暗角扫描线），60 Hz 每 2 步采样 1 帧共 1,800 帧（30 fps，60.00 秒，第 2–3,600 步）。570 分、无尽模式 60 秒全程存活。",
+      "proof": {
+        "path": "gallery/radius-raid/movie-proof.json",
+        "sha256": "sha256:f5c932a0ff13a9416cb9f33f1faba1199a8dc0dee2b36e545c69f5e04e64fe19"
+      }
+    },
     "frames": [
       {
         "n": 705,
@@ -1748,7 +1865,16 @@
     "poster": 0,
     "unit": "步",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/bullethell/bullethell.mp4",
+      "sha256": "sha256:84ad5e990f66596f8dcf19f88dbd3d1912c36f5526a4abfe4c527e471f797dcc",
+      "frames": 1802,
+      "text": "原版 p5.js 0.6.0 与全部 22 个上游脚本驱动 600×750 Canvas 2D 画布，60 Hz 每 3 步采样 1 帧共 1,802 帧（20 fps，90.10 秒，第 3–5,406 步）。第一关通关、0 死亡、终分 3,650 分。",
+      "proof": {
+        "path": "gallery/bullethell/movie-proof.json",
+        "sha256": "sha256:7f69807aaa455e7e7316cafa73aca283440e860aeda697d4c05a3cf036f15d99"
+      }
+    },
     "frames": [
       {
         "n": 707,
@@ -1788,7 +1914,16 @@
       "path": "gallery/mini-rts-economy/origin.json",
       "sha256": "sha256:523fe73e6f52c6f8c9c75c26b3c20a0c84e43a933284a7fe05c4b8c4c3f08610"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/mini-rts-economy/mini-rts-economy.mp4",
+      "sha256": "sha256:3a0034581cd65522adc11672e632edb0edd0c1f35615111a2e3fb00ea0647870",
+      "frames": 401,
+      "text": "60 Hz 全程 35,999 步，每 90 步采 1 帧并含起止帧（共 401 帧），以 12 fps（18 倍速）播放，时长 33.42 秒。原版 960×960 Canvas 2D 战场与小地图双跑校验字节一致。",
+      "proof": {
+        "path": "gallery/mini-rts-economy/movie-proof.json",
+        "sha256": "sha256:ac873d0ccaf97109e1f7d199fe47bf9a1cdd6d80e0b66f0fa0560388af13d643"
+      }
+    },
     "frames": [
       {
         "n": 2400,
@@ -1830,7 +1965,16 @@
       "path": "gallery/mini-rts-rush/origin.json",
       "sha256": "sha256:940bac0ea1c14f9424d9b38ec09fb4bfde072dbd572b002bbfc159a78277e0ac"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/mini-rts-rush/mini-rts-rush.mp4",
+      "sha256": "sha256:0651ba201d2320eb5e2c5072dfca4f3a48d2ef00e5d868da350c5100c50dc0b7",
+      "frames": 401,
+      "text": "60 Hz 全程 35,999 步，每 90 步采 1 帧并含起止帧（共 401 帧），以 12 fps（18 倍速）播放，时长 33.42 秒。原版 960×960 Canvas 2D 战场与小地图双跑校验字节一致。",
+      "proof": {
+        "path": "gallery/mini-rts-rush/movie-proof.json",
+        "sha256": "sha256:cdb8215d5521820961de67dde770cd82ba6162832618a3af008571b0552c9c97"
+      }
+    },
     "frames": [
       {
         "n": 1200,
@@ -1977,6 +2121,16 @@
     "evidence": {
       "path": "gallery/gomoku-greedy-white/receipt.json",
       "sha256": "sha256:453cd023196870c118f720c6d4bb830a63520ced343eae03df2b74145709ac47"
+    },
+    "movie": {
+      "path": "gallery/gomoku-greedy-white/gomoku-greedy-white.mp4",
+      "sha256": "sha256:be1ec5739d558ff31d79f3750b09c74028bd931e57df713993aa08449f853a01",
+      "frames": 82,
+      "text": "3 fps，每手一帧（第 0 手空盘至第 76 手白方 F6 横向连五，共 77 帧），终局画面额外重复 5 帧定格共 2.00 秒，总计 82 帧（27.33 秒），无音轨。",
+      "proof": {
+        "path": "gallery/gomoku-greedy-white/movie-proof.json",
+        "sha256": "sha256:42149e52ff9fb5c5ed686588edd8748d6ecc855ec3c5ec2153f63d971194832c"
+      }
     }
   },
   {
@@ -2875,6 +3029,16 @@
     "evidence": {
       "path": "gallery/xx142-b2exe-ghost-219/receipt.json",
       "sha256": "sha256:0cd987d6ce0cbe8f594f259fa9685b4a1e6abd09f2919998a7b60687610112c2"
+    },
+    "movie": {
+      "path": "gallery/xx142-b2exe-ghost/xx142-b2exe-ghost.mp4",
+      "sha256": "sha256:9a8688795929d4ed17342b5167b14b24da3bcbbd308e1f78252652ce8af69b2e",
+      "frames": 64,
+      "text": "4 fps，每 4 tick 采样 1 帧（第 0 至 223 tick，共 57 个状态），抵达出口通关态停留 2.00 秒；共 64 帧，16.00 秒，原版 WebGL 前端无声直录。",
+      "proof": {
+        "path": "gallery/xx142-b2exe-ghost/movie-proof.json",
+        "sha256": "sha256:f208abed5fcfd628a9c601878f0e7ac02c3269e4239ac4f7a30e979ad232eab6"
+      }
     }
   },
   {
@@ -3093,6 +3257,16 @@
     "evidence": {
       "path": "gallery/html-dungeon-crawl/evidence.json",
       "sha256": "sha256:3fe8765a0aab715ab8a01d2f078618260a35f918c6c76f94be469e60f2c69c2d"
+    },
+    "movie": {
+      "path": "gallery/html-dungeon-crawl/html-dungeon-crawl.mp4",
+      "sha256": "sha256:5eaf5cbd3040080d169e60c3e30bf374227ed657018333da3b584af459d671a1",
+      "frames": 501,
+      "text": "回合制全程 1,500 步，每 3 步采 1 帧（含初始帧与第 1,500 步终帧，共 501 帧），以 15 fps 播放，时长 33.40 秒。原版 960×600 视口含 HUD 与小地图，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/html-dungeon-crawl/movie-proof.json",
+        "sha256": "sha256:7e29fb5ecb578c7667c3415297ecfb198876c4b0d21cfe710c4e915b5b25810c"
+      }
     }
   },
   {
@@ -3165,6 +3339,16 @@
     "evidence": {
       "path": "gallery/bsp-roguelike/receipt.json",
       "sha256": "sha256:8db89199464c128808cedbbf595d5ead6cc3af7e4a7f7cc9c1d1e8ee0238d9ed"
+    },
+    "movie": {
+      "path": "gallery/bsp-roguelike/bsp-roguelike.mp4",
+      "sha256": "sha256:191e5a12d63308b851350f070628cc4b2dc2dc8ccbe860842f76066833d2c7ef",
+      "frames": 501,
+      "text": "回合制全程 1,500 步，每 3 步采 1 帧（含初始帧与第 1,500 步终帧，共 501 帧），以 15 fps 播放，时长 33.40 秒。原版 600×640 Canvas 画面，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/bsp-roguelike/movie-proof.json",
+        "sha256": "sha256:2236c86addb294d29439ff651c73772f74337b600a5b1947b72426726b764377"
+      }
     }
   },
   {
@@ -3204,6 +3388,16 @@
     "evidence": {
       "path": "gallery/rogue-2d/receipt.json",
       "sha256": "sha256:20e03386ac8029f0467e9745bc8e9f6b51e6139fa7d79a9041f55c2f5dfbe883"
+    },
+    "movie": {
+      "path": "gallery/rogue-2d/rogue-2d.mp4",
+      "sha256": "sha256:c368f8fa169b91ff56e4ac4a3f64e75f3d26b8ab9afb380ed2a69663ee81ed67",
+      "frames": 121,
+      "text": "回合制全程 120 步（含初始帧共 121 帧），逐回合全采，以 6 fps 播放，时长 20.17 秒。原版 DOM 棋盘区域，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/rogue-2d/movie-proof.json",
+        "sha256": "sha256:bc32f02944184f0d7f84d07aa35cd40b70d830a5c4d89c316d50aa7de41bbb9a"
+      }
     }
   },
   {
@@ -3431,6 +3625,16 @@
     "evidence": {
       "path": "gallery/ps-whaleworld-1/receipt.json",
       "sha256": "sha256:68083999f969959dfd7aa4f016ef235ee504100d28adab748b902d3dfa08c53a"
+    },
+    "movie": {
+      "path": "gallery/ps-whaleworld-1/ps-whaleworld-1.mp4",
+      "sha256": "sha256:15a903bca02fd338bad2e34f3a0f11f005e6d232350ebdf8436f5af681ddce3b",
+      "frames": 42,
+      "text": "4 fps，每步 1 帧（共 34 步、35 个棋盘态），通关态停留 2.00 秒；共 42 帧，10.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-whaleworld-1/movie-proof.json",
+        "sha256": "sha256:3cf97a8c7fabeeebd0f1062b1545f3354cac22ee15a73016cbe2bec3a59804ea"
+      }
     }
   },
   {
@@ -3473,6 +3677,16 @@
     "evidence": {
       "path": "gallery/ps-modality-1/receipt.json",
       "sha256": "sha256:bcc2e8e3dd34be67d37678ccc3ed44397f0e2fcca2c0e8160a33bc9ec17c71eb"
+    },
+    "movie": {
+      "path": "gallery/ps-modality-1/ps-modality-1.mp4",
+      "sha256": "sha256:9431d2d45108beb81d63960564b5a01b67863451cacb7d8a7d5197b73ddc3bbb",
+      "frames": 41,
+      "text": "4 fps，每步 1 帧（共 33 步、34 个棋盘态），通关态停留 2.00 秒；共 41 帧，10.25 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-modality-1/movie-proof.json",
+        "sha256": "sha256:ebd6554c36144fdbec4c7550d7a306dea7aa5ea7578500a7c1eb0702f8e2beaf"
+      }
     }
   },
   {
@@ -3515,6 +3729,16 @@
     "evidence": {
       "path": "gallery/ps-blockfaker-0/receipt.json",
       "sha256": "sha256:7c2dfa6cf9c07aff06f28073c3b5d59b5a8fb0dbe4c896322f922f9cfcaec824"
+    },
+    "movie": {
+      "path": "gallery/ps-blockfaker-0/ps-blockfaker-0.mp4",
+      "sha256": "sha256:1fc68edc8c36406729ab155e9178b9afb50c80e5cadca52bdf2f227fa5a7b692",
+      "frames": 32,
+      "text": "3 fps，每步 1 帧（共 26 步、27 个棋盘态），通关态停留 2.00 秒；共 32 帧，10.67 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-blockfaker-0/movie-proof.json",
+        "sha256": "sha256:a494e569b99bde6d4eb428665c92a80b48dcbecddaa8574ee160e61106336346"
+      }
     }
   },
   {
@@ -3609,6 +3833,16 @@
     "evidence": {
       "path": "gallery/ps-gobble-rush-19/receipt.json",
       "sha256": "sha256:4d471d7da60051e89a69f0dbd38c0d4f4c3df3c6baee04bfbd84afe6529a2e44"
+    },
+    "movie": {
+      "path": "gallery/ps-gobble-rush-19/ps-gobble-rush-19.mp4",
+      "sha256": "sha256:3c33d41101ea036e66db90cbb74628ca66d18fd33da23a55bb15b7e9363de3d9",
+      "frames": 23,
+      "text": "3 fps，每步 1 帧（共 17 步、18 个棋盘态），通关态停留 2.00 秒；共 23 帧，7.67 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-gobble-rush-19/movie-proof.json",
+        "sha256": "sha256:e67bef471e0ee8850a8a5afe3216cce222bbb8330464758cee2e375cf3644632"
+      }
     }
   },
   {
@@ -3651,6 +3885,16 @@
     "evidence": {
       "path": "gallery/ps-slidings-21/receipt.json",
       "sha256": "sha256:bc3725a023299ae1689ac7ed80d28ac7afd3cd23369f548d222f15e894d396f4"
+    },
+    "movie": {
+      "path": "gallery/ps-slidings-21/ps-slidings-21.mp4",
+      "sha256": "sha256:6e876c3bd6b09462606a3526ae5d37e8fd69fcb2acdcf134ad025b66cfdb4e99",
+      "frames": 23,
+      "text": "3 fps，每步 1 帧（共 17 步、18 个棋盘态），通关态停留 2.00 秒；共 23 帧，7.67 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-slidings-21/movie-proof.json",
+        "sha256": "sha256:0bebd55bb14b3452e4c1d3f6c2891aaeb60ea7bb6d17d7aed87e1387bda8371c"
+      }
     }
   },
   {
@@ -3693,6 +3937,16 @@
     "evidence": {
       "path": "gallery/ps-lovendpieces-1/receipt.json",
       "sha256": "sha256:244d6e39a767325e62a55a3d7ee9f19dbd55c1a024946845dd1fd8cf52e8f2f8"
+    },
+    "movie": {
+      "path": "gallery/ps-lovendpieces-1/ps-lovendpieces-1.mp4",
+      "sha256": "sha256:22f75e05ad3e9f5c00f7935e6a4b14d78b0dd48e0665cd6ce04b7883418a3462",
+      "frames": 18,
+      "text": "2 fps，每步 1 帧（共 14 步、15 个棋盘态），通关态停留 2.00 秒；共 18 帧，9.00 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-lovendpieces-1/movie-proof.json",
+        "sha256": "sha256:b2f60fd224a3d56775fd9ffb1aaded578944c549ce25d8c318ef01eac30c91bf"
+      }
     }
   },
   {
@@ -3735,6 +3989,16 @@
     "evidence": {
       "path": "gallery/ps-take-heart-lass-11/receipt.json",
       "sha256": "sha256:42a7295de5c00975d1030b5bdbf3ae8644e88f2b8ee82a6acb54908ee53bdfe7"
+    },
+    "movie": {
+      "path": "gallery/ps-take-heart-lass-11/ps-take-heart-lass-11.mp4",
+      "sha256": "sha256:a525f3d3bf9ccc4ba5ca42ce3dbab0bc776a93769a1e919b283dafc5968e5c85",
+      "frames": 17,
+      "text": "2 fps，每步 1 帧（共 13 步、14 个棋盘态），通关态停留 2.00 秒；共 17 帧，8.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-take-heart-lass-11/movie-proof.json",
+        "sha256": "sha256:a77fdefc3734751976941f0817e93916964041c036fd316f9b3c342eb016f8f8"
+      }
     }
   },
   {
@@ -3777,6 +4041,16 @@
     "evidence": {
       "path": "gallery/ps-sokoban-match3-0/receipt.json",
       "sha256": "sha256:98673fa8ab9332d5753c696307ac0de684d40a7bb7370cc85f47566c0f66c105"
+    },
+    "movie": {
+      "path": "gallery/ps-sokoban-match3-0/ps-sokoban-match3-0.mp4",
+      "sha256": "sha256:c3562f25bfedbcace8d1674f8ffb7638254be37786bf8adf352696de53852bd8",
+      "frames": 17,
+      "text": "2 fps，每步 1 帧（共 13 步、14 个棋盘态），通关态停留 2.00 秒；共 17 帧，8.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-sokoban-match3-0/movie-proof.json",
+        "sha256": "sha256:b552d8f49f0597bbad9ab4b3b9a2a4ffc771bca68897feabdbb8967ba422807a"
+      }
     }
   },
   {
@@ -3865,6 +4139,16 @@
     "evidence": {
       "path": "gallery/ps-midas-2/receipt.json",
       "sha256": "sha256:32bb480b7cdb2d7a21d96de7376a9bf747ae62dc0426f443835b349f911f9e7a"
+    },
+    "movie": {
+      "path": "gallery/ps-midas-2/ps-midas-2.mp4",
+      "sha256": "sha256:8fdb4cd051210cfbfea03f48ad93ad6f71c7f2b9309024ade2f05a1a268f997b",
+      "frames": 15,
+      "text": "2 fps，每步 1 帧（共 11 步、12 个棋盘态），通关态停留 2.00 秒；共 15 帧，7.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-midas-2/movie-proof.json",
+        "sha256": "sha256:36e94aaa4ebbab09cf93ed17663e5ffb74832c3bba6e7b3c2bf22a10149c7a45"
+      }
     }
   },
   {
@@ -3907,6 +4191,16 @@
     "evidence": {
       "path": "gallery/ps-ebony-and-ivory-0/receipt.json",
       "sha256": "sha256:e63040770367dec82c0113a18c5fa873f12d739dd7c5a9d4b0a5048d490088a2"
+    },
+    "movie": {
+      "path": "gallery/ps-ebony-and-ivory-0/ps-ebony-and-ivory-0.mp4",
+      "sha256": "sha256:77f42103a8065709b7955b6b7a29595b784d2a4007a6a3c9b1bd1ada40f6e3af",
+      "frames": 16,
+      "text": "2 fps，每步 1 帧（共 12 步、13 个棋盘态），通关态停留 2.00 秒；共 16 帧，8.00 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-ebony-and-ivory-0/movie-proof.json",
+        "sha256": "sha256:5749506ea197976d01eb72966bdbe4a2e7c0a58f4a93c14e4063489771772bf1"
+      }
     }
   },
   {
@@ -3949,6 +4243,16 @@
     "evidence": {
       "path": "gallery/ps-nekopuzzle-19/receipt.json",
       "sha256": "sha256:1cc18b4c5e62f27cbf06b8c1ef3ebe88378959c73763e14ce7b5fc5ab7429ab2"
+    },
+    "movie": {
+      "path": "gallery/ps-nekopuzzle-19/ps-nekopuzzle-19.mp4",
+      "sha256": "sha256:c492074f315ef82b9c68b376cd6b8f645465c660255d374242a0b9e117aee7c4",
+      "frames": 13,
+      "text": "2 fps，每步 1 帧（共 9 步、10 个棋盘态），通关态停留 2.00 秒；共 13 帧，6.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-nekopuzzle-19/movie-proof.json",
+        "sha256": "sha256:b40360f2fc7f23e6e645a012754741dc8fc660460373f2660c377e75504f45d4"
+      }
     }
   },
   {
@@ -3991,6 +4295,16 @@
     "evidence": {
       "path": "gallery/ps-mazezam-1/receipt.json",
       "sha256": "sha256:0136430640d7fb5b14a167931a66ee35f9ad81daaaa5a45adf1b15a9b63ae235"
+    },
+    "movie": {
+      "path": "gallery/ps-mazezam-1/ps-mazezam-1.mp4",
+      "sha256": "sha256:f6f93b7fccb7a6ad97ae9af9209b3ffd2671cb61fee89a884f446daa7efc2daf",
+      "frames": 19,
+      "text": "2 fps，每步 1 帧（共 15 步、16 个棋盘态），通关态停留 2.00 秒；共 19 帧，9.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-mazezam-1/movie-proof.json",
+        "sha256": "sha256:9bae30b12be995f5a7dbfe11b2d37025344c5dd9a707dc8c4608a845fee7d997"
+      }
     }
   },
   {
@@ -4033,6 +4347,16 @@
     "evidence": {
       "path": "gallery/ps-sticky-blocks-0/receipt.json",
       "sha256": "sha256:76ff59e2e4a418fc363885a28b7776e5c5f0c7107f80cb83bdfe7fcfdfc5346c"
+    },
+    "movie": {
+      "path": "gallery/ps-sticky-blocks-0/ps-sticky-blocks-0.mp4",
+      "sha256": "sha256:ea00c6ec527d9030a10ac6f12cb2bd36b49e888f1ae0fa3ffd1c9ddb07ae0b6d",
+      "frames": 11,
+      "text": "2 fps，每步 1 帧（共 7 步、8 个棋盘态），通关态停留 2.00 秒；共 11 帧，5.50 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/ps-sticky-blocks-0/movie-proof.json",
+        "sha256": "sha256:41e11da7ca687e13590090d0de9c56c1ab96ed39b35adfc7b02c32b2af54feb1"
+      }
     }
   },
   {
@@ -4116,6 +4440,16 @@
     "evidence": {
       "path": "gallery/industry-cat-navigation/receipt.json",
       "sha256": "sha256:7a00237f0b0b846c67b41a897b1f69324b5de1db35f1ef6a34ef7aae18c7c8b2"
+    },
+    "movie": {
+      "path": "gallery/industry-cat-navigation/industry-cat-navigation.mp4",
+      "sha256": "sha256:b2d1b6582cdba81be37618e82d305de68f2c260f7a8c76510c89ab66b3816c4d",
+      "frames": 93,
+      "text": "4 fps，每步 1 帧（含 5 次放块与 79 步走位，共 86 个动作态），归家通关画面停留 2.00 秒；共 93 帧，23.25 秒，原版画布无声直录。",
+      "proof": {
+        "path": "gallery/industry-cat-navigation/movie-proof.json",
+        "sha256": "sha256:a7878646a8138766fbefa2ee608eebc7f3fc052b3d5e0b8a2cc5a7c9511991f3"
+      }
     }
   },
   {
@@ -4351,6 +4685,16 @@
     "evidence": {
       "path": "gallery/industry-map/receipt.json",
       "sha256": "sha256:b32e5e9ea2dd5a383fea753b8bdc22d710d2e35d7e0924b865c7d455bc546afb"
+    },
+    "movie": {
+      "path": "gallery/industry-map/industry-map.mp4",
+      "sha256": "sha256:282ebcddb0185ea6d43ad901a4251084146eb7c353f5457ef9287dba0618e40c",
+      "frames": 88,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐项上色（共 80 项、81 个棋盘态，含 26 次已知色重写，第 78 项判成；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 88 帧，22.00 秒，原版棋盘绘制无声直录（偶数编码补 1px 底色边）。",
+      "proof": {
+        "path": "gallery/industry-map/movie-proof.json",
+        "sha256": "sha256:095968c49c79fb29fe64d44156b96f592e02c94f5075f73d6b21d015dfc9839a"
+      }
     }
   },
   {
@@ -5112,7 +5456,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-signpost/tatham-signpost.mp4",
+      "sha256": "sha256:82b071446bc648421a7f639d31e16564f4fce9df2f81f3534068ed42ed49fb86",
+      "frames": 89,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐项读入编号并连线（共 81 项、82 个棋盘态，保留开局自动接续，第 79 项连通；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 89 帧，22.25 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-signpost/movie-proof.json",
+        "sha256": "sha256:89f05a0a3eb670f7f49dca61782732187d14897a36dbff948c24a9f968c7310e"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-signpost/origin.json",
       "sha256": "sha256:f1a7a2e080499e29ff0fe202920942c5b3d6834e9280d19c6267f90294191c70"
@@ -5149,7 +5502,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-undead/tatham-undead.mp4",
+      "sha256": "sha256:8b5777b1f2435873bf8402fe6cf4a7bcd4f511ad0c0406c2d95c22273b3dde2d",
+      "frames": 40,
+      "text": "basis=solution；3 fps，按求解器解答顺序逐格放置怪物（共 34 项、35 个棋盘态；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 40 帧，13.33 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-undead/movie-proof.json",
+        "sha256": "sha256:b7ef7ea705f207038ed0f146fcae387a52f62672b168b97d9ce5291d3a73faf8"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-undead/origin.json",
       "sha256": "sha256:04a986b7022c87a4f05fd1fb091956af99a45ebe5bc9cef16e64c3ce139f46a7"
@@ -5186,7 +5548,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-magnets/tatham-magnets.mp4",
+      "sha256": "sha256:61a5b6c66643bb25de0dda50f82f7070884342034abf4ffb6751ff4ca6fd0f08",
+      "frames": 98,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐项放置磁铁与中性牌（共 90 项、91 个棋盘态，第 88 项判成；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 98 帧，24.50 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-magnets/movie-proof.json",
+        "sha256": "sha256:236eb65237313ad4bc22c241b9f9e8767daf6586278cdca1ba0d26b2e04a9a6f"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-magnets/origin.json",
       "sha256": "sha256:89873ae75a4f7cc8152c97420368461d0913030b7e094b6461fddec1895251db"
@@ -5229,7 +5600,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-filling/tatham-filling.mp4",
+      "sha256": "sha256:b1c13485159a2b8602dbaa8c8bf8e3f50c0e3313840e9d99d1b17986b51e2e88",
+      "frames": 82,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 3 项采样 1 帧（共 221 项、75 个棋盘态，跳过 92 个给定数；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 82 帧，20.50 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-filling/movie-proof.json",
+        "sha256": "sha256:34b8ba146c3f1a55bd08e0af9693e14611ac4c76911755447f9e0eb805b4917f"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-filling/origin.json",
       "sha256": "sha256:5c833d1cda3b4532265186007500f065c7e18ede568146e8bc6121c969995d3f"
@@ -5266,7 +5646,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-galaxies/tatham-galaxies.mp4",
+      "sha256": "sha256:e3f3f3910918d511dc85d3533a86955f37718f440fbbc0f1437072c9feae75cb",
+      "frames": 77,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 3 项采样 1 帧（共 205 项、70 个棋盘态，逐段切换内部边界；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 77 帧，19.25 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-galaxies/movie-proof.json",
+        "sha256": "sha256:c484c9479604ef58a03b17353002e7b4e2d577c9788dffe0a27872eff719d700"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-galaxies/origin.json",
       "sha256": "sha256:b18724a8ce3307e6ab39b75c01f30534878f7ef378dd0b2dcedafa7d626bfcad"
@@ -5392,7 +5781,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-keen/tatham-keen.mp4",
+      "sha256": "sha256:f3b6051b10b4e99ea40557d8287d123a923e964054c2e10a337add9bf6911c9f",
+      "frames": 89,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐格填数（共 81 项、82 个棋盘态；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 89 帧，22.25 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-keen/movie-proof.json",
+        "sha256": "sha256:74733b79615cf44ab6c28f615f9e90c1bf10ecf1a936e3099a7b634dc3847592"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-keen/origin.json",
       "sha256": "sha256:b2374bce0e3774dd70cb9433db6e139e31eeda0bc703704da6e46d16f4d61c88"
@@ -5435,7 +5833,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-towers/tatham-towers.mp4",
+      "sha256": "sha256:113e0e5f1f5171f122b804c15289b6d834bd996383f52312ec4e07b1933eb3b7",
+      "frames": 72,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐格填高（共 64 项、65 个棋盘态，跳过 7 个给定数，第 63 项判成；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 72 帧，18.00 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-towers/movie-proof.json",
+        "sha256": "sha256:e23882b3ecc6152b1f524071bc93ba0dddb1616121da8f8b394dbd5335d165bf"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-towers/origin.json",
       "sha256": "sha256:0c5a359aa2b4f4a705187ea0e5eb697e55907568a93d08c9f9448aeab2b066c3"
@@ -5472,7 +5879,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-rect/tatham-rect.mp4",
+      "sha256": "sha256:d5719d7dba942a4771a2fcc3ec453df4f4bae73584e9dd308bec815238424d78",
+      "frames": 92,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 5 项采样 1 帧（共 420 位、85 个棋盘态，先竖边后横边，第 397 位判成；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 92 帧，23.00 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-rect/movie-proof.json",
+        "sha256": "sha256:1aa23bbf2e381da13b8419fdcb9edc79fc310f6bb8735ac1119e34040e3e8a15"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-rect/origin.json",
       "sha256": "sha256:fa656132c82689495f57ab2fd8ac97eceea5574779f853a860b960e3620ab30f"
@@ -5509,7 +5925,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-range/tatham-range.mp4",
+      "sha256": "sha256:afc01041c59d8084555763fdf740633c9bb2629d6fbc53ad8e46ed1628c27ac7",
+      "frames": 67,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 2 项采样 1 帧（共 118 项、60 个棋盘态，依次标白或涂黑；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 67 帧，16.75 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-range/movie-proof.json",
+        "sha256": "sha256:89d5906b0e92b74f51598fda12a011cd0152479d739d65ad1e5cd2da09b47125"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-range/origin.json",
       "sha256": "sha256:7b39d834b008b18ff7c166e79eaa3937baadc1bfc3beba070d2eb8d5155f2891"
@@ -5552,7 +5977,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-singles/tatham-singles.mp4",
+      "sha256": "sha256:85017f47eeda076831381e86aaefd04c2e7d70ede8e7ea6d45a1528745927a45",
+      "frames": 80,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 2 项采样 1 帧（共 144 项、73 个棋盘态，第 140 项判成；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 80 帧，20.00 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-singles/movie-proof.json",
+        "sha256": "sha256:bfd46cd27b8e4e3ef6c308f42ef4cd54d5277522c5699cd87227f6a792fd460a"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-singles/origin.json",
       "sha256": "sha256:5664d0159e022988493b54acee67fafbddd5116c2989183d9f1a0e44f5e96544"
@@ -5595,7 +6029,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-dominosa/tatham-dominosa.mp4",
+      "sha256": "sha256:ddc317b7d1381d5085fdd34db311e6933161eb2ab7a5ec1b7f0ed14efcbfaf54",
+      "frames": 99,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐张放置骨牌（共 91 项、92 个棋盘态；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 99 帧，24.75 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-dominosa/movie-proof.json",
+        "sha256": "sha256:117adfab7243baa188168d133d61494bb3c714714d6eff85f27de3940f6a7865"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-dominosa/origin.json",
       "sha256": "sha256:fc19c1a93dbd2fb8e115a3fa234ed6c62d73401d0d208a0939e2b7b6823e995a"
@@ -5638,7 +6081,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-slant/tatham-slant.mp4",
+      "sha256": "sha256:ee78f43331ff1f7fdbc2baa6a97686ba87df74f3c571dfc3b61e6b60fa56dd68",
+      "frames": 80,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 2 项采样 1 帧（共 144 项、73 个棋盘态，按行绘制斜线；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 80 帧，20.00 秒，原版棋盘绘制无声直录（偶数编码补 1px 底色边）。",
+      "proof": {
+        "path": "gallery/tatham-slant/movie-proof.json",
+        "sha256": "sha256:0252e42b761ffcea726bd9a60619eeb389f4d4b523e0d76fb464059b6224e3d5"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-slant/origin.json",
       "sha256": "sha256:5fc35cdae875a275fbd1ff1b67e1c491a507ef4183099f7b96d0ee2551169927"
@@ -5681,7 +6133,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-pattern/tatham-pattern.mp4",
+      "sha256": "sha256:b37e327e006e0e1f05be40e15b184ad4e54ff881e36d7245029ee211a49228cc",
+      "frames": 88,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 5 项采样 1 帧（共 400 位、81 个棋盘态，按行填涂黑白格；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 88 帧，22.00 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-pattern/movie-proof.json",
+        "sha256": "sha256:ecd7e62d96cedf0081232d127bdb047c7c444b77d43af568c1ab5a860a33cd94"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-pattern/origin.json",
       "sha256": "sha256:77a1adfff1c7f08d5ec932b89fdda7851b454bbefd98887cddb1160a0f0ecae9"
@@ -5724,7 +6185,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-unruly/tatham-unruly.mp4",
+      "sha256": "sha256:82d8ad3c8b711c36c32514f8adf6e26c6bd994dc5d8063d5e366cde7d4483444",
+      "frames": 74,
+      "text": "basis=solution；4 fps，按求解器解答顺序每 3 项采样 1 帧（共 196 项、67 个棋盘态，跳过 48 个给定格，第 194 项判成；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 74 帧，18.50 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-unruly/movie-proof.json",
+        "sha256": "sha256:952ca3e4241058ae58f0222c154bde056c7b4cc45d36cf6375a475f255856239"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-unruly/origin.json",
       "sha256": "sha256:b9c299bd8e31fbcc1c0e3c417eafeaac410aca9b1e8b7405cce17606e5931ba0"
@@ -5767,7 +6237,16 @@
     "poster": 1,
     "pixel": false,
     "coverage": "game",
-    "movie": null,
+    "movie": {
+      "path": "gallery/tatham-unequal/tatham-unequal.mp4",
+      "sha256": "sha256:58c01e10896187ae55acba98ade5e46888172b802a3b7fe94049e9dd8736c1b7",
+      "frames": 89,
+      "text": "basis=solution；4 fps，按求解器解答顺序逐格填数（共 81 项、82 个棋盘态，跳过 5 个给定数；展示求解器答案回放，非搜索过程），完解态停留 2.00 秒；共 89 帧，22.25 秒，原版棋盘绘制无声直录。",
+      "proof": {
+        "path": "gallery/tatham-unequal/movie-proof.json",
+        "sha256": "sha256:8009a80d581f152146a49da3b78b0408b8711cc3fdcaa5808a48a83e162f0011"
+      }
+    },
     "evidence": {
       "path": "gallery/tatham-unequal/origin.json",
       "sha256": "sha256:c7c27359850099b257a9c442e7f0f55084b188facfcf8188e0e6eed556121fd8"
@@ -6328,6 +6807,16 @@
     "evidence": {
       "path": "gallery/asteroids-ace/receipt.json",
       "sha256": "sha256:1a768ec808f7b985c4e90dd0d6b66be6086b4ec752bc671c70a723759c2f82e8"
+    },
+    "movie": {
+      "path": "gallery/asteroids-ace/asteroids-ace.mp4",
+      "sha256": "sha256:db2a584ea9c37f84e4587915cbdca466418e1567c3f3452bb7275f85bf3b30f8",
+      "frames": 588,
+      "text": "原版 1028×768 Canvas 2D 画布（黑底），40 Hz 每 2 步采样 1 帧共 588 帧（20 fps，29.40 秒，第 2–1,176 步）。通关 10 波、6,000 分、0 死亡，末帧止于第 1,176 步通关判定。",
+      "proof": {
+        "path": "gallery/asteroids-ace/movie-proof.json",
+        "sha256": "sha256:3fc3bafcdaefd05970f2873db76150d08a2a4f394924fb620956094badbd5737"
+      }
     }
   },
   {
@@ -6884,6 +7373,16 @@
     "evidence": {
       "path": "gallery/hex-west-east/receipt.json",
       "sha256": "sha256:67967bc2c99543c3c104c7f15ac0d4e4d96f160a5d552a7905865f5fd7e9a262"
+    },
+    "movie": {
+      "path": "gallery/hex-west-east/hex-west-east.mp4",
+      "sha256": "sha256:4b5a4ffca38e940bc2266a5621cbc57bab12bbd29be4fdbe0b5279dca6e3e1ce",
+      "frames": 51,
+      "text": "2 fps，每手一帧（第 0 手空盘经 4 手预置与 43 手计分落子至第 47 手蓝方东西贯通金色胜路，共 48 帧），终局画面额外重复 3 帧定格共 2.00 秒，总计 51 帧（25.50 秒），无音轨。",
+      "proof": {
+        "path": "gallery/hex-west-east/movie-proof.json",
+        "sha256": "sha256:b1b7239a1db84aa2a3af2837c6da9ce15442e06524a45d90d8ec51b644235bef"
+      }
     }
   },
   {
@@ -6918,6 +7417,16 @@
     "evidence": {
       "path": "gallery/narabe-clear-drop/receipt.json",
       "sha256": "sha256:46e217d0da4f19fdc4c96aa85319668004117ba476ca5423a82545a0e53184fa"
+    },
+    "movie": {
+      "path": "gallery/narabe-clear-drop/narabe-clear-drop.mp4",
+      "sha256": "sha256:bef29fc91021b575ec64a12a467391622a9407301eca83c6bfd2fbc88a68e8e1",
+      "frames": 39,
+      "text": "2 fps，每手一帧（第 0 手空盘经 2 手预置与 33 手计分落子至第 35 手黑方消行后纵向连四，共 36 帧），终局画面额外重复 3 帧定格共 2.00 秒，总计 39 帧（19.50 秒），无音轨。",
+      "proof": {
+        "path": "gallery/narabe-clear-drop/movie-proof.json",
+        "sha256": "sha256:6ce0f321bc9be492437342ed61b5277579e3947f6ac41b1e20780ef72ceaa5a4"
+      }
     }
   },
   {
@@ -7188,6 +7697,16 @@
     "evidence": {
       "path": "gallery/dictionary-act-0/receipt.json",
       "sha256": "sha256:9226c5e4b34be2154a3c52607fe42c9d39e0b1ebfd35e65fa7a93328b09c7e7e"
+    },
+    "movie": {
+      "path": "gallery/dictionary-act-0/dictionary-act-0.mp4",
+      "sha256": "sha256:255715629c8ac6789ac480ad393c2109a77aae32644209e6f43563d80253fd00",
+      "frames": 18,
+      "text": "2 fps，每步 1 帧（共 14 步、15 个棋盘态），拼出 ACT 通关态停留 2.00 秒；共 18 帧，9.00 秒，PuzzleScript 原版画布无声直录。",
+      "proof": {
+        "path": "gallery/dictionary-act-0/movie-proof.json",
+        "sha256": "sha256:ec0be2e663fc2bd1b0d698a0877f2093f4cda867d725d7a847ea4857846fc003"
+      }
     }
   },
   {
@@ -7735,7 +8254,17 @@
         "sha256": "sha256:7c0f8df24fc8dba4bca67a9d9ed4ae2d284f73f82031fa809a9ef6f6e95361b2",
         "text": "43.20 秒完赛，刷新本次离线存档的最佳时间"
       }
-    ]
+    ],
+    "movie": {
+      "path": "gallery/unicorn-drift/unicorn-drift.mp4",
+      "sha256": "sha256:e497b9e329e308325dfa062f9f3838ee59b6af11fa9226215ac41058bdfd7052",
+      "frames": 1387,
+      "text": "原版 Unicorn Drift WebGL 3D 渲染与原生 HUD（960×540），60 Hz 每 2 步采样 1 帧共 1,387 帧（30 fps，46.23 秒）。双进程逐帧哈希完全一致。",
+      "proof": {
+        "path": "gallery/unicorn-drift/movie-proof.json",
+        "sha256": "sha256:456c93d4f5a72458d9f7713816ce1b86e9cb856137d04585bdff9a97b50750c2"
+      }
+    }
   },
   {
     "id": "craigoley-neon-drift",
@@ -7903,6 +8432,16 @@
     "evidence": {
       "path": "gallery/iioengine-racer/receipt.json",
       "sha256": "sha256:cbde2fe1dd80f4c5c3cccadd5acf012a78d9a6275b546ab6929240a26fb74fb3"
+    },
+    "movie": {
+      "path": "gallery/iioengine-racer/iioengine-racer.mp4",
+      "sha256": "sha256:e513eddec9be3fb86b0a64d605829570be73bbb51ffb0b9616c1b01aef1f6804",
+      "frames": 3005,
+      "text": "三圈全程 6,010 步（60 Hz，100.167 秒），每 2 步录一帧，共 3,005 帧、30 fps（片长 100.167 秒）。按榜单规则在移动后触发判圈与仪表更新，第 6,010 步冲线成绩 100.15 秒（最佳单圈 32.85 秒），零碰撞零离道。",
+      "proof": {
+        "path": "gallery/iioengine-racer/movie-proof.json",
+        "sha256": "sha256:bc8360012c853c23b2289ede190405d9175c45bd0e81be3293e3c24fada6c439"
+      }
     }
   },
   {
@@ -8086,7 +8625,16 @@
     "determinism_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
     "observed_hash": "sha256:a4576ef6205d5ae08a4e29f4fd410c43a4bed1d0fdcb28cd3f2866c8ae12f1b3",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/space-cadet-pinball/space-cadet-pinball.mp4",
+      "sha256": "sha256:c519560270379b3c55d889b09b7780c2a1fe2a8de75c602a404a1b1340ff68f7",
+      "frames": 706,
+      "text": "原版 JotJunior/space-pinball TableRenderer + HUDRenderer（900×900，含 8 张上游贴图与计分栏），120 Hz 每 16 步采样 1 帧并以 30 fps 4× 加速回放完整 10,800 步（90 秒零落球、92,900 分，676 独立帧 + 定格 1 秒，共 706 帧 / 23.53 秒）。",
+      "proof": {
+        "path": "gallery/space-cadet-pinball/movie-proof.json",
+        "sha256": "sha256:2643f304a005d051d299b569afd0c175324d7f7c1787f544b437b21fd7adfa8c"
+      }
+    },
     "unit": "步",
     "coverage": "game",
     "frames": [
@@ -8129,7 +8677,16 @@
     "determinism_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5",
     "observed_hash": "sha256:69058d96762d0e132288a0bf84a8ddca937737a7f831ff4a3af3accf632b6ea5",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/pinertia-tiny-table/pinertia-tiny-table.mp4",
+      "sha256": "sha256:f71ea96328973d01edf6fdeb3252a4af70d50c8caf775c5da4ac19526afa4f21",
+      "frames": 471,
+      "text": "原版 XIDA/pinertia Three.js 3D 台面示例（610×900，SwiftShader WebGL 离屏渲染），240 Hz 每 24 步采样 1 帧并以 20 fps 2× 加速回放完整 10,800 步（45 秒内 139 次命中弹柱、13,900 分，451 独立帧 + 定格 1 秒，共 471 帧 / 23.55 秒）。",
+      "proof": {
+        "path": "gallery/pinertia-tiny-table/movie-proof.json",
+        "sha256": "sha256:3256158b3ed17bd5f3b7f7d412c10f076eb02dfe9637007bc53c965076bf6d5d"
+      }
+    },
     "unit": "步",
     "coverage": "game",
     "frames": [
@@ -8172,7 +8729,16 @@
     "determinism_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2",
     "observed_hash": "sha256:0a8d22905aee4636097abb5d228162b880b69f8d4bf2b35b16729b85c7a721d2",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/karakuri-pin-rescue/karakuri-pin-rescue.mp4",
+      "sha256": "sha256:0fbb739754bd3134964de0593e27861c431353cf1d793515381a04b5380cf2fd",
+      "frames": 133,
+      "text": "原版 Karakuri pin-rescue-view.ts（720×960 原生画布），60 Hz 逐帧记录第 0–102 步并以 30 fps 0.5× 慢放完整呈现第 5 关三次拔销与流体成石过关（103 独立帧 + 通关定格 1 秒，共 133 帧 / 4.43 秒）。",
+      "proof": {
+        "path": "gallery/karakuri-pin-rescue/movie-proof.json",
+        "sha256": "sha256:38658628284eeb7288b84ee9460d04840c3001c3a8a08f727524caf781cf5853"
+      }
+    },
     "unit": "步",
     "coverage": "game",
     "frames": [
@@ -8215,7 +8781,16 @@
     "determinism_hash": "sha256:2fb249b9a10b5ec9590d96b27d5441b165b6501a68cc828b840710d24025516e",
     "observed_hash": "sha256:2fb249b9a10b5ec9590d96b27d5441b165b6501a68cc828b840710d24025516e",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/prism-campaign/prism-campaign.mp4",
+      "sha256": "sha256:74e94b90782e346dc32aa825b0a6affcdafffc7c354cf4b76b0339def22ff372",
+      "frames": 843,
+      "text": "原版 js13kGames/prism main.js + ui.js（1024×696，含原生 HUD 与结算弹窗），60 Hz 每 12 步采样 1 帧并以 25 fps 5× 加速回放 40 关全通 9,797 步（零死亡、3,990,203 分，818 独立帧 + 末关定格 1 秒，共 843 帧 / 33.72 秒）。",
+      "proof": {
+        "path": "gallery/prism-campaign/movie-proof.json",
+        "sha256": "sha256:ff1bd6163c83dffff69bc1b970d9091998fffcd6b838c1207851d6eb768b9883"
+      }
+    },
     "unit": "步",
     "coverage": "game",
     "frames": [
@@ -8397,7 +8972,16 @@
     "determinism_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
     "observed_hash": "sha256:9779a15dae34ab7e59ea04902a88c065ab42dd986bcb0e9045864c768fa559c6",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/flatland-td-first-front/flatland-td-first-front.mp4",
+      "sha256": "sha256:c6be8256a667f695d8b36a331417c83afffcf650b5c4e6ffab5414d5bee6ed5d",
+      "frames": 352,
+      "text": "60 Hz 全程 35,089 步（584.82 秒），每 100 步采 1 帧并含起止帧（共 352 帧），以 12 fps（约 20.00 倍速）播放，时长 29.33 秒。原版 PixiJS 战场画布，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/flatland-td-first-front/movie-proof.json",
+        "sha256": "sha256:8fd57371ab69986056ef6d7e52a759e4fc049cda813096955fbe42fc9e2938cc"
+      }
+    },
     "coverage": "game",
     "frames": [
       {
@@ -8440,7 +9024,16 @@
     "determinism_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
     "observed_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/tower-defense-game-prestige/tower-defense-game-prestige.mp4",
+      "sha256": "sha256:a92df131cffc9ddb8b58eaac1f33adde8d6c7786726ade0ad127e82ae9582641",
+      "frames": 343,
+      "text": "60 Hz 全程 10,259 帧（171.00 秒），每 30 步采 1 帧并含起止帧（共 343 帧），以 10 fps（约 5.00 倍速）播放，时长 34.30 秒。原版 PixiJS 战场画布，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/tower-defense-game-prestige/movie-proof.json",
+        "sha256": "sha256:feb2357500b6a3badca7f7a83772199a6ac1a80dc2ffcfb480f713394f84849c"
+      }
+    },
     "coverage": "game",
     "frames": [
       {
@@ -8483,7 +9076,16 @@
     "determinism_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
     "observed_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/tower-defense-game-fresh/tower-defense-game-fresh.mp4",
+      "sha256": "sha256:79999dbaf1025f7c3cbb13f28a17c1f8cf56c3ce0550d8f9a1421aef83204f1f",
+      "frames": 295,
+      "text": "60 Hz 全程 5,861 步（97.68 秒），每 20 步采 1 帧并含起止帧（共 295 帧），以 10 fps（约 3.33 倍速）播放，时长 29.50 秒。原版 PixiJS 战场画布，离线静音复跑，双跑帧哈希一致。",
+      "proof": {
+        "path": "gallery/tower-defense-game-fresh/movie-proof.json",
+        "sha256": "sha256:32d73b6937341a2aca51b3d755fd54b407cc207ead86469d779131caefe7e0fd"
+      }
+    },
     "coverage": "game",
     "frames": [
       {
@@ -8550,6 +9152,16 @@
     "evidence": {
       "path": "gallery/hexfolk/receipt.json",
       "sha256": "sha256:c2dc1ebdf75f5ff31a85d77b729d8faf6b6ab927582f02cc63d80a11e8230bbb"
+    },
+    "movie": {
+      "path": "gallery/hexfolk/hexfolk.mp4",
+      "sha256": "sha256:391ca562d4d4dd5a483ae62675f81c249db6e8b22296d79c7100d42ca07060b4",
+      "frames": 66,
+      "text": "3 fps，按原版 ReplayPlayer 回合步进逐回合一帧（第 0 步开局至第 371 步 30 轮蓝方 41 比 35 终局，共 61 帧），终局画面额外重复 5 帧定格共 2.00 秒，总计 66 帧（22.00 秒），无音轨。",
+      "proof": {
+        "path": "gallery/hexfolk/movie-proof.json",
+        "sha256": "sha256:46a7e41ec1943225eae0bf289bee92c6ebc62c74d9bd80c0fda90413dbc8ebdd"
+      }
     }
   },
   {
@@ -8592,6 +9204,16 @@
     "evidence": {
       "path": "gallery/faience/receipt.json",
       "sha256": "sha256:cd4779c7b3802aaa7862ca2d91ff1d8b5185b706d51f2a0ba1f609c3c2902380"
+    },
+    "movie": {
+      "path": "gallery/faience/faience.mp4",
+      "sha256": "sha256:a39d7f954edf6b57fea804d7f73617bbfcd1b0f2d6b9bc4ee622b8547b855e72",
+      "frames": 56,
+      "text": "2 fps，双方每次取砖一帧（第 0 步开局至第 52 步 5 轮 76 比 39 终局，共 53 帧），统一 1180×1146 视口完整呈现桌面与终局计分面板；终局画面额外重复 3 帧定格共 2.00 秒，总计 56 帧（28.00 秒），无音轨。",
+      "proof": {
+        "path": "gallery/faience/movie-proof.json",
+        "sha256": "sha256:d84a0e023432b239ffba6bd5df9595415a5d8383168dcf2d328e895167a5642b"
+      }
     }
   },
   {
@@ -8634,6 +9256,16 @@
     "evidence": {
       "path": "gallery/simple-catan/receipt.json",
       "sha256": "sha256:0ec8bb5382dea4e2756b1ca6de522576a7a1a730d3554b67715dd8b8bfb90473"
+    },
+    "movie": {
+      "path": "gallery/simple-catan/simple-catan.mp4",
+      "sha256": "sha256:6e0c7d3095bd666278958d37fadc2d5f1627480be3e66d4944065fb1aaf5576b",
+      "frames": 147,
+      "text": "3 fps，三方每次动作一帧（第 0 步开局至第 141 步橙方 10 分胜局弹窗，共 142 帧），终局画面额外重复 5 帧定格共 2.00 秒，总计 147 帧（49.00 秒），无音轨。",
+      "proof": {
+        "path": "gallery/simple-catan/movie-proof.json",
+        "sha256": "sha256:3b388f263ffbf7f5821fb4b01ad867cf817c703e952b01c74af42b0f0ad2d309"
+      }
     }
   },
   {
@@ -8676,6 +9308,16 @@
     "evidence": {
       "path": "gallery/take6/receipt.json",
       "sha256": "sha256:9d97a1976bbd99facfd76b9dce2de675d5a1cf1f06f06da35e239fc8133661c3"
+    },
+    "movie": {
+      "path": "gallery/take6/take6.mp4",
+      "sha256": "sha256:fcca996759d179ee1a2363f4220a6b93605e2d443ae387f53d8c7fe1b1ace03e",
+      "frames": 36,
+      "text": "2 fps，原版 3D 观察器首位玩家每次决策一帧（第 0 步开局至第 32 步 3 轮 3 分最低分获胜，共 33 帧），终局画面额外重复 3 帧定格共 2.00 秒，总计 36 帧（18.00 秒），无音轨。",
+      "proof": {
+        "path": "gallery/take6/movie-proof.json",
+        "sha256": "sha256:06fca25fdd29668de792311f003d515ffa674b13184a15d7c56ce70bf87fa9fa"
+      }
     }
   },
   {
@@ -8718,6 +9360,16 @@
     "evidence": {
       "path": "gallery/table-games-mahjong/receipt.json",
       "sha256": "sha256:16f1af892c1ab0ecb32ee47e1aaf6ab1184451fc5d2ff98b0dd61003bf782ecd"
+    },
+    "movie": {
+      "path": "gallery/table-games-mahjong/table-games-mahjong.mp4",
+      "sha256": "sha256:e48378bda26298d01d0b6ce6606a1bd8002a197aba77d2b38723ccd7dfc10da0",
+      "frames": 21,
+      "text": "1.5 fps，座位 0 每次决策及和牌结算一帧（第 0 步至第 18 步和牌 17 分结算，共 19 帧），终局画面额外重复 2 帧定格共 2.00 秒，总计 21 帧（14.00 秒），无音轨。",
+      "proof": {
+        "path": "gallery/table-games-mahjong/movie-proof.json",
+        "sha256": "sha256:c575695f0045a086d7888206ffae859b0d28c12241392d9751f86470965318a8"
+      }
     }
   },
   {
@@ -8760,6 +9412,16 @@
     "evidence": {
       "path": "gallery/solitaire-ai/receipt.json",
       "sha256": "sha256:83afe3adf4215b8d9064ab4116ddd5936f35b307e56619ca5259ef76b60d676c"
+    },
+    "movie": {
+      "path": "gallery/solitaire-ai/solitaire-ai.mp4",
+      "sha256": "sha256:d29b5ca6af4b5efec59a6593015e6c68e376b0f471f3d9c82e0ec887ee49ba0c",
+      "frames": 128,
+      "text": "3 fps，原版 Pygame 离屏绘制每输入一帧（第 0 步开局至第 122 步 52 张归位获胜提示，共 123 帧），终局画面额外重复 5 帧定格共 2.00 秒，总计 128 帧（42.67 秒），无音轨。",
+      "proof": {
+        "path": "gallery/solitaire-ai/movie-proof.json",
+        "sha256": "sha256:d492c02959ba976ab023bb1dd24e873f0c04cb43867c3903d182261ebdedd5a2"
+      }
     }
   },
   {
@@ -10014,6 +10676,16 @@
     "evidence": {
       "path": "gallery/briarwake/origin.json",
       "sha256": "sha256:d9e656d33959c8314be2f74e2226b106172f1d531b19c29b5f397de7d94eca05"
+    },
+    "movie": {
+      "path": "gallery/briarwake/briarwake.mp4",
+      "sha256": "sha256:719b4a161a157e4330a53c04a419e96c77b7a043631842309911b5a016f83aa8",
+      "frames": 1611,
+      "text": "原版 800×592 画布（预先完成 Three.js 97 块 3D 精灵图集与 12 套光照背景烘焙），60 Hz 每 2 步采样 1 帧共 1,611 帧（30 fps，53.70 秒，第 1–3,221 步）。经典模式 3 波全清、0 死亡、111,155 分。",
+      "proof": {
+        "path": "gallery/briarwake/movie-proof.json",
+        "sha256": "sha256:5e3a90497e08ea9987a6b740d6700a7a1235d3f145a9a938b575e289452b236d"
+      }
     }
   },
   {

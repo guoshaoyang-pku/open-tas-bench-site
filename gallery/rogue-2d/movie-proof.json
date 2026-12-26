@@ -1,0 +1,77 @@
+{
+  "id": "rogue-2d",
+  "game_id": "ext_rogue_2d_js",
+  "run_file": "submissions/runs/ext_rogue_2d_js_scripted_explorer_combat_seed99.json",
+  "run_sha256": "sha256:28abc1a21a9233c1e29720789ac36963fcd9992ee5854d3345d262facc5c05ce",
+  "source": "8f9ce2c2226d1569f53ae67c83dfd567da8ea0a1",
+  "determinism_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+  "observed_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+  "movie_path": "gallery/rogue-2d/rogue-2d.mp4",
+  "video_sha256": "sha256:c368f8fa169b91ff56e4ac4a3f64e75f3d26b8ab9afb380ed2a69663ee81ed67",
+  "frames": 121,
+  "fps": 6.0,
+  "duration_s": 20.1667,
+  "width": 1440,
+  "height": 864,
+  "bytes": 946745,
+  "codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_streams": 0,
+  "crf": 20,
+  "text": "回合制全程 120 步（含初始帧共 121 帧），逐回合全采，以 6 fps 播放，时长 20.17 秒。原版 DOM 棋盘区域，离线静音复跑，双跑帧哈希一致。",
+  "sampling": {
+    "mode": "every_turn",
+    "total_steps": 120,
+    "stride": 1,
+    "includes_initial_frame": true,
+    "includes_terminal_frame": true,
+    "captured_frames": 121,
+    "playback_fps": 6
+  },
+  "dual_run": {
+    "runs": 2,
+    "byte_identical_pre_encode_frames": true,
+    "pass0_observed_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+    "pass1_observed_hash": "sha256:957afdd4a4146b0a6a8ea4ebb5e7ae8689d92e5e92ff6a9a2f9a668940fa2872",
+    "pass0_trace_sha256": "sha256:5e08d791be84d4d6f4412c16576be1bf0f2225e13d9b7de32997d8e0872f982a",
+    "pass1_trace_sha256": "sha256:5e08d791be84d4d6f4412c16576be1bf0f2225e13d9b7de32997d8e0872f982a",
+    "pass0_pre_encode_frames_sha256": "sha256:6a89c9f35210bb645d581452ca2690648320910963db8b6bce81b22abec91322",
+    "pass1_pre_encode_frames_sha256": "sha256:6a89c9f35210bb645d581452ca2690648320910963db8b6bce81b22abec91322",
+    "distinct_pre_encode_frames": 121
+  },
+  "ffmpeg_checks": {
+    "ffprobe": {
+      "video_streams": 1,
+      "audio_streams": 0,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 1440,
+      "height": 864,
+      "nb_frames": 121,
+      "fps": 6.0,
+      "duration_s": 20.1667
+    },
+    "faststart": {
+      "moov_offset": 32,
+      "mdat_offset": 2302,
+      "moov_before_mdat": true,
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    },
+    "decode_error_free": true
+  },
+  "details": {
+    "upstream_dir": "/private/tmp/open-tas-ext-batch12/rogue-2d-game",
+    "upstream_commit": "8f9ce2c2226d1569f53ae67c83dfd567da8ea0a1",
+    "chromium": "161.0.8219.4",
+    "qa_frames": [
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/rogue-2d/early-f0001.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/rogue-2d/mid-f0060.png",
+      "/private/tmp/otb-wave77.cI55kf00/public/vid_strategy_adv/qa/rogue-2d/end-f0120.png"
+    ]
+  }
+}

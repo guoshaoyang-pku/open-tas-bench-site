@@ -1,0 +1,135 @@
+{
+  "id": "radius-raid",
+  "game_id": "ext_radius_raid",
+  "run_file": "submissions/runs/ext_radius_raid_scripted_aim_dodge_seed42.json",
+  "run_sha256": "sha256:b316b9d47eac1c7147401c9238c5911e58e1b056d60428da4bd3a856282e9cf6",
+  "source": "556f01b1fe8162d435729640e5e6c9e1d9363dc1",
+  "full_commit": "556f01b1fe8162d435729640e5e6c9e1d9363dc1",
+  "repo": "js13kGames/radius-raid",
+  "license": "MIT",
+  "determinism_hash": "sha256:924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973",
+  "observed_hash": "sha256:924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973",
+  "movie_path": "gallery/radius-raid/radius-raid.mp4",
+  "video_sha256": "sha256:1d959ef42de7b80e0ae5bf0de0efb1c4f998dbde8d88cffdd0e9d2a960dfb4cf",
+  "video_bytes": 3859473,
+  "frames": 1800,
+  "fps": 30,
+  "duration_s": 60.0,
+  "width": 800,
+  "height": 600,
+  "source_canvas_dimensions": [
+    800,
+    600
+  ],
+  "dimensions": [
+    800,
+    600
+  ],
+  "native_hz": 60,
+  "total_ticks": 3600,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 3600,
+  "text": "原版 800×600 六层 Canvas 2D 合成画布（4 层视差星空网格 + 主舞台 + 前景暗角扫描线），60 Hz 每 2 步采样 1 帧共 1,800 帧（30 fps，60.00 秒，第 2–3,600 步）。570 分、无尽模式 60 秒全程存活。",
+  "timing": "Native 60 Hz (3600 ticks), stride 2 -> 30 fps (1800 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 3600.",
+  "renderer": "Unmodified js13kGames/radius-raid 16 upstream scripts with 6-layer Canvas 2D viewport composite (800x600) in offline headless Chromium.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "renderer": "Canvas2D 6-layer composite headless"
+  },
+  "encoder": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 21,
+    "pix_fmt": "yuv420p",
+    "scale_wh": null,
+    "audio_streams": 0,
+    "faststart": true
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1800,
+  "total_frame_pairs": 1800,
+  "png_stream_sha256": "sha256:30567f14a770d308d00b71991450bac45b5d7c7614167f6d52e9e5b7e964e6f4",
+  "per_frame_hashes_sha256": "sha256:1552cf5fc7c5a6a2b6d8ab4d528616ce1c6c19f3af3fd53f1b7692dbf83aa1d4",
+  "unique_pre_encode_frames": 1800,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:37051cf824b9135e5ad74af1e0a9904a172268a2f5b4bb8770be455ee17d97fc"
+    },
+    {
+      "frame_index": 450,
+      "tick": 902,
+      "pts_s": 15.0,
+      "pre_encode_png_sha256": "sha256:2935ebc75d7c2bbb24143ee4b5ffe0e7d7061b6c314a6fbaf33b5eb99953912e"
+    },
+    {
+      "frame_index": 900,
+      "tick": 1802,
+      "pts_s": 30.0,
+      "pre_encode_png_sha256": "sha256:45ed68d131a8ca834de99c8a18c23aefcab9d009348574dbc743e57f2eec46ef"
+    },
+    {
+      "frame_index": 1350,
+      "tick": 2702,
+      "pts_s": 45.0,
+      "pre_encode_png_sha256": "sha256:6b6663158efd7f51c9696dcbe6f1bc66eccac8590e350fafe0fd52ca8cbd9d1f"
+    },
+    {
+      "frame_index": 1799,
+      "tick": 3600,
+      "pts_s": 59.966667,
+      "pre_encode_png_sha256": "sha256:2fe82793d973df33afdd3351649dfd6b3faa9c93fd37fa86d0b6fcc52a5ccc42"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 20170
+      },
+      {
+        "type": "free",
+        "offset": 20202,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 20210,
+        "size": 3839263
+      }
+    ],
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "video_streams": 1,
+    "width": 800,
+    "height": 600,
+    "nb_frames": 1800,
+    "fps": 30.0,
+    "duration_s": 60.0,
+    "decode_exit_code": 0,
+    "decode_stderr": "",
+    "video_bytes": 3859473
+  },
+  "inspect_frames": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/radius-raid/frame_000270.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/radius-raid/frame_000900.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/radius-raid/frame_001799.png"
+  ],
+  "limitations": [
+    "Captured every 2nd tick (30 fps from native 60 Hz); exact determinism hash verified across all 3,600 ticks in both passes.",
+    "Audio silenced via no-op jsfxr/Audio stubs and --mute-audio; browser outer frame and cursor excluded."
+  ],
+  "elapsed_s": 535.56
+}

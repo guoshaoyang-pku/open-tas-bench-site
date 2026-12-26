@@ -1020,7 +1020,7 @@ const poolCanvasRenderer = (() => {
   };
   const COB_SLOTS = [[1,1],[4,1],[2,1],[3,1],[2,3],[3,3]];
   const COB_RECHARGE = 3475, COB_FLIGHT = 373, KF_STEP = 250;
-  const cv = $("poolCanvas"), ctx = cv ? cv.getContext("2d") : null;
+  const cv = $("poolCanvas"), ctx = cv && typeof cv.getContext === "function" ? cv.getContext("2d") : null;
   let trackIdx = 0, cacheKey = "", keyframes = [], playing = false, rafId = 0, lastTs = 0, playTick = 0;
 
   function cloneState(s) {

@@ -1,0 +1,143 @@
+{
+  "id": "underrun",
+  "game_id": "ext_underrun",
+  "run_file": "submissions/runs/ext_underrun_l1_bfs_cpu_reboot_solver_seed42.json",
+  "run_sha256": "sha256:ac0e180d23bf995312e610b26fe86e7e694a7d15ecf0099d742aaf311159a95b",
+  "source": "f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62",
+  "full_commit": "f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62",
+  "repo": "phoboslab/underrun",
+  "license": "MIT",
+  "determinism_hash": "sha256:d43e8d1f6ad86cb6e8d3764b8898d37e0fb8c11e589425be64cd12d0abfa7baa",
+  "observed_hash": "sha256:d43e8d1f6ad86cb6e8d3764b8898d37e0fb8c11e589425be64cd12d0abfa7baa",
+  "movie_path": "gallery/underrun/underrun.mp4",
+  "video_sha256": "sha256:d5561f71e2e8df0b32b9e72ab499c21be69e1da0a7d58ef3f996fbe5afc6be53",
+  "video_bytes": 5759788,
+  "frames": 1800,
+  "fps": 30,
+  "duration_s": 60.0,
+  "width": 640,
+  "height": 360,
+  "source_canvas_dimensions": [
+    320,
+    180
+  ],
+  "dimensions": [
+    640,
+    360
+  ],
+  "native_hz": 60,
+  "total_ticks": 3600,
+  "stride": 2,
+  "first_tick": 2,
+  "last_tick": 3600,
+  "text": "原版 phoboslab/underrun WebGL 1 画布（320×180 邻近 2× 放大至 640×360），60 Hz 每 2 步采样 1 帧共 1,800 帧（30 fps，60.00 秒，第 2–3,600 步）。L1 关卡重启 1 台 CPU、全程存活。",
+  "timing": "Native 60 Hz (3600 ticks), stride 2 -> 30 fps (1800 frames). Frame i (0-based) shows post-input tick 2 + 2*i at PTS i/30 s; final frame is tick 3600.",
+  "renderer": "Unmodified phoboslab/underrun WebGL 1 renderer (source/renderer.js, m/q2.png, m/l1.png; 320x180 scaled 2x nearest-neighbor to 640x360) in offline headless Chromium SwiftShader.",
+  "browser": {
+    "chromium": "161.0.8219.4",
+    "api": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "canvas": [
+      320,
+      180
+    ]
+  },
+  "encoder": {
+    "codec": "libx264",
+    "preset": "slow",
+    "crf": 25,
+    "pix_fmt": "yuv420p",
+    "scale_wh": [
+      640,
+      360
+    ],
+    "audio_streams": 0,
+    "faststart": true
+  },
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1800,
+  "total_frame_pairs": 1800,
+  "png_stream_sha256": "sha256:d6f6e19f151fd5e2fb94aa5c47453fc0a035afc256e74ab3e7353ada91c27cc7",
+  "per_frame_hashes_sha256": "sha256:02f6f0d66b9ad5f09d85b884b860b323c4942eb1ca023d150af3fe50c62a435b",
+  "unique_pre_encode_frames": 1794,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 2,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:be7b00a60b8532ce729723585e787617fd6a59131fcb626639b1954b66bde160"
+    },
+    {
+      "frame_index": 450,
+      "tick": 902,
+      "pts_s": 15.0,
+      "pre_encode_png_sha256": "sha256:963dea384a9b951997cf36316fb5c2490e0cccfe4514b097a859223566f21397"
+    },
+    {
+      "frame_index": 900,
+      "tick": 1802,
+      "pts_s": 30.0,
+      "pre_encode_png_sha256": "sha256:2884f0b73dfe0b34e27c745b97975e6b659b67a45c192280fe63d24d40b61850"
+    },
+    {
+      "frame_index": 1350,
+      "tick": 2702,
+      "pts_s": 45.0,
+      "pre_encode_png_sha256": "sha256:acd513e30d9f2d87fe236883de7f8f14bb544099fcd19ebbc9a14b57aff6f254"
+    },
+    {
+      "frame_index": 1799,
+      "tick": 3600,
+      "pts_s": 59.966667,
+      "pre_encode_png_sha256": "sha256:9d9567590f19ac7ab32fbe1362e80c1a28f61affe7bd625225d4b6321004af71"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 19726
+      },
+      {
+        "type": "free",
+        "offset": 19758,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 19766,
+        "size": 5740022
+      }
+    ],
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "video_streams": 1,
+    "width": 640,
+    "height": 360,
+    "nb_frames": 1800,
+    "fps": 30.0,
+    "duration_s": 60.0,
+    "decode_exit_code": 0,
+    "decode_stderr": "",
+    "video_bytes": 5759788
+  },
+  "inspect_frames": [
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/underrun/frame_000270.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/underrun/frame_000900.png",
+    "/private/tmp/otb-wave77.cI55kf00/public/vid_shooters_more/inspect/underrun/frame_001799.png"
+  ],
+  "limitations": [
+    "Captured every 2nd tick (30 fps from native 60 Hz); exact determinism hash verified across all 3,600 ticks in both passes.",
+    "Raw 320x180 WebGL canvas scaled 2x nearest-neighbor to 640x360 for crisp yuv420p encoding; DOM terminal notice overlay outside canvas is not composited."
+  ],
+  "elapsed_s": 57.34
+}
