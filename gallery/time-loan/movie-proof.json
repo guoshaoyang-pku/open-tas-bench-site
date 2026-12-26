@@ -1,0 +1,179 @@
+{
+  "id": "time-loan",
+  "game_id": "ext_js_time_loan",
+  "run_file": "submissions/runs/ext_js_time_loan_tas_time_dilation_beam_seed42.json",
+  "run_sha256": "sha256:039eac51ae948b5d51ad043781e76c8d6b9a709d9c2a3013e8eb346cbdcb2e23",
+  "source": "84b152ed7fd6def72fda3082a918a3dc43367943",
+  "full_commit": "84b152ed7fd6def72fda3082a918a3dc43367943",
+  "repo": "https://github.com/JohannesRabauer/time-loan",
+  "license": "MIT",
+  "determinism_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+  "observed_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+  "exact_hash_match": true,
+  "movie_path": "gallery/time-loan/time-loan.mp4",
+  "video_sha256": "sha256:d5a9f097d1ce1f8a527a99b69489292f17019e043f780784b222044a9863a774",
+  "video_bytes": 4880245,
+  "frames": 889,
+  "fps": 10,
+  "duration_s": 88.9,
+  "width": 544,
+  "height": 924,
+  "dimensions": [
+    544,
+    924
+  ],
+  "native_hz": 120,
+  "total_ticks": 21302,
+  "stride": 24,
+  "first_tick": 1,
+  "last_tick": 21302,
+  "text": "原版 JohannesRabauer/time-loan 544×924 竖屏画布（solo giro/haupt，种子 42），120 Hz 每 24 步采样 1 帧共 889 帧（10 fps，2.0× 倍速，88.90 秒覆盖全程 177.52 秒第 1–21,302 步）。0 失误无伤通关 6 层、击破 2 名 Boss，AAA 评级终分 663,107，末帧呈现金色胜利庆祝画面。",
+  "timing": "Native 120 Hz (21302 ticks = 177.52 s), stride 24 -> 10 fps (2.0x speed, 889 frames, 88.90 s). Five zero-tick floor drafts do not advance frame time. Final frame renders post-win celebration.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 889,
+  "total_frame_pairs": 889,
+  "png_stream_sha256": "sha256:b6136125ee7cabf440b07c857d1bb4862255bdebd32c19fe719b058249f23d68",
+  "per_frame_hashes_sha256": "sha256:3e9122b6c3da29c9ff042b805e1478b7b1f2113476915b72346712152a2399bc",
+  "unique_pre_encode_frames": 889,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:586544f055f04b5bb56d5c1e276039e23d7d4b54fb9ac36c6de414ca213da128",
+      "label": "open"
+    },
+    {
+      "frame_index": 444,
+      "tick": 10657,
+      "pts_s": 44.4,
+      "pre_encode_png_sha256": "sha256:5a06a0abec7072da277934aa9ea6ff23b35f5b28fa22d33e738909c71592751b",
+      "label": "mid"
+    },
+    {
+      "frame_index": 888,
+      "tick": 21302,
+      "pts_s": 88.8,
+      "pre_encode_png_sha256": "sha256:e11ba0948f5f3f21359fd4e347379d452a7c4e2b06c0dd3fdc4582fc2b3d062d",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 11238
+      },
+      {
+        "type": "free",
+        "offset": 11270,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 11278,
+        "size": 4868967
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 544,
+      "height": 924,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "10/1",
+      "avg_frame_rate": "10/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 5334000,
+      "duration": "88.900000",
+      "nb_frames": "889"
+    },
+    "audio_streams": 0,
+    "frames": 889,
+    "fps": 10,
+    "duration_s": 88.9,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified JohannesRabauer/time-loan public/js/render.js makeView + art.js + rules.js Canvas 2D (544x924 portrait, solo giro/haupt, view-only RNG seed 9001) in offline headless Chromium.",
+  "source_artifacts": {
+    "public/js/rules.js": "sha256:0f220e03c7f2fb2f5213f8295367c64e1e8ee70f536c3fb4bf0fea66f6406aea",
+    "public/js/render.js": "sha256:bf9c0373313f8373b95db08445413b3e0bbe272ef08d06479d05420c889d3610",
+    "public/js/art.js": "sha256:ac280264f89ca6c06062efd06bc73b3105c24ac05bd13d97c78aa540f18419a1"
+  },
+  "limitations": "Offline silent replay via Playwright route interception (zero audio, zero HTTP servers, zero network requests). View-only particles/shake use deterministic seed 9001 independent of simulation PRNG.",
+  "summary": {
+    "tick": 21302,
+    "score": 663107,
+    "rating": "AAA",
+    "floor": 6,
+    "won": true,
+    "bosses": 2
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+      "summary": {
+        "tick": 21302,
+        "score": 663107,
+        "rating": "AAA",
+        "floor": 6,
+        "won": true,
+        "bosses": 2
+      },
+      "frames": 889,
+      "fps": 10,
+      "first_tick": 1,
+      "last_tick": 21302,
+      "png_stream_sha256": "sha256:b6136125ee7cabf440b07c857d1bb4862255bdebd32c19fe719b058249f23d68",
+      "per_frame_hashes_sha256": "sha256:3e9122b6c3da29c9ff042b805e1478b7b1f2113476915b72346712152a2399bc",
+      "unique_pre_encode_frames": 889,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/time-loan/pass0-time-loan.mp4",
+      "mp4_bytes": 4880245,
+      "mp4_sha256": "sha256:d5a9f097d1ce1f8a527a99b69489292f17019e043f780784b222044a9863a774",
+      "elapsed_s": 25.87,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:ec6ce60efef3a5eb9f9ccce2ae675fdace02887431655615ac9bcb3c8252a62d",
+      "summary": {
+        "tick": 21302,
+        "score": 663107,
+        "rating": "AAA",
+        "floor": 6,
+        "won": true,
+        "bosses": 2
+      },
+      "frames": 889,
+      "fps": 10,
+      "first_tick": 1,
+      "last_tick": 21302,
+      "png_stream_sha256": "sha256:b6136125ee7cabf440b07c857d1bb4862255bdebd32c19fe719b058249f23d68",
+      "per_frame_hashes_sha256": "sha256:3e9122b6c3da29c9ff042b805e1478b7b1f2113476915b72346712152a2399bc",
+      "unique_pre_encode_frames": 889,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/time-loan/pass1-time-loan.mp4",
+      "mp4_bytes": 4880245,
+      "mp4_sha256": "sha256:d5a9f097d1ce1f8a527a99b69489292f17019e043f780784b222044a9863a774",
+      "elapsed_s": 26.57,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

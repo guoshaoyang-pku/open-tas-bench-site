@@ -1,0 +1,192 @@
+{
+  "id": "echo-survivors",
+  "game_id": "ext_js_ecsia",
+  "run_file": "submissions/runs/ext_js_ecsia_echo_survivors_s42_tas_v2.json",
+  "run_sha256": "sha256:1cbde391de24781c9ab36d7d71af7075da3b27a9115d8e8777af5b47fd2cdd50",
+  "source": "66c01811",
+  "full_commit": "66c01811b812ff1d9b94601aae6ccf67c8b3c0b5",
+  "repo": "https://github.com/andymai/ecsia",
+  "license": "MIT",
+  "determinism_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+  "observed_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+  "exact_hash_match": true,
+  "movie_path": "gallery/echo-survivors/echo-survivors.mp4",
+  "video_sha256": "sha256:ce6157bbbf595717da06dbf51868add1564b77fef96f5b54e5c6a153a5ef826a",
+  "video_bytes": 5484061,
+  "frames": 602,
+  "fps": 10,
+  "duration_s": 60.2,
+  "width": 768,
+  "height": 432,
+  "dimensions": [
+    768,
+    432
+  ],
+  "native_hz": 60,
+  "total_ticks": 5400,
+  "stride": 9,
+  "first_tick": 1,
+  "last_tick": 5400,
+  "text": "原版 andymai/ecsia Echo Survivors WebGL2 荧光 CRT 画布与原生 HUD（1056×594 渲染、768×432 紧凑编码）（单线程 overdrive=1，种子 42），60 Hz 每 9 步采样 1 帧并保留末段收尾帧共 602 帧（10 fps，60.20 秒，第 1–5,400 步）。满血击倒 Reaper 首领、总击杀 11,565，末帧呈现 0x9c8d7144 哈希校验通过画面。",
+  "timing": "Native 60 Hz (5400 ticks = 90.0 s), stride 9 -> 10 fps (602 frames, 1.5x speed, rendered at native 1056x594 and scaled to 768x432 for size budget). Includes tick 1 through final combat tick 5399 and verification overlay tick 5400.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 602,
+  "total_frame_pairs": 602,
+  "png_stream_sha256": "sha256:469b5c2118fe9d3aaa3e768bc4d91184813195301ff88f0863838ddfc24da1ec",
+  "per_frame_hashes_sha256": "sha256:61699dde00247bffa81c50b72deb852ab8256fe36c1e84a7f38d9e60af5139bf",
+  "unique_pre_encode_frames": 602,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:dcc08d1f01989761cd0432e4fdc2bbd6aa528cd0c353496fd8cf6d59a20ff746",
+      "label": "open"
+    },
+    {
+      "frame_index": 301,
+      "tick": 2710,
+      "pts_s": 30.1,
+      "pre_encode_png_sha256": "sha256:565a62393e16ec9b73d2f72dfb592a92cf53ff8e31b5d5c346c6bd6d86e9a9d3",
+      "label": "mid"
+    },
+    {
+      "frame_index": 601,
+      "tick": 5400,
+      "pts_s": 60.1,
+      "pre_encode_png_sha256": "sha256:091172a7f10b2f7a5eea56b747602705b509716629845a677aca9ab416a4af33",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 7441
+      },
+      {
+        "type": "free",
+        "offset": 7473,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 7481,
+        "size": 5476580
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 768,
+      "height": 432,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 22,
+      "r_frame_rate": "10/1",
+      "avg_frame_rate": "10/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 3612000,
+      "duration": "60.200000",
+      "nb_frames": "602"
+    },
+    "audio_streams": 0,
+    "frames": 602,
+    "fps": 10,
+    "duration_s": 60.2,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified andymai/ecsia Echo Survivors demo (demo/src/main.ts + demo/src/render/gl.ts WebGL2 + DOM CRT HUD, 1056x594 #frame, serial overdrive=1, transpiled via Node 26 stripTypeScriptTypes with zero npm deps) in offline headless Chromium.",
+  "source_artifacts": {
+    "demo/src/main.ts": "sha256:428ca5e2fd9fc646dbe34b43dee09913662d97ad6fc7ba00175b5dc43447aeef",
+    "demo/src/render/gl.ts": "sha256:c20ac2a40831d5d101da2afe75405a4910677bfac1457e69b978e69fbd36fdf7",
+    "demo/src/sim/world.ts": "sha256:9d61a6dabbb772accc6f2ce0853dab0f7b37f53a3e83c0879fa5fea86417d76e",
+    "packages/ecsia/src/index.ts": "sha256:d0ac2a07c7e732de93464f8fca204127dd81fce90c13c3117d73f2bda4e40556"
+  },
+  "limitations": "Offline silent WebGL2 replay via Playwright route interception (TypeScript stripped via built-in Node 26 stripTypeScriptTypes with zero external npm packages; zero audio). Virtual performance clock holds sim ms deterministic at 0.00 ms so dual passes are byte-identical including HUD.",
+  "summary": {
+    "seed": 42,
+    "overdrive": 1,
+    "ticks": 5400,
+    "kills": 11565,
+    "bossDown": true,
+    "survived": true,
+    "playerHp": 100,
+    "playerPow": 309,
+    "fnvHashHex": "0x9c8d7144",
+    "actionsSha256": "sha256:b07d577c331b6deee1e46335e0835a15d3fa6aaa4aa0667c01334b8152839975"
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+      "summary": {
+        "seed": 42,
+        "overdrive": 1,
+        "ticks": 5400,
+        "kills": 11565,
+        "bossDown": true,
+        "survived": true,
+        "playerHp": 100,
+        "playerPow": 309,
+        "fnvHashHex": "0x9c8d7144",
+        "actionsSha256": "sha256:b07d577c331b6deee1e46335e0835a15d3fa6aaa4aa0667c01334b8152839975"
+      },
+      "frames": 602,
+      "fps": 10,
+      "first_tick": 1,
+      "last_tick": 5400,
+      "png_stream_sha256": "sha256:469b5c2118fe9d3aaa3e768bc4d91184813195301ff88f0863838ddfc24da1ec",
+      "per_frame_hashes_sha256": "sha256:61699dde00247bffa81c50b72deb852ab8256fe36c1e84a7f38d9e60af5139bf",
+      "unique_pre_encode_frames": 602,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/echo-survivors/pass0-echo-survivors.mp4",
+      "mp4_bytes": 5484061,
+      "mp4_sha256": "sha256:ce6157bbbf595717da06dbf51868add1564b77fef96f5b54e5c6a153a5ef826a",
+      "elapsed_s": 127.57,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:875c38c7da400c15e75884f285e62962618f6dc60526ecc3d98cb207f0b5f222",
+      "summary": {
+        "seed": 42,
+        "overdrive": 1,
+        "ticks": 5400,
+        "kills": 11565,
+        "bossDown": true,
+        "survived": true,
+        "playerHp": 100,
+        "playerPow": 309,
+        "fnvHashHex": "0x9c8d7144",
+        "actionsSha256": "sha256:b07d577c331b6deee1e46335e0835a15d3fa6aaa4aa0667c01334b8152839975"
+      },
+      "frames": 602,
+      "fps": 10,
+      "first_tick": 1,
+      "last_tick": 5400,
+      "png_stream_sha256": "sha256:469b5c2118fe9d3aaa3e768bc4d91184813195301ff88f0863838ddfc24da1ec",
+      "per_frame_hashes_sha256": "sha256:61699dde00247bffa81c50b72deb852ab8256fe36c1e84a7f38d9e60af5139bf",
+      "unique_pre_encode_frames": 602,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/echo-survivors/pass1-echo-survivors.mp4",
+      "mp4_bytes": 5484061,
+      "mp4_sha256": "sha256:ce6157bbbf595717da06dbf51868add1564b77fef96f5b54e5c6a153a5ef826a",
+      "elapsed_s": 116.68,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

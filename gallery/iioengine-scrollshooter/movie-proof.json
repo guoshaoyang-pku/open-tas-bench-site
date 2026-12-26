@@ -1,0 +1,230 @@
+{
+  "id": "iioengine-scrollshooter",
+  "game_id": "ext_js_iioengine_scrollshooter",
+  "run_file": "submissions/runs/ext_js_iioengine_scrollshooter_tas_intercept_seed99.json",
+  "run_sha256": "sha256:3a75777f1e60562aa1baabdcde75e85452f67bbdb8400fb2c23c7f379d368fc0",
+  "source": "f63fac4d64641961207bfde17f6c93c9a3755c8c",
+  "full_commit": "f63fac4d64641961207bfde17f6c93c9a3755c8c",
+  "repo": "https://github.com/sbiermanlytle/iioengine",
+  "license": "MIT",
+  "determinism_hash": "sha256:f7ce1b0642465ce3b2859917b328564cecce400b0711cd81e31a99b34b9da0e4",
+  "observed_hash": "sha256:f7ce1b0642465ce3b2859917b328564cecce400b0711cd81e31a99b34b9da0e4",
+  "exact_hash_match": true,
+  "movie_path": "gallery/iioengine-scrollshooter/iioengine-scrollshooter.mp4",
+  "video_sha256": "sha256:dc4343d60b5f54ebdf207c6031ae19092c31bfdd9961d376155601286c3f442c",
+  "video_bytes": 4222777,
+  "frames": 1201,
+  "fps": 20,
+  "duration_s": 60.05,
+  "width": 1280,
+  "height": 720,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "native_hz": 60,
+  "total_ticks": 3600,
+  "stride": 3,
+  "first_tick": 1,
+  "last_tick": 3600,
+  "text": "原版 iioengine 1280×720 CanvasRenderer 与 9 张原始精灵图（按榜单 cellSize=64 碰撞网格，星空独立随机流），60 Hz 每 3 步采样 1 帧共 1201 帧（20 fps，60.05 秒，第 1–3,600 步）。3 波次击毁 28 颗大陨石、176 颗小陨石，终分 3,160；已保留披露：上游默认 cellSize=4 自第 366 步起分叉（对照分 1,310）。",
+  "timing": "Native 60 Hz (3600 ticks), stride 3 -> 20 fps (1201 frames, 1.0x real-time). Includes tick 1 through final tick 3600.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1201,
+  "total_frame_pairs": 1201,
+  "png_stream_sha256": "sha256:583cac7618ec50721e37551a3065614d4837fffc563b13c89c779cd1029316ce",
+  "per_frame_hashes_sha256": "sha256:dc29648aa07138bfee6c40474dac347a566af69cda5f8db89d1cb757033cff4a",
+  "unique_pre_encode_frames": 1201,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:0674c486d1b4a7953d2a22013f3ee0cce8f3faccf33c0c9f424af1501932b9a2",
+      "label": "open"
+    },
+    {
+      "frame_index": 600,
+      "tick": 1801,
+      "pts_s": 30.0,
+      "pre_encode_png_sha256": "sha256:c293fe03d7883218062f8404baa862070acc1be3a1ed8990467a662c13ee6fab",
+      "label": "mid"
+    },
+    {
+      "frame_index": 1200,
+      "tick": 3600,
+      "pts_s": 60.0,
+      "pre_encode_png_sha256": "sha256:7907298bb6f856ab8aa59a21f2f6963ff9fec7bad2cd2098c21910592f8803bd",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 11150
+      },
+      {
+        "type": "free",
+        "offset": 11182,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 11190,
+        "size": 4211587
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 3603000,
+      "duration": "60.050000",
+      "nb_frames": "1201"
+    },
+    "audio_streams": 0,
+    "frames": 1201,
+    "fps": 20,
+    "duration_s": 60.05,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified iioengine v2 CanvasRenderer + Scroll Shooter scene with all 9 original PNG sprites from archived-v1/demos/scrollshooter/assets/images/ at 1280x720 (benchmark spatial-hash cellSize=64; separate starfield RNG).",
+  "source_artifacts": {
+    "core/iio.js": "sha256:a6e916ea209f9654fa9796a31eaa649047e2aef0d5ded6dcbd7bb1225ec40bfa",
+    "demos/scrollshooter/demo.ts": "sha256:090b58a3eeae1996af2e38f644334adf2870d18c68bb9d0ac0659a996cde6e29",
+    "assets/images/starSmall.png": "sha256:de399b74ea26062417ea3a9431de834db7d05bb1c834016abb0911e02c368180",
+    "assets/images/starBig.png": "sha256:0192bea845bedc3913847dcfa6dee9bb60d3f751b8b1f6eacda6719672a7bafe",
+    "assets/images/meteorBig.png": "sha256:e780d9a6484530a9f180768271417f4dc336fd4bfd682a37843f1e181517da2f",
+    "assets/images/meteorSmall.png": "sha256:68dbb1a967d6490d4dbacc1c955f56360c7e5f1288a0f0c3fd8bc1d27b00b127",
+    "assets/images/player.png": "sha256:89e1e476e21c5c5fa01288dcb1d436269a572bcc7b0eed00458f9aab6e45e2d7",
+    "assets/images/playerLeft.png": "sha256:7126d28e2d9a31265b3bb9dde9850eabd620bdecf281ecd88e6529b9d40ac2a8",
+    "assets/images/playerRight.png": "sha256:40b6e89d7cb73bf57c6a0b109942c11008f41cc5e5f3595fd5101899d6b626eb",
+    "assets/images/laserRed.png": "sha256:3c9ee237d806618ef47291a81c7762a9691c34ed596308c42c348c5972421793",
+    "assets/images/laserRedShot.png": "sha256:ed30b09bf6f7c62e8bf7c3b5ee8d8ad9ddd2d51b4d94af2802ba8309ed5274ef"
+  },
+  "limitations": "HONEST DIVERGENCE DISCLOSURE PRESERVED: Benchmark runs with spatial-hash cellSize=64 (score 3,160, 3,600 ticks) whereas unmodified upstream demos/scrollshooter default cellSize=4 diverges starting at tick 366 (verified control score 1,310). Starfield uses separate deterministic RNG (seed 9001); upstream demo has no native timer/death end condition. Offline silent replay with zero audio files.",
+  "summary": {
+    "solved": true,
+    "end_reason": "time_up",
+    "score": 3160,
+    "wave": 3,
+    "shots_fired": 600,
+    "hits": 346,
+    "big_destroyed": 28,
+    "small_destroyed": 176,
+    "deaths": 0,
+    "ticks": 3600,
+    "final_x": 768,
+    "final_y": 548,
+    "rng_used": true
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:f7ce1b0642465ce3b2859917b328564cecce400b0711cd81e31a99b34b9da0e4",
+      "summary": {
+        "solved": true,
+        "end_reason": "time_up",
+        "score": 3160,
+        "wave": 3,
+        "shots_fired": 600,
+        "hits": 346,
+        "big_destroyed": 28,
+        "small_destroyed": 176,
+        "deaths": 0,
+        "ticks": 3600,
+        "final_x": 768,
+        "final_y": 548,
+        "rng_used": true
+      },
+      "control_divergence": {
+        "upstream_default_cellSize": 4,
+        "benchmark_cellSize": 64,
+        "control_score": 1310,
+        "benchmark_score": 3160,
+        "control_hits": 152,
+        "control_big_destroyed": 11,
+        "control_small_destroyed": 76,
+        "disclosed_divergence": "Upstream demo default spatial-hash cellSize=4 diverges from benchmark cellSize=64 starting at tick 366 (control score 1,310 vs benchmark score 3,160)."
+      },
+      "frames": 1201,
+      "fps": 20,
+      "first_tick": 1,
+      "last_tick": 3600,
+      "png_stream_sha256": "sha256:583cac7618ec50721e37551a3065614d4837fffc563b13c89c779cd1029316ce",
+      "per_frame_hashes_sha256": "sha256:dc29648aa07138bfee6c40474dac347a566af69cda5f8db89d1cb757033cff4a",
+      "unique_pre_encode_frames": 1201,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/iioengine-scrollshooter/pass0-iioengine-scrollshooter.mp4",
+      "mp4_bytes": 4222777,
+      "mp4_sha256": "sha256:dc4343d60b5f54ebdf207c6031ae19092c31bfdd9961d376155601286c3f442c",
+      "elapsed_s": 12.18,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:f7ce1b0642465ce3b2859917b328564cecce400b0711cd81e31a99b34b9da0e4",
+      "summary": {
+        "solved": true,
+        "end_reason": "time_up",
+        "score": 3160,
+        "wave": 3,
+        "shots_fired": 600,
+        "hits": 346,
+        "big_destroyed": 28,
+        "small_destroyed": 176,
+        "deaths": 0,
+        "ticks": 3600,
+        "final_x": 768,
+        "final_y": 548,
+        "rng_used": true
+      },
+      "control_divergence": null,
+      "frames": 1201,
+      "fps": 20,
+      "first_tick": 1,
+      "last_tick": 3600,
+      "png_stream_sha256": "sha256:583cac7618ec50721e37551a3065614d4837fffc563b13c89c779cd1029316ce",
+      "per_frame_hashes_sha256": "sha256:dc29648aa07138bfee6c40474dac347a566af69cda5f8db89d1cb757033cff4a",
+      "unique_pre_encode_frames": 1201,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/iioengine-scrollshooter/pass1-iioengine-scrollshooter.mp4",
+      "mp4_bytes": 4222777,
+      "mp4_sha256": "sha256:dc4343d60b5f54ebdf207c6031ae19092c31bfdd9961d376155601286c3f442c",
+      "elapsed_s": 12.77,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4",
+  "divergent_disclosure": {
+    "upstream_default_cellSize": 4,
+    "benchmark_cellSize": 64,
+    "control_score": 1310,
+    "benchmark_score": 3160,
+    "control_hits": 152,
+    "control_big_destroyed": 11,
+    "control_small_destroyed": 76,
+    "disclosed_divergence": "Upstream demo default spatial-hash cellSize=4 diverges from benchmark cellSize=64 starting at tick 366 (control score 1,310 vs benchmark score 3,160)."
+  },
+  "known_divergence": true
+}
