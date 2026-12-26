@@ -1,0 +1,178 @@
+{
+  "id": "vampire-survivors-crypt-nightmare",
+  "game_id": "ext_vampire_survivors",
+  "run_file": "submissions/runs/ext_vampire_survivors_scripted_kiting_seed42.json",
+  "run_sha256": "sha256:aae03c39106441240721be77b2e5eeabfa494a1fe2883548e873c544909b9c98",
+  "source": "e616704889e57efc9c1f49098786a95c364008d3",
+  "full_commit": "e616704889e57efc9c1f49098786a95c364008d3",
+  "repo": "https://github.com/ricardo-foundry/canvas-vampire-survivors",
+  "license": "MIT",
+  "determinism_hash": "sha256:086a664246ff5e1f5cb6da17c844eb6777fe0610b1fd0dec333de1be545acba7",
+  "observed_hash": "sha256:086a664246ff5e1f5cb6da17c844eb6777fe0610b1fd0dec333de1be545acba7",
+  "exact_hash_match": true,
+  "movie_path": "gallery/vampire-survivors-crypt-nightmare/vampire-survivors-crypt-nightmare.mp4",
+  "video_sha256": "sha256:111dd6ad6211f5949c8c5c32e5f1e1f225dd95df12cf45732e6a7e92c70cd86a",
+  "video_bytes": 2486412,
+  "frames": 1419,
+  "fps": 12,
+  "duration_s": 118.25,
+  "width": 1180,
+  "height": 786,
+  "dimensions": [
+    1180,
+    786
+  ],
+  "native_hz": 60,
+  "total_ticks": 14179,
+  "stride": 10,
+  "first_tick": 1,
+  "last_tick": 14179,
+  "text": "原版 ricardo-foundry/canvas-vampire-survivors 1202×802 画布与原生 HUD（Crypt 关卡、Nightmare 难度，种子 42），60 Hz 每 10 步采样 1 帧共 1419 帧（12 fps，2.0× 倍速，118.25 秒覆盖全程 236.32 秒第 1–14,179 步）。坚持 3 分 56 秒、击杀 67 敌、升至 9 级，末帧呈现结算页。",
+  "timing": "Native 60 Hz (14179 ticks = 236.32 s), stride 10 -> 12 fps (2.0x speed, 1419 frames, 118.25 s). Includes opening through final death/game-over tick 14179.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1419,
+  "total_frame_pairs": 1419,
+  "png_stream_sha256": "sha256:862ba52dabecee786840ad8b2f9e832a20ea99f889467e9671d60d73736049bf",
+  "per_frame_hashes_sha256": "sha256:3f337641219e412a925e276fc4dae7b6c5844610be8faef6da3d456c893b8696",
+  "unique_pre_encode_frames": 1419,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:1495b3c8930898b61b04f98ea07676744edcae7da9d0a268f36e731d7d41a5a3",
+      "label": "open"
+    },
+    {
+      "frame_index": 709,
+      "tick": 7091,
+      "pts_s": 59.083333,
+      "pre_encode_png_sha256": "sha256:71b4511331a6e1158f20c50c3a0a51ba89aaf0e8e62615c64d80e5e50cf1ab37",
+      "label": "mid"
+    },
+    {
+      "frame_index": 1418,
+      "tick": 14179,
+      "pts_s": 118.166667,
+      "pre_encode_png_sha256": "sha256:9534e22440acf12ba488a6a4aa0905f3e42636064dc210f9e8810c13a336120f",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 11810
+      },
+      {
+        "type": "free",
+        "offset": 11842,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 11850,
+        "size": 2474562
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 1180,
+      "height": 786,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 32,
+      "r_frame_rate": "12/1",
+      "avg_frame_rate": "12/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 7095000,
+      "duration": "118.250000",
+      "nb_frames": "1419"
+    },
+    "audio_streams": 0,
+    "frames": 1419,
+    "fps": 12,
+    "duration_s": 118.25,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified ricardo-foundry/canvas-vampire-survivors Canvas 2D Game.render() + DOM UI.updateHud()/showGameOver() (1202x802 container, Crypt stage, Nightmare difficulty) in offline headless Chromium with silent AudioEngine stub.",
+  "source_artifacts": {
+    "index.html": "sha256:394238b4b9719e886a84a1df7ca6b14e9e031273212c9c45e154c855ac4bff1d",
+    "styles.css": "sha256:e768bd97ad0437b2e9159baf32ee648fcc0a317aaeef0e462ad6a086f94515eb",
+    "src/main.js": "sha256:97f12b70b98eb76a30e4bc2ad04597ab40569ce5078d219409d54ce4aad92a4e",
+    "src/ui.js": "sha256:152cd47e849f73e07fb30df17a8eddb0553d91a108b71dbbb3a523755b6cabd5",
+    "src/entities.js": "sha256:8bec02bee1d76bd11cbd78db3485bfb6c546acc6bd6d18867cb076fc848e38a1"
+  },
+  "limitations": "Offline silent replay via Playwright route interception (src/audio.js replaced with silent stub; zero HTTP servers, zero audio). Benchmark adapter omits level-up modal pause, particles, and floating text; Game Over overlay displays survival time, kills, and level.",
+  "summary": {
+    "frame": 14179,
+    "kills": 67,
+    "level": 9,
+    "deathTick": 14179,
+    "score": 2077
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:086a664246ff5e1f5cb6da17c844eb6777fe0610b1fd0dec333de1be545acba7",
+      "summary": {
+        "frame": 14179,
+        "kills": 67,
+        "level": 9,
+        "deathTick": 14179,
+        "score": 2077
+      },
+      "frames": 1419,
+      "fps": 12,
+      "first_tick": 1,
+      "last_tick": 14179,
+      "png_stream_sha256": "sha256:862ba52dabecee786840ad8b2f9e832a20ea99f889467e9671d60d73736049bf",
+      "per_frame_hashes_sha256": "sha256:3f337641219e412a925e276fc4dae7b6c5844610be8faef6da3d456c893b8696",
+      "unique_pre_encode_frames": 1419,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/vampire-survivors-crypt-nightmare/pass0-vampire-survivors-crypt-nightmare.mp4",
+      "mp4_bytes": 2486412,
+      "mp4_sha256": "sha256:111dd6ad6211f5949c8c5c32e5f1e1f225dd95df12cf45732e6a7e92c70cd86a",
+      "elapsed_s": 102.12,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:086a664246ff5e1f5cb6da17c844eb6777fe0610b1fd0dec333de1be545acba7",
+      "summary": {
+        "frame": 14179,
+        "kills": 67,
+        "level": 9,
+        "deathTick": 14179,
+        "score": 2077
+      },
+      "frames": 1419,
+      "fps": 12,
+      "first_tick": 1,
+      "last_tick": 14179,
+      "png_stream_sha256": "sha256:862ba52dabecee786840ad8b2f9e832a20ea99f889467e9671d60d73736049bf",
+      "per_frame_hashes_sha256": "sha256:3f337641219e412a925e276fc4dae7b6c5844610be8faef6da3d456c893b8696",
+      "unique_pre_encode_frames": 1419,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/vampire-survivors-crypt-nightmare/pass1-vampire-survivors-crypt-nightmare.mp4",
+      "mp4_bytes": 2486412,
+      "mp4_sha256": "sha256:111dd6ad6211f5949c8c5c32e5f1e1f225dd95df12cf45732e6a7e92c70cd86a",
+      "elapsed_s": 99.47,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

@@ -1,0 +1,177 @@
+{
+  "id": "roygbiv",
+  "game_id": "ext_roygbiv",
+  "run_file": "submissions/runs/ext_roygbiv_scripted_dodge_fire_seed42.json",
+  "run_sha256": "sha256:f5349c146fd9b4ae0c4e13e8d38b42a6c5382784ba3675ee5b9e47800d7211c6",
+  "source": "21f7817c41045a93187375176d0a4f9f3050055b",
+  "full_commit": "21f7817c41045a93187375176d0a4f9f3050055b",
+  "repo": "https://github.com/js13kGames/roygbiv",
+  "license": "MIT",
+  "determinism_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+  "observed_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+  "exact_hash_match": true,
+  "movie_path": "gallery/roygbiv/roygbiv.mp4",
+  "video_sha256": "sha256:9b39b5e14e4fa028b986e88784a2f612025c991e956e0a9630d95bad58e5075a",
+  "video_bytes": 4548607,
+  "frames": 1278,
+  "fps": 10,
+  "duration_s": 127.8,
+  "width": 568,
+  "height": 320,
+  "dimensions": [
+    568,
+    320
+  ],
+  "native_hz": 60,
+  "total_ticks": 7663,
+  "stride": 6,
+  "first_tick": 1,
+  "last_tick": 7663,
+  "text": "原版 js13kGames/roygbiv 568×320 像素画布，60 Hz 每 6 步采样 1 帧共 1278 帧（10 fps，127.80 秒，第 1–7,663 步）。解锁全部 7 道光谱、击杀 191 敌并在第 7,623 步迎战首领后于第 7,663 步阵亡。",
+  "timing": "Native 60 Hz (7663 ticks), stride 6 -> 10 fps (1278 frames, 1.0x real-time). Includes tick 1 through final tick 7663.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1278,
+  "total_frame_pairs": 1278,
+  "png_stream_sha256": "sha256:1fa67fd7ca64e479bd85425f057c0971233cea43aed23df28d2b8c0fe8553941",
+  "per_frame_hashes_sha256": "sha256:15888c909131f19025173c91a599cb51b881d0582c52607652bc15c464cab6be",
+  "unique_pre_encode_frames": 1278,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:f4b4eb241d5365a2e517bbc2c9df525014232d0d73e2184eb8f8db73a371ae92",
+      "label": "open"
+    },
+    {
+      "frame_index": 639,
+      "tick": 3835,
+      "pts_s": 63.9,
+      "pre_encode_png_sha256": "sha256:02093de9ff55524b06a03db664d472560af6fd3f5224229f96a24f1890d7d76a",
+      "label": "mid"
+    },
+    {
+      "frame_index": 1277,
+      "tick": 7663,
+      "pts_s": 127.7,
+      "pre_encode_png_sha256": "sha256:2a1107eb17865849caa28a26d479e1654b536eb2f37870f9e4be2478b749dcb8",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 15142
+      },
+      {
+        "type": "free",
+        "offset": 15174,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 15182,
+        "size": 4533425
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 568,
+      "height": 320,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 21,
+      "r_frame_rate": "10/1",
+      "avg_frame_rate": "10/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 7668000,
+      "duration": "127.800000",
+      "nb_frames": "1278"
+    },
+    "audio_streams": 0,
+    "frames": 1278,
+    "fps": 10,
+    "duration_s": 127.8,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified js13kGames/roygbiv src/index-80.html Canvas 2D (568x320 native canvas at 1280x720 viewport) in offline headless Chromium with AudioContext disabled (preserving sHit/sPick RNG calls).",
+  "source_artifacts": {
+    "src/index-80.html": "sha256:5209f560976603b29bc76e40717555a415329df0b76ae72f5d4babf0d2b5dee5"
+  },
+  "limitations": "Offline silent replay via Playwright route interception (AudioContext disabled; zero HTTP servers, zero network requests, zero audio). Exact benchmark hash verified across both fresh browser passes.",
+  "summary": {
+    "ticks": 7663,
+    "mode": "dead",
+    "kills": 191,
+    "lvl": 7,
+    "lit": 0,
+    "boss_spawn_tick": 7623
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+      "summary": {
+        "ticks": 7663,
+        "mode": "dead",
+        "kills": 191,
+        "lvl": 7,
+        "lit": 0,
+        "boss_spawn_tick": 7623
+      },
+      "frames": 1278,
+      "fps": 10,
+      "first_tick": 1,
+      "last_tick": 7663,
+      "png_stream_sha256": "sha256:1fa67fd7ca64e479bd85425f057c0971233cea43aed23df28d2b8c0fe8553941",
+      "per_frame_hashes_sha256": "sha256:15888c909131f19025173c91a599cb51b881d0582c52607652bc15c464cab6be",
+      "unique_pre_encode_frames": 1278,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/roygbiv/pass0-roygbiv.mp4",
+      "mp4_bytes": 4548607,
+      "mp4_sha256": "sha256:9b39b5e14e4fa028b986e88784a2f612025c991e956e0a9630d95bad58e5075a",
+      "elapsed_s": 10.13,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:9c5c404935443572fef52c9070949c1a4d72fd37511df0d33981d6744b67821d",
+      "summary": {
+        "ticks": 7663,
+        "mode": "dead",
+        "kills": 191,
+        "lvl": 7,
+        "lit": 0,
+        "boss_spawn_tick": 7623
+      },
+      "frames": 1278,
+      "fps": 10,
+      "first_tick": 1,
+      "last_tick": 7663,
+      "png_stream_sha256": "sha256:1fa67fd7ca64e479bd85425f057c0971233cea43aed23df28d2b8c0fe8553941",
+      "per_frame_hashes_sha256": "sha256:15888c909131f19025173c91a599cb51b881d0582c52607652bc15c464cab6be",
+      "unique_pre_encode_frames": 1278,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/roygbiv/pass1-roygbiv.mp4",
+      "mp4_bytes": 4548607,
+      "mp4_sha256": "sha256:9b39b5e14e4fa028b986e88784a2f612025c991e956e0a9630d95bad58e5075a",
+      "elapsed_s": 11.36,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

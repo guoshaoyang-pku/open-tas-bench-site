@@ -1,0 +1,232 @@
+{
+  "id": "q1k3-advance",
+  "game_id": "ext_q1k3",
+  "run_file": "submissions/runs/ext_q1k3_scripted_advance_shoot.json",
+  "run_sha256": "sha256:f73ea45cd6de6fc779f6f9b58eade2d6daba816bbf64471c8023bfc7f966d9c2",
+  "source": "8ee934856c3f5de3c584724b9dd554314a911694",
+  "full_commit": "8ee934856c3f5de3c584724b9dd554314a911694",
+  "repo": "https://github.com/phoboslab/q1k3",
+  "license": "MIT",
+  "determinism_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+  "observed_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+  "exact_hash_match": true,
+  "movie_path": "gallery/q1k3-advance/q1k3-advance.mp4",
+  "video_sha256": "sha256:86233f67eb4fa5b1ff23f47b36991dc01bed55499faefc7ffeceb59702204153",
+  "video_bytes": 2151131,
+  "frames": 240,
+  "fps": 60,
+  "duration_s": 4.0,
+  "width": 640,
+  "height": 360,
+  "dimensions": [
+    640,
+    360
+  ],
+  "native_hz": 60,
+  "total_ticks": 240,
+  "stride": 1,
+  "first_tick": 1,
+  "last_tick": 240,
+  "text": "原版 phoboslab/q1k3 WebGL 缓冲区直采（320×180 邻近 2× 放大至 640×360，不含网页 HUD），60 Hz 逐帧记录全部 240 步（60 fps，4.00 秒）。角色持续前进并定时连发霰弹 4 次，第 89 步受击掉血至 96，末帧推进至贴墙位。",
+  "timing": "Native 60 Hz (240 ticks), stride 1 -> 60 fps (240 frames, 1.0x real-time). Frame i (0-based) shows post-input tick i+1.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 240,
+  "total_frame_pairs": 240,
+  "png_stream_sha256": "sha256:0acb97ba93111c6b8d532d43ead3f9fdc315634523d0f64975d49453def90a40",
+  "per_frame_hashes_sha256": "sha256:28c3abc28f47d29962caea5feb2dc2ff31e44e9726246b9162857fb00a114046",
+  "unique_pre_encode_frames": 240,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:025ea5265719f4e9759351f8ed01e756862e4080c9ed200efb168041b740248b",
+      "label": "open"
+    },
+    {
+      "frame_index": 120,
+      "tick": 121,
+      "pts_s": 2.0,
+      "pre_encode_png_sha256": "sha256:78f1d2bb2efa727cc2945c00e3fa2680e069c0896818b9163eae7fb362912e27",
+      "label": "mid"
+    },
+    {
+      "frame_index": 239,
+      "tick": 240,
+      "pts_s": 3.983333,
+      "pre_encode_png_sha256": "sha256:0d3ddacd328f2b93dbc68cf853ab4c19466147ff95fed8650ae28a791d354f7d",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 3682
+      },
+      {
+        "type": "free",
+        "offset": 3714,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 3722,
+        "size": 2147409
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 240000,
+      "duration": "4.000000",
+      "nb_frames": "240"
+    },
+    "audio_streams": 0,
+    "frames": 240,
+    "fps": 60,
+    "duration_s": 4.0,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified phoboslab/q1k3 WebGL 1 framebuffer (320x180 readPixels, 2x nearest-neighbor scaled to 640x360) in offline headless Chromium with ANGLE SwiftShader and silent RNG-preserving audio no-op (210,717 draws).",
+  "source_artifacts": {
+    "index.html": "sha256:caee6ecab02baaac4c3a9248469245adf0465b273fc790d7be6bb8a089b259db",
+    "source/game.js": "sha256:dbb5a28b066bdb93d6d9f3a849e2e83b144f40cfd0ed0c92c29b80e6818fd491",
+    "source/renderer.js": "sha256:211ebb95c675d98f5a7a5fa58aa8c5e231f4341744da830415a12b5be6f0eb49",
+    "build/l": "sha256:6651973e1f5616776a48f42ba096ac85a2cabbb4ed619be393410f37a60d1cf4",
+    "build/m": "sha256:7cf7e7cd8279ec527bf51cf5bcfc85fee8e7c0a09e35ac5610f8afa1fa0cc60d"
+  },
+  "limitations": "Offline silent WebGL replay via Playwright route interception (zero HTTP servers, zero network requests). Procedural audio.js/music.js replaced with silent in-memory no-op preserving the exact 210,717 RNG draws. WebGL framebuffer only (no DOM HUD).",
+  "summary": {
+    "player": {
+      "dead": 0,
+      "x": 1088,
+      "y": 648.333333333333,
+      "z": 1139.6427674234649,
+      "vx": 0,
+      "vy": 0,
+      "vz": -0.0,
+      "ax": 0,
+      "ay": -1200,
+      "az": 3000,
+      "yaw": 0,
+      "pitch": 0,
+      "health": 96,
+      "on_ground": 1,
+      "can_jump": 1,
+      "can_shoot_at": 4.082666666666667,
+      "weapon_index": 0,
+      "bob": 70.3199999999997,
+      "stepped_up_at": 0
+    },
+    "rng_calls": 394360,
+    "enemy_alive_count": 40
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+      "summary": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 1139.6427674234649,
+          "vx": 0,
+          "vy": 0,
+          "vz": -0.0,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 4.082666666666667,
+          "weapon_index": 0,
+          "bob": 70.3199999999997,
+          "stepped_up_at": 0
+        },
+        "rng_calls": 394360,
+        "enemy_alive_count": 40
+      },
+      "frames": 240,
+      "fps": 60,
+      "first_tick": 1,
+      "last_tick": 240,
+      "png_stream_sha256": "sha256:0acb97ba93111c6b8d532d43ead3f9fdc315634523d0f64975d49453def90a40",
+      "per_frame_hashes_sha256": "sha256:28c3abc28f47d29962caea5feb2dc2ff31e44e9726246b9162857fb00a114046",
+      "unique_pre_encode_frames": 240,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/q1k3-advance/pass0-q1k3-advance.mp4",
+      "mp4_bytes": 2151131,
+      "mp4_sha256": "sha256:86233f67eb4fa5b1ff23f47b36991dc01bed55499faefc7ffeceb59702204153",
+      "elapsed_s": 7.97,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+      "summary": {
+        "player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 1139.6427674234649,
+          "vx": 0,
+          "vy": 0,
+          "vz": -0.0,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 4.082666666666667,
+          "weapon_index": 0,
+          "bob": 70.3199999999997,
+          "stepped_up_at": 0
+        },
+        "rng_calls": 394360,
+        "enemy_alive_count": 40
+      },
+      "frames": 240,
+      "fps": 60,
+      "first_tick": 1,
+      "last_tick": 240,
+      "png_stream_sha256": "sha256:0acb97ba93111c6b8d532d43ead3f9fdc315634523d0f64975d49453def90a40",
+      "per_frame_hashes_sha256": "sha256:28c3abc28f47d29962caea5feb2dc2ff31e44e9726246b9162857fb00a114046",
+      "unique_pre_encode_frames": 240,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/q1k3-advance/pass1-q1k3-advance.mp4",
+      "mp4_bytes": 2151131,
+      "mp4_sha256": "sha256:86233f67eb4fa5b1ff23f47b36991dc01bed55499faefc7ffeceb59702204153",
+      "elapsed_s": 7.91,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}

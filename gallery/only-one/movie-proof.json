@@ -1,0 +1,208 @@
+{
+  "id": "only-one",
+  "game_id": "ext_only_one",
+  "run_file": "submissions/runs/ext_only_one_scripted_kite_swing_seed42.json",
+  "run_sha256": "sha256:7c83ccc5d3e6ae8047e8d8929d74ac05b1e4c257935696eb1573757a1585897c",
+  "source": "93fa08f5f725388f57a27f762704d524fc017969",
+  "full_commit": "93fa08f5f725388f57a27f762704d524fc017969",
+  "repo": "https://github.com/js13kGames/only-one",
+  "license": "MIT",
+  "determinism_hash": "sha256:0efd68769f15d182ba99062f9bea9ed3c7ee443f7d9e2f4807439c6ab2b1d268",
+  "observed_hash": "sha256:0efd68769f15d182ba99062f9bea9ed3c7ee443f7d9e2f4807439c6ab2b1d268",
+  "exact_hash_match": true,
+  "movie_path": "gallery/only-one/only-one.mp4",
+  "video_sha256": "sha256:e30849e7d320f7d830c2f0e905ed36e928b368d9b6757d634a74d4234000e164",
+  "video_bytes": 715507,
+  "frames": 1105,
+  "fps": 20,
+  "duration_s": 55.25,
+  "width": 640,
+  "height": 640,
+  "dimensions": [
+    640,
+    640
+  ],
+  "native_hz": 60,
+  "total_ticks": 3311,
+  "stride": 3,
+  "first_tick": 1,
+  "last_tick": 3311,
+  "text": "原版 640×640 js13kGames/only-one 画布（种子 42，单命挑战），60 Hz 每 3 步采样 1 帧共 1105 帧（20 fps，55.25 秒，第 1–3,311 步）。无伤通过前两关，第三关斩获 12 击杀后阵亡。",
+  "timing": "Native 60 Hz (3311 ticks), stride 3 -> 20 fps (1105 frames, 1.0x real-time). Includes tick 1 through final tick 3311.",
+  "dual_run_verified": true,
+  "matched_pre_encode_frame_pairs": 1105,
+  "total_frame_pairs": 1105,
+  "png_stream_sha256": "sha256:fff13df1d0c2eaa05647ba0021008c40ef412d453093917afff45758fc2b515e",
+  "per_frame_hashes_sha256": "sha256:b3c556aa1dd2410f3189752dc19285a393807d2c10c599c8b7fed8421e74e68a",
+  "unique_pre_encode_frames": 926,
+  "identical_mp4_bytes": true,
+  "sample_pre_encode_frames": [
+    {
+      "frame_index": 0,
+      "tick": 1,
+      "pts_s": 0.0,
+      "pre_encode_png_sha256": "sha256:21fcf26533b4cce9875db9930f51c7edf2325bb24f64012031ace6960e563c9f",
+      "label": "open"
+    },
+    {
+      "frame_index": 552,
+      "tick": 1657,
+      "pts_s": 27.6,
+      "pre_encode_png_sha256": "sha256:7cc83fb8afcf23981b0dedbddedcc179a3762834cb58857b9e07ad704f02b1bb",
+      "label": "mid"
+    },
+    {
+      "frame_index": 1104,
+      "tick": 3311,
+      "pts_s": 55.2,
+      "pre_encode_png_sha256": "sha256:a0aeb45f09dfacc793faae063ddd6bb02d6b0c69d270b186c077bc2886cfc02a",
+      "label": "finish"
+    }
+  ],
+  "decode": {
+    "faststart": true,
+    "boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "size": 13673
+      },
+      {
+        "type": "free",
+        "offset": 13705,
+        "size": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 13713,
+        "size": 701794
+      }
+    ],
+    "stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 640,
+      "height": 640,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 30,
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "duration_ts": 3315000,
+      "duration": "55.250000",
+      "nb_frames": "1105"
+    },
+    "audio_streams": 0,
+    "frames": 1105,
+    "fps": 20,
+    "duration_s": 55.25,
+    "strict_decode_ok": true
+  },
+  "renderer": "Unmodified js13kGames/only-one 640x640 Kontra Canvas 2D (index.html + game.min.js with read-only telemetry bridge) in offline headless Chromium, 60 Hz virtual clock, seeded Mulberry32, silent AudioContext stub.",
+  "source_artifacts": {
+    "index.html": "sha256:90cb89013ded9dbf4aac1764c13e58da19a61e823ec2a471d6c0e1375ac9ba9d",
+    "game.min.js": "sha256:b85f5d68fe66d017556ced86865f41177aef99720ef03a2af8f46f14ce910688"
+  },
+  "limitations": "Offline silent replay via Playwright route interception (zero HTTP servers, zero network requests, zero audio). Read-only telemetry bridge records kills/damage without altering gameplay math.",
+  "summary": {
+    "level": 2,
+    "levels_cleared": 2,
+    "hp": 0,
+    "max_hp": 3,
+    "enemies_remaining_in_level": 1,
+    "enemies_alive": 0,
+    "arrows_alive": 0,
+    "kills": 12,
+    "damage_taken": 3,
+    "game_stop": true,
+    "player_x": 55,
+    "player_y": 70.25,
+    "ticks": 3311,
+    "rng_calls": 80,
+    "first_hit_tick": 3070,
+    "death_tick": 3311
+  },
+  "passes": [
+    {
+      "pass": 0,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:0efd68769f15d182ba99062f9bea9ed3c7ee443f7d9e2f4807439c6ab2b1d268",
+      "summary": {
+        "level": 2,
+        "levels_cleared": 2,
+        "hp": 0,
+        "max_hp": 3,
+        "enemies_remaining_in_level": 1,
+        "enemies_alive": 0,
+        "arrows_alive": 0,
+        "kills": 12,
+        "damage_taken": 3,
+        "game_stop": true,
+        "player_x": 55,
+        "player_y": 70.25,
+        "ticks": 3311,
+        "rng_calls": 80,
+        "first_hit_tick": 3070,
+        "death_tick": 3311
+      },
+      "frames": 1105,
+      "fps": 20,
+      "first_tick": 1,
+      "last_tick": 3311,
+      "png_stream_sha256": "sha256:fff13df1d0c2eaa05647ba0021008c40ef412d453093917afff45758fc2b515e",
+      "per_frame_hashes_sha256": "sha256:b3c556aa1dd2410f3189752dc19285a393807d2c10c599c8b7fed8421e74e68a",
+      "unique_pre_encode_frames": 926,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/only-one/pass0-only-one.mp4",
+      "mp4_bytes": 715507,
+      "mp4_sha256": "sha256:e30849e7d320f7d830c2f0e905ed36e928b368d9b6757d634a74d4234000e164",
+      "elapsed_s": 2.88,
+      "blocked_requests": [],
+      "page_errors": []
+    },
+    {
+      "pass": 1,
+      "chromium": "161.0.8219.4",
+      "observed_hash": "sha256:0efd68769f15d182ba99062f9bea9ed3c7ee443f7d9e2f4807439c6ab2b1d268",
+      "summary": {
+        "level": 2,
+        "levels_cleared": 2,
+        "hp": 0,
+        "max_hp": 3,
+        "enemies_remaining_in_level": 1,
+        "enemies_alive": 0,
+        "arrows_alive": 0,
+        "kills": 12,
+        "damage_taken": 3,
+        "game_stop": true,
+        "player_x": 55,
+        "player_y": 70.25,
+        "ticks": 3311,
+        "rng_calls": 80,
+        "first_hit_tick": 3070,
+        "death_tick": 3311
+      },
+      "frames": 1105,
+      "fps": 20,
+      "first_tick": 1,
+      "last_tick": 3311,
+      "png_stream_sha256": "sha256:fff13df1d0c2eaa05647ba0021008c40ef412d453093917afff45758fc2b515e",
+      "per_frame_hashes_sha256": "sha256:b3c556aa1dd2410f3189752dc19285a393807d2c10c599c8b7fed8421e74e68a",
+      "unique_pre_encode_frames": 926,
+      "mp4_path": "/Users/guoshaoyang/.t3/userdata/providers/antigravity/ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/antigravity-acp/brain/11736f9d-bade-4613-a727-19675db2d98f/scratch/wave4/vid_shooters_clone/work/only-one/pass1-only-one.mp4",
+      "mp4_bytes": 715507,
+      "mp4_sha256": "sha256:e30849e7d320f7d830c2f0e905ed36e928b368d9b6757d634a74d4234000e164",
+      "elapsed_s": 2.85,
+      "blocked_requests": [],
+      "page_errors": []
+    }
+  ],
+  "chromium": "161.0.8219.4"
+}
