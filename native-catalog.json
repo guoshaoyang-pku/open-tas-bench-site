@@ -968,7 +968,16 @@
       "path": "gallery/aiwana-deep/origin.json",
       "sha256": "sha256:d749a43fc619eb8ac3bfaf6c620a79f70b455fde5260e52df66e39752a5f89d0"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/aiwana-deep/aiwana-deep.mp4",
+      "sha256": "sha256:4e189587ece349abc8f2ef2b9b0e04a19ec7dfba55cbf087a6c627284ce50d7d",
+      "frames": 122,
+      "text": "50 Hz，1:1 逐帧录制原版 aiwana.html 800×608 原生 Canvas 2D 画布，完整覆盖第 1 至第 72 帧（右行、起跳、二段跳与向左修正，207 分停在第一段走廊），末帧定格 50 帧（1.00 秒），总计 122 帧（2.44 秒），静音无音轨。两轮独立离线无头 Chromium 实跑与榜单哈希完全一致。",
+      "proof": {
+        "path": "gallery/aiwana-deep/movie-proof.json",
+        "sha256": "sha256:3b235b4a20b4d0602b30fc4699f19072ea87240f0a9bbf582429df9ccd21f4dd"
+      }
+    }
   },
   {
     "id": "velocity",
@@ -1469,7 +1478,16 @@
     "determinism_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
     "observed_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/billiards-s07/billiards-s07.mp4",
+      "sha256": "sha256:f49e7ad2c5d27b606e3b7e432e1c46ec9172bb82f70c598d42ed3c9fb7889d51",
+      "frames": 112,
+      "text": "20 fps（原 40 Hz 物理步的 0.5 倍慢放以便看清双挡板四库折线），基于仓内原版 python-billiards 与 billiards.visualize_matplotlib.plot（Agg 后端，1200×750）逐帧渲染第 0 至第 77 步共 78 帧原生示意图（起手定格 10 帧、红球入袋前末帧定格 24 帧），总计 112 帧（5.60 秒），静音无音轨。两轮独立实跑与榜单哈希完全一致。",
+      "proof": {
+        "path": "gallery/billiards-s07/movie-proof.json",
+        "sha256": "sha256:531803c64219a648235c4301760eaa7d76ab929dc8f01aad0f210895f19ee91d"
+      }
+    },
     "frames": [
       {
         "n": 0,
@@ -1512,7 +1530,16 @@
     "determinism_hash": "sha256:d5bd7ac249965f8305fcc45af422939a7695e334c93fdbaf33c1d76a4e5634e2",
     "observed_hash": "sha256:d5bd7ac249965f8305fcc45af422939a7695e334c93fdbaf33c1d76a4e5634e2",
     "pixel": false,
-    "movie": null,
+    "movie": {
+      "path": "gallery/billiards-s08/billiards-s08.mp4",
+      "sha256": "sha256:3020860820ab497c16f7045c34c009b8aeb9b9d165ad2302e753b95b6f95c4c0",
+      "frames": 232,
+      "text": "25 fps（原 40 Hz 物理步的 0.625 倍慢放），基于仓内原版 python-billiards 与 billiards.visualize_matplotlib.plot（Agg 后端，1200×750）逐帧渲染两杆各 0–80 步共 162 帧原生示意图（开局定格 10 帧、杆间停顿各 15 帧、终局定格 30 帧），总计 232 帧（9.28 秒），静音无音轨。两轮独立实跑与榜单哈希完全一致。",
+      "proof": {
+        "path": "gallery/billiards-s08/movie-proof.json",
+        "sha256": "sha256:dd77ac76470cbbf073114961e68e7348b2bc6a2ff19c4e842b6aaada816329ee"
+      }
+    },
     "frames": [
       {
         "n": 1,
@@ -1610,7 +1637,16 @@
       "path": "gallery/web-game-td-scurve/origin.json",
       "sha256": "sha256:3871db9daa41c82df4958562fa1674156f30f2df8ba43fdc62dbdbd8b7ab53dd"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/web-game-td-scurve/web-game-td-scurve.mp4",
+      "sha256": "sha256:0d5fad5f52c759d3aaee75f67efec8c6eaceb5a9379403b24c7bf667a7dbb518",
+      "frames": 436,
+      "text": "30 fps（原 60 Hz 每 2 步采样 1 帧，1:1 实时速率），原版 GameEngine.tick 与 Renderer.render 640×480 原生画布完整录制第 0 至第 780 步一致前缀（第 1 波全部 8 名敌人交战过程，第 798 步起原版与榜单适配器金币出现分歧，完整 10 波成绩与榜单哈希由适配器复跑核验），起手定格 15 帧、末帧定格 30 帧，总计 436 帧（14.53 秒），静音无音轨。两轮独立离线无头 Chromium 实跑逐字节一致。",
+      "proof": {
+        "path": "gallery/web-game-td-scurve/movie-proof.json",
+        "sha256": "sha256:28ceab8d8b5c7087f024aae85ac946baf451107b09421f7091f946eb84c730fc"
+      }
+    },
     "frames": [
       {
         "n": 150,
@@ -1653,7 +1689,16 @@
       "path": "gallery/web-game-td-spiral/origin.json",
       "sha256": "sha256:f077bb1ff0104d8affe684331bebd2fe23f11825c4e017caf6ff26eaf3e2348d"
     },
-    "movie": null,
+    "movie": {
+      "path": "gallery/web-game-td-spiral/web-game-td-spiral.mp4",
+      "sha256": "sha256:6214738b1cd6cb998ffb9021f125506276bc418397d6a558c11c79f287cc412d",
+      "frames": 456,
+      "text": "30 fps（原 60 Hz 每 2 步采样 1 帧，1:1 实时速率），原版 GameEngine.tick 与 Renderer.render 640×480 原生画布完整录制第 0 至第 820 步一致前缀（第 1 波三座箭塔守拐角交战过程，第 853 步起原版与榜单适配器金币出现分歧，完整 10 波成绩与榜单哈希由适配器复跑核验），起手定格 15 帧、末帧定格 30 帧，总计 456 帧（15.20 秒），静音无音轨。两轮独立离线无头 Chromium 实跑逐字节一致。",
+      "proof": {
+        "path": "gallery/web-game-td-spiral/movie-proof.json",
+        "sha256": "sha256:60fa1f29ab9a99fdcaa64bfeb950adbbdabc7adc9b28198b76aaf4620502f71d"
+      }
+    },
     "frames": [
       {
         "n": 70,
@@ -12189,7 +12234,16 @@
       "path": "gallery/voxel-dungeon/receipt.json",
       "sha256": "sha256:db839b299daa1f6cb45c7996dc041ba69cf008789aa7df527a69e66374107d76"
     },
-    "movie": null
+    "movie": {
+      "path": "gallery/voxel-dungeon/voxel-dungeon.mp4",
+      "sha256": "sha256:21ce2aa7e1bffc31e9c701576b42de25b32a42655f68db18154e4354c3bb52cd",
+      "frames": 1215,
+      "text": "10 fps（原 60 Hz 每 6 步采样 1 帧，1:1 实时速率），离线直驱原版 majiayu000/voxel-dungeon World/Engine/Three.js 0.185.1 WebGL 3D 渲染与全部原生 HUD/小地图/血条（960×540，SwiftShader 确定性软件光栅），完整覆盖 120 秒 7,200 步下探至第 9 层（9,100 分、1 击杀、87/115 血量），末帧定格 15 帧（1.50 秒），总计 1215 帧（121.50 秒），静音无音轨。两轮独立离线无头 Chromium 实跑逐字节一致且命中榜单哈希。",
+      "proof": {
+        "path": "gallery/voxel-dungeon/movie-proof.json",
+        "sha256": "sha256:c1a5bdca4c818ce074a07c73a1d778629be996c760dd713a97e4bd8b0493dffd"
+      }
+    }
   },
   {
     "id": "quintus2-space-shooter",

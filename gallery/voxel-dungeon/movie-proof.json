@@ -1,0 +1,95 @@
+{
+  "id": "voxel-dungeon",
+  "game_id": "ext_js_voxel_dungeon",
+  "run_file": "submissions/runs/ext_js_voxel_dungeon_endless_120s_tas_astar_combat_seed99.json",
+  "run_sha256": "sha256:a0ea9cee368177eaddf62cce9713f293607381b804c8b4508175926eae5af51d",
+  "source": "33e26589518b22b8c681613a2fc79ae7cbf47f73",
+  "determinism_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+  "observed_hash": "sha256:29107370418097171c0bc83f91a14df5e741a119108c99d342b9b2a81626e026",
+  "upstream_repo": "https://github.com/majiayu000/voxel-dungeon",
+  "pinned_commit": "33e26589518b22b8c681613a2fc79ae7cbf47f73",
+  "vendored_three_source": "harness/adapters/ext_js_voxel_dungeon/core/voxel_dungeon_core.mjs (three@0.185.1)",
+  "capture_mode": "headless_chromium_offline_page_route_swiftshader_webgl_dual_pass",
+  "renderer": "unmodified voxel-dungeon World/Engine/Three.js 0.185.1 WebGL + native HUD/Minimap/EnemyBars/DamageNumbers (960x540)",
+  "viewport": [
+    960,
+    540
+  ],
+  "capture_tick_stride": 6,
+  "source_frames": 1200,
+  "opening_hold_frames": 0,
+  "ending_hold_frames": 15,
+  "final_state": {
+    "seed": 99,
+    "floor": 9,
+    "max_floor": 9,
+    "kills": 1,
+    "gold": 0,
+    "hp": 87,
+    "max_hp": 115,
+    "attack": 22,
+    "armor": 5,
+    "level": 2,
+    "xp": 6,
+    "alive": true,
+    "game_over": false,
+    "budget_exceeded": true,
+    "ticks_elapsed": 7200,
+    "duration_sec": 120,
+    "damage_taken": 107,
+    "dashes": 88,
+    "enemies_remaining": 12,
+    "final_score": 9100,
+    "actions_sha256": "sha256:53eaa3fe4fc3052708ad9c77ff188149a9ee34a2f72f1b15701d451e81115d64"
+  },
+  "dual_pass": {
+    "frame_count": 1215,
+    "byte_identical": true,
+    "pass1_elapsed_s": 116.43,
+    "pass2_elapsed_s": 114.73,
+    "frames_manifest_sha256": "sha256:b69ff5e807b4ce9ef3192d0fa6b920bfc83e3e3cf884ec525e2b3882a9b52c2c",
+    "first_frame_sha256": "sha256:69b4ba8e8339fee80a8fd3aec2b14ba135f4e2612b1070653a97f12d4fcfbf46",
+    "mid_frame_sha256": "sha256:2a52f2df140248a3c30015bc0cfec1d9b1b237f610be45e5728baaa0e6654896",
+    "last_frame_sha256": "sha256:933f24f14d81dc84ba49109bf4b543501c3d99faca38223917e52ba341e76276"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 33,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 33,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/voxel-dungeon/voxel-dungeon.mp4",
+    "bytes": 6194625,
+    "frames": 1215,
+    "fps": 10.0,
+    "duration_s": 121.5,
+    "width": 960,
+    "height": 540,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 30,
+    "source_dimensions": [
+      960,
+      540
+    ],
+    "sha256": "sha256:21ce2aa7e1bffc31e9c701576b42de25b32a42655f68db18154e4354c3bb52cd"
+  },
+  "qc_frames": [
+    "work/qc_frames/voxel-dungeon/start.png",
+    "work/qc_frames/voxel-dungeon/mid.png",
+    "work/qc_frames/voxel-dungeon/end.png"
+  ],
+  "movie_text": "10 fps（原 60 Hz 每 6 步采样 1 帧，1:1 实时速率），离线直驱原版 majiayu000/voxel-dungeon World/Engine/Three.js 0.185.1 WebGL 3D 渲染与全部原生 HUD/小地图/血条（960×540，SwiftShader 确定性软件光栅），完整覆盖 120 秒 7,200 步下探至第 9 层（9,100 分、1 击杀、87/115 血量），末帧定格 15 帧（1.50 秒），总计 1215 帧（121.50 秒），静音无音轨。两轮独立离线无头 Chromium 实跑逐字节一致且命中榜单哈希。"
+}

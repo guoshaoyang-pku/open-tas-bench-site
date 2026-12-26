@@ -1,0 +1,203 @@
+{
+  "id": "web-game-td-scurve",
+  "game_id": "ext_js_web_game_td",
+  "run_file": "submissions/runs/ext_js_web_game_td_lv2_scurve_tas_beam_upgrade_v1.json",
+  "run_sha256": "sha256:f5f38f2b831c43ac6e59ba9e9b5d49edededce3d5b46751e21d6716f03d18204",
+  "source": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "determinism_hash": "sha256:d2ba161602fc1c961b6ac39c15cc1cf0860fa16e280e0ea0ec72fdef362aeefc",
+  "observed_hash": "sha256:d2ba161602fc1c961b6ac39c15cc1cf0860fa16e280e0ea0ec72fdef362aeefc",
+  "coverage": "prefix",
+  "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+  "pinned_commit": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_ts_strip",
+  "renderer": "unmodified Web_Game_06_Tower_Defense GameEngine.tick + Renderer.render (Canvas 2D 640x480, TS stripped via Node 26 stripTypeScriptTypes)",
+  "prefix_range_ticks": [
+    0,
+    780
+  ],
+  "upstream_divergence_tick": 798,
+  "capture_tick_stride": 2,
+  "source_frames": 391,
+  "opening_hold_frames": 15,
+  "ending_hold_frames": 30,
+  "prefix_end_state": {
+    "tick": 780,
+    "gold": 20,
+    "lives": 15,
+    "towers": 3,
+    "enemies": 1,
+    "phase": "playing"
+  },
+  "prefix_checkpoints": {
+    "70": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 2,
+      "phase": "playing",
+      "wave": 0
+    },
+    "150": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 4,
+      "phase": "playing",
+      "wave": 0
+    },
+    "250": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 6,
+      "phase": "playing",
+      "wave": 0
+    },
+    "420": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 8,
+      "phase": "playing",
+      "wave": 0
+    },
+    "480": {
+      "gold": 10,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 7,
+      "phase": "playing",
+      "wave": 0
+    },
+    "510": {
+      "gold": 10,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 7,
+      "phase": "playing",
+      "wave": 0
+    },
+    "580": {
+      "gold": 10,
+      "lives": 19,
+      "towers": 3,
+      "enemies": 6,
+      "phase": "playing",
+      "wave": 0
+    },
+    "640": {
+      "gold": 20,
+      "lives": 18,
+      "towers": 3,
+      "enemies": 4,
+      "phase": "playing",
+      "wave": 0
+    },
+    "740": {
+      "gold": 20,
+      "lives": 16,
+      "towers": 3,
+      "enemies": 2,
+      "phase": "playing",
+      "wave": 0
+    },
+    "780": {
+      "gold": 20,
+      "lives": 15,
+      "towers": 3,
+      "enemies": 1,
+      "phase": "playing",
+      "wave": 0
+    }
+  },
+  "adapter_full_replay": {
+    "status": "win",
+    "solved": true,
+    "waves_cleared": 10,
+    "total_waves": 10,
+    "lives_remaining": 11,
+    "starting_life": 20,
+    "gold_spent": 1875,
+    "money_remaining": 290,
+    "score": 1390,
+    "enemies_spawned": 114,
+    "enemies_killed": 105,
+    "enemies_leaked": 9,
+    "final_path_length": 24,
+    "towers_count": 12,
+    "valid_actions": 34,
+    "invalid_actions": 0,
+    "ticks": 8270,
+    "state_sha256": "sha256:056e8ec5d71a1996407048daee4760d4e58520204047aba0aad8a9fc8a64e2c5"
+  },
+  "gallery_comparison": [
+    {
+      "n": 150,
+      "rgb_mad": 0.0201
+    },
+    {
+      "n": 420,
+      "rgb_mad": 0.059
+    },
+    {
+      "n": 510,
+      "rgb_mad": 0.0439
+    },
+    {
+      "n": 640,
+      "rgb_mad": 0.0581
+    },
+    {
+      "n": 780,
+      "rgb_mad": 0.0455
+    }
+  ],
+  "dual_pass": {
+    "frame_count": 436,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:8b82c727afb887a11d0e66dbd4572add8903ac5e9e668f899455532804314724",
+    "first_frame_sha256": "sha256:e307f47b9b97acd3b971b4db5eba3ccf7623cac0d6eeaa45ec4355299b94caae",
+    "mid_frame_sha256": "sha256:0655c4bb741db819f03be60da12377b8529cac0d2005434dc948bd248d1a5f79",
+    "last_frame_sha256": "sha256:3fcc34bb82d07b885e1744f23a4307785b31a3acd0f3d318cbdeee19fa098c59"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 23,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 23,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/web-game-td-scurve/web-game-td-scurve.mp4",
+    "bytes": 201744,
+    "frames": 436,
+    "fps": 30.0,
+    "duration_s": 14.533333,
+    "width": 640,
+    "height": 480,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 18,
+    "source_dimensions": [
+      640,
+      480
+    ],
+    "sha256": "sha256:0d5fad5f52c759d3aaee75f67efec8c6eaceb5a9379403b24c7bf667a7dbb518"
+  },
+  "qc_frames": [
+    "work/qc_frames/web-game-td-scurve/start.png",
+    "work/qc_frames/web-game-td-scurve/mid.png",
+    "work/qc_frames/web-game-td-scurve/end.png"
+  ],
+  "movie_text": "30 fps（原 60 Hz 每 2 步采样 1 帧，1:1 实时速率），原版 GameEngine.tick 与 Renderer.render 640×480 原生画布完整录制第 0 至第 780 步一致前缀（第 1 波全部 8 名敌人交战过程，第 798 步起原版与榜单适配器金币出现分歧，完整 10 波成绩与榜单哈希由适配器复跑核验），起手定格 15 帧、末帧定格 30 帧，总计 436 帧（14.53 秒），静音无音轨。两轮独立离线无头 Chromium 实跑逐字节一致。"
+}

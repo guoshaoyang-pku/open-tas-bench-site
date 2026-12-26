@@ -1,0 +1,159 @@
+{
+  "id": "aiwana-deep",
+  "game_id": "ext_iwanna_deep",
+  "run_file": "submissions/runs/ext_iwanna_deep_beam_novelty_50k.json",
+  "run_sha256": "sha256:bfc8aaf0f4513c55ac5de3c426237faec99a179cefa73dc5330cb189eb72a704",
+  "source": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+  "determinism_hash": "sha256:36cb247849caed878cb9dd53d38abe924e8c5e61436782abe38076ddb1d17be6",
+  "observed_hash": "sha256:36cb247849caed878cb9dd53d38abe924e8c5e61436782abe38076ddb1d17be6",
+  "upstream_repo": "https://github.com/omicronrex/aiwana.html",
+  "pinned_commit": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+  "upstream_html_sha256": "sha256:ab9315958e7963cc468b41358bbb4dd08569366376a2f22dafba8d1a5e86a53b",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass",
+  "renderer": "unmodified omicronrex/aiwana.html systemUpdate() on native 800x608 Canvas 2D",
+  "source_frames": 72,
+  "opening_hold_frames": 0,
+  "ending_hold_frames": 50,
+  "final_state": {
+    "tick": 72,
+    "time": 72,
+    "level": 1,
+    "started": true,
+    "finished": false,
+    "deaths": 0,
+    "player": {
+      "x": 284,
+      "y": 87.85849999999999,
+      "hsp": -3,
+      "vsp": 3.2264999999999997,
+      "jump": 1,
+      "djump": 0,
+      "uplk": 0,
+      "zlk": 0,
+      "xscale": -1,
+      "dead": 0,
+      "onplatform": 0
+    },
+    "warp": {
+      "x": 32,
+      "y": 544
+    },
+    "platforms": [
+      {
+        "x": 624,
+        "y": 64,
+        "hsp": 2
+      },
+      {
+        "x": 624,
+        "y": 448,
+        "hsp": -2
+      }
+    ],
+    "saves": [
+      {
+        "x": 32,
+        "y": 64,
+        "saved": 0
+      },
+      {
+        "x": 672,
+        "y": 512,
+        "saved": 0
+      }
+    ],
+    "bulletsCount": 0,
+    "bloodCount": 0,
+    "alerts": []
+  },
+  "gallery_comparison": [
+    {
+      "n": 1,
+      "exact_rgb": false,
+      "rgb_mad": 0.7358
+    },
+    {
+      "n": 22,
+      "exact_rgb": false,
+      "rgb_mad": 0.7352
+    },
+    {
+      "n": 40,
+      "exact_rgb": false,
+      "rgb_mad": 0.7354
+    },
+    {
+      "n": 51,
+      "exact_rgb": false,
+      "rgb_mad": 0.7348
+    },
+    {
+      "n": 56,
+      "exact_rgb": false,
+      "rgb_mad": 0.7346
+    },
+    {
+      "n": 60,
+      "exact_rgb": false,
+      "rgb_mad": 0.7344
+    },
+    {
+      "n": 64,
+      "exact_rgb": false,
+      "rgb_mad": 0.7341
+    },
+    {
+      "n": 72,
+      "exact_rgb": false,
+      "rgb_mad": 0.7341
+    }
+  ],
+  "dual_pass": {
+    "frame_count": 122,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:2448e8365fd0e8f0398a7ef9d0a1602c047af82d22b7a932e03114e363b23a48",
+    "first_frame_sha256": "sha256:79e2fc5dcd5d32054918d992a45159471d27819d480dda5b981cca2b2f67366d",
+    "mid_frame_sha256": "sha256:cf9fd776207388c90401580811806813a11cd4ceef4a72bafba209e4c9f38512",
+    "last_frame_sha256": "sha256:5bc68acc18886d0add06e58ee0f8fcda60abe8e15dfdba749467dde300c8e8fb"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 1,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 1,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/aiwana-deep/aiwana-deep.mp4",
+    "bytes": 142370,
+    "frames": 122,
+    "fps": 50.0,
+    "duration_s": 2.44,
+    "width": 800,
+    "height": 608,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 16,
+    "source_dimensions": [
+      800,
+      608
+    ],
+    "sha256": "sha256:4e189587ece349abc8f2ef2b9b0e04a19ec7dfba55cbf087a6c627284ce50d7d"
+  },
+  "qc_frames": [
+    "work/qc_frames/aiwana-deep/start.png",
+    "work/qc_frames/aiwana-deep/mid.png",
+    "work/qc_frames/aiwana-deep/end.png"
+  ],
+  "movie_text": "50 Hz，1:1 逐帧录制原版 aiwana.html 800×608 原生 Canvas 2D 画布，完整覆盖第 1 至第 72 帧（右行、起跳、二段跳与向左修正，207 分停在第一段走廊），末帧定格 50 帧（1.00 秒），总计 122 帧（2.44 秒），静音无音轨。两轮独立离线无头 Chromium 实跑与榜单哈希完全一致。"
+}

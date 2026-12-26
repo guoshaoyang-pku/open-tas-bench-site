@@ -1,0 +1,72 @@
+{
+  "id": "billiards-s07",
+  "game_id": "ext_py_billiards",
+  "run_file": "submissions/runs/ext_py_billiards_s07_double_baffle_gauntlet_tas_coarse_to_fine_seed42.json",
+  "run_sha256": "sha256:6bd97feb6fb15bc0ef2835fb2f74425470c14c103c7cb5c719876ea4ecae8ce5",
+  "source": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "determinism_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
+  "observed_hash": "sha256:59321eeed099003a3b2fdd0e9f39dbd8edb5f78c15e6e3dd662e01bb341cf4e6",
+  "state_sha256": "sha256:85b851e7a3d41b9bf5eba4a88473e3887f43617e41404cd320c80372f9a3d455",
+  "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+  "pinned_commit": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "vendored_upstream_dir": "harness/adapters/ext_py_billiards/upstream",
+  "capture_mode": "python_matplotlib_agg_offline_dual_pass",
+  "renderer": "vendored billiards.Billiard + billiards.visualize_matplotlib.plot (Agg, 8x5 in @ 150 dpi = 1200x750, arrow_size=0.1)",
+  "source_frames": 78,
+  "shot_frame_counts": [
+    78
+  ],
+  "opening_hold_frames": 10,
+  "inter_shot_pause_frames": [],
+  "ending_hold_frames": 24,
+  "state_summary": {
+    "potted_ids": [
+      1
+    ],
+    "potted_count": 1,
+    "target_count": 1,
+    "scratched": false,
+    "cue_final": [
+      1.664148,
+      0.835081
+    ],
+    "remaining": [],
+    "events": 154,
+    "final_score": 1100.0,
+    "solved": true
+  },
+  "dual_pass": {
+    "frame_count": 112,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:86ff7bef77e5d213c854aef9716770ddd9c8822ecea604d428f7db46870b7410",
+    "first_frame_sha256": "sha256:b896f2613abebe3d2a30f6869a405d32878f50f4e150a6984946b7d11879439f",
+    "mid_frame_sha256": "sha256:91b4c011701db137205da7c44599f50455e26bf1909fdae82232bd2ecde2531d",
+    "last_frame_sha256": "sha256:2909b0f03e650385896215f61e8c38d6113830427cefbc0e5e0c6cc6ed85b058"
+  },
+  "video": {
+    "path": "gallery/billiards-s07/billiards-s07.mp4",
+    "bytes": 139186,
+    "frames": 112,
+    "fps": 20.0,
+    "duration_s": 5.6,
+    "width": 1200,
+    "height": 750,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 20,
+    "source_dimensions": [
+      1200,
+      750
+    ],
+    "sha256": "sha256:f49e7ad2c5d27b606e3b7e432e1c46ec9172bb82f70c598d42ed3c9fb7889d51"
+  },
+  "qc_frames": [
+    "work/qc_frames/billiards-s07/start.png",
+    "work/qc_frames/billiards-s07/mid.png",
+    "work/qc_frames/billiards-s07/end.png"
+  ],
+  "movie_text": "20 fps（原 40 Hz 物理步的 0.5 倍慢放以便看清双挡板四库折线），基于仓内原版 python-billiards 与 billiards.visualize_matplotlib.plot（Agg 后端，1200×750）逐帧渲染第 0 至第 77 步共 78 帧原生示意图（起手定格 10 帧、红球入袋前末帧定格 24 帧），总计 112 帧（5.60 秒），静音无音轨。两轮独立实跑与榜单哈希完全一致。"
+}

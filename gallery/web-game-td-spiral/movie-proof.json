@@ -1,0 +1,215 @@
+{
+  "id": "web-game-td-spiral",
+  "game_id": "ext_js_web_game_td",
+  "run_file": "submissions/runs/ext_js_web_game_td_lv3_spiral_tas_beam_upgrade_v1.json",
+  "run_sha256": "sha256:53544a09d0fa961ee695dffb591debd229845d789ffc46c59e01457994cecb0c",
+  "source": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "determinism_hash": "sha256:f2dee2e054abfa2f43d66aac30ea7e45b1e09bd1b8aec33a9abcbc25df684820",
+  "observed_hash": "sha256:f2dee2e054abfa2f43d66aac30ea7e45b1e09bd1b8aec33a9abcbc25df684820",
+  "coverage": "prefix",
+  "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+  "pinned_commit": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "capture_mode": "headless_chromium_offline_page_route_dual_pass_ts_strip",
+  "renderer": "unmodified Web_Game_06_Tower_Defense GameEngine.tick + Renderer.render (Canvas 2D 640x480, TS stripped via Node 26 stripTypeScriptTypes)",
+  "prefix_range_ticks": [
+    0,
+    820
+  ],
+  "upstream_divergence_tick": 853,
+  "capture_tick_stride": 2,
+  "source_frames": 411,
+  "opening_hold_frames": 15,
+  "ending_hold_frames": 30,
+  "prefix_end_state": {
+    "tick": 820,
+    "gold": 20,
+    "lives": 13,
+    "towers": 3,
+    "enemies": 1,
+    "phase": "playing"
+  },
+  "prefix_checkpoints": {
+    "70": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 2,
+      "phase": "playing",
+      "wave": 0
+    },
+    "150": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 4,
+      "phase": "playing",
+      "wave": 0
+    },
+    "250": {
+      "gold": 0,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 6,
+      "phase": "playing",
+      "wave": 0
+    },
+    "420": {
+      "gold": 10,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 9,
+      "phase": "playing",
+      "wave": 0
+    },
+    "480": {
+      "gold": 10,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 9,
+      "phase": "playing",
+      "wave": 0
+    },
+    "510": {
+      "gold": 10,
+      "lives": 20,
+      "towers": 3,
+      "enemies": 9,
+      "phase": "playing",
+      "wave": 0
+    },
+    "580": {
+      "gold": 10,
+      "lives": 19,
+      "towers": 3,
+      "enemies": 8,
+      "phase": "playing",
+      "wave": 0
+    },
+    "640": {
+      "gold": 10,
+      "lives": 17,
+      "towers": 3,
+      "enemies": 6,
+      "phase": "playing",
+      "wave": 0
+    },
+    "740": {
+      "gold": 20,
+      "lives": 15,
+      "towers": 3,
+      "enemies": 3,
+      "phase": "playing",
+      "wave": 0
+    },
+    "780": {
+      "gold": 20,
+      "lives": 14,
+      "towers": 3,
+      "enemies": 2,
+      "phase": "playing",
+      "wave": 0
+    },
+    "820": {
+      "gold": 20,
+      "lives": 13,
+      "towers": 3,
+      "enemies": 1,
+      "phase": "playing",
+      "wave": 0
+    }
+  },
+  "adapter_full_replay": {
+    "status": "win",
+    "solved": true,
+    "waves_cleared": 10,
+    "total_waves": 10,
+    "lives_remaining": 1,
+    "starting_life": 20,
+    "gold_spent": 1250,
+    "money_remaining": 1510,
+    "score": 1610,
+    "enemies_spawned": 135,
+    "enemies_killed": 116,
+    "enemies_leaked": 19,
+    "final_path_length": 26,
+    "towers_count": 25,
+    "valid_actions": 35,
+    "invalid_actions": 0,
+    "ticks": 7975,
+    "state_sha256": "sha256:d1aed65176c83386b336bbfe90222d5a05f6380be16f65235d0c4430fa0b9f6b"
+  },
+  "gallery_comparison": [
+    {
+      "n": 70,
+      "rgb_mad": 0.0265
+    },
+    {
+      "n": 250,
+      "rgb_mad": 0.0592
+    },
+    {
+      "n": 480,
+      "rgb_mad": 0.0496
+    },
+    {
+      "n": 580,
+      "rgb_mad": 0.0472
+    },
+    {
+      "n": 740,
+      "rgb_mad": 0.0518
+    },
+    {
+      "n": 820,
+      "rgb_mad": 0.0265
+    }
+  ],
+  "dual_pass": {
+    "frame_count": 456,
+    "byte_identical": true,
+    "frames_manifest_sha256": "sha256:8f5c51d40cf2d56fe6f49dc48dc25a19874196d173cf9c7c80edf1f9307c9c74",
+    "first_frame_sha256": "sha256:a91220c5b437658a02c7bcbcf4bd3ae7f2c2fb2a1f4b19eaa0c9adf1d0a25392",
+    "mid_frame_sha256": "sha256:03e23deba7724b99b0197285df041107163ed6224f66d84f6f7089d78c18006b",
+    "last_frame_sha256": "sha256:165a68b68b7fdfe38d6dc0a77ac480ffdaca948ef01f4c27d3ab6086dc207e0e"
+  },
+  "offline_route_stats": {
+    "pass1": {
+      "served": 23,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    },
+    "pass2": {
+      "served": 23,
+      "foreign_aborted": [],
+      "audio_aborted": [],
+      "missing_404": []
+    }
+  },
+  "video": {
+    "path": "gallery/web-game-td-spiral/web-game-td-spiral.mp4",
+    "bytes": 223835,
+    "frames": 456,
+    "fps": 30.0,
+    "duration_s": 15.2,
+    "width": 640,
+    "height": 480,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_streams": 0,
+    "moov_before_mdat": true,
+    "full_decode_xerror_ok": true,
+    "crf": 18,
+    "source_dimensions": [
+      640,
+      480
+    ],
+    "sha256": "sha256:6214738b1cd6cb998ffb9021f125506276bc418397d6a558c11c79f287cc412d"
+  },
+  "qc_frames": [
+    "work/qc_frames/web-game-td-spiral/start.png",
+    "work/qc_frames/web-game-td-spiral/mid.png",
+    "work/qc_frames/web-game-td-spiral/end.png"
+  ],
+  "movie_text": "30 fps（原 60 Hz 每 2 步采样 1 帧，1:1 实时速率），原版 GameEngine.tick 与 Renderer.render 640×480 原生画布完整录制第 0 至第 820 步一致前缀（第 1 波三座箭塔守拐角交战过程，第 853 步起原版与榜单适配器金币出现分歧，完整 10 波成绩与榜单哈希由适配器复跑核验），起手定格 15 帧、末帧定格 30 帧，总计 456 帧（15.20 秒），静音无音轨。两轮独立离线无头 Chromium 实跑逐字节一致。"
+}
